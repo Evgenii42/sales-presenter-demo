@@ -199,6 +199,7 @@ function startManager(session, send) {
     const button = document.createElement("button");
     button.type = "button";
     button.className = "chapter";
+    button.dataset.chapter = id;
     button.innerHTML = `<span class="chapter-number">${String(index).padStart(2, "0")}</span><span><b>${escaped(title)}</b><small>${escaped(detail)}</small></span>`;
     button.addEventListener("click", () => {
       if (phaseFor(id) >= 0 && currentProject !== demoProject) go(projectSceneOrder[phaseFor(id)], currentProject);

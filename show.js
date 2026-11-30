@@ -179,12 +179,12 @@ function renderScene(id, project = demoProject, living = "", approximate = false
     <header class="story-block scene-heading" data-anchor="intro">
       <h1>${escaped((id === "X01" ? `${place.name}. ` : "") + copyLine(frame.title, edition))}</h1>
       ${id === "P01" ? `<p class="company-intro">${escaped(copyLine(scene.context, edition))}</p>` : ""}
+      ${material ? `<nav class="scene-links" aria-label="Материалы по проекту">${material}</nav>` : ""}
     </header>
     ${artwork ? `<figure class="scene-frame story-block${profile && id === "U09" ? " exact-layout" : ""}" data-anchor="visual" aria-live="polite">${artwork}</figure>` : renderCompanyEvidence()}
     ${id === "U20" ? renderSelection() : ""}
     ${id === "P01" ? "" : `<section class="detail story-block" data-anchor="detail">
       ${scene.gate ? "" : `<p data-scene-context>${livingApproximate ? "<strong>Пример на другой квартире той же комнатности.</strong> " : ""}${escaped((frame.contextPrefix || "") + copyLine(frame.context || scene.context, edition))}</p>`}
-      ${material}
       ${id === "U01" ? '<span id="scene-evidence"></span>' : ""}
     </section>`}
   </article><div class="pointer" aria-hidden="true"></div>`;
