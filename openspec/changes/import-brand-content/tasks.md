@@ -11,3 +11,8 @@
 - [ ] 2.1 Run build, strict OpenSpec CLI and the browser regression suites.
 - [ ] 2.2 Obtain first model review from Gemma when connected; Together AI remains disabled.
 - [ ] 2.3 Have the team accept copy, photo selection and disputed facts.
+
+## 3. Repository publication
+- [x] 3.1 Upload the full content package and WebP assets to main and the working branch under explicit user authorization.
+- [x] 3.2 Verify the remote manifest, source counts and successful GitHub Pages build/deployment for the content commit.
+- [ ] 3.3 Complete application/browser acceptance on the prepared workstation; deployment success is not a browser regression result.
