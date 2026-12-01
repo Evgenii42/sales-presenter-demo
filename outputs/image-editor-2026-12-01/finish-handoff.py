@@ -9,7 +9,7 @@ package.write_text(json.dumps(doc,ensure_ascii=False,indent=2)+'\n',encoding='ut
 change=ROOT/'openspec/changes/replace-presentation-images'
 shutil.copytree(change,REPO/'openspec/changes/replace-presentation-images',dirs_exist_ok=True)
 current=REPO/'openspec/specs/prototype-editor/spec.md'
-delta=(change/'specs/prototype-editor/spec.md').read_text(encoding='utf8').replace('## ADDED Requirements','## Image editing requirements',1)
+delta=(change/'specs/prototype-editor/spec.md').read_text(encoding='utf8').replace('## ADDED Requirements','',1)
 if '### Requirement: Replace presentation images' not in current.read_text(encoding='utf8'):
  current.write_text(current.read_text(encoding='utf8')+'\n'+delta,encoding='utf8')
 shutil.copy2(current,ROOT/'openspec/specs/prototype-editor/spec.md')

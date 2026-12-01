@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-01",
+  "runtime_commit": "6c9c461b548c358068be12cf33897907303f9cad",
+  "url": "https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.12.0",
+  "failed_check": "Old drawings cleared by default",
+  "cause": "renderObjects returned before clearing the existing SVG layer while replacement image geometry was unavailable during network loading.",
+  "fix": "Clear SVG children immediately when geometry is unavailable; load listener redraws the current record once the image is ready. Undo test waits for its restored image drawing to load.",
+  "status": "Fix implemented; public recheck pending. Initial failure retained."
+}

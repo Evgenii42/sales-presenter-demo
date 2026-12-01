@@ -1,114 +1,14 @@
 {
   "files": [
     {
-      "file": "docs/handoff/verification/editor-images-verification.json",
-      "bytes": 2565,
-      "sha256": "b8993ecb30f7945c84c1b6175b5b028a19c8fdc83138e7636d690d51102cbf6a"
+      "file": "docs/handoff/verification/deployed-assets-v012.json",
+      "bytes": 945,
+      "sha256": "06b62a9af668d94262893ff924beb358a2f70e50092042744753360f43f3d25b"
     },
     {
-      "file": "docs/handoff/verification/image-dialog.png",
-      "bytes": 634871,
-      "sha256": "381fedcc86f9ba5643b696c8a0f671351c76f7c598623d8b7573b63bbf5a9de0"
-    },
-    {
-      "file": "docs/handoff/verification/image-editor.png",
-      "bytes": 432104,
-      "sha256": "cc848dd6bd7b99e0216a4d83f4d9b2cdc2569a2158d7691433ae5333fe939a43"
-    },
-    {
-      "file": "editor-images.js",
-      "bytes": 11184,
-      "sha256": "0667a50045d97aaad59cbd98bb9344699c598c53b5b7b6483e298b7b5dd67f4f"
-    },
-    {
-      "file": "openspec/changes/replace-presentation-images/.openspec.yaml",
-      "bytes": 20,
-      "sha256": "85b53dd24fbe7d19c8b0f0ddccf5e82600c5c372c76b57a2a89dc34dfb0fc5b9"
-    },
-    {
-      "file": "openspec/changes/replace-presentation-images/design.md",
-      "bytes": 3517,
-      "sha256": "f80cb5e4431d2a716e61a2883bc2cb1a17ddeea09d755b758437287d0c4e06c8"
-    },
-    {
-      "file": "openspec/changes/replace-presentation-images/proposal.md",
-      "bytes": 1810,
-      "sha256": "20c17362ebd1814be9314e9db603e21f1cb262d2fb9d30a5cfd4e517ca4b6aa1"
-    },
-    {
-      "file": "openspec/changes/replace-presentation-images/specs/prototype-editor/spec.md",
-      "bytes": 1837,
-      "sha256": "649a3dd9ff399688e333fdf7addaf52c67bfdd4ad28fed040fa6081cc4fa7bc5"
-    },
-    {
-      "file": "openspec/changes/replace-presentation-images/tasks.md",
-      "bytes": 792,
-      "sha256": "451b2437238b7efc9319e43ac8b73d3a52d07bd13bf19b8f756255f116a09801"
-    },
-    {
-      "file": "outputs/eco-bunino-hugo/static/editor-images.js",
-      "bytes": 11184,
-      "sha256": "0667a50045d97aaad59cbd98bb9344699c598c53b5b7b6483e298b7b5dd67f4f"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/REPORT.md",
-      "bytes": 3389,
-      "sha256": "4ea2670ae5fc91ffaf3b15e554319a52d0b49475c3572da94358ce50c3a0cdbc"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/external-review.py",
-      "bytes": 3538,
-      "sha256": "8939442bd20d5a321daa1d2c7f5559345054a395262c74888117d5185553f0c7"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/finish-handoff.py",
-      "bytes": 12173,
-      "sha256": "db8c73462fb703048c2a624ec278bfcefc57fb8a140df2cd9dcea8ca81ae57cc"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/review.py",
-      "bytes": 4565,
-      "sha256": "ff6b2963def084b5f5588752bb6a521ff0f28968d6178f6f8a798d12d8e62a53"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/reviews/external-01.json",
-      "bytes": 18654,
-      "sha256": "575c40eb2278907ee6aff9e052aaa9753a98b3d8af7356c5af75c7c65062f4ab"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/reviews/external-01.jsonl",
-      "bytes": 9662,
-      "sha256": "85a40398f8ea59bdd64036f3b577cccead5608a0172ef613e3bb55bf0b7f77a5"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/reviews/external-01.prompt.txt",
-      "bytes": 21807,
-      "sha256": "6d49d93d0419930640bedcf1aed45bb2714d14bd687ae9854e6421fd26e853ec"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/reviews/pipeline-01.json",
-      "bytes": 8216,
-      "sha256": "349ba5aa07da47b382f7edf5d5432794cbdd527f2dc4620676d2f8421559a9a9"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/reviews/pipeline-01.prompt.txt",
-      "bytes": 32812,
-      "sha256": "3d74a0d00c197a410a782c4ace77b813e7304f9c1870a2b17823826b1d2aef2d"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/reviews/ui-01.json",
-      "bytes": 7705,
-      "sha256": "92b1b14a71623fc05437cb5fb2698e917207c504d95a7373eac4858e13d7ebd4"
-    },
-    {
-      "file": "outputs/image-editor-2026-12-01/reviews/ui-01.prompt.txt",
-      "bytes": 15113,
-      "sha256": "8032e2bad7a6e9e2cb12bb3b0b2252dba9f0f870f96e0dc17332dadb75e7a6b1"
-    },
-    {
-      "file": "tests/editor-images.cjs",
-      "bytes": 13589,
-      "sha256": "5b697469df318314676102e6556dc8fd0a80b9b9d1403c5e8a7dd253f56ca8cf"
+      "file": "outputs/image-editor-2026-12-01/public-01-failure.json",
+      "bytes": 648,
+      "sha256": "739dbe7b1b6dbb5223e4aa722812085d7e61d84bd73a9838ba7b7b8ba99d9ebf"
     },
     {
       "file": ".gitattributes",
@@ -127,13 +27,13 @@
     },
     {
       "file": "AGENTS.md",
-      "bytes": 3606,
-      "sha256": "2f36f6ed7bb5c8ccb654d59289d335abc31fcca765a027759bee1d6dd38526fd"
+      "bytes": 3712,
+      "sha256": "63de1ce6fbeedcb62a2e5ce8a1ed6d42c030586a3db92c1ebf682c79f422ba86"
     },
     {
       "file": "EDITOR.md",
-      "bytes": 8470,
-      "sha256": "d4f9954728f476117088f3225960f4fd7e3f8eacc2835498d6efa6773bfcc0e9"
+      "bytes": 5474,
+      "sha256": "ce8b5f79c7fb65b886df8b2f666c5031b4ef8bcdbacbe611cb104c2e7649bc4d"
     },
     {
       "file": "README.md",
@@ -201,6 +101,11 @@
       "sha256": "8a66fd30c5a1c626bc4988bc7205adcbe9d19f94fd7d6ce852b377f07b86e6bd"
     },
     {
+      "file": "docs/handoff/verification/editor-images-verification.json",
+      "bytes": 2565,
+      "sha256": "b8993ecb30f7945c84c1b6175b5b028a19c8fdc83138e7636d690d51102cbf6a"
+    },
+    {
       "file": "docs/handoff/verification/editor-mobile.png",
       "bytes": 169700,
       "sha256": "5f6b22a1e69f0456975ec9774fa3019c8185506f9debc0c719c5e70347b6e658"
@@ -214,6 +119,16 @@
       "file": "docs/handoff/verification/editor-verification.json",
       "bytes": 1711,
       "sha256": "e7e4dec5a8535bd3ec148c05a44ae59046060bb0225057a262ef5d0e8e190d8e"
+    },
+    {
+      "file": "docs/handoff/verification/image-dialog.png",
+      "bytes": 634871,
+      "sha256": "381fedcc86f9ba5643b696c8a0f671351c76f7c598623d8b7573b63bbf5a9de0"
+    },
+    {
+      "file": "docs/handoff/verification/image-editor.png",
+      "bytes": 432104,
+      "sha256": "cc848dd6bd7b99e0216a4d83f4d9b2cdc2569a2158d7691433ae5333fe939a43"
     },
     {
       "file": "docs/handoff/verification/layout-extra-verification.json",
@@ -241,14 +156,19 @@
       "sha256": "fca75a51ba71dec89ca61b70dec3a22dfca9a3b3849d8acf48d646d2ec62091f"
     },
     {
+      "file": "editor-images.js",
+      "bytes": 11184,
+      "sha256": "0667a50045d97aaad59cbd98bb9344699c598c53b5b7b6483e298b7b5dd67f4f"
+    },
+    {
       "file": "editor.css",
       "bytes": 5337,
       "sha256": "be7bd9a3298e1e4a8a9a57f577ba50627866075ce81fb6dfab1aefebc223fb03"
     },
     {
       "file": "editor.js",
-      "bytes": 52597,
-      "sha256": "e1af7bbe5897f7889a45d2129bb357245af411b584048de78f3edf73073de637"
+      "bytes": 52624,
+      "sha256": "cdaf5cb1ced94b4a7bf18df916797c531104c81dd5f61bbf12ac146ca0065ee1"
     },
     {
       "file": "favicon.svg",
@@ -1016,6 +936,31 @@
       "sha256": "f9342e1523e3dd5988721e3868280b65be77700ca295635e1b35827b149ac5cb"
     },
     {
+      "file": "openspec/changes/replace-presentation-images/.openspec.yaml",
+      "bytes": 20,
+      "sha256": "85b53dd24fbe7d19c8b0f0ddccf5e82600c5c372c76b57a2a89dc34dfb0fc5b9"
+    },
+    {
+      "file": "openspec/changes/replace-presentation-images/design.md",
+      "bytes": 3517,
+      "sha256": "f80cb5e4431d2a716e61a2883bc2cb1a17ddeea09d755b758437287d0c4e06c8"
+    },
+    {
+      "file": "openspec/changes/replace-presentation-images/proposal.md",
+      "bytes": 1810,
+      "sha256": "20c17362ebd1814be9314e9db603e21f1cb262d2fb9d30a5cfd4e517ca4b6aa1"
+    },
+    {
+      "file": "openspec/changes/replace-presentation-images/specs/prototype-editor/spec.md",
+      "bytes": 1837,
+      "sha256": "649a3dd9ff399688e333fdf7addaf52c67bfdd4ad28fed040fa6081cc4fa7bc5"
+    },
+    {
+      "file": "openspec/changes/replace-presentation-images/tasks.md",
+      "bytes": 792,
+      "sha256": "451b2437238b7efc9319e43ac8b73d3a52d07bd13bf19b8f756255f116a09801"
+    },
+    {
       "file": "openspec/changes/universal-sales-story/.openspec.yaml",
       "bytes": 20,
       "sha256": "85b53dd24fbe7d19c8b0f0ddccf5e82600c5c372c76b57a2a89dc34dfb0fc5b9"
@@ -1189,6 +1134,11 @@
       "file": "openspec/specs/universal-sales-story/spec.md",
       "bytes": 33582,
       "sha256": "9ace3c4b32cd335bfb0f25b448308e8b4c49f817938bb6e6dbf338cb26eab0be"
+    },
+    {
+      "file": "output/pdf/Русский_маркетинг_5_слайдов.pdf",
+      "bytes": 935709,
+      "sha256": "e776e9f8c5d7ac4a87a6c3f91fd87221b1d4aa9bc8dccd0968ab9ad17f17665a"
     },
     {
       "file": "outputs/design-refresh-2026-12-01/README.md",
@@ -1681,14 +1631,19 @@
       "sha256": "fca75a51ba71dec89ca61b70dec3a22dfca9a3b3849d8acf48d646d2ec62091f"
     },
     {
+      "file": "outputs/eco-bunino-hugo/static/editor-images.js",
+      "bytes": 11184,
+      "sha256": "0667a50045d97aaad59cbd98bb9344699c598c53b5b7b6483e298b7b5dd67f4f"
+    },
+    {
       "file": "outputs/eco-bunino-hugo/static/editor.css",
       "bytes": 5337,
       "sha256": "be7bd9a3298e1e4a8a9a57f577ba50627866075ce81fb6dfab1aefebc223fb03"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/editor.js",
-      "bytes": 52597,
-      "sha256": "e1af7bbe5897f7889a45d2129bb357245af411b584048de78f3edf73073de637"
+      "bytes": 52624,
+      "sha256": "cdaf5cb1ced94b4a7bf18df916797c531104c81dd5f61bbf12ac146ca0065ee1"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/favicon.svg",
@@ -12671,6 +12626,66 @@
       "sha256": "1e94e33de523db40dd5e61190dd970b8db906a739301a172d3297abdea565ba6"
     },
     {
+      "file": "outputs/image-editor-2026-12-01/REPORT.md",
+      "bytes": 4010,
+      "sha256": "73e6cc81fba06985606f44440212d1d94fdfde3cbd76cc319543dd287a6d5b71"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/external-review.py",
+      "bytes": 3538,
+      "sha256": "8939442bd20d5a321daa1d2c7f5559345054a395262c74888117d5185553f0c7"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/finish-handoff.py",
+      "bytes": 12144,
+      "sha256": "691ca3a41eedd068957939511b76d45b0d014d4c9b7453eee814b5d706dac661"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/record-verification.py",
+      "bytes": 3726,
+      "sha256": "081aaedd0a43b3f5f178284a84f07fb91a50e255e3fe00e0461a82ebde08da4e"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/review.py",
+      "bytes": 4565,
+      "sha256": "ff6b2963def084b5f5588752bb6a521ff0f28968d6178f6f8a798d12d8e62a53"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/reviews/external-01.json",
+      "bytes": 18654,
+      "sha256": "575c40eb2278907ee6aff9e052aaa9753a98b3d8af7356c5af75c7c65062f4ab"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/reviews/external-01.jsonl",
+      "bytes": 9662,
+      "sha256": "85a40398f8ea59bdd64036f3b577cccead5608a0172ef613e3bb55bf0b7f77a5"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/reviews/external-01.prompt.txt",
+      "bytes": 21807,
+      "sha256": "6d49d93d0419930640bedcf1aed45bb2714d14bd687ae9854e6421fd26e853ec"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/reviews/pipeline-01.json",
+      "bytes": 8216,
+      "sha256": "349ba5aa07da47b382f7edf5d5432794cbdd527f2dc4620676d2f8421559a9a9"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/reviews/pipeline-01.prompt.txt",
+      "bytes": 32812,
+      "sha256": "3d74a0d00c197a410a782c4ace77b813e7304f9c1870a2b17823826b1d2aef2d"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/reviews/ui-01.json",
+      "bytes": 7705,
+      "sha256": "92b1b14a71623fc05437cb5fb2698e917207c504d95a7373eac4858e13d7ebd4"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/reviews/ui-01.prompt.txt",
+      "bytes": 15113,
+      "sha256": "8032e2bad7a6e9e2cb12bb3b0b2252dba9f0f870f96e0dc17332dadb75e7a6b1"
+    },
+    {
       "file": "outputs/presenter-static/README.md",
       "bytes": 5266,
       "sha256": "8b3f09f848cfbe7bb05a7b5d5021aa0e7923f0f098c4039f1f12b23bd5e343d0"
@@ -12766,6 +12781,101 @@
       "sha256": "3705afecf9dc2ec56a3aec4326b26a692e38406e7d3704e4aed7a50b0b7bf6ea"
     },
     {
+      "file": "outputs/universal-story-v01/План пилота.xlsx",
+      "bytes": 11102,
+      "sha256": "be780ea7bb45ee0b4004964b898734f29f395e93ceb2d5e10726a6e06f937c98"
+    },
+    {
+      "file": "outputs/universal-story-v01/Универсальная история.drawio",
+      "bytes": 2310998,
+      "sha256": "bc46d9812e54933b8964bc2be492e2b40eab92cb7839a5fc91a58186b7993c84"
+    },
+    {
+      "file": "outputs/universal-story-v01/Устав пилота.docx",
+      "bytes": 40660,
+      "sha256": "e54c68f5ef330e459664593e13f4082a81cce86bceb7d6b58c8845f040b73228"
+    },
+    {
+      "file": "outputs/universal-story-v04-light/Универсальная история v0.4 — лёгкая схема.drawio",
+      "bytes": 456729,
+      "sha256": "ae5e1cd21f4d367131b48e9b30a2f59b7f56882778c07cf3661bfebc69301ed9"
+    },
+    {
+      "file": "outputs/universal-story-v04/Универсальная история v0.4.drawio",
+      "bytes": 2040315,
+      "sha256": "d42cffa3564a9756b03f7166e8c2306dff2c877d5587723c93bbfe24038f2b89"
+    },
+    {
+      "file": "outputs/universal-story-v08/План пилота v0.8.xlsx",
+      "bytes": 11015,
+      "sha256": "1873225dca32d32475d98ea38fe5365476b8be769d2c96507ee23a99fa9d2137"
+    },
+    {
+      "file": "outputs/universal-story-v08/Универсальная история v0.8.drawio",
+      "bytes": 456732,
+      "sha256": "87b75b34e8d790a0422fb89fe2bd4d78205cb97f6df4516a673aa703b0fc5994"
+    },
+    {
+      "file": "outputs/universal-story-v08/Устав пилота v0.8.docx",
+      "bytes": 40328,
+      "sha256": "c4a7fdc7ea5837fbb87a7e8cb373398993f6e7e0e71395da40c9e76e18916c35"
+    },
+    {
+      "file": "outputs/universal-story-v09/WBS пилота v0.9.xlsx",
+      "bytes": 6863,
+      "sha256": "4c0fbaaa432764bf38800ab86f2ec66913e6bc271635e69c8e059a8d39b5d04e"
+    },
+    {
+      "file": "outputs/universal-story-v09/WBS пилота Эко Бунино — обзор.png",
+      "bytes": 838276,
+      "sha256": "2d3cc77c1e1d6d452bee39e9cfce4453a4d6e5720ec77e6dc7d1ff5780655c3c"
+    },
+    {
+      "file": "outputs/universal-story-v09/WBS пилота Эко Бунино.drawio",
+      "bytes": 782427,
+      "sha256": "bf483b836510d7caf2c6928c12660d943ebd332d4f117720ea97f85b2b8743c2"
+    },
+    {
+      "file": "outputs/universal-story-v09/WBS пилота Эко Бунино.xlsx",
+      "bytes": 192657,
+      "sha256": "4e2fb370fd66e00b5fbac3c7c2ef3bab957333d8e382dd8398274653a5c38c01"
+    },
+    {
+      "file": "outputs/universal-story-v09/artifacts-r2/PRD Нарративная презентация Эко Бунино.docx",
+      "bytes": 44772,
+      "sha256": "fbc8fbcc8afd0bd199cf92fc1f925ce4198eb13793015680d2ecf5fcc344e66b"
+    },
+    {
+      "file": "outputs/universal-story-v09/artifacts-r2/Бриф пилота Эко Бунино.docx",
+      "bytes": 39404,
+      "sha256": "ff629fa1a0353fe7e28d9352a8fa2b43dd3610a80af247cb0816375b1f0d68ff"
+    },
+    {
+      "file": "outputs/universal-story-v09/artifacts-r2/Карта универсальной истории Эко Бунино.drawio",
+      "bytes": 433300,
+      "sha256": "f2b78cfd8c08939178e78f13137d566c7426c65834b3c6a19af0445103a2566b"
+    },
+    {
+      "file": "outputs/universal-story-v09/artifacts-r2/Сценарий показа Эко Бунино.docx",
+      "bytes": 41469,
+      "sha256": "a0f2794544d04c26a9b1a9f3f9292a2385cb869ff70107ba84143ba6128562fd"
+    },
+    {
+      "file": "outputs/universal-story-v09/artifacts-r2/Устав проекта Нарративная презентация для хабов.docx",
+      "bytes": 40868,
+      "sha256": "5280326598171e6510848cb2f408d9f34b230471a024c0b857daabcbc0250887"
+    },
+    {
+      "file": "outputs/universal-story-v09/Карта универсальной истории v0.9.drawio",
+      "bytes": 27109,
+      "sha256": "63a68b5a9505f9b4c40118c53807546dd7da82e7f91a54d6e096a1697d9a0cf0"
+    },
+    {
+      "file": "outputs/universal-story-v09/Сценарий показа Эко Бунино v0.9.docx",
+      "bytes": 40648,
+      "sha256": "73ae2b9212f5824855f9bdac1b96322689bd2fa060dfc5d33a909d4caf7c6fd9"
+    },
+    {
       "file": "package-lock.json",
       "bytes": 35265,
       "sha256": "3edb4e4929fc6c761c68708cd5dcccebbfd779b1464f680d3849d53121c7ebf4"
@@ -12829,6 +12939,11 @@
       "file": "tests/editor-edge.cjs",
       "bytes": 6516,
       "sha256": "c83e29ba967d35ac06ff4d6c988e14e607d7aef921468573353020052f5c7387"
+    },
+    {
+      "file": "tests/editor-images.cjs",
+      "bytes": 13690,
+      "sha256": "05539b2c822658916b2c459dc2be8d0599e9f70e8357506fe2b13113f4abd141"
     },
     {
       "file": "tests/editor-publish.cjs",

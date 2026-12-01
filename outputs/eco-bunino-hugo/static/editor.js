@@ -183,7 +183,7 @@
   function renderObjects(value=record()){
     if(!frameEl||!imageEl)return;
     if(!canvas||canvas.parentElement!==frameEl){canvas=svg('svg',{'class':'annotation-layer','viewBox':'0 0 1000 1000','preserveAspectRatio':'none','aria-label':'Рисунки и текст на изображении'});frameEl.append(canvas);}
-    const g=geometry();if(!g)return;
+    const g=geometry();if(!g){canvas.replaceChildren();return;}
     Object.assign(canvas.style,{left:`${g.left}px`,top:`${g.top}px`,width:`${g.width}px`,height:`${g.height}px`});
     const children=[];
     for(const object of value.objects){
