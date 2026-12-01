@@ -385,6 +385,7 @@
           if(!equal(latest[group][key],entry.before)&&!equal(latest[group][key],entry.after))throw Error('Этот слайд уже изменен другим редактором. Скачайте свой JSON, выберите «Отбросить локальный черновик», обновите страницу и сравните версии. Правки не перезаписаны.');
           if(entry.after===null)delete latest[group][key];else latest[group][key]=clone(entry.after);
         }
+        validateDoc(latest);
         latest.revision=crypto.randomUUID();latest.updatedAt=new Date().toISOString();
         const encoded=new TextEncoder().encode(JSON.stringify(latest,null,2));let binary='';for(const byte of encoded)binary+=String.fromCharCode(byte);
         if(encoded.byteLength>900000)throw Error('Файл правок больше 900 КБ. Скачайте JSON и уменьшите количество рисунков перед публикацией.');
