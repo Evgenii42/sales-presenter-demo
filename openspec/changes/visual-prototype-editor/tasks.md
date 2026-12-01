@@ -6,7 +6,7 @@
 - [x] 1.5 Add session preview and GitHub publication with conflict detection.
 - [x] 1.6 Review with Gemma and Together; fix reproducible findings.
 - [x] 1.7 Run editor, publication, edge and existing presentation tests.
-- [ ] 1.8 Publish and verify v0.11.0 on GitHub Pages.
+- [x] 1.8 Publish and verify v0.11.0 on GitHub Pages.
 
 ## 2. Follow-up
 - [ ] 2.1 Have the project team try actual edits and review usability.
