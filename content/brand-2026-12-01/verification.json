@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-01",
+  "scope": "internal-content-integrity-only",
+  "checks": [
+    {
+      "name": "All original scenes have complete brand frames and manager guidance",
+      "passed": true
+    },
+    {
+      "name": "Every frame has text and captions",
+      "passed": true
+    },
+    {
+      "name": "New content frames exist",
+      "passed": true
+    },
+    {
+      "name": "Full and short route contain known unique scenes",
+      "passed": true
+    },
+    {
+      "name": "Every functional main scene retained",
+      "passed": true
+    },
+    {
+      "name": "Phase order is monotonic",
+      "passed": true
+    },
+    {
+      "name": "Phase entry targets match phase mapping",
+      "passed": true
+    },
+    {
+      "name": "All branches retain gates and have full/short continuation",
+      "passed": true,
+      "details": [
+        {
+          "branch": "T01",
+          "gate": "U05",
+          "fullReturn": "U06",
+          "shortReturn": "U07",
+          "valid": true
+        },
+        {
+          "branch": "T02",
+          "gate": "U05",
+          "fullReturn": "U06",
+          "shortReturn": "U07",
+          "valid": true
+        },
+        {
+          "branch": "F01",
+          "gate": "U06",
+          "fullReturn": "U07",
+          "shortReturn": "U07",
+          "valid": true
+        },
+        {
+          "branch": "F02",
+          "gate": "U06",
+          "fullReturn": "U07",
+          "shortReturn": "U07",
+          "valid": true
+        },
+        {
+          "branch": "N01",
+          "gate": "U07",
+          "fullReturn": "B06",
+          "shortReturn": "B06",
+          "valid": true
+        },
+        {
+          "branch": "N02",
+          "gate": "U07",
+          "fullReturn": "B06",
+          "shortReturn": "B06",
+          "valid": true
+        },
+        {
+          "branch": "N03",
+          "gate": "U07",
+          "fullReturn": "B06",
+          "shortReturn": "B06",
+          "valid": true
+        },
+        {
+          "branch": "H01",
+          "gate": "U08",
+          "fullReturn": "U15",
+          "shortReturn": "U09",
+          "valid": true
+        },
+        {
+          "branch": "H02",
+          "gate": "U08",
+          "fullReturn": "U15",
+          "shortReturn": "U09",
+          "valid": true
+        },
+        {
+          "branch": "L01",
+          "gate": "U09",
+          "fullReturn": "U10",
+          "shortReturn": "U13",
+          "valid": true
+        },
+        {
+          "branch": "L02",
+          "gate": "U10",
+          "fullReturn": "U11",
+          "shortReturn": "U13",
+          "valid": true
+        },
+        {
+          "branch": "L03",
+          "gate": "U10",
+          "fullReturn": "U11",
+          "shortReturn": "U13",
+          "valid": true
+        },
+        {
+          "branch": "L04",
+          "gate": "U11",
+          "fullReturn": "U12",
+          "shortReturn": "U13",
+          "valid": true
+        },
+        {
+          "branch": "R01",
+          "gate": "U12",
+          "fullReturn": "U13",
+          "shortReturn": "U13",
+          "valid": true
+        },
+        {
+          "branch": "R02",
+          "gate": "U12",
+          "fullReturn": "U13",
+          "shortReturn": "U13",
+          "valid": true
+        },
+        {
+          "branch": "R03",
+          "gate": "U13",
+          "fullReturn": "U14",
+          "shortReturn": "U19",
+          "valid": true
+        },
+        {
+          "branch": "I01",
+          "gate": "U15",
+          "fullReturn": "B09",
+          "shortReturn": "U09",
+          "valid": true
+        },
+        {
+          "branch": "I02",
+          "gate": "U15",
+          "fullReturn": "B09",
+          "shortReturn": "U09",
+          "valid": true
+        },
+        {
+          "branch": "F03",
+          "gate": "U16",
+          "fullReturn": "U17",
+          "shortReturn": "U19",
+          "valid": true
+        },
+        {
+          "branch": "D01",
+          "gate": "U17",
+          "fullReturn": "U18",
+          "shortReturn": "U19",
+          "valid": true
+        }
+      ]
+    },
+    {
+      "name": "zhanna: all pages and cell IDs retained",
+      "passed": true
+    },
+    {
+      "name": "zhanna: embedded raster references use WebP",
+      "passed": true
+    },
+    {
+      "name": "brand: all pages and cell IDs retained",
+      "passed": true
+    },
+    {
+      "name": "brand: embedded raster references use WebP",
+      "passed": true
+    },
+    {
+      "name": "Source cell references resolve",
+      "passed": true
+    },
+    {
+      "name": "Every WebP decodes, matches its hash, fits 1920px and has no EXIF",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Photo aliases and sections retained",
+      "passed": true
+    },
+    {
+      "name": "All unique photographs are available in editor library",
+      "passed": true
+    },
+    {
+      "name": "Curated photo references use stable known IDs",
+      "passed": true
+    },
+    {
+      "name": "New photograph directories contain only WebP",
+      "passed": true
+    },
+    {
+      "name": "Document retained: Из Базы знаний Эко Бунино (Новая Москва) (space=36, id=1265) (1).md",
+      "passed": true
+    },
+    {
+      "name": "Document retained: Презентация_Проекта_Эко_Бунино_16.11.2026[63].pdf",
+      "passed": true
+    },
+    {
+      "name": "All supplied original photographs and diagrams unchanged",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Archive contains only already imported photos: 07 Архитектура и технологии.zip",
+      "passed": true
+    },
+    {
+      "name": "Original archive unchanged: 07 Архитектура и технологии.zip",
+      "passed": true
+    },
+    {
+      "name": "HTML local references resolve: index.html",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "HTML local references resolve: client.html",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "HTML local references resolve: photos.html",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Brand public data load before renderer in both views",
+      "passed": true
+    },
+    {
+      "name": "Manager guidance not loaded by client",
+      "passed": true
+    },
+    {
+      "name": "New edition selectable",
+      "passed": true
+    },
+    {
+      "name": "Public data exclude private guidance and answer fields",
+      "passed": true
+    },
+    {
+      "name": "Compiled JavaScript data match JSON",
+      "passed": true
+    },
+    {
+      "name": "Isolated V8 syntax and content function checks passed",
+      "passed": true
+    },
+    {
+      "name": "All images resolved by actual JavaScript helpers exist",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Company card asset exists: С 2012-го — квартал за кварталом",
+      "passed": true
+    },
+    {
+      "name": "Company card asset exists: Прогулка по району",
+      "passed": true
+    },
+    {
+      "name": "Company card asset exists: В поисках той самой",
+      "passed": true
+    },
+    {
+      "name": "Company card asset exists: К новоселью — шаг за шагом",
+      "passed": true
+    },
+    {
+      "name": "Canonical runtime copied without losing shared JSON",
+      "passed": true
+    },
+    {
+      "name": "Published editor images preserved",
+      "passed": true
+    },
+    {
+      "name": "Root runtime matches canonical source",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "passed": 40,
+  "failed": 0,
+  "sharedEditsSha256": "75c90c09a64080e96dbc7bab718afa61b22110c2f9bb9a2fe5e9a095cf0ba0c0",
+  "summary": {
+    "inputPhotographs": 120,
+    "uniquePhotographs": 66,
+    "inputBytes": 2503086501,
+    "uniqueInputBytes": 1252596638,
+    "webpBytes": 28890150
+  },
+  "notRun": [
+    "npm run build",
+    "npm run build:hugo",
+    "npm run spec:validate",
+    "npm test",
+    "application DOM/browser execution",
+    "Gemma first review",
+    "team acceptance"
+  ],
+  "providerRequests": 0
+}

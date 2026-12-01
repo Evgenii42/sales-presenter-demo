@@ -242,7 +242,7 @@ function startManager(session, send) {
   const cueFields = [["cue-title", "Подсказка"], ["cue", "Реплика"], ["cue-action", "Действие"], ["cue-outcome", "Результат"], ["cue-proof", "Проверка"]];
   const requestedEdition = new URLSearchParams(location.search).get("edition");
   copyEdition.value = requestedEdition === "base" ? ""
-    : hasCopyEdition(requestedEdition) ? requestedEdition : "gemini";
+    : hasCopyEdition(requestedEdition) ? requestedEdition : "brand";
   const edition = () => copyEdition.value;
 
   function setCueCopy(id, original, revised = "") {
@@ -254,7 +254,12 @@ function startManager(session, send) {
 
   function compareCopy() {
     const client = comparisonFrameCopy();
-    const manager = cueFields.map(([id, label]) => [label, byId(id).dataset.copy, "", byId(id).dataset.revised]).filter(([, original]) => original);
+    const oldCue = openingCues[currentScene] || managerStory.scenes[currentScene];
+    const fields = ["title", "cue", "action", "outcome", "proof"];
+    const manager = cueFields.map(([id, label], i) => [label, oldCue?.[fields[i]] || byId(id).dataset.copy, "", oldCue?.revisedAction && fields[i] === "action" ? oldCue.revisedAction : ""]).filter(([, original]) => original);
+    const brandClient = comparisonFrameCopy("brand");
+    const brandCue = brandManagerContent.scenes[currentScene];
+    const brandManager = cueFields.map(([id, label], i) => [label, edition() === "brand" ? byId(id).textContent : brandCue?.[fields[i]] || byId(id).textContent]);
     if (["U19", "U20"].includes(currentScene)) {
       manager.push(["Первый лот", "—", "", firstLotCheckText(meetingRequest())]);
     }
@@ -264,20 +269,34 @@ function startManager(session, send) {
       ["kimi", "Редакция Kimi"],
       ["revised", "Рабочая v0.8"],
       ["gemini", "Gemini 3.8 Flash"],
-      ["deepseek", "DeepSeek V4.1 Flash"]
+      ["deepseek", "DeepSeek V4.1 Flash"],
+      ["brand", "Бренд · рабочая редакция"]
     ];
-    const table = (heading, items) => `<h3>${heading}</h3><table>
+    function rows(items) {
+      const counts = new Map();
+      return new Map(items.map(item => {
+        const key = `${item[0]}:${counts.get(item[0]) || 0}`;
+        counts.set(item[0], (counts.get(item[0]) || 0) + 1);
+        return [key, item];
+      }));
+    }
+    const table = (heading, items, brandItems) => {
+      const originalRows = rows(items), brandRows = rows(brandItems);
+      const keys = [...new Set([...originalRows.keys(), ...brandRows.keys()])];
+      return `<h3>${heading}</h3><table>
       <thead><tr><th scope="col">Элемент</th>${editions.map(([, title]) => `<th scope="col">${title}</th>`).join("")}</tr></thead>
-      <tbody>${items.map(([label, original, prefix = "", revised]) => {
+      <tbody>${keys.map(key => {
+        const [label, original = "—", prefix = "", revised] = originalRows.get(key) || [brandRows.get(key)[0]];
         const working = copyLine(original, "revised", revised);
         const columns = editions.map(([version]) => {
-          const text = copyLine(original, version, revised);
+          const text = version === "brand" ? brandRows.get(key)?.[1] || "—" : copyLine(original, version, revised);
           const reference = ["gemini", "deepseek"].includes(version) ? working : original;
-          return `<td${reference !== text ? ' class="copy-edited"' : ""}>${escaped(prefix + text)}</td>`;
+          return `<td${reference !== text ? ' class="copy-edited"' : ""}>${escaped((version === "brand" ? "" : prefix) + text)}</td>`;
         }).join("");
         return `<tr><th scope="row">${label}</th>${columns}</tr>`;
       }).join("")}</tbody></table>`;
-    byId("copy-comparison-body").innerHTML = table("Клиентский экран", client) + table("Реплики и подсказки менеджера", manager);
+    };
+    byId("copy-comparison-body").innerHTML = table("Клиентский экран", client, brandClient) + table("Реплики и подсказки менеджера", manager, brandManager);
     copyDialog.showModal();
   }
 
@@ -285,7 +304,9 @@ function startManager(session, send) {
 
   function nextMain(id) {
     const index = order.indexOf(id);
-    return index >= 0 ? order[index + 1] : undefined;
+    if (index >= 0) return order[index + 1];
+    const fullIndex = managerStory.main.indexOf(id);
+    return fullIndex >= 0 ? managerStory.main.slice(fullIndex + 1).find(scene => order.includes(scene)) : undefined;
   }
 
   function nextFor(id) {
@@ -594,7 +615,7 @@ function startManager(session, send) {
 
   function showFirstLotCheck(request) {
     const check = byId("first-lot-check");
-    check.hidden = !["revised", "gemini", "deepseek"].includes(edition()) || !["U19", "U20"].includes(currentScene);
+    check.hidden = !["revised", "gemini", "deepseek", "brand"].includes(edition()) || !["U19", "U20"].includes(currentScene);
     check.textContent = `Первая квартира. ${copyLine(firstLotCheckText(request), edition())}`;
   }
 
@@ -670,7 +691,7 @@ function startManager(session, send) {
     layoutLibrary.show(project === demoProject && (id === "U09" || id === "U19"), lot, librarySelection);
     byId("living-profile-fields").hidden = !show;
     byId("living-profile").value = key;
-    byId("living-fit").textContent = copyLine(profile?.fit || "Уточните, кто будет жить и какой сценарий для него важен.", edition());
+    byId("living-fit").textContent = copyLine((edition() === "brand" ? brandManagerContent.profiles[key] : profile?.fit) || "Уточните, кто будет жить и какой сценарий для него важен.", edition());
     byId("living-suggestion").hidden = id !== "U19" || !profile;
     if (lot) {
       byId("living-suggestion-text").textContent = `Для этой задачи рассмотрите вариант: ${lot.type.toLowerCase()}.`;
@@ -766,7 +787,7 @@ function startManager(session, send) {
           <div class="hub-card-actions">${actions}</div>
           <div class="cue-sources">${externalLink(page, "Официальная страница")} ${source}</div>
         </div>
-        ${isDemo ? '<img src="media/hero.webp" alt="Визуализация квартала Эко Бунино">' : ""}
+        ${isDemo ? `<img src="${escaped(edition() === "brand" ? artworkUrl(brandContent.scenes.U01.artwork) : "media/hero.webp")}" alt="Эко Бунино · общий вид квартала">` : ""}
       </article>`;
     }).join("");
     hub.showModal();
@@ -775,7 +796,7 @@ function startManager(session, send) {
 
   function comparisonPhase(topic) {
     const phase = phaseFor(currentScene);
-    return topicScenes[topic] ?? (currentScene === "U03" ? 3 : phase);
+    return topic === "sale" || topic === "rent" ? 2 : topicScenes[topic] ?? (currentScene === "U03" ? 2 : phase);
   }
 
   function switchProject(project, resume) {
@@ -809,11 +830,13 @@ function startManager(session, send) {
     const comparison = comparisonCues[id];
     const living = lifePreview?.key || (project === demoProject && isLivingScene(id) ? selectedLiving() : "");
     const profile = livingProfiles[living];
-    const scene = profile ? livingCue(id, profile) : comparison ? {
+    const originalCue = profile ? livingCue(id, profile) : comparison ? {
       title: comparison[0], cue: comparison[1], seconds: 20,
       action: "Возьмите уже согласованный критерий. Сверьте детали на сайте проекта, карте или плане.",
       outcome: "Клиент может сравнить оба адреса по одному условию."
     } : openingCues[id] || managerStory.scenes[id];
+    const scene = edition() === "brand" && project === demoProject
+      ? { ...originalCue, ...brandManagerContent.scenes[id] } : originalCue;
     const branch = branchSteps.get(id);
     const phase = phaseFor(id);
     mouse = undefined;
@@ -852,7 +875,7 @@ function startManager(session, send) {
       setCueCopy("cue-proof", `Выбрали №${lifePreview.lot.id}. На экране пример для №${lifePreview.plan.id} · ${lifePreview.plan.area} м². Расстановку сверяйте по выбранному плану.`);
     }
     const request = meetingRequest();
-    if (id === "U01") {
+    if (id === "U01" && edition() !== "brand") {
       setCueCopy("cue", "«Это Эко Бунино в Новой Москве, на проспекте Куприна. Начнём с того, что для вас важно, и проверим это на конкретном варианте».",
         confirmedTopic && (confirmedIntroCues[confirmedTopic] || "«Начнём с вашего главного условия и проверим его на этом адресе»."));
     }

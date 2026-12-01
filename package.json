@@ -1,6 +1,6 @@
 {
   "name": "samolet-sales-presenter-prototype",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "private": true,
   "engines": {
     "node": ">=22.20.0"
@@ -9,8 +9,9 @@
     "dev": "node tools/dev.mjs",
     "build": "node tools/build.mjs",
     "build:hugo": "node tools/build.mjs --hugo",
-    "test": "node tests/prototype.cjs && node tests/layout.cjs && node tests/editor.cjs && node tests/editor-publish.cjs && node tests/editor-edge.cjs && node tests/editor-images.cjs",
-    "spec:validate": "openspec validate --all --strict"
+    "test": "node tests/brand-data.cjs && node tests/prototype.cjs && node tests/layout.cjs && node tests/editor.cjs && node tests/editor-publish.cjs && node tests/editor-edge.cjs && node tests/editor-images.cjs && node tests/brand-content.cjs",
+    "spec:validate": "openspec validate --all --strict",
+    "test:content": "node tests/brand-data.cjs"
   },
   "devDependencies": {
     "@fission-ai/openspec": "2.2.0",

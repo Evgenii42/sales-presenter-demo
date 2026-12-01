@@ -16,10 +16,11 @@ const modelCopy = {
 };
 
 function hasCopyEdition(edition) {
-  return edition === "revised" || Object.hasOwn(modelCopy, edition);
+  return edition === "brand" || edition === "revised" || Object.hasOwn(modelCopy, edition);
 }
 
 function copyLine(value, edition, revised) {
+  if (edition === "brand") return value;
   const working = edition !== "kimi" && hasCopyEdition(edition)
     ? revised || revisedCopy[value] || value : value;
   if (typeof working !== "string" || !Object.hasOwn(modelCopy, edition)) return working;
@@ -52,6 +53,8 @@ function phaseFor(id) {
   if (id.startsWith("P")) return -1;
   if (Object.hasOwn(projectScenes, id)) return projectSceneOrder.indexOf(id);
   const scene = publicStory.scenes[id];
+  const mapped = publicStory.scenePhases?.[scene.gate || id];
+  if (Number.isInteger(mapped)) return mapped;
   return Math.floor((Number((scene.gate || id).slice(1)) - 1) / 4);
 }
 
@@ -77,7 +80,7 @@ function renderSelection() {
 
 function renderCompanyEvidence() {
   return `<section class="company-evidence story-block" data-anchor="visual" aria-label="Что Самолёт покажет на встрече">
-    ${companyEvidence.map(({ eyebrow, title, caption, description, image, alt, url, link }) => `<article>
+    ${(currentEdition === "brand" ? brandContent.companyCards : companyEvidence).map(({ eyebrow, title, caption, description, image, alt, url, link }) => `<article>
       <figure class="company-evidence-visual">
         <img class="company-evidence-image" src="media/${escaped(image)}" alt="${escaped(alt)}" width="1600" height="900">
         <figcaption>${escaped(copyLine(caption, currentEdition))}</figcaption>
@@ -152,7 +155,8 @@ function renderScene(id, project = demoProject, living = "", approximate = false
   if (currentScene === id && currentProject === project && currentLiving === profile && currentLivingApproximate === livingApproximate && currentEdition === edition) return;
   const alternative = projectScenes[id];
   const scene = alternative || publicStory.scenes[id];
-  const frame = profile ? livingFrame(id, profile) : alternative || frameFor(scene);
+  const originalFrame = profile ? livingFrame(id, profile) : alternative || frameFor(scene);
+  const frame = edition === "brand" && project === demoProject ? brandFrameFor(id, originalFrame, profile) : originalFrame;
   currentEdition = edition;
   const artwork = id === "P02" ? null : renderArtwork(frame);
   const place = hubProjects[project];
@@ -178,13 +182,13 @@ function renderScene(id, project = demoProject, living = "", approximate = false
   stage.innerHTML = `<article class="story eco-story${id === "P01" ? " company-cover" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>
     <header class="story-block scene-heading" data-anchor="intro">
       <h1>${escaped((id === "X01" ? `${place.name}. ` : "") + copyLine(frame.title, edition))}</h1>
-      ${id === "P01" ? `<p class="company-intro">${escaped(copyLine(scene.context, edition))}</p>` : ""}
+      ${id === "P01" ? `<p class="company-intro">${escaped(copyLine(frame.context || scene.context, edition))}</p>` : ""}
       ${material ? `<nav class="scene-links" aria-label="Материалы по проекту">${material}</nav>` : ""}
     </header>
     ${artwork ? `<figure class="scene-frame story-block${profile && id === "U09" ? " exact-layout" : ""}" data-anchor="visual" aria-live="polite">${artwork}</figure>` : renderCompanyEvidence()}
     ${id === "U20" ? renderSelection() : ""}
     ${id === "P01" ? "" : `<section class="detail story-block" data-anchor="detail">
-      ${scene.gate ? "" : `<p data-scene-context>${livingApproximate ? "<strong>Пример на другой квартире той же комнатности.</strong> " : ""}${escaped((frame.contextPrefix || "") + copyLine(frame.context || scene.context, edition))}</p>`}
+      ${scene.gate && edition !== "brand" ? "" : `<p data-scene-context>${livingApproximate ? "<strong>Пример на другой квартире той же комнатности.</strong> " : ""}${escaped((frame.contextPrefix || "") + copyLine(frame.context || scene.context, edition))}</p>`}
       ${id === "U01" ? '<span id="scene-evidence"></span>' : ""}
     </section>`}
   </article><div class="pointer" aria-hidden="true"></div>`;
@@ -198,32 +202,42 @@ function applyVisualAccent(index) {
   if (currentLiving) return;
   const alternative = projectScenes[currentScene];
   const scene = alternative || publicStory.scenes[currentScene];
-  const option = Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
+  const sourceOption = Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
+  const option = currentEdition === "brand" && currentProject === demoProject ? brandVisualOption(currentScene, index, sourceOption) : sourceOption;
   const accent = option ? index : 0;
   if (currentAccent === accent) return;
   currentAccent = accent;
-  const frame = alternative || frameFor(scene);
+  const originalFrame = alternative || frameFor(scene);
+  const frame = currentEdition === "brand" && currentProject === demoProject ? brandFrameFor(currentScene, originalFrame) : originalFrame;
   anchor("intro").querySelector("h1").textContent = copyLine(option?.title || frame.title, currentEdition, option?.revisedTitle);
   anchor("visual").innerHTML = renderArtwork(frame, option);
-  stage.querySelector("[data-scene-context]").textContent = copyLine(option?.context || scene.context, currentEdition, option?.revisedContext);
+  const context = stage.querySelector("[data-scene-context]");
+  if (context) context.textContent = copyLine(option?.context || frame.context || scene.context, currentEdition, option?.revisedContext);
   if (currentScene === "U01") {
     byId("scene-evidence").innerHTML = option?.topic === "school" ? externalLink("https://t.me/s/school338official/24648?q=%23%D0%92%D0%A1%D0%95%D0%9B%D0%95%D0%9D%D0%9D%D0%90%D0%AF338", "Площадка «Альфа» · школа №338") : "";
   }
   window.dispatchEvent(new Event('presenter:frame'));
 }
 
-function comparisonFrameCopy() {
+function comparisonFrameCopy(edition = "") {
   const scene = projectScenes[currentScene] || publicStory.scenes[currentScene];
-  const frame = currentLiving ? livingFrame(currentScene, currentLiving) : projectScenes[currentScene] || frameFor(scene);
-  const option = currentAccent ? visualContexts[currentScene]?.[currentAccent - 1] : undefined;
+  const originalFrame = currentLiving ? livingFrame(currentScene, currentLiving) : projectScenes[currentScene] || frameFor(scene);
+  const frame = edition === "brand" && currentProject === demoProject ? brandFrameFor(currentScene, originalFrame, currentLiving) : originalFrame;
+  const originalOption = currentAccent ? visualContexts[currentScene]?.[currentAccent - 1] : undefined;
+  const option = edition === "brand" && currentProject === demoProject ? brandVisualOption(currentScene, currentAccent, originalOption) : originalOption;
   const items = [["Заголовок", option?.title || frame.title, "", option?.revisedTitle]];
   if (currentScene === "P02") {
-    for (const card of companyEvidence) items.push(["Карточка", card.title], ["Подпись", card.caption], ["Текст", card.description]);
+    const roles = { company: "О компании", project: "О проекте", layout: "Планировка", purchase: "Покупка" };
+    for (const card of edition === "brand" ? brandContent.companyCards : companyEvidence) {
+      const role = card.role || { "company-quarter.webp": "project", "company-apartment.webp": "layout", "company-keys.webp": "purchase" }[card.image];
+      const label = roles[role] || card.title;
+      items.push([`Карточка · ${label}`, card.title], [`Подпись · ${label}`, card.caption], [`Текст · ${label}`, card.description]);
+    }
   } else {
     for (const caption of frameCaptions(frame, option)) if (caption) items.push(["Подпись", caption]);
   }
   const context = option?.context || frame.context || scene.context;
-  if (!scene.gate && context) items.push(["Текст", context, frame.contextPrefix, option?.revisedContext]);
+  if ((!scene.gate || edition === "brand") && context) items.push(["Текст", context, frame.contextPrefix, option?.revisedContext]);
   return items;
 }
 
@@ -319,7 +333,7 @@ function showCompanyPreview() {
   const buttons = [...navigation.querySelectorAll("[data-company-scene]")];
   const scenes = publicStory.companyOpening;
   function select(id) {
-    renderScene(id);
+    renderScene(id, demoProject, "", false, "brand");
     for (const button of buttons) {
       if (button.dataset.companyScene === id) button.setAttribute("aria-current", "step");
       else button.removeAttribute("aria-current");

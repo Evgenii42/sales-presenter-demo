@@ -75,7 +75,7 @@
   function library(doc){
     const entries=new Map();
     if(typeof audienceArt!=='undefined')for(const [id,art]of Object.entries(audienceArt)){
-      const src=`media/${art.file||`${id}.${art.type}`}`;if(/\.(png|jpe?g|webp|svg)$/i.test(src))entries.set(src,art.alt||art.label||id);
+      const src=`media/${art.file||`${id}.${art.type}`}`;if(/\.(png|jpe?g|webp|svg)$/i.test(src))entries.set(src,id.startsWith('brand-')?art.label:art.alt||art.label||id);
     }
     if(typeof companyEvidence!=='undefined')for(const item of companyEvidence)entries.set(`media/${item.image}`,item.title);
     for(const scene of Object.values(doc.scenes))for(const image of Object.values(scene.images||{}))if(!entries.has(image.src))entries.set(image.src,'Добавленное изображение');

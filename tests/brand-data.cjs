@@ -1,0 +1,11 @@
+const fs=require('node:fs'),path=require('node:path');
+const verify=require('./brand-data-checks.cjs');
+const root=path.resolve(__dirname,'..');
+const sources=Object.fromEntries(verify.files.map(file=>[file,fs.readFileSync(path.join(root,file),'utf8')]));
+const report=verify(sources);
+for(const asset of report.assets)report.checks.push({name:'Resolved image exists: '+asset,passed:fs.existsSync(path.join(root,'outputs/eco-bunino-hugo/static',asset))});
+const destination=path.join(root,'test-results','brand-content','data-verification.json');
+fs.mkdirSync(path.dirname(destination),{recursive:true});fs.writeFileSync(destination,JSON.stringify(report,null,2));
+const failures=[...report.syntax,...report.checks].filter(item=>!item.passed);
+console.log(JSON.stringify({syntax:report.syntax.length,passed:report.checks.length-failures.length,failures,report:destination},null,2));
+if(failures.length)process.exit(1);
