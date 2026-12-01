@@ -1,4 +1,5 @@
 from pathlib import Path
+raise SystemExit('Together AI requests paused by user on 2026-12-01. Historical results retained; do not resume without user instruction.')
 import sys,json
 LAB=Path(__file__).parent.resolve();ROOT=LAB.parents[1];REPO=ROOT.parent/'sales-presenter-demo';STATIC=REPO/'outputs/eco-bunino-hugo/static'
 sys.path.insert(0,str(ROOT/'outputs/editorial-rag-lab/scripts'))

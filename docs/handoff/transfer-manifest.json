@@ -1,14 +1,14 @@
 {
   "files": [
     {
-      "file": "docs/handoff/verification/deployed-assets-v012.json",
-      "bytes": 945,
-      "sha256": "06b62a9af668d94262893ff924beb358a2f70e50092042744753360f43f3d25b"
+      "file": "docs/handoff/verification/public-image-verification.json",
+      "bytes": 2565,
+      "sha256": "b8993ecb30f7945c84c1b6175b5b028a19c8fdc83138e7636d690d51102cbf6a"
     },
     {
-      "file": "outputs/image-editor-2026-12-01/public-01-failure.json",
-      "bytes": 648,
-      "sha256": "739dbe7b1b6dbb5223e4aa722812085d7e61d84bd73a9838ba7b7b8ba99d9ebf"
+      "file": "openspec/changes/replace-presentation-images/specs/project-portability/spec.md",
+      "bytes": 1062,
+      "sha256": "924a18270e83b04d225eb35c96dd5c81347573a94dfeba07512a537a8bade8c8"
     },
     {
       "file": ".gitattributes",
@@ -27,8 +27,8 @@
     },
     {
       "file": "AGENTS.md",
-      "bytes": 3712,
-      "sha256": "63de1ce6fbeedcb62a2e5ce8a1ed6d42c030586a3db92c1ebf682c79f422ba86"
+      "bytes": 4026,
+      "sha256": "6ace589650a4d9d65414e31a965b0526a735552bf8036daabbd351a62215db91"
     },
     {
       "file": "EDITOR.md",
@@ -77,8 +77,8 @@
     },
     {
       "file": "docs/handoff/AGENT_KICKOFF.md",
-      "bytes": 10641,
-      "sha256": "4426ad1bb06940f3815b0659b56050036903138cda129cc465ce48a0da3aee2f"
+      "bytes": 11029,
+      "sha256": "6568b8301f21fdfa938ba0b3e2b48077587bce0c8bf05b025a1b04440ac4a932"
     },
     {
       "file": "docs/handoff/ARTIFACTS.md",
@@ -87,8 +87,13 @@
     },
     {
       "file": "docs/handoff/START_HERE.md",
-      "bytes": 12713,
-      "sha256": "f8b37dd43593cff559095e0678a94701c1c1ae91e996dde34858995719c5269c"
+      "bytes": 13101,
+      "sha256": "5bf5fde09e6d4cf67b934b3a584d215bd89d8606bda02c827d829633df8bf94e"
+    },
+    {
+      "file": "docs/handoff/verification/deployed-assets-v012.json",
+      "bytes": 945,
+      "sha256": "b1430c78665c859b57702727f1977cee34bf1efadcdbd2cb39bf4917778eeb8a"
     },
     {
       "file": "docs/handoff/verification/editor-desktop.png",
@@ -147,8 +152,8 @@
     },
     {
       "file": "docs/handoff/verification/summary.json",
-      "bytes": 1092,
-      "sha256": "5abdd2623625d47a67d0a343534f5a1dcb675fe8660c8e61c5253892de7dc156"
+      "bytes": 1178,
+      "sha256": "e028e656659575049ffd5c98830ab10eb77642f200a0921b57d1455ae86ff5da"
     },
     {
       "file": "eco-layouts.js",
@@ -942,8 +947,8 @@
     },
     {
       "file": "openspec/changes/replace-presentation-images/design.md",
-      "bytes": 3517,
-      "sha256": "f80cb5e4431d2a716e61a2883bc2cb1a17ddeea09d755b758437287d0c4e06c8"
+      "bytes": 3822,
+      "sha256": "a810fb9609bbb67bc162f1272a80f6ee5176d8b4b5f9756d82b77e5619612cb1"
     },
     {
       "file": "openspec/changes/replace-presentation-images/proposal.md",
@@ -958,7 +963,7 @@
     {
       "file": "openspec/changes/replace-presentation-images/tasks.md",
       "bytes": 792,
-      "sha256": "451b2437238b7efc9319e43ac8b73d3a52d07bd13bf19b8f756255f116a09801"
+      "sha256": "1ae1e1fcc4f521d65be9b0da1d3617709291e2841ce1fe0a87923fcfba5934c3"
     },
     {
       "file": "openspec/changes/universal-sales-story/.openspec.yaml",
@@ -1112,13 +1117,13 @@
     },
     {
       "file": "openspec/config.yaml",
-      "bytes": 1867,
-      "sha256": "98f0d0936fa592674d2557ae32201dfbb01b389ded60186cbaef2c8971b480d6"
+      "bytes": 2324,
+      "sha256": "0edfc5ba187ef68a16a8672c5d7a9708a01a0f18a1f44340dec9275508ac63d3"
     },
     {
       "file": "openspec/specs/project-portability/spec.md",
-      "bytes": 1922,
-      "sha256": "e7a733aeff90821becf197c9de4015f1914c070c88abd10255aa65d2ee8cc6df"
+      "bytes": 2372,
+      "sha256": "654af1b6f65e352aa3fcc522609c3a781c6ede54676c0a55085d5107e1ef3f33"
     },
     {
       "file": "openspec/specs/prototype-editor/spec.md",
@@ -12627,18 +12632,23 @@
     },
     {
       "file": "outputs/image-editor-2026-12-01/REPORT.md",
-      "bytes": 4010,
-      "sha256": "73e6cc81fba06985606f44440212d1d94fdfde3cbd76cc319543dd287a6d5b71"
+      "bytes": 4861,
+      "sha256": "74956f3a6c2cbaf3248fdeb685744dbc130a126a4440d99fd14735ed4c3685b5"
     },
     {
       "file": "outputs/image-editor-2026-12-01/external-review.py",
-      "bytes": 3538,
-      "sha256": "8939442bd20d5a321daa1d2c7f5559345054a395262c74888117d5185553f0c7"
+      "bytes": 3678,
+      "sha256": "542376f3e736457ae9881677613a3bffced19849f0cc4bdf796fadb6a34dff9b"
     },
     {
       "file": "outputs/image-editor-2026-12-01/finish-handoff.py",
       "bytes": 12144,
       "sha256": "691ca3a41eedd068957939511b76d45b0d014d4c9b7453eee814b5d706dac661"
+    },
+    {
+      "file": "outputs/image-editor-2026-12-01/public-01-failure.json",
+      "bytes": 648,
+      "sha256": "739dbe7b1b6dbb5223e4aa722812085d7e61d84bd73a9838ba7b7b8ba99d9ebf"
     },
     {
       "file": "outputs/image-editor-2026-12-01/record-verification.py",

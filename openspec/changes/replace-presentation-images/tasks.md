@@ -6,7 +6,7 @@
 - [x] 1.5 Add mocked upload, retry, conflict and client-preview tests.
 - [x] 1.6 Run Gemma first review, fix reproducible findings and run external final review.
 - [x] 1.7 Update handoff, validate OpenSpec, run regression suites and publish v0.12.0.
-- [ ] 1.8 Verify deployed files and online image editing.
+- [x] 1.8 Verify deployed files and online image editing.
 
 ## 2. Follow-up
 - [ ] 2.1 Have a team member publish a real picture with their GitHub token and assess optimized quality on project materials.
