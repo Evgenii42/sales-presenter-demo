@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2532287\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T19:57:34.836Z\",\"stoppedAt\":\"2026-11-17T19:57:43.685Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794945454848,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":8837,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2638,\"llm.tokens.out\":1055,\"llm.tokens.total\":3693,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"U05\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 19, 19, 14, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Четкий, емкий текст первого экрана. Точно передает суть предложения и доступное действие без лишних обещаний.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [22, 18, 18, 14, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Хороший текст, но фраза «по итогам которых» грамматически слегка спотыкается о согласование со словом «разбор».\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A написан чище и точнее формулирует ценность ознакомления с образцом до заказа.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U06\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 19, 19, 14, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Динамичная подача, прямо отвечает на ключевой запрос читателя о практике и работе со своим текстом.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [21, 18, 17, 13, 10, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Много повторов слова «формат» и «практика/практический» в соседних предложениях, текст звучит более вязко.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A компактнее, звучит естественнее и свободен от лексических тавтологий, присутствующих в B.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U07\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 19, 19, 14, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Вежливое и логичное письмо, прямо ведет к целевому действию, не навязывая точный адрес.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 20, 20, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Отличная конкретизация ориентиров (станция метро, перекресток, район), снимающая барьер предоставления точного адреса.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"В варианте B предложены конкретные примеры ориентиров (метро, перекресток), что облегчает читателю ответ.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U08\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [21, 18, 17, 13, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Немного искусственная вставка факта: «как отчет содержит замечания с примерами» звучит неизящно.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Естественный тон делового фоллоу-апа, четкое объяснение ценности просмотра образца без давления.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B звучит как живое человеческое письмо менеджера, в отличие от несколько роботизированного синтаксиса варианта A.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794945454825,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"4280813aa269feecfab34f8e3e041c07e75fa1a5ccd230229c93bea632692eb9\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2532287",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T19:57:34.836Z",
+        "stoppedAt": "2026-11-17T19:57:43.685Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794945454848,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 8837,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2638,
+                    "llm.tokens.out": 1055,
+                    "llm.tokens.total": 3693,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"U05\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 19, 19, 14, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Четкий, емкий текст первого экрана. Точно передает суть предложения и доступное действие без лишних обещаний.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [22, 18, 18, 14, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Хороший текст, но фраза «по итогам которых» грамматически слегка спотыкается о согласование со словом «разбор».\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A написан чище и точнее формулирует ценность ознакомления с образцом до заказа.\"\n    },\n    {\n      \"id\": \"U06\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 19, 19, 14, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Динамичная подача, прямо отвечает на ключевой запрос читателя о практике и работе со своим текстом.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [21, 18, 17, 13, 10, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Много повторов слова «формат» и «практика/практический» в соседних предложениях, текст звучит более вязко.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A компактнее, звучит естественнее и свободен от лексических тавтологий, присутствующих в B.\"\n    },\n    {\n      \"id\": \"U07\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 19, 19, 14, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Вежливое и логичное письмо, прямо ведет к целевому действию, не навязывая точный адрес.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 20, 20, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Отличная конкретизация ориентиров (станция метро, перекресток, район), снимающая барьер предоставления точного адреса.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"В варианте B предложены конкретные примеры ориентиров (метро, перекресток), что облегчает читателю ответ.\"\n    },\n    {\n      \"id\": \"U08\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [21, 18, 17, 13, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Немного искусственная вставка факта: «как отчет содержит замечания с примерами» звучит неизящно.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Естественный тон делового фоллоу-апа, четкое объяснение ценности просмотра образца без давления.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B звучит как живое человеческое письмо менеджера, в отличие от несколько роботизированного синтаксиса варианта A.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794945454825,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "4280813aa269feecfab34f8e3e041c07e75fa1a5ccd230229c93bea632692eb9"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

@@ -1,0 +1,12 @@
+{
+  "cases_sha256": "da03f38d16cee40bb66c57226d572d3b8634bec630fcdf7b50502a50bff8fcbf",
+  "prompt_sha256": {
+    "legacy_adapter": "9e22b967b184c646b78f20e6579866ee3f01ace0260982490f794d6e8151075b",
+    "publication_contract": "8fe53a1e5f81af5d3257041ce435685b8d779817798acb50750b8ef565fc1447"
+  },
+  "rubric_sha256": "dcf610486d53e81dfe811c828354010df96c3e825968e7fd457d8bf7123ec17d",
+  "acceptance": "Original two qualified independent-family reviewers required; Google-only exploratory. No score-driven regeneration.",
+  "comparison": "Same Gemini model and input facts. Legacy short prompt adapted to channels vs publication contract bundle. Not a Kimi-vs-Gemini model trial.",
+  "retrieval": "Disabled in this experiment; prior RAG did not establish benefit. No new corpus-quality claim.",
+  "sampling": "Provider default uncontrolled; single generation per arm; prompt+layout intervention not isolated causal proof"
+}

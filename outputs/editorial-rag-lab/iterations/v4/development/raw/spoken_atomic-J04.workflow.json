@@ -1,0 +1,126 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"workflow\":{\"id\":\"TFErDkSFQ7c1VBvR\",\"name\":\"Самолет | редакторская лаборатория v3 | ручной тест\",\"active\":false,\"isArchived\":false,\"versionId\":\"d7f27d72-027b-4511-a90d-83f279ea89ab\",\"activeVersionId\":null,\"triggerCount\":0,\"createdAt\":\"2026-11-15T23:30:28.638Z\",\"updatedAt\":\"2026-11-16T00:46:38.475Z\",\"settings\":{\"executionOrder\":\"v1\",\"availableInMCP\":true},\"connections\":{\"Manual editorial test\":{\"main\":[[{\"node\":\"Editorial batch\",\"type\":\"main\",\"index\":0}]]},\"Gemini 3.8 Flash\":{\"ai_languageModel\":[[{\"node\":\"Editorial batch\",\"type\":\"ai_languageModel\",\"index\":0}]]}},\"nodes\":[{\"id\":\"7e1acdef-c775-445c-a251-b58a5f3acdf9\",\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\",\"typeVersion\":1,\"position\":[0,112],\"parameters\":{}},{\"id\":\"4e1645ec-c4d9-481a-a676-51666729f81d\",\"name\":\"Editorial batch\",\"type\":\"@n8n/n8n-nodes-langchain.chainLlm\",\"typeVersion\":1.9,\"position\":[224,112],\"parameters\":{\"promptType\":\"define\",\"text\":\"Напиши по-русски, как внимательный менеджер рассказывал бы человеку о его будущем вечере. Обращайся к покупателю на вы, а не рассказывай о нем как о постороннем. Сначала произнеси реплику про себя, затем оставь на экране сам рассказ: начало, действие, маленькое продолжение. Представляем возможную жизнь, не обещаем неизвестные свойства квартиры. Не добавляй мебель и технику, которых нет в брифе. В клиентских полях title, text и captions не используй слова и формы: пространство, комфорт, удобно, ритм, мешать, сценарий, кадр, сохранить, проверить, вариант. Эти слова часто подменяют действие. Вместо них назови, что человек сможет сделать и зачем ему это. Не заканчивай моралью или общим рекламным выводом. Каждая подпись относится к своему видимому объекту в порядке visible_anchors; это действие с понятным смыслом, а не название предмета. Реплика manager_cue остается у менеджера и может содержать рабочие слова; она отвечает следующему шагу брифа. Соблюдай объем. Не используй букву ё и длинное тире. Верни только JSON {\\\"answers\\\":[{\\\"id\\\":\\\"...\\\",\\\"title\\\":\\\"...\\\",\\\"text\\\":\\\"...\\\",\\\"captions\\\":[\\\"...\\\"],\\\"manager_cue\\\":\\\"...\\\"}]}. Каждый ID ровно один раз.\\n{\\\"id\\\": \\\"J04\\\", \\\"brief\\\": \\\"Квартиру хотят сдавать двум жильцам, которым нужны отдельные комнаты. На учебном плане две жилые комнаты и кухня. Первый жилец возвращается после занятий и хочет поужинать, второй уже дома и читает. Каждому важно иметь свое пространство. Мебель, техника и возможность запирать комнату не указаны. Напишите сцену одного вечера до 60 слов, три подписи к комнатам и кухне и готовую реплику менеджера о подготовке к заселению. Не обещайте ставку, отсутствие простоя, тишину или готовность квартиры.\\\", \\\"contract\\\": {\\\"known_need\\\": \\\"Сдача двум жильцам с личным пространством для каждого.\\\", \\\"story_before\\\": \\\"Покупатель подтвердил сдачу двум людям, теперь примеряет быт к учебному плану.\\\", \\\"story_after\\\": \\\"Составить список подготовки и проверить реальные планировки под две отдельные комнаты.\\\", \\\"visible_anchors\\\": [{\\\"id\\\": \\\"room_one\\\", \\\"object\\\": \\\"Первая отдельная жилая комната\\\"}, {\\\"id\\\": \\\"room_two\\\", \\\"object\\\": \\\"Вторая отдельная жилая комната\\\"}, {\\\"id\\\": \\\"kitchen\\\", \\\"object\\\": \\\"Кухня\\\"}], \\\"unverified\\\": [\\\"Мебель\\\", \\\"Техника\\\", \\\"Замки\\\", \\\"Акустика\\\", \\\"Доходность\\\", \\\"Доступность лота\\\"], \\\"manager_action\\\": \\\"Предложить составить список подготовки квартиры для двух жильцов.\\\"}}\"}},{\"id\":\"985a5e54-50e4-42a4-a96c-e4f54c8f5aee\",\"name\":\"Gemini 3.8 Flash\",\"type\":\"@n8n/n8n-nodes-langchain.lmChatGoogleGemini\",\"typeVersion\":1.1,\"position\":[304,336],\"parameters\":{\"modelName\":\"models/gemini-3.8-flash\",\"options\":{\"maxOutputTokens\":12000}}}],\"nodeGroups\":[],\"activeVersion\":null,\"tags\":[],\"meta\":{\"aiBuilderAssisted\":true,\"builderVariant\":\"mcp\"},\"parentFolderId\":null,\"description\":\"Изолированный ручной тест русских текстов: Gemini с образцами и без. Обезличенные брифы. Без публикации и расписаний.\",\"scopes\":[\"execution:reveal\",\"workflow:create\",\"workflow:delete\",\"workflow:disableRedaction\",\"workflow:enableRedaction\",\"workflow:execute\",\"workflow:execute-chat\",\"workflow:export\",\"workflow:import\",\"workflow:list\",\"workflow:move\",\"workflow:publish\",\"workflow:read\",\"workflow:share\",\"workflow:unpublish\",\"workflow:unshare\",\"workflow:update\"],\"canExecute\":true},\"triggerInfo\":\"This workflow has the following trigger(s):\\n\"}"
+      }
+    ],
+    "structuredContent": {
+      "workflow": {
+        "id": "TFErDkSFQ7c1VBvR",
+        "name": "Самолет | редакторская лаборатория v3 | ручной тест",
+        "active": false,
+        "isArchived": false,
+        "versionId": "d7f27d72-027b-4511-a90d-83f279ea89ab",
+        "activeVersionId": null,
+        "triggerCount": 0,
+        "createdAt": "2026-11-15T23:30:28.638Z",
+        "updatedAt": "2026-11-16T00:46:38.475Z",
+        "settings": {
+          "executionOrder": "v1",
+          "availableInMCP": true
+        },
+        "connections": {
+          "Manual editorial test": {
+            "main": [
+              [
+                {
+                  "node": "Editorial batch",
+                  "type": "main",
+                  "index": 0
+                }
+              ]
+            ]
+          },
+          "Gemini 3.8 Flash": {
+            "ai_languageModel": [
+              [
+                {
+                  "node": "Editorial batch",
+                  "type": "ai_languageModel",
+                  "index": 0
+                }
+              ]
+            ]
+          }
+        },
+        "nodes": [
+          {
+            "id": "7e1acdef-c775-445c-a251-b58a5f3acdf9",
+            "name": "Manual editorial test",
+            "type": "n8n-nodes-base.manualTrigger",
+            "typeVersion": 1,
+            "position": [
+              0,
+              112
+            ],
+            "parameters": {}
+          },
+          {
+            "id": "4e1645ec-c4d9-481a-a676-51666729f81d",
+            "name": "Editorial batch",
+            "type": "@n8n/n8n-nodes-langchain.chainLlm",
+            "typeVersion": 1.9,
+            "position": [
+              224,
+              112
+            ],
+            "parameters": {
+              "promptType": "define",
+              "text": "Напиши по-русски, как внимательный менеджер рассказывал бы человеку о его будущем вечере. Обращайся к покупателю на вы, а не рассказывай о нем как о постороннем. Сначала произнеси реплику про себя, затем оставь на экране сам рассказ: начало, действие, маленькое продолжение. Представляем возможную жизнь, не обещаем неизвестные свойства квартиры. Не добавляй мебель и технику, которых нет в брифе. В клиентских полях title, text и captions не используй слова и формы: пространство, комфорт, удобно, ритм, мешать, сценарий, кадр, сохранить, проверить, вариант. Эти слова часто подменяют действие. Вместо них назови, что человек сможет сделать и зачем ему это. Не заканчивай моралью или общим рекламным выводом. Каждая подпись относится к своему видимому объекту в порядке visible_anchors; это действие с понятным смыслом, а не название предмета. Реплика manager_cue остается у менеджера и может содержать рабочие слова; она отвечает следующему шагу брифа. Соблюдай объем. Не используй букву ё и длинное тире. Верни только JSON {\"answers\":[{\"id\":\"...\",\"title\":\"...\",\"text\":\"...\",\"captions\":[\"...\"],\"manager_cue\":\"...\"}]}. Каждый ID ровно один раз.\n{\"id\": \"J04\", \"brief\": \"Квартиру хотят сдавать двум жильцам, которым нужны отдельные комнаты. На учебном плане две жилые комнаты и кухня. Первый жилец возвращается после занятий и хочет поужинать, второй уже дома и читает. Каждому важно иметь свое пространство. Мебель, техника и возможность запирать комнату не указаны. Напишите сцену одного вечера до 60 слов, три подписи к комнатам и кухне и готовую реплику менеджера о подготовке к заселению. Не обещайте ставку, отсутствие простоя, тишину или готовность квартиры.\", \"contract\": {\"known_need\": \"Сдача двум жильцам с личным пространством для каждого.\", \"story_before\": \"Покупатель подтвердил сдачу двум людям, теперь примеряет быт к учебному плану.\", \"story_after\": \"Составить список подготовки и проверить реальные планировки под две отдельные комнаты.\", \"visible_anchors\": [{\"id\": \"room_one\", \"object\": \"Первая отдельная жилая комната\"}, {\"id\": \"room_two\", \"object\": \"Вторая отдельная жилая комната\"}, {\"id\": \"kitchen\", \"object\": \"Кухня\"}], \"unverified\": [\"Мебель\", \"Техника\", \"Замки\", \"Акустика\", \"Доходность\", \"Доступность лота\"], \"manager_action\": \"Предложить составить список подготовки квартиры для двух жильцов.\"}}"
+            }
+          },
+          {
+            "id": "985a5e54-50e4-42a4-a96c-e4f54c8f5aee",
+            "name": "Gemini 3.8 Flash",
+            "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+            "typeVersion": 1.1,
+            "position": [
+              304,
+              336
+            ],
+            "parameters": {
+              "modelName": "models/gemini-3.8-flash",
+              "options": {
+                "maxOutputTokens": 12000
+              }
+            }
+          }
+        ],
+        "nodeGroups": [],
+        "activeVersion": null,
+        "tags": [],
+        "meta": {
+          "aiBuilderAssisted": true,
+          "builderVariant": "mcp"
+        },
+        "parentFolderId": null,
+        "description": "Изолированный ручной тест русских текстов: Gemini с образцами и без. Обезличенные брифы. Без публикации и расписаний.",
+        "scopes": [
+          "execution:reveal",
+          "workflow:create",
+          "workflow:delete",
+          "workflow:disableRedaction",
+          "workflow:enableRedaction",
+          "workflow:execute",
+          "workflow:execute-chat",
+          "workflow:export",
+          "workflow:import",
+          "workflow:list",
+          "workflow:move",
+          "workflow:publish",
+          "workflow:read",
+          "workflow:share",
+          "workflow:unpublish",
+          "workflow:unshare",
+          "workflow:update"
+        ],
+        "canExecute": true
+      },
+      "triggerInfo": "This workflow has the following trigger(s):\n"
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

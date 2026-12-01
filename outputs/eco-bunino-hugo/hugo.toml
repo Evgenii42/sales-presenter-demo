@@ -1,0 +1,7 @@
+title = "Эко Бунино · Квартира под ваш обычный день"
+disableKinds = ["home", "section", "taxonomy", "term", "RSS", "sitemap", "robotsTXT", "404"]
+
+[[server.headers]]
+  for = "/**"
+  [server.headers.values]
+    Cache-Control = "no-cache"

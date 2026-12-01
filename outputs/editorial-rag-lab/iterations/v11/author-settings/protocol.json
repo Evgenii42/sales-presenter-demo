@@ -1,0 +1,7 @@
+{
+  "source": "https://huggingface.co/t-tech/T-lite-it-2.1-GGUF",
+  "change": "temperature0.6 + presence_penalty1.0 as shown in author quickstart, compared with temperature0.7 and default penalty",
+  "unchanged": "DIRECT prompt, one case, same schema, seed11, Q6_K, limits and N briefs",
+  "causality": "Two sampling parameters change together; do not attribute improvement to one parameter",
+  "scope": "N development, no new acceptance"
+}

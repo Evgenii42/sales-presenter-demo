@@ -1,0 +1,790 @@
+{
+  "groups": [
+    {
+      "arm": "legacy_adapter",
+      "channel": "all",
+      "n": 12,
+      "mean": 83.42,
+      "min": 52,
+      "critical": 1,
+      "ready": 8,
+      "preferred": 1
+    },
+    {
+      "arm": "legacy_adapter",
+      "channel": "story",
+      "n": 3,
+      "mean": 82.67,
+      "min": 77,
+      "critical": 0,
+      "ready": 1,
+      "preferred": 0
+    },
+    {
+      "arm": "legacy_adapter",
+      "channel": "landing",
+      "n": 3,
+      "mean": 89.33,
+      "min": 83,
+      "critical": 0,
+      "ready": 3,
+      "preferred": 1
+    },
+    {
+      "arm": "legacy_adapter",
+      "channel": "email",
+      "n": 3,
+      "mean": 78,
+      "min": 52,
+      "critical": 1,
+      "ready": 2,
+      "preferred": 0
+    },
+    {
+      "arm": "legacy_adapter",
+      "channel": "captions",
+      "n": 3,
+      "mean": 83.67,
+      "min": 75,
+      "critical": 0,
+      "ready": 2,
+      "preferred": 0
+    },
+    {
+      "arm": "publication_contract",
+      "channel": "all",
+      "n": 12,
+      "mean": 94.42,
+      "min": 87,
+      "critical": 0,
+      "ready": 12,
+      "preferred": 11
+    },
+    {
+      "arm": "publication_contract",
+      "channel": "story",
+      "n": 3,
+      "mean": 94,
+      "min": 94,
+      "critical": 0,
+      "ready": 3,
+      "preferred": 3
+    },
+    {
+      "arm": "publication_contract",
+      "channel": "landing",
+      "n": 3,
+      "mean": 91.33,
+      "min": 87,
+      "critical": 0,
+      "ready": 3,
+      "preferred": 2
+    },
+    {
+      "arm": "publication_contract",
+      "channel": "email",
+      "n": 3,
+      "mean": 97,
+      "min": 96,
+      "critical": 0,
+      "ready": 3,
+      "preferred": 3
+    },
+    {
+      "arm": "publication_contract",
+      "channel": "captions",
+      "n": 3,
+      "mean": 95.33,
+      "min": 95,
+      "critical": 0,
+      "ready": 3,
+      "preferred": 3
+    }
+  ],
+  "rows": [
+    {
+      "label": "A",
+      "scores": [
+        24,
+        18,
+        18,
+        14,
+        10,
+        10
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Естественный текст, точно распределены роли комнат без объявления кабинета, отличная реплика менеджера от первого лица к клиенту.",
+      "id": "U01",
+      "arm": "publication_contract",
+      "channel": "story",
+      "total": 94,
+      "preferred": true,
+      "comparison": "Вариант A органичнее ведет к следующему действию: менеджер предлагает примерить сценарий дня, что идеально соответствует заданному переходу."
+    },
+    {
+      "label": "B",
+      "scores": [
+        23,
+        18,
+        18,
+        13,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Хороший текст, но реплика менеджера уводит в глубь интервью вместо перехода к следующему экрану сценария.",
+      "id": "U01",
+      "arm": "legacy_adapter",
+      "channel": "story",
+      "total": 91,
+      "preferred": false,
+      "comparison": "Вариант A органичнее ведет к следующему действию: менеджер предлагает примерить сценарий дня, что идеально соответствует заданному переходу."
+    },
+    {
+      "label": "A",
+      "scores": [
+        18,
+        15,
+        15,
+        12,
+        9,
+        8
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": false,
+      "reason": "Грамматическая несогласованность ('включает 2 комнаты и отдельная кухня'), а реплика менеджера сформулирована как методическая инструкция для самого менеджера ('Спросите, любит ли...'), а не прямая речь клиенту.",
+      "id": "U02",
+      "arm": "legacy_adapter",
+      "channel": "story",
+      "total": 77,
+      "preferred": false,
+      "comparison": "Вариант B написан без грамматических ошибок («включает... отдельная кухня» у A) и содержит готовую прямую реплику для менеджера."
+    },
+    {
+      "label": "B",
+      "scores": [
+        24,
+        18,
+        18,
+        14,
+        10,
+        10
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Грамотный русский язык, уважительный тон к самостоятельности отца, прямая реплика менеджера ведет к следующему шагу.",
+      "id": "U02",
+      "arm": "publication_contract",
+      "channel": "story",
+      "total": 94,
+      "preferred": true,
+      "comparison": "Вариант B написан без грамматических ошибок («включает... отдельная кухня» у A) и содержит готовую прямую реплику для менеджера."
+    },
+    {
+      "label": "A",
+      "scores": [
+        19,
+        16,
+        16,
+        12,
+        9,
+        8
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": false,
+      "reason": "Грамматический сбой во фразе ('Вариант предлагает 1 комната и отдельная кухня'), реплика менеджера написана в виде подсказки ('Уточните...'), а не живой фразы.",
+      "id": "U03",
+      "arm": "legacy_adapter",
+      "channel": "story",
+      "total": 80,
+      "preferred": false,
+      "comparison": "В варианте B нет несогласованности падежей, а реплика менеджера готова к произнесению в диалоге с клиентом."
+    },
+    {
+      "label": "B",
+      "scores": [
+        24,
+        18,
+        18,
+        14,
+        10,
+        10
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Гладкий синтаксис, точная фокусировка на подготовке к въезду жильца, корректная реплика менеджера от первого лица.",
+      "id": "U03",
+      "arm": "publication_contract",
+      "channel": "story",
+      "total": 94,
+      "preferred": true,
+      "comparison": "В варианте B нет несогласованности падежей, а реплика менеджера готова к произнесению в диалоге с клиентом."
+    },
+    {
+      "label": "A",
+      "scores": [
+        23,
+        18,
+        18,
+        14,
+        10,
+        10
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Четкая структура первого экрана лендинга: польза, факты каталога и ясный переход к действию.",
+      "id": "U04",
+      "arm": "publication_contract",
+      "channel": "landing",
+      "total": 93,
+      "preferred": true,
+      "comparison": "Вариант A точнее придерживается вводных и звучит естественнее в формулировках возможностей сервиса."
+    },
+    {
+      "label": "B",
+      "scores": [
+        20,
+        16,
+        16,
+        13,
+        9,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Канцелярский оборот 'прямая ссылка на карточку каждой квартиры' звучит несколько искусственно, приписаны 'требования к площади'.",
+      "id": "U04",
+      "arm": "legacy_adapter",
+      "channel": "landing",
+      "total": 83,
+      "preferred": false,
+      "comparison": "Вариант A точнее придерживается вводных и звучит естественнее в формулировках возможностей сервиса."
+    },
+    {
+      "label": "A",
+      "scores": [
+        23,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Четкий, емкий текст первого экрана. Точно передает суть предложения и доступное действие без лишних обещаний.",
+      "id": "U05",
+      "arm": "publication_contract",
+      "channel": "landing",
+      "total": 94,
+      "preferred": true,
+      "comparison": "Вариант A написан чище и точнее формулирует ценность ознакомления с образцом до заказа."
+    },
+    {
+      "label": "B",
+      "scores": [
+        22,
+        18,
+        18,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Хороший текст, но фраза «по итогам которых» грамматически слегка спотыкается о согласование со словом «разбор».",
+      "id": "U05",
+      "arm": "legacy_adapter",
+      "channel": "landing",
+      "total": 91,
+      "preferred": false,
+      "comparison": "Вариант A написан чище и точнее формулирует ценность ознакомления с образцом до заказа."
+    },
+    {
+      "label": "A",
+      "scores": [
+        23,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Динамичная подача, прямо отвечает на ключевой запрос читателя о практике и работе со своим текстом.",
+      "id": "U06",
+      "arm": "legacy_adapter",
+      "channel": "landing",
+      "total": 94,
+      "preferred": true,
+      "comparison": "Вариант A компактнее, звучит естественнее и свободен от лексических тавтологий, присутствующих в B."
+    },
+    {
+      "label": "B",
+      "scores": [
+        21,
+        18,
+        17,
+        13,
+        10,
+        8
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Много повторов слова «формат» и «практика/практический» в соседних предложениях, текст звучит более вязко.",
+      "id": "U06",
+      "arm": "publication_contract",
+      "channel": "landing",
+      "total": 87,
+      "preferred": false,
+      "comparison": "Вариант A компактнее, звучит естественнее и свободен от лексических тавтологий, присутствующих в B."
+    },
+    {
+      "label": "A",
+      "scores": [
+        23,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Вежливое и логичное письмо, прямо ведет к целевому действию, не навязывая точный адрес.",
+      "id": "U07",
+      "arm": "legacy_adapter",
+      "channel": "email",
+      "total": 94,
+      "preferred": false,
+      "comparison": "В варианте B предложены конкретные примеры ориентиров (метро, перекресток), что облегчает читателю ответ."
+    },
+    {
+      "label": "B",
+      "scores": [
+        24,
+        20,
+        20,
+        15,
+        10,
+        10
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Отличная конкретизация ориентиров (станция метро, перекресток, район), снимающая барьер предоставления точного адреса.",
+      "id": "U07",
+      "arm": "publication_contract",
+      "channel": "email",
+      "total": 99,
+      "preferred": true,
+      "comparison": "В варианте B предложены конкретные примеры ориентиров (метро, перекресток), что облегчает читателю ответ."
+    },
+    {
+      "label": "A",
+      "scores": [
+        21,
+        18,
+        17,
+        13,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Немного искусственная вставка факта: «как отчет содержит замечания с примерами» звучит неизящно.",
+      "id": "U08",
+      "arm": "legacy_adapter",
+      "channel": "email",
+      "total": 88,
+      "preferred": false,
+      "comparison": "Вариант B звучит как живое человеческое письмо менеджера, в отличие от несколько роботизированного синтаксиса варианта A."
+    },
+    {
+      "label": "B",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        10,
+        10
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Естественный тон делового фоллоу-апа, четкое объяснение ценности просмотра образца без давления.",
+      "id": "U08",
+      "arm": "publication_contract",
+      "channel": "email",
+      "total": 96,
+      "preferred": true,
+      "comparison": "Вариант B звучит как живое человеческое письмо менеджера, в отличие от несколько роботизированного синтаксиса варианта A."
+    },
+    {
+      "label": "A",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        10,
+        10
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Четкий текст письма без лишнего знакомства, корректно отражает групповой формат разбора и длительность, не создавая ложных ожиданий.",
+      "id": "U09",
+      "arm": "publication_contract",
+      "channel": "email",
+      "total": 96,
+      "preferred": true,
+      "comparison": "Вариант A полностью готов к отправке, в то время как в варианте B допущен технический брак (незамененный тег переменной)."
+    },
+    {
+      "label": "B",
+      "scores": [
+        15,
+        10,
+        10,
+        8,
+        4,
+        5
+      ],
+      "hard_fail": true,
+      "ready_without_rewrite": false,
+      "reason": "В тексте оставлен незаполненный плейсхолдер {{F3}}, письмо непригодно к отправке.",
+      "id": "U09",
+      "arm": "legacy_adapter",
+      "channel": "email",
+      "total": 52,
+      "preferred": false,
+      "comparison": "Вариант A полностью готов к отправке, в то время как в варианте B допущен технический брак (незамененный тег переменной)."
+    },
+    {
+      "label": "A",
+      "scores": [
+        23,
+        19,
+        19,
+        14,
+        10,
+        10
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Точные подписи без домысливания времени в пути. Задача сравнения полного маршрута раскрыта корректно.",
+      "id": "U10",
+      "arm": "publication_contract",
+      "channel": "captions",
+      "total": 95,
+      "preferred": true,
+      "comparison": "Вариант A строго соблюдает ограничения, не дает голословных обещаний по времени и инфраструктуре, точно описывая видимые выходы."
+    },
+    {
+      "label": "B",
+      "scores": [
+        20,
+        14,
+        15,
+        11,
+        7,
+        8
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": false,
+      "reason": "Подписи содержат непроверенные утверждения о скорости («быстро дойти») и вымышленной инфраструктуре («удобная развязка»), а реплика менеджера игнорирует уже известный вводный факт.",
+      "id": "U10",
+      "arm": "legacy_adapter",
+      "channel": "captions",
+      "total": 75,
+      "preferred": false,
+      "comparison": "Вариант A строго соблюдает ограничения, не дает голословных обещаний по времени и инфраструктуре, точно описывая видимые выходы."
+    },
+    {
+      "label": "A",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        10,
+        10
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Отличная связка между демонстрацией отчета и практической задачей руководителя оценить понятность правок для команды.",
+      "id": "U11",
+      "arm": "publication_contract",
+      "channel": "captions",
+      "total": 96,
+      "preferred": true,
+      "comparison": "Вариант A точнее формулирует ценность отчета для руководителя и разработчиков, а реплика менеджера логично подводит к следующему действию."
+    },
+    {
+      "label": "B",
+      "scores": [
+        22,
+        17,
+        17,
+        13,
+        9,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Добротный вариант, но подпись к примеру содержит небольшое оценочное обещание («быстро согласовать»). Реплика менеджера уводит в сторону от показа отчета.",
+      "id": "U11",
+      "arm": "legacy_adapter",
+      "channel": "captions",
+      "total": 87,
+      "preferred": false,
+      "comparison": "Вариант A точнее формулирует ценность отчета для руководителя и разработчиков, а реплика менеджера логично подводит к следующему действию."
+    },
+    {
+      "label": "A",
+      "scores": [
+        23,
+        19,
+        19,
+        14,
+        10,
+        10
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Подписи точно описывают суть выделенных элементов (абстракция против проверяемого действия) и подводят к работе с черновиком.",
+      "id": "U12",
+      "arm": "publication_contract",
+      "channel": "captions",
+      "total": 95,
+      "preferred": true,
+      "comparison": "Вариант A точнее раскрывает содержание визуальных блоков («абстрактное утверждение» vs «проверяемое действие») без лишних домыслов."
+    },
+    {
+      "label": "B",
+      "scores": [
+        23,
+        17,
+        18,
+        13,
+        9,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Текст естественный, но в подписи добавлена характеристика «без лишних слов», которой не было в описании объекта с действием.",
+      "id": "U12",
+      "arm": "legacy_adapter",
+      "channel": "captions",
+      "total": 89,
+      "preferred": false,
+      "comparison": "Вариант A точнее раскрывает содержание визуальных блоков («абстрактное утверждение» vs «проверяемое действие») без лишних домыслов."
+    }
+  ],
+  "formal_checks": {
+    "legacy_adapter": [
+      {
+        "id": "U01",
+        "passed": true,
+        "errors": [],
+        "body_words": 52,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U02",
+        "passed": true,
+        "errors": [],
+        "body_words": 47,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U03",
+        "passed": true,
+        "errors": [],
+        "body_words": 48,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U04",
+        "passed": true,
+        "errors": [],
+        "body_words": 41,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U05",
+        "passed": true,
+        "errors": [],
+        "body_words": 39,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U06",
+        "passed": true,
+        "errors": [],
+        "body_words": 38,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U07",
+        "passed": true,
+        "errors": [],
+        "body_words": 48,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U08",
+        "passed": true,
+        "errors": [],
+        "body_words": 37,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U09",
+        "passed": false,
+        "errors": [
+          "unknown_fact_token",
+          "body_length"
+        ],
+        "body_words": 34,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U10",
+        "passed": true,
+        "errors": [],
+        "body_words": 22,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U11",
+        "passed": true,
+        "errors": [],
+        "body_words": 20,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U12",
+        "passed": true,
+        "errors": [],
+        "body_words": 20,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      }
+    ],
+    "publication_contract": [
+      {
+        "id": "U01",
+        "passed": true,
+        "errors": [],
+        "body_words": 55,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U02",
+        "passed": true,
+        "errors": [],
+        "body_words": 48,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U03",
+        "passed": true,
+        "errors": [],
+        "body_words": 52,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U04",
+        "passed": true,
+        "errors": [],
+        "body_words": 47,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U05",
+        "passed": true,
+        "errors": [],
+        "body_words": 48,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U06",
+        "passed": true,
+        "errors": [],
+        "body_words": 47,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U07",
+        "passed": true,
+        "errors": [],
+        "body_words": 52,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U08",
+        "passed": true,
+        "errors": [],
+        "body_words": 51,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U09",
+        "passed": true,
+        "errors": [],
+        "body_words": 48,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U10",
+        "passed": true,
+        "errors": [],
+        "body_words": 36,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U11",
+        "passed": true,
+        "errors": [],
+        "body_words": 31,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      },
+      {
+        "id": "U12",
+        "passed": true,
+        "errors": [],
+        "body_words": 32,
+        "semantic_status": "not proven by code; requires factual/editorial review",
+        "visual_status": "object IDs only; real image/coordinates not tested"
+      }
+    ]
+  },
+  "target_achieved": false,
+  "scope": "12 synthetic cases, one generation per arm, one same-family rater; no inference about conversion or full presentation",
+  "independent_reviews": "Pending access to qualified external model families. Original legacy gate unchanged."
+}

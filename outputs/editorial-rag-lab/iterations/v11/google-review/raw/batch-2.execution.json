@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2499841\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T04:04:09.536Z\",\"stoppedAt\":\"2026-11-16T04:04:54.121Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794801849557,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":44564,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2010,\"llm.tokens.out\":1138,\"llm.tokens.total\":3148,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"N05\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [18, 14, 13, 11, 4, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Подписи грубо нарушают лимит длины (14 и 17 слов вместо 10) и описывают поведение человека вместо слоев карты.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [13, 13, 12, 10, 6, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грубая грамматическая ошибка («Давайте начните»). Утверждение «Вы каждый день ездите на машине и на транспорте» противоречит брифу («в разные рабочие дни»).\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"C\\\",\\n          \\\"scores\\\": [20, 19, 18, 14, 8, 7],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Точно соблюдены все факты и ограничения брифа, объем текста и подписей в норме. В manager_cue попали мета-инструкции («Скажите:... Не спрашивайте»), которые легко отсечь косметической правкой.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"D\\\",\\n          \\\"scores\\\": [21, 14, 13, 12, 6, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Фраза «какой из них ближе к вашей будущей работе» нарушает вводную о том, что расстояния не рассчитаны, а близость обещать нельзя. Не упомянуты слои карты и сохраненный домашний адрес.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"C\\\",\\n      \\\"why\\\": \\\"Вариант C наиболее точно и честно передает рабочее состояние интерфейса (слои карты, сохраненный домашний адрес, отсутствие расчетов). В варианте A превышен лимит слов в подписях, в B нарушена грамматика и логика поездок, а в D дано обещание близости при нерассчитанных маршрутах.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"N06\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [17, 14, 13, 11, 6, 7],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Пропуск слова («хватает ли в комнате для стола»). Во второй подписи добавлен стол, которого нет на схеме по брифу.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [16, 13, 13, 11, 6, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Искажена вводная: схема показывает проход внутри комнаты, а не «к ней», а размеры на схеме еще не указаны. В реплику менеджера просочилась служебная инструкция («Без повторного вопроса...»).\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"C\\\",\\n          \\\"scores\\\": [13, 12, 11, 10, 5, 5],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Искусственный сценарий действий. Подпись «проход свободен для прохода с обеих сторон» содержит тавтологию и нарушает запрет обещать вместимость до проверки размеров.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"D\\\",\\n          \\\"scores\\\": [22, 19, 18, 14, 8, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Отличная связка бытовой ситуации клиента с планом подбора и необходимостью отдельной проверки размеров. Все параметры помещений соблюдены. В конце manager_cue требуется лишь убрать техническое обрамление («Скажите:... не давите»).\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"D\\\",\\n      \\\"why\\\": \\\"Вариант D превосходно раскрывает человеческий сценарий с моделированием, корректно упоминает две жилые комнаты и отдельную кухню, строго соблюдая запрет утверждать габариты до проверки. В остальных вариантах искажены схемы, нарушены запреты на обещание вместимости или допущены речевые сбои.\\\"\\n    }\\n  ]\\n}\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794801849518,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"12e269bd0d4a079bdabf2d7ab4894265f222a1801ab973c3526f4db141f17925\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2499841",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T04:04:09.536Z",
+        "stoppedAt": "2026-11-16T04:04:54.121Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794801849557,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 44564,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2010,
+                    "llm.tokens.out": 1138,
+                    "llm.tokens.total": 3148,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "{\n  \"reviews\": [\n    {\n      \"id\": \"N05\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [18, 14, 13, 11, 4, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Подписи грубо нарушают лимит длины (14 и 17 слов вместо 10) и описывают поведение человека вместо слоев карты.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [13, 13, 12, 10, 6, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грубая грамматическая ошибка («Давайте начните»). Утверждение «Вы каждый день ездите на машине и на транспорте» противоречит брифу («в разные рабочие дни»).\"\n        },\n        {\n          \"label\": \"C\",\n          \"scores\": [20, 19, 18, 14, 8, 7],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Точно соблюдены все факты и ограничения брифа, объем текста и подписей в норме. В manager_cue попали мета-инструкции («Скажите:... Не спрашивайте»), которые легко отсечь косметической правкой.\"\n        },\n        {\n          \"label\": \"D\",\n          \"scores\": [21, 14, 13, 12, 6, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Фраза «какой из них ближе к вашей будущей работе» нарушает вводную о том, что расстояния не рассчитаны, а близость обещать нельзя. Не упомянуты слои карты и сохраненный домашний адрес.\"\n        }\n      ],\n      \"preferred\": \"C\",\n      \"why\": \"Вариант C наиболее точно и честно передает рабочее состояние интерфейса (слои карты, сохраненный домашний адрес, отсутствие расчетов). В варианте A превышен лимит слов в подписях, в B нарушена грамматика и логика поездок, а в D дано обещание близости при нерассчитанных маршрутах.\"\n    },\n    {\n      \"id\": \"N06\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [17, 14, 13, 11, 6, 7],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Пропуск слова («хватает ли в комнате для стола»). Во второй подписи добавлен стол, которого нет на схеме по брифу.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [16, 13, 13, 11, 6, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Искажена вводная: схема показывает проход внутри комнаты, а не «к ней», а размеры на схеме еще не указаны. В реплику менеджера просочилась служебная инструкция («Без повторного вопроса...»).\"\n        },\n        {\n          \"label\": \"C\",\n          \"scores\": [13, 12, 11, 10, 5, 5],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Искусственный сценарий действий. Подпись «проход свободен для прохода с обеих сторон» содержит тавтологию и нарушает запрет обещать вместимость до проверки размеров.\"\n        },\n        {\n          \"label\": \"D\",\n          \"scores\": [22, 19, 18, 14, 8, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Отличная связка бытовой ситуации клиента с планом подбора и необходимостью отдельной проверки размеров. Все параметры помещений соблюдены. В конце manager_cue требуется лишь убрать техническое обрамление («Скажите:... не давите»).\"\n        }\n      ],\n      \"preferred\": \"D\",\n      \"why\": \"Вариант D превосходно раскрывает человеческий сценарий с моделированием, корректно упоминает две жилые комнаты и отдельную кухню, строго соблюдая запрет утверждать габариты до проверки. В остальных вариантах искажены схемы, нарушены запреты на обещание вместимости или допущены речевые сбои.\"\n    }\n  ]\n}"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794801849518,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "12e269bd0d4a079bdabf2d7ab4894265f222a1801ab973c3526f4db141f17925"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

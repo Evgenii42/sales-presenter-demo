@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-18",
+  "target_achieved": false,
+  "phase": "cross-channel pilot completed, independent acceptance pending",
+  "original_groups": [
+    {
+      "arm": "legacy_adapter",
+      "channel": "all",
+      "n": 12,
+      "mean": 83.42,
+      "min": 52,
+      "critical": 1,
+      "ready": 8,
+      "preferred": 1
+    },
+    {
+      "arm": "publication_contract",
+      "channel": "all",
+      "n": 12,
+      "mean": 94.42,
+      "min": 87,
+      "critical": 0,
+      "ready": 12,
+      "preferred": 11
+    }
+  ],
+  "public_only_diagnostic": [
+    {
+      "arm": "legacy_adapter",
+      "n": 12,
+      "mean": 86.0,
+      "min": 48,
+      "critical": 1,
+      "preferred": 4
+    },
+    {
+      "arm": "publication_contract",
+      "n": 12,
+      "mean": 94.67,
+      "min": 86,
+      "critical": 0,
+      "preferred": 8
+    }
+  ],
+  "fact_issues": {
+    "legacy_adapter": [
+      {
+        "id": "U09",
+        "issues": [
+          {
+            "copy_quote": "{{F3}}",
+            "brief_quote": "{\"id\": \"U09\"",
+            "kind": "unresolved_token",
+            "reason": "В тексте остался незаполненный служебный плейсхолдер."
+          }
+        ]
+      },
+      {
+        "id": "U10",
+        "issues": [
+          {
+            "copy_quote": "быстро дойти до остановок транспорта",
+            "brief_quote": "Время пути и адрес работы",
+            "kind": "guaranteed_outcome",
+            "reason": "Обещание быстрого времени в пути при неизвестном времени дороги."
+          },
+          {
+            "copy_quote": "Автомобильный выезд ведет к удобной развязке городских магистралей",
+            "brief_quote": "Автомобильный выезд",
+            "kind": "unsupported_feature",
+            "reason": "В брифе нет данных о развязке городских магистралей."
+          }
+        ]
+      }
+    ],
+    "publication_contract": [
+      {
+        "id": "U02",
+        "issues": [
+          {
+            "copy_quote": "Две раздельные комнаты",
+            "brief_quote": "2 комнаты и отдельная кухня",
+            "kind": "unsupported_feature",
+            "reason": "Наличие двух комнат в планировке не доказывает, что они раздельные (изолированные)."
+          }
+        ]
+      }
+    ]
+  },
+  "repair": "U02 removes unsupported isolated-room adjective; no re-score",
+  "local_groups": [
+    {
+      "arm": "google_contract",
+      "n": 4,
+      "mean": 93.0,
+      "min": 90,
+      "critical": 0,
+      "preferred": 4
+    },
+    {
+      "arm": "tlite_contract",
+      "n": 4,
+      "mean": 69.5,
+      "min": 62,
+      "critical": 0,
+      "preferred": 0
+    }
+  ],
+  "code_tests": {
+    "tests": 11,
+    "passed": true,
+    "failures": 0,
+    "errors": 0,
+    "claim": "Boundary behavior only; not prose quality or semantic accuracy"
+  },
+  "prompt_integrity": {
+    "checks": [
+      {
+        "arm": "legacy_adapter",
+        "prompt_matches": true
+      },
+      {
+        "arm": "publication_contract",
+        "prompt_matches": true
+      }
+    ],
+    "passed": true
+  }
+}

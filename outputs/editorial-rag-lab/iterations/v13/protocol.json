@@ -1,0 +1,9 @@
+{
+  "date":"2026-11-16",
+  "hypothesis":"T-lite identified the extra room in its reason but emitted hard_fail=false before reasoning. Separate fact filtering from prose grading, generate evidence before the final decision and reject inconsistent or ungrounded output.",
+  "controls":"Eight synthetic cases, four block and four allow; room count, travel time, buyer role, private budget. Expected decisions are not sent to models.",
+  "models":["GigaChat3.1 Q6_K","T-lite2.1 Q6_K"],
+  "protocol":"One case per request, native JSON-schema sampling, temperature0 seed29, original source quotes checked literally. No language score or desired result is provided.",
+  "metrics":"Raw final model decisions and a separately reported derived conservative action. Do not report the derived rule's result as the model's accuracy.",
+  "quality_gate":"A fact filter is not a calibrated marketing editor. Even 8/8 here does not establish 90/100 for Russian writing, all narrative correctness, unseen facts or a conversion uplift."
+}

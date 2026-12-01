@@ -1,0 +1,35 @@
+{
+  "url": "https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.10.0",
+  "commit": "2c4f5d15cb5b83ec7920747c2513f1dff64a32b3",
+  "pages_deployment": "completed/success",
+  "public_files_match_build": {
+    "index.html": {
+      "identical": false,
+      "identical_with_lf_endings": true
+    },
+    "client.html": {
+      "identical": false,
+      "identical_with_lf_endings": true
+    },
+    "design.css": {
+      "identical": true,
+      "identical_with_lf_endings": true
+    },
+    "design.js": {
+      "identical": true,
+      "identical_with_lf_endings": true
+    },
+    "manager.js": {
+      "identical": true,
+      "identical_with_lf_endings": true
+    },
+    "show.js": {
+      "identical": true,
+      "identical_with_lf_endings": true
+    }
+  },
+  "public_browser_checks": 22,
+  "local_browser_checks": 30,
+  "working_tree": "clean",
+  "note": "Git normalizes CRLF to LF for HTML; content is identical after newline normalization."
+}

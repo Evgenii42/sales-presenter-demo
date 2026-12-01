@@ -1,0 +1,23 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"valid\": true,\n  \"nodeCount\": 3,\n  \"warnings\": [\n    {\n      \"code\": \"AGENT_STATIC_PROMPT\",\n      \"message\": \"'Editorial batch' has no expression in its prompt. Parameter values must start with '=' to evaluate correctly as expressions. For example '={{ $json.input }}'.\",\n      \"nodeName\": \"Editorial batch\"\n    }\n  ]\n}"
+      }
+    ],
+    "structuredContent": {
+      "valid": true,
+      "nodeCount": 3,
+      "warnings": [
+        {
+          "code": "AGENT_STATIC_PROMPT",
+          "message": "'Editorial batch' has no expression in its prompt. Parameter values must start with '=' to evaluate correctly as expressions. For example '={{ $json.input }}'.",
+          "nodeName": "Editorial batch"
+        }
+      ]
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

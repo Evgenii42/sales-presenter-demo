@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2498290\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T02:10:41.595Z\",\"stoppedAt\":\"2026-11-16T02:11:01.794Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794795041616,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":20177,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2250,\"llm.tokens.out\":14,\"llm.tokens.total\":2264,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"issues\\\": []\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794795041578,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"75691bce238bd3b7bf05afaf6f94a0e8f0e4857ce310e94e54403528fc060d83\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2498290",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T02:10:41.595Z",
+        "stoppedAt": "2026-11-16T02:11:01.794Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794795041616,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 20177,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2250,
+                    "llm.tokens.out": 14,
+                    "llm.tokens.total": 2264,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"issues\": []\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794795041578,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "75691bce238bd3b7bf05afaf6f94a0e8f0e4857ce310e94e54403528fc060d83"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

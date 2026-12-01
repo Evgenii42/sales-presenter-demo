@@ -1,0 +1,25 @@
+{
+  "client": {
+    "id": "W05",
+    "title": "Ориентир для сравнения маршрутов",
+    "body": "На встрече вы упомянули, что работаете по постоянному адресу. Чтобы подобрать подходящие варианты жилья, нам пригодится удобный ориентир: например, станция метро, перекресток или заметное здание рядом с вашим офисом. Точный адрес называть не требуется. Когда появится такой ориентир, маршруты от разных домов можно будет наглядно сравнить на карте. Напишите этот ориентир в ответном письме.",
+    "cta": "Написать ориентир в ответ",
+    "captions": []
+  },
+  "manager": {
+    "cue": ""
+  },
+  "fact_ledger": [],
+  "checks": {
+    "id": "W05",
+    "passed": true,
+    "errors": [],
+    "body_words": 54,
+    "semantic_status": "not proven by code; requires factual/editorial review",
+    "visual_status": "object IDs only; real image/coordinates not tested"
+  },
+  "method": "atomic_example",
+  "provenance_scope": "numeric values only; full semantic claims require separate review",
+  "release_status": "manual_review_required",
+  "limitations": "Code checks cannot prove semantic truth, Russian quality, visual coordinates or conversion effect"
+}

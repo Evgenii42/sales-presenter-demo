@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2532384\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T20:04:31.923Z\",\"stoppedAt\":\"2026-11-17T20:04:55.662Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794945871937,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":23725,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2879,\"llm.tokens.out\":1121,\"llm.tokens.total\":4000,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"U01\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Точно соблюдены все ограничения брифа, но первая фраза звучит несколько сухо и шаблонно.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 19, 19, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Естественный заход через жизненную ситуацию семьи, аккуратное распределение ролей комнат и хороший призыв к действию.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B звучит более живо и ориентирован на реальный быт семьи, избегая сухого канцелярского перечисления параметров в начале.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U02\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [18, 17, 17, 13, 8, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грубая несогласованность падежей («включает 2 комнаты и отдельная кухня») и обобщение до «родителей», хотя покупают квартиру конкретно отцу.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 19, 20, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Грамотный синтаксис, деликатное и точное раскрытие темы самостоятельности и комфортных визитов в гости.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант A содержит падежную ошибку при вставке факта и неоправданно заменяет отца во множественное число («родителям»). Вариант B написан безупречно.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U03\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [18, 18, 17, 13, 9, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грамматическая несогласованность («предлагает 1 комната и отдельная кухня») и неловкая метафора в подписи («комната готова к выбору»).\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 19, 20, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Гладкий и связный текст, факт корректно встроен грамматически, логика подготовки квартиры полностью отвечает задаче инвестора.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"В варианте A допущена грубая синтаксическая ошибка при согласовании факта с глаголом «предлагает». Вариант B стилистически и логически выверен.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U04\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 20, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Отличная структура первого экрана лендинга: ясно сформулирована польза, логично встроены подтверждающие факты и целевое действие.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [22, 18, 18, 14, 9, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Тавтология («планировки» повторяются в соседних предложениях) и добавление фильтра по площади, которого не было во вводных.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A аккуратнее обращается с фактами брифа и не допускает лексических повторов, в отличие от варианта B.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794945871914,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"e4c69d85b49f465060c97270a99e6432b4eb42d8e5c3d28c94c82809982aed28\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2532384",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T20:04:31.923Z",
+        "stoppedAt": "2026-11-17T20:04:55.662Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794945871937,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 23725,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2879,
+                    "llm.tokens.out": 1121,
+                    "llm.tokens.total": 4000,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"U01\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Точно соблюдены все ограничения брифа, но первая фраза звучит несколько сухо и шаблонно.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 19, 19, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Естественный заход через жизненную ситуацию семьи, аккуратное распределение ролей комнат и хороший призыв к действию.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B звучит более живо и ориентирован на реальный быт семьи, избегая сухого канцелярского перечисления параметров в начале.\"\n    },\n    {\n      \"id\": \"U02\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [18, 17, 17, 13, 8, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грубая несогласованность падежей («включает 2 комнаты и отдельная кухня») и обобщение до «родителей», хотя покупают квартиру конкретно отцу.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 19, 20, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Грамотный синтаксис, деликатное и точное раскрытие темы самостоятельности и комфортных визитов в гости.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант A содержит падежную ошибку при вставке факта и неоправданно заменяет отца во множественное число («родителям»). Вариант B написан безупречно.\"\n    },\n    {\n      \"id\": \"U03\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [18, 18, 17, 13, 9, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грамматическая несогласованность («предлагает 1 комната и отдельная кухня») и неловкая метафора в подписи («комната готова к выбору»).\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 19, 20, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Гладкий и связный текст, факт корректно встроен грамматически, логика подготовки квартиры полностью отвечает задаче инвестора.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"В варианте A допущена грубая синтаксическая ошибка при согласовании факта с глаголом «предлагает». Вариант B стилистически и логически выверен.\"\n    },\n    {\n      \"id\": \"U04\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 20, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Отличная структура первого экрана лендинга: ясно сформулирована польза, логично встроены подтверждающие факты и целевое действие.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [22, 18, 18, 14, 9, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Тавтология («планировки» повторяются в соседних предложениях) и добавление фильтра по площади, которого не было во вводных.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A аккуратнее обращается с фактами брифа и не допускает лексических повторов, в отличие от варианта B.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794945871914,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "e4c69d85b49f465060c97270a99e6432b4eb42d8e5c3d28c94c82809982aed28"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

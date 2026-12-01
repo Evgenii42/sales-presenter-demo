@@ -1,0 +1,10 @@
+{
+  "purpose": "Second local Russian-writing option after GigaChat, all N briefs already used; development only",
+  "source": "https://huggingface.co/t-tech/T-lite-it-2.1-GGUF",
+  "model": "T-lite-it-2.1 Q6_K, pinned official revision",
+  "classification": "Russian adaptation of Qwen3",
+  "pipeline": "Same single-case schema and native completion workflow as GigaChat; DIRECT, WORLD, R1+WORLD arms",
+  "sampling": "Explicit common test temperature0.7 seed11; not the authors suggested temperature0.6/presence penalty1.0, which may be tested separately",
+  "critic": "Same source-quote and fourth-room control; no local judge is accepted without passing it",
+  "acceptance": "Original DeepSeek/GLM gate unchanged; N is development, not fresh validation"
+}

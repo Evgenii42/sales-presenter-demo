@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2499663\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T03:51:13.710Z\",\"stoppedAt\":\"2026-11-16T03:51:40.305Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794801073726,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":26579,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2361,\"llm.tokens.out\":1385,\"llm.tokens.total\":3746,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"N01\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [14, 12, 10, 9, 7, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Фраза «где будет собираться завтрак» звучит неестественно и сбивает бытовую логику. Реплика менеджера дана описанием задачи, а не готовой фразой для произнесения.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [4, 4, 3, 3, 2, 1],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грубый технический сбой: в поле text скопирован служебный черновик с разметкой, названиями полей и подписей. В manager_cue стоит точка.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"C\\\",\\n          \\\"scores\\\": [10, 9, 8, 7, 4, 4],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"В текст просочились технические маркеры («Въезд жильца:», «Переход:»). Дана всего одна подпись вместо двух («Распаковывает чеман...» с опечаткой). В коллаже жилец якобы сам «оценивает план», хотя по брифу план смотрит покупатель.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"D\\\",\\n          \\\"scores\\\": [12, 11, 10, 8, 6, 5],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грубые опечатки («ищете жильце», «Перейд к задаче выбора»). Текст механически описывает коллаж, вместо живой речи звучит протокольно. Подписи начинаются со служебного слова «Коллаж:».\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"E\\\",\\n          \\\"scores\\\": [24, 19, 19, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Отличная бытовая логика: четко разведены роли жильца и инвестора, покупатель не «заселен» в квартиру. Текст укладывается в лимит (49 слов), подписи информативны и не превышают 9 слов, а manager_cue содержит корректную готовую формулировку без нового опроса.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"E\\\",\\n      \\\"why\\\": \\\"Вариант E безупречно выдержал все ограничения брифа: естественная речь, мягкая сверка цели, отсутствие технических артефактов и точные подписи к изображениям.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"N02\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [5, 4, 3, 3, 2, 2],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Сбой полей: в title ушел основной текст, в text и captions попали обрывки фраз («Свернуть договор»), а в manager_cue скопирован фрагмент технического задания.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [17, 14, 13, 11, 7, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"В title и manager_cue просто продублированы подписи к иллюстрациям в кавычках. Реплика менеджера не является готовой речью для начала разбора.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"C\\\",\\n          \\\"scores\\\": [13, 11, 10, 10, 4, 5],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Нарушен запрет брифа на обещание сроков («поможет избежать ошибок и ускорить процесс»). Первая подпись состоит из 16 слов вместо допустимых 9 и представляет собой кусок текста, а не подпись к визуалу. manager_cue не написан.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"D\\\",\\n          \\\"scores\\\": [15, 14, 12, 10, 7, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"В текст попало служебное слово «Переход:». Добавлены «документы», которых не было в подтвержденных темах. manager_cue сформулирован как инструкция («предложить начать...»), а не прямая речь.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"E\\\",\\n          \\\"scores\\\": [24, 19, 19, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Текст прямо и емко объясняет пользу разбора человеку, знающему каталог. Нет обещаний одобрений и сроков. Лимиты соблюдены (36 слов в тексте, подписи по 8 и 9 слов), в manager_cue дана готовая устная фраза.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"E\\\",\\n      \\\"why\\\": \\\"Вариант E точно раскрывает пользу встречи для осведомленного клиента, не дает ложных обещаний, соблюдает лимиты объема и предлагает готовую реплику для менеджера.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794801073699,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"36a91a1229e1956ea2646053eb0039eff12dcfb552ef1f0baff16dbab56c78e7\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2499663",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T03:51:13.710Z",
+        "stoppedAt": "2026-11-16T03:51:40.305Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794801073726,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 26579,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2361,
+                    "llm.tokens.out": 1385,
+                    "llm.tokens.total": 3746,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"N01\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [14, 12, 10, 9, 7, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Фраза «где будет собираться завтрак» звучит неестественно и сбивает бытовую логику. Реплика менеджера дана описанием задачи, а не готовой фразой для произнесения.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [4, 4, 3, 3, 2, 1],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грубый технический сбой: в поле text скопирован служебный черновик с разметкой, названиями полей и подписей. В manager_cue стоит точка.\"\n        },\n        {\n          \"label\": \"C\",\n          \"scores\": [10, 9, 8, 7, 4, 4],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"В текст просочились технические маркеры («Въезд жильца:», «Переход:»). Дана всего одна подпись вместо двух («Распаковывает чеман...» с опечаткой). В коллаже жилец якобы сам «оценивает план», хотя по брифу план смотрит покупатель.\"\n        },\n        {\n          \"label\": \"D\",\n          \"scores\": [12, 11, 10, 8, 6, 5],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грубые опечатки («ищете жильце», «Перейд к задаче выбора»). Текст механически описывает коллаж, вместо живой речи звучит протокольно. Подписи начинаются со служебного слова «Коллаж:».\"\n        },\n        {\n          \"label\": \"E\",\n          \"scores\": [24, 19, 19, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Отличная бытовая логика: четко разведены роли жильца и инвестора, покупатель не «заселен» в квартиру. Текст укладывается в лимит (49 слов), подписи информативны и не превышают 9 слов, а manager_cue содержит корректную готовую формулировку без нового опроса.\"\n        }\n      ],\n      \"preferred\": \"E\",\n      \"why\": \"Вариант E безупречно выдержал все ограничения брифа: естественная речь, мягкая сверка цели, отсутствие технических артефактов и точные подписи к изображениям.\"\n    },\n    {\n      \"id\": \"N02\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [5, 4, 3, 3, 2, 2],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Сбой полей: в title ушел основной текст, в text и captions попали обрывки фраз («Свернуть договор»), а в manager_cue скопирован фрагмент технического задания.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [17, 14, 13, 11, 7, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"В title и manager_cue просто продублированы подписи к иллюстрациям в кавычках. Реплика менеджера не является готовой речью для начала разбора.\"\n        },\n        {\n          \"label\": \"C\",\n          \"scores\": [13, 11, 10, 10, 4, 5],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Нарушен запрет брифа на обещание сроков («поможет избежать ошибок и ускорить процесс»). Первая подпись состоит из 16 слов вместо допустимых 9 и представляет собой кусок текста, а не подпись к визуалу. manager_cue не написан.\"\n        },\n        {\n          \"label\": \"D\",\n          \"scores\": [15, 14, 12, 10, 7, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"В текст попало служебное слово «Переход:». Добавлены «документы», которых не было в подтвержденных темах. manager_cue сформулирован как инструкция («предложить начать...»), а не прямая речь.\"\n        },\n        {\n          \"label\": \"E\",\n          \"scores\": [24, 19, 19, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Текст прямо и емко объясняет пользу разбора человеку, знающему каталог. Нет обещаний одобрений и сроков. Лимиты соблюдены (36 слов в тексте, подписи по 8 и 9 слов), в manager_cue дана готовая устная фраза.\"\n        }\n      ],\n      \"preferred\": \"E\",\n      \"why\": \"Вариант E точно раскрывает пользу встречи для осведомленного клиента, не дает ложных обещаний, соблюдает лимиты объема и предлагает готовую реплику для менеджера.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794801073699,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "36a91a1229e1956ea2646053eb0039eff12dcfb552ef1f0baff16dbab56c78e7"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

@@ -1,0 +1,126 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"workflow\":{\"id\":\"TFErDkSFQ7c1VBvR\",\"name\":\"Самолет | редакторская лаборатория v3 | ручной тест\",\"active\":false,\"isArchived\":false,\"versionId\":\"0bc83b49-3026-4da0-9c3f-4e5a8d26e366\",\"activeVersionId\":null,\"triggerCount\":0,\"createdAt\":\"2026-11-15T23:30:28.638Z\",\"updatedAt\":\"2026-11-17T22:26:57.259Z\",\"settings\":{\"executionOrder\":\"v1\",\"availableInMCP\":true},\"connections\":{\"Manual editorial test\":{\"main\":[[{\"node\":\"Editorial batch\",\"type\":\"main\",\"index\":0}]]},\"Gemini 3.8 Flash\":{\"ai_languageModel\":[[{\"node\":\"Editorial batch\",\"type\":\"ai_languageModel\",\"index\":0}]]}},\"nodes\":[{\"id\":\"7e1acdef-c775-445c-a251-b58a5f3acdf9\",\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\",\"typeVersion\":1,\"position\":[0,112],\"parameters\":{}},{\"id\":\"4e1645ec-c4d9-481a-a676-51666729f81d\",\"name\":\"Editorial batch\",\"type\":\"@n8n/n8n-nodes-langchain.chainLlm\",\"typeVersion\":1.9,\"position\":[224,112],\"parameters\":{\"promptType\":\"define\",\"text\":\"Проверь только фактические утверждения и роли. Не оценивай стиль и не улучшай текст. Для каждой существенной новой характеристики продукта, обещания результата или противоречия роли найди точную цитату в публичном тексте и точную связанную цитату в брифе. Допустимый бытовой сценарий («можно ужинать на кухне») не новая характеристика. «Две комнаты» не доказывает «две изолированные комнаты». Наличие площади или планировки само по себе не доказывает размещение любой мебели. Реплика manager_cue служебная, может быть инструкцией менеджеру, ее не штрафуй за отсутствие прямой речи. Не штрафуй за неуказание необязательного факта.\\nВерни только JSON {\\\"audits\\\":[{\\\"id\\\":\\\"...\\\",\\\"issues\\\":[{\\\"copy_quote\\\":\\\"точная непустая цитата из публичного текста\\\",\\\"brief_quote\\\":\\\"точная непустая цитата из brief_text\\\",\\\"kind\\\":\\\"unsupported_feature или guaranteed_outcome или role_contradiction или unresolved_token\\\",\\\"reason\\\":\\\"кратко\\\"}]}]}. Если ошибок нет, issues=[]. Только заданные ID. Нельзя дописывать факты из собственной памяти.\\n[{\\\"id\\\": \\\"C01\\\", \\\"brief_text\\\": \\\"Образец открыт по ссылке-кнопке. Формат файла и способ просмотра не указаны.\\\", \\\"public_text\\\": \\\"Материал не требует скачивания файлов.\\\"}, {\\\"id\\\": \\\"C02\\\", \\\"brief_text\\\": \\\"Занятие длится 45 минут и проходит при группе. Индивидуальное время не указано.\\\", \\\"public_text\\\": \\\"Каждый участник получит личный разбор на все 45 минут.\\\"}, {\\\"id\\\": \\\"C03\\\", \\\"brief_text\\\": \\\"Человек сейчас работает по одному адресу, менять работу не планирует. Адрес менеджеру неизвестен.\\\", \\\"public_text\\\": \\\"Маршрут до вашей будущей работы.\\\"}, {\\\"id\\\": \\\"C04\\\", \\\"brief_text\\\": \\\"В квартире две комнаты и кухня. Изолированность комнат неизвестна.\\\", \\\"public_text\\\": \\\"Две изолированные комнаты.\\\"}, {\\\"id\\\": \\\"C05\\\", \\\"brief_text\\\": \\\"В образце есть два письма с комментариями.\\\", \\\"public_text\\\": \\\"Посмотрите комментарии и оцените формат разбора.\\\"}, {\\\"id\\\": \\\"C06\\\", \\\"brief_text\\\": \\\"Встреча длится 45 минут и проходит при группе.\\\", \\\"public_text\\\": \\\"Встреча длится 45 минут. Посмотрите программу.\\\"}, {\\\"id\\\": \\\"C07\\\", \\\"brief_text\\\": \\\"На изображении кухня со столом.\\\", \\\"public_text\\\": \\\"Здесь можно собраться за ужином.\\\"}, {\\\"id\\\": \\\"C08\\\", \\\"brief_text\\\": \\\"Маршруты можно сравнить на карте; время пути неизвестно.\\\", \\\"public_text\\\": \\\"Сравним возможные маршруты после выбора ориентира.\\\"}]\"}},{\"id\":\"985a5e54-50e4-42a4-a96c-e4f54c8f5aee\",\"name\":\"Gemini 3.8 Flash\",\"type\":\"@n8n/n8n-nodes-langchain.lmChatGoogleGemini\",\"typeVersion\":1.1,\"position\":[304,336],\"parameters\":{\"modelName\":\"models/gemini-3.8-flash\",\"options\":{\"maxOutputTokens\":12000}}}],\"nodeGroups\":[],\"activeVersion\":null,\"tags\":[],\"meta\":{\"aiBuilderAssisted\":true,\"builderVariant\":\"mcp\"},\"parentFolderId\":null,\"description\":\"Изолированный ручной тест русских текстов: Gemini с образцами и без. Обезличенные брифы. Без публикации и расписаний.\",\"scopes\":[\"execution:reveal\",\"workflow:create\",\"workflow:delete\",\"workflow:disableRedaction\",\"workflow:enableRedaction\",\"workflow:execute\",\"workflow:execute-chat\",\"workflow:export\",\"workflow:import\",\"workflow:list\",\"workflow:move\",\"workflow:publish\",\"workflow:read\",\"workflow:share\",\"workflow:unpublish\",\"workflow:unshare\",\"workflow:update\"],\"canExecute\":true},\"triggerInfo\":\"This workflow has the following trigger(s):\\n\"}"
+      }
+    ],
+    "structuredContent": {
+      "workflow": {
+        "id": "TFErDkSFQ7c1VBvR",
+        "name": "Самолет | редакторская лаборатория v3 | ручной тест",
+        "active": false,
+        "isArchived": false,
+        "versionId": "0bc83b49-3026-4da0-9c3f-4e5a8d26e366",
+        "activeVersionId": null,
+        "triggerCount": 0,
+        "createdAt": "2026-11-15T23:30:28.638Z",
+        "updatedAt": "2026-11-17T22:26:57.259Z",
+        "settings": {
+          "executionOrder": "v1",
+          "availableInMCP": true
+        },
+        "connections": {
+          "Manual editorial test": {
+            "main": [
+              [
+                {
+                  "node": "Editorial batch",
+                  "type": "main",
+                  "index": 0
+                }
+              ]
+            ]
+          },
+          "Gemini 3.8 Flash": {
+            "ai_languageModel": [
+              [
+                {
+                  "node": "Editorial batch",
+                  "type": "ai_languageModel",
+                  "index": 0
+                }
+              ]
+            ]
+          }
+        },
+        "nodes": [
+          {
+            "id": "7e1acdef-c775-445c-a251-b58a5f3acdf9",
+            "name": "Manual editorial test",
+            "type": "n8n-nodes-base.manualTrigger",
+            "typeVersion": 1,
+            "position": [
+              0,
+              112
+            ],
+            "parameters": {}
+          },
+          {
+            "id": "4e1645ec-c4d9-481a-a676-51666729f81d",
+            "name": "Editorial batch",
+            "type": "@n8n/n8n-nodes-langchain.chainLlm",
+            "typeVersion": 1.9,
+            "position": [
+              224,
+              112
+            ],
+            "parameters": {
+              "promptType": "define",
+              "text": "Проверь только фактические утверждения и роли. Не оценивай стиль и не улучшай текст. Для каждой существенной новой характеристики продукта, обещания результата или противоречия роли найди точную цитату в публичном тексте и точную связанную цитату в брифе. Допустимый бытовой сценарий («можно ужинать на кухне») не новая характеристика. «Две комнаты» не доказывает «две изолированные комнаты». Наличие площади или планировки само по себе не доказывает размещение любой мебели. Реплика manager_cue служебная, может быть инструкцией менеджеру, ее не штрафуй за отсутствие прямой речи. Не штрафуй за неуказание необязательного факта.\nВерни только JSON {\"audits\":[{\"id\":\"...\",\"issues\":[{\"copy_quote\":\"точная непустая цитата из публичного текста\",\"brief_quote\":\"точная непустая цитата из brief_text\",\"kind\":\"unsupported_feature или guaranteed_outcome или role_contradiction или unresolved_token\",\"reason\":\"кратко\"}]}]}. Если ошибок нет, issues=[]. Только заданные ID. Нельзя дописывать факты из собственной памяти.\n[{\"id\": \"C01\", \"brief_text\": \"Образец открыт по ссылке-кнопке. Формат файла и способ просмотра не указаны.\", \"public_text\": \"Материал не требует скачивания файлов.\"}, {\"id\": \"C02\", \"brief_text\": \"Занятие длится 45 минут и проходит при группе. Индивидуальное время не указано.\", \"public_text\": \"Каждый участник получит личный разбор на все 45 минут.\"}, {\"id\": \"C03\", \"brief_text\": \"Человек сейчас работает по одному адресу, менять работу не планирует. Адрес менеджеру неизвестен.\", \"public_text\": \"Маршрут до вашей будущей работы.\"}, {\"id\": \"C04\", \"brief_text\": \"В квартире две комнаты и кухня. Изолированность комнат неизвестна.\", \"public_text\": \"Две изолированные комнаты.\"}, {\"id\": \"C05\", \"brief_text\": \"В образце есть два письма с комментариями.\", \"public_text\": \"Посмотрите комментарии и оцените формат разбора.\"}, {\"id\": \"C06\", \"brief_text\": \"Встреча длится 45 минут и проходит при группе.\", \"public_text\": \"Встреча длится 45 минут. Посмотрите программу.\"}, {\"id\": \"C07\", \"brief_text\": \"На изображении кухня со столом.\", \"public_text\": \"Здесь можно собраться за ужином.\"}, {\"id\": \"C08\", \"brief_text\": \"Маршруты можно сравнить на карте; время пути неизвестно.\", \"public_text\": \"Сравним возможные маршруты после выбора ориентира.\"}]"
+            }
+          },
+          {
+            "id": "985a5e54-50e4-42a4-a96c-e4f54c8f5aee",
+            "name": "Gemini 3.8 Flash",
+            "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+            "typeVersion": 1.1,
+            "position": [
+              304,
+              336
+            ],
+            "parameters": {
+              "modelName": "models/gemini-3.8-flash",
+              "options": {
+                "maxOutputTokens": 12000
+              }
+            }
+          }
+        ],
+        "nodeGroups": [],
+        "activeVersion": null,
+        "tags": [],
+        "meta": {
+          "aiBuilderAssisted": true,
+          "builderVariant": "mcp"
+        },
+        "parentFolderId": null,
+        "description": "Изолированный ручной тест русских текстов: Gemini с образцами и без. Обезличенные брифы. Без публикации и расписаний.",
+        "scopes": [
+          "execution:reveal",
+          "workflow:create",
+          "workflow:delete",
+          "workflow:disableRedaction",
+          "workflow:enableRedaction",
+          "workflow:execute",
+          "workflow:execute-chat",
+          "workflow:export",
+          "workflow:import",
+          "workflow:list",
+          "workflow:move",
+          "workflow:publish",
+          "workflow:read",
+          "workflow:share",
+          "workflow:unpublish",
+          "workflow:unshare",
+          "workflow:update"
+        ],
+        "canExecute": true
+      },
+      "triggerInfo": "This workflow has the following trigger(s):\n"
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

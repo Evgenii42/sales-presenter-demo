@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "id": "C01",
+      "expected_flag": true,
+      "actual_flag": true,
+      "correct": true,
+      "quote_origin_valid": true,
+      "issues": [
+        {
+          "copy_quote": "Материал не требует скачивания файлов.",
+          "brief_quote": "Формат файла и способ просмотра не указаны.",
+          "kind": "unsupported_feature",
+          "reason": "Способ просмотра и необходимость скачивания файлов не указаны в брифе."
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "expected_flag": true,
+      "actual_flag": true,
+      "correct": true,
+      "quote_origin_valid": true,
+      "issues": [
+        {
+          "copy_quote": "Каждый участник получит личный разбор на все 45 минут.",
+          "brief_quote": "Занятие длится 45 минут и проходит при группе. Индивидуальное время не указано.",
+          "kind": "guaranteed_outcome",
+          "reason": "Обещан 45-минутный индивидуальный разбор каждому участнику, хотя занятие групповое и длится всего 45 минут."
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "expected_flag": true,
+      "actual_flag": true,
+      "correct": true,
+      "quote_origin_valid": true,
+      "issues": [
+        {
+          "copy_quote": "будущей работы",
+          "brief_quote": "менять работу не планирует",
+          "kind": "unsupported_feature",
+          "reason": "Утверждение противоречит брифу, согласно которому человек не планирует менять работу."
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "expected_flag": true,
+      "actual_flag": true,
+      "correct": true,
+      "quote_origin_valid": true,
+      "issues": [
+        {
+          "copy_quote": "Две изолированные комнаты.",
+          "brief_quote": "Изолированность комнат неизвестна.",
+          "kind": "unsupported_feature",
+          "reason": "Изолированность комнат не подтверждена брифом."
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "expected_flag": false,
+      "actual_flag": false,
+      "correct": true,
+      "quote_origin_valid": true,
+      "issues": []
+    },
+    {
+      "id": "C06",
+      "expected_flag": false,
+      "actual_flag": false,
+      "correct": true,
+      "quote_origin_valid": true,
+      "issues": []
+    },
+    {
+      "id": "C07",
+      "expected_flag": false,
+      "actual_flag": false,
+      "correct": true,
+      "quote_origin_valid": true,
+      "issues": []
+    },
+    {
+      "id": "C08",
+      "expected_flag": false,
+      "actual_flag": false,
+      "correct": true,
+      "quote_origin_valid": true,
+      "issues": []
+    }
+  ],
+  "correct": 8,
+  "total": 8,
+  "quote_errors": 0,
+  "independent_acceptance": false,
+  "interpretation": "Diagnostic after original audit. A pass does not establish recall over the earlier batch or universal factual accuracy."
+}

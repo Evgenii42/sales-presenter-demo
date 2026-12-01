@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "author_prompt_hashes": [
+    {
+      "split": "development",
+      "arm": "atomic",
+      "hash_matches": true
+    },
+    {
+      "split": "development",
+      "arm": "atomic_example",
+      "hash_matches": true
+    },
+    {
+      "split": "fresh",
+      "arm": "full_phrase",
+      "hash_matches": true
+    },
+    {
+      "split": "fresh",
+      "arm": "atomic_example",
+      "hash_matches": true
+    }
+  ],
+  "selection_preceded_fresh_prompt": true,
+  "figma_slides": 15,
+  "figma_text_layers": 216,
+  "source_hyperlinks": 9,
+  "figma_layout_issues": 0,
+  "local_matched_settings_verified": true,
+  "invalid_schema_attempt_excluded": true,
+  "local_servers_stopped": true,
+  "atomic_boundary_checks": 6,
+  "legacy_boundary_checks": 11,
+  "new_runner_live_call_passed": true,
+  "independent_quality_acceptance": false,
+  "human_team_approval": false
+}

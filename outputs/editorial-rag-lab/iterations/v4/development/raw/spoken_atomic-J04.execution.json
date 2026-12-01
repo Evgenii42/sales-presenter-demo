@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2497142\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T00:46:40.591Z\",\"stoppedAt\":\"2026-11-16T00:46:57.543Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794790000612,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":16930,\"metadata\":{\"tracing\":{\"llm.tokens.in\":629,\"llm.tokens.out\":138,\"llm.tokens.total\":767,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"{\\\"answers\\\":[{\\\"id\\\":\\\"J04\\\",\\\"title\\\":\\\"Вечер двух жильцов\\\",\\\"text\\\":\\\"Представьте этот вечер: один жилец возвращается с учебы и идет ужинать на кухню. Второй жилец в это время спокойно читает в своей комнате. Позже каждый расходится спать по отдельным комнатам, чтобы набраться сил перед следующим днем.\\\",\\\"captions\\\":[\\\"Читать книгу и отдыхать отдельно от соседа\\\",\\\"Отдыхать и спать в отдельной комнате\\\",\\\"Поужинать после учебы\\\"],\\\"manager_cue\\\":\\\"Давайте составим список подготовки квартиры для двух жильцов и посмотрим реальные планировки.\\\"}]}\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794790000581,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"7b71b617564331e64a3e00c6551a474a7e582be1ba78843e6b90e9bb8ce34be9\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2497142",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T00:46:40.591Z",
+        "stoppedAt": "2026-11-16T00:46:57.543Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794790000612,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 16930,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 629,
+                    "llm.tokens.out": 138,
+                    "llm.tokens.total": 767,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "{\"answers\":[{\"id\":\"J04\",\"title\":\"Вечер двух жильцов\",\"text\":\"Представьте этот вечер: один жилец возвращается с учебы и идет ужинать на кухню. Второй жилец в это время спокойно читает в своей комнате. Позже каждый расходится спать по отдельным комнатам, чтобы набраться сил перед следующим днем.\",\"captions\":[\"Читать книгу и отдыхать отдельно от соседа\",\"Отдыхать и спать в отдельной комнате\",\"Поужинать после учебы\"],\"manager_cue\":\"Давайте составим список подготовки квартиры для двух жильцов и посмотрим реальные планировки.\"}]}"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794790000581,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "7b71b617564331e64a3e00c6551a474a7e582be1ba78843e6b90e9bb8ce34be9"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

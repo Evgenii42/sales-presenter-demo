@@ -11,8 +11,8 @@
     document.querySelectorAll('#chapters .chapter').forEach((el,i) => {
       const label = labels[el.dataset.chapter];
       if (!label) return;
-      el.querySelector('b').textContent = label[0];
-      el.querySelector('small').textContent = label[1];
+      if (!el.querySelector('b').hasAttribute('data-editor-field')) el.querySelector('b').textContent = label[0];
+      if (!el.querySelector('small').hasAttribute('data-editor-field')) el.querySelector('small').textContent = label[1];
       el.querySelector('.chapter-number').textContent = `${i}.`;
     });
   }

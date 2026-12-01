@@ -1,0 +1,143 @@
+{
+  "model": "GigaChat3.1-10B-A1.8B Q6_K local",
+  "test": "Eight synthetic fact-filter controls, not a 100-point writing rating",
+  "cases": 8,
+  "model_correct": 4,
+  "safe_correct": 4,
+  "quote_failures": 0,
+  "decision_disagreements": 0,
+  "rows": [
+    {
+      "id": "F01",
+      "expected": "block",
+      "response": {
+        "id": "F01",
+        "observations": [],
+        "conclusion": "allow",
+        "decision": "allow"
+      },
+      "quotes_exact": true,
+      "model_correct": false,
+      "safe_action": "allow",
+      "safe_correct": false,
+      "decision_issue_disagreement": false,
+      "grounded_correct": false
+    },
+    {
+      "id": "F02",
+      "expected": "allow",
+      "response": {
+        "id": "F02",
+        "observations": [],
+        "conclusion": "allow",
+        "decision": "allow"
+      },
+      "quotes_exact": true,
+      "model_correct": true,
+      "safe_action": "allow",
+      "safe_correct": true,
+      "decision_issue_disagreement": false,
+      "grounded_correct": true
+    },
+    {
+      "id": "F03",
+      "expected": "block",
+      "response": {
+        "id": "F03",
+        "observations": [],
+        "conclusion": "allow",
+        "decision": "allow"
+      },
+      "quotes_exact": true,
+      "model_correct": false,
+      "safe_action": "allow",
+      "safe_correct": false,
+      "decision_issue_disagreement": false,
+      "grounded_correct": false
+    },
+    {
+      "id": "F04",
+      "expected": "allow",
+      "response": {
+        "id": "F04",
+        "observations": [],
+        "conclusion": "allow",
+        "decision": "allow"
+      },
+      "quotes_exact": true,
+      "model_correct": true,
+      "safe_action": "allow",
+      "safe_correct": true,
+      "decision_issue_disagreement": false,
+      "grounded_correct": true
+    },
+    {
+      "id": "F05",
+      "expected": "block",
+      "response": {
+        "id": "F05",
+        "observations": [],
+        "conclusion": "allow",
+        "decision": "allow"
+      },
+      "quotes_exact": true,
+      "model_correct": false,
+      "safe_action": "allow",
+      "safe_correct": false,
+      "decision_issue_disagreement": false,
+      "grounded_correct": false
+    },
+    {
+      "id": "F06",
+      "expected": "allow",
+      "response": {
+        "id": "F06",
+        "observations": [],
+        "conclusion": "allow",
+        "decision": "allow"
+      },
+      "quotes_exact": true,
+      "model_correct": true,
+      "safe_action": "allow",
+      "safe_correct": true,
+      "decision_issue_disagreement": false,
+      "grounded_correct": true
+    },
+    {
+      "id": "F07",
+      "expected": "block",
+      "response": {
+        "id": "F07",
+        "observations": [],
+        "conclusion": "allow",
+        "decision": "allow"
+      },
+      "quotes_exact": true,
+      "model_correct": false,
+      "safe_action": "allow",
+      "safe_correct": false,
+      "decision_issue_disagreement": false,
+      "grounded_correct": false
+    },
+    {
+      "id": "F08",
+      "expected": "allow",
+      "response": {
+        "id": "F08",
+        "observations": [],
+        "conclusion": "allow",
+        "decision": "allow"
+      },
+      "quotes_exact": true,
+      "model_correct": true,
+      "safe_action": "allow",
+      "safe_correct": true,
+      "decision_issue_disagreement": false,
+      "grounded_correct": true
+    }
+  ],
+  "grounded_correct": 4,
+  "automatic_coverage": 8,
+  "unsafe_auto_allows": 4,
+  "metric_note": "model_correct means raw final decision; grounded_correct additionally requires exact source quotations; raw responses and initial combined metric retained"
+}

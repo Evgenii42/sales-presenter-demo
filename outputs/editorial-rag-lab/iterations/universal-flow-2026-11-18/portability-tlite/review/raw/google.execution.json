@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2532365\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T20:03:14.575Z\",\"stoppedAt\":\"2026-11-17T20:03:22.375Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794945794588,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":7787,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2874,\"llm.tokens.out\":767,\"llm.tokens.total\":3641,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\\"reviews\\\":[{\\\"id\\\":\\\"U01\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[23,18,18,14,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Отличный естественный тон, точное распределение ролей по комнатам и корректные подписи к визуальным объектам.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[17,14,13,11,9,7],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Слишком рубленый телеграфный синтаксис; реплика менеджера похожа на внутреннюю инструкцию, а не на живую речь.\\\"}],\\\"preferred\\\":\\\"A\\\",\\\"why\\\":\\\"Вариант A звучит тепло и убедительно для семейной аудитории, соблюдает все ограничения и логично ведет к сценариям жизни.\\\"},{\\\"id\\\":\\\"U05\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[24,19,19,14,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Четкая структура первого экрана лендинга: понятна суть услуги, результат и прозрачный следующий шаг без лишних обязательств.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[15,12,11,10,8,6],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":false,\\\"reason\\\":\\\"Грубая грамматическая несогласованность («замечания по разбор 3 страниц») и тавтология с дублированием факта.\\\"}],\\\"preferred\\\":\\\"A\\\",\\\"why\\\":\\\"Вариант A написан грамотным деловым языком и точно укладывается в задачу первого экрана b2b-лендинга, в отличие от сырого и несогласованного варианта B.\\\"},{\\\"id\\\":\\\"U09\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[24,19,19,14,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Аккуратное follow-up письмо: напоминает о запросе, четко раскрывает регламент встречи и дает прямую ссылку на программу.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[18,13,12,11,9,7],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":false,\\\"reason\\\":\\\"Сухой текст с резким акцентом («без лишних вопросов», «это не персональный разбор»), а в manager_cue утекли служебные инструкции.\\\"}],\\\"preferred\\\":\\\"A\\\",\\\"why\\\":\\\"Вариант A выдерживает вежливую профессиональную тональность письма и дает читателю всю необходимую информацию для принятия решения.\\\"},{\\\"id\\\":\\\"U12\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[23,18,17,13,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Хорошие поясняющие подписи, точно привязанные к объектам сравнения, и плавный переход к программе обучения.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[20,15,14,11,8,7],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":false,\\\"reason\\\":\\\"В manager_cue случайно попали служебные редакторские рассуждения о фактах брифа вместо реплики/подводки.\\\"}],\\\"preferred\\\":\\\"A\\\",\\\"why\\\":\\\"Вариант A качественно выполняет функцию учебных подписей к схеме и не содержит мета-комментариев в полях текста.\\\"}]}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794945794566,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"fdbcf5033aa1efa6dae62e21a463eb5aebe53962d68a4e2734faa2e786a03b88\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2532365",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T20:03:14.575Z",
+        "stoppedAt": "2026-11-17T20:03:22.375Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794945794588,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 7787,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2874,
+                    "llm.tokens.out": 767,
+                    "llm.tokens.total": 3641,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\"reviews\":[{\"id\":\"U01\",\"variants\":[{\"label\":\"A\",\"scores\":[23,18,18,14,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Отличный естественный тон, точное распределение ролей по комнатам и корректные подписи к визуальным объектам.\"},{\"label\":\"B\",\"scores\":[17,14,13,11,9,7],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Слишком рубленый телеграфный синтаксис; реплика менеджера похожа на внутреннюю инструкцию, а не на живую речь.\"}],\"preferred\":\"A\",\"why\":\"Вариант A звучит тепло и убедительно для семейной аудитории, соблюдает все ограничения и логично ведет к сценариям жизни.\"},{\"id\":\"U05\",\"variants\":[{\"label\":\"A\",\"scores\":[24,19,19,14,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Четкая структура первого экрана лендинга: понятна суть услуги, результат и прозрачный следующий шаг без лишних обязательств.\"},{\"label\":\"B\",\"scores\":[15,12,11,10,8,6],\"hard_fail\":false,\"ready_without_rewrite\":false,\"reason\":\"Грубая грамматическая несогласованность («замечания по разбор 3 страниц») и тавтология с дублированием факта.\"}],\"preferred\":\"A\",\"why\":\"Вариант A написан грамотным деловым языком и точно укладывается в задачу первого экрана b2b-лендинга, в отличие от сырого и несогласованного варианта B.\"},{\"id\":\"U09\",\"variants\":[{\"label\":\"A\",\"scores\":[24,19,19,14,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Аккуратное follow-up письмо: напоминает о запросе, четко раскрывает регламент встречи и дает прямую ссылку на программу.\"},{\"label\":\"B\",\"scores\":[18,13,12,11,9,7],\"hard_fail\":false,\"ready_without_rewrite\":false,\"reason\":\"Сухой текст с резким акцентом («без лишних вопросов», «это не персональный разбор»), а в manager_cue утекли служебные инструкции.\"}],\"preferred\":\"A\",\"why\":\"Вариант A выдерживает вежливую профессиональную тональность письма и дает читателю всю необходимую информацию для принятия решения.\"},{\"id\":\"U12\",\"variants\":[{\"label\":\"A\",\"scores\":[23,18,17,13,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Хорошие поясняющие подписи, точно привязанные к объектам сравнения, и плавный переход к программе обучения.\"},{\"label\":\"B\",\"scores\":[20,15,14,11,8,7],\"hard_fail\":false,\"ready_without_rewrite\":false,\"reason\":\"В manager_cue случайно попали служебные редакторские рассуждения о фактах брифа вместо реплики/подводки.\"}],\"preferred\":\"A\",\"why\":\"Вариант A качественно выполняет функцию учебных подписей к схеме и не содержит мета-комментариев в полях текста.\"}]}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794945794566,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "fdbcf5033aa1efa6dae62e21a463eb5aebe53962d68a4e2734faa2e786a03b88"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

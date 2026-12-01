@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2499695\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T03:53:30.613Z\",\"stoppedAt\":\"2026-11-16T03:53:51.584Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794801210625,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":20959,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2546,\"llm.tokens.out\":1305,\"llm.tokens.total\":3851,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"N05\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 18, 18, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Четкий лаконичный текст строго в рамках брифа. Подписи аккуратные, реплика менеджера естественная и без запрещенных вопросов.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [10, 8, 8, 8, 2, 4],\\n          \\\"hard_fail\\\": true,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грубые нарушения: превышен лимит 50 слов (в тексте 86 слов), прямо нарушен запрет на описание действий менеджера («на автомобильном слое я отмечаю точку... и нажимаю»), грамматический сбой в первой фразе («Вы показываю»).\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"C\\\",\\n          \\\"scores\\\": [23, 19, 18, 14, 8, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Отличная связность и полное отражение ситуации, однако в manager_cue вставлена мета-инструкция («Скажите: ... Домашний адрес повторно не спрашивайте»), что снижает оценку за подачу реплики.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"D\\\",\\n          \\\"scores\\\": [15, 12, 12, 10, 5, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Весь бриф скопирован в заголовок. Основной текст оформлен как прямая речь в кавычках. Реплика менеджера сформулирована не прямой речью, а сухим описанием действия.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"E\\\",\\n          \\\"scores\\\": [18, 14, 14, 11, 6, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"В manager_cue дана инструкция инфинитивом вместо готовой устной реплики. В тексте искусственная разбивка через «Переход:».\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A соблюдает все формальные лимиты и запреты, дает естественную устную реплику и чистые подписи к слоям без шероховатостей и мета-разметки.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"N06\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [16, 12, 12, 11, 4, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Бриф полностью скопирован в заголовок. Подписи не соответствуют объектам на изображениях (контур второй комнаты и схема прохода внутри нее).\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [23, 19, 19, 14, 9, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Отличная проработка бытовой ситуации (моделирование, раскладывание деталей), корректное упоминание параметров учебного плана (две комнаты, отдельная кухня) и точные подписи к изображениям. В manager_cue есть небольшая служебная приписка, но сама реплика готова к произнесению.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"C\\\",\\n          \\\"scores\\\": [16, 12, 11, 11, 6, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Вторая подпись противоречит брифу: заявляет «план квартиры с размерами комнат и проходов», хотя по брифу там схема прохода без известных размеров. Неверный термин «учебная комната».\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"D\\\",\\n          \\\"scores\\\": [18, 14, 13, 11, 6, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Сухое изложение с рубленым «Переход:». Вместо реплики менеджера приведена инструкция («предложить сразу проверить...»).\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"E\\\",\\n          \\\"scores\\\": [17, 12, 12, 10, 6, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Слишком короткий текст без связки с последующей проверкой размеров. В manager_cue допущена опечатка («перейдм») и не закрыта кавычка.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B лучше всех раскрывает жизненный сценарий с моделированием, безупречно связывает его с проверкой размеров и точно описывает оба графических объекта в подписях.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794801210605,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"15a6ad2ce980f4900dfaa414c954d52a86545a5d8afd02a983a72ce47609abb9\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2499695",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T03:53:30.613Z",
+        "stoppedAt": "2026-11-16T03:53:51.584Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794801210625,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 20959,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2546,
+                    "llm.tokens.out": 1305,
+                    "llm.tokens.total": 3851,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"N05\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 18, 18, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Четкий лаконичный текст строго в рамках брифа. Подписи аккуратные, реплика менеджера естественная и без запрещенных вопросов.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [10, 8, 8, 8, 2, 4],\n          \"hard_fail\": true,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грубые нарушения: превышен лимит 50 слов (в тексте 86 слов), прямо нарушен запрет на описание действий менеджера («на автомобильном слое я отмечаю точку... и нажимаю»), грамматический сбой в первой фразе («Вы показываю»).\"\n        },\n        {\n          \"label\": \"C\",\n          \"scores\": [23, 19, 18, 14, 8, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Отличная связность и полное отражение ситуации, однако в manager_cue вставлена мета-инструкция («Скажите: ... Домашний адрес повторно не спрашивайте»), что снижает оценку за подачу реплики.\"\n        },\n        {\n          \"label\": \"D\",\n          \"scores\": [15, 12, 12, 10, 5, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Весь бриф скопирован в заголовок. Основной текст оформлен как прямая речь в кавычках. Реплика менеджера сформулирована не прямой речью, а сухим описанием действия.\"\n        },\n        {\n          \"label\": \"E\",\n          \"scores\": [18, 14, 14, 11, 6, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"В manager_cue дана инструкция инфинитивом вместо готовой устной реплики. В тексте искусственная разбивка через «Переход:».\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A соблюдает все формальные лимиты и запреты, дает естественную устную реплику и чистые подписи к слоям без шероховатостей и мета-разметки.\"\n    },\n    {\n      \"id\": \"N06\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [16, 12, 12, 11, 4, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Бриф полностью скопирован в заголовок. Подписи не соответствуют объектам на изображениях (контур второй комнаты и схема прохода внутри нее).\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [23, 19, 19, 14, 9, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Отличная проработка бытовой ситуации (моделирование, раскладывание деталей), корректное упоминание параметров учебного плана (две комнаты, отдельная кухня) и точные подписи к изображениям. В manager_cue есть небольшая служебная приписка, но сама реплика готова к произнесению.\"\n        },\n        {\n          \"label\": \"C\",\n          \"scores\": [16, 12, 11, 11, 6, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Вторая подпись противоречит брифу: заявляет «план квартиры с размерами комнат и проходов», хотя по брифу там схема прохода без известных размеров. Неверный термин «учебная комната».\"\n        },\n        {\n          \"label\": \"D\",\n          \"scores\": [18, 14, 13, 11, 6, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Сухое изложение с рубленым «Переход:». Вместо реплики менеджера приведена инструкция («предложить сразу проверить...»).\"\n        },\n        {\n          \"label\": \"E\",\n          \"scores\": [17, 12, 12, 10, 6, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Слишком короткий текст без связки с последующей проверкой размеров. В manager_cue допущена опечатка («перейдм») и не закрыта кавычка.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B лучше всех раскрывает жизненный сценарий с моделированием, безупречно связывает его с проверкой размеров и точно описывает оба графических объекта в подписях.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794801210605,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "15a6ad2ce980f4900dfaa414c954d52a86545a5d8afd02a983a72ce47609abb9"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

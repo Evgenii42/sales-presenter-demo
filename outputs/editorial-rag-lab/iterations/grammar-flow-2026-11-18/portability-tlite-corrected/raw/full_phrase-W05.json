@@ -1,0 +1,185 @@
+{
+  "model": "T-lite-it-2.1 Q6_K local",
+  "system": "Ты русский писатель и сценарист, который помогает человеку выбрать жилье. Пишешь готовый текст для человека, а не отчет редактору. Умеешь рассказывать через небольшие бытовые события. Точность фактов обязательна. Используй только сообщение; инструменты, файлы и другие сессии запрещены.",
+  "prompt_sha256": "bdb005d5a62503e64e183e6abf49231534759fe5fef07a2b851060af72e33fa3",
+  "settings": {
+    "temperature": 0.6,
+    "seed": 11,
+    "max_tokens": 1700,
+    "response_format": {
+      "type": "json_schema",
+      "json_schema": {
+        "name": "editorial",
+        "strict": true,
+        "schema": {
+          "type": "object",
+          "properties": {
+            "answers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "const": "W05"
+                  },
+                  "title": {
+                    "type": "string",
+                    "pattern": "^[А-Яа-яA-Za-z0-9 «»„“”!?.,:;()/%+№{}_-]*$"
+                  },
+                  "body": {
+                    "type": "string",
+                    "pattern": "^[А-Яа-яA-Za-z0-9 «»„“”!?.,:;()/%+№{}_-]*$"
+                  },
+                  "cta": {
+                    "type": "string",
+                    "pattern": "^[А-Яа-яA-Za-z0-9 «»„“”!?.,:;()/%+№{}_-]*$"
+                  },
+                  "captions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[А-Яа-яA-Za-z0-9 «»„“”!?.,:;()/%+№{}_-]*$"
+                    },
+                    "minItems": 0,
+                    "maxItems": 0
+                  },
+                  "manager_cue": {
+                    "type": "string",
+                    "pattern": "^[А-Яа-яA-Za-z0-9 «»„“”!?.,:;()/%+№{}_-]*$"
+                  }
+                },
+                "required": [
+                  "id",
+                  "title",
+                  "body",
+                  "cta",
+                  "captions",
+                  "manager_cue"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 1
+            }
+          },
+          "required": [
+            "answers"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "presence_penalty": 1.0,
+    "transport": "native"
+  },
+  "seconds": 6.484,
+  "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 115
+  },
+  "raw": {
+    "index": 0,
+    "content": "{\n  \"answers\": [\n    {\n      \"id\": \"W05\",\n      \"title\": \"Сравните путь до дома и работы\",\n      \"body\": \"Маршруты можно сравнить на карте без адреса. Укажите ориентир рядом с местом работы.\",\n      \"cta\": \"Отметьте точку у себя\",\n      \"captions\": [],\n      \"manager_cue\": \"Пользователь не меняет работу, запрос на ориентир рядом с текущим адресом. Сравнение маршрутов доступно через карту без точных данных.\"\n    }\n  ]\n}",
+    "tokens": [],
+    "id_slot": 0,
+    "stop": true,
+    "model": "C:\\Users\\ZEA\\.cache\\samolet-editorial-lab\\models\\T-lite-it-2.1-Q6_K.gguf",
+    "tokens_predicted": 115,
+    "tokens_evaluated": 748,
+    "generation_settings": {
+      "seed": 11,
+      "temperature": 0.6000000238418579,
+      "dynatemp_range": 0.0,
+      "dynatemp_exponent": 1.0,
+      "top_k": 20,
+      "top_p": 0.800000011920929,
+      "min_p": 0.05000000074505806,
+      "top_n_sigma": -1.0,
+      "xtc_probability": 0.0,
+      "xtc_threshold": 0.10000000149011612,
+      "typical_p": 1.0,
+      "repeat_last_n": 64,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 1.0,
+      "frequency_penalty": 0.0,
+      "dry_multiplier": 0.0,
+      "dry_base": 1.75,
+      "dry_allowed_length": 2,
+      "dry_penalty_last_n": 64,
+      "dry_sequence_breakers": [
+        "\n",
+        ":",
+        "\"",
+        "*"
+      ],
+      "mirostat": 0,
+      "mirostat_tau": 5.0,
+      "mirostat_eta": 0.10000000149011612,
+      "adaptive_target": -1.0,
+      "adaptive_decay": 0.8999999761581421,
+      "stop": [],
+      "max_tokens": 1700,
+      "n_predict": 1700,
+      "n_keep": 0,
+      "n_discard": 0,
+      "ignore_eos": false,
+      "stream": false,
+      "logit_bias": [],
+      "n_probs": 0,
+      "min_keep": 0,
+      "grammar": "answers ::= \"[\" space answers-item  space \"]\"\nanswers-item ::= \"{\" space answers-item-id-kv \",\" space answers-item-title-kv \",\" space answers-item-body-kv \",\" space answers-item-cta-kv \",\" space answers-item-captions-kv \",\" space answers-item-manager-cue-kv space \"}\"\nanswers-item-body ::= \"\\\"\" ([А-Яа-яA-Za-z0-9 «»„“”!?.,:;()/%+№{}_-]*) \"\\\"\"\nanswers-item-body-kv ::= \"\\\"body\\\"\" space \":\" space answers-item-body\nanswers-item-captions ::= \"[\" space  space \"]\"\nanswers-item-captions-item ::= \"\\\"\" ([А-Яа-яA-Za-z0-9 «»„“”!?.,:;()/%+№{}_-]*) \"\\\"\"\nanswers-item-captions-kv ::= \"\\\"captions\\\"\" space \":\" space answers-item-captions\nanswers-item-cta ::= \"\\\"\" ([А-Яа-яA-Za-z0-9 «»„“”!?.,:;()/%+№{}_-]*) \"\\\"\"\nanswers-item-cta-kv ::= \"\\\"cta\\\"\" space \":\" space answers-item-cta\nanswers-item-id ::= \"\\\"W05\\\"\"\nanswers-item-id-kv ::= \"\\\"id\\\"\" space \":\" space answers-item-id\nanswers-item-manager-cue ::= \"\\\"\" ([А-Яа-яA-Za-z0-9 «»„“”!?.,:;()/%+№{}_-]*) \"\\\"\"\nanswers-item-manager-cue-kv ::= \"\\\"manager_cue\\\"\" space \":\" space answers-item-manager-cue\nanswers-item-title ::= \"\\\"\" ([А-Яа-яA-Za-z0-9 «»„“”!?.,:;()/%+№{}_-]*) \"\\\"\"\nanswers-item-title-kv ::= \"\\\"title\\\"\" space \":\" space answers-item-title\nanswers-kv ::= \"\\\"answers\\\"\" space \":\" space answers\nroot ::= \"{\" space answers-kv space \"}\"\nspace ::= | \" \" | \"\\n\"{1,2} [ \\t]{0,20}\n",
+      "grammar_lazy": false,
+      "grammar_triggers": [],
+      "preserved_tokens": [],
+      "chat_format": "Content-only",
+      "reasoning_format": "deepseek",
+      "reasoning_in_content": false,
+      "generation_prompt": "",
+      "samplers": [
+        "penalties",
+        "dry",
+        "top_n_sigma",
+        "top_k",
+        "typ_p",
+        "top_p",
+        "min_p",
+        "xtc",
+        "temperature"
+      ],
+      "speculative.types": "none",
+      "timings_per_token": false,
+      "post_sampling_probs": false,
+      "backend_sampling": false,
+      "lora": []
+    },
+    "prompt": "<|im_start|>system\nТы русский писатель и сценарист, который помогает человеку выбрать жилье. Пишешь готовый текст для человека, а не отчет редактору. Умеешь рассказывать через небольшие бытовые события. Точность фактов обязательна. Используй только сообщение; инструменты, файлы и другие сессии запрещены.<|im_end|>\n<|im_start|>user\nТы пишешь для человека, который принимает решение, а не для рекламного конкурса. Дай ему основание сделать следующий шаг.\nИз reader и decision выбери одну главную мысль экрана. Различай покупателя, пользователя и будущего жильца. Известную цель не выясняй заново.\nПокажи, что изменится для человека благодаря доступному действию, и свяжи это с разрешенным фактом. Возможный сценарий назови возможным; не превращай его в обещание результата. Не перечисляй все факты ради полноты.\nСоблюдай форму канала: живая сцена нужна рассказу о жизни, а письмо и первый экран могут объяснять предложение прямо. Не навязывай всем структуру рассказа.\nУбери общие слова, если из них нельзя понять предложение или действие. Оставь короткий связный текст с естественным русским порядком слов. Не начинай автоматически с «Представьте».\nПроверь противоречия роли, фактов и визуала перед ответом; самопроверку в ответ не включай. Не подменяй решение читателя перечнем проверок менеджера.\nВерни только JSON {\"answers\":[{\"id\":\"...\",\"title\":\"...\",\"body\":\"...\",\"cta\":\"...\",\"captions\":[{\"object_id\":\"...\",\"text\":\"...\"}],\"manager_cue\":\"...\"}]}.\nВсе ID обязательны. Заголовок до 12 слов; CTA до 7 слов. body соответствует лимиту канала. Для канала captions body 15..45 слов, каждая подпись до 14 слов; для остальных подпись до 14 слов.\nПодпись нужна ровно для каждого объекта в visual_objects. Если объектов нет, captions=[]. manager_cue до 35 слов, это закрытая рабочая реплика, для писем и лендинга может быть пустой.\nЕсли используешь точную характеристику из facts, поставь ее токен {{F1}}, {{F2}} и т.д. Токен будет заменен кодом на exact. Не изменяй токен и не создавай свой. Не пиши цифры вне токенов. Факты не обязательно перечислять все. Не используй букву ё и длинное тире.\nЗадания:\n[{\"id\": \"W05\", \"channel\": \"email\", \"domain\": \"housing\", \"reader\": \"На встрече человек подтвердил, что сейчас работает по одному адресу. Менеджер еще не знает этот адрес; место работы менять не планируют.\", \"decision\": \"Получить удобный ориентир для сравнения маршрутов без требования точного адреса.\", \"facts\": {\"F1\": {\"exact\": \"маршруты можно сравнить на карте\", \"source\": \"synthetic fixture, not a real offer\", \"status\": \"allowed_for_test\"}}, \"next_action\": \"Предложить ответить с ориентиром рядом с работой.\", \"visual_objects\": [], \"unknowns\": [\"Время дороги, точный адрес, пробки\"], \"notes\": \"Не говорить о будущей работе и не утверждать, что маршруты уже рассчитаны.\", \"adapter\": {\"purpose\": \"Короткое письмо после уже состоявшегося разговора.\", \"shape\": \"Узнаваемый контекст, полезное продолжение и одно понятное действие. Не повторяй знакомство и не выдумывай вложение.\", \"words\": [35, 75]}}]<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+    "has_new_line": true,
+    "truncated": false,
+    "stop_type": "eos",
+    "stopping_word": "",
+    "tokens_cached": 862,
+    "timings": {
+      "cache_n": 515,
+      "prompt_n": 233,
+      "prompt_ms": 98.187,
+      "prompt_per_token_ms": 0.42140343347639486,
+      "prompt_per_second": 2373.022905272592,
+      "predicted_n": 115,
+      "predicted_ms": 6355.322,
+      "predicted_per_token_ms": 55.748438596491226,
+      "predicted_per_second": 17.937722116991083
+    }
+  },
+  "parsed": {
+    "answers": [
+      {
+        "id": "W05",
+        "title": "Сравните путь до дома и работы",
+        "body": "Маршруты можно сравнить на карте без адреса. Укажите ориентир рядом с местом работы.",
+        "cta": "Отметьте точку у себя",
+        "captions": [],
+        "manager_cue": "Пользователь не меняет работу, запрос на ориентир рядом с текущим адресом. Сравнение маршрутов доступно через карту без точных данных."
+      }
+    ]
+  }
+}

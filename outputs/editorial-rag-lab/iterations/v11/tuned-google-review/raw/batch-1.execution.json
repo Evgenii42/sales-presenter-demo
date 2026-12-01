@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2500078\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T04:21:15.843Z\",\"stoppedAt\":\"2026-11-16T04:21:24.725Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794802875853,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":8868,\"metadata\":{\"tracing\":{\"llm.tokens.in\":1799,\"llm.tokens.out\":1023,\"llm.tokens.total\":2822,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"N03\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 19, 15, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Полностью соблюдены все вводные: учебный план, трое членов семьи, вечернее завершение игры, дилемма (работа или родственники), отсутствие решения за клиента. Капшены точно привязаны к заданному порядку и точкам, укладываются в лимит. Вопрос менеджера естественный и корректный.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [12, 11, 10, 10, 4, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грубые логические и стилистические сбои: «вы с мужем... вы с женой», мета-текст из брифа просочился прямо в текст для клиента («Не добавляйте четвертую комнату...», «Мебель не включена»), упомянута запрещенная опция тишины.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"C\\\",\\n          \\\"scores\\\": [18, 12, 12, 12, 5, 7],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Нарушена фабула: действие начинается утром, игнорируется учебный план (описан вход в реальную квартиру), пропущена суть выбора третьей комнаты (работа или гости). Капшены не раскрывают контекст.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A безупречно выполнил бриф: выдержаны все технические ограничения (учебный план, отдельная кухня, 3 комнаты), порядок подписей и живая человеческая ситуация без навязывания решения. Вариант B содержит внутренние противоречия и служебные фразы брифа в тексте, а C упустил ключевые условия.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"N04\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [16, 12, 12, 11, 6, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"В текст попали менеджерские реплики от третьего лица («Спросите: Какое дело...»), речевая связность нарушена («Сидим у двери его дома»). Опечатка в manager_cue («подтверждите»).\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [17, 13, 13, 12, 6, 7],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Сцена склеена механически из формулировок брифа («Отец и покупатель разговаривают у двери во время визита»). Подписи к иллюстрациям абстрактные и поучающие, оторваны от визуального ряда с книгой и дверью.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"C\\\",\\n          \\\"scores\\\": [24, 19, 19, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Отличная, тактичная подача: ровно 49 слов в сцене, точно соблюдены лимиты подписей (8 и 7 слов), подписи строго описывают визуальный ряд. Менеджерская реплика деликатно фиксирует автономию отца и задает правильный открытый вопрос.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"C\\\",\\n      \\\"why\\\": \\\"Вариант C превосходно уложился в объем (до 50 слов), создал уважительную атмосферу без гиперопеки и точно связал подписи с иллюстрациями. Варианты A и B механически копируют формулировки брифа и страдают стилистическими сбоями.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794802875835,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"81994cdd6692d67814b65579143e70415c64ac1232fd212d02a763345f409326\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2500078",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T04:21:15.843Z",
+        "stoppedAt": "2026-11-16T04:21:24.725Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794802875853,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 8868,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 1799,
+                    "llm.tokens.out": 1023,
+                    "llm.tokens.total": 2822,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"N03\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 19, 15, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Полностью соблюдены все вводные: учебный план, трое членов семьи, вечернее завершение игры, дилемма (работа или родственники), отсутствие решения за клиента. Капшены точно привязаны к заданному порядку и точкам, укладываются в лимит. Вопрос менеджера естественный и корректный.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [12, 11, 10, 10, 4, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грубые логические и стилистические сбои: «вы с мужем... вы с женой», мета-текст из брифа просочился прямо в текст для клиента («Не добавляйте четвертую комнату...», «Мебель не включена»), упомянута запрещенная опция тишины.\"\n        },\n        {\n          \"label\": \"C\",\n          \"scores\": [18, 12, 12, 12, 5, 7],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Нарушена фабула: действие начинается утром, игнорируется учебный план (описан вход в реальную квартиру), пропущена суть выбора третьей комнаты (работа или гости). Капшены не раскрывают контекст.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A безупречно выполнил бриф: выдержаны все технические ограничения (учебный план, отдельная кухня, 3 комнаты), порядок подписей и живая человеческая ситуация без навязывания решения. Вариант B содержит внутренние противоречия и служебные фразы брифа в тексте, а C упустил ключевые условия.\"\n    },\n    {\n      \"id\": \"N04\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [16, 12, 12, 11, 6, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"В текст попали менеджерские реплики от третьего лица («Спросите: Какое дело...»), речевая связность нарушена («Сидим у двери его дома»). Опечатка в manager_cue («подтверждите»).\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [17, 13, 13, 12, 6, 7],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Сцена склеена механически из формулировок брифа («Отец и покупатель разговаривают у двери во время визита»). Подписи к иллюстрациям абстрактные и поучающие, оторваны от визуального ряда с книгой и дверью.\"\n        },\n        {\n          \"label\": \"C\",\n          \"scores\": [24, 19, 19, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Отличная, тактичная подача: ровно 49 слов в сцене, точно соблюдены лимиты подписей (8 и 7 слов), подписи строго описывают визуальный ряд. Менеджерская реплика деликатно фиксирует автономию отца и задает правильный открытый вопрос.\"\n        }\n      ],\n      \"preferred\": \"C\",\n      \"why\": \"Вариант C превосходно уложился в объем (до 50 слов), создал уважительную атмосферу без гиперопеки и точно связал подписи с иллюстрациями. Варианты A и B механически копируют формулировки брифа и страдают стилистическими сбоями.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794802875835,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "81994cdd6692d67814b65579143e70415c64ac1232fd212d02a763345f409326"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

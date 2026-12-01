@@ -1,0 +1,173 @@
+{
+  "state": "prepared, not sent or reviewed",
+  "batches": [
+    {
+      "file": "batch-0.prompt.txt",
+      "sha256": "32d402d45ecdb656ab1529258109d9d05c5f9bd431d90720b9d1b19d6921d76b",
+      "characters": 10550
+    },
+    {
+      "file": "batch-1.prompt.txt",
+      "sha256": "d2b44d438f93dba8436ff17fecd7e154e90b6b7e0879d32330070f2ca3b2f66b",
+      "characters": 9354
+    },
+    {
+      "file": "batch-2.prompt.txt",
+      "sha256": "3c75158547e7943b507bb31b14372685b5f2bdaef4465bab0611e238cdaa6668",
+      "characters": 9466
+    }
+  ],
+  "mapping": [
+    {
+      "id": "U01",
+      "label": "A",
+      "arm": "control",
+      "batch": 0
+    },
+    {
+      "id": "U01",
+      "label": "B",
+      "arm": "candidate_fact_repaired",
+      "batch": 0
+    },
+    {
+      "id": "U02",
+      "label": "A",
+      "arm": "candidate_fact_repaired",
+      "batch": 0
+    },
+    {
+      "id": "U02",
+      "label": "B",
+      "arm": "control",
+      "batch": 0
+    },
+    {
+      "id": "U03",
+      "label": "A",
+      "arm": "control",
+      "batch": 0
+    },
+    {
+      "id": "U03",
+      "label": "B",
+      "arm": "candidate_fact_repaired",
+      "batch": 0
+    },
+    {
+      "id": "U04",
+      "label": "A",
+      "arm": "control",
+      "batch": 0
+    },
+    {
+      "id": "U04",
+      "label": "B",
+      "arm": "candidate_fact_repaired",
+      "batch": 0
+    },
+    {
+      "id": "U05",
+      "label": "A",
+      "arm": "control",
+      "batch": 1
+    },
+    {
+      "id": "U05",
+      "label": "B",
+      "arm": "candidate_fact_repaired",
+      "batch": 1
+    },
+    {
+      "id": "U06",
+      "label": "A",
+      "arm": "candidate_fact_repaired",
+      "batch": 1
+    },
+    {
+      "id": "U06",
+      "label": "B",
+      "arm": "control",
+      "batch": 1
+    },
+    {
+      "id": "U07",
+      "label": "A",
+      "arm": "control",
+      "batch": 1
+    },
+    {
+      "id": "U07",
+      "label": "B",
+      "arm": "candidate_fact_repaired",
+      "batch": 1
+    },
+    {
+      "id": "U08",
+      "label": "A",
+      "arm": "control",
+      "batch": 1
+    },
+    {
+      "id": "U08",
+      "label": "B",
+      "arm": "candidate_fact_repaired",
+      "batch": 1
+    },
+    {
+      "id": "U09",
+      "label": "A",
+      "arm": "control",
+      "batch": 2
+    },
+    {
+      "id": "U09",
+      "label": "B",
+      "arm": "candidate_fact_repaired",
+      "batch": 2
+    },
+    {
+      "id": "U10",
+      "label": "A",
+      "arm": "control",
+      "batch": 2
+    },
+    {
+      "id": "U10",
+      "label": "B",
+      "arm": "candidate_fact_repaired",
+      "batch": 2
+    },
+    {
+      "id": "U11",
+      "label": "A",
+      "arm": "candidate_fact_repaired",
+      "batch": 2
+    },
+    {
+      "id": "U11",
+      "label": "B",
+      "arm": "control",
+      "batch": 2
+    },
+    {
+      "id": "U12",
+      "label": "A",
+      "arm": "control",
+      "batch": 2
+    },
+    {
+      "id": "U12",
+      "label": "B",
+      "arm": "candidate_fact_repaired",
+      "batch": 2
+    }
+  ],
+  "reviewers": [
+    "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+    "togetherai/zai-org/GLM-5.3-Flash"
+  ],
+  "scope": "U development, repaired candidate vs original adapted control; client-only channel rubric, not legacy N evaluation",
+  "preconditions": "Provider access restored and reviewer contradiction controls passed; do not bypass quota or use excluded local critics",
+  "acceptance": "Record all valid scores and hard failures; no desired grade in prompts; no automatic publication"
+}

@@ -1,0 +1,27 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"workflowId\": \"TFErDkSFQ7c1VBvR\",\n  \"name\": \"Самолет | редакторская лаборатория v3 | ручной тест\",\n  \"nodeCount\": 3,\n  \"url\": \"https://contentfactory.emtalk.org/workflow/TFErDkSFQ7c1VBvR\",\n  \"appliedOperations\": 1,\n  \"autoAssignedCredentials\": [],\n  \"validationWarnings\": [\n    {\n      \"code\": \"AGENT_STATIC_PROMPT\",\n      \"message\": \"'Editorial batch' has no expression in its prompt. Parameter values must start with '=' to evaluate correctly as expressions. For example '={{ $json.input }}'.\",\n      \"nodeName\": \"Editorial batch\"\n    }\n  ]\n}"
+      }
+    ],
+    "structuredContent": {
+      "workflowId": "TFErDkSFQ7c1VBvR",
+      "name": "Самолет | редакторская лаборатория v3 | ручной тест",
+      "nodeCount": 3,
+      "url": "https://contentfactory.emtalk.org/workflow/TFErDkSFQ7c1VBvR",
+      "appliedOperations": 1,
+      "autoAssignedCredentials": [],
+      "validationWarnings": [
+        {
+          "code": "AGENT_STATIC_PROMPT",
+          "message": "'Editorial batch' has no expression in its prompt. Parameter values must start with '=' to evaluate correctly as expressions. For example '={{ $json.input }}'.",
+          "nodeName": "Editorial batch"
+        }
+      ]
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

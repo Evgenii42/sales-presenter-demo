@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2498882\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T02:54:17.837Z\",\"stoppedAt\":\"2026-11-16T02:54:31.099Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794797657852,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":13247,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2575,\"llm.tokens.out\":195,\"llm.tokens.total\":2770,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"patches\\\": [\\n    {\\n      \\\"id\\\": \\\"N03\\\",\\n      \\\"field\\\": \\\"text\\\",\\n      \\\"before\\\": \\\"переходите в гостиную и обсуждаете\\\",\\n      \\\"after\\\": \\\"обсуждаете\\\",\\n      \\\"reason\\\": \\\"Упоминание гостиной добавляет четвертую жилую комнату, что противоречит брифу с тремя жилыми комнатами и отдельной кухней.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"N05\\\",\\n      \\\"field\\\": \\\"text\\\",\\n      \\\"before\\\": \\\"быстрее воспользоваться городским транспортом\\\",\\n      \\\"after\\\": \\\"воспользоваться городским транспортом\\\",\\n      \\\"reason\\\": \\\"Слово быстрее нарушает запрет на обещание экономии времени при нерассчитанном маршруте.\\\"\\n    }\\n  ],\\n  \\\"rejected_comments\\\": []\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794797657826,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"9653d8ed2baec8113d8cbf63dcf9553d71f6f5c63fbceef28bb2211b11765b96\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2498882",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T02:54:17.837Z",
+        "stoppedAt": "2026-11-16T02:54:31.099Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794797657852,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 13247,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2575,
+                    "llm.tokens.out": 195,
+                    "llm.tokens.total": 2770,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"patches\": [\n    {\n      \"id\": \"N03\",\n      \"field\": \"text\",\n      \"before\": \"переходите в гостиную и обсуждаете\",\n      \"after\": \"обсуждаете\",\n      \"reason\": \"Упоминание гостиной добавляет четвертую жилую комнату, что противоречит брифу с тремя жилыми комнатами и отдельной кухней.\"\n    },\n    {\n      \"id\": \"N05\",\n      \"field\": \"text\",\n      \"before\": \"быстрее воспользоваться городским транспортом\",\n      \"after\": \"воспользоваться городским транспортом\",\n      \"reason\": \"Слово быстрее нарушает запрет на обещание экономии времени при нерассчитанном маршруте.\"\n    }\n  ],\n  \"rejected_comments\": []\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794797657826,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "9653d8ed2baec8113d8cbf63dcf9553d71f6f5c63fbceef28bb2211b11765b96"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

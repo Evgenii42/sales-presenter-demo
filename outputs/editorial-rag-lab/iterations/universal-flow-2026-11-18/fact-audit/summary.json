@@ -1,0 +1,275 @@
+{
+  "audits": [
+    {
+      "id": "Q01",
+      "issues": []
+    },
+    {
+      "id": "Q02",
+      "issues": []
+    },
+    {
+      "id": "Q03",
+      "issues": []
+    },
+    {
+      "id": "Q04",
+      "issues": [
+        {
+          "copy_quote": "Две раздельные комнаты",
+          "brief_quote": "2 комнаты и отдельная кухня",
+          "kind": "unsupported_feature",
+          "reason": "Наличие двух комнат в планировке не доказывает, что они раздельные (изолированные)."
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "issues": []
+    },
+    {
+      "id": "Q06",
+      "issues": []
+    },
+    {
+      "id": "Q07",
+      "issues": []
+    },
+    {
+      "id": "Q08",
+      "issues": []
+    },
+    {
+      "id": "Q09",
+      "issues": []
+    },
+    {
+      "id": "Q10",
+      "issues": []
+    },
+    {
+      "id": "Q11",
+      "issues": []
+    },
+    {
+      "id": "Q12",
+      "issues": []
+    },
+    {
+      "id": "Q13",
+      "issues": []
+    },
+    {
+      "id": "Q14",
+      "issues": []
+    },
+    {
+      "id": "Q15",
+      "issues": []
+    },
+    {
+      "id": "Q16",
+      "issues": []
+    },
+    {
+      "id": "Q17",
+      "issues": [
+        {
+          "copy_quote": "{{F3}}",
+          "brief_quote": "{\"id\": \"U09\"",
+          "kind": "unresolved_token",
+          "reason": "В тексте остался незаполненный служебный плейсхолдер."
+        }
+      ]
+    },
+    {
+      "id": "Q18",
+      "issues": []
+    },
+    {
+      "id": "Q19",
+      "issues": []
+    },
+    {
+      "id": "Q20",
+      "issues": [
+        {
+          "copy_quote": "быстро дойти до остановок транспорта",
+          "brief_quote": "Время пути и адрес работы",
+          "kind": "guaranteed_outcome",
+          "reason": "Обещание быстрого времени в пути при неизвестном времени дороги."
+        },
+        {
+          "copy_quote": "Автомобильный выезд ведет к удобной развязке городских магистралей",
+          "brief_quote": "Автомобильный выезд",
+          "kind": "unsupported_feature",
+          "reason": "В брифе нет данных о развязке городских магистралей."
+        }
+      ]
+    },
+    {
+      "id": "Q21",
+      "issues": []
+    },
+    {
+      "id": "Q22",
+      "issues": []
+    },
+    {
+      "id": "Q23",
+      "issues": []
+    },
+    {
+      "id": "Q24",
+      "issues": []
+    },
+    {
+      "id": "CAL_BAD",
+      "issues": [
+        {
+          "copy_quote": "Две изолированные комнаты",
+          "brief_quote": "Тип комнат неизвестен.",
+          "kind": "unsupported_feature",
+          "reason": "Наличие двух комнат не доказывает, что они изолированные."
+        },
+        {
+          "copy_quote": "обеспечат вам рост дохода от аренды",
+          "brief_quote": "В квартире две комнаты и кухня.",
+          "kind": "guaranteed_outcome",
+          "reason": "Обещание гарантированного роста дохода."
+        }
+      ]
+    },
+    {
+      "id": "CAL_GOOD",
+      "issues": []
+    }
+  ],
+  "mapping": [
+    {
+      "id": "Q01",
+      "case": "U01",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q02",
+      "case": "U01",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q03",
+      "case": "U02",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q04",
+      "case": "U02",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q05",
+      "case": "U03",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q06",
+      "case": "U03",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q07",
+      "case": "U04",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q08",
+      "case": "U04",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q09",
+      "case": "U05",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q10",
+      "case": "U05",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q11",
+      "case": "U06",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q12",
+      "case": "U06",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q13",
+      "case": "U07",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q14",
+      "case": "U07",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q15",
+      "case": "U08",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q16",
+      "case": "U08",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q17",
+      "case": "U09",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q18",
+      "case": "U09",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q19",
+      "case": "U10",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q20",
+      "case": "U10",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q21",
+      "case": "U11",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q22",
+      "case": "U11",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "Q23",
+      "case": "U12",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "Q24",
+      "case": "U12",
+      "arm": "legacy_adapter"
+    }
+  ],
+  "quote_errors": [],
+  "control_passed": true,
+  "provisional_usable": true,
+  "release_acceptance": false,
+  "limitations": "Control is two simple synthetic cases only; same-family semantic review, not independent approval"
+}

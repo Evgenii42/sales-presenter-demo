@@ -1,0 +1,391 @@
+{
+  "arm": "legacy_adapter",
+  "model": "models/gemini-3.8-flash",
+  "answers": [
+    {
+      "id": "U01",
+      "title": "Пространство для каждого в семье",
+      "body": "Когда дома собираются взрослые и ребенок, важно не мешать друг другу во время отдыха или дел. В этой планировке есть 3 комнаты и отдельная кухня. Здесь легко выделить спальню для родителей, отдельное место ребенку и оставить свободное помещение под ваши текущие задачи. Посмотрите, как распределить привычные дела и сохранить личное пространство каждого.",
+      "cta": "Посмотреть сценарий жизни",
+      "captions": [
+        {
+          "object_id": "common",
+          "text": "Кухня для совместных завтраков и вечерних разговоров всей семьи."
+        },
+        {
+          "object_id": "child",
+          "text": "Детская комната для спокойных игр, сна и занятий ребенка."
+        },
+        {
+          "object_id": "flex",
+          "text": "Свободная комната, назначение которой вы определите сами."
+        }
+      ],
+      "manager_cue": "Подскажите, какие занятия для вас сейчас важнее всего вынести в отдельную комнату?"
+    },
+    {
+      "id": "U02",
+      "title": "Удобное жилье для самостоятельной жизни отца",
+      "body": "Покупая квартиру родителям, важно сохранить их привычную независимость и комфорт. Планировка включает 2 комнаты и отдельная кухня, поэтому здесь хватит места для личного отдыха и приема гостей. Отец сможет сам обустроить комнаты так, как ему удобно в повседневной жизни. Оцените, как лучше организовать пространство под его привычки.",
+      "cta": "Выбрать назначение комнат",
+      "captions": [
+        {
+          "object_id": "kitchen",
+          "text": "Кухня со столом для спокойных обедов и семейных встреч."
+        },
+        {
+          "object_id": "room",
+          "text": "Жилая комната, которую отец обустроит по своему вкусу."
+        }
+      ],
+      "manager_cue": "Спросите, любит ли отец принимать гостей или предпочитает тихий уединенный отдых."
+    },
+    {
+      "id": "U03",
+      "title": "Подготовка квартиры к сдаче в аренду",
+      "body": "Для сдачи одному человеку практично сразу понимать фронт работ перед заселением. Вариант предлагает 1 комната и отдельная кухня, где легко разделить спальное место и зону приготовления еды. Остается только решить, какую мебель и технику потребуется установить до приезда жильца. Посмотрите перечень базовых шагов для подготовки квартиры к сдаче.",
+      "cta": "Перейти к подготовке квартиры",
+      "captions": [
+        {
+          "object_id": "room",
+          "text": "Комната готова к выбору спального места и зоны хранения."
+        },
+        {
+          "object_id": "kitchen",
+          "text": "Кухонная зона ожидает подбора необходимой бытовой техники."
+        }
+      ],
+      "manager_cue": "Уточните, планирует ли клиент меблировать квартиру самостоятельно или ищет готовый комплект."
+    },
+    {
+      "id": "U04",
+      "title": "Подбор квартир под ваши персональные задачи",
+      "body": "Сервис помогает сравнить варианты жилья под ваши требования к бюджету и площади. Находите подходящие планировки через фильтры по комнатам и цене. К каждому предложению привязана прямая ссылка на карточку каждой квартиры, чтобы вы могли спокойно изучить планировки и принять взвешенное решение.",
+      "cta": "Открыть подбор квартир",
+      "captions": [],
+      "manager_cue": ""
+    },
+    {
+      "id": "U05",
+      "title": "Практический аудит страниц вашего сайта",
+      "body": "Поймите, какие места на страницах мешают клиентам совершать целевые действия. Услуга включает разбор 3 страниц, по итогам которых вы получите подробный список замечаний с примерами. Вы можете оценить пользу заранее: наглядный образец отчета доступен без заявки прямо на сайте.",
+      "cta": "Посмотреть образец отчета",
+      "captions": [],
+      "manager_cue": ""
+    },
+    {
+      "id": "U06",
+      "title": "Практикум по редактуре вашего текста",
+      "body": "Научитесь улучшать структуру и формулировки на реальных примерах без абстрактной теории. Наш практический формат устроен так: каждый участник приносит свой черновик, а преподаватель разбирает текст при группе. Одно занятие длится 90 минут, чтобы сразу проверить приемы на практике.",
+      "cta": "Посмотреть программу",
+      "captions": [],
+      "manager_cue": ""
+    },
+    {
+      "id": "U07",
+      "title": "Оценка маршрута от выбранного дома",
+      "body": "Спасибо за встречу. Вы упомянули, что совмещаете поездки на автомобиле и общественном транспорте. Чтобы объективно оценить дорогу от дома, удобнее всего построить реальные маршруты до нужных мест: сейчас наглядное сравнение маршрутов доступно в картах. Напишите в ответном письме адрес работы или привычный ориентир, чтобы мы сопоставили варианты пути.",
+      "cta": "Ответить на письмо",
+      "captions": [],
+      "manager_cue": ""
+    },
+    {
+      "id": "U08",
+      "title": "Образец отчета по аудиту сайта",
+      "body": "Во время недавнего разговора вы интересовались форматом разбора веб-страниц. Чтобы вы оценили наглядность материалов, отправляем пример: тестовый образец доступен по ссылке. Вы увидите, как отчет содержит замечания с примерами и практические варианты правок без навязывания лишних услуг.",
+      "cta": "Открыть образец по ссылке",
+      "captions": [],
+      "manager_cue": ""
+    },
+    {
+      "id": "U09",
+      "title": "Программа практического занятия по редактуре",
+      "body": "Вы просили показать структуру занятия для работы с собственным черновиком. На встрече {{F3}}, а само занятие длится 90 минут. Ознакомьтесь с подробным планом практики по кнопке ниже, чтобы оценить применимость формата к вашему тексту.",
+      "cta": "Открыть программу занятия",
+      "captions": [],
+      "manager_cue": ""
+    },
+    {
+      "id": "U10",
+      "title": "Схема выездов и пешеходных путей",
+      "body": "Оцените удобство ежедневных поездок на автомобиле и городском транспорте: на схеме есть пешеходный выход и автомобильный выезд для проверки разных способов передвижения.",
+      "cta": "Перейти к карте маршрутов",
+      "captions": [
+        {
+          "object_id": "walk",
+          "text": "Пешеходный выход позволяет быстро дойти до остановок транспорта."
+        },
+        {
+          "object_id": "car",
+          "text": "Автомобильный выезд ведет к удобной развязке городских магистралей."
+        }
+      ],
+      "manager_cue": "Уточните, каким транспортом клиент пользуется чаще в будние дни."
+    },
+    {
+      "id": "U11",
+      "title": "Структура замечаний в отчете аудита",
+      "body": "Посмотрите на структуру рекомендаций: в отчете отмечены замечания и примеры, чтобы вы могли самостоятельно решить, какие правки внести на сайт.",
+      "cta": "Открыть полный образец",
+      "captions": [
+        {
+          "object_id": "issue",
+          "text": "Фрагмент страницы поясняет суть обнаруженной смысловой проблемы."
+        },
+        {
+          "object_id": "example",
+          "text": "Готовый пример переформулировки помогает быстро согласовать исправление текста."
+        }
+      ],
+      "manager_cue": "Спросите, есть ли у клиента штатный специалист для внедрения правок."
+    },
+    {
+      "id": "U12",
+      "title": "Разбор формулировок на практическом занятии",
+      "body": "Наглядный пример показывает исходную и отредактированную фразу, чтобы вы смогли применить понятный прием к собственному рабочему черновику во время практики.",
+      "cta": "Посмотреть программу занятия",
+      "captions": [
+        {
+          "object_id": "draft",
+          "text": "Исходная строка показывает абстрактное утверждение до редакторской правки."
+        },
+        {
+          "object_id": "edit",
+          "text": "Новый вариант демонстрирует понятное действие без лишних слов."
+        }
+      ],
+      "manager_cue": "Узнайте, в каком формате черновик подготовлен к занятию."
+    }
+  ],
+  "checks": [
+    {
+      "id": "U01",
+      "passed": true,
+      "errors": [],
+      "body_words": 52,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U02",
+      "passed": true,
+      "errors": [],
+      "body_words": 47,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U03",
+      "passed": true,
+      "errors": [],
+      "body_words": 48,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U04",
+      "passed": true,
+      "errors": [],
+      "body_words": 41,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U05",
+      "passed": true,
+      "errors": [],
+      "body_words": 39,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U06",
+      "passed": true,
+      "errors": [],
+      "body_words": 38,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U07",
+      "passed": true,
+      "errors": [],
+      "body_words": 48,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U08",
+      "passed": true,
+      "errors": [],
+      "body_words": 37,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U09",
+      "passed": false,
+      "errors": [
+        "unknown_fact_token",
+        "body_length"
+      ],
+      "body_words": 34,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U10",
+      "passed": true,
+      "errors": [],
+      "body_words": 22,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U11",
+      "passed": true,
+      "errors": [],
+      "body_words": 20,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U12",
+      "passed": true,
+      "errors": [],
+      "body_words": 20,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    }
+  ],
+  "fact_ledger": [
+    {
+      "id": "U01",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "3 комнаты и отдельная кухня"
+    },
+    {
+      "id": "U02",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "2 комнаты и отдельная кухня"
+    },
+    {
+      "id": "U03",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "1 комната и отдельная кухня"
+    },
+    {
+      "id": "U04",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "фильтры по комнатам и цене"
+    },
+    {
+      "id": "U04",
+      "field": "body",
+      "fact_id": "F2",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "ссылка на карточку каждой квартиры"
+    },
+    {
+      "id": "U05",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "разбор 3 страниц"
+    },
+    {
+      "id": "U05",
+      "field": "body",
+      "fact_id": "F2",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "список замечаний с примерами"
+    },
+    {
+      "id": "U05",
+      "field": "body",
+      "fact_id": "F3",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "образец отчета доступен без заявки"
+    },
+    {
+      "id": "U06",
+      "field": "body",
+      "fact_id": "F2",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "участник приносит свой черновик"
+    },
+    {
+      "id": "U06",
+      "field": "body",
+      "fact_id": "F3",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "преподаватель разбирает текст при группе"
+    },
+    {
+      "id": "U06",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "занятие длится 90 минут"
+    },
+    {
+      "id": "U07",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "сравнение маршрутов доступно в картах"
+    },
+    {
+      "id": "U08",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "образец доступен по ссылке"
+    },
+    {
+      "id": "U08",
+      "field": "body",
+      "fact_id": "F2",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "отчет содержит замечания с примерами"
+    },
+    {
+      "id": "U09",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "занятие длится 90 минут"
+    },
+    {
+      "id": "U10",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "на схеме есть пешеходный выход и автомобильный выезд"
+    },
+    {
+      "id": "U11",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "в отчете отмечены замечания и примеры"
+    },
+    {
+      "id": "U12",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "пример показывает исходную и отредактированную фразу"
+    }
+  ],
+  "raw_path": "C:\\Users\\ZEA\\Documents\\ChatGPT\\Самолет\\outputs\\editorial-rag-lab\\iterations\\universal-flow-2026-11-18\\writing\\raw\\legacy_adapter.json",
+  "semantic_acceptance": false
+}

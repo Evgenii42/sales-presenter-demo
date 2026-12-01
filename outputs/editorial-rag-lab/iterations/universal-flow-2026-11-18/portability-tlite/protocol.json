@@ -1,0 +1,12 @@
+{
+  "subset": [
+    "U01",
+    "U05",
+    "U09",
+    "U12"
+  ],
+  "reason": "One per channel and coverage of all three domains; exploratory selection, already seen Google cases",
+  "method": "Same publication contract, atomic case + native enforced JSON, official example sampler T0.6/presence1.0/seed11/Q6_K",
+  "confounds": "Model, sampling, quantization, request batch size and JSON enforcement differ. Not a causal model ranking.",
+  "rule": "One output per case, no score-driven regeneration; local critic not admitted"
+}

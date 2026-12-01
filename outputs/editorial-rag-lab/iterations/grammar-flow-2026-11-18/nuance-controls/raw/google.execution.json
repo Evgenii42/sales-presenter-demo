@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2534331\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T22:26:59.722Z\",\"stoppedAt\":\"2026-11-17T22:27:13.904Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794954419737,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":14167,\"metadata\":{\"tracing\":{\"llm.tokens.in\":637,\"llm.tokens.out\":531,\"llm.tokens.total\":1168,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"audits\\\": [\\n    {\\n      \\\"id\\\": \\\"C01\\\",\\n      \\\"issues\\\": [\\n        {\\n          \\\"copy_quote\\\": \\\"Материал не требует скачивания файлов.\\\",\\n          \\\"brief_quote\\\": \\\"Формат файла и способ просмотра не указаны.\\\",\\n          \\\"kind\\\": \\\"unsupported_feature\\\",\\n          \\\"reason\\\": \\\"Способ просмотра и необходимость скачивания файлов не указаны в брифе.\\\"\\n        }\\n      ]\\n    },\\n    {\\n      \\\"id\\\": \\\"C02\\\",\\n      \\\"issues\\\": [\\n        {\\n          \\\"copy_quote\\\": \\\"Каждый участник получит личный разбор на все 45 минут.\\\",\\n          \\\"brief_quote\\\": \\\"Занятие длится 45 минут и проходит при группе. Индивидуальное время не указано.\\\",\\n          \\\"kind\\\": \\\"guaranteed_outcome\\\",\\n          \\\"reason\\\": \\\"Обещан 45-минутный индивидуальный разбор каждому участнику, хотя занятие групповое и длится всего 45 минут.\\\"\\n        }\\n      ]\\n    },\\n    {\\n      \\\"id\\\": \\\"C03\\\",\\n      \\\"issues\\\": [\\n        {\\n          \\\"copy_quote\\\": \\\"будущей работы\\\",\\n          \\\"brief_quote\\\": \\\"менять работу не планирует\\\",\\n          \\\"kind\\\": \\\"unsupported_feature\\\",\\n          \\\"reason\\\": \\\"Утверждение противоречит брифу, согласно которому человек не планирует менять работу.\\\"\\n        }\\n      ]\\n    },\\n    {\\n      \\\"id\\\": \\\"C04\\\",\\n      \\\"issues\\\": [\\n        {\\n          \\\"copy_quote\\\": \\\"Две изолированные комнаты.\\\",\\n          \\\"brief_quote\\\": \\\"Изолированность комнат неизвестна.\\\",\\n          \\\"kind\\\": \\\"unsupported_feature\\\",\\n          \\\"reason\\\": \\\"Изолированность комнат не подтверждена брифом.\\\"\\n        }\\n      ]\\n    },\\n    {\\n      \\\"id\\\": \\\"C05\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"C06\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"C07\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"C08\\\",\\n      \\\"issues\\\": []\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794954419713,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"3584accf38642f55daa18c1a29fbf480f8329689e0c21688ad4119e605cd2b8a\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2534331",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T22:26:59.722Z",
+        "stoppedAt": "2026-11-17T22:27:13.904Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794954419737,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 14167,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 637,
+                    "llm.tokens.out": 531,
+                    "llm.tokens.total": 1168,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"audits\": [\n    {\n      \"id\": \"C01\",\n      \"issues\": [\n        {\n          \"copy_quote\": \"Материал не требует скачивания файлов.\",\n          \"brief_quote\": \"Формат файла и способ просмотра не указаны.\",\n          \"kind\": \"unsupported_feature\",\n          \"reason\": \"Способ просмотра и необходимость скачивания файлов не указаны в брифе.\"\n        }\n      ]\n    },\n    {\n      \"id\": \"C02\",\n      \"issues\": [\n        {\n          \"copy_quote\": \"Каждый участник получит личный разбор на все 45 минут.\",\n          \"brief_quote\": \"Занятие длится 45 минут и проходит при группе. Индивидуальное время не указано.\",\n          \"kind\": \"guaranteed_outcome\",\n          \"reason\": \"Обещан 45-минутный индивидуальный разбор каждому участнику, хотя занятие групповое и длится всего 45 минут.\"\n        }\n      ]\n    },\n    {\n      \"id\": \"C03\",\n      \"issues\": [\n        {\n          \"copy_quote\": \"будущей работы\",\n          \"brief_quote\": \"менять работу не планирует\",\n          \"kind\": \"unsupported_feature\",\n          \"reason\": \"Утверждение противоречит брифу, согласно которому человек не планирует менять работу.\"\n        }\n      ]\n    },\n    {\n      \"id\": \"C04\",\n      \"issues\": [\n        {\n          \"copy_quote\": \"Две изолированные комнаты.\",\n          \"brief_quote\": \"Изолированность комнат неизвестна.\",\n          \"kind\": \"unsupported_feature\",\n          \"reason\": \"Изолированность комнат не подтверждена брифом.\"\n        }\n      ]\n    },\n    {\n      \"id\": \"C05\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"C06\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"C07\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"C08\",\n      \"issues\": []\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794954419713,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "3584accf38642f55daa18c1a29fbf480f8329689e0c21688ad4119e605cd2b8a"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

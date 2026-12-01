@@ -1,0 +1,11 @@
+{
+  "date":"2026-11-16",
+  "purpose":"Try a local Russian model while paid independent review is limited by provider credit. Not a substitute for the predeclared DeepSeek/GLM acceptance gate.",
+  "hardware_observed":{"gpu":"NVIDIA RTX 5080","vram_total_mib":16303,"vram_free_before_run_mib":12972,"ram_gib":32,"cuda_driver_runtime":"13.5"},
+  "model":"ai-sage/GigaChat3.1-10B-A1.8B-GGUF, official Q6_K, pinned revision 97045b260251cfa86f5ad25638fa2dd074153446",
+  "runtime":"llama.cpp b12428, Windows CUDA 13.5, portable user-cache binaries; localhost only; stop after experiment",
+  "writer_test":"Same six N briefs and DIRECT prompt as V7. This is development on already used N, not held-out acceptance. Local temperature 0.7 and seed 11 explicitly requested; cloud defaults differ.",
+  "critic_test":"Same original six-weight rubric, blinded saved Kimi R1/direct variants on N. Local temperature 0 and seed 29; no target grade disclosed. Independent author family, supplementary opinion only.",
+  "limitations":["A quantized compact local model is not the GigaChat cloud service or its flagship.","A new local judge is not validated against our team's preferences.","No self-family review counts as independent acceptance.","No actual project facts, image coordinates or conversion lift validated."],
+  "sources":["https://huggingface.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF","https://github.com/ggml-org/llama.cpp/releases/tag/b12428"]
+}

@@ -1,0 +1,127 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"workflow\":{\"id\":\"8jmpZtSRSiatIpsQ\",\"name\":\"Gemini 3.8 Flash — проба русской редактуры\",\"active\":false,\"isArchived\":false,\"versionId\":\"41225787-91e0-47f1-8320-ad49b1038d90\",\"activeVersionId\":null,\"triggerCount\":0,\"createdAt\":\"2026-11-09T23:40:43.931Z\",\"updatedAt\":\"2026-11-09T23:41:21.026Z\",\"settings\":{\"executionOrder\":\"v1\",\"availableInMCP\":true},\"connections\":{\"Start manual review\":{\"main\":[[{\"node\":\"Edit opening copy\",\"type\":\"main\",\"index\":0}]]},\"Gemini 3.8 Flash\":{\"ai_languageModel\":[[{\"node\":\"Edit opening copy\",\"type\":\"ai_languageModel\",\"index\":0}]]}},\"nodes\":[{\"id\":\"7de66d95-2a73-42ff-8a46-56e66f4f26b5\",\"name\":\"Start manual review\",\"type\":\"n8n-nodes-base.manualTrigger\",\"typeVersion\":1,\"position\":[0,112],\"parameters\":{}},{\"id\":\"6a01d1ae-76d2-4702-a83b-cd1c386fcf73\",\"name\":\"Edit opening copy\",\"type\":\"@n8n/n8n-nodes-langchain.chainLlm\",\"typeVersion\":1.9,\"position\":[224,112],\"parameters\":{\"promptType\":\"define\",\"text\":\"Отредактируй два русских текста для первой сцены показа квартир. Дай две готовые строки с метками «Клиенту» и «Менеджеру», без пояснений.\\nКлиенту, исходник: Представьте, что квартира уже выбрана. Кто-то устраивает в ней жизнь для себя, кто-то помогает близким жить самостоятельно, а кто-то готовит её к первому въезду арендатора. Начнём с вашей задачи и посмотрим, какие адреса и планировки помогут её решить.\\nСохрани обращение «Представьте» и обращайся к человеку на «вы». Три цели покупки сохраняются: для себя, чтобы помочь близким жить самостоятельно, для сдачи. До 40 слов, простой разговорный русский. Финал ведёт к сравнению адресов и планировок. Избегай рекламных обещаний.\\nМенеджеру, исходник: «Представьтесь и согласуйте время встречи. Если цель уже известна, подтвердите её в разговоре при сверке запроса».\\nВстреча уже идёт. Менеджер представляется и коротко говорит, с чего начнётся показ. Известная цель подтверждается при сверке запроса. До 23 слов.\"}},{\"id\":\"1d729f2f-208f-40c0-9a77-cd094bf4848d\",\"name\":\"Gemini 3.8 Flash\",\"type\":\"@n8n/n8n-nodes-langchain.lmChatGoogleGemini\",\"typeVersion\":1.1,\"position\":[304,336],\"parameters\":{\"modelName\":\"models/gemini-3.8-flash\",\"options\":{\"temperature\":0.35,\"maxOutputTokens\":4096}}}],\"nodeGroups\":[],\"activeVersion\":null,\"tags\":[],\"meta\":{\"aiBuilderAssisted\":true,\"builderVariant\":\"mcp\"},\"parentFolderId\":null,\"description\":\"Ручное сравнение русского текста на тех же вводных, что у Gemma и Kimi.\",\"scopes\":[\"execution:reveal\",\"workflow:create\",\"workflow:delete\",\"workflow:disableRedaction\",\"workflow:enableRedaction\",\"workflow:execute\",\"workflow:execute-chat\",\"workflow:export\",\"workflow:import\",\"workflow:list\",\"workflow:move\",\"workflow:publish\",\"workflow:read\",\"workflow:share\",\"workflow:unpublish\",\"workflow:unshare\",\"workflow:update\"],\"canExecute\":true},\"triggerInfo\":\"This workflow has the following trigger(s):\\n\"}"
+      }
+    ],
+    "structuredContent": {
+      "workflow": {
+        "id": "8jmpZtSRSiatIpsQ",
+        "name": "Gemini 3.8 Flash — проба русской редактуры",
+        "active": false,
+        "isArchived": false,
+        "versionId": "41225787-91e0-47f1-8320-ad49b1038d90",
+        "activeVersionId": null,
+        "triggerCount": 0,
+        "createdAt": "2026-11-09T23:40:43.931Z",
+        "updatedAt": "2026-11-09T23:41:21.026Z",
+        "settings": {
+          "executionOrder": "v1",
+          "availableInMCP": true
+        },
+        "connections": {
+          "Start manual review": {
+            "main": [
+              [
+                {
+                  "node": "Edit opening copy",
+                  "type": "main",
+                  "index": 0
+                }
+              ]
+            ]
+          },
+          "Gemini 3.8 Flash": {
+            "ai_languageModel": [
+              [
+                {
+                  "node": "Edit opening copy",
+                  "type": "ai_languageModel",
+                  "index": 0
+                }
+              ]
+            ]
+          }
+        },
+        "nodes": [
+          {
+            "id": "7de66d95-2a73-42ff-8a46-56e66f4f26b5",
+            "name": "Start manual review",
+            "type": "n8n-nodes-base.manualTrigger",
+            "typeVersion": 1,
+            "position": [
+              0,
+              112
+            ],
+            "parameters": {}
+          },
+          {
+            "id": "6a01d1ae-76d2-4702-a83b-cd1c386fcf73",
+            "name": "Edit opening copy",
+            "type": "@n8n/n8n-nodes-langchain.chainLlm",
+            "typeVersion": 1.9,
+            "position": [
+              224,
+              112
+            ],
+            "parameters": {
+              "promptType": "define",
+              "text": "Отредактируй два русских текста для первой сцены показа квартир. Дай две готовые строки с метками «Клиенту» и «Менеджеру», без пояснений.\nКлиенту, исходник: Представьте, что квартира уже выбрана. Кто-то устраивает в ней жизнь для себя, кто-то помогает близким жить самостоятельно, а кто-то готовит её к первому въезду арендатора. Начнём с вашей задачи и посмотрим, какие адреса и планировки помогут её решить.\nСохрани обращение «Представьте» и обращайся к человеку на «вы». Три цели покупки сохраняются: для себя, чтобы помочь близким жить самостоятельно, для сдачи. До 40 слов, простой разговорный русский. Финал ведёт к сравнению адресов и планировок. Избегай рекламных обещаний.\nМенеджеру, исходник: «Представьтесь и согласуйте время встречи. Если цель уже известна, подтвердите её в разговоре при сверке запроса».\nВстреча уже идёт. Менеджер представляется и коротко говорит, с чего начнётся показ. Известная цель подтверждается при сверке запроса. До 23 слов."
+            }
+          },
+          {
+            "id": "1d729f2f-208f-40c0-9a77-cd094bf4848d",
+            "name": "Gemini 3.8 Flash",
+            "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+            "typeVersion": 1.1,
+            "position": [
+              304,
+              336
+            ],
+            "parameters": {
+              "modelName": "models/gemini-3.8-flash",
+              "options": {
+                "temperature": 0.35,
+                "maxOutputTokens": 4096
+              }
+            }
+          }
+        ],
+        "nodeGroups": [],
+        "activeVersion": null,
+        "tags": [],
+        "meta": {
+          "aiBuilderAssisted": true,
+          "builderVariant": "mcp"
+        },
+        "parentFolderId": null,
+        "description": "Ручное сравнение русского текста на тех же вводных, что у Gemma и Kimi.",
+        "scopes": [
+          "execution:reveal",
+          "workflow:create",
+          "workflow:delete",
+          "workflow:disableRedaction",
+          "workflow:enableRedaction",
+          "workflow:execute",
+          "workflow:execute-chat",
+          "workflow:export",
+          "workflow:import",
+          "workflow:list",
+          "workflow:move",
+          "workflow:publish",
+          "workflow:read",
+          "workflow:share",
+          "workflow:unpublish",
+          "workflow:unshare",
+          "workflow:update"
+        ],
+        "canExecute": true
+      },
+      "triggerInfo": "This workflow has the following trigger(s):\n"
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

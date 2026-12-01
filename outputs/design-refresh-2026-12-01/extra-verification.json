@@ -1,0 +1,59 @@
+{
+  "checks": [
+    {
+      "name": "Pointer resize",
+      "ok": true,
+      "data": "41"
+    },
+    {
+      "name": "Width survives reload",
+      "ok": true
+    },
+    {
+      "name": "Minimum manager width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Minimum client width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Copy comparison remains available",
+      "ok": true
+    },
+    {
+      "name": "Mobile menu stays in viewport",
+      "ok": true,
+      "data": {
+        "x": 68,
+        "y": 72,
+        "width": 310,
+        "height": 413.046875
+      }
+    },
+    {
+      "name": "Client assets load",
+      "ok": true,
+      "data": [
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 310,
+          "height": 48,
+          "loaded": true
+        },
+        {
+          "src": "media/company.webp",
+          "width": 1360,
+          "height": 714,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "name": "Desktop header height 84px",
+      "ok": true
+    }
+  ]
+}

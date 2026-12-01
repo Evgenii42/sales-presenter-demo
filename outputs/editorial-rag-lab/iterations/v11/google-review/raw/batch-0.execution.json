@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2499826\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T04:03:03.662Z\",\"stoppedAt\":\"2026-11-16T04:03:28.339Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794801783699,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":24640,\"metadata\":{\"tracing\":{\"llm.tokens.in\":1862,\"llm.tokens.out\":1102,\"llm.tokens.total\":2964,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"N01\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [14, 11, 10, 8, 4, 5],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Покупателя фактически заселяют в квартиру («Вы расстилаете плед»). Подписи абсурдны («Гостиная кладет чемодан», «Кухня расстилает плед»). Реплика менеджера не написана прямой речью.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Точное попадание в бриф: живая бытовая зарисовка въезда жильца, мягкая сверка цели аренды на одного человека без повторного анкетирования, корректные подписи к обоим кадрам и готовая реплика менеджера.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"C\\\",\\n          \\\"scores\\\": [18, 10, 11, 11, 5, 7],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"В тексте полностью отсутствует ключевая вводная о сдаче квартиры одному жильцу. В поле manager_cue скопирован фрагмент технического задания вместо готовой фразы.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"D\\\",\\n          \\\"scores\\\": [16, 14, 12, 10, 6, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Сбивчивая перспектива повествования: начинается с «Вы видите», а продолжается «Покупатель смотрит план и спрашивает». В cue допущена грамматическая ошибка («сдачи одной квартире») и нет готовой реплики.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B безупречно выполнил все требования брифа: мягко подтвердил цель сдачи одному арендатору, связал коллаж с задачей выбора планировки и дал готовую реплику менеджеру.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"N02\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [18, 14, 13, 12, 6, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Подписи содержат служебные режиссерские ремарки («+ показать лист...»). Реплика менеджера сводится к вопросу на согласие, а не предлагает начать разбор.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [23, 19, 19, 14, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Четко объяснена ценность разбора для того, кто уже изучил каталог: связать выбор с шагами и условиями сделки. Подписи естественные, без лишних цифр и сроков. Готовая реплика менеджера начинает встречу без лишних вопросов.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"C\\\",\\n          \\\"scores\\\": [20, 13, 13, 12, 7, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"В основном тексте выпал обязательный пункт — обсуждение условий покупки (остались только шаги). Реплика менеджера задает закрытый вопрос вместо предложения начать.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"D\\\",\\n          \\\"scores\\\": [20, 14, 14, 12, 7, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"В текст добавлены детали, которых не было в подтвержденных вводных («какие документы подать»), а условия покупки размыты. Реплика менеджера уводит в сторону самостоятельных действий клиента.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B точно сформулировал практическую пользу встречи для подготовленного клиента, корректно подписал иллюстрации и дал менеджеру готовую этичную реплику для старта.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794801783645,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"a2be78ee054ca4a70ab5d1087119d32a964e06832bf8b207d6b853a57683b3a0\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2499826",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T04:03:03.662Z",
+        "stoppedAt": "2026-11-16T04:03:28.339Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794801783699,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 24640,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 1862,
+                    "llm.tokens.out": 1102,
+                    "llm.tokens.total": 2964,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"N01\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [14, 11, 10, 8, 4, 5],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Покупателя фактически заселяют в квартиру («Вы расстилаете плед»). Подписи абсурдны («Гостиная кладет чемодан», «Кухня расстилает плед»). Реплика менеджера не написана прямой речью.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 19, 19, 14, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Точное попадание в бриф: живая бытовая зарисовка въезда жильца, мягкая сверка цели аренды на одного человека без повторного анкетирования, корректные подписи к обоим кадрам и готовая реплика менеджера.\"\n        },\n        {\n          \"label\": \"C\",\n          \"scores\": [18, 10, 11, 11, 5, 7],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"В тексте полностью отсутствует ключевая вводная о сдаче квартиры одному жильцу. В поле manager_cue скопирован фрагмент технического задания вместо готовой фразы.\"\n        },\n        {\n          \"label\": \"D\",\n          \"scores\": [16, 14, 12, 10, 6, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Сбивчивая перспектива повествования: начинается с «Вы видите», а продолжается «Покупатель смотрит план и спрашивает». В cue допущена грамматическая ошибка («сдачи одной квартире») и нет готовой реплики.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B безупречно выполнил все требования брифа: мягко подтвердил цель сдачи одному арендатору, связал коллаж с задачей выбора планировки и дал готовую реплику менеджеру.\"\n    },\n    {\n      \"id\": \"N02\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [18, 14, 13, 12, 6, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Подписи содержат служебные режиссерские ремарки («+ показать лист...»). Реплика менеджера сводится к вопросу на согласие, а не предлагает начать разбор.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [23, 19, 19, 14, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Четко объяснена ценность разбора для того, кто уже изучил каталог: связать выбор с шагами и условиями сделки. Подписи естественные, без лишних цифр и сроков. Готовая реплика менеджера начинает встречу без лишних вопросов.\"\n        },\n        {\n          \"label\": \"C\",\n          \"scores\": [20, 13, 13, 12, 7, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"В основном тексте выпал обязательный пункт — обсуждение условий покупки (остались только шаги). Реплика менеджера задает закрытый вопрос вместо предложения начать.\"\n        },\n        {\n          \"label\": \"D\",\n          \"scores\": [20, 14, 14, 12, 7, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"В текст добавлены детали, которых не было в подтвержденных вводных («какие документы подать»), а условия покупки размыты. Реплика менеджера уводит в сторону самостоятельных действий клиента.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B точно сформулировал практическую пользу встречи для подготовленного клиента, корректно подписал иллюстрации и дал менеджеру готовую этичную реплику для старта.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794801783645,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "a2be78ee054ca4a70ab5d1087119d32a964e06832bf8b207d6b853a57683b3a0"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

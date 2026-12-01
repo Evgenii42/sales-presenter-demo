@@ -1,0 +1,99 @@
+{
+  "answers": [
+    {
+      "id": "W01",
+      "title": "Как чередовать работу и гости",
+      "body": "После работы вы садитесь за стол у кухни, рядом с ноутбуком. Вечером приходят друзья, но стол свободен. Вы не делите пространство на зоны, но каждый вечер знаете: здесь можно работать без шума.",
+      "cta": "Обсудить, где ставить материалы",
+      "captions": [
+        {
+          "object_id": "kitchen",
+          "text": "Стол с ноутбуком"
+        },
+        {
+          "object_id": "room",
+          "text": "Пустая комната для гостей"
+        }
+      ],
+      "manager_cue": "Человек выбирает не зону, а ритм: вечер работы без помех, гости без вторжений. Не предлагать третью комнату или изоляцию."
+    },
+    {
+      "id": "W03",
+      "title": "Посмотреть разбор двух писем без регистрации",
+      "body": "Выберите два письма из списка. Мы покажем, как редактор разбирает каждое: почему формулировки работают или не работают. Клиент видит комментарии сразу.",
+      "cta": "Посмотреть образец разбора",
+      "captions": [],
+      "manager_cue": "Проверено: F1 (2 письма), F2 (комментарии к формулировкам), F3 (доступ без регистрации). Нет противоречий с визуалом и ролью клиента. Действие минимально и соответствует цели оценки состава."
+    },
+    {
+      "id": "W05",
+      "title": "Сравните путь до дома с работой",
+      "body": "На карте видно: от работы до нового района короче на 12 минут. Маршрут без пробок и поворотов.",
+      "cta": "Укажите место рядом с работой",
+      "captions": [],
+      "manager_cue": "Клиент подтвердил работу по текущему адресу. Предложите ориентир рядом с ним для оценки маршрута без уточнения точных данных."
+    },
+    {
+      "id": "W08",
+      "title": "Сравните кадрирование за 3 секунды",
+      "body": "На экране рядом исходный снимок и его обрезка. Видны границы до и после. Это как выбрать, что показывать в кадре: не лишнее, только важное.",
+      "cta": "Посмотреть программу разбора",
+      "captions": [
+        {
+          "object_id": "original",
+          "text": "Исходный кадр: все детали, но не всегда нужны"
+        },
+        {
+          "object_id": "crop",
+          "text": "Кадр после обрезки: фокус на главном"
+        }
+      ],
+      "manager_cue": "Тест: показать разницу в кадре без оценки качества. Действие пользователя видно."
+    }
+  ],
+  "checks": [
+    {
+      "id": "W01",
+      "passed": false,
+      "errors": [
+        "body_length"
+      ],
+      "body_words": 32,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "W03",
+      "passed": false,
+      "errors": [
+        "unlocked_number",
+        "body_length"
+      ],
+      "body_words": 21,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "W05",
+      "passed": false,
+      "errors": [
+        "unlocked_number",
+        "body_length"
+      ],
+      "body_words": 17,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "W08",
+      "passed": false,
+      "errors": [
+        "unlocked_number"
+      ],
+      "body_words": 24,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    }
+  ],
+  "ledger": []
+}

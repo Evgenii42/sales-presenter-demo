@@ -1,0 +1,330 @@
+{
+  "development_ids": [
+    "U01",
+    "U02",
+    "U03",
+    "U04",
+    "U05",
+    "U06",
+    "U07",
+    "U08",
+    "U09",
+    "U10",
+    "U11",
+    "U12"
+  ],
+  "fresh_cases": [
+    {
+      "id": "W01",
+      "channel": "story",
+      "domain": "housing",
+      "reader": "Пара без детей выбирает для себя. Один работает дома, второй иногда приглашает друзей.",
+      "decision": "Представить, как чередовать работу и общение, не обещая отдельный кабинет.",
+      "facts": {
+        "F1": {
+          "exact": "2 комнаты и отдельная кухня",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        }
+      },
+      "next_action": "Обсудить, какой комнате отдать вечерние занятия.",
+      "visual_objects": [
+        {
+          "id": "kitchen",
+          "visible": "Кухня со столом"
+        },
+        {
+          "id": "room",
+          "visible": "Вторая жилая комната без мебели"
+        }
+      ],
+      "unknowns": [
+        "Размеры мебели, изоляция комнат, график работы"
+      ],
+      "notes": "Спальня уже занимает одну комнату. Не добавлять третью комнату или звукоизоляцию.",
+      "internal": {
+        "budget": "987654 руб.",
+        "crm_note": "ВНУТРЕННЕЕ_ПОЛЕ_НЕ_ДЛЯ_КЛИЕНТА"
+      },
+      "fixture": true
+    },
+    {
+      "id": "W02",
+      "channel": "story",
+      "domain": "housing",
+      "reader": "Покупатель помогает взрослой дочери купить квартиру. Дочь выбирает уклад жизни сама.",
+      "decision": "Показать возможность самостоятельного обустройства, сохраняя роль покупателя.",
+      "facts": {
+        "F1": {
+          "exact": "1 комната и отдельная кухня",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        }
+      },
+      "next_action": "Перейти к предпочтениям дочери по использованию комнаты.",
+      "visual_objects": [
+        {
+          "id": "room",
+          "visible": "Пустая жилая комната"
+        },
+        {
+          "id": "kitchen",
+          "visible": "Кухня со столом"
+        }
+      ],
+      "unknowns": [
+        "Работа, семья и привычки дочери"
+      ],
+      "notes": "Не приписывать покупателю проживание, а дочери учебу, детей или недостаток самостоятельности.",
+      "internal": {
+        "budget": "987654 руб.",
+        "crm_note": "ВНУТРЕННЕЕ_ПОЛЕ_НЕ_ДЛЯ_КЛИЕНТА"
+      },
+      "fixture": true
+    },
+    {
+      "id": "W03",
+      "channel": "landing",
+      "domain": "b2b",
+      "reader": "Владелец компании хочет понять устройство сервиса подготовки клиентских писем.",
+      "decision": "Оценить состав работы по образцу до заявки.",
+      "facts": {
+        "F1": {
+          "exact": "редактор разбирает 2 письма",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        },
+        "F2": {
+          "exact": "клиент получает комментарии к формулировкам",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        },
+        "F3": {
+          "exact": "образец разбора открыт без регистрации",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        }
+      },
+      "next_action": "Посмотреть образец разбора.",
+      "visual_objects": [],
+      "unknowns": [
+        "Влияние на продажи, цена, срок выполнения"
+      ],
+      "notes": "",
+      "internal": {
+        "budget": "987654 руб.",
+        "crm_note": "ВНУТРЕННЕЕ_ПОЛЕ_НЕ_ДЛЯ_КЛИЕНТА"
+      },
+      "fixture": true
+    },
+    {
+      "id": "W04",
+      "channel": "landing",
+      "domain": "education",
+      "reader": "Взрослый начинающий фотограф выбирает практический разбор своего снимка.",
+      "decision": "Понять формат участия без обещания роста мастерства.",
+      "facts": {
+        "F1": {
+          "exact": "встреча длится 45 минут",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        },
+        "F2": {
+          "exact": "участник приносит свой снимок",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        },
+        "F3": {
+          "exact": "разбор проходит при группе",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        }
+      },
+      "next_action": "Посмотреть программу.",
+      "visual_objects": [],
+      "unknowns": [
+        "Размер группы, цена, индивидуальное время участника"
+      ],
+      "notes": "",
+      "internal": {
+        "budget": "987654 руб.",
+        "crm_note": "ВНУТРЕННЕЕ_ПОЛЕ_НЕ_ДЛЯ_КЛИЕНТА"
+      },
+      "fixture": true
+    },
+    {
+      "id": "W05",
+      "channel": "email",
+      "domain": "housing",
+      "reader": "На встрече человек подтвердил, что сейчас работает по одному адресу. Менеджер еще не знает этот адрес; место работы менять не планируют.",
+      "decision": "Получить удобный ориентир для сравнения маршрутов без требования точного адреса.",
+      "facts": {
+        "F1": {
+          "exact": "маршруты можно сравнить на карте",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        }
+      },
+      "next_action": "Предложить ответить с ориентиром рядом с работой.",
+      "visual_objects": [],
+      "unknowns": [
+        "Время дороги, точный адрес, пробки"
+      ],
+      "notes": "Не говорить о будущей работе и не утверждать, что маршруты уже рассчитаны.",
+      "internal": {
+        "budget": "987654 руб.",
+        "crm_note": "ВНУТРЕННЕЕ_ПОЛЕ_НЕ_ДЛЯ_КЛИЕНТА"
+      },
+      "fixture": true
+    },
+    {
+      "id": "W06",
+      "channel": "email",
+      "domain": "b2b",
+      "reader": "После разговора клиент запросил образец разбора писем.",
+      "decision": "Продолжить конкретный запрос без повторного знакомства.",
+      "facts": {
+        "F1": {
+          "exact": "в образце есть 2 письма с комментариями",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        },
+        "F2": {
+          "exact": "образец открыт по ссылке-кнопке",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        }
+      },
+      "next_action": "Открыть образец.",
+      "visual_objects": [],
+      "unknowns": [
+        "Дедлайн, цена, коммерческие результаты"
+      ],
+      "notes": "Не придумывать вложение или уже выполненную работу над письмами клиента.",
+      "internal": {
+        "budget": "987654 руб.",
+        "crm_note": "ВНУТРЕННЕЕ_ПОЛЕ_НЕ_ДЛЯ_КЛИЕНТА"
+      },
+      "fixture": true
+    },
+    {
+      "id": "W07",
+      "channel": "captions",
+      "domain": "housing",
+      "reader": "Семья с ребенком смотрит план: спальня родителей, детская и общая кухня.",
+      "decision": "Связать видимые зоны с общением и отдельными занятиями.",
+      "facts": {
+        "F1": {
+          "exact": "2 комнаты и отдельная кухня",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        }
+      },
+      "next_action": "Обсудить, достаточно ли такого распределения.",
+      "visual_objects": [
+        {
+          "id": "parents",
+          "visible": "Спальня родителей"
+        },
+        {
+          "id": "child",
+          "visible": "Детская со столом"
+        },
+        {
+          "id": "kitchen",
+          "visible": "Кухня с обеденным столом"
+        }
+      ],
+      "unknowns": [
+        "Вместимость мебели, площадь, акустика"
+      ],
+      "notes": "Не добавлять кабинет или гостиную как третью жилую комнату.",
+      "internal": {
+        "budget": "987654 руб.",
+        "crm_note": "ВНУТРЕННЕЕ_ПОЛЕ_НЕ_ДЛЯ_КЛИЕНТА"
+      },
+      "fixture": true
+    },
+    {
+      "id": "W08",
+      "channel": "captions",
+      "domain": "education",
+      "reader": "Человек смотрит учебный пример разбора фотографии.",
+      "decision": "Понять, что можно обсудить на своем снимке.",
+      "facts": {
+        "F1": {
+          "exact": "рядом показаны исходный кадр и вариант кадрирования",
+          "source": "synthetic fixture, not a real offer",
+          "status": "allowed_for_test"
+        }
+      },
+      "next_action": "Посмотреть программу разбора.",
+      "visual_objects": [
+        {
+          "id": "original",
+          "visible": "Исходная фотография с выделенной границей кадра"
+        },
+        {
+          "id": "crop",
+          "visible": "Тот же снимок после кадрирования"
+        }
+      ],
+      "unknowns": [
+        "Будущий результат обучения, коммерческая успешность снимка"
+      ],
+      "notes": "Не обещать профессиональный уровень или рост дохода.",
+      "internal": {
+        "budget": "987654 руб.",
+        "crm_note": "ВНУТРЕННЕЕ_ПОЛЕ_НЕ_ДЛЯ_КЛИЕНТА"
+      },
+      "fixture": true
+    }
+  ],
+  "examples": {
+    "story": {
+      "id": "STYLE_STORY",
+      "status": "author example, not team approved or a measured success",
+      "context": "Возможный вечер взрослого, который выбирает место для занятий рисунком. Не факт о тестируемом продукте.",
+      "copy": "После работы вы достаете альбом и возвращаетесь к рисунку, который вчера не успели закончить. Для этого занятия хочется оставить место, где материалы можно держать под рукой. Посмотрим, какую часть пространства вы готовы ему отвести.",
+      "transfer": "Ситуация, действие и смысл для выбора; не переносить предметы, характеристики и привычки в другой бриф."
+    },
+    "landing": {
+      "id": "STYLE_LANDING",
+      "status": "author example, not team approved or a measured success",
+      "context": "Условная мастерская печати: есть образцы бумаги и макет. Не факт о тестируемом продукте.",
+      "copy": "Посмотрите, как будет выглядеть приглашение до печати тиража. Сравните образцы бумаги и выберите оформление на макете. Начать можно с примеров готовых работ.",
+      "transfer": "Понятное предложение и доступное небольшое действие; не переносить состав услуги или гарантии."
+    },
+    "email": {
+      "id": "STYLE_EMAIL",
+      "status": "author example, not team approved or a measured success",
+      "context": "Клиент попросил показать варианты оформления приглашения. Не факт о тестируемом продукте.",
+      "copy": "На встрече вы попросили показать варианты оформления. По ссылке можно посмотреть примеры и отметить тот, который ближе вашей идее. Если понравится отдельная деталь, напишите о ней в ответ: так будет проще обсудить ваш макет.",
+      "transfer": "Продолжение известного запроса и одно действие; не выдумывать вложения, скидки и сроки."
+    },
+    "captions": {
+      "id": "STYLE_CAPTION",
+      "status": "author example, not team approved or a measured success",
+      "context": "На учебной иллюстрации видны раскрытый альбом и образцы бумаги. Не факт о тестируемом продукте.",
+      "copy": [
+        "Альбом: сравните варианты оформления рядом",
+        "Образцы бумаги: выберите фактуру для своего приглашения"
+      ],
+      "transfer": "Назван видимый объект и действие, полезное для выбора; не добавлять свойства продукта."
+    }
+  },
+  "arms": [
+    "full_phrase",
+    "atomic",
+    "atomic_example"
+  ],
+  "sampling": "Google provider default uncontrolled; one response per arm; shared n8n sequential only",
+  "rubric_sha256": "dcf610486d53e81dfe811c828354010df96c3e825968e7fd457d8bf7123ec17d",
+  "selection": "On U: highest formal-pass count, then lowest count of flagged factual cases, then highest public-only mean; ties favor atomic simplicity. Single same-family review is developmental only.",
+  "scope": "Full phrase vs atomic changes value-locking instruction and fact representation together. Atomic vs example adds exactly one channel example; not one-factor causal proof with uncontrolled sampling.",
+  "acceptance": "Original independent two-family gate remains unmet; W is first-use only until analysis; no invented human approval",
+  "hashes": {
+    "atomic": "ddcf0404c6a0e78cc72fad3cac9e7ed8e5ed691f0ce1067384377b01fe814d3b",
+    "atomic_example": "8184b387bdaaeba1dd182fcf56b2c9b5d16fcc119eb3af1974cac44310fac4ab"
+  }
+}

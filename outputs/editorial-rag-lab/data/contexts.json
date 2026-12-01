@@ -1,0 +1,1583 @@
+{
+  "created_at": "2026-11-14T22:44:22.064Z",
+  "method": "E5 cosine + Russian full-text RRF; one source family per set",
+  "results": [
+    {
+      "brief_id": "B01",
+      "query": "Начало презентации обращение к клиенту разные причины покупки без навязанной семьи",
+      "format": "opening",
+      "selected": [
+        {
+          "id": "PR01",
+          "card": {
+            "id": "PR01",
+            "kind": "before_after",
+            "tags": [
+              "начало",
+              "кросссегмент",
+              "цель"
+            ],
+            "title": "Уважать разные цели",
+            "before": "Дорога домой занимает меньше времени.",
+            "family": "project-feedback",
+            "format": "opening",
+            "limits": "Не обещать короткую дорогу всем и не повторять общий заход после сегментации.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_direction",
+            "example": "Представьте, что квартира уже выбрана. Начнем с вашей задачи и посмотрим, какие адреса и планировки помогут ее решить.",
+            "analysis": "Предпочтение пользователя: обращение к человеку и признание разных целей. Сокращенный пример направления, не финальный согласованный текст.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03500204813108039,
+          "signals": {
+            "semantic": {
+              "rank": 3,
+              "distance": 0.15451949348228666
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        },
+        {
+          "id": "PR13",
+          "card": {
+            "id": "PR13",
+            "kind": "preferred_example",
+            "tags": [
+              "начало",
+              "обращение",
+              "кросссегмент",
+              "задача"
+            ],
+            "title": "Выбранная пользователем интонация",
+            "before": null,
+            "family": "project-preference",
+            "format": "opening",
+            "limits": "Предпочтение относится к направлению вступления, не ко всем фразам презентации. Не повторять его в каждом кадре.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_preferred",
+            "example": "Представьте, что квартира уже выбрана. Кто-то устраивает в ней жизнь для себя, кто-то помогает близким жить самостоятельно, а кто-то готовит ее к первому въезду арендатора. Начнем с вашей задачи и посмотрим, какие адреса и планировки помогут ее решить.",
+            "analysis": "Пользователь предпочел этот вариант. Он задает результат, признает несколько задач и приглашает продолжить с личной целью.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03500204813108039,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.14625112529852247
+            },
+            "lexical": {
+              "rank": 3
+            }
+          }
+        },
+        {
+          "id": "EX10",
+          "card": {
+            "id": "EX10",
+            "kind": "public_example",
+            "tags": [
+              "компания",
+              "начало",
+              "рассказ",
+              "задача"
+            ],
+            "title": "Компания через задачи клиента",
+            "before": null,
+            "family": "mindbox-product",
+            "format": "company",
+            "limits": "Список результатов без механизма остается заявлением. Нужен конкретный следующий пример.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://mindbox.ru/",
+            "status": "candidate",
+            "example": "привлекать клиентов, удерживать их, повышать маржинальность",
+            "analysis": "Краткое описание связывает предложение с работой заказчика. В нашей презентации аналогом служит задача покупателя жилья.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03278688524590164,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.14257774187724281
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "EX10",
+        "PR13",
+        "PR01"
+      ],
+      "lexical_ids": [
+        "EX10",
+        "PR01",
+        "PR13"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B02",
+      "query": "Рассказ о компании через пользу покупателю следующий шаг доверие",
+      "format": "company",
+      "selected": [
+        {
+          "id": "EX10",
+          "card": {
+            "id": "EX10",
+            "kind": "public_example",
+            "tags": [
+              "компания",
+              "начало",
+              "рассказ",
+              "задача"
+            ],
+            "title": "Компания через задачи клиента",
+            "before": null,
+            "family": "mindbox-product",
+            "format": "company",
+            "limits": "Список результатов без механизма остается заявлением. Нужен конкретный следующий пример.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://mindbox.ru/",
+            "status": "candidate",
+            "example": "привлекать клиентов, удерживать их, повышать маржинальность",
+            "analysis": "Краткое описание связывает предложение с работой заказчика. В нашей презентации аналогом служит задача покупателя жилья.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03552247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.12754852339910705
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ME09",
+          "card": {
+            "id": "ME09",
+            "kind": "method",
+            "tags": [
+              "компания",
+              "история",
+              "начало"
+            ],
+            "title": "Три задачи рассказа о компании",
+            "before": null,
+            "family": "bureau-method",
+            "format": "company",
+            "limits": "Не подменять пользу названием деятельности.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://bureau.ru/bb/soviet/20161030/",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Объяснить, кто предлагает решение, чем оно полезно читателю и как перейти к следующему действию.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03552247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.12395317101195569
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        },
+        {
+          "id": "ME01",
+          "card": {
+            "id": "ME01",
+            "kind": "method",
+            "tags": [
+              "компания",
+              "польза",
+              "задача"
+            ],
+            "title": "Цель текста со стороны читателя",
+            "before": null,
+            "family": "tilda-method-one",
+            "format": "company",
+            "limits": "Рассказ о компании должен помогать выбору, а не перечислять заслуги.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://tilda.education/articles-how-to-write-text-for-website",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Формулировать задачу текста через решение читателя. Оставлять абзац, если он помогает разобраться в выборе.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.034498015873015875,
+          "signals": {
+            "semantic": {
+              "rank": 4,
+              "distance": 0.1515249013900214
+            },
+            "lexical": {
+              "rank": 3
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "ME09",
+        "EX10",
+        "ME07"
+      ],
+      "lexical_ids": [
+        "EX10",
+        "ME09",
+        "ME01"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B03",
+      "query": "Подтвердить известную потребность эмпатия короткая реплика менеджера не повторять анкету",
+      "format": "known",
+      "selected": [
+        {
+          "id": "PR03",
+          "card": {
+            "id": "PR03",
+            "kind": "before_after",
+            "tags": [
+              "разговор",
+              "начало",
+              "эмпатия"
+            ],
+            "title": "Встреча уже идет",
+            "before": "Представьтесь и согласуйте время встречи.",
+            "family": "project-feedback",
+            "format": "known",
+            "limits": "Не начинать повторные переговоры о времени.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_direction",
+            "example": "Представьтесь и коротко обозначьте, с чего начнете разговор.",
+            "analysis": "Пользователь уточнил: время встречи согласовано заранее. Убираем лишнее действие.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03428054740957967,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.15500611737270897
+            },
+            "lexical": {
+              "rank": 6
+            }
+          }
+        },
+        {
+          "id": "ME10",
+          "card": {
+            "id": "ME10",
+            "kind": "method",
+            "tags": [
+              "сегмент",
+              "потребность",
+              "цель"
+            ],
+            "title": "Несколько аудиторий",
+            "before": null,
+            "family": "bureau-method",
+            "format": "segmentation",
+            "limits": "Не заставлять известного клиента снова выбирать из всех сегментов.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://bureau.ru/bb/soviet/20161030/",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Когда ситуации читателей различаются, предложить разные понятные продолжения. Сначала узнать применимую задачу.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03055037313432836,
+          "signals": {
+            "semantic": {
+              "rank": 7,
+              "distance": 0.16511703001913725
+            },
+            "lexical": {
+              "rank": 4
+            }
+          }
+        },
+        {
+          "id": "ME02",
+          "card": {
+            "id": "ME02",
+            "kind": "method",
+            "tags": [
+              "реплика",
+              "разговор",
+              "естественность"
+            ],
+            "title": "Проверка вслух",
+            "before": null,
+            "family": "tilda-method-one",
+            "format": "spoken",
+            "limits": "Короткая фраза тоже может звучать грубо; учитывать контекст разговора.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://tilda.education/articles-how-to-write-text-for-website",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Проверять, произносится ли реплика естественно. Убирать обороты, которые менеджеру пришлось бы переводить на обычную речь.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.028949545078577336,
+          "signals": {
+            "semantic": {
+              "rank": 18,
+              "distance": 0.17412486153464468
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "PR05",
+        "PR03",
+        "PR10"
+      ],
+      "lexical_ids": [
+        "PR02",
+        "ME02",
+        "PR08"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B04",
+      "query": "Сценарий будущей жизни семья разные занятия отдельная комната без идеализации",
+      "format": "scenario",
+      "selected": [
+        {
+          "id": "PR06",
+          "card": {
+            "id": "PR06",
+            "kind": "before_after",
+            "tags": [
+              "сценарий",
+              "дети",
+              "без детей",
+              "сегмент"
+            ],
+            "title": "Разные ситуации жизни",
+            "before": "Провести вечер как вам удобно.",
+            "family": "project-feedback",
+            "format": "scenario",
+            "limits": "Не обещать звукоизоляцию и не помещать лишнюю комнату на план.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_direction",
+            "example": "Пока вы заканчиваете созвон, в другой комнате уже читают перед сном.",
+            "analysis": "Учебный пример сцены: два параллельных действия показывают смысл разделения пространства.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.035786885245901644,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.12571555733651052
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ME12",
+          "card": {
+            "id": "ME12",
+            "kind": "method",
+            "tags": [
+              "сценарий",
+              "жизнь",
+              "польза"
+            ],
+            "title": "Бытовой процесс вместо самохвальства",
+            "before": null,
+            "family": "bureau-method",
+            "format": "benefit",
+            "limits": "Бытовая сцена поясняет пользу, но не заменяет доказательство характеристик.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://bureau.ru/bb/soviet/20161030/",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Показать, как предложение встраивается в обычное действие человека. Дать ситуации начало и понятный результат.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.0315136476426799,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.16314084310166976
+            },
+            "lexical": {
+              "rank": 5
+            }
+          }
+        },
+        {
+          "id": "EX06",
+          "card": {
+            "id": "EX06",
+            "kind": "public_example",
+            "tags": [
+              "сегмент",
+              "потребность",
+              "аудитория",
+              "цель"
+            ],
+            "title": "Развести разные стартовые ситуации",
+            "before": null,
+            "family": "practicum-product",
+            "format": "segmentation",
+            "limits": "Это краткая фиксация двух надписей страницы. Нельзя выводить из них гарантированный карьерный результат.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://practicum.yandex.ru/",
+            "status": "candidate",
+            "example": "Профессия с нуля. Для роста в карьере.",
+            "analysis": "Разные задачи не спрятаны в одном обещании. Сегментация строится по ситуации человека, а не по внутренним категориям компании.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.029513888888888888,
+          "signals": {
+            "semantic": {
+              "rank": 12,
+              "distance": 0.20787618066351343
+            },
+            "lexical": {
+              "rank": 4
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "PR06",
+        "ME12",
+        "PR09"
+      ],
+      "lexical_ids": [
+        "PR06",
+        "PR12",
+        "PR09"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B05",
+      "query": "Короткие подписи на изображении конкретная польза прихожая хранение вход",
+      "format": "caption",
+      "selected": [
+        {
+          "id": "ME03",
+          "card": {
+            "id": "ME03",
+            "kind": "method",
+            "tags": [
+              "подпись",
+              "визуал",
+              "картинка"
+            ],
+            "title": "Разделить работу картинки и текста",
+            "before": null,
+            "family": "tilda-method-one",
+            "format": "caption",
+            "limits": "Подпись относится к конкретному объекту в кадре и не создает новых фактов.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://tilda.education/articles-how-to-write-text-for-website",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Пусть изображение показывает предмет, а подпись объясняет существенную для человека пользу. Не дублировать видимое названием объекта.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.0352664584959667,
+          "signals": {
+            "semantic": {
+              "rank": 3,
+              "distance": 0.1434321914056872
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "PR07",
+          "card": {
+            "id": "PR07",
+            "kind": "before_after",
+            "tags": [
+              "подпись",
+              "визуал",
+              "картинка"
+            ],
+            "title": "Не ставить метку в случайную точку",
+            "before": "Понять расходы на переезд, метка на дереве.",
+            "family": "project-feedback",
+            "format": "caption",
+            "limits": "Не прикрывать неподходящий визуал красивым текстом.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_direction",
+            "example": "Для расходов нужен отдельный расчет; подпись на изображении относится к видимому действию.",
+            "analysis": "Требование пользователя: смысл подписи должен соответствовать точке на картинке.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03454495777446598,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.1299912852053311
+            },
+            "lexical": {
+              "rank": 6
+            }
+          }
+        },
+        {
+          "id": "EX04",
+          "card": {
+            "id": "EX04",
+            "kind": "public_example",
+            "tags": [
+              "подпись",
+              "конкретика",
+              "действие",
+              "польза"
+            ],
+            "title": "Назвать исчезающую ручную работу",
+            "before": null,
+            "family": "kontur-product",
+            "format": "caption",
+            "limits": "Не обещать отсутствие ошибок и не переносить производственные свойства чужого сервиса.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://kontur.ru/diadoc/method/integration",
+            "status": "candidate",
+            "example": "минимум ручной работы при формировании и учете документов",
+            "analysis": "Читатель видит, какая часть повседневной нагрузки сокращается. Прием полезен, когда за ним есть проверяемый механизм.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03264426877470356,
+          "signals": {
+            "semantic": {
+              "rank": 6,
+              "distance": 0.16518195452472628
+            },
+            "lexical": {
+              "rank": 9
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "PR07",
+        "PR05",
+        "ME03"
+      ],
+      "lexical_ids": [
+        "ME03",
+        "ME06",
+        "EX03"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B06",
+      "query": "Объяснить сложное простыми словами цена квартиры расходы подготовка понятная речь",
+      "format": "explanation",
+      "selected": [
+        {
+          "id": "EX07",
+          "card": {
+            "id": "EX07",
+            "kind": "public_example",
+            "tags": [
+              "сложное",
+              "объяснение",
+              "технология",
+              "польза"
+            ],
+            "title": "Объяснить сложный сервис через способ использования",
+            "before": null,
+            "family": "selectel-product",
+            "format": "explanation",
+            "limits": "Технические обещания действуют только для сервиса источника. Не копировать превосходные оценки без основания.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://selectel.ru/",
+            "status": "candidate",
+            "example": "Единое окно доступа к ведущим LLM мира через один API-ключ",
+            "analysis": "Сложный набор поставщиков представлен как одна понятная операция. Полезно объяснять технологию через то, что делает пользователь.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.0352664584959667,
+          "signals": {
+            "semantic": {
+              "rank": 3,
+              "distance": 0.1522131017876499
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ME04",
+          "card": {
+            "id": "ME04",
+            "kind": "method",
+            "tags": [
+              "сложное",
+              "объяснение",
+              "структура"
+            ],
+            "title": "Одна задача на небольшой фрагмент",
+            "before": null,
+            "family": "tilda-method-one",
+            "format": "explanation",
+            "limits": "Не превращать длинную покупку в несколько лозунгов: глубина раскрывается последовательностью сцен.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://tilda.education/articles-how-to-write-text-for-website",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Делить большой рассказ на понятные шаги. Для каждого фрагмента определить вопрос читателя, на который он отвечает.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.0352664584959667,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.1378483864890766
+            },
+            "lexical": {
+              "rank": 3
+            }
+          }
+        },
+        {
+          "id": "PR02",
+          "card": {
+            "id": "PR02",
+            "kind": "before_after",
+            "tags": [
+              "потребность",
+              "известно",
+              "разговор"
+            ],
+            "title": "Подтвердить известное",
+            "before": "Для кого выбираете квартиру?",
+            "family": "project-feedback",
+            "format": "known",
+            "limits": "Применять только при наличии этих сведений; не выдавать пример за данные клиента.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_direction",
+            "example": "Вы выбираете квартиру для себя. Верно понимаю, что отдельное место для работы остается важным?",
+            "analysis": "Редакционная конструкция на основе требования пользователя подтверждать уже известное.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.031009615384615385,
+          "signals": {
+            "semantic": {
+              "rank": 4,
+              "distance": 0.15275164072942893
+            },
+            "lexical": {
+              "rank": 5
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "ME04",
+        "PR13",
+        "EX07"
+      ],
+      "lexical_ids": [
+        "EX07",
+        "EX03",
+        "ME04"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B07",
+      "query": "Ответ на сомнение картинка визуал реальные условия доказательство небольшой шаг",
+      "format": "objection",
+      "selected": [
+        {
+          "id": "ME08",
+          "card": {
+            "id": "ME08",
+            "kind": "method",
+            "tags": [
+              "сомнение",
+              "возражение",
+              "доказательство"
+            ],
+            "title": "Поддержать сомневающегося",
+            "before": null,
+            "family": "tilda-method-two",
+            "format": "objection",
+            "limits": "Не использовать неподтвержденные отзывы, цифры, гарантии и дефицит.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://tilda.education/articles-how-to-write-text-for-landing",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Объяснить, на чем держится предложение, и дать небольшой проверяемый шаг. Убедительность строится на понятном основании.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03501844262295083,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.14398298931324605
+            },
+            "lexical": {
+              "rank": 4
+            }
+          }
+        },
+        {
+          "id": "PR10",
+          "card": {
+            "id": "PR10",
+            "kind": "before_after",
+            "tags": [
+              "сомнение",
+              "выбор",
+              "продажа"
+            ],
+            "title": "Помочь проверить сомнение",
+            "before": "Вам точно подойдет этот проект.",
+            "family": "project-feedback",
+            "format": "objection",
+            "limits": "Не удерживать на проекте, если обязательное условие не выполняется.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_direction",
+            "example": "Давайте сначала проверим условие, без которого вариант вам не подойдет.",
+            "analysis": "Конструкция следует требованию оценивать действие по помощи клиенту и продаже.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03428054740957967,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.15266056688551488
+            },
+            "lexical": {
+              "rank": 6
+            }
+          }
+        },
+        {
+          "id": "EX11",
+          "card": {
+            "id": "EX11",
+            "kind": "public_example",
+            "tags": [
+              "первый шаг",
+              "показ",
+              "переход",
+              "сомнение"
+            ],
+            "title": "Ограничить объем первого знакомства",
+            "before": null,
+            "family": "amo-product",
+            "format": "transition",
+            "limits": "Не переносить срок и условия пробного периода на наш продукт. Результативность этой фразы отдельно не измерена.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://www.amocrm.ru/",
+            "status": "candidate",
+            "example": "Полная версия. 14 дней бесплатно.",
+            "analysis": "Первое действие описано через доступ и длительность. Читатель понимает масштаб обязательств перед следующим шагом.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.031746031746031744,
+          "signals": {
+            "semantic": {
+              "rank": 3,
+              "distance": 0.153846355584914
+            },
+            "lexical": {
+              "rank": 3
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "ME08",
+        "PR10",
+        "EX11"
+      ],
+      "lexical_ids": [
+        "EX02",
+        "EX05",
+        "EX11"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B08",
+      "query": "Жизнь сейчас будущие планы возможный переезд не навязать инвестиционную цель",
+      "format": "crossgoal",
+      "selected": [
+        {
+          "id": "PR12",
+          "card": {
+            "id": "PR12",
+            "kind": "before_after",
+            "tags": [
+              "сегмент",
+              "планы",
+              "будущее",
+              "сценарий"
+            ],
+            "title": "Не навязывать вторую цель",
+            "before": "Если через четыре года переедете, вы инвестор.",
+            "family": "project-feedback",
+            "format": "crossgoal",
+            "limits": "Возможность переезда не подтверждает цель инвестиций.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_direction",
+            "example": "Сначала выберем квартиру для вашей жизни сейчас. Возможный переезд учтем отдельно, если для вас это важно.",
+            "analysis": "Пример по требованию пользователя отделять сегодняшнюю задачу от возможной будущей продажи или аренды.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.035786885245901644,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.10322983303409772
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "PR13",
+          "card": {
+            "id": "PR13",
+            "kind": "preferred_example",
+            "tags": [
+              "начало",
+              "обращение",
+              "кросссегмент",
+              "задача"
+            ],
+            "title": "Выбранная пользователем интонация",
+            "before": null,
+            "family": "project-preference",
+            "format": "opening",
+            "limits": "Предпочтение относится к направлению вступления, не ко всем фразам презентации. Не повторять его в каждом кадре.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_preferred",
+            "example": "Представьте, что квартира уже выбрана. Кто-то устраивает в ней жизнь для себя, кто-то помогает близким жить самостоятельно, а кто-то готовит ее к первому въезду арендатора. Начнем с вашей задачи и посмотрим, какие адреса и планировки помогут ее решить.",
+            "analysis": "Пользователь предпочел этот вариант. Он задает результат, признает несколько задач и приглашает продолжить с личной целью.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03007688828584351,
+          "signals": {
+            "semantic": {
+              "rank": 7,
+              "distance": 0.17352892397079311
+            },
+            "lexical": {
+              "rank": 6
+            }
+          }
+        },
+        {
+          "id": "ME12",
+          "card": {
+            "id": "ME12",
+            "kind": "method",
+            "tags": [
+              "сценарий",
+              "жизнь",
+              "польза"
+            ],
+            "title": "Бытовой процесс вместо самохвальства",
+            "before": null,
+            "family": "bureau-method",
+            "format": "benefit",
+            "limits": "Бытовая сцена поясняет пользу, но не заменяет доказательство характеристик.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://bureau.ru/bb/soviet/20161030/",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Показать, как предложение встраивается в обычное действие человека. Дать ситуации начало и понятный результат.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.028577260665441927,
+          "signals": {
+            "semantic": {
+              "rank": 9,
+              "distance": 0.1788212763559397
+            },
+            "lexical": {
+              "rank": 11
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "PR12",
+        "EX05",
+        "PR01"
+      ],
+      "lexical_ids": [
+        "PR12",
+        "PR01",
+        "PR04"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B09",
+      "query": "Сценарий будущей жизни арендатор бытовая польза подготовка к заселению",
+      "format": "scenario",
+      "selected": [
+        {
+          "id": "PR06",
+          "card": {
+            "id": "PR06",
+            "kind": "before_after",
+            "tags": [
+              "сценарий",
+              "дети",
+              "без детей",
+              "сегмент"
+            ],
+            "title": "Разные ситуации жизни",
+            "before": "Провести вечер как вам удобно.",
+            "family": "project-feedback",
+            "format": "scenario",
+            "limits": "Не обещать звукоизоляцию и не помещать лишнюю комнату на план.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_direction",
+            "example": "Пока вы заканчиваете созвон, в другой комнате уже читают перед сном.",
+            "analysis": "Учебный пример сцены: два параллельных действия показывают смысл разделения пространства.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.033798389007344234,
+          "signals": {
+            "semantic": {
+              "rank": 3,
+              "distance": 0.15943921216736212
+            },
+            "lexical": {
+              "rank": 7
+            }
+          }
+        },
+        {
+          "id": "ME12",
+          "card": {
+            "id": "ME12",
+            "kind": "method",
+            "tags": [
+              "сценарий",
+              "жизнь",
+              "польза"
+            ],
+            "title": "Бытовой процесс вместо самохвальства",
+            "before": null,
+            "family": "bureau-method",
+            "format": "benefit",
+            "limits": "Бытовая сцена поясняет пользу, но не заменяет доказательство характеристик.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://bureau.ru/bb/soviet/20161030/",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Показать, как предложение встраивается в обычное действие человека. Дать ситуации начало и понятный результат.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03278688524590164,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.13751538247043604
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "PR13",
+          "card": {
+            "id": "PR13",
+            "kind": "preferred_example",
+            "tags": [
+              "начало",
+              "обращение",
+              "кросссегмент",
+              "задача"
+            ],
+            "title": "Выбранная пользователем интонация",
+            "before": null,
+            "family": "project-preference",
+            "format": "opening",
+            "limits": "Предпочтение относится к направлению вступления, не ко всем фразам презентации. Не повторять его в каждом кадре.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_preferred",
+            "example": "Представьте, что квартира уже выбрана. Кто-то устраивает в ней жизнь для себя, кто-то помогает близким жить самостоятельно, а кто-то готовит ее к первому въезду арендатора. Начнем с вашей задачи и посмотрим, какие адреса и планировки помогут ее решить.",
+            "analysis": "Пользователь предпочел этот вариант. Он задает результат, признает несколько задач и приглашает продолжить с личной целью.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.030834914611005692,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.14021202503998353
+            },
+            "lexical": {
+              "rank": 8
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "ME12",
+        "PR13",
+        "PR06"
+      ],
+      "lexical_ids": [
+        "ME12",
+        "PR09",
+        "PR12"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B10",
+      "query": "Потребность поменялась сохранить контекст уважать выбор переход к другому варианту",
+      "format": "segmentation",
+      "selected": [
+        {
+          "id": "PR08",
+          "card": {
+            "id": "PR08",
+            "kind": "before_after",
+            "tags": [
+              "сегмент",
+              "потребность",
+              "интерфейс"
+            ],
+            "title": "Понятное название выбора",
+            "before": "Акцент в кадре.",
+            "family": "project-feedback",
+            "format": "segmentation",
+            "limits": "Ответы и рабочие категории остаются на экране менеджера.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_direction",
+            "example": "Сегмент и потребность.",
+            "analysis": "Точная предложенная пользователем замена рабочего термина.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.033798389007344234,
+          "signals": {
+            "semantic": {
+              "rank": 7,
+              "distance": 0.16155444612741066
+            },
+            "lexical": {
+              "rank": 3
+            }
+          }
+        },
+        {
+          "id": "EX09",
+          "card": {
+            "id": "EX09",
+            "kind": "public_example",
+            "tags": [
+              "сегмент",
+              "задача",
+              "выбор",
+              "польза"
+            ],
+            "title": "Выбор по задаче бизнеса",
+            "before": null,
+            "family": "mindbox-product",
+            "format": "segmentation",
+            "limits": "Экономические результаты источника не переходят к нашему продукту. Аббревиатуру ДРР не использовать без понятного контекста.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://mindbox.ru/",
+            "status": "candidate",
+            "example": "Удержать клиента. Снизить ДРР. Уменьшить скидки.",
+            "analysis": "Пути названы через разные задачи покупателя. Это помогает выбрать релевантное продолжение вместо общего обзора всех функций.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03309207275993712,
+          "signals": {
+            "semantic": {
+              "rank": 13,
+              "distance": 0.17036745327569724
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "EX05",
+          "card": {
+            "id": "EX05",
+            "kind": "public_example",
+            "tags": [
+              "первый шаг",
+              "сомнение",
+              "переход",
+              "выбор"
+            ],
+            "title": "Попробовать перед большим решением",
+            "before": null,
+            "family": "practicum-product",
+            "format": "transition",
+            "limits": "Условия обучения нельзя переносить в недвижимость. Аналог приема для встречи: сначала разобрать один вариант.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://practicum.yandex.ru/",
+            "status": "candidate",
+            "example": "Выберите курс — первые уроки бесплатно",
+            "analysis": "Следующий шаг дает опыт продукта до полного решения. Человек понимает, что именно сможет попробовать.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03200204813108039,
+          "signals": {
+            "semantic": {
+              "rank": 3,
+              "distance": 0.15561960667619323
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "ME07",
+        "ME11",
+        "EX05"
+      ],
+      "lexical_ids": [
+        "EX09",
+        "EX05",
+        "PR08"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": false,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B11",
+      "query": "Плавный переход рассказа от обычного дня к планировке сценарий жизни",
+      "format": "transition",
+      "selected": [
+        {
+          "id": "PR09",
+          "card": {
+            "id": "PR09",
+            "kind": "before_after",
+            "tags": [
+              "переход",
+              "планировка",
+              "сценарий"
+            ],
+            "title": "Продолжать после выбора",
+            "before": "Открыть карточку.",
+            "family": "project-feedback",
+            "format": "transition",
+            "limits": "Уточнить, что это сценарий обстановки, а не обязательное исполнение квартиры.",
+            "rights": "user_provided",
+            "source": "project:user-feedback-2026-11-15",
+            "status": "user_direction",
+            "example": "Посмотреть, как может проходить ваш вечер в этой планировке.",
+            "analysis": "Учебная формулировка связки между выбранным планом и сценой будущей жизни.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.035786885245901644,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.14358362968260563
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "EX11",
+          "card": {
+            "id": "EX11",
+            "kind": "public_example",
+            "tags": [
+              "первый шаг",
+              "показ",
+              "переход",
+              "сомнение"
+            ],
+            "title": "Ограничить объем первого знакомства",
+            "before": null,
+            "family": "amo-product",
+            "format": "transition",
+            "limits": "Не переносить срок и условия пробного периода на наш продукт. Результативность этой фразы отдельно не измерена.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://www.amocrm.ru/",
+            "status": "candidate",
+            "example": "Полная версия. 14 дней бесплатно.",
+            "analysis": "Первое действие описано через доступ и длительность. Читатель понимает масштаб обязательств перед следующим шагом.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03246912242686891,
+          "signals": {
+            "semantic": {
+              "rank": 5,
+              "distance": 0.16592249287560557
+            },
+            "lexical": {
+              "rank": 11
+            }
+          }
+        },
+        {
+          "id": "ME12",
+          "card": {
+            "id": "ME12",
+            "kind": "method",
+            "tags": [
+              "сценарий",
+              "жизнь",
+              "польза"
+            ],
+            "title": "Бытовой процесс вместо самохвальства",
+            "before": null,
+            "family": "bureau-method",
+            "format": "benefit",
+            "limits": "Бытовая сцена поясняет пользу, но не заменяет доказательство характеристик.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://bureau.ru/bb/soviet/20161030/",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Показать, как предложение встраивается в обычное действие человека. Дать ситуации начало и понятный результат.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03225806451612903,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.160641827736283
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "PR09",
+        "ME12",
+        "PR06"
+      ],
+      "lexical_ids": [
+        "PR09",
+        "ME12",
+        "PR04"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    },
+    {
+      "brief_id": "B12",
+      "query": "Финал презентации конкретный следующий шаг выбор квартиры сравнить первый вариант без давления",
+      "format": "transition",
+      "selected": [
+        {
+          "id": "EX05",
+          "card": {
+            "id": "EX05",
+            "kind": "public_example",
+            "tags": [
+              "первый шаг",
+              "сомнение",
+              "переход",
+              "выбор"
+            ],
+            "title": "Попробовать перед большим решением",
+            "before": null,
+            "family": "practicum-product",
+            "format": "transition",
+            "limits": "Условия обучения нельзя переносить в недвижимость. Аналог приема для встречи: сначала разобрать один вариант.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://practicum.yandex.ru/",
+            "status": "candidate",
+            "example": "Выберите курс — первые уроки бесплатно",
+            "analysis": "Следующий шаг дает опыт продукта до полного решения. Человек понимает, что именно сможет попробовать.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03552247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.13465556732546424
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "EX11",
+          "card": {
+            "id": "EX11",
+            "kind": "public_example",
+            "tags": [
+              "первый шаг",
+              "показ",
+              "переход",
+              "сомнение"
+            ],
+            "title": "Ограничить объем первого знакомства",
+            "before": null,
+            "family": "amo-product",
+            "format": "transition",
+            "limits": "Не переносить срок и условия пробного периода на наш продукт. Результативность этой фразы отдельно не измерена.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://www.amocrm.ru/",
+            "status": "candidate",
+            "example": "Полная версия. 14 дней бесплатно.",
+            "analysis": "Первое действие описано через доступ и длительность. Читатель понимает масштаб обязательств перед следующим шагом.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03405440539239288,
+          "signals": {
+            "semantic": {
+              "rank": 7,
+              "distance": 0.15770204755086847
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        },
+        {
+          "id": "ME11",
+          "card": {
+            "id": "ME11",
+            "kind": "method",
+            "tags": [
+              "переход",
+              "финал",
+              "выбор"
+            ],
+            "title": "Не бросать человека в конце",
+            "before": null,
+            "family": "bureau-method",
+            "format": "transition",
+            "limits": "Продолжением может быть разговор или сравнение, а не немедленная оплата.",
+            "rights": "short_excerpt_and_original_commentary",
+            "source": "https://bureau.ru/bb/soviet/20161030/",
+            "status": "candidate",
+            "example": "",
+            "analysis": "Завершать фрагмент ясным приглашением к следующему шагу, связанному с задачей читателя.",
+            "reviewed_by": "initial_author_review",
+            "verified_on": "2026-11-15",
+            "commercial_result": null,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03311775362318841,
+          "signals": {
+            "semantic": {
+              "rank": 9,
+              "distance": 0.159324078438974
+            },
+            "lexical": {
+              "rank": 4
+            }
+          }
+        }
+      ],
+      "semantic_ids": [
+        "PR13",
+        "EX05",
+        "PR01"
+      ],
+      "lexical_ids": [
+        "EX05",
+        "EX11",
+        "EX02"
+      ],
+      "checks": {
+        "hybrid_hit_at_3": true,
+        "semantic_hit_at_3": true,
+        "lexical_hit_at_3": true
+      }
+    }
+  ]
+}

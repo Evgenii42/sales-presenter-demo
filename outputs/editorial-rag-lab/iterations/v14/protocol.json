@@ -1,0 +1,8 @@
+{
+  "date":"2026-11-16",
+  "hypothesis":"T-lite's raw decisions were correct on 7/8 controls but it mixed quote origins. Enforce quote provenance using per-source sentence enums, then enforce known manager-only value visibility in code.",
+  "data":"Same F01-F08 used for V13 development; not a fresh acceptance set",
+  "changes":["Quote strings sampled only from the corresponding original public/source sentence sets","Explicit quote-origin instruction","Exact match against a machine-readable registry of manager-only values; this rule cannot be overridden by model prose"],
+  "metrics":"Report raw model decision accuracy separately from derived pipeline accuracy, citation validity, automatic coverage and false auto-allows. Do not attribute code corrections to the model.",
+  "limitations":["Sentence enums guarantee provenance, not entailment or correct choice of evidence","A literal private-value matcher does not cover paraphrases, inflection, amount reformatting or all private facts","F controls are small authored logic fixtures, not real customers, a privacy audit or prose quality ratings","Any apparent win must be tested on new counterexamples before integration"]
+}

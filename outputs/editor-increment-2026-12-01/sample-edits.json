@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "revision": "v0.11.0-initial",
+  "scenes": {
+    "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
+      "fields": {
+        "manager-cue": "Подсказка после правки"
+      },
+      "objects": [],
+      "captions": [
+        {
+          "id": "caption-0",
+          "text": "<img src=x onerror=\"window.XSS=1\">"
+        },
+        {
+          "id": "caption-2",
+          "text": "Подготовить жильё к заселению арендаторов"
+        },
+        {
+          "id": "caption-1",
+          "text": "Помочь близким жить самостоятельно"
+        }
+      ]
+    },
+    "$global": {
+      "fields": {
+        "nav-title-P01": "Новый этап"
+      },
+      "objects": []
+    }
+  },
+  "layout": {
+    "navigation": [
+      "U17",
+      "P01",
+      "U01",
+      "U05",
+      "U09",
+      "U13"
+    ]
+  }
+}

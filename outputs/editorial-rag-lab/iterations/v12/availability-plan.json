@@ -1,0 +1,8 @@
+{
+  "purpose": "Verify published free OpenCode routes after Together credit limit; original rubric unchanged. No paid-account settings changed.",
+  "models": {
+    "glm_free": "opencode/glm-5.3-flash-free",
+    "deepseek_free": "opencode/deepseek-v4.1-flash-free"
+  },
+  "selection": "Prefer GLM and DeepSeek as independent author families, subject to availability and contradiction control. Do not select raters by high scores."
+}

@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2497120\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T00:45:27.059Z\",\"stoppedAt\":\"2026-11-16T00:45:39.659Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794789927081,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":12578,\"metadata\":{\"tracing\":{\"llm.tokens.in\":651,\"llm.tokens.out\":126,\"llm.tokens.total\":777,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"{\\\"answers\\\":[{\\\"id\\\":\\\"J01\\\",\\\"title\\\":\\\"Ваш вечер дома\\\",\\\"text\\\":\\\"Вы возвращаетесь домой и расходитесь по комнатам. Один из вас читает в спальне, а другой занимается шитьем во второй комнате. Позже вы встречаетесь на кухне, чтобы вместе приготовить ужин и спокойно поговорить.\\\",\\\"captions\\\":[\\\"Читать книгу в тишине\\\",\\\"Шить и кроить одежду\\\",\\\"Вместе готовить ужин\\\"],\\\"manager_cue\\\":\\\"Подскажите, какое занятие вам важнее разместить во второй комнате: шитье или чтение?\\\"}]}\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794789927050,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"ffb5a0eabd2b749031f11879f30077195b2345a980671692c0ba9f14ef1d0df0\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2497120",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T00:45:27.059Z",
+        "stoppedAt": "2026-11-16T00:45:39.659Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794789927081,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 12578,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 651,
+                    "llm.tokens.out": 126,
+                    "llm.tokens.total": 777,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "{\"answers\":[{\"id\":\"J01\",\"title\":\"Ваш вечер дома\",\"text\":\"Вы возвращаетесь домой и расходитесь по комнатам. Один из вас читает в спальне, а другой занимается шитьем во второй комнате. Позже вы встречаетесь на кухне, чтобы вместе приготовить ужин и спокойно поговорить.\",\"captions\":[\"Читать книгу в тишине\",\"Шить и кроить одежду\",\"Вместе готовить ужин\"],\"manager_cue\":\"Подскажите, какое занятие вам важнее разместить во второй комнате: шитье или чтение?\"}]}"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794789927050,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "ffb5a0eabd2b749031f11879f30077195b2345a980671692c0ba9f14ef1d0df0"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

@@ -1,0 +1,175 @@
+{
+  "mapping": [
+    {
+      "id": "X01",
+      "case": "U01",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X02",
+      "case": "U02",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X03",
+      "case": "U03",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X04",
+      "case": "U04",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X05",
+      "case": "U05",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X06",
+      "case": "U06",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X07",
+      "case": "U07",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X08",
+      "case": "U08",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X09",
+      "case": "U09",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X10",
+      "case": "U10",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X11",
+      "case": "U11",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X12",
+      "case": "U12",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X13",
+      "case": "W01",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X14",
+      "case": "W02",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X15",
+      "case": "W03",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X16",
+      "case": "W04",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X17",
+      "case": "W05",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X18",
+      "case": "W06",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X19",
+      "case": "W07",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X20",
+      "case": "W08",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X21",
+      "case": "W01",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X22",
+      "case": "W02",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X23",
+      "case": "W03",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X24",
+      "case": "W04",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X25",
+      "case": "W05",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X26",
+      "case": "W06",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X27",
+      "case": "W07",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X28",
+      "case": "W08",
+      "split": "fresh",
+      "arm": "atomic_example"
+    }
+  ],
+  "prompt_sha256": "77cb7acbc5590b73c394e15d096b58d4ce70d84e3f5353d376485bd898379a74",
+  "scope": "28 writing cases + 2 synthetic controls; same-family audit, no language grade or independent acceptance",
+  "rule": "Exact quote origins checked by code; semantic truth not established by substring matching"
+}

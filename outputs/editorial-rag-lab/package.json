@@ -1,0 +1,16 @@
+{
+  "name": "samolet-editorial-rag-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "index": "node src/index-corpus.mjs",
+    "retrieve": "node src/prepare-contexts.mjs",
+    "serve": "node src/server.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.5.16",
+    "@electric-sql/pglite-pgvector": "^0.0.17",
+    "@huggingface/transformers": "^4.3.2"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "split": "development",
+  "status": "in_progress",
+  "generator": "Kimi K3.1 Pro",
+  "reviewer": "GLM 5.3 Flash",
+  "outputs": 24,
+  "automatic_review_count": 27,
+  "comparisons": 9,
+  "modes": [
+    {
+      "mode": "previous_manual",
+      "name": "Предыдущая версия с примерами",
+      "outputs": 24,
+      "rated": 9,
+      "automatic_mean": 84.78,
+      "automatic_preferred": 2,
+      "ready_without_rewrite": 9,
+      "critical_flags": 0,
+      "formal_checks": {
+        "words_ok": 24,
+        "captions_ok": 24,
+        "typography_ok": 24
+      }
+    },
+    {
+      "mode": "guide",
+      "name": "Автор и редактор без RAG",
+      "outputs": 12,
+      "rated": 9,
+      "automatic_mean": 86,
+      "automatic_preferred": 4,
+      "ready_without_rewrite": 9,
+      "critical_flags": 0,
+      "formal_checks": {
+        "words_ok": 12,
+        "captions_ok": 12,
+        "typography_ok": 12
+      }
+    },
+    {
+      "mode": "rag",
+      "name": "Автор и редактор с RAG",
+      "outputs": 12,
+      "rated": 9,
+      "automatic_mean": 85.89,
+      "automatic_preferred": 2,
+      "ready_without_rewrite": 9,
+      "critical_flags": 0,
+      "formal_checks": {
+        "words_ok": 12,
+        "captions_ok": 12,
+        "typography_ok": 12
+      }
+    }
+  ],
+  "target": {
+    "mean": 90,
+    "critical_flags": 0,
+    "met": false
+  },
+  "conclusion": "Генерации и независимые оценки этой версии еще дополняются.",
+  "notes": [
+    "Предыдущая версия использует другую модель и один проход; причинное сравнение RAG выполняется только между двумя новыми режимами.",
+    "Одни и те же автор и редактор, правила и брифы применены к режимам с RAG и без него.",
+    "Оценки автоматические; приемка бренд-менеджером и методологом не проведена.",
+    "Исходные задания после первого прогона являются набором для доработки; новые задания заморожены до генерации и оцениваются отдельно."
+  ]
+}

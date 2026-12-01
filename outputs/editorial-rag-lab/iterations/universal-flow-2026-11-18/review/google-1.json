@@ -1,0 +1,189 @@
+{
+  "reviewer": "models/gemini-3.8-flash",
+  "role": "same-family exploratory review, excluded from independent acceptance",
+  "rubric": "channel-adapted-v1; separate from original scene rubric",
+  "mapping": [
+    {
+      "id": "U05",
+      "label": "A",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "U05",
+      "label": "B",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "U06",
+      "label": "A",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "U06",
+      "label": "B",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "U07",
+      "label": "A",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "U07",
+      "label": "B",
+      "arm": "publication_contract"
+    },
+    {
+      "id": "U08",
+      "label": "A",
+      "arm": "legacy_adapter"
+    },
+    {
+      "id": "U08",
+      "label": "B",
+      "arm": "publication_contract"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "U05",
+      "variants": [
+        {
+          "label": "A",
+          "scores": [
+            23,
+            19,
+            19,
+            14,
+            10,
+            9
+          ],
+          "hard_fail": false,
+          "ready_without_rewrite": true,
+          "reason": "Четкий, емкий текст первого экрана. Точно передает суть предложения и доступное действие без лишних обещаний."
+        },
+        {
+          "label": "B",
+          "scores": [
+            22,
+            18,
+            18,
+            14,
+            10,
+            9
+          ],
+          "hard_fail": false,
+          "ready_without_rewrite": true,
+          "reason": "Хороший текст, но фраза «по итогам которых» грамматически слегка спотыкается о согласование со словом «разбор»."
+        }
+      ],
+      "preferred": "A",
+      "why": "Вариант A написан чище и точнее формулирует ценность ознакомления с образцом до заказа."
+    },
+    {
+      "id": "U06",
+      "variants": [
+        {
+          "label": "A",
+          "scores": [
+            23,
+            19,
+            19,
+            14,
+            10,
+            9
+          ],
+          "hard_fail": false,
+          "ready_without_rewrite": true,
+          "reason": "Динамичная подача, прямо отвечает на ключевой запрос читателя о практике и работе со своим текстом."
+        },
+        {
+          "label": "B",
+          "scores": [
+            21,
+            18,
+            17,
+            13,
+            10,
+            8
+          ],
+          "hard_fail": false,
+          "ready_without_rewrite": true,
+          "reason": "Много повторов слова «формат» и «практика/практический» в соседних предложениях, текст звучит более вязко."
+        }
+      ],
+      "preferred": "A",
+      "why": "Вариант A компактнее, звучит естественнее и свободен от лексических тавтологий, присутствующих в B."
+    },
+    {
+      "id": "U07",
+      "variants": [
+        {
+          "label": "A",
+          "scores": [
+            23,
+            19,
+            19,
+            14,
+            10,
+            9
+          ],
+          "hard_fail": false,
+          "ready_without_rewrite": true,
+          "reason": "Вежливое и логичное письмо, прямо ведет к целевому действию, не навязывая точный адрес."
+        },
+        {
+          "label": "B",
+          "scores": [
+            24,
+            20,
+            20,
+            15,
+            10,
+            10
+          ],
+          "hard_fail": false,
+          "ready_without_rewrite": true,
+          "reason": "Отличная конкретизация ориентиров (станция метро, перекресток, район), снимающая барьер предоставления точного адреса."
+        }
+      ],
+      "preferred": "B",
+      "why": "В варианте B предложены конкретные примеры ориентиров (метро, перекресток), что облегчает читателю ответ."
+    },
+    {
+      "id": "U08",
+      "variants": [
+        {
+          "label": "A",
+          "scores": [
+            21,
+            18,
+            17,
+            13,
+            10,
+            9
+          ],
+          "hard_fail": false,
+          "ready_without_rewrite": true,
+          "reason": "Немного искусственная вставка факта: «как отчет содержит замечания с примерами» звучит неизящно."
+        },
+        {
+          "label": "B",
+          "scores": [
+            24,
+            19,
+            19,
+            14,
+            10,
+            10
+          ],
+          "hard_fail": false,
+          "ready_without_rewrite": true,
+          "reason": "Естественный тон делового фоллоу-апа, четкое объяснение ценности просмотра образца без давления."
+        }
+      ],
+      "preferred": "B",
+      "why": "Вариант B звучит как живое человеческое письмо менеджера, в отличие от несколько роботизированного синтаксиса варианта A."
+    }
+  ]
+}

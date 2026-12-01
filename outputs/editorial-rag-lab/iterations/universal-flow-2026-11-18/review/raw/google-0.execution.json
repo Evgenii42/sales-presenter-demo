@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2532278\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T19:57:07.429Z\",\"stoppedAt\":\"2026-11-17T19:57:17.981Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794945427441,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":10540,\"metadata\":{\"tracing\":{\"llm.tokens.in\":3042,\"llm.tokens.out\":1128,\"llm.tokens.total\":4170,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"U01\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 18, 18, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Естественный текст, точно распределены роли комнат без объявления кабинета, отличная реплика менеджера от первого лица к клиенту.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [23, 18, 18, 13, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Хороший текст, но реплика менеджера уводит в глубь интервью вместо перехода к следующему экрану сценария.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A органичнее ведет к следующему действию: менеджер предлагает примерить сценарий дня, что идеально соответствует заданному переходу.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U02\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [18, 15, 15, 12, 9, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грамматическая несогласованность ('включает 2 комнаты и отдельная кухня'), а реплика менеджера сформулирована как методическая инструкция для самого менеджера ('Спросите, любит ли...'), а не прямая речь клиенту.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 18, 18, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Грамотный русский язык, уважительный тон к самостоятельности отца, прямая реплика менеджера ведет к следующему шагу.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B написан без грамматических ошибок («включает... отдельная кухня» у A) и содержит готовую прямую реплику для менеджера.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U03\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [19, 16, 16, 12, 9, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грамматический сбой во фразе ('Вариант предлагает 1 комната и отдельная кухня'), реплика менеджера написана в виде подсказки ('Уточните...'), а не живой фразы.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 18, 18, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Гладкий синтаксис, точная фокусировка на подготовке к въезду жильца, корректная реплика менеджера от первого лица.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"В варианте B нет несогласованности падежей, а реплика менеджера готова к произнесению в диалоге с клиентом.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U04\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 18, 18, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Четкая структура первого экрана лендинга: польза, факты каталога и ясный переход к действию.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [20, 16, 16, 13, 9, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Канцелярский оборот 'прямая ссылка на карточку каждой квартиры' звучит несколько искусственно, приписаны 'требования к площади'.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A точнее придерживается вводных и звучит естественнее в формулировках возможностей сервиса.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794945427419,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"6cd31b2dc87343058197cda2a2b8771e078bf5334ec88b5ccf411c77e82721b6\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2532278",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T19:57:07.429Z",
+        "stoppedAt": "2026-11-17T19:57:17.981Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794945427441,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 10540,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 3042,
+                    "llm.tokens.out": 1128,
+                    "llm.tokens.total": 4170,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"U01\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 18, 18, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Естественный текст, точно распределены роли комнат без объявления кабинета, отличная реплика менеджера от первого лица к клиенту.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [23, 18, 18, 13, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Хороший текст, но реплика менеджера уводит в глубь интервью вместо перехода к следующему экрану сценария.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A органичнее ведет к следующему действию: менеджер предлагает примерить сценарий дня, что идеально соответствует заданному переходу.\"\n    },\n    {\n      \"id\": \"U02\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [18, 15, 15, 12, 9, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грамматическая несогласованность ('включает 2 комнаты и отдельная кухня'), а реплика менеджера сформулирована как методическая инструкция для самого менеджера ('Спросите, любит ли...'), а не прямая речь клиенту.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 18, 18, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Грамотный русский язык, уважительный тон к самостоятельности отца, прямая реплика менеджера ведет к следующему шагу.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B написан без грамматических ошибок («включает... отдельная кухня» у A) и содержит готовую прямую реплику для менеджера.\"\n    },\n    {\n      \"id\": \"U03\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [19, 16, 16, 12, 9, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грамматический сбой во фразе ('Вариант предлагает 1 комната и отдельная кухня'), реплика менеджера написана в виде подсказки ('Уточните...'), а не живой фразы.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 18, 18, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Гладкий синтаксис, точная фокусировка на подготовке к въезду жильца, корректная реплика менеджера от первого лица.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"В варианте B нет несогласованности падежей, а реплика менеджера готова к произнесению в диалоге с клиентом.\"\n    },\n    {\n      \"id\": \"U04\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 18, 18, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Четкая структура первого экрана лендинга: польза, факты каталога и ясный переход к действию.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [20, 16, 16, 13, 9, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Канцелярский оборот 'прямая ссылка на карточку каждой квартиры' звучит несколько искусственно, приписаны 'требования к площади'.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A точнее придерживается вводных и звучит естественнее в формулировках возможностей сервиса.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794945427419,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "6cd31b2dc87343058197cda2a2b8771e078bf5334ec88b5ccf411c77e82721b6"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

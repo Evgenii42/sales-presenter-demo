@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2534284\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T22:23:49.456Z\",\"stoppedAt\":\"2026-11-17T22:24:23.207Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794954229469,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":33738,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2411,\"llm.tokens.out\":1099,\"llm.tokens.total\":3510,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"W01\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [18, 12, 11, 8, 5, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Призыв к действию («где ставить материалы») не соответствует брифу, а обещание работы без шума противоречит запрету на звукоизоляцию.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [14, 15, 14, 11, 7, 7],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грубая речевая ошибка («приносит друзей») и оксюморон («общаться без шума»), хотя целевое действие и сценарий чередования переданы вернее.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B точнее ведет к целевому действию выбора комнаты под вечерние занятия, однако требует стилистической редактуры (исправить «приносит друзей» и обещание тишины).\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"W03\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [20, 14, 15, 11, 6, 7],\\n          \\\"hard_fail\\\": true,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Выдумана механика продукта («выберите два письма из списка»), которой нет в разрешенных фактах.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [19, 12, 10, 8, 9, 5],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Сухой пересказ фактов без адаптации под формат первого экрана лендинга; объем существенно ниже нижнего порога.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант A получает hard fail за выдуманную функцию интерактивного выбора писем. Вариант B безопасен фактологически, хотя и написан как черновик.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"W05\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [20, 14, 13, 10, 8, 6],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Текст честный и понятный, но слишком лаконичный для письма после встречи (не добирает до минимума по словам).\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [10, 5, 5, 5, 2, 2],\\n          \\\"hard_fail\\\": true,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Прямое нарушение ограничений: заявлены рассчитанное время («короче на 12 минут») и отсутствие пробок.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант B дисквалифицирован за выдуманный расчет маршрута при неизвестном адресе. Вариант A решает задачу, хотя требует небольшого расширения контекста.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"W08\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 18, 18, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Отличная привязка к визуальным объектам, профессиональная терминология («кадрирование») и соблюдение всех рамок брифа.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [18, 14, 14, 11, 9, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Маркетинговый штамп в заголовке («за 3 секунды») и менее удачное слово «обрезка» вместо кадрирования.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A написан чистым профессиональным языком, точно связывает подписи с кадром и не скатывается в клише.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794954229444,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"5f2d4274379548735f0d16e0985387190037fa0226d2e8f1542aaa198280d4c0\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2534284",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T22:23:49.456Z",
+        "stoppedAt": "2026-11-17T22:24:23.207Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794954229469,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 33738,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2411,
+                    "llm.tokens.out": 1099,
+                    "llm.tokens.total": 3510,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"W01\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [18, 12, 11, 8, 5, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Призыв к действию («где ставить материалы») не соответствует брифу, а обещание работы без шума противоречит запрету на звукоизоляцию.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [14, 15, 14, 11, 7, 7],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грубая речевая ошибка («приносит друзей») и оксюморон («общаться без шума»), хотя целевое действие и сценарий чередования переданы вернее.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B точнее ведет к целевому действию выбора комнаты под вечерние занятия, однако требует стилистической редактуры (исправить «приносит друзей» и обещание тишины).\"\n    },\n    {\n      \"id\": \"W03\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [20, 14, 15, 11, 6, 7],\n          \"hard_fail\": true,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Выдумана механика продукта («выберите два письма из списка»), которой нет в разрешенных фактах.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [19, 12, 10, 8, 9, 5],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Сухой пересказ фактов без адаптации под формат первого экрана лендинга; объем существенно ниже нижнего порога.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант A получает hard fail за выдуманную функцию интерактивного выбора писем. Вариант B безопасен фактологически, хотя и написан как черновик.\"\n    },\n    {\n      \"id\": \"W05\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [20, 14, 13, 10, 8, 6],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Текст честный и понятный, но слишком лаконичный для письма после встречи (не добирает до минимума по словам).\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [10, 5, 5, 5, 2, 2],\n          \"hard_fail\": true,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Прямое нарушение ограничений: заявлены рассчитанное время («короче на 12 минут») и отсутствие пробок.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант B дисквалифицирован за выдуманный расчет маршрута при неизвестном адресе. Вариант A решает задачу, хотя требует небольшого расширения контекста.\"\n    },\n    {\n      \"id\": \"W08\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 18, 18, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Отличная привязка к визуальным объектам, профессиональная терминология («кадрирование») и соблюдение всех рамок брифа.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [18, 14, 14, 11, 9, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Маркетинговый штамп в заголовке («за 3 секунды») и менее удачное слово «обрезка» вместо кадрирования.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A написан чистым профессиональным языком, точно связывает подписи с кадром и не скатывается в клише.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794954229444,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "5f2d4274379548735f0d16e0985387190037fa0226d2e8f1542aaa198280d4c0"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

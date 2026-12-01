@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2497183\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T00:50:06.424Z\",\"stoppedAt\":\"2026-11-16T00:50:21.856Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794790206436,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":15419,\"metadata\":{\"tracing\":{\"llm.tokens.in\":3600,\"llm.tokens.out\":283,\"llm.tokens.total\":3883,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"patches\\\": [\\n    {\\n      \\\"id\\\": \\\"J02\\\",\\n      \\\"field\\\": \\\"text\\\",\\n      \\\"before\\\": \\\"уходят в спальню или обсуждают\\\",\\n      \\\"after\\\": \\\"уходят в спальню и обсуждают\\\",\\n      \\\"reason\\\": \\\"Устранение нелогичной альтернативы: перемещение в спальню и обсуждение планов происходят совместно, а не исключают друг друга.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"J03\\\",\\n      \\\"field\\\": \\\"text\\\",\\n      \\\"before\\\": \\\"видеться у входной двери\\\",\\n      \\\"after\\\": \\\"встречаться у входной двери\\\",\\n      \\\"reason\\\": \\\"Глагол «встречаться» стилистически точнее сочетается с локацией «у входной двери» и соответствует визуальному якорю.\\\"\\n    }\\n  ],\\n  \\\"rejected_comments\\\": [\\n    \\\"J01: Замечание к фразе «Один читает книгу в спальне» отклонено. Сцена иллюстрирует конкретный вечер и привязана к якорю спальни (первой комнаты), что соответствует подписи к ней и не предрешает окончательный выбор назначения второй комнаты в вопросе менеджера.\\\"\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794790206414,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"7d49750dafef54d395aa7c02d50b9af0c1e3b42372a5c60b69a2082058107620\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2497183",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T00:50:06.424Z",
+        "stoppedAt": "2026-11-16T00:50:21.856Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794790206436,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 15419,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 3600,
+                    "llm.tokens.out": 283,
+                    "llm.tokens.total": 3883,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"patches\": [\n    {\n      \"id\": \"J02\",\n      \"field\": \"text\",\n      \"before\": \"уходят в спальню или обсуждают\",\n      \"after\": \"уходят в спальню и обсуждают\",\n      \"reason\": \"Устранение нелогичной альтернативы: перемещение в спальню и обсуждение планов происходят совместно, а не исключают друг друга.\"\n    },\n    {\n      \"id\": \"J03\",\n      \"field\": \"text\",\n      \"before\": \"видеться у входной двери\",\n      \"after\": \"встречаться у входной двери\",\n      \"reason\": \"Глагол «встречаться» стилистически точнее сочетается с локацией «у входной двери» и соответствует визуальному якорю.\"\n    }\n  ],\n  \"rejected_comments\": [\n    \"J01: Замечание к фразе «Один читает книгу в спальне» отклонено. Сцена иллюстрирует конкретный вечер и привязана к якорю спальни (первой комнаты), что соответствует подписи к ней и не предрешает окончательный выбор назначения второй комнаты в вопросе менеджера.\"\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794790206414,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "7d49750dafef54d395aa7c02d50b9af0c1e3b42372a5c60b69a2082058107620"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

@@ -1,0 +1,138 @@
+{
+  "createdAt": "2026-12-01T09:11:30.328Z",
+  "target": "http://127.0.0.1:1316/?demo=1",
+  "checks": [
+    {
+      "name": "Intro loads",
+      "ok": true
+    },
+    {
+      "name": "Two-window initial sync",
+      "ok": true
+    },
+    {
+      "name": "Manager-only privacy",
+      "ok": true
+    },
+    {
+      "name": "Captions remain visible",
+      "ok": true
+    },
+    {
+      "name": "Keyboard pane resize",
+      "ok": true,
+      "details": 48
+    },
+    {
+      "name": "Transport changes narrative",
+      "ok": true,
+      "details": {
+        "lastTitle": "Если вы на машине, утро начинается со схемы выезда",
+        "otherTitle": "До метро «Новомосковская» можно дойти напрямую по экотропе"
+      }
+    },
+    {
+      "name": "Branch opens",
+      "ok": true
+    },
+    {
+      "name": "Layout to life scenario",
+      "ok": true
+    },
+    {
+      "name": "Rehearsal opens",
+      "ok": true
+    },
+    {
+      "name": "Escape closes menu",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1920",
+      "ok": true,
+      "details": {
+        "viewport": 1920,
+        "scroll": 1920,
+        "tools": 936,
+        "preview": 936,
+        "nav": 6
+      }
+    },
+    {
+      "name": "Visible navigation labels 1920",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1366",
+      "ok": true,
+      "details": {
+        "viewport": 1366,
+        "scroll": 1366,
+        "tools": 659,
+        "preview": 659,
+        "nav": 6
+      }
+    },
+    {
+      "name": "Visible navigation labels 1366",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1024",
+      "ok": true,
+      "details": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "tools": 496,
+        "preview": 496,
+        "nav": 6
+      }
+    },
+    {
+      "name": "Visible navigation labels 1024",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "scroll": 768,
+        "tools": 368,
+        "preview": 368,
+        "nav": 6
+      }
+    },
+    {
+      "name": "Visible navigation labels 768",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "tools": 374,
+        "preview": 374,
+        "nav": 6
+      }
+    },
+    {
+      "name": "Visible navigation labels 390",
+      "ok": true
+    },
+    {
+      "name": "No script errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "No missing local assets",
+      "ok": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "failedRequests": []
+}

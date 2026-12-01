@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2534163\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T22:15:17.221Z\",\"stoppedAt\":\"2026-11-17T22:15:39.687Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794953717236,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":22450,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2810,\"llm.tokens.out\":1121,\"llm.tokens.total\":3931,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"W01\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 18, 18, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Четко и емко очерчен сценарий чередования пространства без лишних обещаний, подписи точно привязаны к кадрам.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [25, 20, 19, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Отличный естественный сценарий с разделением дня и вечера, идеально подходящий под реплику для показа истории.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B нагляднее показывает реальный жизненный ритм пары (работа днем в комнате, общение вечером на кухне или в комнате), что делает сценарий убедительнее.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"W02\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Тактично выдержана роль родителя и самостоятельность взрослой дочери, плавный переход к следующему экрану.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [15, 17, 16, 12, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грубая грамматическая несогласованность в первом предложении («включает 1 комната и отдельная кухня» из-за механической вставки факта).\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A написан грамотным русским языком и соблюдает границы ролей, тогда как в варианте B допущена грубая ошибка падежного согласования.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"W03\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 19, 19, 14, 9, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Удачная структура первого экрана B2B-лендинга с прямым обращением к читателю и понятным шагом ознакомления.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [22, 18, 17, 13, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Заголовок обещает общую «подготовку писем», хотя речь идет именно о разборе; смешение третьего лица («клиент») и второго («вы»).\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A точнее формулирует ценность в заголовке, говорит прямо с читателем («вы») и логично подводит к просмотру образца без барьеров.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"W04\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Точные факты без иллюзий и обещания мгновенного мастерства, логичная подводка к ознакомлению с программой.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [22, 17, 17, 13, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Концовка уходит в сторону процесса диалога, не связывая финальную мысль с целевым действием (просмотром программы).\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A лучше структурирован для первого экрана: снимает страх публичного разбора и органично подводит к кнопке «Посмотреть программу».\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794953717211,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"acf3daedd6c2ee7571db24e98a1c099593833740f452ea9b9ed80d12c6af03b0\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2534163",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T22:15:17.221Z",
+        "stoppedAt": "2026-11-17T22:15:39.687Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794953717236,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 22450,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2810,
+                    "llm.tokens.out": 1121,
+                    "llm.tokens.total": 3931,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"W01\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 18, 18, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Четко и емко очерчен сценарий чередования пространства без лишних обещаний, подписи точно привязаны к кадрам.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [25, 20, 19, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Отличный естественный сценарий с разделением дня и вечера, идеально подходящий под реплику для показа истории.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B нагляднее показывает реальный жизненный ритм пары (работа днем в комнате, общение вечером на кухне или в комнате), что делает сценарий убедительнее.\"\n    },\n    {\n      \"id\": \"W02\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Тактично выдержана роль родителя и самостоятельность взрослой дочери, плавный переход к следующему экрану.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [15, 17, 16, 12, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грубая грамматическая несогласованность в первом предложении («включает 1 комната и отдельная кухня» из-за механической вставки факта).\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A написан грамотным русским языком и соблюдает границы ролей, тогда как в варианте B допущена грубая ошибка падежного согласования.\"\n    },\n    {\n      \"id\": \"W03\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 19, 19, 14, 9, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Удачная структура первого экрана B2B-лендинга с прямым обращением к читателю и понятным шагом ознакомления.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [22, 18, 17, 13, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Заголовок обещает общую «подготовку писем», хотя речь идет именно о разборе; смешение третьего лица («клиент») и второго («вы»).\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A точнее формулирует ценность в заголовке, говорит прямо с читателем («вы») и логично подводит к просмотру образца без барьеров.\"\n    },\n    {\n      \"id\": \"W04\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Точные факты без иллюзий и обещания мгновенного мастерства, логичная подводка к ознакомлению с программой.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [22, 17, 17, 13, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Концовка уходит в сторону процесса диалога, не связывая финальную мысль с целевым действием (просмотром программы).\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A лучше структурирован для первого экрана: снимает страх публичного разбора и органично подводит к кнопке «Посмотреть программу».\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794953717211,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "acf3daedd6c2ee7571db24e98a1c099593833740f452ea9b9ed80d12c6af03b0"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

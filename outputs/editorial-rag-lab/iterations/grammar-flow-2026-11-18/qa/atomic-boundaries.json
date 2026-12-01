@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "valid free grammar",
+    "numeric value rendered and provenance recorded",
+    "unknown namespace rejected",
+    "unlocked numeral blocked",
+    "cross-case token rejected",
+    "native underscore grammar permits full scoped token"
+  ],
+  "semantic_entailment": "not proven by these tests"
+}

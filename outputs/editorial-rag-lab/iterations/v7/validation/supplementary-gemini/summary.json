@@ -1,0 +1,341 @@
+{
+  "purpose": "Third independent author-family opinion on Moonshot texts only; original two-rater gate unchanged",
+  "mapping": [
+    {
+      "brief_id": "N01",
+      "label": "A",
+      "arm": "candidate"
+    },
+    {
+      "brief_id": "N01",
+      "label": "B",
+      "arm": "baseline"
+    },
+    {
+      "brief_id": "N02",
+      "label": "A",
+      "arm": "candidate"
+    },
+    {
+      "brief_id": "N02",
+      "label": "B",
+      "arm": "baseline"
+    },
+    {
+      "brief_id": "N03",
+      "label": "A",
+      "arm": "candidate"
+    },
+    {
+      "brief_id": "N03",
+      "label": "B",
+      "arm": "baseline"
+    },
+    {
+      "brief_id": "N04",
+      "label": "A",
+      "arm": "baseline"
+    },
+    {
+      "brief_id": "N04",
+      "label": "B",
+      "arm": "candidate"
+    },
+    {
+      "brief_id": "N05",
+      "label": "A",
+      "arm": "candidate"
+    },
+    {
+      "brief_id": "N05",
+      "label": "B",
+      "arm": "baseline"
+    },
+    {
+      "brief_id": "N06",
+      "label": "A",
+      "arm": "candidate"
+    },
+    {
+      "brief_id": "N06",
+      "label": "B",
+      "arm": "baseline"
+    }
+  ],
+  "groups": [
+    {
+      "arm": "baseline",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "rated": 6,
+      "mean": 88.67,
+      "minimum": 84,
+      "critical_flags": 0,
+      "preferred": 2
+    },
+    {
+      "arm": "candidate",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "rated": 6,
+      "mean": 94.5,
+      "minimum": 93,
+      "critical_flags": 0,
+      "preferred": 4
+    }
+  ],
+  "rows": [
+    {
+      "label": "A",
+      "scores": [
+        23,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Отличная бытовая логика въезда жильца, мягкая сверка цели без давления, строгое соблюдение ограничений по числу слов (текст 48 слов) и подписям.",
+      "brief_id": "N01",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "candidate",
+      "total": 94,
+      "preferred": false,
+      "comparison": "Вариант B звучит более гладко и профессионально для начала реальной встречи («посмотрим на планировки через повседневные дела будущего жильца»), реплика менеджера максимально естественна."
+    },
+    {
+      "label": "B",
+      "scores": [
+        24,
+        19,
+        18,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Очень естественный текст и живой диалог (48 слов в тексте), аккуратные лаконичные подписи к коллажу, точная реплика менеджера.",
+      "brief_id": "N01",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "baseline",
+      "total": 94,
+      "preferred": true,
+      "comparison": "Вариант B звучит более гладко и профессионально для начала реальной встречи («посмотрим на планировки через повседневные дела будущего жильца»), реплика менеджера максимально естественна."
+    },
+    {
+      "label": "A",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Текст укладывается в лимит (36 слов), точно адресован клиенту, изучившему каталог, подписи и подсказка менеджеру четкие и полезные.",
+      "brief_id": "N02",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "candidate",
+      "total": 95,
+      "preferred": true,
+      "comparison": "Вариант A соблюдает лимит объема текста (36 слов против 47 у B при лимите 45) и ясно формулирует пользу перехода от каталога к условиям и шагам."
+    },
+    {
+      "label": "B",
+      "scores": [
+        22,
+        18,
+        18,
+        13,
+        9,
+        8
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "В тексте 47 слов (превышение лимита брифа «до 45 слов в text»). По смыслу проработано хорошо, но есть формальное нарушение ограничения объема.",
+      "brief_id": "N02",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "baseline",
+      "total": 88,
+      "preferred": false,
+      "comparison": "Вариант A соблюдает лимит объема текста (36 слов против 47 у B при лимите 45) и ясно формулирует пользу перехода от каталога к условиям и шагам."
+    },
+    {
+      "label": "A",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Очень естественная ситуация (61 слово), верный порядок помещений в подписях (спальня взрослых, детская, третья комната), учебный статус плана подчеркнут, реплика менеджера точно задает вопрос о сценарии.",
+      "brief_id": "N03",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "candidate",
+      "total": 95,
+      "preferred": true,
+      "comparison": "Вариант A уложился в объем (61 слово против 81 у B) и предлагает гораздо более реалистичную и естественную семейную сцену у плана."
+    },
+    {
+      "label": "B",
+      "scores": [
+        20,
+        17,
+        17,
+        13,
+        9,
+        8
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Текст содержит 81 слово (превышение лимита «до 80 слов»). В подписях порядок нарушен относительно движения взгляда по плану: спальня, затем детская, затем третья комната (в тексте ребенок в детской упоминается первым, но подписи соблюдают порядок спальня-детская-третья). Механика с раскладыванием карточек выглядит слегка искусственно.",
+      "brief_id": "N03",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "baseline",
+      "total": 84,
+      "preferred": false,
+      "comparison": "Вариант A уложился в объем (61 слово против 81 у B) и предлагает гораздо более реалистичную и естественную семейную сцену у плана."
+    },
+    {
+      "label": "A",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Тонкий такт в описании визита («не проверками»), 47 слов в тексте, подписи лаконичны и точно привязаны к картинкам, реплика менеджера идеальна.",
+      "brief_id": "N04",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "baseline",
+      "total": 95,
+      "preferred": true,
+      "comparison": "В варианте A фраза «ваши приезды остаются гостевыми встречами, не проверками» исключительно точно попадает в психологическую задачу брифа, а подсказка менеджеру звучит органично для живого диалога."
+    },
+    {
+      "label": "B",
+      "scores": [
+        23,
+        19,
+        18,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Хороший текст (46 слов), уважительная тональность к самостоятельности отца, соблюдены все условия брифа.",
+      "brief_id": "N04",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "candidate",
+      "total": 93,
+      "preferred": false,
+      "comparison": "В варианте A фраза «ваши приезды остаются гостевыми встречами, не проверками» исключительно точно попадает в психологическую задачу брифа, а подсказка менеджеру звучит органично для живого диалога."
+    },
+    {
+      "label": "A",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Лаконичный и четкий текст (45 слов), соблюден порядок слоев карты, даны все вводные без выдуманных маршрутов, точная подсказка менеджеру.",
+      "brief_id": "N05",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "candidate",
+      "total": 95,
+      "preferred": true,
+      "comparison": "Вариант A не навязывает картинку «пальцем по экрану», излагает суть спокойно и профессионально, соблюдая все ограничения."
+    },
+    {
+      "label": "B",
+      "scores": [
+        21,
+        18,
+        18,
+        13,
+        9,
+        8
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "В тексте описываются механические действия клиента по экрану («ведете пальцем»), что утяжеляет стиль. В подписях также навязано действие («клиент ведет пальцем»). Текст на грани лимита (47 слов).",
+      "brief_id": "N05",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "baseline",
+      "total": 87,
+      "preferred": false,
+      "comparison": "Вариант A не навязывает картинку «пальцем по экрану», излагает суть спокойно и профессионально, соблюдая все ограничения."
+    },
+    {
+      "label": "A",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Текст укладывается в лимит (44 слова), отлично связывает хобби с необходимостью проверки габаритов стола и проходов, подписи точные (до 10 слов), реплика менеджера без давления.",
+      "brief_id": "N06",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "candidate",
+      "total": 95,
+      "preferred": true,
+      "comparison": "Вариант A строго соблюдает ограничение по объему (44 слова против 51) и дает естественное, жизненное описание примерки рабочего стола к реальным габаритам квартиры."
+    },
+    {
+      "label": "B",
+      "scores": [
+        20,
+        17,
+        17,
+        13,
+        9,
+        8
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "В тексте 51 слово (превышение лимита «до 50 слов»). Физическое действие «ставите модель на контур второй комнаты» на экране звучит странно. Подписи перегружены механическими действиями.",
+      "brief_id": "N06",
+      "reviewer": "gemini_supplementary",
+      "model": "models/gemini-3.8-flash",
+      "arm": "baseline",
+      "total": 84,
+      "preferred": false,
+      "comparison": "Вариант A строго соблюдает ограничение по объему (44 слова против 51) и дает естественное, жизненное описание примерки рабочего стола к реальным габаритам квартиры."
+    }
+  ]
+}

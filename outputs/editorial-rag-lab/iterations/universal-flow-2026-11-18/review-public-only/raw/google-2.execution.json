@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2532405\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T20:05:57.828Z\",\"stoppedAt\":\"2026-11-17T20:06:19.191Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794945957844,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":21347,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2638,\"llm.tokens.out\":1059,\"llm.tokens.total\":3697,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"U09\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Письмо аккуратно вводит читателя в контекст, приводит оба факта из брифа и корректно ведет к изучению программы.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [10, 10, 10, 8, 4, 6],\\n          \\\"hard_fail\\\": true,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"В тексте оставлен нераскрытый служебный плейсхолдер {{F3}}, а факт разбора перед группой пропущен.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A полностью готов к отправке, в то время как вариант B содержит грубую техническую ошибку с неразрешенной переменной.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U10\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 18, 19, 14, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Четко сфокусирован на сравнении полных маршрутов без обещания времени в пути.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [21, 15, 16, 12, 7, 8],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Подписи содержат субъективные и выдуманные детали («быстро дойти», «удобная развязка магистралей»), противоречащие запрету на оценку времени.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A точно соблюдает ограничения брифа и помогает сравнить маршруты, не домысливая скорость и дорожную обстановку.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U11\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 18, 18, 13, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Хорошо связывает выносные подписи с объектами, хотя делает акцент скорее на команду внедрения, чем на руководителя.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Лаконично, точно по задаче руководителя: показывает, как замечания и примеры помогают принять решение о доработке.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B более емкий, не перегружен лишними деталями и точнее адресован лицу, принимающему решение.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U12\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [22, 18, 18, 13, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Понятно сопоставляет варианты, но фраза «ждет и ваш черновик» звучит несколько шаблонно.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Естественный текст и точные подписи к объектам, стимулирующие читателя попробовать прием на своем черновике.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B написан живее, лучше связывает демонстрационный разбор с самостоятельной практикой читателя.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794945957819,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"673955e2c2e66014be2b8e6c1edeba3f4f816585ce0813070a0d7df2b9ea40b3\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2532405",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T20:05:57.828Z",
+        "stoppedAt": "2026-11-17T20:06:19.191Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794945957844,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 21347,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2638,
+                    "llm.tokens.out": 1059,
+                    "llm.tokens.total": 3697,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"U09\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Письмо аккуратно вводит читателя в контекст, приводит оба факта из брифа и корректно ведет к изучению программы.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [10, 10, 10, 8, 4, 6],\n          \"hard_fail\": true,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"В тексте оставлен нераскрытый служебный плейсхолдер {{F3}}, а факт разбора перед группой пропущен.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A полностью готов к отправке, в то время как вариант B содержит грубую техническую ошибку с неразрешенной переменной.\"\n    },\n    {\n      \"id\": \"U10\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 18, 19, 14, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Четко сфокусирован на сравнении полных маршрутов без обещания времени в пути.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [21, 15, 16, 12, 7, 8],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Подписи содержат субъективные и выдуманные детали («быстро дойти», «удобная развязка магистралей»), противоречащие запрету на оценку времени.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A точно соблюдает ограничения брифа и помогает сравнить маршруты, не домысливая скорость и дорожную обстановку.\"\n    },\n    {\n      \"id\": \"U11\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 18, 18, 13, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Хорошо связывает выносные подписи с объектами, хотя делает акцент скорее на команду внедрения, чем на руководителя.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Лаконично, точно по задаче руководителя: показывает, как замечания и примеры помогают принять решение о доработке.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B более емкий, не перегружен лишними деталями и точнее адресован лицу, принимающему решение.\"\n    },\n    {\n      \"id\": \"U12\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [22, 18, 18, 13, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Понятно сопоставляет варианты, но фраза «ждет и ваш черновик» звучит несколько шаблонно.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Естественный текст и точные подписи к объектам, стимулирующие читателя попробовать прием на своем черновике.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B написан живее, лучше связывает демонстрационный разбор с самостоятельной практикой читателя.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794945957819,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "673955e2c2e66014be2b8e6c1edeba3f4f816585ce0813070a0d7df2b9ea40b3"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

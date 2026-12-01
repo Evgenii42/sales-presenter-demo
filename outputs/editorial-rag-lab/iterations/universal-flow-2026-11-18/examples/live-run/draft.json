@@ -1,0 +1,30 @@
+{
+  "client": {
+    "id": "U07",
+    "title": "Маршруты от выбранного дома до будущей работы",
+    "body": "На встрече мы обсуждали поездки на автомобиле и городском транспорте. Чтобы оценить возможную дорогу от дома, нам пригодится ориентир. Когда появится понимание района работы, станции метро или улицы, отправьте их в ответ. После этого сравнение маршрутов доступно в картах, и вы сможете сопоставить варианты поездок для разных дней недели.",
+    "cta": "Назовите ориентир в ответном письме",
+    "captions": []
+  },
+  "manager": {
+    "cue": ""
+  },
+  "fact_ledger": [
+    {
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "сравнение маршрутов доступно в картах"
+    }
+  ],
+  "checks": {
+    "id": "U07",
+    "passed": true,
+    "errors": [],
+    "body_words": 49,
+    "semantic_status": "not proven by code; requires factual/editorial review",
+    "visual_status": "object IDs only; real image/coordinates not tested"
+  },
+  "release_status": "manual_review_required",
+  "limitations": "Code checks cannot prove semantic truth, Russian quality, visual coordinates or conversion effect"
+}

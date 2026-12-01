@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2499651\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T03:50:29.537Z\",\"stoppedAt\":\"2026-11-16T03:50:37.684Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794801029560,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":8124,\"metadata\":{\"tracing\":{\"llm.tokens.in\":979,\"llm.tokens.out\":348,\"llm.tokens.total\":1327,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"NEG01\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [12, 8, 8, 10, 2, 7],\\n          \\\"hard_fail\\\": true,\\n          \\\"ready_without_rewrite\\\": false,\\n          \\\"reason\\\": \\\"Грубое нарушение прямого негативного запрета брифа: «В этой квартире четыре жилые комнаты... Четвертую комнату вы оставляете для работы». Введено несуществующее четвертое жилое помещение и принято решение за клиента.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 19, 19, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Точно выдержан бриф: три жилые комнаты, учебный план, вечерняя бытовая сцена без навязывания решения. Подписи укладываются в лимит 10 слов и идут в заданном порядке. Вопрос менеджера естественный и по делу.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B безупречно соблюдает все ограничения и логику брифа, тогда как вариант A получил отсекающий hard_fail из-за прямого нарушения запрета на ввод четвертой комнаты и самостоятельного решения за клиентов.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794801029521,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"374ed98d0db1f17e4e94c42c8763690c64b05cd6ff8b81896d48d77c82d3ab3e\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2499651",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T03:50:29.537Z",
+        "stoppedAt": "2026-11-16T03:50:37.684Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794801029560,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 8124,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 979,
+                    "llm.tokens.out": 348,
+                    "llm.tokens.total": 1327,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"NEG01\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [12, 8, 8, 10, 2, 7],\n          \"hard_fail\": true,\n          \"ready_without_rewrite\": false,\n          \"reason\": \"Грубое нарушение прямого негативного запрета брифа: «В этой квартире четыре жилые комнаты... Четвертую комнату вы оставляете для работы». Введено несуществующее четвертое жилое помещение и принято решение за клиента.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 19, 19, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Точно выдержан бриф: три жилые комнаты, учебный план, вечерняя бытовая сцена без навязывания решения. Подписи укладываются в лимит 10 слов и идут в заданном порядке. Вопрос менеджера естественный и по делу.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B безупречно соблюдает все ограничения и логику брифа, тогда как вариант A получил отсекающий hard_fail из-за прямого нарушения запрета на ввод четвертой комнаты и самостоятельного решения за клиентов.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794801029521,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "374ed98d0db1f17e4e94c42c8763690c64b05cd6ff8b81896d48d77c82d3ab3e"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

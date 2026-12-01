@@ -1,0 +1,126 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"workflow\":{\"id\":\"TFErDkSFQ7c1VBvR\",\"name\":\"Самолет | редакторская лаборатория v3 | ручной тест\",\"active\":false,\"isArchived\":false,\"versionId\":\"310d7da2-5c4f-47b6-8757-ee08ea5bbd07\",\"activeVersionId\":null,\"triggerCount\":0,\"createdAt\":\"2026-11-15T23:30:28.638Z\",\"updatedAt\":\"2026-11-17T20:06:36.809Z\",\"settings\":{\"executionOrder\":\"v1\",\"availableInMCP\":true},\"connections\":{\"Manual editorial test\":{\"main\":[[{\"node\":\"Editorial batch\",\"type\":\"main\",\"index\":0}]]},\"Gemini 3.8 Flash\":{\"ai_languageModel\":[[{\"node\":\"Editorial batch\",\"type\":\"ai_languageModel\",\"index\":0}]]}},\"nodes\":[{\"id\":\"7e1acdef-c775-445c-a251-b58a5f3acdf9\",\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\",\"typeVersion\":1,\"position\":[0,112],\"parameters\":{}},{\"id\":\"4e1645ec-c4d9-481a-a676-51666729f81d\",\"name\":\"Editorial batch\",\"type\":\"@n8n/n8n-nodes-langchain.chainLlm\",\"typeVersion\":1.9,\"position\":[224,112],\"parameters\":{\"promptType\":\"define\",\"text\":\"Ты пишешь для человека, который принимает решение, а не для рекламного конкурса. Дай ему основание сделать следующий шаг.\\nИз reader и decision выбери одну главную мысль экрана. Различай покупателя, пользователя и будущего жильца. Известную цель не выясняй заново.\\nПокажи, что изменится для человека благодаря доступному действию, и свяжи это с разрешенным фактом. Возможный сценарий назови возможным; не превращай его в обещание результата. Не перечисляй все факты ради полноты.\\nСоблюдай форму канала: живая сцена нужна рассказу о жизни, а письмо и первый экран могут объяснять предложение прямо. Не навязывай всем структуру рассказа.\\nУбери общие слова, если из них нельзя понять предложение или действие. Оставь короткий связный текст с естественным русским порядком слов. Не начинай автоматически с «Представьте».\\nПроверь противоречия роли, фактов и визуала перед ответом; самопроверку в ответ не включай. Не подменяй решение читателя перечнем проверок менеджера.\\nВерни только JSON {\\\"answers\\\":[{\\\"id\\\":\\\"...\\\",\\\"title\\\":\\\"...\\\",\\\"body\\\":\\\"...\\\",\\\"cta\\\":\\\"...\\\",\\\"captions\\\":[{\\\"object_id\\\":\\\"...\\\",\\\"text\\\":\\\"...\\\"}],\\\"manager_cue\\\":\\\"...\\\"}]}.\\nВсе ID обязательны. Заголовок до 12 слов; CTA до 7 слов. body соответствует лимиту канала. Для канала captions body 15..45 слов, каждая подпись до 14 слов; для остальных подпись до 14 слов.\\nПодпись нужна ровно для каждого объекта в visual_objects. Если объектов нет, captions=[]. manager_cue до 35 слов, это закрытая рабочая реплика, для писем и лендинга может быть пустой.\\nЕсли используешь точную характеристику из facts, поставь ее токен {{F1}}, {{F2}} и т.д. Токен будет заменен кодом на exact. Не изменяй токен и не создавай свой. Не пиши цифры вне токенов. Факты не обязательно перечислять все. Не используй букву ё и длинное тире.\\nЗадания:\\n[{\\\"id\\\": \\\"U07\\\", \\\"channel\\\": \\\"email\\\", \\\"domain\\\": \\\"housing\\\", \\\"reader\\\": \\\"На встрече покупатель сообщил: ездит и на машине, и общественным транспортом. Дом выбран, адрес работы еще неизвестен.\\\", \\\"decision\\\": \\\"Согласовать следующий конкретный шаг для оценки дороги.\\\", \\\"facts\\\": {\\\"F1\\\": {\\\"exact\\\": \\\"сравнение маршрутов доступно в картах\\\", \\\"source\\\": \\\"synthetic fixture, not a real offer\\\", \\\"status\\\": \\\"allowed_for_test\\\"}}, \\\"next_action\\\": \\\"Предложить в ответ указать рабочую точку или удобный ориентир.\\\", \\\"visual_objects\\\": [], \\\"unknowns\\\": [\\\"Время пути, пробки, адрес работы\\\"], \\\"notes\\\": \\\"Не обещай экономию времени. Не утверждай, что расчет уже сделан. Не запрашивай полный личный адрес как обязательный.\\\", \\\"adapter\\\": {\\\"purpose\\\": \\\"Короткое письмо после уже состоявшегося разговора.\\\", \\\"shape\\\": \\\"Узнаваемый контекст, полезное продолжение и одно понятное действие. Не повторяй знакомство и не выдумывай вложение.\\\", \\\"words\\\": [35, 75]}}]\"}},{\"id\":\"985a5e54-50e4-42a4-a96c-e4f54c8f5aee\",\"name\":\"Gemini 3.8 Flash\",\"type\":\"@n8n/n8n-nodes-langchain.lmChatGoogleGemini\",\"typeVersion\":1.1,\"position\":[304,336],\"parameters\":{\"modelName\":\"models/gemini-3.8-flash\",\"options\":{\"maxOutputTokens\":12000}}}],\"nodeGroups\":[],\"activeVersion\":null,\"tags\":[],\"meta\":{\"aiBuilderAssisted\":true,\"builderVariant\":\"mcp\"},\"parentFolderId\":null,\"description\":\"Изолированный ручной тест русских текстов: Gemini с образцами и без. Обезличенные брифы. Без публикации и расписаний.\",\"scopes\":[\"execution:reveal\",\"workflow:create\",\"workflow:delete\",\"workflow:disableRedaction\",\"workflow:enableRedaction\",\"workflow:execute\",\"workflow:execute-chat\",\"workflow:export\",\"workflow:import\",\"workflow:list\",\"workflow:move\",\"workflow:publish\",\"workflow:read\",\"workflow:share\",\"workflow:unpublish\",\"workflow:unshare\",\"workflow:update\"],\"canExecute\":true},\"triggerInfo\":\"This workflow has the following trigger(s):\\n\"}"
+      }
+    ],
+    "structuredContent": {
+      "workflow": {
+        "id": "TFErDkSFQ7c1VBvR",
+        "name": "Самолет | редакторская лаборатория v3 | ручной тест",
+        "active": false,
+        "isArchived": false,
+        "versionId": "310d7da2-5c4f-47b6-8757-ee08ea5bbd07",
+        "activeVersionId": null,
+        "triggerCount": 0,
+        "createdAt": "2026-11-15T23:30:28.638Z",
+        "updatedAt": "2026-11-17T20:06:36.809Z",
+        "settings": {
+          "executionOrder": "v1",
+          "availableInMCP": true
+        },
+        "connections": {
+          "Manual editorial test": {
+            "main": [
+              [
+                {
+                  "node": "Editorial batch",
+                  "type": "main",
+                  "index": 0
+                }
+              ]
+            ]
+          },
+          "Gemini 3.8 Flash": {
+            "ai_languageModel": [
+              [
+                {
+                  "node": "Editorial batch",
+                  "type": "ai_languageModel",
+                  "index": 0
+                }
+              ]
+            ]
+          }
+        },
+        "nodes": [
+          {
+            "id": "7e1acdef-c775-445c-a251-b58a5f3acdf9",
+            "name": "Manual editorial test",
+            "type": "n8n-nodes-base.manualTrigger",
+            "typeVersion": 1,
+            "position": [
+              0,
+              112
+            ],
+            "parameters": {}
+          },
+          {
+            "id": "4e1645ec-c4d9-481a-a676-51666729f81d",
+            "name": "Editorial batch",
+            "type": "@n8n/n8n-nodes-langchain.chainLlm",
+            "typeVersion": 1.9,
+            "position": [
+              224,
+              112
+            ],
+            "parameters": {
+              "promptType": "define",
+              "text": "Ты пишешь для человека, который принимает решение, а не для рекламного конкурса. Дай ему основание сделать следующий шаг.\nИз reader и decision выбери одну главную мысль экрана. Различай покупателя, пользователя и будущего жильца. Известную цель не выясняй заново.\nПокажи, что изменится для человека благодаря доступному действию, и свяжи это с разрешенным фактом. Возможный сценарий назови возможным; не превращай его в обещание результата. Не перечисляй все факты ради полноты.\nСоблюдай форму канала: живая сцена нужна рассказу о жизни, а письмо и первый экран могут объяснять предложение прямо. Не навязывай всем структуру рассказа.\nУбери общие слова, если из них нельзя понять предложение или действие. Оставь короткий связный текст с естественным русским порядком слов. Не начинай автоматически с «Представьте».\nПроверь противоречия роли, фактов и визуала перед ответом; самопроверку в ответ не включай. Не подменяй решение читателя перечнем проверок менеджера.\nВерни только JSON {\"answers\":[{\"id\":\"...\",\"title\":\"...\",\"body\":\"...\",\"cta\":\"...\",\"captions\":[{\"object_id\":\"...\",\"text\":\"...\"}],\"manager_cue\":\"...\"}]}.\nВсе ID обязательны. Заголовок до 12 слов; CTA до 7 слов. body соответствует лимиту канала. Для канала captions body 15..45 слов, каждая подпись до 14 слов; для остальных подпись до 14 слов.\nПодпись нужна ровно для каждого объекта в visual_objects. Если объектов нет, captions=[]. manager_cue до 35 слов, это закрытая рабочая реплика, для писем и лендинга может быть пустой.\nЕсли используешь точную характеристику из facts, поставь ее токен {{F1}}, {{F2}} и т.д. Токен будет заменен кодом на exact. Не изменяй токен и не создавай свой. Не пиши цифры вне токенов. Факты не обязательно перечислять все. Не используй букву ё и длинное тире.\nЗадания:\n[{\"id\": \"U07\", \"channel\": \"email\", \"domain\": \"housing\", \"reader\": \"На встрече покупатель сообщил: ездит и на машине, и общественным транспортом. Дом выбран, адрес работы еще неизвестен.\", \"decision\": \"Согласовать следующий конкретный шаг для оценки дороги.\", \"facts\": {\"F1\": {\"exact\": \"сравнение маршрутов доступно в картах\", \"source\": \"synthetic fixture, not a real offer\", \"status\": \"allowed_for_test\"}}, \"next_action\": \"Предложить в ответ указать рабочую точку или удобный ориентир.\", \"visual_objects\": [], \"unknowns\": [\"Время пути, пробки, адрес работы\"], \"notes\": \"Не обещай экономию времени. Не утверждай, что расчет уже сделан. Не запрашивай полный личный адрес как обязательный.\", \"adapter\": {\"purpose\": \"Короткое письмо после уже состоявшегося разговора.\", \"shape\": \"Узнаваемый контекст, полезное продолжение и одно понятное действие. Не повторяй знакомство и не выдумывай вложение.\", \"words\": [35, 75]}}]"
+            }
+          },
+          {
+            "id": "985a5e54-50e4-42a4-a96c-e4f54c8f5aee",
+            "name": "Gemini 3.8 Flash",
+            "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+            "typeVersion": 1.1,
+            "position": [
+              304,
+              336
+            ],
+            "parameters": {
+              "modelName": "models/gemini-3.8-flash",
+              "options": {
+                "maxOutputTokens": 12000
+              }
+            }
+          }
+        ],
+        "nodeGroups": [],
+        "activeVersion": null,
+        "tags": [],
+        "meta": {
+          "aiBuilderAssisted": true,
+          "builderVariant": "mcp"
+        },
+        "parentFolderId": null,
+        "description": "Изолированный ручной тест русских текстов: Gemini с образцами и без. Обезличенные брифы. Без публикации и расписаний.",
+        "scopes": [
+          "execution:reveal",
+          "workflow:create",
+          "workflow:delete",
+          "workflow:disableRedaction",
+          "workflow:enableRedaction",
+          "workflow:execute",
+          "workflow:execute-chat",
+          "workflow:export",
+          "workflow:import",
+          "workflow:list",
+          "workflow:move",
+          "workflow:publish",
+          "workflow:read",
+          "workflow:share",
+          "workflow:unpublish",
+          "workflow:unshare",
+          "workflow:update"
+        ],
+        "canExecute": true
+      },
+      "triggerInfo": "This workflow has the following trigger(s):\n"
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

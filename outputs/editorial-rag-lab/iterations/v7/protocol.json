@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-16",
+  "status": "development",
+  "hypotheses": [
+    "Address-isolated: append second-person customer address to the exact Kimi R1 control prompt, including its format field and type adapter.",
+    "Address-only pilot also shortened the type adapter and omitted the explicit format field. It is not a single-variable intervention and will be labelled separately.",
+    "Direct copy: replace the accumulated method prompt with a shorter positive brief; keep the complete case constraints and identical output fields.",
+    "Model ablation: run the same direct-copy prompt on Kimi, Muse Spark and Beam if the connected provider routes are available."
+  ],
+  "development_set": "L01-L06, previously used; no acceptance claim",
+  "validation_set": "N01-N06, frozen before V7 development review; new combinations include known rental goal, company after catalogue, undecided third room, father autonomy, mixed transport and modelling hobby",
+  "selection_rule": "Among formally valid arms with zero critical flags, maximize the lower of the two development reviewer means; ties favor existing simpler process. One frozen method then one first acceptance on N. Development scores never count as acceptance.",
+  "primary_review": "Original unchanged 25/20/20/15/10/10 rubric; DeepSeek V4 Pro and GLM 5.3 Flash; blinded variant names",
+  "acceptance": "Freeze selected method before new briefs; mean >=90 per independent reviewer, no hard fail and all formal checks; also report minimum and individual cases",
+  "sampling": "Provider defaults, uncontrolled",
+  "normalization": "Only yo to e, with raw output retained; no prose edits before first review",
+  "sources": [
+    {"url":"https://arxiv.org/abs/2410.04197","use":"CS4: constraints and narrative coherence interact. This motivates testing a lighter instruction package, without deleting case facts or guarantees."},
+    {"url":"https://aistudio.google.com/docs/prompting-strategies","use":"Clear instructions and examples are starting points for experiments, not guarantees of improvement."},
+    {"url":"https://arxiv.org/abs/2507.00769","use":"LitBench: automated creative-writing judges need human validation. Its English story results do not validate our Russian sales rubric."}
+  ]
+}

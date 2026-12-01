@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2498870\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T02:53:19.637Z\",\"stoppedAt\":\"2026-11-16T02:54:05.127Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794797599652,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":45474,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2503,\"llm.tokens.out\":243,\"llm.tokens.total\":2746,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"issues\\\": [\\n    {\\n      \\\"id\\\": \\\"N03\\\",\\n      \\\"field\\\": \\\"text\\\",\\n      \\\"quote\\\": \\\"переходите в гостиную\\\",\\n      \\\"brief_quote\\\": \\\"Не решать за них и не вводить четвертую жилую комнату\\\",\\n      \\\"problem\\\": \\\"В тексте вводится четвертая жилая комната (гостиная) в дополнение к детской, спальне взрослых и третьей нераспределенной комнате, что прямо запрещено брифом.\\\",\\n      \\\"severity\\\": \\\"material\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"N05\\\",\\n      \\\"field\\\": \\\"text\\\",\\n      \\\"quote\\\": \\\"быстрее воспользоваться городским транспортом\\\",\\n      \\\"brief_quote\\\": \\\"не обещать близость, парковку или экономию времени\\\",\\n      \\\"problem\\\": \\\"В тексте утверждается, что общественным транспортом добраться быстрее, хотя расстояния и время еще не рассчитаны, а бриф запрещает обещать экономию времени.\\\",\\n      \\\"severity\\\": \\\"material\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794797599627,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"7850cbe9fd6fdf97c097c808de76a16897fc818d86ec37120c6528d27f552ff1\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2498870",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T02:53:19.637Z",
+        "stoppedAt": "2026-11-16T02:54:05.127Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794797599652,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 45474,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2503,
+                    "llm.tokens.out": 243,
+                    "llm.tokens.total": 2746,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"issues\": [\n    {\n      \"id\": \"N03\",\n      \"field\": \"text\",\n      \"quote\": \"переходите в гостиную\",\n      \"brief_quote\": \"Не решать за них и не вводить четвертую жилую комнату\",\n      \"problem\": \"В тексте вводится четвертая жилая комната (гостиная) в дополнение к детской, спальне взрослых и третьей нераспределенной комнате, что прямо запрещено брифом.\",\n      \"severity\": \"material\"\n    },\n    {\n      \"id\": \"N05\",\n      \"field\": \"text\",\n      \"quote\": \"быстрее воспользоваться городским транспортом\",\n      \"brief_quote\": \"не обещать близость, парковку или экономию времени\",\n      \"problem\": \"В тексте утверждается, что общественным транспортом добраться быстрее, хотя расстояния и время еще не рассчитаны, а бриф запрещает обещать экономию времени.\",\n      \"severity\": \"material\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794797599627,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "7850cbe9fd6fdf97c097c808de76a16897fc818d86ec37120c6528d27f552ff1"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

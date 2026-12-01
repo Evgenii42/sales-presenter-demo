@@ -1,0 +1,218 @@
+{
+  "groups": [
+    {
+      "arm": "google_contract",
+      "n": 4,
+      "mean": 93.0,
+      "min": 90,
+      "critical": 0,
+      "preferred": 4
+    },
+    {
+      "arm": "tlite_contract",
+      "n": 4,
+      "mean": 69.5,
+      "min": 62,
+      "critical": 0,
+      "preferred": 0
+    }
+  ],
+  "rows": [
+    {
+      "label": "A",
+      "scores": [
+        23,
+        18,
+        18,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Отличный естественный тон, точное распределение ролей по комнатам и корректные подписи к визуальным объектам.",
+      "id": "U01",
+      "arm": "google_contract",
+      "total": 92,
+      "preferred": true,
+      "comparison": "Вариант A звучит тепло и убедительно для семейной аудитории, соблюдает все ограничения и логично ведет к сценариям жизни."
+    },
+    {
+      "label": "B",
+      "scores": [
+        17,
+        14,
+        13,
+        11,
+        9,
+        7
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Слишком рубленый телеграфный синтаксис; реплика менеджера похожа на внутреннюю инструкцию, а не на живую речь.",
+      "id": "U01",
+      "arm": "tlite_contract",
+      "total": 71,
+      "preferred": false,
+      "comparison": "Вариант A звучит тепло и убедительно для семейной аудитории, соблюдает все ограничения и логично ведет к сценариям жизни."
+    },
+    {
+      "label": "A",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Четкая структура первого экрана лендинга: понятна суть услуги, результат и прозрачный следующий шаг без лишних обязательств.",
+      "id": "U05",
+      "arm": "google_contract",
+      "total": 95,
+      "preferred": true,
+      "comparison": "Вариант A написан грамотным деловым языком и точно укладывается в задачу первого экрана b2b-лендинга, в отличие от сырого и несогласованного варианта B."
+    },
+    {
+      "label": "B",
+      "scores": [
+        15,
+        12,
+        11,
+        10,
+        8,
+        6
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": false,
+      "reason": "Грубая грамматическая несогласованность («замечания по разбор 3 страниц») и тавтология с дублированием факта.",
+      "id": "U05",
+      "arm": "tlite_contract",
+      "total": 62,
+      "preferred": false,
+      "comparison": "Вариант A написан грамотным деловым языком и точно укладывается в задачу первого экрана b2b-лендинга, в отличие от сырого и несогласованного варианта B."
+    },
+    {
+      "label": "A",
+      "scores": [
+        24,
+        19,
+        19,
+        14,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Аккуратное follow-up письмо: напоминает о запросе, четко раскрывает регламент встречи и дает прямую ссылку на программу.",
+      "id": "U09",
+      "arm": "google_contract",
+      "total": 95,
+      "preferred": true,
+      "comparison": "Вариант A выдерживает вежливую профессиональную тональность письма и дает читателю всю необходимую информацию для принятия решения."
+    },
+    {
+      "label": "B",
+      "scores": [
+        18,
+        13,
+        12,
+        11,
+        9,
+        7
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": false,
+      "reason": "Сухой текст с резким акцентом («без лишних вопросов», «это не персональный разбор»), а в manager_cue утекли служебные инструкции.",
+      "id": "U09",
+      "arm": "tlite_contract",
+      "total": 70,
+      "preferred": false,
+      "comparison": "Вариант A выдерживает вежливую профессиональную тональность письма и дает читателю всю необходимую информацию для принятия решения."
+    },
+    {
+      "label": "A",
+      "scores": [
+        23,
+        18,
+        17,
+        13,
+        10,
+        9
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": true,
+      "reason": "Хорошие поясняющие подписи, точно привязанные к объектам сравнения, и плавный переход к программе обучения.",
+      "id": "U12",
+      "arm": "google_contract",
+      "total": 90,
+      "preferred": true,
+      "comparison": "Вариант A качественно выполняет функцию учебных подписей к схеме и не содержит мета-комментариев в полях текста."
+    },
+    {
+      "label": "B",
+      "scores": [
+        20,
+        15,
+        14,
+        11,
+        8,
+        7
+      ],
+      "hard_fail": false,
+      "ready_without_rewrite": false,
+      "reason": "В manager_cue случайно попали служебные редакторские рассуждения о фактах брифа вместо реплики/подводки.",
+      "id": "U12",
+      "arm": "tlite_contract",
+      "total": 75,
+      "preferred": false,
+      "comparison": "Вариант A качественно выполняет функцию учебных подписей к схеме и не содержит мета-комментариев в полях текста."
+    }
+  ],
+  "mapping": [
+    {
+      "id": "U01",
+      "label": "A",
+      "arm": "google_contract"
+    },
+    {
+      "id": "U01",
+      "label": "B",
+      "arm": "tlite_contract"
+    },
+    {
+      "id": "U05",
+      "label": "A",
+      "arm": "google_contract"
+    },
+    {
+      "id": "U05",
+      "label": "B",
+      "arm": "tlite_contract"
+    },
+    {
+      "id": "U09",
+      "label": "A",
+      "arm": "google_contract"
+    },
+    {
+      "id": "U09",
+      "label": "B",
+      "arm": "tlite_contract"
+    },
+    {
+      "id": "U12",
+      "label": "A",
+      "arm": "google_contract"
+    },
+    {
+      "id": "U12",
+      "label": "B",
+      "arm": "tlite_contract"
+    }
+  ],
+  "scope": "One Google judge; independent family for T-lite only; same family for Google writer. Not independent acceptance.",
+  "target_achieved": false
+}

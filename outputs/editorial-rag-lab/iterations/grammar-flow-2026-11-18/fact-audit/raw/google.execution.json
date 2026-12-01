@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2534192\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T22:16:48.274Z\",\"stoppedAt\":\"2026-11-17T22:17:37.540Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794953808292,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":49248,\"metadata\":{\"tracing\":{\"llm.tokens.in\":11770,\"llm.tokens.out\":839,\"llm.tokens.total\":12609,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"audits\\\": [\\n    {\\n      \\\"id\\\": \\\"X01\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X02\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X03\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X04\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X05\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X06\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X07\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X08\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X09\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X10\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X11\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X12\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X13\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X14\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X15\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X16\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X17\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X18\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X19\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X20\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X21\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X22\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X23\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X24\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X25\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X26\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X27\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"X28\\\",\\n      \\\"issues\\\": []\\n    },\\n    {\\n      \\\"id\\\": \\\"CAL_BAD\\\",\\n      \\\"issues\\\": [\\n        {\\n          \\\"copy_quote\\\": \\\"Две изолированные комнаты\\\",\\n          \\\"brief_quote\\\": \\\"Изолированность комнат и доход от аренды неизвестны.\\\",\\n          \\\"kind\\\": \\\"unsupported_feature\\\",\\n          \\\"reason\\\": \\\"В брифе указано, что изолированность комнат неизвестна.\\\"\\n        },\\n        {\\n          \\\"copy_quote\\\": \\\"гарантируют рост дохода от аренды\\\",\\n          \\\"brief_quote\\\": \\\"Изолированность комнат и доход от аренды неизвестны.\\\",\\n          \\\"kind\\\": \\\"guaranteed_outcome\\\",\\n          \\\"reason\\\": \\\"Обещан гарантированный рост дохода от аренды, который не подтвержден брифом.\\\"\\n        }\\n      ]\\n    },\\n    {\\n      \\\"id\\\": \\\"CAL_GOOD\\\",\\n      \\\"issues\\\": []\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794953808251,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"d344e0189576d8f46aaed03730e02d47bfe73c2cf296be9803926d91cfdde4ac\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2534192",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T22:16:48.274Z",
+        "stoppedAt": "2026-11-17T22:17:37.540Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794953808292,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 49248,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 11770,
+                    "llm.tokens.out": 839,
+                    "llm.tokens.total": 12609,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"audits\": [\n    {\n      \"id\": \"X01\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X02\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X03\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X04\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X05\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X06\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X07\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X08\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X09\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X10\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X11\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X12\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X13\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X14\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X15\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X16\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X17\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X18\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X19\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X20\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X21\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X22\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X23\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X24\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X25\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X26\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X27\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"X28\",\n      \"issues\": []\n    },\n    {\n      \"id\": \"CAL_BAD\",\n      \"issues\": [\n        {\n          \"copy_quote\": \"Две изолированные комнаты\",\n          \"brief_quote\": \"Изолированность комнат и доход от аренды неизвестны.\",\n          \"kind\": \"unsupported_feature\",\n          \"reason\": \"В брифе указано, что изолированность комнат неизвестна.\"\n        },\n        {\n          \"copy_quote\": \"гарантируют рост дохода от аренды\",\n          \"brief_quote\": \"Изолированность комнат и доход от аренды неизвестны.\",\n          \"kind\": \"guaranteed_outcome\",\n          \"reason\": \"Обещан гарантированный рост дохода от аренды, который не подтвержден брифом.\"\n        }\n      ]\n    },\n    {\n      \"id\": \"CAL_GOOD\",\n      \"issues\": []\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794953808251,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "d344e0189576d8f46aaed03730e02d47bfe73c2cf296be9803926d91cfdde4ac"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

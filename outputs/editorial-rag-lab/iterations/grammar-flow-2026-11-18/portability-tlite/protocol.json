@@ -1,0 +1,16 @@
+{
+  "ids": [
+    "W01",
+    "W03",
+    "W05",
+    "W08"
+  ],
+  "reason": "One per channel, all three domains. W already exposed to Google; portability development, not fresh validation.",
+  "arms": [
+    "full_phrase",
+    "atomic_example"
+  ],
+  "held_equal": "Same T-lite Q6_K, one case, same schema, temp0.6, presence1, seed11, max1700, native API",
+  "intervention": "Fact representation + instruction + one style example bundle. No isolated causal claim.",
+  "rule": "All outputs retained, no score-driven regeneration, local reviewer remains excluded"
+}

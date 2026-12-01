@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2534372\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T22:30:18.250Z\",\"stoppedAt\":\"2026-11-17T22:30:30.643Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794954618264,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":12378,\"metadata\":{\"tracing\":{\"llm.tokens.in\":972,\"llm.tokens.out\":136,\"llm.tokens.total\":1108,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"{\\\"answers\\\":[{\\\"id\\\":\\\"W05\\\",\\\"title\\\":\\\"Ориентир для сравнения маршрутов\\\",\\\"body\\\":\\\"На встрече вы упомянули, что работаете по постоянному адресу. Чтобы подобрать подходящие варианты жилья, нам пригодится удобный ориентир: например, станция метро, перекресток или заметное здание рядом с вашим офисом. Точный адрес называть не требуется. Когда появится такой ориентир, маршруты от разных домов можно будет наглядно сравнить на карте. Напишите этот ориентир в ответном письме.\\\",\\\"cta\\\":\\\"Написать ориентир в ответ\\\",\\\"captions\\\":[],\\\"manager_cue\\\":\\\"\\\"}]}\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794954618242,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"33fbb640d03aa4e5f35a6a30306dc5b05ac2ecbadf875f9356235039efecb520\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2534372",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T22:30:18.250Z",
+        "stoppedAt": "2026-11-17T22:30:30.643Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794954618264,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 12378,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 972,
+                    "llm.tokens.out": 136,
+                    "llm.tokens.total": 1108,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "{\"answers\":[{\"id\":\"W05\",\"title\":\"Ориентир для сравнения маршрутов\",\"body\":\"На встрече вы упомянули, что работаете по постоянному адресу. Чтобы подобрать подходящие варианты жилья, нам пригодится удобный ориентир: например, станция метро, перекресток или заметное здание рядом с вашим офисом. Точный адрес называть не требуется. Когда появится такой ориентир, маршруты от разных домов можно будет наглядно сравнить на карте. Напишите этот ориентир в ответном письме.\",\"cta\":\"Написать ориентир в ответ\",\"captions\":[],\"manager_cue\":\"\"}]}"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794954618242,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "33fbb640d03aa4e5f35a6a30306dc5b05ac2ecbadf875f9356235039efecb520"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

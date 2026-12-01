@@ -1,0 +1,119 @@
+{
+  "status": "generations_complete_review_complete",
+  "generator": "togetherai/deepseek-ai/DeepSeek-V4.1-Flash",
+  "temperature": 0.7,
+  "briefs": 12,
+  "repetitions": 2,
+  "api_batches": 8,
+  "outputs": 96,
+  "corpus_cards": 36,
+  "independent_human_reviews": 0,
+  "automatic_review_count": 96,
+  "review_validation_errors": [],
+  "scope": "Тексты на русском; корпус включает опубликованные примеры, методику и редакционные замечания. Факты ЖК не индексировались.",
+  "conclusion": "В первом автоматическом сравнении RAG не показал преимущества. Ручные примеры и исходный бриф получили близкие средние оценки; выбор команды еще не проведен.",
+  "modes": [
+    {
+      "mode": "plain",
+      "name": "Бриф",
+      "outputs": 24,
+      "formal_checks": {
+        "strict_json": 24,
+        "words_ok": 24,
+        "caption_count_ok": 24,
+        "caption_words_ok": 24,
+        "no_yo": 24,
+        "no_long_dash": 24,
+        "no_replacement_chars": 24
+      },
+      "automatic_mean": 82.12,
+      "automatic_median": 82.5,
+      "automatic_preferred": 9,
+      "flagged_by_reviewer": 0
+    },
+    {
+      "mode": "guide",
+      "name": "Бриф и руководство",
+      "outputs": 24,
+      "formal_checks": {
+        "strict_json": 24,
+        "words_ok": 24,
+        "caption_count_ok": 24,
+        "caption_words_ok": 24,
+        "no_yo": 24,
+        "no_long_dash": 24,
+        "no_replacement_chars": 24
+      },
+      "automatic_mean": 81.08,
+      "automatic_median": 81.5,
+      "automatic_preferred": 5,
+      "flagged_by_reviewer": 0
+    },
+    {
+      "mode": "manual",
+      "name": "Примеры редактора",
+      "outputs": 24,
+      "formal_checks": {
+        "strict_json": 24,
+        "words_ok": 24,
+        "caption_count_ok": 24,
+        "caption_words_ok": 24,
+        "no_yo": 24,
+        "no_long_dash": 24,
+        "no_replacement_chars": 24
+      },
+      "automatic_mean": 82.71,
+      "automatic_median": 85.0,
+      "automatic_preferred": 7,
+      "flagged_by_reviewer": 0
+    },
+    {
+      "mode": "retrieval",
+      "name": "Примеры из RAG",
+      "outputs": 24,
+      "formal_checks": {
+        "strict_json": 24,
+        "words_ok": 24,
+        "caption_count_ok": 24,
+        "caption_words_ok": 24,
+        "no_yo": 24,
+        "no_long_dash": 24,
+        "no_replacement_chars": 24
+      },
+      "automatic_mean": 79.79,
+      "automatic_median": 80.0,
+      "automatic_preferred": 3,
+      "flagged_by_reviewer": 0
+    }
+  ],
+  "notes": [
+    "96 текстов получены в 8 пакетных вызовах; их нельзя считать 96 независимыми наблюдениями.",
+    "Корпус и релевантность размечены одним автором, без независимой приемки команды.",
+    "Порядок брифов одинаков между режимами внутри повторения; названия режимов скрыты от автоматического редактора.",
+    "Оценка модели не является измерением конверсии и требует проверки человеком."
+  ],
+  "retrieval": {
+    "briefs": 12,
+    "metrics": {
+      "hybrid_hit_at_3": 1,
+      "semantic_hit_at_3": 0.9166666666666666,
+      "lexical_hit_at_3": 1
+    },
+    "note": "Авторские релевантные ID, небольшой демонстрационный набор; не независимый бенчмарк.",
+    "author_precision_at_3": 0.7778
+  },
+  "generation_reported_cost": 0.07497,
+  "generation_seconds": [
+    11.031,
+    15.891,
+    14.219,
+    19.765,
+    13.844,
+    20.187,
+    13.422,
+    18.094
+  ],
+  "reviewer": "togetherai/zai-org/GLM-5.3-Flash",
+  "review_transport_incomplete_attempts": 1,
+  "secondary_kimi_reviews_archived": 24
+}

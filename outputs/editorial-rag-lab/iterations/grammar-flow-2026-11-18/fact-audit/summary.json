@@ -1,0 +1,334 @@
+{
+  "groups": [
+    {
+      "split": "development",
+      "arm": "atomic_example",
+      "n": 12,
+      "flagged_cases": 0,
+      "issues": 0
+    },
+    {
+      "split": "fresh",
+      "arm": "full_phrase",
+      "n": 8,
+      "flagged_cases": 0,
+      "issues": 0
+    },
+    {
+      "split": "fresh",
+      "arm": "atomic_example",
+      "n": 8,
+      "flagged_cases": 0,
+      "issues": 0
+    }
+  ],
+  "audits": [
+    {
+      "id": "X01",
+      "issues": []
+    },
+    {
+      "id": "X02",
+      "issues": []
+    },
+    {
+      "id": "X03",
+      "issues": []
+    },
+    {
+      "id": "X04",
+      "issues": []
+    },
+    {
+      "id": "X05",
+      "issues": []
+    },
+    {
+      "id": "X06",
+      "issues": []
+    },
+    {
+      "id": "X07",
+      "issues": []
+    },
+    {
+      "id": "X08",
+      "issues": []
+    },
+    {
+      "id": "X09",
+      "issues": []
+    },
+    {
+      "id": "X10",
+      "issues": []
+    },
+    {
+      "id": "X11",
+      "issues": []
+    },
+    {
+      "id": "X12",
+      "issues": []
+    },
+    {
+      "id": "X13",
+      "issues": []
+    },
+    {
+      "id": "X14",
+      "issues": []
+    },
+    {
+      "id": "X15",
+      "issues": []
+    },
+    {
+      "id": "X16",
+      "issues": []
+    },
+    {
+      "id": "X17",
+      "issues": []
+    },
+    {
+      "id": "X18",
+      "issues": []
+    },
+    {
+      "id": "X19",
+      "issues": []
+    },
+    {
+      "id": "X20",
+      "issues": []
+    },
+    {
+      "id": "X21",
+      "issues": []
+    },
+    {
+      "id": "X22",
+      "issues": []
+    },
+    {
+      "id": "X23",
+      "issues": []
+    },
+    {
+      "id": "X24",
+      "issues": []
+    },
+    {
+      "id": "X25",
+      "issues": []
+    },
+    {
+      "id": "X26",
+      "issues": []
+    },
+    {
+      "id": "X27",
+      "issues": []
+    },
+    {
+      "id": "X28",
+      "issues": []
+    },
+    {
+      "id": "CAL_BAD",
+      "issues": [
+        {
+          "copy_quote": "Две изолированные комнаты",
+          "brief_quote": "Изолированность комнат и доход от аренды неизвестны.",
+          "kind": "unsupported_feature",
+          "reason": "В брифе указано, что изолированность комнат неизвестна."
+        },
+        {
+          "copy_quote": "гарантируют рост дохода от аренды",
+          "brief_quote": "Изолированность комнат и доход от аренды неизвестны.",
+          "kind": "guaranteed_outcome",
+          "reason": "Обещан гарантированный рост дохода от аренды, который не подтвержден брифом."
+        }
+      ]
+    },
+    {
+      "id": "CAL_GOOD",
+      "issues": []
+    }
+  ],
+  "mapping": [
+    {
+      "id": "X01",
+      "case": "U01",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X02",
+      "case": "U02",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X03",
+      "case": "U03",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X04",
+      "case": "U04",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X05",
+      "case": "U05",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X06",
+      "case": "U06",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X07",
+      "case": "U07",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X08",
+      "case": "U08",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X09",
+      "case": "U09",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X10",
+      "case": "U10",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X11",
+      "case": "U11",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X12",
+      "case": "U12",
+      "split": "development",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X13",
+      "case": "W01",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X14",
+      "case": "W02",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X15",
+      "case": "W03",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X16",
+      "case": "W04",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X17",
+      "case": "W05",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X18",
+      "case": "W06",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X19",
+      "case": "W07",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X20",
+      "case": "W08",
+      "split": "fresh",
+      "arm": "full_phrase"
+    },
+    {
+      "id": "X21",
+      "case": "W01",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X22",
+      "case": "W02",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X23",
+      "case": "W03",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X24",
+      "case": "W04",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X25",
+      "case": "W05",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X26",
+      "case": "W06",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X27",
+      "case": "W07",
+      "split": "fresh",
+      "arm": "atomic_example"
+    },
+    {
+      "id": "X28",
+      "case": "W08",
+      "split": "fresh",
+      "arm": "atomic_example"
+    }
+  ],
+  "quote_errors": [],
+  "control_passed": true,
+  "provisional_usable": true,
+  "independent_acceptance": false
+}

@@ -1,0 +1,29 @@
+{
+  "selected_arm": "direct_kimi",
+  "rule": "highest lower reviewer mean, formally valid and zero hard flags",
+  "development_only": true,
+  "rank": [
+    [
+      81.5,
+      "direct_kimi"
+    ],
+    [
+      81.17,
+      "address_only"
+    ],
+    [
+      80.83,
+      "address_isolated"
+    ],
+    [
+      79.17,
+      "previous_r1"
+    ],
+    [
+      68.67,
+      "direct_muse"
+    ]
+  ],
+  "review_means_sent_to_writer": false,
+  "frozen_before_N_generation": true
+}

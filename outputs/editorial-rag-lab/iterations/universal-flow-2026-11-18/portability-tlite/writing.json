@@ -1,0 +1,117 @@
+{
+  "answers": [
+    {
+      "id": "U01",
+      "title": "Где жить, где быть одному",
+      "body": "Утро. Мама готовит завтрак в отдельной кухне. Ребенок рисует за столом в своей комнате. Третья комната пуста. Никто не мешает. Но все рядом. Это не кабинет. Это пространство, которое можно занять потом. Пока оно просто есть.",
+      "cta": "Посмотреть, как это работает",
+      "captions": [
+        {
+          "object_id": "common",
+          "text": "Кухня с местом для всех"
+        },
+        {
+          "object_id": "child",
+          "text": "Детская зона без лишних вещей"
+        },
+        {
+          "object_id": "flex",
+          "text": "Пусто. Пока."
+        }
+      ],
+      "manager_cue": "Покажите план, где три комнаты не назначены сразу. Не говорите: «это кабинет». Скажите: «это пространство, которое можно занять»."
+    },
+    {
+      "id": "U05",
+      "title": "Что даст разбор сайта без заявки",
+      "body": "Посмотрите образец отчета: образец отчета доступен без заявки. Там не цифры роста, а реальные замечания по разбор 3 страниц, с примерами из кода и дизайна.",
+      "cta": "Посмотреть образец отчета",
+      "captions": [],
+      "manager_cue": "Предложение основано на доступном тестовом продукте. Не обещать KPI. Фокус на проверяемом результате."
+    },
+    {
+      "id": "U09",
+      "title": "Проверить формат без лишних вопросов",
+      "body": "Вы уже запросили занятие по черновику. Оно длится 90 минут, и преподаватель разбирает текст в группе. Это не персональный разбор, а проверка формата.",
+      "cta": "Открыть программу",
+      "captions": [],
+      "manager_cue": "Пользователь уже проявил интерес к формату. Подчеркнуть доступность без давления на места или цену. Не предлагать альтернативы, только открыть ссылку."
+    },
+    {
+      "id": "U12",
+      "title": "Что изменилось в фразе и зачем смотреть программу",
+      "body": "Исходная фраза обещала результат. Исправленная предлагает действие. Разница в том, что теперь можно попробовать.",
+      "cta": "Посмотреть программу занятия",
+      "captions": [
+        {
+          "object_id": "draft",
+          "text": "Обещание без шага: «Стать лучше»"
+        },
+        {
+          "object_id": "edit",
+          "text": "Конкретное действие: «Сравни текст до и после»"
+        }
+      ],
+      "manager_cue": "Факт F1 подтверждает: пример не рекламный, а учебный. Цель читателя понять шаг, а не получить результат. Подписи связаны с визуалом и ролью пользователя."
+    }
+  ],
+  "checks": [
+    {
+      "id": "U01",
+      "passed": true,
+      "errors": [],
+      "body_words": 36,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U05",
+      "passed": false,
+      "errors": [
+        "body_length"
+      ],
+      "body_words": 25,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U09",
+      "passed": false,
+      "errors": [
+        "unlocked_number",
+        "body_length"
+      ],
+      "body_words": 23,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "U12",
+      "passed": false,
+      "errors": [
+        "unlocked_number",
+        "body_length"
+      ],
+      "body_words": 14,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    }
+  ],
+  "fact_ledger": [
+    {
+      "id": "U05",
+      "field": "body",
+      "fact_id": "F3",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "образец отчета доступен без заявки"
+    },
+    {
+      "id": "U05",
+      "field": "body",
+      "fact_id": "F1",
+      "source": "synthetic fixture, not a real offer",
+      "exact": "разбор 3 страниц"
+    }
+  ],
+  "acceptance": false
+}

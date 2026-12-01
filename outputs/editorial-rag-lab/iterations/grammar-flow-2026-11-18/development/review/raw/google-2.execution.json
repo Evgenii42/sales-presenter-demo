@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2534130\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T22:12:40.301Z\",\"stoppedAt\":\"2026-11-17T22:12:58.632Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794953560314,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":18317,\"metadata\":{\"tracing\":{\"llm.tokens.in\":3248,\"llm.tokens.out\":988,\"llm.tokens.total\":4236,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\\"reviews\\\":[{\\\"id\\\":\\\"U09\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[24,19,19,14,10,10],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Точно попадает в задачу и ограничения брифа, четко описывает формат занятия без навязчивости и лишних обещаний.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[21,15,16,13,8,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":false,\\\"reason\\\":\\\"Обещание разбора текста каждого участника за 90 минут не подкреплено фактами брифа и может создать ложные ожидания.\\\"},{\\\"label\\\":\\\"C\\\",\\\"scores\\\":[22,17,17,13,9,8],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Приветствие избыточно для письма-продолжения, формулировка 'высылаем ссылку' при наличии кнопки звучит канцелярски.\\\"}],\\\"preferred\\\":\\\"A\\\",\\\"why\\\":\\\"Вариант A соблюдает требования к письму-продолжению, не дает неподтвержденных обещаний о разборе текста каждого участника и сразу ведет к целевому действию.\\\"},{\\\"id\\\":\\\"U10\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[20,18,17,13,9,8],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":false,\\\"reason\\\":\\\"Неуклюжий синтаксис с тавтологией в основном тексте: «На схеме отмечены... поскольку на схеме есть...».\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[23,19,18,14,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Хороший информативный текст, подписи точно привязаны к видимым объектам схемы.\\\"},{\\\"label\\\":\\\"C\\\",\\\"scores\\\":[24,19,19,14,10,10],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Отличная формулировка цели сравнения без привязки к расчетному времени, емкие и прикладные подписи.\\\"}],\\\"preferred\\\":\\\"C\\\",\\\"why\\\":\\\"Вариант C наиболее естественно подчеркивает суть сравнения маршрутов без обещания времени пути и предлагает понятные емкие подписи.\\\"},{\\\"id\\\":\\\"U11\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[24,19,19,14,10,10],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Точное описание элементов отчета, строго соблюдено ограничение на обещание коммерческих результатов.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[22,17,16,13,9,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Акцент на дизайнеров и разработчиков несколько сужает ценность отчета для руководителя компании.\\\"},{\\\"label\\\":\\\"C\\\",\\\"scores\\\":[23,18,18,13,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Хороший текст, но подпись к примеру решения сформулирована более абстрактно, чем в варианте A.\\\"}],\\\"preferred\\\":\\\"A\\\",\\\"why\\\":\\\"Вариант A прямо помогает руководителю оценить методику правок и практическую пользу отчета перед внедрением.\\\"},{\\\"id\\\":\\\"U12\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[24,19,19,14,10,10],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Идеально соотносит подписи с видимыми объектами и подсказывает читателю прикладное действие для его черновика.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[21,16,15,12,8,8],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":false,\\\"reason\\\":\\\"Фраза «подобный анализ ждет и ваш черновик» содержит ничем не гарантированное обещание формата разбора.\\\"},{\\\"label\\\":\\\"C\\\",\\\"scores\\\":[23,18,18,14,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Качественный вариант, но подписи к объектам в A сформулированы точнее с точки зрения редактуры.\\\"}],\\\"preferred\\\":\\\"A\\\",\\\"why\\\":\\\"Вариант A точно выполняет задачу адаптера подписей к иллюстрации, демонстрируя конкретное действие над текстом без лишних обещаний.\\\"}]}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794953560288,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"a35c058743c170b31d3a7a411752e4c122fc672d4102d9a9df9d28816ea0b4df\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2534130",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T22:12:40.301Z",
+        "stoppedAt": "2026-11-17T22:12:58.632Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794953560314,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 18317,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 3248,
+                    "llm.tokens.out": 988,
+                    "llm.tokens.total": 4236,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\"reviews\":[{\"id\":\"U09\",\"variants\":[{\"label\":\"A\",\"scores\":[24,19,19,14,10,10],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Точно попадает в задачу и ограничения брифа, четко описывает формат занятия без навязчивости и лишних обещаний.\"},{\"label\":\"B\",\"scores\":[21,15,16,13,8,9],\"hard_fail\":false,\"ready_without_rewrite\":false,\"reason\":\"Обещание разбора текста каждого участника за 90 минут не подкреплено фактами брифа и может создать ложные ожидания.\"},{\"label\":\"C\",\"scores\":[22,17,17,13,9,8],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Приветствие избыточно для письма-продолжения, формулировка 'высылаем ссылку' при наличии кнопки звучит канцелярски.\"}],\"preferred\":\"A\",\"why\":\"Вариант A соблюдает требования к письму-продолжению, не дает неподтвержденных обещаний о разборе текста каждого участника и сразу ведет к целевому действию.\"},{\"id\":\"U10\",\"variants\":[{\"label\":\"A\",\"scores\":[20,18,17,13,9,8],\"hard_fail\":false,\"ready_without_rewrite\":false,\"reason\":\"Неуклюжий синтаксис с тавтологией в основном тексте: «На схеме отмечены... поскольку на схеме есть...».\"},{\"label\":\"B\",\"scores\":[23,19,18,14,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Хороший информативный текст, подписи точно привязаны к видимым объектам схемы.\"},{\"label\":\"C\",\"scores\":[24,19,19,14,10,10],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Отличная формулировка цели сравнения без привязки к расчетному времени, емкие и прикладные подписи.\"}],\"preferred\":\"C\",\"why\":\"Вариант C наиболее естественно подчеркивает суть сравнения маршрутов без обещания времени пути и предлагает понятные емкие подписи.\"},{\"id\":\"U11\",\"variants\":[{\"label\":\"A\",\"scores\":[24,19,19,14,10,10],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Точное описание элементов отчета, строго соблюдено ограничение на обещание коммерческих результатов.\"},{\"label\":\"B\",\"scores\":[22,17,16,13,9,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Акцент на дизайнеров и разработчиков несколько сужает ценность отчета для руководителя компании.\"},{\"label\":\"C\",\"scores\":[23,18,18,13,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Хороший текст, но подпись к примеру решения сформулирована более абстрактно, чем в варианте A.\"}],\"preferred\":\"A\",\"why\":\"Вариант A прямо помогает руководителю оценить методику правок и практическую пользу отчета перед внедрением.\"},{\"id\":\"U12\",\"variants\":[{\"label\":\"A\",\"scores\":[24,19,19,14,10,10],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Идеально соотносит подписи с видимыми объектами и подсказывает читателю прикладное действие для его черновика.\"},{\"label\":\"B\",\"scores\":[21,16,15,12,8,8],\"hard_fail\":false,\"ready_without_rewrite\":false,\"reason\":\"Фраза «подобный анализ ждет и ваш черновик» содержит ничем не гарантированное обещание формата разбора.\"},{\"label\":\"C\",\"scores\":[23,18,18,14,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Качественный вариант, но подписи к объектам в A сформулированы точнее с точки зрения редактуры.\"}],\"preferred\":\"A\",\"why\":\"Вариант A точно выполняет задачу адаптера подписей к иллюстрации, демонстрируя конкретное действие над текстом без лишних обещаний.\"}]}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794953560288,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "a35c058743c170b31d3a7a411752e4c122fc672d4102d9a9df9d28816ea0b4df"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

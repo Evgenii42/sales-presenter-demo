@@ -1,0 +1,10 @@
+{
+  "note": "Authoritative reviewed input is each saved .prompt.txt, not the whole current code. Legacy source_sha256 fields were read when response completed and can reflect intervening edits. Final code includes later fixes; do not assign old scores to new payloads.",
+  "prompts": {
+    "canvas-01.prompt.txt": "acc66a0318481cff15330337444997b1196f47a7f3e0ac58cb8f0d7ae216a09b",
+    "canvas-02.prompt.txt": "332615863d80fb720cb90376af5c286af5d030e061d6ac0c2df4c46abe1fb21a",
+    "external-01.prompt.txt": "8eab9ac85577830956d55c745fd60a67582b051b4e5242364579d7d5be5b2c2f",
+    "storage-01.prompt.txt": "6c120e1393746d6dd9a8d274f55cbca61b556fcea71452dd1a0cd0e23e0a5100",
+    "storage-02.prompt.txt": "d971b936637d58dc55fe649e33fb5dc8db796fe996247cc5b3e4b81087891676"
+  }
+}

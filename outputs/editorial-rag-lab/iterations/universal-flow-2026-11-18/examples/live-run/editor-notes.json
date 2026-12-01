@@ -1,0 +1,18 @@
+{
+  "reviewer": "Codex editorial inspection, not human team approval",
+  "status": "manual_revision_needed",
+  "issues": [
+    {
+      "field": "client.title",
+      "quote": "до будущей работы",
+      "reason": "Unknown work address does not establish a future change of job."
+    },
+    {
+      "field": "client.body",
+      "quote": "После этого сравнение маршрутов доступно в картах",
+      "reason": "Immutable full fact phrase led to awkward syntax; factual-slot correctness is not Russian-language correctness."
+    }
+  ],
+  "quality_score": null,
+  "candidate_hypothesis": "Atomic numeric slots plus free grammar of nonnumeric facts; semantic review remains mandatory, hypothesis not yet tested"
+}

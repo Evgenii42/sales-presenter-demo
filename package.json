@@ -1,0 +1,14 @@
+{
+  "name": "samolet-sales-presenter-prototype",
+  "version": "0.11.0",
+  "private": true,
+  "engines": {"node": ">=22.20.0"},
+  "scripts": {
+    "dev": "node tools/dev.mjs",
+    "build": "node tools/build.mjs",
+    "build:hugo": "node tools/build.mjs --hugo",
+    "test": "node tests/prototype.cjs && node tests/layout.cjs && node tests/editor.cjs && node tests/editor-publish.cjs && node tests/editor-edge.cjs",
+    "spec:validate": "openspec validate --all --strict"
+  },
+  "devDependencies": {"@fission-ai/openspec": "2.2.0", "playwright": "1.62.1"}
+}

@@ -1,0 +1,75 @@
+{
+  "checks": [
+    {
+      "name": "Undo restores original manager cue",
+      "ok": true
+    },
+    {
+      "name": "Redo restores edit",
+      "ok": true
+    },
+    {
+      "name": "Navigation label edited",
+      "ok": true
+    },
+    {
+      "name": "Editing navigation does not navigate",
+      "ok": true
+    },
+    {
+      "name": "Markup stays plain text",
+      "ok": true
+    },
+    {
+      "name": "Captions reorder",
+      "ok": true
+    },
+    {
+      "name": "Drag navigation block",
+      "ok": true
+    },
+    {
+      "name": "Export is structured JSON",
+      "ok": true
+    },
+    {
+      "name": "Remote edit conflict rejected",
+      "ok": true
+    },
+    {
+      "name": "Empty shared file has clear error",
+      "ok": true
+    },
+    {
+      "name": "Race conflict preserves draft",
+      "ok": true
+    },
+    {
+      "name": "Successful publish merges unrelated edit",
+      "ok": true
+    },
+    {
+      "name": "Published captions include manual text",
+      "ok": true
+    },
+    {
+      "name": "Draft cleared after publication",
+      "ok": true
+    },
+    {
+      "name": "Token never stored",
+      "ok": true
+    },
+    {
+      "name": "Discard clears local draft without publishing",
+      "ok": true
+    },
+    {
+      "name": "No script errors",
+      "ok": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "notes": "GitHub requests mocked. No real token used; no test content published."
+}

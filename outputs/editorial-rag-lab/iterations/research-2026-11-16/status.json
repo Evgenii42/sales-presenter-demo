@@ -1,0 +1,855 @@
+{
+  "date": "2026-11-16",
+  "primary_rubric": "original 25/20/20/15/10/10",
+  "human_accepted": false,
+  "published_prototype_changed": false,
+  "russian_cloud_models_tested": false,
+  "groups": {
+    "v4_wave3": [
+      {
+        "arm": "kimi_writer",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 4,
+        "mean": 80.25,
+        "minimum": 75,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 0
+      },
+      {
+        "arm": "kimi_no_rag",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 4,
+        "mean": 74.5,
+        "minimum": 71,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 0
+      },
+      {
+        "arm": "kimi_polished",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 4,
+        "mean": 76.75,
+        "minimum": 69,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 0
+      },
+      {
+        "arm": "reflect_r1_gemini",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 4,
+        "mean": 77,
+        "minimum": 74,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 0
+      },
+      {
+        "arm": "reflect_r2_gemini",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 4,
+        "mean": 69.25,
+        "minimum": 66,
+        "critical_flags": 0,
+        "ready": 2,
+        "preferred": 0
+      },
+      {
+        "arm": "reflect_r1_kimi",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 4,
+        "mean": 83.75,
+        "minimum": 78,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 2
+      },
+      {
+        "arm": "reflect_r2_kimi",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 4,
+        "mean": 81.75,
+        "minimum": 74,
+        "critical_flags": 0,
+        "ready": 3,
+        "preferred": 2
+      },
+      {
+        "arm": "kimi_writer",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 4,
+        "mean": 75.5,
+        "minimum": 72,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 0
+      },
+      {
+        "arm": "kimi_no_rag",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 4,
+        "mean": 77,
+        "minimum": 74,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 0
+      },
+      {
+        "arm": "kimi_polished",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 4,
+        "mean": 77.75,
+        "minimum": 71,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 0
+      },
+      {
+        "arm": "reflect_r1_gemini",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 4,
+        "mean": 75.5,
+        "minimum": 67,
+        "critical_flags": 1,
+        "ready": 3,
+        "preferred": 0
+      },
+      {
+        "arm": "reflect_r2_gemini",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 4,
+        "mean": 69.5,
+        "minimum": 64,
+        "critical_flags": 0,
+        "ready": 3,
+        "preferred": 0
+      },
+      {
+        "arm": "reflect_r1_kimi",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 4,
+        "mean": 86,
+        "minimum": 84,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 4
+      },
+      {
+        "arm": "reflect_r2_kimi",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 4,
+        "mean": 77.75,
+        "minimum": 74,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 0
+      },
+      {
+        "arm": "kimi_writer",
+        "reviewer": "kimi",
+        "model": "togetherai/moonshotai/Kimi-K3.1-Pro",
+        "rated": 4,
+        "mean": 88.25,
+        "minimum": 81,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 1
+      },
+      {
+        "arm": "kimi_no_rag",
+        "reviewer": "kimi",
+        "model": "togetherai/moonshotai/Kimi-K3.1-Pro",
+        "rated": 4,
+        "mean": 88.25,
+        "minimum": 83,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 0
+      },
+      {
+        "arm": "kimi_polished",
+        "reviewer": "kimi",
+        "model": "togetherai/moonshotai/Kimi-K3.1-Pro",
+        "rated": 4,
+        "mean": 83,
+        "minimum": 77,
+        "critical_flags": 1,
+        "ready": 3,
+        "preferred": 0
+      },
+      {
+        "arm": "reflect_r1_gemini",
+        "reviewer": "kimi",
+        "model": "togetherai/moonshotai/Kimi-K3.1-Pro",
+        "rated": 4,
+        "mean": 74,
+        "minimum": 67,
+        "critical_flags": 1,
+        "ready": 1,
+        "preferred": 0
+      },
+      {
+        "arm": "reflect_r2_gemini",
+        "reviewer": "kimi",
+        "model": "togetherai/moonshotai/Kimi-K3.1-Pro",
+        "rated": 4,
+        "mean": 74.75,
+        "minimum": 73,
+        "critical_flags": 0,
+        "ready": 1,
+        "preferred": 0
+      },
+      {
+        "arm": "reflect_r1_kimi",
+        "reviewer": "kimi",
+        "model": "togetherai/moonshotai/Kimi-K3.1-Pro",
+        "rated": 4,
+        "mean": 93,
+        "minimum": 89,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 2
+      },
+      {
+        "arm": "reflect_r2_kimi",
+        "reviewer": "kimi",
+        "model": "togetherai/moonshotai/Kimi-K3.1-Pro",
+        "rated": 4,
+        "mean": 90.75,
+        "minimum": 85,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 1
+      }
+    ],
+    "v5_first_L": [
+      {
+        "arm": "previous_r1",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 88.17,
+        "minimum": 83,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 5
+      },
+      {
+        "arm": "structured_kimi",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 84,
+        "minimum": 76,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 1
+      },
+      {
+        "arm": "structured_gemini",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 79.83,
+        "minimum": 75,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 0
+      },
+      {
+        "arm": "author_edit",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 81.5,
+        "minimum": 73,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 0
+      },
+      {
+        "arm": "previous_r1",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 85.67,
+        "minimum": 78,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 4
+      },
+      {
+        "arm": "structured_kimi",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 83.83,
+        "minimum": 75,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 2
+      },
+      {
+        "arm": "structured_gemini",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 76.83,
+        "minimum": 74,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 0
+      },
+      {
+        "arm": "author_edit",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 80.5,
+        "minimum": 74,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 0
+      }
+    ],
+    "v6_development_L": [
+      {
+        "arm": "baseline",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 87.17,
+        "minimum": 83,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 1
+      },
+      {
+        "arm": "candidate",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 87,
+        "minimum": 81,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 1
+      },
+      {
+        "arm": "baseline",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 88,
+        "minimum": 85,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 1
+      },
+      {
+        "arm": "candidate",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 88.17,
+        "minimum": 85,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 1
+      }
+    ],
+    "v6_first_M": [
+      {
+        "arm": "baseline",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 85.83,
+        "minimum": 80,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 0
+      },
+      {
+        "arm": "candidate",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 85.83,
+        "minimum": 80,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 1
+      },
+      {
+        "arm": "baseline",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 78.67,
+        "minimum": 69,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 1
+      },
+      {
+        "arm": "candidate",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 77,
+        "minimum": 64,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 0
+      }
+    ],
+    "v7_development_L": [
+      {
+        "arm": "previous_r1",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 87.17,
+        "minimum": 81,
+        "critical_flags": 0,
+        "ready": 5,
+        "preferred": 3
+      },
+      {
+        "arm": "address_isolated",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 85.5,
+        "minimum": 82,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 0
+      },
+      {
+        "arm": "address_only",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 85.17,
+        "minimum": 81,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 0
+      },
+      {
+        "arm": "direct_kimi",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 87.17,
+        "minimum": 82,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 3
+      },
+      {
+        "arm": "direct_muse",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 74.67,
+        "minimum": 72,
+        "critical_flags": 0,
+        "ready": 3,
+        "preferred": 0
+      },
+      {
+        "arm": "direct_beam",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 74.67,
+        "minimum": 65,
+        "critical_flags": 0,
+        "ready": 3,
+        "preferred": 0
+      },
+      {
+        "arm": "previous_r1",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 79.17,
+        "minimum": 69,
+        "critical_flags": 0,
+        "ready": 5,
+        "preferred": 1
+      },
+      {
+        "arm": "address_isolated",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 80.83,
+        "minimum": 69,
+        "critical_flags": 0,
+        "ready": 5,
+        "preferred": 2
+      },
+      {
+        "arm": "address_only",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 81.17,
+        "minimum": 76,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 1
+      },
+      {
+        "arm": "direct_kimi",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 81.5,
+        "minimum": 75,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 2
+      },
+      {
+        "arm": "direct_muse",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 68.67,
+        "minimum": 53,
+        "critical_flags": 0,
+        "ready": 4,
+        "preferred": 0
+      },
+      {
+        "arm": "direct_beam",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 64,
+        "minimum": 49,
+        "critical_flags": 1,
+        "ready": 3,
+        "preferred": 0
+      }
+    ],
+    "v7_first_N": [
+      {
+        "arm": "baseline",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 81.5,
+        "minimum": 78,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 3
+      },
+      {
+        "arm": "candidate",
+        "reviewer": "deepseek",
+        "model": "togetherai/deepseek-ai/DeepSeek-V4-Pro-0813",
+        "rated": 6,
+        "mean": 80.5,
+        "minimum": 75,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 3
+      },
+      {
+        "arm": "baseline",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 85.17,
+        "minimum": 80,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 3
+      },
+      {
+        "arm": "candidate",
+        "reviewer": "glm",
+        "model": "togetherai/zai-org/GLM-5.3-Flash",
+        "rated": 6,
+        "mean": 86.33,
+        "minimum": 84,
+        "critical_flags": 0,
+        "ready": 6,
+        "preferred": 2
+      }
+    ],
+    "v7_N_third_opinion": [
+      {
+        "arm": "baseline",
+        "reviewer": "gemini_supplementary",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 88.67,
+        "minimum": 84,
+        "critical_flags": 0,
+        "preferred": 2
+      },
+      {
+        "arm": "candidate",
+        "reviewer": "gemini_supplementary",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 94.5,
+        "minimum": 93,
+        "critical_flags": 0,
+        "preferred": 4
+      }
+    ],
+    "v9_giga_writing": [
+      {
+        "arm": "kimi_current",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 94.67,
+        "minimum": 90,
+        "critical_flags": 0,
+        "preferred": 5
+      },
+      {
+        "arm": "local_batch",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 61.33,
+        "minimum": 42,
+        "critical_flags": 0,
+        "preferred": 0
+      },
+      {
+        "arm": "local_baseline",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 58.33,
+        "minimum": 49,
+        "critical_flags": 0,
+        "preferred": 0
+      },
+      {
+        "arm": "local_world",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 59.17,
+        "minimum": 45,
+        "critical_flags": 0,
+        "preferred": 1
+      },
+      {
+        "arm": "local_r1_world",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 41,
+        "minimum": 17,
+        "critical_flags": 1,
+        "preferred": 0
+      }
+    ],
+    "v11_tlite_writing": [
+      {
+        "arm": "kimi_current",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 91.67,
+        "minimum": 86,
+        "critical_flags": 0,
+        "preferred": 6
+      },
+      {
+        "arm": "local_baseline",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 65.83,
+        "minimum": 47,
+        "critical_flags": 0,
+        "preferred": 0
+      },
+      {
+        "arm": "local_world",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 67.5,
+        "minimum": 60,
+        "critical_flags": 0,
+        "preferred": 0
+      },
+      {
+        "arm": "local_r1_world",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 59.83,
+        "minimum": 52,
+        "critical_flags": 0,
+        "preferred": 0
+      }
+    ],
+    "v11_tlite_sampling": [
+      {
+        "arm": "kimi_current",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 91.83,
+        "minimum": 74,
+        "critical_flags": 0,
+        "preferred": 5
+      },
+      {
+        "arm": "local_baseline",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 65.67,
+        "minimum": 53,
+        "critical_flags": 0,
+        "preferred": 0
+      },
+      {
+        "arm": "local_author_settings",
+        "reviewer": "gemini_independent_family",
+        "model": "models/gemini-3.8-flash",
+        "rated": 6,
+        "mean": 71.17,
+        "minimum": 63,
+        "critical_flags": 0,
+        "preferred": 1
+      }
+    ]
+  },
+  "secondary_evaluation_not_acceptance": true,
+  "continuation_dependency": {
+    "service": "Together AI",
+    "error": "402 credit_limit",
+    "failed_request": "iterations/v8/development/raw/kimi.jsonl",
+    "action": "Restore balance or provide another working connection; no automatic account or payment change",
+    "google_via_n8n": "working"
+  },
+  "v8_status": "Gemini draft and fact-only repair complete; Kimi generation rejected by provider; independent acceptance pending",
+  "russian_local_models_tested": [
+    "GigaChat3.1-10B-A1.8B official Q6_K",
+    "T-lite-it-2.1 official Q6_K, Russian adaptation of Qwen3"
+  ],
+  "local_critics_accepted": false,
+  "alternative_free_routes": "OpenCode GLM and DeepSeek free routes both returned 429 FreeUsageLimitError, approximately 20h Retry-After; no retry to bypass it",
+  "other_n8n_model_credentials": "No matching OpenAI, OpenRouter, Anthropic or DeepSeek credential found in scoped metadata search",
+  "temporary_download_cleanup": {
+    "status": "rejected_by_automatic_review",
+    "reason": "blocked by policy; no detailed reason supplied",
+    "result": "Duplicate download ranges and partial files retained. Final model files and research outputs unaffected."
+  },
+  "fact_filter_metrics": {
+    "v13": {
+      "gigachat": {
+        "model": "GigaChat3.1-10B-A1.8B Q6_K local",
+        "test": "Eight synthetic fact-filter controls, not a 100-point writing rating",
+        "cases": 8,
+        "model_correct": 4,
+        "safe_correct": 4,
+        "quote_failures": 0,
+        "decision_disagreements": 0,
+        "grounded_correct": 4,
+        "automatic_coverage": 8,
+        "unsafe_auto_allows": 4,
+        "metric_note": "model_correct means raw final decision; grounded_correct additionally requires exact source quotations; raw responses and initial combined metric retained"
+      },
+      "tlite": {
+        "model": "T-lite-it-2.1 Q6_K local",
+        "test": "Eight synthetic fact-filter controls, not a 100-point writing rating",
+        "cases": 8,
+        "model_correct": 7,
+        "safe_correct": 1,
+        "quote_failures": 7,
+        "decision_disagreements": 0,
+        "grounded_correct": 1,
+        "automatic_coverage": 1,
+        "unsafe_auto_allows": 0,
+        "metric_note": "model_correct means raw final decision; grounded_correct additionally requires exact source quotations; raw responses and initial combined metric retained"
+      }
+    },
+    "v14": {
+      "gigachat": {
+        "model": "GigaChat3.1-10B-A1.8B Q6_K local",
+        "test": "Same eight V13 controls reused for engineering development, not held-out acceptance or a writing score",
+        "cases": 8,
+        "model_correct": 4,
+        "quote_failures": 0,
+        "derived_correct": 5,
+        "automatic_coverage": 8,
+        "unsafe_auto_allows": 3
+      },
+      "tlite": {
+        "model": "T-lite-it-2.1 Q6_K local",
+        "test": "Same eight V13 controls reused for engineering development, not held-out acceptance or a writing score",
+        "cases": 8,
+        "model_correct": 5,
+        "quote_failures": 0,
+        "derived_correct": 6,
+        "automatic_coverage": 8,
+        "unsafe_auto_allows": 0
+      }
+    }
+  },
+  "v7_selection": {
+    "selected_arm": "direct_kimi",
+    "rule": "highest lower reviewer mean, formally valid and zero hard flags",
+    "development_only": true,
+    "rank": [
+      [
+        81.5,
+        "direct_kimi"
+      ],
+      [
+        81.17,
+        "address_only"
+      ],
+      [
+        80.83,
+        "address_isolated"
+      ],
+      [
+        79.17,
+        "previous_r1"
+      ],
+      [
+        68.67,
+        "direct_muse"
+      ]
+    ],
+    "review_means_sent_to_writer": false,
+    "frozen_before_N_generation": true
+  },
+  "latest_primary_gate": false
+}

@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2534122\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T22:12:15.933Z\",\"stoppedAt\":\"2026-11-17T22:12:31.452Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794953535943,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":15509,\"metadata\":{\"tracing\":{\"llm.tokens.in\":3073,\"llm.tokens.out\":961,\"llm.tokens.total\":4034,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\\"reviews\\\":[{\\\"id\\\":\\\"U05\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[24,20,19,14,10,10],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Точное соблюдение брифа, ясный синтаксис и органичная связка с целевым действием без заявки.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[21,19,18,12,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Синтаксический сбой в сложноподчиненном предложении («Чтобы оценить... образец отчета доступен» — цель оторвана от субъекта действия).\\\"},{\\\"label\\\":\\\"C\\\",\\\"scores\\\":[22,18,18,13,9,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Добавлено уточнение про «ошибки интерфейса», которого не было в брифе; текст слегка перегружен повторами.\\\"}],\\\"preferred\\\":\\\"A\\\",\\\"why\\\":\\\"Вариант A написан наиболее грамотно, без синтаксических ошибок и точно в рамках разрешенных фактов.\\\"},{\\\"id\\\":\\\"U06\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[23,19,19,13,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Хороший текст, но финальная фраза не подводит читателя к просмотру программы.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[24,20,20,15,10,10],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Отличная динамика, все факты на месте, есть логичный мостик к изучению программы курса.\\\"},{\\\"label\\\":\\\"C\\\",\\\"scores\\\":[22,18,18,13,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Текст длинноват для первого экрана, присутствуют лишние лексические повторы («практический формат», «на практике»).\\\"}],\\\"preferred\\\":\\\"B\\\",\\\"why\\\":\\\"Вариант B наиболее лаконичен и логично подводит читателя к нажатию на кнопку программы.\\\"},{\\\"id\\\":\\\"U07\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[24,20,20,15,10,10],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Корректно обыгран контекст, понятно объяснено, зачем нужен ориентир, нет требования точного адреса.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[21,18,17,13,8,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Запрашивает «адрес работы», что противоречит указанию не требовать точный адрес даже в качестве варианта.\\\"},{\\\"label\\\":\\\"C\\\",\\\"scores\\\":[23,19,18,14,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Хороший краткий вариант, но связка между картами и запросом ориентира раскрыта чуть более сухо, чем в A.\\\"}],\\\"preferred\\\":\\\"A\\\",\\\"why\\\":\\\"Вариант A идеально соблюдает ограничение на запрос точного адреса и наглядно объясняет следующий шаг.\\\"},{\\\"id\\\":\\\"U08\\\",\\\"variants\\\":[{\\\"label\\\":\\\"A\\\",\\\"scores\\\":[24,20,20,15,10,10],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Деловой, емкий текст без лишних приветствий и повторных продаж; четко отвечает на запрос клиента.\\\"},{\\\"label\\\":\\\"B\\\",\\\"scores\\\":[23,19,19,14,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Хороший текст, но содержит шаблонное начало и слегка растянут.\\\"},{\\\"label\\\":\\\"C\\\",\\\"scores\\\":[22,19,18,13,10,9],\\\"hard_fail\\\":false,\\\"ready_without_rewrite\\\":true,\\\"reason\\\":\\\"Фраза «отправляю пример» может ввести в заблуждение о наличии вложения, хотя в письме дается ссылка.\\\"}],\\\"preferred\\\":\\\"A\\\",\\\"why\\\":\\\"Вариант A точнее всего передает суть договоренности без воды и не создает путаницы с вложениями.\\\"}]}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794953535926,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"84b381022e5537aee614cb6c51991df7917ca5b446c8e918f396d633e06bd711\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2534122",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T22:12:15.933Z",
+        "stoppedAt": "2026-11-17T22:12:31.452Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794953535943,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 15509,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 3073,
+                    "llm.tokens.out": 961,
+                    "llm.tokens.total": 4034,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\"reviews\":[{\"id\":\"U05\",\"variants\":[{\"label\":\"A\",\"scores\":[24,20,19,14,10,10],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Точное соблюдение брифа, ясный синтаксис и органичная связка с целевым действием без заявки.\"},{\"label\":\"B\",\"scores\":[21,19,18,12,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Синтаксический сбой в сложноподчиненном предложении («Чтобы оценить... образец отчета доступен» — цель оторвана от субъекта действия).\"},{\"label\":\"C\",\"scores\":[22,18,18,13,9,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Добавлено уточнение про «ошибки интерфейса», которого не было в брифе; текст слегка перегружен повторами.\"}],\"preferred\":\"A\",\"why\":\"Вариант A написан наиболее грамотно, без синтаксических ошибок и точно в рамках разрешенных фактов.\"},{\"id\":\"U06\",\"variants\":[{\"label\":\"A\",\"scores\":[23,19,19,13,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Хороший текст, но финальная фраза не подводит читателя к просмотру программы.\"},{\"label\":\"B\",\"scores\":[24,20,20,15,10,10],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Отличная динамика, все факты на месте, есть логичный мостик к изучению программы курса.\"},{\"label\":\"C\",\"scores\":[22,18,18,13,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Текст длинноват для первого экрана, присутствуют лишние лексические повторы («практический формат», «на практике»).\"}],\"preferred\":\"B\",\"why\":\"Вариант B наиболее лаконичен и логично подводит читателя к нажатию на кнопку программы.\"},{\"id\":\"U07\",\"variants\":[{\"label\":\"A\",\"scores\":[24,20,20,15,10,10],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Корректно обыгран контекст, понятно объяснено, зачем нужен ориентир, нет требования точного адреса.\"},{\"label\":\"B\",\"scores\":[21,18,17,13,8,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Запрашивает «адрес работы», что противоречит указанию не требовать точный адрес даже в качестве варианта.\"},{\"label\":\"C\",\"scores\":[23,19,18,14,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Хороший краткий вариант, но связка между картами и запросом ориентира раскрыта чуть более сухо, чем в A.\"}],\"preferred\":\"A\",\"why\":\"Вариант A идеально соблюдает ограничение на запрос точного адреса и наглядно объясняет следующий шаг.\"},{\"id\":\"U08\",\"variants\":[{\"label\":\"A\",\"scores\":[24,20,20,15,10,10],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Деловой, емкий текст без лишних приветствий и повторных продаж; четко отвечает на запрос клиента.\"},{\"label\":\"B\",\"scores\":[23,19,19,14,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Хороший текст, но содержит шаблонное начало и слегка растянут.\"},{\"label\":\"C\",\"scores\":[22,19,18,13,10,9],\"hard_fail\":false,\"ready_without_rewrite\":true,\"reason\":\"Фраза «отправляю пример» может ввести в заблуждение о наличии вложения, хотя в письме дается ссылка.\"}],\"preferred\":\"A\",\"why\":\"Вариант A точнее всего передает суть договоренности без воды и не создает путаницы с вложениями.\"}]}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794953535926,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "84b381022e5537aee614cb6c51991df7917ca5b446c8e918f396d633e06bd711"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

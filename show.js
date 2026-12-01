@@ -191,6 +191,7 @@ function renderScene(id, project = demoProject, living = "", approximate = false
   pointer = stage.querySelector(".pointer");
   stage.scrollTop = 0;
   if (!manager) showStartupReady();
+  window.dispatchEvent(new Event('presenter:frame'));
 }
 
 function applyVisualAccent(index) {
@@ -208,6 +209,7 @@ function applyVisualAccent(index) {
   if (currentScene === "U01") {
     byId("scene-evidence").innerHTML = option?.topic === "school" ? externalLink("https://t.me/s/school338official/24648?q=%23%D0%92%D0%A1%D0%95%D0%9B%D0%95%D0%9D%D0%9D%D0%90%D0%AF338", "Площадка «Альфа» · школа №338") : "";
   }
+  window.dispatchEvent(new Event('presenter:frame'));
 }
 
 function comparisonFrameCopy() {

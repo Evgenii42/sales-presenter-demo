@@ -1,0 +1,96 @@
+{
+  "answers": [
+    {
+      "id": "W01",
+      "title": "Как чередовать работу и отдых в двух комнатах",
+      "body": "Один пишет дома, другой приносит друзей. Кухня со столом рядом с гостиной позволяет работать утром и вечером общаться без шума. Вторая комната пуста сейчас, но может стать зоной для вечерних встреч или тишины по графику. Не нужно менять планировку или добавлять комнаты. Просто выбрать, где что будет: работа или гости.",
+      "cta": "Выбрать, какая комната под вечерние встречи",
+      "captions": [
+        {
+          "object_id": "kitchen",
+          "text": "Кухня со столом рядом с гостиной"
+        },
+        {
+          "object_id": "room",
+          "text": "Пустая комната без мебели"
+        }
+      ],
+      "manager_cue": "Не предлагать третью комнату или изоляцию. Уточнить, как они распределяют время: кто в какую сторону смотрит."
+    },
+    {
+      "id": "W03",
+      "title": "Посмотреть образец разбора писем",
+      "body": "Редактор разбирает 2 письма. Клиент получает комментарии к формулировкам. Образец открыт без регистрации.",
+      "cta": "Посмотреть образец сейчас",
+      "captions": [],
+      "manager_cue": "Предложение основано на тестовом сценарии: разбор двух писем с комментариями доступен без входа. Цель клиента понята, действие минимально и проверяемо."
+    },
+    {
+      "id": "W05",
+      "title": "Сравните путь до дома и работы",
+      "body": "Маршруты можно сравнить на карте без адреса. Укажите ориентир рядом с местом работы.",
+      "cta": "Отметьте точку у себя",
+      "captions": [],
+      "manager_cue": "Пользователь не меняет работу, запрос на ориентир рядом с текущим адресом. Сравнение маршрутов доступно через карту без точных данных."
+    },
+    {
+      "id": "W08",
+      "title": "Что изменилось бы в твоем кадре",
+      "body": "Ты видишь исходный снимок и его кадрирование рядом. Это не результат обучения, а пример того, как можно обсудить свой кадр уже сейчас.",
+      "cta": "Посмотреть программу разбора",
+      "captions": [
+        {
+          "object_id": "original",
+          "text": "Исходный кадр: граница видна, но композиция открыта"
+        },
+        {
+          "object_id": "crop",
+          "text": "Кадрирование: внимание сосредоточено, лишнее убрано"
+        }
+      ],
+      "manager_cue": "Факт F1 разрешен как тестовый пример. Не интерпретировать как гарантию результата. Подписи точны по объектам и смыслу."
+    }
+  ],
+  "checks": [
+    {
+      "id": "W01",
+      "passed": true,
+      "errors": [],
+      "body_words": 50,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "W03",
+      "passed": false,
+      "errors": [
+        "unlocked_number",
+        "body_length"
+      ],
+      "body_words": 13,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "W05",
+      "passed": false,
+      "errors": [
+        "body_length"
+      ],
+      "body_words": 13,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    },
+    {
+      "id": "W08",
+      "passed": false,
+      "errors": [
+        "unlocked_number"
+      ],
+      "body_words": 22,
+      "semantic_status": "not proven by code; requires factual/editorial review",
+      "visual_status": "object IDs only; real image/coordinates not tested"
+    }
+  ],
+  "ledger": []
+}

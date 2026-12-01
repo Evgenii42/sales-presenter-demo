@@ -1,0 +1,18 @@
+{
+  "model": "models/gemini-3.8-flash",
+  "transport": "n8n Google account 2",
+  "workflow_id": "TFErDkSFQ7c1VBvR",
+  "execution_id": "2498381",
+  "created_at": "2026-11-16T02:18:04.498926+00:00",
+  "seconds": 40.77,
+  "status": "success",
+  "prompt_sha256": "650accf35dfd5959a5c2a7f38dc54ab2832d17564a405d41263ed6b9ab33c9c1",
+  "text": "```json\n{\"issues\": []}\n```",
+  "parsed": {
+    "issues": []
+  },
+  "generation_settings": {
+    "maxOutputTokens": 12000,
+    "temperature": "provider default; not controlled"
+  }
+}

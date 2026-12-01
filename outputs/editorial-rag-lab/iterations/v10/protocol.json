@@ -1,0 +1,11 @@
+{
+  "date":"2026-11-16",
+  "hypothesis":"Some generated scenes replace future life with manipulating a plan at a meeting. Separate the possible-life story, its explanatory visual and the next verification step.",
+  "development_set":"N01-N06, already used; this is not held-out acceptance",
+  "intervention":"Append the same world-boundary paragraph to the existing DIRECT prompt, keeping original case facts and output fields",
+  "additional_arm_before_any_V10_review":"R1-world combines the previous physical-microaction instruction and the world boundary. It is a package of two additions; do not attribute its effect to the world boundary alone.",
+  "authors":["Gemini 3.8 Flash through n8n, original versus world-boundary","GigaChat3.1 Q6_K locally, original V9 versus world-boundary"],
+  "independent_review":"GigaChat for Gemini texts, Gemini for GigaChat texts. Supplementary development evaluation; original DeepSeek/GLM gate unchanged.",
+  "checks":["No extra rooms, time or capacity guarantees","Captions still match anchor order","A real-life scene is not replaced by placing objects on a paper drawing","Company and route tasks do not require invented domestic drama","Formal word and caption constraints"],
+  "causality_limit":"One sample per method/model; cloud sampling uncontrolled. A gain requires a fresh-set confirmation; do not promote a development score to acceptance."
+}

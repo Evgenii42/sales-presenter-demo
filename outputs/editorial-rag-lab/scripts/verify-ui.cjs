@@ -1,0 +1,37 @@
+const {createRequire}=require('node:module');
+const fs=require('node:fs');
+const path=require('node:path');
+const assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..');
+const requireRuntime=createRequire('C:/Users/ZEA/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/package.json');
+const {chromium}=requireRuntime('playwright');
+(async()=>{
+ const installedChrome='C:/Program Files/Google/Chrome/Application/chrome.exe';
+ const browser=await chromium.launch({headless:true,...(fs.existsSync(installedChrome)?{executablePath:installedChrome}:{})});
+ const page=await browser.newPage({viewport:{width:1600,height:1000},deviceScaleFactor:1});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8777');
+ await page.waitForSelector('.variant');assert.equal(await page.locator('.variant').count(),4);
+ assert.equal(await page.locator('#runs').textContent(),'96');
+ assert(!await page.locator('#variants').innerText().then(x=>x.includes('Примеры из RAG')));
+ await page.locator('#reveal').check();await page.waitForFunction(()=>document.querySelector('#variants').textContent.includes('Примеры из RAG'));
+ await page.locator('#reveal').uncheck();
+ await page.locator('#brief').selectOption('B05');await page.waitForFunction(()=>document.querySelector('#brief-text').textContent.includes('скамья'));
+ await page.locator('.select').first().click();assert.equal(await page.locator('#save').isEnabled(),true);
+ // Do not submit: automated QA must not create human editorial votes.
+ await page.locator('[data-tab=library]').click();assert.equal(await page.locator('#cards .card').count(),36);
+ await page.locator('#kind').selectOption('public_example');assert.equal(await page.locator('#cards .card').count(),11);
+ await page.locator('[data-tab=search]').click();await page.locator('#search-button').click();
+ await page.waitForSelector('#search-results .card',{timeout:30000});assert.equal(await page.locator('#search-results .card').count(),5);
+ await page.locator('[data-tab=report]').click();assert.equal(await page.locator('.scoretable tbody tr').count(),4);
+ await page.locator('[data-tab=compare]').click();await page.locator('#brief').selectOption('B01');await page.waitForSelector('.variant');
+ fs.mkdirSync(path.join(root,'results/qa'),{recursive:true});
+ await page.screenshot({path:path.join(root,'results/qa/comparison-desktop.png'),fullPage:true});
+ await page.setViewportSize({width:720,height:1000});
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),true);
+ await page.screenshot({path:path.join(root,'results/qa/comparison-narrow.png'),fullPage:true});
+ const rejection=await page.request.post('http://127.0.0.1:8777/api/review',{headers:{Origin:'https://unrelated.example','Content-Type':'application/json'},data:{preferred_key:'invalid'}});assert.equal(rejection.status(),403);
+ assert.deepEqual(errors,[]);
+ fs.writeFileSync(path.join(root,'results/qa/checks.json'),JSON.stringify({date:new Date().toISOString(),passed:['four_blind_variants','96_outputs','reveal_modes','change_brief','choose_without_submit','36_cards','11_public_examples','semantic_search','four_mode_score_table','narrow_view_no_overflow','cross_origin_post_rejected','no_browser_errors'],human_votes_created:0},null,2));
+ await browser.close();console.log('UI verification passed');
+})().catch(e=>{console.error(e);process.exit(1)});

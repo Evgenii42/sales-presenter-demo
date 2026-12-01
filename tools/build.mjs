@@ -1,0 +1,26 @@
+import {fileURLToPath} from 'node:url';
+import path from 'node:path';
+import fs from 'node:fs/promises';
+import {spawnSync} from 'node:child_process';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const source=path.join(root,'outputs','eco-bunino-hugo','static');
+const shared=path.join(root,'presentation-edits.json');
+try{await fs.copyFile(shared,path.join(source,'presentation-edits.json'));}catch(error){if(error.code!=='ENOENT')throw error;}
+let input=source;
+if(process.argv.includes('--hugo')){
+  const result=spawnSync(process.env.HUGO_BIN||'hugo',['--source',path.join(root,'outputs','eco-bunino-hugo')],{stdio:'inherit'});
+  if(result.error)throw result.error;if(result.status)process.exit(result.status);
+  input=path.join(root,'outputs','eco-bunino-hugo','public');
+}
+async function copy(directory,relative=''){
+  for(const item of await fs.readdir(directory,{withFileTypes:true})){
+    const next=path.join(relative,item.name),from=path.join(directory,item.name),to=path.join(root,next);
+    if(item.isDirectory()){await fs.mkdir(to,{recursive:true});await copy(from,next);}
+    else if(item.isFile()){
+      if(next==='presentation-edits.json'){try{await fs.access(shared);continue;}catch{}}
+      await fs.copyFile(from,to);
+    }
+  }
+}
+await copy(input);
+console.log('Runtime built. Existing shared presentation-edits.json preserved.');

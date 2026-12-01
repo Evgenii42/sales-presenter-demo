@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2534177\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T22:15:57.565Z\",\"stoppedAt\":\"2026-11-17T22:16:06.252Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794953757585,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":8667,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2682,\"llm.tokens.out\":1053,\"llm.tokens.total\":3735,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"W05\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Естественный тон, точное соблюдение контекста встречи и запрета на требование точного адреса.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [23, 18, 18, 13, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Хороший текст, но фраза «Напишите ориентир в ответ, и мы подготовим карту» слегка дублирует CTA и звучит чуть более механистично.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A сформулирован более плавно и естественно для персонального делового письма.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"W06\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Отличная связность, точно раскрыта польза формата без вложений, понятный призыв к действию.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [23, 18, 18, 13, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Фраза «без ожидания дополнительных файлов» выглядит немного надуманно в контексте перехода по ссылке.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A написан живым языком и логично подводит к клику по ссылке-кнопке.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"W07\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Грамотный русский язык, точные подписи к конкретным зонам, строго соблюден факт о двух комнатах и кухне.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [18, 18, 18, 13, 9, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Грубая грамматическая несогласованность в предложении: «Планировка включает 2 комнаты и отдельная кухня» (вместо «отдельную кухню»).\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"В варианте B допущена грамматическая ошибка в согласовании падежа, вариант A безупречен.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"W08\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Ясный текст, наглядные подписи к визуальным объектам, прямой переход к программе разбора без завышенных обещаний.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [22, 18, 17, 13, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Подписи более сухие и перегруженные теоретическими терминами, CTA менее органично вытекает из текста.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A говорит на понятном практическом языке и дает емкие, функциональные подписи к кадрам.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794953757552,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"30a05f8dcf71028ee06c2063de72a326be02c00197781cf47e0671e31845f514\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2534177",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T22:15:57.565Z",
+        "stoppedAt": "2026-11-17T22:16:06.252Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794953757585,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 8667,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2682,
+                    "llm.tokens.out": 1053,
+                    "llm.tokens.total": 3735,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"W05\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Естественный тон, точное соблюдение контекста встречи и запрета на требование точного адреса.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [23, 18, 18, 13, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Хороший текст, но фраза «Напишите ориентир в ответ, и мы подготовим карту» слегка дублирует CTA и звучит чуть более механистично.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A сформулирован более плавно и естественно для персонального делового письма.\"\n    },\n    {\n      \"id\": \"W06\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Отличная связность, точно раскрыта польза формата без вложений, понятный призыв к действию.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [23, 18, 18, 13, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Фраза «без ожидания дополнительных файлов» выглядит немного надуманно в контексте перехода по ссылке.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A написан живым языком и логично подводит к клику по ссылке-кнопке.\"\n    },\n    {\n      \"id\": \"W07\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Грамотный русский язык, точные подписи к конкретным зонам, строго соблюден факт о двух комнатах и кухне.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [18, 18, 18, 13, 9, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Грубая грамматическая несогласованность в предложении: «Планировка включает 2 комнаты и отдельная кухня» (вместо «отдельную кухню»).\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"В варианте B допущена грамматическая ошибка в согласовании падежа, вариант A безупречен.\"\n    },\n    {\n      \"id\": \"W08\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Ясный текст, наглядные подписи к визуальным объектам, прямой переход к программе разбора без завышенных обещаний.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [22, 18, 17, 13, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Подписи более сухие и перегруженные теоретическими терминами, CTA менее органично вытекает из текста.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A говорит на понятном практическом языке и дает емкие, функциональные подписи к кадрам.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794953757552,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "30a05f8dcf71028ee06c2063de72a326be02c00197781cf47e0671e31845f514"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

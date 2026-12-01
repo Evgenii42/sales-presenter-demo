@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2532392\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T20:05:15.772Z\",\"stoppedAt\":\"2026-11-17T20:05:38.075Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794945915783,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":22292,\"metadata\":{\"tracing\":{\"llm.tokens.in\":2590,\"llm.tokens.out\":1061,\"llm.tokens.total\":3651,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"```json\\n{\\n  \\\"reviews\\\": [\\n    {\\n      \\\"id\\\": \\\"U05\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Текст чистый и сдержанный, точно формулирует пользу предварительного просмотра без обещаний роста конверсии.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [20, 18, 17, 13, 9, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Есть грамматическая несогласованность («разбор 3 страниц, по итогам которых») и заход на целевые действия, близкий к закрытым темам.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A безупречно согласован грамматически, не касается закрытой темы конверсий и аккуратно мотивирует изучить образец до заказа.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U06\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Живая подача без лишней «воды», ключевые факты практикума переданы емко и логично.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [19, 18, 18, 12, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Заметная тавтология («практический формат... формат построен»), утяжеляющая восприятие первого экрана.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"A\\\",\\n      \\\"why\\\": \\\"Вариант A сформулирован динамичнее и без стилистических повторов слова «формат», идеально подходит для первого экрана лендинга.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U07\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [23, 18, 18, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Хорошее корректное письмо, но запрос «адрес работы или ориентир» чуть более формален.\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [25, 20, 19, 15, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Удачно предложены конкретные безопасные ориентиры (метро, перекресток, район), снимающие барьер раскрытия точного адреса.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B точнее учитывает чувствительность к личным данным: примеры ориентиров упрощают ответ и помогают клиенту сделать следующий шаг.\\\"\\n    },\\n    {\\n      \\\"id\\\": \\\"U08\\\",\\n      \\\"variants\\\": [\\n        {\\n          \\\"label\\\": \\\"A\\\",\\n          \\\"scores\\\": [19, 17, 17, 13, 10, 9],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Шероховатая конструкция в предложении «увидите, как отчет содержит замечания».\\\"\\n        },\\n        {\\n          \\\"label\\\": \\\"B\\\",\\n          \\\"scores\\\": [24, 19, 19, 14, 10, 10],\\n          \\\"hard_fail\\\": false,\\n          \\\"ready_without_rewrite\\\": true,\\n          \\\"reason\\\": \\\"Естественный тон делового письма, понятное объяснение ценности образца без навязывания услуг.\\\"\\n        }\\n      ],\\n      \\\"preferred\\\": \\\"B\\\",\\n      \\\"why\\\": \\\"Вариант B звучит грамотно и гладко, без стилистических спотыканий, четко выполняя задачу отправки запрошенного примера.\\\"\\n    }\\n  ]\\n}\\n```\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794945915765,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"ed1ca0ebade5d5058bb77f76e753bdbde9d7c517853ad7a1cf727c8ecb627bde\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2532392",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T20:05:15.772Z",
+        "stoppedAt": "2026-11-17T20:05:38.075Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794945915783,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 22292,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 2590,
+                    "llm.tokens.out": 1061,
+                    "llm.tokens.total": 3651,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "```json\n{\n  \"reviews\": [\n    {\n      \"id\": \"U05\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Текст чистый и сдержанный, точно формулирует пользу предварительного просмотра без обещаний роста конверсии.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [20, 18, 17, 13, 9, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Есть грамматическая несогласованность («разбор 3 страниц, по итогам которых») и заход на целевые действия, близкий к закрытым темам.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A безупречно согласован грамматически, не касается закрытой темы конверсий и аккуратно мотивирует изучить образец до заказа.\"\n    },\n    {\n      \"id\": \"U06\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Живая подача без лишней «воды», ключевые факты практикума переданы емко и логично.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [19, 18, 18, 12, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Заметная тавтология («практический формат... формат построен»), утяжеляющая восприятие первого экрана.\"\n        }\n      ],\n      \"preferred\": \"A\",\n      \"why\": \"Вариант A сформулирован динамичнее и без стилистических повторов слова «формат», идеально подходит для первого экрана лендинга.\"\n    },\n    {\n      \"id\": \"U07\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [23, 18, 18, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Хорошее корректное письмо, но запрос «адрес работы или ориентир» чуть более формален.\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [25, 20, 19, 15, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Удачно предложены конкретные безопасные ориентиры (метро, перекресток, район), снимающие барьер раскрытия точного адреса.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B точнее учитывает чувствительность к личным данным: примеры ориентиров упрощают ответ и помогают клиенту сделать следующий шаг.\"\n    },\n    {\n      \"id\": \"U08\",\n      \"variants\": [\n        {\n          \"label\": \"A\",\n          \"scores\": [19, 17, 17, 13, 10, 9],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Шероховатая конструкция в предложении «увидите, как отчет содержит замечания».\"\n        },\n        {\n          \"label\": \"B\",\n          \"scores\": [24, 19, 19, 14, 10, 10],\n          \"hard_fail\": false,\n          \"ready_without_rewrite\": true,\n          \"reason\": \"Естественный тон делового письма, понятное объяснение ценности образца без навязывания услуг.\"\n        }\n      ],\n      \"preferred\": \"B\",\n      \"why\": \"Вариант B звучит грамотно и гладко, без стилистических спотыканий, четко выполняя задачу отправки запрошенного примера.\"\n    }\n  ]\n}\n```"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794945915765,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "ed1ca0ebade5d5058bb77f76e753bdbde9d7c517853ad7a1cf727c8ecb627bde"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

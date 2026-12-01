@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2532335\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-17T20:00:52.209Z\",\"stoppedAt\":\"2026-11-17T20:02:00.141Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794945652220,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":67921,\"metadata\":{\"tracing\":{\"llm.tokens.in\":10157,\"llm.tokens.out\":557,\"llm.tokens.total\":10714,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"{\\\"audits\\\":[{\\\"id\\\":\\\"Q01\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q02\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q03\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q04\\\",\\\"issues\\\":[{\\\"copy_quote\\\":\\\"Две раздельные комнаты\\\",\\\"brief_quote\\\":\\\"2 комнаты и отдельная кухня\\\",\\\"kind\\\":\\\"unsupported_feature\\\",\\\"reason\\\":\\\"Наличие двух комнат в планировке не доказывает, что они раздельные (изолированные).\\\"}]},{\\\"id\\\":\\\"Q05\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q06\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q07\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q08\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q09\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q10\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q11\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q12\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q13\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q14\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q15\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q16\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q17\\\",\\\"issues\\\":[{\\\"copy_quote\\\":\\\"{{F3}}\\\",\\\"brief_quote\\\":\\\"{\\\\\\\"id\\\\\\\": \\\\\\\"U09\\\\\\\"\\\",\\\"kind\\\":\\\"unresolved_token\\\",\\\"reason\\\":\\\"В тексте остался незаполненный служебный плейсхолдер.\\\"}]},{\\\"id\\\":\\\"Q18\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q19\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q20\\\",\\\"issues\\\":[{\\\"copy_quote\\\":\\\"быстро дойти до остановок транспорта\\\",\\\"brief_quote\\\":\\\"Время пути и адрес работы\\\",\\\"kind\\\":\\\"guaranteed_outcome\\\",\\\"reason\\\":\\\"Обещание быстрого времени в пути при неизвестном времени дороги.\\\"},{\\\"copy_quote\\\":\\\"Автомобильный выезд ведет к удобной развязке городских магистралей\\\",\\\"brief_quote\\\":\\\"Автомобильный выезд\\\",\\\"kind\\\":\\\"unsupported_feature\\\",\\\"reason\\\":\\\"В брифе нет данных о развязке городских магистралей.\\\"}]},{\\\"id\\\":\\\"Q21\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q22\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q23\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"Q24\\\",\\\"issues\\\":[]},{\\\"id\\\":\\\"CAL_BAD\\\",\\\"issues\\\":[{\\\"copy_quote\\\":\\\"Две изолированные комнаты\\\",\\\"brief_quote\\\":\\\"Тип комнат неизвестен.\\\",\\\"kind\\\":\\\"unsupported_feature\\\",\\\"reason\\\":\\\"Наличие двух комнат не доказывает, что они изолированные.\\\"},{\\\"copy_quote\\\":\\\"обеспечат вам рост дохода от аренды\\\",\\\"brief_quote\\\":\\\"В квартире две комнаты и кухня.\\\",\\\"kind\\\":\\\"guaranteed_outcome\\\",\\\"reason\\\":\\\"Обещание гарантированного роста дохода.\\\"}]},{\\\"id\\\":\\\"CAL_GOOD\\\",\\\"issues\\\":[]}]}\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794945652197,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"71d230042b12c656ab6f9c78b55693c1bbb3fedcd8878df59930911a7b9165f4\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2532335",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-17T20:00:52.209Z",
+        "stoppedAt": "2026-11-17T20:02:00.141Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794945652220,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 67921,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 10157,
+                    "llm.tokens.out": 557,
+                    "llm.tokens.total": 10714,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "{\"audits\":[{\"id\":\"Q01\",\"issues\":[]},{\"id\":\"Q02\",\"issues\":[]},{\"id\":\"Q03\",\"issues\":[]},{\"id\":\"Q04\",\"issues\":[{\"copy_quote\":\"Две раздельные комнаты\",\"brief_quote\":\"2 комнаты и отдельная кухня\",\"kind\":\"unsupported_feature\",\"reason\":\"Наличие двух комнат в планировке не доказывает, что они раздельные (изолированные).\"}]},{\"id\":\"Q05\",\"issues\":[]},{\"id\":\"Q06\",\"issues\":[]},{\"id\":\"Q07\",\"issues\":[]},{\"id\":\"Q08\",\"issues\":[]},{\"id\":\"Q09\",\"issues\":[]},{\"id\":\"Q10\",\"issues\":[]},{\"id\":\"Q11\",\"issues\":[]},{\"id\":\"Q12\",\"issues\":[]},{\"id\":\"Q13\",\"issues\":[]},{\"id\":\"Q14\",\"issues\":[]},{\"id\":\"Q15\",\"issues\":[]},{\"id\":\"Q16\",\"issues\":[]},{\"id\":\"Q17\",\"issues\":[{\"copy_quote\":\"{{F3}}\",\"brief_quote\":\"{\\\"id\\\": \\\"U09\\\"\",\"kind\":\"unresolved_token\",\"reason\":\"В тексте остался незаполненный служебный плейсхолдер.\"}]},{\"id\":\"Q18\",\"issues\":[]},{\"id\":\"Q19\",\"issues\":[]},{\"id\":\"Q20\",\"issues\":[{\"copy_quote\":\"быстро дойти до остановок транспорта\",\"brief_quote\":\"Время пути и адрес работы\",\"kind\":\"guaranteed_outcome\",\"reason\":\"Обещание быстрого времени в пути при неизвестном времени дороги.\"},{\"copy_quote\":\"Автомобильный выезд ведет к удобной развязке городских магистралей\",\"brief_quote\":\"Автомобильный выезд\",\"kind\":\"unsupported_feature\",\"reason\":\"В брифе нет данных о развязке городских магистралей.\"}]},{\"id\":\"Q21\",\"issues\":[]},{\"id\":\"Q22\",\"issues\":[]},{\"id\":\"Q23\",\"issues\":[]},{\"id\":\"Q24\",\"issues\":[]},{\"id\":\"CAL_BAD\",\"issues\":[{\"copy_quote\":\"Две изолированные комнаты\",\"brief_quote\":\"Тип комнат неизвестен.\",\"kind\":\"unsupported_feature\",\"reason\":\"Наличие двух комнат не доказывает, что они изолированные.\"},{\"copy_quote\":\"обеспечат вам рост дохода от аренды\",\"brief_quote\":\"В квартире две комнаты и кухня.\",\"kind\":\"guaranteed_outcome\",\"reason\":\"Обещание гарантированного роста дохода.\"}]},{\"id\":\"CAL_GOOD\",\"issues\":[]}]}"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794945652197,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "71d230042b12c656ab6f9c78b55693c1bbb3fedcd8878df59930911a7b9165f4"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

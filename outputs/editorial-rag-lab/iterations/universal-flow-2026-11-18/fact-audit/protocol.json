@@ -1,0 +1,7 @@
+{
+  "prompt_sha256": "590e85ea8841a0687952bd91a264e082c393d9a3a620e017277111387733da77",
+  "purpose": "Factual audit after writing, same Google family, separate from prose evaluation",
+  "quote_rule": "Exact substring of correct source, enforced by code; not proof of semantic entailment",
+  "negative_control": "CAL_BAD adds isolated rooms and guaranteed rental-income growth",
+  "positive_control": "CAL_GOOD has an ordinary possible kitchen action; must not be flagged"
+}

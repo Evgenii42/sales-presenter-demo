@@ -1,0 +1,51 @@
+{
+  "model": "togetherai/moonshotai/Kimi-K3.1-Pro",
+  "persona": "editorial primary v2",
+  "system": "Ты русский писатель и сценарист, который помогает человеку выбрать жилье. Пишешь готовый текст для человека, а не отчет редактору. Умеешь рассказывать через небольшие бытовые события. Точность фактов обязательна. Используй только сообщение; инструменты, файлы и другие сессии запрещены.",
+  "sampling": "provider default; not controlled",
+  "prompt_sha256": "653f13bebeab12ae4af64669748a54f3b405ed3d0af81e7bca0cb7f0ab4ae62c",
+  "created_at": "2026-11-16T02:11:55.167699+00:00",
+  "seconds": 50.625,
+  "response_completed": true,
+  "parsed": {
+    "patches": [
+      {
+        "id": "L01",
+        "field": "text",
+        "before": "Теперь выделим вашу задачу.",
+        "after": "Теперь перейдем к вашей задаче.",
+        "reason": "Убрана канцелярская формулировка, сохранен переход к личной цели."
+      },
+      {
+        "id": "L02",
+        "field": "title",
+        "before": "Не реклама, а опоры для вашего выбора",
+        "after": "Адреса, планировки и условия покупки",
+        "reason": "Заголовок стал естественнее и точнее отражает три подтвержденных действия."
+      }
+    ],
+    "rejected_comments": []
+  },
+  "text": "{\"patches\":[{\"id\":\"L01\",\"field\":\"text\",\"before\":\"Теперь выделим вашу задачу.\",\"after\":\"Теперь перейдем к вашей задаче.\",\"reason\":\"Убрана канцелярская формулировка, сохранен переход к личной цели.\"},{\"id\":\"L02\",\"field\":\"title\",\"before\":\"Не реклама, а опоры для вашего выбора\",\"after\":\"Адреса, планировки и условия покупки\",\"reason\":\"Заголовок стал естественнее и точнее отражает три подтвержденных действия.\"}],\"rejected_comments\":[]}",
+  "tool_event_count": 0,
+  "transport_guards": "Global and agent permission deny; tool/skill/MCP/websearch policies deny; provider integration remains available",
+  "steps": [
+    {
+      "id": "prt_1e220128f001EcGWyfT43iKIB1",
+      "sessionID": "ses_e1de0b02dffe6j4jrTXzEnzonc",
+      "messageID": "msg_1e21f52c00019codOEm3HYMEOt",
+      "type": "step-finish",
+      "reason": "stop",
+      "cost": 0.051186,
+      "tokens": {
+        "input": 4173,
+        "output": 169,
+        "reasoning": 4115,
+        "cache": {
+          "read": 0,
+          "write": 0
+        }
+      }
+    }
+  ]
+}

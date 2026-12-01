@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-18",
+  "results": [
+    {
+      "route": "opencode/glm-5.3-flash-free",
+      "working": false,
+      "errors": [
+        {
+          "type": "unknown",
+          "status": null,
+          "retryAfterMs": null
+        }
+      ]
+    },
+    {
+      "route": "opencode/deepseek-v4.1-flash-free",
+      "working": false,
+      "errors": [
+        {
+          "type": "provider.free-limit",
+          "status": 429,
+          "retryAfterMs": 15146000
+        }
+      ]
+    },
+    {
+      "route": "togetherai/zai-org/GLM-5.3-Flash",
+      "working": false,
+      "errors": [
+        {
+          "type": "provider.quota",
+          "status": 402,
+          "retryAfterMs": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+const {createRequire}=require('node:module'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const runtime=createRequire('C:/Users/ZEA/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/package.json');
+const {chromium}=runtime('playwright');
+const out=path.resolve(__dirname,'../iterations/research-2026-11-16/qa');fs.mkdirSync(out,{recursive:true});
+(async()=>{
+ const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe'});
+ try{
+  const page=await browser.newPage({viewport:{width:1600,height:1050}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const votesBefore=await (await page.request.get('http://127.0.0.1:8777/api/export-reviews')).json();
+  await page.goto('http://127.0.0.1:8777');
+  await page.waitForFunction(()=>document.querySelector('#dataset').value==='v7-validation'&&document.querySelectorAll('.variant').length===2);
+  assert.equal(await page.locator('#runs').textContent(),'12');assert(!(await page.locator('#variants').innerText()).includes('Kimi'));
+  await page.locator('#brief').selectOption('N05');await page.waitForFunction(()=>document.querySelector('#brief-text').textContent.includes('Домашний адрес уже записан'));
+  await page.locator('#reveal').check();await page.waitForFunction(()=>document.querySelector('#variants').textContent.includes('Kimi'));
+  await page.locator('#reveal').uncheck();await page.locator('.select').first().click();assert(await page.locator('#save').isEnabled());
+  await page.locator('[data-tab=report]').click();assert.equal(await page.locator('.scoretable tbody tr').count(),4);
+  const text=await page.locator('#report-content').innerText();assert(text.includes('Минимум')&&text.includes('Сцен 90+')&&text.includes('Исходная процедура'));
+  await page.getByText('Дополнительное мнение Gemini через n8n',{exact:true}).click();assert((await page.locator('#report-content').innerText()).includes('94.50'));
+  await page.screenshot({path:path.join(out,'latest-report.png'),fullPage:true});
+  await page.locator('[data-tab=compare]').click();await page.screenshot({path:path.join(out,'latest-comparison.png'),fullPage:true});
+  await page.locator('#dataset').selectOption('v7-development');await page.waitForFunction(()=>document.querySelectorAll('.variant').length===6);
+  assert.equal(await page.locator('#runs').textContent(),'36');await page.locator('[data-tab=report]').click();
+  assert((await page.locator('#report-content').innerText()).includes('не независимая приемка'));
+  await page.setViewportSize({width:720,height:1000});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.locator('[data-tab=compare]').click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.screenshot({path:path.join(out,'six-variants-narrow.png'),fullPage:true});
+  await page.locator('#dataset').selectOption('v5-validation');await page.waitForFunction(()=>document.querySelectorAll('.variant').length===4);assert.equal(await page.locator('#runs').textContent(),'24');
+  await page.locator('#dataset').selectOption('v6-validation');await page.waitForFunction(()=>document.querySelectorAll('.variant').length===2);assert.equal(await page.locator('#runs').textContent(),'12');
+  await page.locator('#dataset').selectOption('v9-writing');await page.waitForFunction(()=>document.querySelectorAll('.variant').length===5);assert.equal(await page.locator('#runs').textContent(),'30');
+  await page.locator('[data-tab=report]').click();assert.equal(await page.locator('.scoretable tbody tr').count(),5);assert((await page.locator('#report-content').innerText()).includes('2 / 6'));
+  await page.locator('[data-tab=compare]').click();await page.locator('#dataset').selectOption('v11-writing');await page.waitForFunction(()=>document.querySelectorAll('.variant').length===4);assert.equal(await page.locator('#runs').textContent(),'24');
+  await page.locator('#dataset').selectOption('v11-tuning');await page.waitForFunction(()=>document.querySelectorAll('.variant').length===3);assert.equal(await page.locator('#runs').textContent(),'18');
+  await page.locator('[data-tab=report]').click();assert((await page.locator('#report-content').innerText()).includes('71.17'));assert((await page.locator('#report-content').innerText()).includes('65.67'));await page.screenshot({path:path.join(out,'russian-model-tuning.png'),fullPage:true});
+  await page.locator('[data-tab=facts]').click();assert.equal(await page.locator('.facttable tbody tr').count(),4);assert((await page.locator('#fact-content').innerText()).includes('не означают 90 из 100'));
+  await page.getByText('Посмотреть восемь контрольных ситуаций',{exact:true}).click();assert.equal(await page.locator('#fact-content article').count(),8);await page.getByText('Посмотреть восемь контрольных ситуаций',{exact:true}).click();await page.screenshot({path:path.join(out,'fact-filter-controls.png'),fullPage:true});
+  await page.setViewportSize({width:720,height:1000});assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.locator('[data-tab=compare]').click();assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await page.screenshot({path:path.join(out,'russian-model-narrow.png'),fullPage:true});
+  await page.locator('#dataset').selectOption('v4-validation');await page.locator('[data-tab=report]').click();await page.waitForFunction(()=>document.querySelector('#report-content').textContent.includes('рост ее чисел сам по себе'));
+  await page.locator('[data-tab=compare]').click();await page.locator('#dataset').selectOption('v1');await page.waitForFunction(()=>document.querySelector('#runs').textContent==='96');
+  await page.waitForFunction(()=>document.querySelectorAll('.variant').length===4);
+  await page.locator('#dataset').selectOption('v3-fresh');await page.waitForFunction(()=>document.querySelector('#brief-count').textContent==='4'&&document.querySelectorAll('.variant').length===2);
+  const votesAfter=await (await page.request.get('http://127.0.0.1:8777/api/export-reviews')).json();assert.deepEqual(votesAfter,votesBefore);assert.deepEqual(errors,[]);
+  fs.writeFileSync(path.join(out,'checks.json'),JSON.stringify({date:new Date().toISOString(),passed:['latest_six_N_briefs','blind_names_and_reveal','twelve_finished_N_outputs','new_route_unknowns','human_choice_without_save','primary_table_mean_minimum_90plus_flags','six_development_arms_not_acceptance','720px_no_overflow','V5_and_V6_available','local_Giga_five_arms_with_formal_counts','local_Tlite_four_arms','author_settings_same_cohort_scores','fact_filter_model_decision_and_code_result_separate','eight_synthetic_controls','secondary_procedure_separate','original_96_retained','V3_pilot_retained','no_browser_errors','no_human_votes_created']},null,2));
+  console.log('Research increment UI passed');
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exit(1)});

@@ -1,0 +1,30 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"workflowId\": \"TFErDkSFQ7c1VBvR\",\n  \"name\": \"Самолет | редакторская лаборатория v3 | ручной тест\",\n  \"nodeCount\": 3,\n  \"url\": \"https://contentfactory.emtalk.org/workflow/TFErDkSFQ7c1VBvR\",\n  \"autoAssignedCredentials\": [\n    {\n      \"nodeName\": \"Gemini 3.8 Flash\",\n      \"credentialName\": \"Google Gemini(PaLM) Api account\",\n      \"credentialType\": \"googlePalmApi\"\n    }\n  ],\n  \"targetProject\": {\n    \"id\": \"ZnoJvwFNTjwUpHNs\",\n    \"name\": \"Evgenii Zaitsev <zajcev.evgenij42@gmail.com>\",\n    \"type\": \"personal\"\n  }\n}"
+      }
+    ],
+    "structuredContent": {
+      "workflowId": "TFErDkSFQ7c1VBvR",
+      "name": "Самолет | редакторская лаборатория v3 | ручной тест",
+      "nodeCount": 3,
+      "url": "https://contentfactory.emtalk.org/workflow/TFErDkSFQ7c1VBvR",
+      "autoAssignedCredentials": [
+        {
+          "nodeName": "Gemini 3.8 Flash",
+          "credentialName": "Google Gemini(PaLM) Api account",
+          "credentialType": "googlePalmApi"
+        }
+      ],
+      "targetProject": {
+        "id": "ZnoJvwFNTjwUpHNs",
+        "name": "Evgenii Zaitsev <zajcev.evgenij42@gmail.com>",
+        "type": "personal"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

@@ -1,0 +1,107 @@
+{
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"execution\":{\"id\":\"2497135\",\"workflowId\":\"TFErDkSFQ7c1VBvR\",\"mode\":\"manual\",\"status\":\"success\",\"startedAt\":\"2026-11-16T00:46:16.223Z\",\"stoppedAt\":\"2026-11-16T00:46:28.674Z\",\"retryOf\":null,\"retrySuccessId\":null,\"waitTill\":null},\"data\":{\"version\":1,\"startData\":{},\"resultData\":{\"runData\":{\"Editorial batch\":[{\"startTime\":1794789976242,\"executionIndex\":1,\"source\":[{\"previousNode\":\"Manual editorial test\",\"previousNodeOutput\":0,\"previousNodeRun\":0}],\"hints\":[],\"executionTime\":12431,\"metadata\":{\"tracing\":{\"llm.tokens.in\":625,\"llm.tokens.out\":162,\"llm.tokens.total\":787,\"llm.tokens.estimated\":false}},\"executionStatus\":\"success\",\"data\":{\"main\":[[{\"json\":{\"text\":\"{\\\"answers\\\":[{\\\"id\\\":\\\"J03\\\",\\\"title\\\":\\\"Вечер после переезда\\\",\\\"text\\\":\\\"Вы договариваетесь увидеться после работы. Ваш брат сам раскладывает вещи по местам и решает, как все устроить. Позже вы заходите к нему, звоните в дверь и вместе идете ужинать поблизости, не тратя вечер на долгую дорогу.\\\",\\\"captions\\\":[\\\"Брат разбирает коробки и обустраивает комнаты на свой вкус.\\\",\\\"Вы встречаетесь у порога, чтобы вместе пойти на прогулку.\\\"],\\\"manager_cue\\\":\\\"Мы помним, что ваш брат выбирает квартиру сам, а вам важно жить поблизости для частых встреч. Какое расстояние между вашими домами подойдет вам обоим?\\\"}]}\"},\"pairedItem\":{\"item\":0}}]]}}]},\"pinData\":{},\"lastNodeExecuted\":\"Editorial batch\"},\"executionData\":{\"contextData\":{},\"nodeExecutionStack\":[],\"metadata\":{\"Gemini 3.8 Flash\":[{\"subRun\":[{\"node\":\"Gemini 3.8 Flash\",\"runIndex\":0}]}]},\"waitingExecution\":{},\"waitingExecutionSource\":{},\"runtimeData\":{\"version\":1,\"establishedAt\":1794789976213,\"source\":\"manual\",\"triggerNode\":{\"name\":\"Manual editorial test\",\"type\":\"n8n-nodes-base.manualTrigger\"},\"redaction\":{\"version\":2,\"production\":false,\"manual\":false,\"source\":\"workflow\"}}},\"resumeToken\":\"47196778e1601838960932ed2a83a81848f18b022f5cc938ebe76699724d06db\"}}"
+      }
+    ],
+    "structuredContent": {
+      "execution": {
+        "id": "2497135",
+        "workflowId": "TFErDkSFQ7c1VBvR",
+        "mode": "manual",
+        "status": "success",
+        "startedAt": "2026-11-16T00:46:16.223Z",
+        "stoppedAt": "2026-11-16T00:46:28.674Z",
+        "retryOf": null,
+        "retrySuccessId": null,
+        "waitTill": null
+      },
+      "data": {
+        "version": 1,
+        "startData": {},
+        "resultData": {
+          "runData": {
+            "Editorial batch": [
+              {
+                "startTime": 1794789976242,
+                "executionIndex": 1,
+                "source": [
+                  {
+                    "previousNode": "Manual editorial test",
+                    "previousNodeOutput": 0,
+                    "previousNodeRun": 0
+                  }
+                ],
+                "hints": [],
+                "executionTime": 12431,
+                "metadata": {
+                  "tracing": {
+                    "llm.tokens.in": 625,
+                    "llm.tokens.out": 162,
+                    "llm.tokens.total": 787,
+                    "llm.tokens.estimated": false
+                  }
+                },
+                "executionStatus": "success",
+                "data": {
+                  "main": [
+                    [
+                      {
+                        "json": {
+                          "text": "{\"answers\":[{\"id\":\"J03\",\"title\":\"Вечер после переезда\",\"text\":\"Вы договариваетесь увидеться после работы. Ваш брат сам раскладывает вещи по местам и решает, как все устроить. Позже вы заходите к нему, звоните в дверь и вместе идете ужинать поблизости, не тратя вечер на долгую дорогу.\",\"captions\":[\"Брат разбирает коробки и обустраивает комнаты на свой вкус.\",\"Вы встречаетесь у порога, чтобы вместе пойти на прогулку.\"],\"manager_cue\":\"Мы помним, что ваш брат выбирает квартиру сам, а вам важно жить поблизости для частых встреч. Какое расстояние между вашими домами подойдет вам обоим?\"}]}"
+                        },
+                        "pairedItem": {
+                          "item": 0
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            ]
+          },
+          "pinData": {},
+          "lastNodeExecuted": "Editorial batch"
+        },
+        "executionData": {
+          "contextData": {},
+          "nodeExecutionStack": [],
+          "metadata": {
+            "Gemini 3.8 Flash": [
+              {
+                "subRun": [
+                  {
+                    "node": "Gemini 3.8 Flash",
+                    "runIndex": 0
+                  }
+                ]
+              }
+            ]
+          },
+          "waitingExecution": {},
+          "waitingExecutionSource": {},
+          "runtimeData": {
+            "version": 1,
+            "establishedAt": 1794789976213,
+            "source": "manual",
+            "triggerNode": {
+              "name": "Manual editorial test",
+              "type": "n8n-nodes-base.manualTrigger"
+            },
+            "redaction": {
+              "version": 2,
+              "production": false,
+              "manual": false,
+              "source": "workflow"
+            }
+          }
+        },
+        "resumeToken": "47196778e1601838960932ed2a83a81848f18b022f5cc938ebe76699724d06db"
+      }
+    }
+  },
+  "jsonrpc": "2.0",
+  "id": 2
+}

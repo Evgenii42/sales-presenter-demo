@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-16",
+  "active_request": "Stable >=90/100 across different qualified models; goal remains open",
+  "latest_primary": "First fresh N: Kimi candidate DeepSeek80.5 GLM86.33, supplementary Gemini94.5. Original rubric unchanged; evidence-first 92-98 separate.",
+  "finished": "V4 interventions and judge diagnostics; V5 structured output; V6 exact edits; V7 direct prompt validation; V8 Google compiler/fact repair; V9 Giga local; V10 Gemini world-boundary drafts; V11 T-lite + official-example sampling; V12 alternative routes; V13 fact filter; V14 source-constrained filter + code visibility rule",
+  "key_findings": "Local writer scores below incumbent; T-lite sampling65.67->71.17 vsKimi91.83 samecohort. Local judges rejected: Giga92 to invented fourth room, T-lite reason/flag disagreement. T-lite V13raw7/8 but grounded1/8, V14model5/8/code6/8 with2falseblocks. Do not label these writing90+.",
+  "access": "Together402 credit_limit; OpenCode free GLM/DeepSeek429 ~20h RetryAfter, do not bypass/retry before reset. n8n Google account2 works. Scoped metadata found no OpenAI/OpenRouter/Anthropic/DeepSeek connections.",
+  "software": "Portable llama.cpp b12428 CUDA13.5; official pinned Q6_K Giga3.1 and T-lite2.1 in usercache. All local AI servers stopped. Cache duplicate cleanup rejected by automatic policy; do not bypass deletion denial.",
+  "ui": "http://127.0.0.1:8777, PID22560. Default first N review; local writer and tuning comparisons; separate facts tab; historical runs retained. UI QA and hashes pass; no artificial human votes.",
+  "next": "After access restored, compare saved strong control with one/two promising brief/world methods on N as development; freeze fresh cases before acceptance. Do not reuse N or F as independent new tests. Keep own-family/local invalid judge out of gate. Invite actual team review only as authorized, never send messages automatically.",
+  "references": [
+    "BRIEF.md",
+    "INCREMENT.md",
+    "status.json",
+    "../../scripts/report_research.py",
+    "../../scripts/review_local_google.py",
+    "../../scripts/structured_local.py",
+    "../../scripts/fact_filter_v13.py",
+    "../../scripts/hybrid_filter_v14.py"
+  ],
+  "open_spec": "tasks4.12,4.13,4.20,4.25 remain open; methods and team discussion proposal updated",
+  "prototype": "Main client prototype, Draw.io, charter and WBS not overwritten or published by lab results"
+}

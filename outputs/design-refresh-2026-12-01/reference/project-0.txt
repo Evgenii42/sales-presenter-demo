@@ -1,0 +1,738 @@
+const imgName = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const img05System27Clock = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const img03Map13Pin = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const img12Infrastructure11School = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgEllipse512 = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const img05System14External = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const img05System13Info = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgVLogoUrbanRu = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgImg = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgImage = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgFavicon = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgCloseIcon = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgNew = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgRightCurve = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgLeftCurve = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgMinimise = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgWindow = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgClose = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgReturn = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgForward = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgRefresh = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgHome = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgSafe = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgRightToolbar = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const img01Arrows02ChevronDown = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const img13FinanceBusiness22ComprasionSuccess = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const img13FinanceBusiness10Presentation = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgLine2 = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const img01Arrows02ChevronDown1 = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgGroup25769 = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+const imgDividerDot = "[FIGMA_TEMPORARY_ASSET_URL_REMOVED]";
+
+type VMarkMetroProps = {
+  className?: string;
+  name?: "Люблинско-Дмитровская";
+};
+
+function VMarkMetro({ className, name = "Люблинско-Дмитровская" }: VMarkMetroProps) {
+  return (
+    <div className={className || "relative size-[16px]"} data-node-id="4001:12128">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgName} />
+    </div>
+  );
+}
+
+type VTagSpecialProps = {
+  className?: string;
+  purpose?: "mcd-2";
+  size?: "M – 24px";
+};
+
+function VTagSpecial({ className, purpose = "mcd-2", size = "M – 24px" }: VTagSpecialProps) {
+  return (
+    <div className={className || "bg-[var(--component\\/info\\/special-tag\\/special-mcd-2\\/bg\\/bg,#ea4184)] content-stretch flex items-center justify-center max-h-[24px] min-h-[24px] px-[8px] py-[5px] relative rounded-[var(--content\\/radius\\/8,8px)]"} data-node-id="4322:22337">
+      <div className="content-stretch flex h-[14px] items-center justify-center relative shrink-0" data-node-id="4322:22338" data-name="Label wrapper">
+        <p className="[word-break:break-word] font-['CoFo_Sans:Medium'] leading-none not-italic relative shrink-0 text-[12px] text-[color:var(--component\/info\/special-tag\/special-mcd-2\/label\/label,white)] text-center tracking-[-0.06px] whitespace-nowrap" data-node-id="4322:22339">
+          МЦД-2
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function Component05System27Clock({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-node-id="4431:11170" data-name="05. System / 27. Clock">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={img05System27Clock} />
+    </div>
+  );
+}
+
+function Component03Map13Pin({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-node-id="4431:11167" data-name="03. Map / 13. Pin">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={img03Map13Pin} />
+    </div>
+  );
+}
+
+function Component12Infrastructure11School({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-node-id="4431:11163" data-name="12. Infrastructure / 11. School">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={img12Infrastructure11School} />
+    </div>
+  );
+}
+
+function Component({ className }: { className?: string }) {
+  return (
+    <div className={className || "backdrop-blur-[10px] bg-[var(--layout\\/bg\\/default,white)] content-stretch flex flex-col gap-[16px] items-start overflow-clip p-[20px] relative rounded-[var(--content\\/radius\\/28,28px)] w-[696px]"} data-node-id="4431:11173" data-name="БЗ">
+      <div className="content-stretch flex items-center justify-between relative shrink-0 w-[656px]" data-node-id="4429:11118">
+        <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start relative shrink-0 text-[color:var(--layout\/content\/text\/title-main,#202028)] whitespace-nowrap" data-node-id="4429:11119">
+          <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/heading,normal)] leading-[1.16] overflow-hidden relative shrink-0 text-[20px] text-ellipsis tracking-[var(--letter-spacing\/heading\/20,-0.5px)]" data-node-id="4429:11120">
+            Справка из базы знаний
+          </p>
+          <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-[1.4] overflow-hidden relative shrink-0 text-[16px] text-ellipsis tracking-[var(--letter-spacing\/paragraph\/16,-0.24px)]" data-node-id="4429:11121">{`К слайду 1 «От запроса к проверке» и вопросу клиента «Сколько идти до школы?» `}</p>
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col gap-[12px] items-start relative shrink-0 w-full" data-node-id="4429:11122">
+        <div className="content-stretch flex gap-[12px] items-center pr-[var(--basic-spacing\/module-4-\(16\),16px)] relative shrink-0 w-full" data-node-id="4429:11123" data-name="v-dropdown-item">
+          <div className="bg-[var(--colors\/accent\/50,#ebf4ff)] content-stretch flex items-center p-[8px] relative rounded-[12px] shrink-0" data-node-id="4429:11124">
+            <Component12Infrastructure11School className="relative shrink-0 size-[24px]" />
+          </div>
+          <div className="content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0" data-node-id="4429:11126">
+            <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--component\/fields\/dropdown-list\/item\/text\/label\/enabled,#202028)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4429:11127">
+              <p className="leading-none text-[14px]">Школа №1 210 — 850 м, вход со двора</p>
+            </div>
+            <div className="content-stretch flex gap-[4px] items-center relative shrink-0" data-node-id="4429:11128">
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--layout\/content\/text\/title-fade,#8b8da5)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4429:11129">
+                <p className="leading-none text-[14px]">БЗ</p>
+              </div>
+              <div className="relative shrink-0 size-[4px]" data-node-id="4429:11130">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse512} />
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--layout\/content\/text\/title-fade,#8b8da5)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4429:11131">
+                <p className="leading-none text-[14px]">Проект «Эко Бунино»</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex gap-[12px] items-center pr-[var(--basic-spacing\/module-4-\(16\),16px)] relative shrink-0 w-full" data-node-id="4429:11132" data-name="v-dropdown-item">
+          <div className="bg-[var(--colors\/accent\/50,#ebf4ff)] content-stretch flex items-center p-[8px] relative rounded-[12px] shrink-0" data-node-id="4429:11133">
+            <Component03Map13Pin className="relative shrink-0 size-[24px]" />
+          </div>
+          <div className="content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0" data-node-id="4429:11135">
+            <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--component\/fields\/dropdown-list\/item\/text\/label\/enabled,#202028)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4429:11136">
+              <p className="leading-none text-[14px]">Пешком через бульвар, без перехода шоссе</p>
+            </div>
+            <div className="content-stretch flex gap-[4px] items-center relative shrink-0" data-node-id="4429:11137">
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--layout\/content\/text\/title-fade,#8b8da5)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4429:11138">
+                <p className="leading-none text-[14px]">БЗ</p>
+              </div>
+              <div className="relative shrink-0 size-[4px]" data-node-id="4429:11139">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse512} />
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--layout\/content\/text\/title-fade,#8b8da5)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4429:11140">
+                <p className="leading-none text-[14px]">Логистика квартала</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="content-stretch flex gap-[12px] items-center pr-[var(--basic-spacing\/module-4-\(16\),16px)] relative shrink-0 w-full" data-node-id="4429:11141" data-name="v-dropdown-item">
+          <div className="bg-[var(--colors\/accent\/50,#ebf4ff)] content-stretch flex items-center p-[8px] relative rounded-[12px] shrink-0" data-node-id="4429:11142">
+            <Component05System27Clock className="relative shrink-0 size-[24px]" />
+          </div>
+          <div className="content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0" data-node-id="4429:11144">
+            <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--component\/fields\/dropdown-list\/item\/text\/label\/enabled,#202028)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4429:11145">
+              <p className="leading-none text-[14px]">Второй корпус школы откроют в 2027 году</p>
+            </div>
+            <div className="content-stretch flex gap-[4px] items-center relative shrink-0" data-node-id="4429:11146">
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--layout\/content\/text\/title-fade,#8b8da5)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4429:11147">
+                <p className="leading-none text-[14px]">БЗ</p>
+              </div>
+              <div className="relative shrink-0 size-[4px]" data-node-id="4429:11148">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse512} />
+              </div>
+              <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--layout\/content\/text\/title-fade,#8b8da5)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4429:11149">
+                <p className="leading-none text-[14px]">Сроки строительства</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex items-center justify-between relative shrink-0 w-full" data-node-id="4429:11150">
+        <div className="content-stretch flex gap-[4px] h-[16px] items-center relative shrink-0" data-node-id="4429:11151" data-name="v-link">
+          <div className="content-stretch flex h-[16px] items-center relative shrink-0" data-node-id="I4429:11151;5598:69098" data-name="Label wrapper">
+            <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--component\/links\/link\/primary\/enabled,#007bfc)] text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4429:11151;5598:69099">
+              <p className="leading-none">Открыть подборку в БЗ</p>
+            </div>
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0 w-[16px]" data-node-id="I4429:11151;5598:69100" data-name="Right icon wrapper">
+            <div className="aspect-[24/24] flex-[1_0_0] min-w-px relative" data-node-id="I4429:11151;5598:69101" data-name="05. System / 14. External">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={img05System14External} />
+            </div>
+          </div>
+        </div>
+        <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--layout\/content\/text\/title-fade,#8b8da5)] text-[length:var(--font-size\/14,14px)] text-ellipsis text-right tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4429:11152">
+          <p className="leading-none text-[14px]">Обновлено сегодня</p>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Component05System13Info({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[24px]"} data-node-id="4212:886" data-name="05. System / 13. Info">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={img05System13Info} />
+    </div>
+  );
+}
+
+function VLogoUrbanRu({ className }: { className?: string }) {
+  return (
+    <div className={className || "relative size-[48px]"} data-node-id="4247:3959" data-name="v-logo/urban-ru">
+      <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgVLogoUrbanRu} />
+    </div>
+  );
+}
+
+export default function Component1() {
+  return (
+    <div className="bg-[var(--layout\/bg\/invert,#f0f1f4)] content-stretch flex flex-col items-start relative size-full" data-node-id="4320:21989" data-name="Экран менеджера: о проекте">
+      <div className="content-stretch flex flex-col items-start relative shrink-0 w-[1440px]" data-node-id="4320:21990" data-name="Menu">
+        <div className="border-[var(--colors\/os-\&-safari\/icons\/tertiary,#cbcbcb)] border-b border-solid h-[80px] overflow-clip relative shrink-0 w-[1440px]" data-node-id="4320:21991" data-name="x-browser-bar-desktop">
+          <div className="absolute bg-[var(--colors\/os-\&-safari\/bg\/secondary,#eceded)] content-stretch flex h-[44px] items-center justify-between left-0 overflow-clip pl-[8px] pr-[24px] right-0 top-0" data-node-id="I4320:21991;9771:340243" data-name="Browser Toolbar">
+            <div className="h-[44px] relative shrink-0 w-[236px]" data-node-id="I4320:21991;9771:340244" data-name="Full Tab">
+              <div className="absolute bg-[var(--colors\/os-\&-safari\/bg\/main,white)] content-stretch flex h-[36px] items-center justify-between left-0 overflow-clip pl-[12px] right-[30px] rounded-tl-[8px] rounded-tr-[8px] top-[8px]" data-node-id="I4320:21991;9771:340245" data-name="Tab">
+                <div className="content-stretch flex gap-[4px] items-center relative shrink-0" data-node-id="I4320:21991;9771:340246" data-name="Site info">
+                  <div className="relative shrink-0 size-[16px]" data-node-id="I4320:21991;9771:340247" data-name="favicon">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgFavicon} />
+                  </div>
+                  <div className="[word-break:break-word] flex flex-col font-['Roboto:Regular'] font-normal justify-center leading-[0] overflow-hidden relative shrink-0 text-[12px] text-[color:var(--colors\/os-\&-safari\/icons\/main,#1d1d1f)] text-ellipsis tracking-[0.12px] whitespace-nowrap" data-node-id="I4320:21991;9771:340248" style={{ fontVariationSettings: '"wdth" 100' }}>
+                    <p className="leading-none overflow-hidden text-ellipsis">Панель менеджера</p>
+                  </div>
+                </div>
+                <div className="content-stretch flex items-center justify-center px-[12px] py-[4px] relative shrink-0" data-node-id="I4320:21991;9771:340249" data-name="Close Area">
+                  <div className="relative shrink-0 size-[8px]" data-node-id="I4320:21991;9771:340250" data-name="Close Icon">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgCloseIcon} />
+                  </div>
+                </div>
+              </div>
+              <div className="absolute right-0 size-[14px] top-[19px]" data-node-id="I4320:21991;9771:340252" data-name="New">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgNew} />
+              </div>
+              <div className="-translate-y-1/2 absolute flex items-center justify-center right-[22px] size-[8px] top-[calc(50%+18px)]" data-node-id="I4320:21991;9771:340254">
+                <div className="-scale-y-100 flex-none rotate-180">
+                  <div className="relative size-[8px]" data-name="Right Curve">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRightCurve} />
+                  </div>
+                </div>
+              </div>
+              <div className="-translate-y-1/2 absolute left-[-8px] size-[8px] top-[calc(50%+18px)]" data-node-id="I4320:21991;9771:340255" data-name="Left Curve">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgLeftCurve} />
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[32px] items-center relative shrink-0" data-node-id="I4320:21991;9771:340256" data-name="Windows Controls">
+              <div className="h-px relative shrink-0 w-[12px]" data-node-id="I4320:21991;9771:340257" data-name="Minimise">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgMinimise} />
+              </div>
+              <div className="relative shrink-0 size-[12px]" data-node-id="I4320:21991;9771:340259" data-name="Window">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgWindow} />
+              </div>
+              <div className="relative shrink-0 size-[12px]" data-node-id="I4320:21991;9771:340262" data-name="Close">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgClose} />
+              </div>
+            </div>
+          </div>
+          <div className="absolute bg-[var(--colors\/os-\&-safari\/bg\/main,white)] content-stretch flex gap-[16px] inset-[44px_0_-1px_0] items-center overflow-clip px-[20px]" data-node-id="I4320:21991;9771:340264" data-name="URL Toolbar">
+            <div className="content-stretch flex gap-[16px] items-center relative shrink-0" data-node-id="I4320:21991;9771:340265" data-name="Left Toolbar">
+              <div className="relative shrink-0 size-[16px]" data-node-id="I4320:21991;9771:340266" data-name="Return">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgReturn} />
+              </div>
+              <div className="relative shrink-0 size-[16px]" data-node-id="I4320:21991;9771:340268" data-name="Forward">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgForward} />
+              </div>
+              <div className="relative shrink-0 size-[16px]" data-node-id="I4320:21991;9771:340270" data-name="Refresh">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRefresh} />
+              </div>
+              <div className="relative shrink-0 size-[16px]" data-node-id="I4320:21991;9771:340272" data-name="Home">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgHome} />
+              </div>
+            </div>
+            <div className="bg-[var(--colors\/os-\&-safari\/bg\/secondary,#eceded)] content-stretch flex flex-[1_0_0] gap-[8px] h-[28px] items-center min-w-px overflow-clip px-[12px] py-[10px] relative rounded-[18px]" data-node-id="I4320:21991;9771:340274" data-name="Address Field">
+              <div className="h-[13px] relative shrink-0 w-[10px]" data-node-id="I4320:21991;9771:340275" data-name="Safe">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgSafe} />
+              </div>
+              <p className="[word-break:break-word] flex-[1_0_0] font-['Roboto:Regular'] font-normal leading-[14px] min-w-px relative text-[14px] text-[color:var(--colors\/os-\&-safari\/icons\/main,#1d1d1f)] tracking-[0.14px]" data-node-id="I4320:21991;9771:340276" style={{ fontVariationSettings: '"wdth" 100' }}>
+                samolet.ru
+              </p>
+            </div>
+            <div className="h-[22px] relative shrink-0 w-[42px]" data-node-id="I4320:21991;9771:340277" data-name="Right Toolbar">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgRightToolbar} />
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[var(--layout\/bg\/default,white)] content-stretch flex gap-[8px] items-center px-[20px] py-[12px] relative rounded-bl-[28px] rounded-br-[28px] shrink-0 w-full" data-node-id="4320:21992" data-name="header">
+        <VLogoUrbanRu className="relative shrink-0 size-[48px]" />
+        <div className="content-stretch flex gap-[var(--basic-spacing\/module-3-\(12\),12px)] h-[60px] items-center p-[var(--basic-spacing\/module-3-\(12\),12px)] relative rounded-[var(--content\/radius\/12,12px)] shrink-0" data-node-id="I4320:21992;4243:3887" data-name="v-sidebar-item">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0 whitespace-nowrap" data-node-id="I4320:21992;4243:3888" data-name="Label wrapper">
+            <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/heading,normal)] leading-[1.16] relative shrink-0 text-[color:var(--layout\/content\/text\/title-main,#202028)] text-[length:var(--font-size\/16,16px)] tracking-[var(--letter-spacing\/heading\/16,-0.4px)]" data-node-id="I4320:21992;4243:3889">
+              История
+            </p>
+            <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-none relative shrink-0 text-[color:var(--layout\/content\/text\/title-fade,#8b8da5)] text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/label\/14,-0.14px)]" data-node-id="I4320:21992;4243:3890">
+              Вступление 4/4
+            </p>
+          </div>
+        </div>
+        <div className="bg-[var(--colors\/accent\/50,#ebf4ff)] content-stretch flex flex-[1_0_0] gap-[var(--basic-spacing\/module-3-\(12\),12px)] items-center min-w-px p-[var(--basic-spacing\/module-3-\(12\),12px)] relative rounded-[var(--content\/radius\/12,12px)]" data-node-id="I4320:21992;4243:3894" data-name="v-sidebar-item">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start justify-center leading-none relative shrink-0 whitespace-nowrap" data-node-id="I4320:21992;4243:3894;4229:1878" data-name="Label wrapper">
+            <p className="font-['CoFo_Sans:Medium'] not-italic relative shrink-0 text-[14px] text-[color:var(--layout\/content\/text\/title-accent,#007bfc)] tracking-[-0.21px]" data-node-id="I4320:21992;4243:3894;4229:1879">
+              0. Презентация
+            </p>
+            <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] relative shrink-0 text-[color:var(--colors\/base\/600,#575972)] text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/label\/14,-0.14px)]" data-node-id="I4320:21992;4243:3894;4229:1883">
+              Самолет и ваш запрос
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-[1_0_0] gap-[var(--basic-spacing\/module-3-\(12\),12px)] items-center min-w-px p-[var(--basic-spacing\/module-3-\(12\),12px)] relative rounded-[var(--content\/radius\/12,12px)]" data-node-id="I4320:21992;4243:3895" data-name="v-sidebar-item">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0 text-[color:var(--colors\/base\/600,#575972)] whitespace-nowrap" data-node-id="I4320:21992;4243:3895;4229:1896" data-name="Label wrapper">
+            <ol className="block font-['CoFo_Sans:Medium'] leading-[0] list-decimal not-italic relative shrink-0 text-[14px] tracking-[-0.21px]" data-node-id="I4320:21992;4243:3895;4229:1897" start="1">
+              <li className="ms-[21px]">
+                <span className="leading-none">Первый вариант</span>
+              </li>
+            </ol>
+            <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-none relative shrink-0 text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/label\/14,-0.14px)]" data-node-id="I4320:21992;4243:3895;4229:1898">
+              От запроса к проверке
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-[1_0_0] gap-[var(--basic-spacing\/module-3-\(12\),12px)] items-center min-w-px p-[var(--basic-spacing\/module-3-\(12\),12px)] relative rounded-[var(--content\/radius\/12,12px)]" data-node-id="I4320:21992;4243:3896" data-name="v-sidebar-item">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0 text-[color:var(--colors\/base\/600,#575972)] whitespace-nowrap" data-node-id="I4320:21992;4243:3896;4229:1896" data-name="Label wrapper">
+            <ol className="block font-['CoFo_Sans:Medium'] leading-[0] list-decimal not-italic relative shrink-0 text-[14px] tracking-[-0.21px]" data-node-id="I4320:21992;4243:3896;4229:1897" start="2">
+              <li className="ms-[21px]">
+                <span className="leading-none">Обычный день</span>
+              </li>
+            </ol>
+            <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-none relative shrink-0 text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/label\/14,-0.14px)]" data-node-id="I4320:21992;4243:3896;4229:1898">
+              Дорога, двор и вход
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-[1_0_0] gap-[var(--basic-spacing\/module-3-\(12\),12px)] items-center min-w-px p-[var(--basic-spacing\/module-3-\(12\),12px)] relative rounded-[var(--content\/radius\/12,12px)]" data-node-id="I4320:21992;4243:3897" data-name="v-sidebar-item">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0 text-[color:var(--colors\/base\/600,#575972)] whitespace-nowrap" data-node-id="I4320:21992;4243:3897;4229:1896" data-name="Label wrapper">
+            <ol className="block font-['CoFo_Sans:Medium'] leading-[0] list-decimal not-italic relative shrink-0 text-[14px] tracking-[-0.21px]" data-node-id="I4320:21992;4243:3897;4229:1897" start="3">
+              <li className="ms-[21px]">
+                <span className="leading-none">Жизнь дома</span>
+              </li>
+            </ol>
+            <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-none relative shrink-0 text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/label\/14,-0.14px)]" data-node-id="I4320:21992;4243:3897;4229:1898">
+              Вечер, работа и вещи
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-[1_0_0] gap-[var(--basic-spacing\/module-3-\(12\),12px)] items-center min-w-px p-[var(--basic-spacing\/module-3-\(12\),12px)] relative rounded-[var(--content\/radius\/12,12px)]" data-node-id="I4320:21992;4243:3898" data-name="v-sidebar-item">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0 text-[color:var(--colors\/base\/600,#575972)] whitespace-nowrap" data-node-id="I4320:21992;4243:3898;4229:1896" data-name="Label wrapper">
+            <ol className="block font-['CoFo_Sans:Medium'] leading-[0] list-decimal not-italic relative shrink-0 text-[14px] tracking-[-0.21px]" data-node-id="I4320:21992;4243:3898;4229:1897" start="4">
+              <li className="ms-[21px]">
+                <span className="leading-none">Переезд и расходы</span>
+              </li>
+            </ol>
+            <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-none relative shrink-0 text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/label\/14,-0.14px)]" data-node-id="I4320:21992;4243:3898;4229:1898">
+              Даты, деньги и планы
+            </p>
+          </div>
+        </div>
+        <div className="content-stretch flex flex-[1_0_0] gap-[var(--basic-spacing\/module-3-\(12\),12px)] items-center min-w-px p-[var(--basic-spacing\/module-3-\(12\),12px)] relative rounded-[var(--content\/radius\/12,12px)]" data-node-id="I4320:21992;4243:3899" data-name="v-sidebar-item">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0 text-[color:var(--colors\/base\/600,#575972)] whitespace-nowrap" data-node-id="I4320:21992;4243:3899;4229:1896" data-name="Label wrapper">
+            <ol className="block font-['CoFo_Sans:Medium'] leading-[0] list-decimal not-italic relative shrink-0 text-[14px] tracking-[-0.21px]" data-node-id="I4320:21992;4243:3899;4229:1897" start="5">
+              <li className="ms-[21px]">
+                <span className="leading-none">Выбор</span>
+              </li>
+            </ol>
+            <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-none relative shrink-0 text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/label\/14,-0.14px)]" data-node-id="I4320:21992;4243:3899;4229:1898">
+              Критерии и подбор
+            </p>
+          </div>
+        </div>
+        <div className="backdrop-blur-[10px] bg-[var(--component\/buttons\/accent\/secondary\/bg\/enabled,rgba(0,123,252,0.1))] content-stretch flex gap-[8px] items-center justify-center max-h-[40px] min-h-[40px] min-w-[56px] px-[16px] py-[12px] relative rounded-[var(--content\/radius\/ellipse,999px)] shrink-0" data-node-id="I4320:21992;4247:7183" data-name="v-button">
+          <div className="content-stretch flex h-[16px] items-center justify-center relative shrink-0" data-node-id="I4320:21992;4247:7183;3599:7447" data-name="Label wrapper">
+            <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/buttons\/accent\/secondary\/text-and-icons\/enabled,#007bfc)] text-[length:var(--font-size\/14,14px)] text-center tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4320:21992;4247:7183;141:29011">
+              Репетиция
+            </p>
+          </div>
+          <div className="content-stretch flex items-center relative shrink-0 w-[16px]" data-node-id="I4320:21992;4247:7183;3922:9000" data-name="Right icon wrapper">
+            <div className="aspect-[24/24] flex-[1_0_0] min-w-px relative" data-node-id="I4320:21992;4247:7183;338:1429" data-name="01. Arrows / 02. Chevron-down">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={img01Arrows02ChevronDown} />
+            </div>
+          </div>
+        </div>
+        <div className="backdrop-blur-[10px] bg-[var(--component\/buttons\/accent\/secondary\/bg\/enabled,rgba(0,123,252,0.1))] content-stretch flex gap-[8px] h-[40px] items-center justify-center max-h-[40px] max-w-[40px] min-h-[40px] min-w-[40px] p-[12px] relative rounded-[40px] shrink-0" data-node-id="I4320:21992;4263:1929" data-name="v-box-button">
+          <div className="relative shrink-0 size-[16px]" data-node-id="I4320:21992;4263:1929;3922:34457" data-name="13. Finance & business / 22. Comprasion-success">
+            <img alt="" className="absolute block inset-0 max-w-none size-full" src={img13FinanceBusiness22ComprasionSuccess} />
+          </div>
+        </div>
+        <a className="backdrop-blur-[10px] bg-[var(--component\/buttons\/accent\/secondary\/bg\/active,rgba(0,123,252,0.1))] border border-[var(--colors\/accent\/500,#60adff)] border-solid content-stretch cursor-pointer flex gap-[8px] h-[40px] items-center justify-center max-h-[40px] max-w-[40px] min-h-[40px] min-w-[40px] relative rounded-[40px] shrink-0" data-node-id="I4320:21992;4263:2937" data-name="v-box-button">
+          <div className="border-2 border-[var(--layout\/bg\/default,white)] border-solid content-stretch flex items-center p-[12px] relative rounded-[var(--content\/radius\/ellipse,999px)] shrink-0" data-node-id="I4320:21992;4263:2937;10703:80064" data-name="wrapper">
+            <div className="relative shrink-0 size-[16px]" data-node-id="I4320:21992;4263:2937;3922:34541" data-name="13. Finance & business / 10. Presentation">
+              <img alt="" className="absolute block inset-0 max-w-none size-full" src={img13FinanceBusiness10Presentation} />
+            </div>
+          </div>
+        </a>
+        <div className="absolute h-0 left-0 top-px w-[88px]" data-node-id="I4320:21992;4279:3126">
+          <div className="absolute inset-[-1px_-1.14%_-1px_0]">
+            <img alt="" className="block max-w-none size-full" src={imgLine2} />
+          </div>
+        </div>
+      </div>
+      <div className="bg-[var(--colors\/base\/100,#f0f1f4)] content-stretch flex flex-[1_0_0] gap-[8px] isolate items-start min-h-px overflow-clip pb-[20px] pt-[12px] px-[20px] relative w-full" data-node-id="4320:21993" data-name="all content">
+        <div className="content-stretch flex flex-col gap-[8px] items-center overflow-x-clip overflow-y-auto relative shrink-0 w-[696px] z-[2]" data-node-id="4320:21994">
+          <div className="backdrop-blur-[10px] bg-[var(--layout\/bg\/default,white)] content-stretch flex flex-col gap-[16px] items-start overflow-clip px-[20px] py-[var(--basic-spacing\/module-5-\(20\),20px)] relative rounded-[var(--content\/radius\/28,28px)] shrink-0 w-full" data-node-id="4320:21995" data-name="сontent block">
+            <div className="content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-full" data-node-id="4320:21996">
+              <div className="content-stretch flex items-center relative shrink-0" data-node-id="4320:21997">
+                <div className="bg-[var(--component\/info\/tag\/attention\/secondary\/bg\/bg,rgba(255,195,0,0.2))] content-stretch flex gap-[4px] h-[24px] items-center justify-center max-h-[24px] min-h-[24px] p-[8px] relative rounded-[var(--content\/radius\/8,8px)] shrink-0" data-node-id="4320:21998" data-name="v-tag">
+                  <div className="content-stretch flex h-[14px] items-center justify-center relative shrink-0" data-node-id="I4320:21998;4155:409" data-name="Label wrapper">
+                    <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/info\/tag\/attention\/secondary\/text\/label,#cc9c00)] text-[length:var(--font-size\/12,12px)] text-center tracking-[var(--letter-spacing\/label\/12,-0.12px)] whitespace-nowrap" data-node-id="I4320:21998;417:1169">
+                      Видит только менеджер
+                    </p>
+                  </div>
+                  <div className="content-stretch flex h-[14px] items-center justify-center relative shrink-0" data-node-id="I4320:21998;5999:10178" data-name="Sublabel wrapper">
+                    <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none opacity-50 relative shrink-0 text-[color:var(--component\/info\/tag\/attention\/secondary\/text\/sub-label,#cc9c00)] text-[length:var(--font-size\/12,12px)] text-center tracking-[var(--letter-spacing\/label\/12,-0.12px)] whitespace-nowrap" data-node-id="I4320:21998;5999:10179">
+                      30 сек
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/heading,normal)] leading-[1.16] min-w-full overflow-hidden relative shrink-0 text-[20px] text-[color:var(--layout\/content\/text\/title-main,#202028)] text-ellipsis tracking-[var(--letter-spacing\/heading\/20,-0.5px)] w-[min-content]" data-node-id="4320:21999">
+                Проекты под запрос клиента
+              </p>
+            </div>
+            <div className="bg-[var(--colors\/accent\/100,#daecff)] content-stretch flex gap-[8px] items-start p-[12px] relative rounded-[12px] shrink-0 w-full" data-node-id="4320:22000">
+              <Component05System13Info className="relative shrink-0 size-[24px]" />
+              <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-[1.4] min-w-px relative text-[color:var(--layout\/content\/text\/text,#363744)] text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/paragraph\/14,-0.14px)]" data-node-id="I4320:22000;4229:13948">
+                Расскажите о сути проекта, его позиционировании и основных преимуществах. Сделайте акцент на выявленных ранее потребностях.
+              </p>
+            </div>
+          </div>
+          <Component className="backdrop-blur-[10px] bg-[var(--layout\/bg\/default,white)] content-stretch flex flex-col gap-[16px] items-start overflow-clip p-[20px] relative rounded-[var(--content\/radius\/28,28px)] shrink-0 w-[696px]" />
+          <div className="backdrop-blur-[10px] bg-[var(--layout\/bg\/default,white)] content-stretch flex flex-col gap-[16px] items-start overflow-clip p-[20px] relative rounded-[var(--content\/radius\/28,28px)] shrink-0 w-full" data-node-id="4417:8680" data-name="AI content block">
+            <div className="content-stretch flex items-center justify-between relative shrink-0 w-[656px]" data-node-id="4417:8681">
+              <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="4417:8682">
+                <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/heading,normal)] leading-[1.16] overflow-hidden relative shrink-0 text-[20px] text-[color:var(--layout\/content\/text\/title-main,#202028)] text-ellipsis tracking-[var(--letter-spacing\/heading\/20,-0.5px)] whitespace-nowrap" data-node-id="4417:8683">
+                  Потребности по текущему слайду
+                </p>
+              </div>
+              <div className="backdrop-blur-[10px] bg-[var(--component\/buttons\/accent\/secondary\/bg\/enabled,rgba(0,123,252,0.1))] content-stretch flex gap-[8px] h-[40px] items-center justify-center max-h-[40px] min-h-[40px] px-[16px] py-[12px] relative rounded-[var(--content\/radius\/ellipse,999px)] shrink-0" data-node-id="4417:8684" data-name="v-button">
+                <div className="content-stretch flex h-[16px] items-center justify-center relative shrink-0" data-node-id="I4417:8684;3599:7447" data-name="Label wrapper">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/buttons\/accent\/secondary\/text-and-icons\/enabled,#007bfc)] text-[length:var(--font-size\/14,14px)] text-center tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4417:8684;141:29011">
+                    Уточнить все потребности
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex gap-[16px] items-start relative shrink-0 w-full" data-node-id="4417:8685">
+              <div className="content-stretch flex flex-[1_0_0] flex-col gap-[12px] items-start min-w-px relative" data-node-id="4417:8686" data-name="v-input">
+                <div className="content-stretch flex gap-[var(--basic-spacing\/module-05-\(2\),2px)] items-start relative shrink-0 w-full" data-node-id="I4417:8686;20411:23858" data-name="label">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-none relative shrink-0 text-[color:var(--component\/fields\/input\/text\/label\/valid,#202028)] text-[length:var(--font-size\/12,12px)] tracking-[var(--letter-spacing\/label\/12,-0.12px)] whitespace-nowrap" data-node-id="I4417:8686;20411:23859">
+                    Для кого выбираете квартиру?
+                  </p>
+                </div>
+                <div className="bg-[var(--component\/fields\/input\/bg\/valid,#f0f1f4)] content-stretch flex gap-[8px] h-[40px] items-center px-[12px] relative rounded-[var(--content\/radius\/10,10px)] shrink-0 w-full" data-node-id="I4417:8686;4159:3847" data-name="Input">
+                  <div className="content-stretch flex flex-[1_0_0] h-[16px] items-center min-w-px relative" data-node-id="I4417:8686;4159:4597" data-name="Value wrapper">
+                    <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none min-w-px overflow-hidden relative text-[14px] text-[color:var(--component\/fields\/input\/text\/value\/valid,#202028)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4417:8686;4159:3849">
+                      Для себя
+                    </p>
+                  </div>
+                  <div className="content-stretch flex items-center relative shrink-0 w-[16px]" data-node-id="I4417:8686;4159:4571" data-name="Right icon wrapper">
+                    <div className="aspect-[24/24] flex-[1_0_0] min-w-px relative" data-node-id="I4417:8686;4159:3850" data-name="01. Arrows / 02. Chevron-down">
+                      <img alt="" className="absolute block inset-0 max-w-none size-full" src={img01Arrows02ChevronDown1} />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] flex-col gap-[12px] items-start min-w-px relative" data-node-id="4417:8687" data-name="v-pill-selector">
+                <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-none relative shrink-0 text-[color:var(--component\/fields\/pill-selector-item\/text\/label\/enabled,#202028)] text-[length:var(--font-size\/12,12px)] tracking-[var(--letter-spacing\/label\/12,-0.12px)] w-full" data-node-id="I4417:8687;5498:9523">{` Дети будут жить с вами?`}</p>
+                <div className="content-stretch flex gap-[4px] items-center relative shrink-0 w-full" data-node-id="I4417:8687;5498:9524">
+                  <div className="bg-[var(--component\/fields\/pill-selector-item\/fill\/bg\/enabled,#f0f1f4)] content-stretch flex flex-[1_0_0] gap-[8px] h-[40px] items-center justify-center min-w-[48px] px-[20px] py-[16px] relative rounded-[var(--content\/radius\/10,10px)]" data-node-id="I4417:8687;5498:9525" data-name="v-pill-selector-item">
+                    <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/fields\/pill-selector-item\/fill\/text\/value\/enabled,#202028)] text-[length:var(--font-size\/14,14px)] text-center tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4417:8687;5498:9525;5498:9484">
+                      Да
+                    </p>
+                  </div>
+                  <div className="bg-[var(--component\/fields\/pill-selector-item\/fill\/bg\/enabled,#f0f1f4)] content-stretch flex flex-[1_0_0] gap-[8px] h-[40px] items-center justify-center min-w-[48px] px-[20px] py-[16px] relative rounded-[var(--content\/radius\/10,10px)]" data-node-id="I4417:8687;5498:9526" data-name="v-pill-selector-item">
+                    <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/fields\/pill-selector-item\/fill\/text\/value\/enabled,#202028)] text-[length:var(--font-size\/14,14px)] text-center tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4417:8687;5498:9526;5498:9484">
+                      Нет
+                    </p>
+                  </div>
+                  <div className="bg-[var(--component\/fields\/pill-selector-item\/fill\/bg\/enabled,#f0f1f4)] content-stretch flex flex-[1_0_0] gap-[8px] h-[40px] items-center justify-center min-w-[48px] px-[20px] py-[16px] relative rounded-[var(--content\/radius\/10,10px)]" data-node-id="I4417:8687;5498:9527" data-name="v-pill-selector-item">
+                    <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/fields\/pill-selector-item\/fill\/text\/value\/enabled,#202028)] text-[length:var(--font-size\/14,14px)] text-center tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4417:8687;5498:9527;5498:9484">
+                      Пока не знаю
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div className="content-stretch flex flex-col gap-[12px] items-start relative shrink-0 w-[317px]" data-node-id="4417:8688" data-name="v-input">
+              <div className="content-stretch flex gap-[var(--basic-spacing\/module-05-\(2\),2px)] items-start relative shrink-0 w-full" data-node-id="I4417:8688;20411:23858" data-name="label">
+                <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-none relative shrink-0 text-[color:var(--component\/fields\/input\/text\/label\/valid,#202028)] text-[length:var(--font-size\/12,12px)] tracking-[var(--letter-spacing\/label\/12,-0.12px)] whitespace-nowrap" data-node-id="I4417:8688;20411:23859">
+                  Что сильнее всего повлияет на выбор?
+                </p>
+              </div>
+              <div className="bg-[var(--component\/fields\/input\/bg\/valid,#f0f1f4)] content-stretch flex gap-[8px] h-[40px] items-center px-[12px] relative rounded-[var(--content\/radius\/10,10px)] shrink-0 w-full" data-node-id="I4417:8688;4159:3847" data-name="Input">
+                <div className="content-stretch flex flex-[1_0_0] h-[16px] items-center min-w-px relative" data-node-id="I4417:8688;4159:4597" data-name="Value wrapper">
+                  <p className="[word-break:break-word] flex-[1_0_0] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none min-w-px overflow-hidden relative text-[14px] text-[color:var(--component\/fields\/input\/text\/value\/valid,#202028)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4417:8688;4159:3849">
+                    Другое
+                  </p>
+                </div>
+                <div className="content-stretch flex items-center relative shrink-0 w-[16px]" data-node-id="I4417:8688;4159:4571" data-name="Right icon wrapper">
+                  <div className="aspect-[24/24] flex-[1_0_0] min-w-px relative" data-node-id="I4417:8688;4159:3850" data-name="01. Arrows / 02. Chevron-down">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={img01Arrows02ChevronDown1} />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="backdrop-blur-[10px] bg-[var(--layout\/bg\/default,white)] content-stretch flex flex-col gap-[16px] items-start overflow-clip p-[20px] relative rounded-[var(--content\/radius\/28,28px)] shrink-0 w-full" data-node-id="4320:22001" data-name="AI content block">
+            <div className="[word-break:break-word] content-stretch flex flex-col gap-[8px] items-start relative shrink-0 text-[color:var(--layout\/content\/text\/title-main,#202028)] whitespace-nowrap" data-node-id="4320:22002">
+              <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/heading,normal)] leading-[1.16] overflow-hidden relative shrink-0 text-[20px] text-ellipsis tracking-[var(--letter-spacing\/heading\/20,-0.5px)]" data-node-id="4320:22003">
+                Проекты для сравнения
+              </p>
+              <p className="font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-[1.4] overflow-hidden relative shrink-0 text-[16px] text-ellipsis tracking-[var(--letter-spacing\/paragraph\/16,-0.24px)]" data-node-id="4320:22004">
+                Сравните район, планировки и доступные предложения
+              </p>
+            </div>
+            <div className="content-stretch flex gap-[20px] items-start relative shrink-0 w-full" data-node-id="4320:22005">
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--basic-spacing\/module-2-\(8\),8px)] items-center min-w-px pr-[var(--basic-spacing\/module-4-\(16\),16px)] relative" data-node-id="4320:22006" data-name="v-dropdown-item">
+                <div className="bg-[#f0f1f4] content-stretch flex items-center justify-center max-h-[40px] max-w-[40px] min-h-[40px] min-w-[40px] overflow-clip relative rounded-[var(--content\/radius\/12,12px)] shrink-0" data-node-id="4320:22007" data-name="v-dropdown-item-item">
+                  <div className="relative rounded-[12px] shrink-0 size-[40px]" data-node-id="I4320:22007;4410:77374" data-name="IMG">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[12px] size-full" src={imgImg} />
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0" data-node-id="4320:22008">
+                  <div className="content-stretch flex items-center relative shrink-0" data-node-id="4320:22009" data-name="cotnent-section">
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--component\/fields\/dropdown-list\/item\/text\/label\/enabled,#202028)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4320:22010">
+                      <p className="leading-none text-[14px]">Алхимово</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex gap-[4px] h-[16px] items-center relative shrink-0" data-node-id="4320:22011" data-name="v-link">
+                    <div className="content-stretch flex h-[16px] items-center relative shrink-0" data-node-id="I4320:22011;4622:14763" data-name="Label wrapper">
+                      <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--component\/links\/link\/primary\/enabled,#007bfc)] text-[length:var(--font-size\/16,16px)] tracking-[var(--letter-spacing\/label\/16,-0.24px)] whitespace-nowrap" data-node-id="I4320:22011;259:331">
+                        <p className="leading-none">{` Сравнить`}</p>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex items-center relative shrink-0 w-[16px]" data-node-id="I4320:22011;4622:14711" data-name="Right icon wrapper">
+                      <div className="aspect-[24/24] flex-[1_0_0] min-w-px relative" data-node-id="I4320:22011;259:325" data-name="05. System / 14. External">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={img05System14External} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--basic-spacing\/module-2-\(8\),8px)] items-center min-w-px pr-[var(--basic-spacing\/module-4-\(16\),16px)] relative" data-node-id="4320:22012" data-name="v-dropdown-item">
+                <div className="bg-[#f0f1f4] content-stretch flex items-center justify-center max-h-[40px] max-w-[40px] min-h-[40px] min-w-[40px] overflow-clip relative rounded-[var(--content\/radius\/12,12px)] shrink-0" data-node-id="4320:22013" data-name="v-dropdown-item-item">
+                  <div className="relative rounded-[12px] shrink-0 size-[40px]" data-node-id="I4320:22013;4410:77374" data-name="IMG">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[12px] size-full" src={imgImg} />
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0" data-node-id="4320:22014">
+                  <div className="content-stretch flex items-center relative shrink-0" data-node-id="4320:22015" data-name="cotnent-section">
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--component\/fields\/dropdown-list\/item\/text\/label\/enabled,#202028)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4320:22016">
+                      <p className="leading-none text-[14px]">Остафьева</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex gap-[4px] h-[16px] items-center relative shrink-0" data-node-id="4320:22017" data-name="v-link">
+                    <div className="content-stretch flex h-[16px] items-center relative shrink-0" data-node-id="I4320:22017;4622:14763" data-name="Label wrapper">
+                      <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--component\/links\/link\/primary\/enabled,#007bfc)] text-[length:var(--font-size\/16,16px)] tracking-[var(--letter-spacing\/label\/16,-0.24px)] whitespace-nowrap" data-node-id="I4320:22017;259:331">
+                        <p className="leading-none">{` Сравнить`}</p>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex items-center relative shrink-0 w-[16px]" data-node-id="I4320:22017;4622:14711" data-name="Right icon wrapper">
+                      <div className="aspect-[24/24] flex-[1_0_0] min-w-px relative" data-node-id="I4320:22017;259:325" data-name="05. System / 14. External">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={img05System14External} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div className="content-stretch flex flex-[1_0_0] gap-[var(--basic-spacing\/module-2-\(8\),8px)] items-center min-w-px pr-[var(--basic-spacing\/module-4-\(16\),16px)] relative" data-node-id="4320:22018" data-name="v-dropdown-item">
+                <div className="bg-[#f0f1f4] content-stretch flex items-center justify-center max-h-[40px] max-w-[40px] min-h-[40px] min-w-[40px] overflow-clip relative rounded-[var(--content\/radius\/12,12px)] shrink-0" data-node-id="4320:22019" data-name="v-dropdown-item-item">
+                  <div className="relative rounded-[12px] shrink-0 size-[40px]" data-node-id="I4320:22019;4410:77374" data-name="IMG">
+                    <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[12px] size-full" src={imgImg} />
+                  </div>
+                </div>
+                <div className="content-stretch flex flex-col gap-[8px] items-start justify-center relative shrink-0" data-node-id="4320:22020">
+                  <div className="content-stretch flex items-center relative shrink-0" data-node-id="4320:22021" data-name="cotnent-section">
+                    <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] justify-center leading-[0] overflow-hidden relative shrink-0 text-[color:var(--component\/fields\/dropdown-list\/item\/text\/label\/enabled,#202028)] text-[length:var(--font-size\/14,14px)] text-ellipsis tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="4320:22022">
+                      <p className="leading-none text-[14px]">Пригород Лесное</p>
+                    </div>
+                  </div>
+                  <div className="content-stretch flex gap-[4px] h-[16px] items-center relative shrink-0" data-node-id="4320:22023" data-name="v-link">
+                    <div className="content-stretch flex h-[16px] items-center relative shrink-0" data-node-id="I4320:22023;4622:14763" data-name="Label wrapper">
+                      <div className="[word-break:break-word] flex flex-col font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] justify-center leading-[0] relative shrink-0 text-[color:var(--component\/links\/link\/primary\/enabled,#007bfc)] text-[length:var(--font-size\/16,16px)] tracking-[var(--letter-spacing\/label\/16,-0.24px)] whitespace-nowrap" data-node-id="I4320:22023;259:331">
+                        <p className="leading-none">{` Сравнить`}</p>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex items-center relative shrink-0 w-[16px]" data-node-id="I4320:22023;4622:14711" data-name="Right icon wrapper">
+                      <div className="aspect-[24/24] flex-[1_0_0] min-w-px relative" data-node-id="I4320:22023;259:325" data-name="05. System / 14. External">
+                        <img alt="" className="absolute block inset-0 max-w-none size-full" src={img05System14External} />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="absolute bg-[var(--layout\/bg\/default,white)] content-stretch drop-shadow-[4px_2px_9px_var(--layout\/drop-shadow\/menu\/effect-2,rgba(0,0,0,0.04)),0px_0px_1px_var(--layout\/drop-shadow\/menu\/effect-1,rgba(0,0,0,0.06))] flex gap-[4px] items-start left-[178px] p-[8px] rounded-[var(--content\/radius\/ellipse,999px)] top-[776px]" data-node-id="4320:22024" data-name="butttons">
+            <div className="backdrop-blur-[10px] bg-[var(--component\/buttons\/accent\/secondary\/bg\/enabled,rgba(0,123,252,0.1))] content-stretch flex gap-[8px] h-[40px] items-center justify-center max-h-[40px] min-h-[40px] px-[16px] py-[12px] relative rounded-[var(--content\/radius\/ellipse,999px)] shrink-0 w-[160px]" data-node-id="I4320:22024;4292:24108" data-name="v-button">
+              <div className="content-stretch flex h-[16px] items-center justify-center relative shrink-0" data-node-id="I4320:22024;4292:24108;3599:7447" data-name="Label wrapper">
+                <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/buttons\/accent\/secondary\/text-and-icons\/enabled,#007bfc)] text-[length:var(--font-size\/14,14px)] text-center tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4320:22024;4292:24108;141:29011">
+                  Назад
+                </p>
+              </div>
+            </div>
+            <div className="backdrop-blur-[10px] bg-[var(--component\/buttons\/accent\/primary\/bg\/enabled,#007bfc)] content-stretch flex gap-[8px] h-[40px] items-center justify-center max-h-[40px] min-h-[40px] px-[16px] py-[12px] relative rounded-[var(--content\/radius\/ellipse,999px)] shrink-0 w-[160px]" data-node-id="I4320:22024;4292:24109" data-name="v-button">
+              <div className="content-stretch flex h-[16px] items-center justify-center relative shrink-0" data-node-id="I4320:22024;4292:24109;3599:7347" data-name="Label wrapper">
+                <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/buttons\/accent\/primary\/text-and-icons\/enabled,white)] text-[length:var(--font-size\/14,14px)] text-center tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4320:22024;4292:24109;141:27981">
+                  Дальше по запросу
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="bg-[var(--layout\/bg\/default,white)] content-stretch flex gap-[4px] items-start p-[8px] relative rounded-[var(--content\/radius\/ellipse,999px)] shrink-0" data-node-id="4320:22025" data-name="butttons">
+            <div className="backdrop-blur-[10px] bg-[var(--component\/buttons\/accent\/secondary\/bg\/enabled,rgba(0,123,252,0.1))] content-stretch flex gap-[8px] h-[40px] items-center justify-center max-h-[40px] min-h-[40px] px-[16px] py-[12px] relative rounded-[var(--content\/radius\/ellipse,999px)] shrink-0 w-[160px]" data-node-id="I4320:22025;4292:24108" data-name="v-button">
+              <div className="content-stretch flex h-[16px] items-center justify-center relative shrink-0" data-node-id="I4320:22025;4292:24108;3599:7447" data-name="Label wrapper">
+                <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/buttons\/accent\/secondary\/text-and-icons\/enabled,#007bfc)] text-[length:var(--font-size\/14,14px)] text-center tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4320:22025;4292:24108;141:29011">
+                  Назад
+                </p>
+              </div>
+            </div>
+            <div className="backdrop-blur-[10px] bg-[var(--component\/buttons\/accent\/primary\/bg\/enabled,#007bfc)] content-stretch flex gap-[8px] h-[40px] items-center justify-center max-h-[40px] min-h-[40px] px-[16px] py-[12px] relative rounded-[var(--content\/radius\/ellipse,999px)] shrink-0 w-[160px]" data-node-id="I4320:22025;4292:24109" data-name="v-button">
+              <div className="content-stretch flex h-[16px] items-center justify-center relative shrink-0" data-node-id="I4320:22025;4292:24109;3599:7347" data-name="Label wrapper">
+                <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/buttons\/accent\/primary\/text-and-icons\/enabled,white)] text-[length:var(--font-size\/14,14px)] text-center tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4320:22025;4292:24109;141:27981">
+                  Начать показ
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="bg-[var(--layout\/bg\/default,white)] content-stretch flex flex-[1_0_0] flex-col h-full items-center min-w-px overflow-clip relative rounded-[var(--content\/radius\/28,28px)] z-[1]" data-node-id="4320:22026" data-name="content-section">
+          <div className="bg-[var(--layout\/bg\/default,white)] content-stretch flex flex-col gap-[16px] items-start justify-center overflow-clip p-[20px] relative shrink-0 w-full" data-node-id="4320:22027" data-name="v-headline">
+            <div className="content-stretch flex flex-col gap-[12px] items-start relative shrink-0" data-node-id="4320:22028">
+              <div className="content-stretch flex flex-col gap-[8px] items-start relative shrink-0" data-node-id="4322:22380">
+                <div className="bg-[var(--component\/info\/tag\/accent\/secondary\/bg\/bg,rgba(0,123,252,0.1))] content-stretch flex gap-[4px] h-[24px] items-center justify-center max-h-[24px] min-h-[24px] p-[8px] relative rounded-[var(--content\/radius\/8,8px)] shrink-0" data-node-id="4320:22029" data-name="v-tag">
+                  <div className="content-stretch flex h-[14px] items-center justify-center relative shrink-0" data-node-id="I4320:22029;4155:412" data-name="Label wrapper">
+                    <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/info\/tag\/accent\/secondary\/text\/label,#007bfc)] text-[length:var(--font-size\/12,12px)] text-center tracking-[var(--letter-spacing\/label\/12,-0.12px)] whitespace-nowrap" data-node-id="I4320:22029;279:2073">
+                      Видит клиент
+                    </p>
+                  </div>
+                </div>
+                <div className="[word-break:break-word] content-stretch flex font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] gap-[8px] items-end relative shrink-0 whitespace-nowrap" data-node-id="4322:22379">
+                  <p className="font-[var(--font-style\/heading,normal)] leading-[1.16] relative shrink-0 text-[color:var(--layout\/content\/text\/title-main,#202028)] text-[length:var(--font-size\/20,20px)] tracking-[var(--letter-spacing\/heading\/20,-0.5px)]" data-node-id="4320:22030">
+                    Эко Бунино
+                  </p>
+                  <p className="font-[var(--font-style\/medium,normal)] leading-[1.4] overflow-hidden relative shrink-0 text-[16px] text-[color:var(--layout\/content\/text\/description,#8b8da5)] text-ellipsis tracking-[var(--letter-spacing\/paragraph\/16,-0.24px)]" data-node-id="4320:22031">
+                    Новая Москва, проспект Куприна
+                  </p>
+                </div>
+              </div>
+              <div className="bg-[var(--layout\/bg\/default,white)] content-center flex flex-wrap gap-[8px] items-center relative shrink-0" data-node-id="4322:22343" data-name="Meta">
+                <div className="content-stretch flex items-center relative shrink-0" data-node-id="4322:22344" data-name="metro">
+                  <div className="content-stretch flex gap-[4px] items-center relative shrink-0" data-node-id="4322:22345" data-name="Метро">
+                    <div className="content-stretch flex gap-[6px] items-center relative shrink-0" data-node-id="4322:22346">
+                      <VTagSpecial className="bg-[var(--component\/info\/special-tag\/special-mcd-2\/bg\/bg,#ea4184)] content-stretch flex items-center justify-center max-h-[24px] min-h-[24px] px-[8px] py-[5px] relative rounded-[var(--content\/radius\/8,8px)] shrink-0" />
+                      <div className="[word-break:break-word] flex flex-col font-['CoFo_Sans:Medium'] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-[color:var(--layout\/content\/text\/title-main,#202028)] tracking-[-0.24px] whitespace-nowrap" data-node-id="4322:22348">
+                        <p className="leading-[1.5]">Название станции метро</p>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex gap-[2px] items-center relative shrink-0" data-node-id="4322:22349">
+                      <div className="relative shrink-0 size-[20px]" data-node-id="4322:22350" data-name="icon">
+                        <div className="absolute inset-0 overflow-clip" data-node-id="I4322:22350;15343:49413" data-name="Walk">
+                          <div className="absolute inset-[9.52%_24.96%]" data-node-id="I4322:22350;15343:49413;12994:28299">
+                            <div className="absolute inset-[0_-2.78%_-2.92%_-7.01%]">
+                              <img alt="" className="block max-w-none size-full" src={imgGroup25769} />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div className="[word-break:break-word] flex flex-col font-['CoFo_Sans:Medium'] justify-end leading-[0] not-italic relative shrink-0 text-[16px] text-[color:var(--colors\/base\/invert\/500,#8b8da5)] tracking-[-0.24px] whitespace-nowrap" data-node-id="4322:22351">
+                        <p className="leading-[1.5]">{`7 мин. `}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div className="content-stretch flex gap-[8px] items-center relative shrink-0" data-node-id="4322:22352" data-name="metro">
+                  <div className="h-[20px] relative shrink-0 w-[4px]" data-node-id="4322:22353" data-name="divider-dot">
+                    <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgDividerDot} />
+                  </div>
+                  <div className="content-stretch flex gap-[4px] h-[20px] items-center relative shrink-0" data-node-id="4322:22355" data-name="Метро">
+                    <div className="content-stretch flex gap-[6px] h-full items-center relative shrink-0" data-node-id="4322:22356">
+                      <VMarkMetro className="relative shrink-0 size-[16px]" />
+                      <div className="[word-break:break-word] flex flex-col font-['CoFo_Sans:Medium'] justify-center leading-[0] not-italic relative shrink-0 text-[16px] text-[color:var(--layout\/content\/text\/title-main,#202028)] tracking-[-0.24px] whitespace-nowrap" data-node-id="4322:22358">
+                        <p className="leading-[1.5]">Название станции метро</p>
+                      </div>
+                    </div>
+                    <div className="content-stretch flex gap-[2px] items-center relative shrink-0" data-node-id="4322:22359">
+                      <div className="relative shrink-0 size-[20px]" data-node-id="4322:22360" data-name="icon">
+                        <div className="absolute inset-0 overflow-clip" data-node-id="I4322:22360;15343:49413" data-name="Walk">
+                          <div className="absolute inset-[9.52%_24.96%]" data-node-id="I4322:22360;15343:49413;12994:28299">
+                            <div className="absolute inset-[0_-2.78%_-2.92%_-7.01%]">
+                              <img alt="" className="block max-w-none size-full" src={imgGroup25769} />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div className="[word-break:break-word] flex flex-col font-['CoFo_Sans:Medium'] justify-end leading-[0] not-italic relative shrink-0 text-[16px] text-[color:var(--colors\/base\/invert\/500,#8b8da5)] tracking-[-0.24px] whitespace-nowrap" data-node-id="4322:22361">
+                        <p className="leading-[1.5]">{`20 мин. `}</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Regular')] font-[var(--font-style\/regular,normal)] leading-[1.4] min-w-full relative shrink-0 text-[color:var(--layout\/content\/text\/text,#363744)] text-[length:var(--font-size\/16,16px)] tracking-[var(--letter-spacing\/paragraph\/16,-0.24px)] w-[min-content] whitespace-pre-wrap" data-node-id="4320:22032">{`Многогранность природы стала вдохновением для создания «Эко Бунино» — готового квартала, с трёх сторон окружённого лесом. В квартале уже работают магазины, кофейни, школа и детские сады, открыты игровой парк  горкой-слоном и ледовая арена со школой фигурного катания. В будущем появятся новые школы и детские сады.`}</p>
+            <div className="content-stretch flex items-start relative shrink-0" data-node-id="4320:22033">
+              <div className="backdrop-blur-[10px] bg-[var(--component\/buttons\/neutral\/secondary\/bg\/enabled,#f0f1f4)] content-stretch flex gap-[8px] h-[32px] items-center justify-center max-h-[32px] min-h-[32px] min-w-[48px] px-[12px] relative rounded-[var(--content\/radius\/ellipse,999px)] shrink-0" data-node-id="4320:22034" data-name="v-button">
+                <div className="content-stretch flex h-[16px] items-center justify-center relative shrink-0" data-node-id="I4320:22034;4487:9556" data-name="Label wrapper">
+                  <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-none relative shrink-0 text-[color:var(--component\/buttons\/neutral\/secondary\/text-and-icons\/enabled,#202028)] text-[length:var(--font-size\/14,14px)] text-center tracking-[var(--letter-spacing\/label\/14,-0.14px)] whitespace-nowrap" data-node-id="I4320:22034;4487:9557">
+                    Открыть страницу проекта
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="content-stretch flex flex-[1_0_0] flex-col gap-[8px] items-start min-h-px pb-[20px] px-[20px] relative w-full" data-node-id="4320:22035" data-name="content section">
+            <div className="flex-[1_0_0] min-h-px relative rounded-[20px] w-full" data-node-id="4320:22036" data-name="image">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[20px] size-full" src={imgImage} />
+            </div>
+            <div className="absolute bg-gradient-to-t content-stretch flex flex-col flex-wrap from-[rgba(37,37,56,0)] gap-x-[12px] items-start justify-end left-[20px] p-[16px] rounded-tl-[20px] rounded-tr-[20px] to-[rgba(37,37,56,0.6)] top-0 w-[892px]" data-node-id="4320:22037">
+              <div className="content-center flex flex-wrap gap-[4px] items-center relative self-stretch shrink-0" data-node-id="4320:22038">
+                <div className="backdrop-blur-[10px] bg-[var(--component\/info\/tag\/neutral\/secondary\/bg\/bg,rgba(32,32,40,0.4))] content-stretch flex gap-[4px] items-center justify-center px-[16px] py-[12px] relative rounded-[20px] shrink-0" data-node-id="4320:22039" data-name="tag">
+                  <div className="content-stretch flex h-[14px] items-center justify-center relative shrink-0" data-node-id="I4320:22039;4311:18035" data-name="Label wrapper">
+                    <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-[1.4] relative shrink-0 text-[color:var(--colors\/base\/000,white)] text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/paragraph\/14,-0.14px)] whitespace-nowrap" data-node-id="I4320:22039;4311:18036">
+                      Ключевое УТП
+                    </p>
+                  </div>
+                </div>
+                <div className="backdrop-blur-[10px] bg-[var(--component\/info\/tag\/neutral\/secondary\/bg\/bg,rgba(32,32,40,0.4))] content-stretch flex gap-[4px] items-center justify-center px-[16px] py-[12px] relative rounded-[20px] shrink-0" data-node-id="4320:22040" data-name="tag">
+                  <div className="content-stretch flex h-[14px] items-center justify-center relative shrink-0" data-node-id="I4320:22040;4311:18035" data-name="Label wrapper">
+                    <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-[1.4] relative shrink-0 text-[color:var(--colors\/base\/000,white)] text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/paragraph\/14,-0.14px)] whitespace-nowrap" data-node-id="I4320:22040;4311:18036">
+                      Ключевое УТП
+                    </p>
+                  </div>
+                </div>
+                <div className="backdrop-blur-[10px] bg-[var(--component\/info\/tag\/neutral\/secondary\/bg\/bg,rgba(32,32,40,0.4))] content-stretch flex gap-[4px] items-center justify-center px-[16px] py-[12px] relative rounded-[20px] shrink-0" data-node-id="4320:22041" data-name="tag">
+                  <div className="content-stretch flex h-[14px] items-center justify-center relative shrink-0" data-node-id="I4320:22041;4311:18035" data-name="Label wrapper">
+                    <p className="[word-break:break-word] font-[family-name:var(--font-family\/base,'CoFo_Sans:Medium')] font-[var(--font-style\/medium,normal)] leading-[1.4] relative shrink-0 text-[color:var(--colors\/base\/000,white)] text-[length:var(--font-size\/14,14px)] tracking-[var(--letter-spacing\/paragraph\/14,-0.14px)] whitespace-nowrap" data-node-id="I4320:22041;4311:18036">
+                      Ключевое УТП
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,1385 @@
+{
+  "method": "role + format + relevance threshold; abstain allowed",
+  "results": [
+    {
+      "brief_id": "H01",
+      "selected": [
+        {
+          "id": "ED01",
+          "card": {
+            "id": "ED01",
+            "copy": {
+              "text": "Представьте утро в поездке, которую давно откладывали. Вам хочется пройти новый маршрут, побыть рядом с близкими или наконец остаться наедине с собой. Начнем с того, ради чего вы отправляетесь в путь. Тогда станет понятнее, какие места стоит включить в поездку, а какие можно спокойно оставить на другой раз.",
+              "title": "Сначала представим результат",
+              "captions": [
+                "Пройти новый маршрут",
+                "Побыть рядом",
+                "Выбрать свой темп"
+              ],
+              "manager_cue": "Ради чего вам сейчас хочется поехать?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "opening",
+              "unknown",
+              "выбор путешествия"
+            ],
+            "stage": "opening",
+            "title": "Сначала представим результат",
+            "before": null,
+            "family": "ED01",
+            "format": "opening",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Представьте утро в поездке, которую давно откладывали. Вам хочется пройти новый маршрут, побыть рядом с близкими или наконец остаться наедине с собой. Начнем с того, ради чего вы отправляетесь в путь. Тогда станет понятнее, какие места стоит включить в поездку, а какие можно спокойно оставить на другой раз.",
+            "analysis": "Открытие признает разные мотивы, приглашает представить опыт и оставляет выбор человеку.",
+            "approval": "not_team_approved",
+            "audience": "unknown",
+            "technique": "Открытие признает разные мотивы, приглашает представить опыт и оставляет выбор человеку.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://tilda.education/articles-brand-storytelling"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03278688524590164,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.14181205120459994
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ED02",
+          "card": {
+            "id": "ED02",
+            "copy": {
+              "text": "Кто-то приходит в мастерскую, чтобы сделать первый предмет своими руками. Кто-то хочет освоить прием, который давно не получается. А кому-то нужен вечер, когда можно отложить телефон и заняться одним делом. Расскажите, с чем пришли вы. С этого и начнем выбирать занятие.",
+              "title": "У каждого свое первое занятие",
+              "captions": [
+                "Попробовать впервые",
+                "Освоить новый прием",
+                "Уделить время своему делу"
+              ],
+              "manager_cue": "Что вам хотелось бы получить от первого занятия?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "opening",
+              "unknown",
+              "выбор мастерской"
+            ],
+            "stage": "opening",
+            "title": "У каждого свое первое занятие",
+            "before": null,
+            "family": "ED02",
+            "format": "opening",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Кто-то приходит в мастерскую, чтобы сделать первый предмет своими руками. Кто-то хочет освоить прием, который давно не получается. А кому-то нужен вечер, когда можно отложить телефон и заняться одним делом. Расскажите, с чем пришли вы. С этого и начнем выбирать занятие.",
+            "analysis": "Интерес создается через узнаваемые ситуации без общей обещанной выгоды для всех.",
+            "approval": "not_team_approved",
+            "audience": "unknown",
+            "technique": "Интерес создается через узнаваемые ситуации без общей обещанной выгоды для всех.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://tilda.education/articles-brand-storytelling"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03225806451612903,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.14329173761109937
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "opening",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H02",
+      "selected": [
+        {
+          "id": "ED03",
+          "card": {
+            "id": "ED03",
+            "copy": {
+              "text": "Вещь должна подходить не только комнате, но и вашему дню. Поэтому начнем с того, как вы будете ею пользоваться. Затем сравним форму, материалы и условия заказа. Так каждое решение будет связано с вашей задачей, а не с самым эффектным образцом в каталоге.",
+              "title": "От идеи до вещи, которой пользуются",
+              "captions": [
+                "От привычки к форме",
+                "От материала к условиям заказа"
+              ],
+              "manager_cue": "С какой повседневной задачи начнем?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "company",
+              "general",
+              "компания изготовитель"
+            ],
+            "stage": "company",
+            "title": "От идеи до вещи, которой пользуются",
+            "before": null,
+            "family": "ED03",
+            "format": "company",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Вещь должна подходить не только комнате, но и вашему дню. Поэтому начнем с того, как вы будете ею пользоваться. Затем сравним форму, материалы и условия заказа. Так каждое решение будет связано с вашей задачей, а не с самым эффектным образцом в каталоге.",
+            "analysis": "Компания показывает свой способ помогать через последовательность действий, без списка наград.",
+            "approval": "not_team_approved",
+            "audience": "general",
+            "technique": "Компания показывает свой способ помогать через последовательность действий, без списка наград.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://bureau.ru/books/pishi/218"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03278688524590164,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.16381226891644718
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ED04",
+          "card": {
+            "id": "ED04",
+            "copy": {
+              "text": "Выбирать программу легче, когда понятно, где пригодится новый навык. На консультации свяжем содержание курса с вашей рабочей задачей, посмотрим пример задания и разберем условия обучения. После этого вы сможете решить, подходит ли вам такой способ учиться.",
+              "title": "Поможем разобраться до решения",
+              "captions": [
+                "Навык для вашей задачи",
+                "Пример до выбора программы"
+              ],
+              "manager_cue": "В какой рабочей ситуации вам сейчас не хватает этого навыка?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "company",
+              "general",
+              "выбор обучения"
+            ],
+            "stage": "company",
+            "title": "Поможем разобраться до решения",
+            "before": null,
+            "family": "ED04",
+            "format": "company",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Выбирать программу легче, когда понятно, где пригодится новый навык. На консультации свяжем содержание курса с вашей рабочей задачей, посмотрим пример задания и разберем условия обучения. После этого вы сможете решить, подходит ли вам такой способ учиться.",
+            "analysis": "Обещан понятный процесс консультации, а не гарантированный результат обучения.",
+            "approval": "not_team_approved",
+            "audience": "general",
+            "technique": "Обещан понятный процесс консультации, а не гарантированный результат обучения.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://mindbox.ru/journal/experts/crm-real-estate/"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03225806451612903,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.17768122883809
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "company",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H03",
+      "selected": [
+        {
+          "id": "ED05",
+          "card": {
+            "id": "ED05",
+            "copy": {
+              "text": "Вы рассказывали, что ищете занятие для двоих и хотите провести время вместе. Возьмем это за основу. Чтобы предложить подходящие варианты, осталось понять, какой вечер вам удобнее.",
+              "title": "Продолжим с того, что уже известно",
+              "captions": [
+                "Заняться одним делом вместе",
+                "Выбрать удобный вечер"
+              ],
+              "manager_cue": "Вы хотите прийти вдвоем. Какой вечер вам подойдет?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "known",
+              "known",
+              "подтверждение запроса"
+            ],
+            "stage": "known",
+            "title": "Продолжим с того, что уже известно",
+            "before": null,
+            "family": "ED05",
+            "format": "known",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Вы рассказывали, что ищете занятие для двоих и хотите провести время вместе. Возьмем это за основу. Чтобы предложить подходящие варианты, осталось понять, какой вечер вам удобнее.",
+            "analysis": "Известное отражено одной фразой; задан один вопрос, который меняет подбор.",
+            "approval": "not_team_approved",
+            "audience": "known",
+            "technique": "Известное отражено одной фразой; задан один вопрос, который меняет подбор.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://mindbox.ru/journal/cases/pik/"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03278688524590164,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.1492935001007899
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ED06",
+          "card": {
+            "id": "ED06",
+            "copy": {
+              "text": "Для вас важно возить инструмент на выездные работы. Значит, начнем с того, что должно поместиться в машине. Вы уже рассказали о поездках; теперь определим обязательный размер груза.",
+              "title": "Сохраним вашу задачу",
+              "captions": [
+                "Инструмент под вашу работу",
+                "Размер груза до выбора машины"
+              ],
+              "manager_cue": "Какой самый крупный предмет вы обычно берете с собой?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "known",
+              "known",
+              "уточнение параметра"
+            ],
+            "stage": "known",
+            "title": "Сохраним вашу задачу",
+            "before": null,
+            "family": "ED06",
+            "format": "known",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Для вас важно возить инструмент на выездные работы. Значит, начнем с того, что должно поместиться в машине. Вы уже рассказали о поездках; теперь определим обязательный размер груза.",
+            "analysis": "Повторная анкета заменена коротким подтверждением и одним содержательным уточнением.",
+            "approval": "not_team_approved",
+            "audience": "known",
+            "technique": "Повторная анкета заменена коротким подтверждением и одним содержательным уточнением.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://mindbox.ru/journal/cases/pik/"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03225806451612903,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.16840632777289333
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "known",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H04",
+      "selected": [
+        {
+          "id": "ED22",
+          "card": {
+            "id": "ED22",
+            "copy": {
+              "text": "Вы весь день занимались разными делами. Один возвращается с тренировки, другой заканчивает главу книги. На кухне встречаетесь за ужином и решаете, как провести оставшийся вечер. Свои занятия не мешают быть вместе: у них появляется общее продолжение.",
+              "title": "Встретиться после разных дней",
+              "captions": [
+                "Продолжить свое занятие",
+                "Встретиться за ужином"
+              ],
+              "manager_cue": "Вам ближе общий вечер или возможность сначала заняться своим делом?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "scenario",
+              "self",
+              "вечер двоих"
+            ],
+            "stage": "scenario",
+            "title": "Встретиться после разных дней",
+            "before": null,
+            "family": "ED22",
+            "format": "scenario",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Вы весь день занимались разными делами. Один возвращается с тренировки, другой заканчивает главу книги. На кухне встречаетесь за ужином и решаете, как провести оставшийся вечер. Свои занятия не мешают быть вместе: у них появляется общее продолжение.",
+            "analysis": "Сцена не сводит жизнь пары к единственному шаблону и не обещает характеристик комнаты.",
+            "approval": "not_team_approved",
+            "audience": "self",
+            "technique": "Сцена не сводит жизнь пары к единственному шаблону и не обещает характеристик комнаты.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://tilda.education/articles-brand-storytelling"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03278688524590164,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.12564313801491944
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ED08",
+          "card": {
+            "id": "ED08",
+            "copy": {
+              "text": "Вы раскладываете продукты для ужина. Один человек режет овощи, другой смешивает соус, ребенок выбирает тарелки. Не нужно делать одно и то же: у каждого есть своя часть общего дела. За столом разговор начинается еще до того, как подали ужин.",
+              "title": "Общее дело с разными ролями",
+              "captions": [
+                "Готовить рядом",
+                "Дать каждому свою роль",
+                "Продолжить разговор за столом"
+              ],
+              "manager_cue": "Что вам нравится делать вместе, когда день уже позади?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "scenario",
+              "family",
+              "семейное приготовление"
+            ],
+            "stage": "scenario",
+            "title": "Общее дело с разными ролями",
+            "before": null,
+            "family": "ED08",
+            "format": "scenario",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Вы раскладываете продукты для ужина. Один человек режет овощи, другой смешивает соус, ребенок выбирает тарелки. Не нужно делать одно и то же: у каждого есть своя часть общего дела. За столом разговор начинается еще до того, как подали ужин.",
+            "analysis": "Эмоция возникает из действия людей. Комфорт и свойства помещения не выдумываются.",
+            "approval": "not_team_approved",
+            "audience": "family",
+            "technique": "Эмоция возникает из действия людей. Комфорт и свойства помещения не выдумываются.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://bureau.ru/books/pishi/218"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03200204813108039,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.13810413153530787
+            },
+            "lexical": {
+              "rank": 3
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "scenario",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H05",
+      "selected": [
+        {
+          "id": "ED10",
+          "card": {
+            "id": "ED10",
+            "copy": {
+              "text": "Вы пришли на занятие с дорожной сумкой. В учебной сцене показаны гардероб, стойка регистрации и схема зала. Подписи помогают представить первые действия после входа; организационные условия проверяются отдельно.",
+              "title": "Подписи помогают увидеть пользу",
+              "captions": [
+                "Оставить верхнюю одежду",
+                "Уточнить, где начинается занятие",
+                "Найти нужный зал"
+              ],
+              "manager_cue": "Проверьте, что каждая подпись указывает на соответствующий объект."
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "caption",
+              "general",
+              "визуал прихода на занятие"
+            ],
+            "stage": "caption",
+            "title": "Подписи помогают увидеть пользу",
+            "before": null,
+            "family": "ED10",
+            "format": "caption",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Вы пришли на занятие с дорожной сумкой. В учебной сцене показаны гардероб, стойка регистрации и схема зала. Подписи помогают представить первые действия после входа; организационные условия проверяются отдельно.",
+            "analysis": "Видимый предмет, действие и смысл соединены без рекламной абстракции.",
+            "approval": "not_team_approved",
+            "audience": "general",
+            "technique": "Видимый предмет, действие и смысл соединены без рекламной абстракции.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://tilda.education/articles-how-to-create-presentation"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03278688524590164,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.1337000887036368
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ED09",
+          "card": {
+            "id": "ED09",
+            "copy": {
+              "text": "На столе открыта тетрадь, рядом стоит настольная лампа, у стены лежит сумка. Рабочее место можно рассмотреть через небольшой вечерний ритуал: достать нужное, записать мысль и спокойно закончить начатое.",
+              "title": "Предмет становится действием",
+              "captions": [
+                "Записать мысль, пока помните",
+                "Осветить страницу перед собой",
+                "Достать нужное из сумки"
+              ],
+              "manager_cue": "Сопоставьте подписи с видимыми предметами; условия освещения проверяются отдельно."
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "caption",
+              "general",
+              "визуал рабочего места"
+            ],
+            "stage": "caption",
+            "title": "Предмет становится действием",
+            "before": null,
+            "family": "ED09",
+            "format": "caption",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "На столе открыта тетрадь, рядом стоит настольная лампа, у стены лежит сумка. Рабочее место можно рассмотреть через небольшой вечерний ритуал: достать нужное, записать мысль и спокойно закончить начатое.",
+            "analysis": "Каждая подпись содержит действие и относится ровно к одному объекту, без неподтвержденной функции.",
+            "approval": "not_team_approved",
+            "audience": "general",
+            "technique": "Каждая подпись содержит действие и относится ровно к одному объекту, без неподтвержденной функции.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://tilda.education/articles-how-to-create-presentation"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03225806451612903,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.14265280961987925
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "caption",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H06",
+      "selected": [
+        {
+          "id": "ED11",
+          "card": {
+            "id": "ED11",
+            "copy": {
+              "text": "Аренда зала отвечает на вопрос, сколько стоит само пространство. Свет, техника и работа команды считаются отдельно, если нужны для вашей программы. Сначала определим, что должно произойти на мероприятии. Тогда в расчете останутся необходимые позиции, а не все возможные услуги сразу.",
+              "title": "Разложим решение на понятные части",
+              "captions": [
+                "Стоимость пространства",
+                "То, что нужно вашей программе"
+              ],
+              "manager_cue": "Что обязательно должно быть предусмотрено в программе?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "explanation",
+              "general",
+              "стоимость мероприятия"
+            ],
+            "stage": "explanation",
+            "title": "Разложим решение на понятные части",
+            "before": null,
+            "family": "ED11",
+            "format": "explanation",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Аренда зала отвечает на вопрос, сколько стоит само пространство. Свет, техника и работа команды считаются отдельно, если нужны для вашей программы. Сначала определим, что должно произойти на мероприятии. Тогда в расчете останутся необходимые позиции, а не все возможные услуги сразу.",
+            "analysis": "Сложное условие объяснено через разные вопросы, без суммы и давления.",
+            "approval": "not_team_approved",
+            "audience": "general",
+            "technique": "Сложное условие объяснено через разные вопросы, без суммы и давления.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://bureau.ru/books/pishi/218"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03252247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.15058448300730987
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ED12",
+          "card": {
+            "id": "ED12",
+            "copy": {
+              "text": "В одном предложении указана только доставка, в другом еще и сборка. Прежде чем сравнивать суммы, разложим оба варианта на одинаковые части. Так будет видно, за что вы платите и какие работы предстоит организовать отдельно.",
+              "title": "Сравнивать одно с одним",
+              "captions": [
+                "Что входит в предложение",
+                "Что нужно организовать отдельно"
+              ],
+              "manager_cue": "Для вас важно получить готовую вещь или сборку планируете сами?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "explanation",
+              "general",
+              "условия сервиса"
+            ],
+            "stage": "explanation",
+            "title": "Сравнивать одно с одним",
+            "before": null,
+            "family": "ED12",
+            "format": "explanation",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "В одном предложении указана только доставка, в другом еще и сборка. Прежде чем сравнивать суммы, разложим оба варианта на одинаковые части. Так будет видно, за что вы платите и какие работы предстоит организовать отдельно.",
+            "analysis": "Появляется конкретное действие для решения; обещаний выгодной цены нет.",
+            "approval": "not_team_approved",
+            "audience": "general",
+            "technique": "Появляется конкретное действие для решения; обещаний выгодной цены нет.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://mindbox.ru/journal/experts/crm-real-estate/"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03252247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.1350664834697891
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "explanation",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H07",
+      "selected": [
+        {
+          "id": "ED13",
+          "card": {
+            "id": "ED13",
+            "copy": {
+              "text": "По описанию действительно трудно понять, подойдет ли вам такой формат. Возьмем одну вашу рабочую задачу и посмотрим пример упражнения. Вы увидите, как устроена работа, и сможете решить, хочется ли продолжать в таком темпе.",
+              "title": "Сначала попробуем на вашей задаче",
+              "captions": [
+                "Одна знакомая задача",
+                "Пример работы до решения"
+              ],
+              "manager_cue": "Какую из ваших задач возьмем для примера?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "objection",
+              "general",
+              "сомнение в программе"
+            ],
+            "stage": "objection",
+            "title": "Сначала попробуем на вашей задаче",
+            "before": null,
+            "family": "ED13",
+            "format": "objection",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "По описанию действительно трудно понять, подойдет ли вам такой формат. Возьмем одну вашу рабочую задачу и посмотрим пример упражнения. Вы увидите, как устроена работа, и сможете решить, хочется ли продолжать в таком темпе.",
+            "analysis": "Сомнение принято; следующий шаг дает опыт проверки, без спора и общей похвалы.",
+            "approval": "not_team_approved",
+            "audience": "general",
+            "technique": "Сомнение принято; следующий шаг дает опыт проверки, без спора и общей похвалы.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://bureau.ru/books/pishi/218"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03252247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.15970894921470669
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ED14",
+          "card": {
+            "id": "ED14",
+            "copy": {
+              "text": "Красивой фотографии недостаточно, чтобы понять, удобно ли будет пользоваться вещью. Начнем с действия, которое вы повторяете каждый день: покажите, что должно получаться без лишних движений. На образце проверим именно это, а затем вернемся к остальным деталям.",
+              "title": "Важное условие проверим первым",
+              "captions": [
+                "Ваше обычное действие",
+                "Проверка на образце"
+              ],
+              "manager_cue": "Какое действие для вас важнее всего проверить?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "objection",
+              "general",
+              "сомнение в удобстве вещи"
+            ],
+            "stage": "objection",
+            "title": "Важное условие проверим первым",
+            "before": null,
+            "family": "ED14",
+            "format": "objection",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Красивой фотографии недостаточно, чтобы понять, удобно ли будет пользоваться вещью. Начнем с действия, которое вы повторяете каждый день: покажите, что должно получаться без лишних движений. На образце проверим именно это, а затем вернемся к остальным деталям.",
+            "analysis": "Уважительный ответ превращает сомнение в одну понятную проверку.",
+            "approval": "not_team_approved",
+            "audience": "general",
+            "technique": "Уважительный ответ превращает сомнение в одну понятную проверку.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://bureau.ru/books/pishi/218"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03252247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.13043275864215398
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "objection",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H08",
+      "selected": [
+        {
+          "id": "ED15",
+          "card": {
+            "id": "ED15",
+            "copy": {
+              "text": "Сейчас вам нужен инструмент для домашних проектов. Возможная работа на заказ пока остается планом. Выберем то, чем удобно пользоваться сегодня, а запас для будущих задач обсудим отдельно. Необязательно оплачивать все возможные сценарии сразу.",
+              "title": "Главная задача остается главной",
+              "captions": [
+                "Для ваших проектов сейчас",
+                "Будущие задачи отдельно"
+              ],
+              "manager_cue": "Нужно ли учитывать работу на заказ уже при этом выборе?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "crossgoal",
+              "self",
+              "сегодня и будущий план"
+            ],
+            "stage": "crossgoal",
+            "title": "Главная задача остается главной",
+            "before": null,
+            "family": "ED15",
+            "format": "crossgoal",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Сейчас вам нужен инструмент для домашних проектов. Возможная работа на заказ пока остается планом. Выберем то, чем удобно пользоваться сегодня, а запас для будущих задач обсудим отдельно. Необязательно оплачивать все возможные сценарии сразу.",
+            "analysis": "Будущее учитывается как возможность; оно не подменяет подтвержденную сегодняшнюю цель.",
+            "approval": "not_team_approved",
+            "audience": "self",
+            "technique": "Будущее учитывается как возможность; оно не подменяет подтвержденную сегодняшнюю цель.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://mindbox.ru/journal/cases/pik/"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03252247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.16420344986348567
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ED16",
+          "card": {
+            "id": "ED16",
+            "copy": {
+              "text": "Вы выбираете абонемент для себя и хотите заниматься по вечерам. Возможно, через несколько месяцев изменится рабочий график. Начнем с привычного режима, затем посмотрим, какие условия важны на случай перемен. Так будущий план не помешает выбрать то, что нужно сейчас.",
+              "title": "Оставить место переменам",
+              "captions": [
+                "Удобный режим сегодня",
+                "Условия на случай перемен"
+              ],
+              "manager_cue": "Что при смене графика будет для вас самым важным?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "crossgoal",
+              "self",
+              "возможная смена привычки"
+            ],
+            "stage": "crossgoal",
+            "title": "Оставить место переменам",
+            "before": null,
+            "family": "ED16",
+            "format": "crossgoal",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Вы выбираете абонемент для себя и хотите заниматься по вечерам. Возможно, через несколько месяцев изменится рабочий график. Начнем с привычного режима, затем посмотрим, какие условия важны на случай перемен. Так будущий план не помешает выбрать то, что нужно сейчас.",
+            "analysis": "Условный сценарий не объявляется случившимся; вопрос помогает уточнить только существенное.",
+            "approval": "not_team_approved",
+            "audience": "self",
+            "technique": "Условный сценарий не объявляется случившимся; вопрос помогает уточнить только существенное.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://mindbox.ru/journal/cases/pik/"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03252247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.14893110635158724
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "crossgoal",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H09",
+      "selected": [
+        {
+          "id": "ED21",
+          "card": {
+            "id": "ED21",
+            "copy": {
+              "text": "Гость возвращается в комнату после долгой прогулки. Он убирает куртку, ставит чайник и достает книгу, на которую днем не хватило времени. Вечер складывается из простых действий: привести вещи в порядок, поужинать и заняться своим делом.",
+              "title": "Вернуться к своему занятию",
+              "captions": [
+                "Убрать вещи после прогулки",
+                "Приготовить себе чай",
+                "Вернуться к книге"
+              ],
+              "manager_cue": "Что гостю важно предусмотреть для такого вечера?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "scenario",
+              "rent",
+              "учебный вечер гостя"
+            ],
+            "stage": "scenario",
+            "title": "Вернуться к своему занятию",
+            "before": null,
+            "family": "ED21",
+            "format": "scenario",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Гость возвращается в комнату после долгой прогулки. Он убирает куртку, ставит чайник и достает книгу, на которую днем не хватило времени. Вечер складывается из простых действий: привести вещи в порядок, поужинать и заняться своим делом.",
+            "analysis": "Эпизод рассматривает опыт пользователя пространства, без экономических обещаний владельцу.",
+            "approval": "not_team_approved",
+            "audience": "rent",
+            "technique": "Эпизод рассматривает опыт пользователя пространства, без экономических обещаний владельцу.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://tilda.education/articles-brand-storytelling"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03252247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.14669339180231278
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        },
+        {
+          "id": "ED22",
+          "card": {
+            "id": "ED22",
+            "copy": {
+              "text": "Вы весь день занимались разными делами. Один возвращается с тренировки, другой заканчивает главу книги. На кухне встречаетесь за ужином и решаете, как провести оставшийся вечер. Свои занятия не мешают быть вместе: у них появляется общее продолжение.",
+              "title": "Встретиться после разных дней",
+              "captions": [
+                "Продолжить свое занятие",
+                "Встретиться за ужином"
+              ],
+              "manager_cue": "Вам ближе общий вечер или возможность сначала заняться своим делом?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "scenario",
+              "self",
+              "вечер двоих"
+            ],
+            "stage": "scenario",
+            "title": "Встретиться после разных дней",
+            "before": null,
+            "family": "ED22",
+            "format": "scenario",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Вы весь день занимались разными делами. Один возвращается с тренировки, другой заканчивает главу книги. На кухне встречаетесь за ужином и решаете, как провести оставшийся вечер. Свои занятия не мешают быть вместе: у них появляется общее продолжение.",
+            "analysis": "Сцена не сводит жизнь пары к единственному шаблону и не обещает характеристик комнаты.",
+            "approval": "not_team_approved",
+            "audience": "self",
+            "technique": "Сцена не сводит жизнь пары к единственному шаблону и не обещает характеристик комнаты.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://tilda.education/articles-brand-storytelling"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03252247488101534,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.16381161865764204
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "scenario",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H10",
+      "selected": [
+        {
+          "id": "ED17",
+          "card": {
+            "id": "ED17",
+            "copy": {
+              "text": "Теперь понятно: возможность работать с большим материалом важнее компактного размера станка. Сохраним то, что вы уже рассказали, и сравним варианты по этому условию. Так не придется заново проходить весь выбор.",
+              "title": "Повернем разговор вслед за вашей задачей",
+              "captions": [
+                "Размер рабочей поверхности",
+                "Место для станка"
+              ],
+              "manager_cue": "Правильно понимаю, начнем с рабочей поверхности?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "segmentation",
+              "known",
+              "смена приоритета"
+            ],
+            "stage": "segmentation",
+            "title": "Повернем разговор вслед за вашей задачей",
+            "before": null,
+            "family": "ED17",
+            "format": "segmentation",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Теперь понятно: возможность работать с большим материалом важнее компактного размера станка. Сохраним то, что вы уже рассказали, и сравним варианты по этому условию. Так не придется заново проходить весь выбор.",
+            "analysis": "Новый приоритет подтвержден и связан с ближайшим сравнением; предыдущий контекст сохраняется.",
+            "approval": "not_team_approved",
+            "audience": "known",
+            "technique": "Новый приоритет подтвержден и связан с ближайшим сравнением; предыдущий контекст сохраняется.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://mindbox.ru/journal/cases/pik/"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.01639344262295082,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.1644000713109709
+            }
+          }
+        },
+        {
+          "id": "ED18",
+          "card": {
+            "id": "ED18",
+            "copy": {
+              "text": "Если вы хотите освоить новое дело, начнем с занятия для первого опыта. Если уже занимаетесь, посмотрим программу, где можно доработать свой прием. Не будем сравнивать все подряд: выберем путь, с которого вам полезно начать.",
+              "title": "Разные способы начать",
+              "captions": [
+                "Попробовать новое дело",
+                "Продолжить начатое"
+              ],
+              "manager_cue": "Вы выбираете первое занятие или хотите развить то, что уже умеете?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "segmentation",
+              "unknown",
+              "выбор опыта"
+            ],
+            "stage": "segmentation",
+            "title": "Разные способы начать",
+            "before": null,
+            "family": "ED18",
+            "format": "segmentation",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Если вы хотите освоить новое дело, начнем с занятия для первого опыта. Если уже занимаетесь, посмотрим программу, где можно доработать свой прием. Не будем сравнивать все подряд: выберем путь, с которого вам полезно начать.",
+            "analysis": "Маршруты названы через стартовую ситуацию человека, без внутренних терминов сегментации.",
+            "approval": "not_team_approved",
+            "audience": "unknown",
+            "technique": "Маршруты названы через стартовую ситуацию человека, без внутренних терминов сегментации.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://mindbox.ru/journal/experts/crm-real-estate/"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.016129032258064516,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.2124252084620356
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "segmentation",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H11",
+      "selected": [
+        {
+          "id": "ED19",
+          "card": {
+            "id": "ED19",
+            "copy": {
+              "text": "С маршрутом поездки определились. Теперь посмотрим саму программу: сколько времени вы будете проводить в дороге, где сможете остановиться и что останется на свободный вечер. Примерим выбранный темп к обычному дню путешествия.",
+              "title": "Теперь посмотрим, как это устроено внутри",
+              "captions": [
+                "От маршрута к одному дню",
+                "Место для свободного вечера"
+              ],
+              "manager_cue": "С какого дня программы начнем?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "transition",
+              "known",
+              "связка двух тем"
+            ],
+            "stage": "transition",
+            "title": "Теперь посмотрим, как это устроено внутри",
+            "before": null,
+            "family": "ED19",
+            "format": "transition",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "С маршрутом поездки определились. Теперь посмотрим саму программу: сколько времени вы будете проводить в дороге, где сможете остановиться и что останется на свободный вечер. Примерим выбранный темп к обычному дню путешествия.",
+            "analysis": "Переход опирается на уже принятое решение и открывает ближайшую содержательную тему.",
+            "approval": "not_team_approved",
+            "audience": "known",
+            "technique": "Переход опирается на уже принятое решение и открывает ближайшую содержательную тему.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://mindbox.ru/journal/experts/crm-real-estate/"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03278688524590164,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.16177111864089366
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ED20",
+          "card": {
+            "id": "ED20",
+            "copy": {
+              "text": "Вы обозначили главное условие: инструмент должен справляться с вашим материалом. Откроем первый вариант и посмотрим, чем это подтверждается. Если условие не выполняется, сохраним его и продолжим поиск. Выбирать сейчас окончательно не нужно.",
+              "title": "Начнем с одного варианта",
+              "captions": [
+                "Первый вариант для сравнения",
+                "Главное условие в работе"
+              ],
+              "manager_cue": "Посмотрим, как первый вариант решает вашу задачу?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "transition",
+              "known",
+              "переход к сравнению"
+            ],
+            "stage": "transition",
+            "title": "Начнем с одного варианта",
+            "before": null,
+            "family": "ED20",
+            "format": "transition",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Вы обозначили главное условие: инструмент должен справляться с вашим материалом. Откроем первый вариант и посмотрим, чем это подтверждается. Если условие не выполняется, сохраним его и продолжим поиск. Выбирать сейчас окончательно не нужно.",
+            "analysis": "Небольшой шаг не выдается за найденное решение; право продолжить поиск остается у человека.",
+            "approval": "not_team_approved",
+            "audience": "known",
+            "technique": "Небольшой шаг не выдается за найденное решение; право продолжить поиск остается у человека.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://bureau.ru/books/pishi/218"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03225806451612903,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.17292647746993095
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "transition",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    },
+    {
+      "brief_id": "H12",
+      "selected": [
+        {
+          "id": "ED20",
+          "card": {
+            "id": "ED20",
+            "copy": {
+              "text": "Вы обозначили главное условие: инструмент должен справляться с вашим материалом. Откроем первый вариант и посмотрим, чем это подтверждается. Если условие не выполняется, сохраним его и продолжим поиск. Выбирать сейчас окончательно не нужно.",
+              "title": "Начнем с одного варианта",
+              "captions": [
+                "Первый вариант для сравнения",
+                "Главное условие в работе"
+              ],
+              "manager_cue": "Посмотрим, как первый вариант решает вашу задачу?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "transition",
+              "known",
+              "переход к сравнению"
+            ],
+            "stage": "transition",
+            "title": "Начнем с одного варианта",
+            "before": null,
+            "family": "ED20",
+            "format": "transition",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "Вы обозначили главное условие: инструмент должен справляться с вашим материалом. Откроем первый вариант и посмотрим, чем это подтверждается. Если условие не выполняется, сохраним его и продолжим поиск. Выбирать сейчас окончательно не нужно.",
+            "analysis": "Небольшой шаг не выдается за найденное решение; право продолжить поиск остается у человека.",
+            "approval": "not_team_approved",
+            "audience": "known",
+            "technique": "Небольшой шаг не выдается за найденное решение; право продолжить поиск остается у человека.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://bureau.ru/books/pishi/218"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03278688524590164,
+          "signals": {
+            "semantic": {
+              "rank": 1,
+              "distance": 0.1411407414498017
+            },
+            "lexical": {
+              "rank": 1
+            }
+          }
+        },
+        {
+          "id": "ED19",
+          "card": {
+            "id": "ED19",
+            "copy": {
+              "text": "С маршрутом поездки определились. Теперь посмотрим саму программу: сколько времени вы будете проводить в дороге, где сможете остановиться и что останется на свободный вечер. Примерим выбранный темп к обычному дню путешествия.",
+              "title": "Теперь посмотрим, как это устроено внутри",
+              "captions": [
+                "От маршрута к одному дню",
+                "Место для свободного вечера"
+              ],
+              "manager_cue": "С какого дня программы начнем?"
+            },
+            "kind": "original_demo",
+            "role": "client_example",
+            "tags": [
+              "transition",
+              "known",
+              "связка двух тем"
+            ],
+            "stage": "transition",
+            "title": "Теперь посмотрим, как это устроено внутри",
+            "before": null,
+            "family": "ED19",
+            "format": "transition",
+            "limits": "Самостоятельный учебный пример. Переносить прием, а не факты, предметы, услуги или конкретные фразы.",
+            "rights": "original_authored_for_project",
+            "source": "project:original-editorial-demo-v2",
+            "status": "editorial_candidate",
+            "example": "С маршрутом поездки определились. Теперь посмотрим саму программу: сколько времени вы будете проводить в дороге, где сможете остановиться и что останется на свободный вечер. Примерим выбранный темп к обычному дню путешествия.",
+            "analysis": "Переход опирается на уже принятое решение и открывает ближайшую содержательную тему.",
+            "approval": "not_team_approved",
+            "audience": "known",
+            "technique": "Переход опирается на уже принятое решение и открывает ближайшую содержательную тему.",
+            "verified_on": "2026-11-15",
+            "research_sources": [
+              "https://mindbox.ru/journal/experts/crm-real-estate/"
+            ],
+            "commercial_result": null,
+            "retrievable_as_copy": true,
+            "eligible_for_experiment": true
+          },
+          "score": 0.03225806451612903,
+          "signals": {
+            "semantic": {
+              "rank": 2,
+              "distance": 0.165427863597864
+            },
+            "lexical": {
+              "rank": 2
+            }
+          }
+        }
+      ],
+      "abstained": false,
+      "format": "transition",
+      "role": "client_example",
+      "policy": "role + exact function + cosine distance <= 0.27 + RRF; up to 2 cards"
+    }
+  ]
+}

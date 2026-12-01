@@ -1,0 +1,34 @@
+{
+  "runtime_tag": "b12428",
+  "runtime_directory": "C:\\Users\\ZEA\\.cache\\samolet-editorial-lab\\llama-b12428",
+  "model_repository": "ai-sage/GigaChat3.1-10B-A1.8B-GGUF",
+  "model_revision": "97045b260251cfa86f5ad25638fa2dd074153446",
+  "license": "MIT per official model card",
+  "model_file": "C:\\Users\\ZEA\\.cache\\samolet-editorial-lab\\models\\GigaChat3.1-10B-A1.8B-q6_K.gguf",
+  "quantization": "Q6_K",
+  "downloads": [
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12428/llama-b12428-bin-win-cuda-13.5-x64.zip",
+      "bytes": 203527671,
+      "sha256": "be4e578d533f60065381230cf83fd423a74a792bf743fe655135bd9776524a75",
+      "destination": "C:\\Users\\ZEA\\.cache\\samolet-editorial-lab\\downloads\\llama-b12428-bin-win-cuda-13.5-x64.zip",
+      "actual_sha256": "be4e578d533f60065381230cf83fd423a74a792bf743fe655135bd9776524a75"
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12428/cudart-llama-bin-win-cuda-13.5-x64.zip",
+      "bytes": 426314199,
+      "sha256": "c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba",
+      "destination": "C:\\Users\\ZEA\\.cache\\samolet-editorial-lab\\downloads\\cudart-llama-bin-win-cuda-13.5-x64.zip",
+      "actual_sha256": "c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba"
+    },
+    {
+      "url": "https://huggingface.co/ai-sage/GigaChat3.1-10B-A1.8B-GGUF/resolve/97045b260251cfa86f5ad25638fa2dd074153446/GigaChat3.1-10B-A1.8B-q6_K.gguf",
+      "bytes": 8782243456,
+      "sha256": "26da505491dae300f6521c669e2de582f576957eff355b534b8dae387d2ac9cc",
+      "destination": "C:\\Users\\ZEA\\.cache\\samolet-editorial-lab\\models\\GigaChat3.1-10B-A1.8B-q6_K.gguf",
+      "actual_sha256": "26da505491dae300f6521c669e2de582f576957eff355b534b8dae387d2ac9cc"
+    }
+  ],
+  "network_binding": "127.0.0.1 only",
+  "system_changes": "None: portable binaries and model in user cache, no service or PATH change"
+}

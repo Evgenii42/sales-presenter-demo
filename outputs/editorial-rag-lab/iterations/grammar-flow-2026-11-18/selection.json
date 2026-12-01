@@ -1,0 +1,15 @@
+{
+  "selected": "atomic_example",
+  "evidence": {
+    "arm": "atomic_example",
+    "n": 12,
+    "mean": 93,
+    "min": 82,
+    "critical": 0,
+    "preferred": 6,
+    "formal_pass": 12
+  },
+  "frozen_before_fresh_generation": true,
+  "rule": "Formal pass count, then critical flags, then mean, then simplicity; no target score sent to models",
+  "independent_acceptance": false
+}

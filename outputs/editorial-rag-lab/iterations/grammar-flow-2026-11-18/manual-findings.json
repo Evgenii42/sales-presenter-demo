@@ -1,0 +1,26 @@
+{
+  "issues": [
+    {
+      "id": "W06",
+      "arm": "full_phrase",
+      "field": "body",
+      "before": "Сейчас образец открыт по ссылке-кнопке, поэтому изучить пример можно сразу в браузере без ожидания дополнительных файлов.",
+      "after": "Образец открыт по ссылке-кнопке. Посмотрите его, чтобы оценить подход редактора.",
+      "brief_fact": "образец открыт по ссылке-кнопке",
+      "reason": "Link availability does not establish file format or absence of downloading.",
+      "reviewer": "Codex editorial inspection, not human team approval"
+    },
+    {
+      "id": "W06",
+      "arm": "atomic_example",
+      "field": "body",
+      "before": "Материал не требует скачивания файлов: образец открыт по ссылке-кнопке ниже.",
+      "after": "Образец открыт по ссылке-кнопке.",
+      "brief_fact": "образец открыт по ссылке-кнопке",
+      "reason": "Link availability does not establish file format or absence of downloading.",
+      "reviewer": "Codex editorial inspection, not human team approval"
+    }
+  ],
+  "automatic_audit_flagged": false,
+  "meaning": "Zero flags in a batch audit did not prove complete factual correctness; subtle unsupported claims remained."
+}

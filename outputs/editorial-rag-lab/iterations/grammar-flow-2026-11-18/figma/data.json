@@ -1,0 +1,52 @@
+{
+  "development": [
+    {
+      "arm": "full_phrase",
+      "n": 12,
+      "mean": 90.5,
+      "min": 80,
+      "critical": 0,
+      "preferred": 4,
+      "formal_pass": 12
+    },
+    {
+      "arm": "atomic",
+      "n": 12,
+      "mean": 91.25,
+      "min": 86,
+      "critical": 0,
+      "preferred": 2,
+      "formal_pass": 12
+    },
+    {
+      "arm": "atomic_example",
+      "n": 12,
+      "mean": 93,
+      "min": 82,
+      "critical": 0,
+      "preferred": 6,
+      "formal_pass": 12
+    }
+  ],
+  "fresh": [
+    {
+      "arm": "full_phrase",
+      "n": 8,
+      "mean": 89.88,
+      "min": 79,
+      "critical": 0,
+      "preferred": 2,
+      "formal_pass": 8
+    },
+    {
+      "arm": "atomic_example",
+      "n": 8,
+      "mean": 94.88,
+      "min": 92,
+      "critical": 0,
+      "preferred": 6,
+      "formal_pass": 8
+    }
+  ],
+  "selected": "atomic_example"
+}

@@ -1,0 +1,43 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "operators": {
+      "$uid": { ".read": "auth != null && auth.uid === $uid" }
+    },
+    "shows": {
+      "$session": {
+        ".write": "$session.matches(/^[a-f0-9-]{36}$/) && auth != null && root.child('operators').child(auth.uid).val() === true && (!data.exists() || data.child('ownerUid').val() === auth.uid) && (!newData.exists() || newData.child('ownerUid').val() === auth.uid) && (!data.exists() || !newData.exists() || (data.child('createdAt').val() === newData.child('createdAt').val() && data.child('createdAt').val() + 28800000 > now))",
+        ".validate": "newData.hasChildren(['ownerUid', 'createdAt', 'state'])",
+        "ownerUid": { ".validate": "newData.isString() && newData.val() === auth.uid" },
+        "createdAt": { ".validate": "newData.isNumber() && (data.exists() || (newData.val() <= now && newData.val() >= now - 120000))" },
+        "state": {
+          ".read": "data.exists() && data.parent().child('createdAt').val() + 28800000 > now",
+          ".validate": "newData.hasChildren(['scene', 'position'])",
+          "scene": { ".validate": "newData.isString() && newData.val().matches(/^(U01|U08|H02|U19|U20)$/)" },
+          "position": {
+            ".validate": "newData.hasChildren(['block', 'offset'])",
+            "block": { ".validate": "newData.isString() && newData.val().matches(/^(intro|visual|detail)$/)" },
+            "offset": { ".validate": "newData.isNumber() && newData.val() >= -1 && newData.val() <= 1" },
+            "$other": { ".validate": false }
+          },
+          "point": {
+            ".validate": "newData.hasChildren(['block', 'x', 'y'])",
+            "block": { ".validate": "newData.isString() && newData.val().matches(/^(intro|visual|detail)$/)" },
+            "x": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1" },
+            "y": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1" },
+            "$other": { ".validate": false }
+          },
+          "catalog": {
+            ".validate": "newData.parent().child('scene').val() === 'U20' && (newData.hasChild('rooms') || newData.hasChild('priceMax'))",
+            "rooms": { ".validate": "newData.val() === 1 || newData.val() === 2 || newData.val() === 3" },
+            "priceMax": { ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 1000000000" },
+            "$other": { ".validate": false }
+          },
+          "$other": { ".validate": false }
+        },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}
