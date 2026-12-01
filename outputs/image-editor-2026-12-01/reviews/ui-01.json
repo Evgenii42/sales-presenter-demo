@@ -1,0 +1,42 @@
+{
+  "mode": "ui",
+  "snapshot_sha256": "6357bc78f8881285441cab5663629c4d443e65328e228aeeef6bbeee29a0795b",
+  "seconds": 24.33,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"total\": 95,\n  \"scores\": {\n    \"correctness\": 38,\n    \"data_integrity\": 30,\n    \"ux\": 19,\n    \"maintainability\": 8\n  },\n  \"findings\": [\n    {\n      \"severity\": \"minor\",\n      \"evidence\": \"const src = image ? (imageCache.get(image.src) || image.src) : target.node.dataset.editorOriginalSrc;\",\n      \"reproduction\": \"При замене изображения на 'hero' (через `replaceImage`), если `imageTools.prepare` вернул `dataUrl`, то при следующем `reconcile` через `imageCache.get(image.src)` подставится `dataUrl`. Однако, если `imageCache` очистится (например, при перезагрузке, так как `persist` сохраняет только ссылки/ключи, а не пиксели), `image.src` может указывать на путь, который еще не загружен в репозиторий, что приведет к временному отсутствию изображения до публикации.\",\n      \"fix\": \"Убедиться, что `imageCache` синхронизируется с `localStorage` или что `imageTools.prepare` гарантирует наличие `src` в `imageCache` до того, как `reconcile` попытается его отрисовать.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"evidence\": \"if(target==='hero'&&!body.querySelector('[aria-label=\\\"Со保存 рисунки\\\"]').checked)value.objects=[];\",\n      \"reproduction\": \"В функции `replaceImage` при выборе цели 'hero' и снятии чекбокса 'Сохранить рисунки', массив `value.objects` (слои/рисунки) полностью заменяется пустым массивом. Это корректно согласно тесту 'Old drawings cleared by default', но может быть неожиданным для пользователя, если он ожидал, что рисунки привязаны к объектам, а не к сцене в целом.\",\n      \"fix\": \"Не критично, так как поведение задокументировано в UI, но стоит убедиться, что `value.objects` не содержит ссылок на объекты, которые зависят от старого `hero` изображения (хотя в JSON v2 это не должно быть проблемой).\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, как `imageTools.prepare` обрабатывает `image.src` для новых файлов (генерирует ли он уникальный стабильный ключ до загрузки на GitHub), что критично для дедупликации.\"\n  ]\n}\n```",
+          "reasoning_content": "Independent JavaScript Prototype Reviewer.\nGemma (first review).\nImage replacement and its integration.\nCode as data (don't execute).\nNo specific threshold/target score, but need reproducible errors.\nHugo/vanilla JS/GitHub Pages.\n        *   PIN 8378 for tools.\n        *   Token for GitHub writes.\n        *   JPG/PNG/WebP optimized by browser.\n        *   JSON v2 reads v1, keeps text/labels/stable key.\n        *   Undo stores paths only.\n        *   Pixels in separate cache, localStorage assets, deduplicated export.\n        *   Max 8 new images per batch.\n        *   Existing media paths only (no external URLs).\n        *   SVG allowed only as local files (no upload-data).\n        *   GitHub upload order: Conflict check -> Media files -> JSON by SHA.\n        *   Retry reuses uploaded image.\n        *   JSON doesn't contain pixels.\n        *   Failed JSON upload leaves media in repo (intentional).\n100 total (40 correctness, 30 data integrity, 20 UX, 10 maintainability).\nJSON only: `{\"total\":0,\"scores\":{},\"findings\":[{\"severity\":\"major|minor|blocker\",\"evidence\":\"...\",\"reproduction\":\"...\",\"fix\":\"...\"}],\"uncertainties\":[]}`.\n\n    *   `persist()`: Saves `drafts` + `imageTools.referenced(drafts, imageCache, published)` to `localStorage`.\n    *   `change(group, key, value, history)`: Clones `drafts`, handles `before`/`after` for undo, calls `persist` and `reconcile`.\n    *   `undo(redo)`: Pops from history, pushes to redo, calls `persist` and `reconcile`.\n    *   `reconcile()`:\n        *   Updates `currentKey`, `frameEl`, `imageEl`, `canvas`, `fields`, `baseCaptions`.\n        *   Iterates `fields` to update text.\n        *   Iterates `imageTools.targets(stageEl)`:\n            *   Gets `image` from `value.images[target.id]`.\n            *   `src = image ? (imageCache.get(image.src) || image.src) : target.node.dataset.editorOriginalSrc`.\n            *   Sets `src` and `objectFit`.\n    *   `replaceImage()`:\n        *   Opens a dialog.\n        *   Options: Library (existing `mergedDoc()`) or File (upload).\n        *   `file.onchange`: Calls `imageTools.prepare(file.files[0])`.\n        *   `imageTools.prepare` (implied): returns `{src, dataUrl}`.\n        *   `dialog.onconfirm` (the `body` callback):\n            *   Checks `editingKey === currentKey`.\n            *   If `reset` (restore original): `delete value.images[target]`.\n            *   Else:\n                *   `image = picked || value.images[target]`.\n                *   If `image.dataUrl`, `imageCache.set(image.src, image.dataUrl)`.\n                *   `value.images[target] = {src: image.src, fit: ...}`.\n                *   Checks limit: `imageTools.referenced(future, imageCache, published).length > 8`.\n                *   If `target === 'hero'` and \"keep drawings\" is unchecked: `value.objects = []`.\n                *   `commit(value)`.\n\n    *   *Correctness:*\n        *   `reconcile` logic: `src = image ? (imageCache.get(image.src) || image.src) : target.node.dataset.editorOriginalSrc;`. This looks correct for switching between local cache (dataURL) and the stable path.\n        *   `replaceImage` logic: `if(image.dataUrl) imageCache.set(image.src, image.dataUrl);`. This stores the optimized/prepared version in the cache.\n        *   `imageTools.referenced` check: Correctly limits to 8 new images.\n        *   `target === 'hero'` logic: Clears `value.objects` if drawings aren't kept. This matches the requirement \"Old drawings cleared by default\" (from tests).\n\n    *   *Data Integrity:*\n        *   `change` function: `const original = Object.hasOwn(drafts[group], key) ? drafts[group][key].before : published[group][key] ?? null;"
+        }
+      }
+    ],
+    "created": 1796137260,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1611,
+      "prompt_tokens": 3684,
+      "total_tokens": 5295,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-VwCUHVZwx9ECWafMKx07T39EyxAvCGmo",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 3677,
+      "prompt_ms": 1018.14,
+      "prompt_per_token_ms": 0.27689420723415825,
+      "prompt_per_second": 3611.4876146698884,
+      "predicted_n": 1611,
+      "predicted_ms": 23202.88,
+      "predicted_per_token_ms": 14.411726708074534,
+      "predicted_per_second": 69.38793804906977
+    }
+  }
+}

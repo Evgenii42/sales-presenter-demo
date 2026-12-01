@@ -6,6 +6,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const source=path.join(root,'outputs','eco-bunino-hugo','static');
 const shared=path.join(root,'presentation-edits.json');
 try{await fs.copyFile(shared,path.join(source,'presentation-edits.json'));}catch(error){if(error.code!=='ENOENT')throw error;}
+try{await fs.cp(path.join(root,'media','editor'),path.join(source,'media','editor'),{recursive:true});}catch(error){if(error.code!=='ENOENT')throw error;}
 let input=source;
 if(process.argv.includes('--hugo')){
   const result=spawnSync(process.env.HUGO_BIN||'hugo',['--source',path.join(root,'outputs','eco-bunino-hugo')],{stdio:'inherit'});

@@ -1,6 +1,6 @@
 # Самолет: нарративная презентация от потребностей
 
-**[Открыть прототип v0.11.0](https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.11.0)** · [Начать на новой машине](docs/handoff/START_HERE.md) · [Промпт новому агенту](docs/handoff/AGENT_KICKOFF.md) · [Документы и схемы](docs/handoff/ARTIFACTS.md)
+**[Открыть прототип v0.12.0](https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.12.0)** · [Начать на новой машине](docs/handoff/START_HERE.md) · [Промпт новому агенту](docs/handoff/AGENT_KICKOFF.md) · [Документы и схемы](docs/handoff/ARTIFACTS.md)
 
 Репозиторий содержит интерактивный прототип, исходник Hugo, OpenSpec, Word/Excel/Draw.io и исследования русского маркетинга с RAG. Канонический код: `outputs/eco-bunino-hugo/static/`. Корень — сборка для GitHub Pages.
 

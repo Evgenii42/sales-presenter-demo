@@ -53,3 +53,5 @@
 - [Короткая презентация исследования](https://www.figma.com/slides/5ZR7bcKD6OCyRdtN3DeSoT)
 
 Полный файловый состав и исключения: [transfer-manifest.json](transfer-manifest.json). Исходные пользовательские Downloads/Desktop, отсутствовавшие на момент передачи, не восстановлены. Рабочие медиа находятся в исходнике Hugo.
+
+Замена изображений v0.12: `outputs/image-editor-2026-12-01/REPORT.md`, исходные ответы Gemma и внешнего GLM, OpenSpec `replace-presentation-images`, переносимый тест `tests/editor-images.cjs`.

@@ -4,7 +4,7 @@
   "openspec": "2.2.0",
   "playwright": "1.62.1",
   "openspec_validation": {
-    "passed": 7,
+    "passed": 8,
     "failed": 0
   },
   "browser_checks": {
@@ -12,18 +12,20 @@
     "layout": 8,
     "editor": 23,
     "editor-publish": 17,
-    "editor-edge": 11
+    "editor-edge": 11,
+    "editor-images": 27
   },
-  "total_browser_checks": 81,
+  "total_browser_checks": 108,
   "test_url": "http://127.0.0.1:1316/?demo=1",
   "runtime_dependency": "repository node_modules from package-lock; old Codex module paths not used",
   "review_order": [
-    "Gemma storage 85 -> 92",
-    "Gemma canvas 85 -> 92",
-    "Together via OpenCode 90"
+    "Gemma image pipeline 95",
+    "Gemma image UI 95",
+    "Together via OpenCode GLM-5.3-Flash 90"
   ],
   "review_scope_note": "Scores refer to captured review payloads. Subsequent low findings fixed and browser tests repeated. No marketing or conversion acceptance implied.",
   "github_put_test": "Mocked responses; no real user token or test content publication",
-  "public_editor_checks": 22,
-  "published_url": "https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.11.0"
+  "published_url": "https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.12.0",
+  "version": "0.12.0",
+  "deployment_status": "Pending verification for v0.12.0; prior v0.11.0 deployment verified."
 }

@@ -1,0 +1,42 @@
+{
+  "mode": "pipeline",
+  "snapshot_sha256": "6357bc78f8881285441cab5663629c4d443e65328e228aeeef6bbeee29a0795b",
+  "seconds": 40.69,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"total\": 95,\n  \"scores\": {\n    \"correctness\": 38,\n    \"data_integrity\": 30,\n    \"ux\": 19,\n    \"maintainability\": 8\n  },\n  \"findings\": [\n    {\n      \"severity\": \"minor\",\n      \"evidence\": \"const png=bytes.length>=8&&[137,80,78,71,13,10,26,10].every((n,i)=>bytes[i]===n);\",\n      \"reproduction\": \"В функции parseData проверка PNG через массив magic-numbers корректна, но проверка JPEG (bytes[0]===255 && bytes[1]===216 && bytes[2]===255) может сработать на неполном буфере, если файл поврежден в начале, хотя последующая проверка mime-типа в validate это нивелирует.\",\n      \"fix\": \"Использовать более строгую проверку заголовков для всех форматов или полагаться на результат декодирования/валидации mime-типа.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"evidence\": \"if(target==='hero'&&!body.querySelector('[aria-label=\\\"Сохранить рисунки\\\"]').checked)value.objects=[];\",\n      \"reproduction\": \"При замене 'hero' изображения (основной иллюстрации) через интерфейс, если не отмечен чекбокс 'Сохранить рисунки', все объекты (rect, circle, pencil и т.д.) на этом слайде удаляются. Это может быть неожиданным поведением, если пользователь хотел заменить только картинку, но оставить другие элементы (не относящиеся к рисункам), хотя логика 'cleared by default' прописана в требованиях.\",\n      \"fix\": \"Уточнить UX: пользователь должен понимать, что 'рисунки' в данном контексте — это все объекты слоя (objects), а не только 'pencil'.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"evidence\": \"if(encoded.byteLength>900000)throw Error('Файл правок больше 9 КБ...');\",\n      \"reproduction\": \"Лимит в 900 КБ для JSON (encoded.byteLength) является жестким ограничением GitHub API для одного запроса (Content API), но в коде это обрабатывается как ошибка пользователя. При достижении лимита пользователь не может 'разбить' JSON на части вручную через интерфейс.\",\n      \"fix\": \"Добавить предупреждение о приближении к лимиту 900 КБ в процессе редактирования.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, как обрабатывается ситуация, если `imageTools.prepare` завершится успешно, но `imageTools.publish` упадет на середине цикла (частично загруженные файлы в репозитории — это осознанное ограничение, но состояние локального `imageCache` может разойтись с состоянием GitHub).\"\n  ]\n}\n```",
+          "reasoning_content": "Independent JavaScript Prototype Reviewer.\nGemma (first review).\nImage replacement and its integration.\nCode as data (don't execute).\nNo specific threshold/target score, but need reproducible errors.\nHugo/vanilla JS/GitHub Pages.\n        *   *Auth:* PIN 8378 for tools; Contents write token for GitHub.\n        *   *Images:* JPG/PNG/WebP optimized by browser; original on PC unchanged.\n        *   *JSON v2:* Reads v1, keeps text/labels, stable original image key.\n        *   *Undo:* Stores paths only.\n        *   *Pixels:* In separate cache, localStorage assets, deduplicated export/preview.\n        *   *Limit:* Max 8 new images per package.\n        *   *Library:* Uses existing media paths; external URLs not supported.\n        *   *SVG:* Local files only, no upload-data.\n        *   *GitHub Flow:* Check JSON conflict $\\rightarrow$ upload media/editor $\\rightarrow$ upload JSON by SHA.\n        *   *Retry:* Reuses identical file.\n        *   *JSON Content:* No pixels in the main JSON.\n        *   *Failure:* Images might remain in repo if JSON fails (intentional).\n`{\"total\":0,\"scores\":{},\"findings\":[{\"severity\":\"major|minor|blocker\",\"evidence\":\"...\",\"reproduction\":\"...\",\"fix\":\"...\"}],\"uncertainties\":[]}`.\n        *   *Rubric 100:* Correctness (40), Data Integrity/Boundaries (30), UX (20), Maintainability (10).\n\n    *   `parseData(data)`: Validates base64, mime, and size (MAX_BYTES=180,000). Checks magic numbers for PNG, JPEG, WebP.\n    *   `validate(image)`: Validates `src` path (regex for `media/` and no `..`). If `dataUrl` exists, validates it via `parseData` and ensures `src` follows `media/editor/[uuid].ext`.\n    *   `ingest(doc, cache)`: Moves `doc.assets` and `scene.images.dataUrl` into the `cache`. Deletes `dataUrl` from the doc to keep JSON small.\n    *   `withData(doc, cache)`: Re-inserts cached data into `doc.assets` for export.\n    *   `referenced(drafts, cache, published)`: Finds new images (in drafts but not in published) that are in the cache.\n    *   `prepare(file)`:\n        *   Max size 15MB.\n        *   Checks magic numbers for raster.\n        *   Uses `createImageBitmap`.\n        *   Resizes/re-encodes to WebP (with quality fallbacks) to stay under `MAX_BYTES`.\n        *   Generates a random UUID path: `media/editor/[uuid].webp/png/jpg`.\n    *   `publish(doc, cache, apiBase, headers, onProgress)`:\n        *   Iterates through `pending` (new images).\n        *   Validates `dataUrl`.\n        *   Checks if file exists on GitHub via `fetch(url?ref=main)`.\n        *   If exists, checks if content matches (to avoid duplicates/mismatches).\n        *   Uploads via `PUT` to `media/editor/...`.\n    *   `replaceImage()` (UI logic):\n        *   `targets()` finds images.\n        *   `dialog` allows:\n            1.  Selecting from Library (existing `src`).\n            2.  Uploading a file (triggers `prepare`).\n            3.  Restoring original.\n        *   `fit` (cover/contain) is handled.\n        *   `keepDrawings` checkbox: If unchecked, `value.objects = []` (clears drawings).\n        *   `commit(value)`: Saves to `drafts`.\n        *   Limit check: `imageTools.referenced(...).length > 8`.\n\n    *   *Correctness:*\n        *   `parseData` uses `atob` and `Uint8Array.from`. This is fine for small strings, but `atob` can be slow/problematic with large data, though `MAX_BYTES` is 180KB, so it's safe.\n        *   `prepare` uses `crypto.randomUUID()`. This is modern and good.\n        *   `publish` checks `existing.content` vs `parsed.base64`. This is a crucial check for \"Retry reuses identical file\".\n        *"
+        }
+      }
+    ],
+    "created": 1796137235,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1716,
+      "prompt_tokens": 8613,
+      "total_tokens": 10329,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-HFH3uAHxBH3W3igwd7gD0NLs83zG0vjd",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 8613,
+      "prompt_ms": 2654.632,
+      "prompt_per_token_ms": 0.3082122373156856,
+      "prompt_per_second": 3244.5175075113984,
+      "predicted_n": 1716,
+      "predicted_ms": 24976.408,
+      "predicted_per_token_ms": 14.563503206997083,
+      "predicted_per_second": 68.66479759619558
+    }
+  }
+}
