@@ -1,0 +1,68 @@
+{
+  "packet": "navigation-code",
+  "model": "gemma4-local-review",
+  "prompt_sha256": "220be9e958babbf8fc1a6beb12233b3aad26fbeb40744efd1bbc175576ed9594",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 94,\n  \"reason\": \"Архитектура логики переходов (nextFor/suggestedNext) успешно реализует сложную нелинейную структуру: ветвление, пропуск опциональных эпизодов на основе тем встреч и возврат к кандидатам (через futureReviewReturn). Навигация корректно разделяет брендовый контент и проектные фазы. UI-слой (ResizeObserver, scroll management) соответствует современным стандартам отзывчивости.\",\n  \"findings\": [\n    {\n      \"location\": \"suggestedNext()\",\n      \"problem\": \"Риск бесконечного цикла в while-loop: если `nextMain(suggested)` вернет `undefined` (конец истории), условие `optionalEpisodes[suggested]` может вызвать ошибку обращения к свойству у undefined, либо цикл не завершится корректно, если `suggested` станет `undefined` до проверки `optionalEpisodes`.\",\n      \"fix\": \"Добавить проверку `if (!suggested) return next;` в начале цикла или использовать опциональную цепочку `optionalEpisodes?.[suggested]`.\"\n    },\n    {\n      \"location\": \"stageForScene()\",\n      \"problem\": \"Зависимость от глобального объекта `publicStory`. Если `publicStory.scenes[id]` отсутствует, `gate` становится `id`, что может привести к неверному сопоставлению этапа, если `id` сцены не совпадает с `gate` в `storyStages`.\",\n      \"fix\": \"Убедиться, что `id` сцены всегда является валидным `gate` или добавить fallback-проверку на соответствие `id` в `storyStages`.\"\n    },\n    {\n      \"location\": \"moveForward()\",\n      \"problem\": \"Неявная зависимость от состояния `currentScene` и `route.at(-1)`. При вызове `moveForward` логика ветвления (например, переход U05 -> U06) завязана на `visualContexts.U05`, что делает функцию чувствительной к порядку инициализации визуальных контекстов.\",\n      \"fix\": \"Инкапсулировать логику выбора визуального контекста (transport/school) в отдельный чистый сервис/функцию, не зависящую от глобального состояния `accents`.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, гарантирует ли `managerStory.main.slice(fullIndex + 1).find(...)` нахождение следующей сцены, если структура `main` и `order` сильно разошлась в новой переработке.\",\n    \"Метод `phaseFor(id)` не определен в предоставленном коде, предполагается, что он корректно обрабатывает 5 технических фаз.\"\n  ]\n}\n```",
+          "reasoning_content": "Model Reviewer for a new overhaul (local Gemma).\nA complex JavaScript/HTML structure for a presentation/manager tool (\"Самолёт\").\n`brandManagerContent` (main story), `brandContent` (brand data), `managerStory` (processed story), `storyStages` (navigation), `projectScenes` (project-specific scenes), `branchSteps` (branching logic), etc.\n\n        *   9 main stages + 1 extra (Stage 10: Finish).\n        *   Navigation: Top bar (chapters), Side rail (rehearsal/steps).\n        *   Logic: `stageForScene` (maps scene to stage), `nextFor` (calculates next scene), `suggestedNext` (handles optional episodes/branches).\n        *   UI: `ensureActiveChapter` (scroll management), `updateChapterScroll` (button disabling).\n        *   Data Flow: `brandCueFor` (merges brand content with original scenes).\n        *   Constraints: No deleting real source links, no replacing history with brand scheme, no federal map/fact confirmation (limitations).\nScore (0-100), Reason, Findings (location/problem/fix), Uncertainties. Max 4 significant findings. No artificial warnings.\n\n    *   *Navigation Logic (`stageForScene`):*\n        ```javascript\n        const stageForScene = (id) => {\n          const gate = publicStory.scenes[id]?.gate || id;\n          const comparison = brandContent.comparisonStages[id];\n          return storyStages.find(stage => comparison ? stage.number === comparison : stage.scenes.includes(gate));\n        };\n        ```\n        *Observation:* It uses `publicStory.scenes[id]?.gate`. If `publicStory` isn't defined in the snippet (it's likely global), this is a dependency. It checks `comparisonStages` to handle alternative projects. This looks robust for the \"comparison\" requirement.\n\n    *   *Chapter Rendering (`chapters`):*\n        ```javascript\n        button.addEventListener(\"click\", () => {\n          if (phaseFor(id) >= 0 && currentProject !== demoProject) go(projectSceneOrder[phaseFor(id)], currentProject);\n          else go(id);\n        }, options);\n        ```\n        *Observation:* `phaseFor(id)` is used but not defined in the snippet. However, the prompt says \"Functional phaseFor uses 5 old technical phases...\". This implies `phaseFor` is a known utility.\n        *Potential Issue:* If `currentProject` is `demoProject`, it goes to `id`. If not, it goes to `projectSceneOrder[phaseFor(id)]`. This implements the \"plans not shown until project selection\" logic.\n\n    *   *Next Scene Logic (`nextFor` & `suggestedNext`):*\n        *   `nextFor` handles: hardcoded jumps (U12->U16->U19), project scenes, opening order, and branches.\n        *   `suggestedNext` handles: skipping optional episodes based on `meetingTopics`.\n        *   *Logic Check:* `suggestedNext` uses `while` to skip `optionalEpisodes`. It checks `!storyStages.some(...)` and `!optionalEpisodes[suggested].some(...)`. This is complex but seems to aim at finding the next \"meaningful\" stage.\n\n    *   *UI/UX (Scroll Management):*\n        *   `ensureActiveChapter` uses `getBoundingClientRect` and `scrollLeft`.\n        *   `updateChapterScroll` handles disabling buttons.\n        *   `ResizeObserver` is used on `chapterList`. This is good practice for responsive design.\n\n    *   *Data Merging (`brandCueFor`):*\n        *   Merges `brandManagerContent.scenes[id]` into `original`.\n        *   Handles specific logic for `U09` and `U10` (titles/living profiles).\n\n    *   *The \"Stage 10\" (Finish) Logic:*\n        *   `nextFor` for `U15` (end of branch) uses `futureReviewReturn()`.\n        *   `futureReviewReturn` looks for `route.findLast(step => step.id === \"U15\")?.futureReturn`.\n        *   This allows the \"Finish returns to candidates\" requirement.\n\n    *   *Finding 1: Potential `undefined` in `nextFor` / `suggestedNext`.*\n        In `suggestedNext`, `nextMain(suggested)` is called. `nextMain` returns `undefined` if no next scene is found. The `while` loop condition `while (optionalEpisodes[suggested] &&"
+        }
+      }
+    ],
+    "created": 1796149656,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1663,
+      "prompt_tokens": 6746,
+      "total_tokens": 8409,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-3kzX1iq2xbCJkvMBBccRyh2JgoJ3y1TL",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 6746,
+      "prompt_ms": 1670.252,
+      "prompt_per_token_ms": 0.24759146160687814,
+      "prompt_per_second": 4038.9114935949788,
+      "predicted_n": 1663,
+      "predicted_ms": 21624.372,
+      "predicted_per_token_ms": 13.011054151624549,
+      "predicted_per_second": 76.85772331330593
+    }
+  },
+  "parsed": {
+    "score_100": 94,
+    "reason": "Архитектура логики переходов (nextFor/suggestedNext) успешно реализует сложную нелинейную структуру: ветвление, пропуск опциональных эпизодов на основе тем встреч и возврат к кандидатам (через futureReviewReturn). Навигация корректно разделяет брендовый контент и проектные фазы. UI-слой (ResizeObserver, scroll management) соответствует современным стандартам отзывчивости.",
+    "findings": [
+      {
+        "location": "suggestedNext()",
+        "problem": "Риск бесконечного цикла в while-loop: если `nextMain(suggested)` вернет `undefined` (конец истории), условие `optionalEpisodes[suggested]` может вызвать ошибку обращения к свойству у undefined, либо цикл не завершится корректно, если `suggested` станет `undefined` до проверки `optionalEpisodes`.",
+        "fix": "Добавить проверку `if (!suggested) return next;` в начале цикла или использовать опциональную цепочку `optionalEpisodes?.[suggested]`."
+      },
+      {
+        "location": "stageForScene()",
+        "problem": "Зависимость от глобального объекта `publicStory`. Если `publicStory.scenes[id]` отсутствует, `gate` становится `id`, что может привести к неверному сопоставлению этапа, если `id` сцены не совпадает с `gate` в `storyStages`.",
+        "fix": "Убедиться, что `id` сцены всегда является валидным `gate` или добавить fallback-проверку на соответствие `id` в `storyStages`."
+      },
+      {
+        "location": "moveForward()",
+        "problem": "Неявная зависимость от состояния `currentScene` и `route.at(-1)`. При вызове `moveForward` логика ветвления (например, переход U05 -> U06) завязана на `visualContexts.U05`, что делает функцию чувствительной к порядку инициализации визуальных контекстов.",
+        "fix": "Инкапсулировать логику выбора визуального контекста (transport/school) в отдельный чистый сервис/функцию, не зависящую от глобального состояния `accents`."
+      }
+    ],
+    "uncertainties": [
+      "Неизвестно, гарантирует ли `managerStory.main.slice(fullIndex + 1).find(...)` нахождение следующей сцены, если структура `main` и `order` сильно разошлась в новой переработке.",
+      "Метод `phaseFor(id)` не определен в предоставленном коде, предполагается, что он корректно обрабатывает 5 технических фаз."
+    ]
+  },
+  "seconds": 51.8
+}

@@ -41,7 +41,7 @@ const openingCues = {
     outcome: "Одна подтверждённая тема для показа или общий маршрут."
   }
 };
-const openingOrder = [...publicStory.companyOpening, "P04"];
+const openingOrder = publicStory.meetingOpening || [...publicStory.companyOpening, "P04"];
 
 const intakeTopics = {
   school: { label: "Дорога до школы", field: "school", value: "school" },
@@ -194,13 +194,20 @@ function startManager(session, send) {
       branch.scenes.forEach((id, i) => branchSteps.set(id, { gate, branch, i }));
     }
   }
-  const chapters = [["Общая презентация", "Самолёт и ваш запрос", openingOrder[0]], ...publicStory.phases].map(([title, detail, id], index) => {
+  const storyStages = brandManagerContent.navigation;
+  const stageForScene = (id) => {
+    const gate = publicStory.scenes[id]?.gate || id;
+    const comparison = brandContent.comparisonStages[id];
+    return storyStages.find(stage => comparison ? stage.number === comparison : stage.scenes.includes(gate));
+  };
+  const chapters = storyStages.map(({title, detail, entry:id, number}) => {
     const item = document.createElement("li");
     const button = document.createElement("button");
     button.type = "button";
     button.className = "chapter";
     button.dataset.chapter = id;
-    button.innerHTML = `<span class="chapter-number">${String(index).padStart(2, "0")}</span><span><b>${escaped(title)}</b><small>${escaped(detail)}</small></span>`;
+    button.dataset.storyStage = number;
+    button.innerHTML = `<span class="chapter-number">${String(number).padStart(2, "0")}</span><span><b>${escaped(title)}</b><small>${escaped(detail)}</small></span>`;
     button.addEventListener("click", () => {
       if (phaseFor(id) >= 0 && currentProject !== demoProject) go(projectSceneOrder[phaseFor(id)], currentProject);
       else go(id);
@@ -209,6 +216,24 @@ function startManager(session, send) {
     return item;
   });
   byId("chapters").replaceChildren(...chapters);
+  const chapterList = byId("chapters");
+  const updateChapterScroll = () => {
+    byId("chapter-prev").disabled = chapterList.scrollLeft < 2;
+    byId("chapter-next").disabled = chapterList.scrollLeft + chapterList.clientWidth >= chapterList.scrollWidth - 2;
+  };
+  function ensureActiveChapter() {
+    const active = chapterList.querySelector('[aria-current="step"]');
+    if (active) {
+      const item = active.getBoundingClientRect(), list = chapterList.getBoundingClientRect();
+      if (item.right > list.right) chapterList.scrollLeft += item.right - list.right;
+      else if (item.left < list.left) chapterList.scrollLeft -= list.left - item.left;
+    }
+    updateChapterScroll();
+  }
+  for (const [id, direction] of [["chapter-prev",-1],["chapter-next",1]]) byId(id).addEventListener("click",()=>chapterList.scrollBy({left:direction*chapterList.clientWidth*.75,behavior:"smooth"}),options);
+  chapterList.addEventListener("scroll",updateChapterScroll,options);
+  const chapterObserver = new ResizeObserver(ensureActiveChapter);chapterObserver.observe(chapterList);
+  events.signal.addEventListener("abort",()=>chapterObserver.disconnect(),{once:true});
   byId("client-link").href = `client.html?v=${showRelease}#${session}`;
   byId("workspace").hidden = false;
   byId("show-actions").hidden = false;
@@ -258,12 +283,13 @@ function startManager(session, send) {
     const fields = ["title", "cue", "action", "outcome", "proof"];
     const manager = cueFields.map(([id, label], i) => [label, oldCue?.[fields[i]] || byId(id).dataset.copy, "", oldCue?.revisedAction && fields[i] === "action" ? oldCue.revisedAction : ""]).filter(([, original]) => original);
     const brandClient = comparisonFrameCopy("brand");
-    const brandCue = brandManagerContent.scenes[currentScene];
+    const comparedProfile = route.at(-1)?.lifePreview?.key || (currentProject === demoProject && isLivingScene(currentScene) ? selectedLiving() : "");
+    const brandCue = brandCueFor(currentScene, oldCue, comparedProfile);
     const brandManager = cueFields.map(([id, label], i) => [label, edition() === "brand" ? byId(id).textContent : brandCue?.[fields[i]] || byId(id).textContent]);
     if (["U19", "U20"].includes(currentScene)) {
       manager.push(["Первый лот", "—", "", firstLotCheckText(meetingRequest())]);
     }
-    byId("copy-comparison-scene").textContent = `Кадр ${currentScene} · одинаковые вводные и визуал`;
+    byId("copy-comparison-scene").textContent = `Кадр ${currentScene} · одни вводные, тексты и иллюстрации редакций могут отличаться`;
     const editions = [
       ["", "Исходная v0.7"],
       ["kimi", "Редакция Kimi"],
@@ -303,6 +329,8 @@ function startManager(session, send) {
   const sceneKey = (id = currentScene, project = currentProject) => project === demoProject ? id : `${project}/${id}`;
 
   function nextMain(id) {
+    if (id === "U12") return "U16";
+    if (id === "U16") return "U19";
     const index = order.indexOf(id);
     if (index >= 0) return order[index + 1];
     const fullIndex = managerStory.main.indexOf(id);
@@ -310,6 +338,8 @@ function startManager(session, send) {
   }
 
   function nextFor(id) {
+    if (id === "U12") return "U16";
+    if (id === "U16") return "U19";
     if (Object.hasOwn(projectScenes, id)) return projectSceneOrder[phaseFor(id) + 1];
     const openingIndex = openingOrder.indexOf(id);
     if (openingIndex >= 0) return openingOrder[openingIndex + 1] || order[0];
@@ -330,7 +360,7 @@ function startManager(session, send) {
     if (!next || currentProject !== demoProject || (branch && branch.i < branch.branch.scenes.length - 1)) return next;
     const topics = meetingTopics();
     let suggested = next;
-    while (optionalEpisodes[suggested] && !(suggested === "U15" && intakeDraft === sampleInputs.move)
+    while (optionalEpisodes[suggested] && !storyStages.some(stage => stage.entry === suggested) && !(suggested === "U15" && (edition() === "brand" || intakeDraft === sampleInputs.move))
       && !optionalEpisodes[suggested].some((topic) => topics.includes(topic))) {
       suggested = nextMain(suggested);
     }
@@ -522,7 +552,7 @@ function startManager(session, send) {
       : byId("intake-topic").hidden ? "«Для кого выбираете квартиру?»" : openingCues.P04.cue);
     setCueCopy("cue-action", verify ? "Подтвердите одну задачу в разговоре. Если она изменилась, уточните вводные." : openingCues.P04.action);
     byId("next").textContent = route.at(-1).editingRequest ? "Сохранить и вернуться"
-      : verify ? "Подтвердить и выбрать проект" : "К выбору проекта";
+      : verify ? "Подтвердить и продолжить" : "К компании и выбору проекта";
     showIntakePreview();
   }
 
@@ -836,7 +866,7 @@ function startManager(session, send) {
       outcome: "Клиент может сравнить оба адреса по одному условию."
     } : openingCues[id] || managerStory.scenes[id];
     const scene = edition() === "brand" && project === demoProject
-      ? { ...originalCue, ...brandManagerContent.scenes[id] } : originalCue;
+      ? brandCueFor(id, originalCue, living) : originalCue;
     const branch = branchSteps.get(id);
     const phase = phaseFor(id);
     mouse = undefined;
@@ -855,16 +885,44 @@ function startManager(session, send) {
       if (!Object.keys(catalog).length) catalog = undefined;
       updateCatalogLinks(catalog);
     }
+    const activeStage = stageForScene(id);
     chapters.forEach((item, index) => {
       const button = item.firstElementChild;
-      if (index === phase + 1) button.setAttribute("aria-current", "step");
+      if (storyStages[index] === activeStage) button.setAttribute("aria-current", "step");
       else button.removeAttribute("aria-current");
     });
+    requestAnimationFrame(ensureActiveChapter);
+    updateChapterScroll();
+    const outline = byId("stage-outline");
+    outline.hidden = !activeStage;
+    if (activeStage) {
+      outline.querySelector("h2").textContent = `${activeStage.number}. ${activeStage.title}${activeStage.optional ? " · дополнительно" : ""}`;
+      outline.querySelector("p").textContent = activeStage.goal;
+      const steps = outline.querySelector("nav");steps.replaceChildren();
+      for (const group of activeStage.groups || [{title:"",scenes:activeStage.scenes}]) {
+        let parent = steps;
+        if (group.title) {
+          const details = document.createElement("details"), summary = document.createElement("summary");
+          summary.textContent=group.title;details.open=group.scenes.includes(id);details.append(summary);steps.append(details);
+          parent=document.createElement("div");details.append(parent);
+        }
+        for (const target of group.scenes) {
+        const button = document.createElement("button");button.type="button";
+        button.textContent = brandContent.scenes[target]?.title || target;
+        button.dataset.stageScene = target;
+        if (target === id) button.setAttribute("aria-current","step");
+        button.addEventListener("click",()=>go(target),{once:true});parent.append(button);
+        }
+      }
+      if (activeStage.number === 2) {
+        const ready = document.createElement("button");ready.type="button";ready.textContent="К выбранному проекту";
+        ready.addEventListener("click",()=>go(currentProject === demoProject ? "U01" : "X01",currentProject),{once:true});steps.append(ready);
+      }
+    }
     const index = order.indexOf(branch?.gate || id);
-    byId("run-progress").textContent = phase < 0 ? `Вступление · ${openingOrder.indexOf(id) + 1}/${openingOrder.length}` : branch
+    byId("run-progress").textContent = branch
       ? `Ветка · ${branch.i + 1}/${branch.branch.scenes.length}`
-      : comparison ? `Сравнение · ${phase + 1}/${projectSceneOrder.length}`
-      : `Сцена ${index + 1} из ${order.length}`;
+      : activeStage ? `Этап ${activeStage.number} из 10` : `Сцена ${index + 1} из ${order.length}`;
     byId("cue-meta").textContent = `Только у менеджера · ${scene.seconds} с`;
     setCueCopy("cue-title", scene.title);
     setCueCopy("cue", scene.cue);
@@ -909,7 +967,7 @@ function startManager(session, send) {
     const isSelection = id === "U20" || id === "X05";
     byId("next").hidden = !next && !lifePreview && !isSelection;
     byId("next").textContent = {
-      P01: "О Самолёте", P02: "Показать пример", P03: "К запросу", U02: "Сохранить и далее", U03: "Далее", U19: "Открыть подбор",
+      P01: "Перейти к вашей задаче", P02: "Выбрать проект", P03: "К планировкам", U02: "Сохранить и далее", U03: "Далее", U16: "К кандидатам", U19: "Открыть подбор",
       U20: "К кандидатам", X05: "К кандидатам"
     }[id] || (branch && branch.i === branch.branch.scenes.length - 1 ? "Вернуться к истории" : "Далее");
     if (lifePreview) byId("next").textContent = lifePreview.fromShortlist ? "К списку кандидатов" : "К выбранной планировке";
@@ -1020,7 +1078,7 @@ function startManager(session, send) {
 
   function restart() {
     const sample = sampleInputs[get("practice")] || sampleInputs.none;
-    order = get("route-mode") === "short" ? (sample === sampleInputs.move ? crossDemoRoute : managerStory.short) : managerStory.main;
+    order = get("route-mode") === "short" ? managerStory.short : managerStory.main;
     route = [{ id: openingOrder[0], project: demoProject }];
     answers = {};
     intakeDraft = sample;
@@ -1095,9 +1153,10 @@ function startManager(session, send) {
         const previous = route.at(-2);
         previous.accent = accents.get(sceneKey(previous.id, previous.project));
         back();
-      } else openProjectHub();
+      } else go("P02");
       return;
     }
+    if (currentScene === "P02") {openProjectHub();return;}
     saveCurrentAnswers();
     const branch = branchSteps.get(currentScene);
     if ((currentScene === "U15" && futureReviewReturn())

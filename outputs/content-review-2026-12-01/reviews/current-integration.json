@@ -1,0 +1,82 @@
+{
+  "packet": "integration",
+  "round": "current",
+  "prompt_sha256": "a219decf87c8d74208b4fd16aa90bbb10d84b28362bc15a87aa8cfb63f49406d",
+  "model": "gemma4-local-review",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 85,\n  \"score_reason\": \"Прототип демонстрирует высокую степень технической проработки логики разделения данных для клиента и менеджера. Реализована сложная система версионности (Kimi, Gemini, DeepSeek, Brand) и динамическая подстановка контента в зависимости от профиля (living profiles). Система «доказательств» (proof) и «результатов» (outcome) корректно отделяет рабочие заметки менеджера от клиентского контента. Однако есть риски в реализации визуальных акцентов и потенциальное нарушение запрета на инструкции в подписях, если логика `copyLine` или `brandFrameFor` вернет служебный текст.\",\n  \"findings\": [\n    {\n      \"severity\": \"low\",\n      \"location\": \"manager.js, function compareCopy()\",\n      \"quote\": \"byId(\\\"copy-comparison-scene\\\").textContent = `Кадр ${currentScene} · одинаковые вводные и визуал`;\",\n      \"problem\": \"Текст в заголовке сравнения может быть ложным. Если в `currentScene` данные различаются (например, из-за `livingProfile`), утверждение об 'одинаковых вводных' вводит в заблуждение.\",\n      \"fix\": \"Динамически проверять, совпадают ли `originalCue` и `brandCue` перед выводом заголовка.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"location\": \"show.js, function applyVisualAccent()\",\n      \"quote\": \"if (currentScene === \\\"U01\\\") { byId(\\\"scene-evidence\\\").innerHTML = option?.topic === \\\"school\\\" ? externalLink(\\\"https://t.me/s/school338official/24648?q=%23%D0%92%D0%A1%D0%95%D0%9B%D0%95%D0%9D%D0%9D%D0%90%D0%AF338\\\", \\\"Площадка «Альфа» · школа №338\\\") : \\\"\\\"; }\",\n      \"problem\": \"Нарушение требования 'Нельзя обещать зачисление в школу'. Хотя это ссылка на сторонний ресурс (доказательство), в контексте продажи это может быть воспринято как гарантия доступности школы, если не сопровождено дисклеймером.\",\n      \"fix\": \"Добавить рядом с ссылкой примечание: 'Информация предоставлена сторонним ресурсом, не является гарантией зачисления'.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"location\": \"show.js, function renderScene()\",\n      \"quote\": \"<p data-scene-context>${livingApproximate ? \\\"<strong>Пример на другой квартире той же комнатности.</strong> \\\" : \\\"\\\"}${escaped((frame.contextPrefix || \\\"\\\") + copyLine(frame.context || scene.context, edition))}</p>\",\n      \"problem\": \"Риск попадания инструкций менеджера в клиентский визуал. Если `frame.context` содержит текст типа 'Проверить цену', он отобразится клиенту.\",\n      \"fix\": \"Усилить фильтрацию контента в `copyLine` или `renderScene`, чтобы `edition === 'brand'` (клиентская) никогда не получала поля, помеченные как `manager-only` в `compiler.py`.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"location\": \"manager.js, function compareCopy()\",\n      \"quote\": \"const manager = cueFields.map(([id, label], i) => [label, oldCue?.[fields[i]] || byId(id).dataset.copy, \\\"\\\", oldCue?.revisedAction && fields[i] === \\\"action\\\" ? oldCue.revisedAction : \\\"\\\"]).filter(([, original]) => original);\",\n      \"problem\": \"Метод `filter(([, original]) => original)` может скрыть важные пустые поля в таблице сравнения, из-за чего структура колонок в `table()` может визуально 'поплыть' или запутать ревьюера.\",\n      \"fix\": \"Использовать более явную обработку пустых значений, чтобы сохранять целостность сетки таблицы.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, как реализована функция `copyLine` (она не предоставлена), что критично для проверки выполнения требования 'не добавлять метафоры и выдуманные гарантии'.\",\n    \"Неизвестно содержимое `brandManagerContent` в runtime, что затрудняет оценку того, не просачиваются ли подсказки менеджера в `brandFrameFor`.\"\n  ]\n}\n```",
+          "reasoning_content": "Independent reviewer of a real estate sales prototype.\n`manager.js`, `show.js`, and a Python compiler script.\n\n        *   `manager.js`: Logic for comparing versions (original vs. Kimi vs. Gemini vs. DeepSeek vs. Brand), handling scene navigation, and rendering comparison tables.\n        *   `show.js`: Logic for rendering scenes, handling visual accents, and managing the \"client-side\" vs. \"manager-side\" view.\n        *   `compiler.py`: Logic for compiling brand content into public and manager-only data.\n\n        *   The user wants a compelling life story for different purchase purposes (self, family, investment), understandable to a manager without project knowledge.\n        *   Confirm known needs, ask for missing ones.\n        *   Manager's answers/hints must *not* reach the client.\n        *   No promises of ROI, no promises of no traffic/parking issues, no school enrollment guarantees, no exact timelines without confirmation.\n        *   Universal life story should be cross-segment and dynamic.\n        *   Don't demand the removal of all manager questions.\n        *   Don't punish honest discussion of trade-offs.\n        *   Unconfirmed facts stay in working materials but don't become client promises.\n        *   *Specific constraint:* The meeting is already in progress; don't suggest rescheduling.\n        *   *Specific constraint:* Intro must suit self, family, and investment.\n        *   *Specific constraint:* Captions on client visual must convey benefit/life situation, not \"check this\" instructions.\n        *   *Specific constraint:* No metaphors or fake guarantees.\n        *   *Specific constraint:* PIN 8378/GitHub/PAT details (contextual info).\n\n    *   *Constraint Check: \"Manager's answers/hints must not reach the client.\"*\n        *   In `manager.js`, `compareCopy()` renders a table. It uses `brandManagerContent.scenes[currentScene]` for the \"Brand\" column.\n        *   In `show.js`, `renderScene` uses `edition === \"brand\"` to decide whether to show `brandFrameFor`.\n        *   In `compareCopy()`, the table includes \"Реплики и подсказки менеджера\" (Manager's lines and hints).\n        *   *Potential Issue:* The `compareCopy` function renders *both* \"Клиентский экран\" (Client screen) and \"Реплики и подсказки менеджера\" (Manager lines/hints) in the same dialog (`copyDialog.showModal()`). If this dialog is shown to the client, they see the manager's hints. However, the code implies this is a *comparison* tool for the manager/reviewer.\n        *   *Wait, look at `show.js`*: `renderScene` handles `edition === \"brand\"`. If `edition === \"brand\"`, it shows `brandFrameFor`.\n        *   *Look at `manager.js`*: `compareCopy` is likely a tool for the manager to see how different AI versions changed the copy.\n\n    *   *Constraint Check: \"No promises of ROI, no traffic/parking, no school enrollment, no exact timelines.\"*\n        *   In `compiler.py`, `cues[identifier][\"proof\"]` is hardcoded: `\"Рабочая редакция по материалам пользователя. Проверяйте применимость к выбранному корпусу и лоту.\"` (Working edition based on user materials. Check applicability to the selected building and lot). This is good—it's a disclaimer.\n        *   In `compiler.py`, `cues[identifier][\"outcome\"]` for branches: `\"Результат сохранен у менеджера; следующий шаг согласован или требует уточнения.\"` (Result saved with manager; next step agreed or needs clarification). This is also good.\n        *   In `show.js`, `applyVisualAccent` for `U01`: It links to a Telegram post about \"School 338\". This is a *specific* link to a school. The prompt says: \"Нельзя обещать... зачисление в школу\". Linking to a school's official channel is a way to provide *evidence* (proof) rather than a *promise*. However, the prompt says \"Неподтвержденные факты... не должны становиться клиентским обещанием.\" The code uses `externalLink` to a school. This is a \"proof\" mechanism.\n\n    *   *Constraint Check: \"Captions on client visual must convey benefit and life situation, not instructions to manager 'check'.\"*\n        *   In `manager.js`, `compareCopy` function: `const manager = cueFields.map(...)`. It includes `action` and `"
+        }
+      }
+    ],
+    "created": 1796147758,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 2103,
+      "prompt_tokens": 7766,
+      "total_tokens": 9869,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-xKbDCyVHjUAAfs3oyHCHfnHcai6YV5tT",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 7759,
+      "prompt_ms": 1797.862,
+      "prompt_per_token_ms": 0.23171310735919579,
+      "prompt_per_second": 4315.681626287223,
+      "predicted_n": 2103,
+      "predicted_ms": 25023.658,
+      "predicted_per_token_ms": 11.90468981921979,
+      "predicted_per_second": 84.00050863866507
+    }
+  },
+  "parsed": {
+    "score_100": 85,
+    "score_reason": "Прототип демонстрирует высокую степень технической проработки логики разделения данных для клиента и менеджера. Реализована сложная система версионности (Kimi, Gemini, DeepSeek, Brand) и динамическая подстановка контента в зависимости от профиля (living profiles). Система «доказательств» (proof) и «результатов» (outcome) корректно отделяет рабочие заметки менеджера от клиентского контента. Однако есть риски в реализации визуальных акцентов и потенциальное нарушение запрета на инструкции в подписях, если логика `copyLine` или `brandFrameFor` вернет служебный текст.",
+    "findings": [
+      {
+        "severity": "low",
+        "location": "manager.js, function compareCopy()",
+        "quote": "byId(\"copy-comparison-scene\").textContent = `Кадр ${currentScene} · одинаковые вводные и визуал`;",
+        "problem": "Текст в заголовке сравнения может быть ложным. Если в `currentScene` данные различаются (например, из-за `livingProfile`), утверждение об 'одинаковых вводных' вводит в заблуждение.",
+        "fix": "Динамически проверять, совпадают ли `originalCue` и `brandCue` перед выводом заголовка."
+      },
+      {
+        "severity": "medium",
+        "location": "show.js, function applyVisualAccent()",
+        "quote": "if (currentScene === \"U01\") { byId(\"scene-evidence\").innerHTML = option?.topic === \"school\" ? externalLink(\"https://t.me/s/school338official/24648?q=%23%D0%92%D0%A1%D0%95%D0%9B%D0%95%D0%9D%D0%9D%D0%90%D0%AF338\", \"Площадка «Альфа» · школа №338\") : \"\"; }",
+        "problem": "Нарушение требования 'Нельзя обещать зачисление в школу'. Хотя это ссылка на сторонний ресурс (доказательство), в контексте продажи это может быть воспринято как гарантия доступности школы, если не сопровождено дисклеймером.",
+        "fix": "Добавить рядом с ссылкой примечание: 'Информация предоставлена сторонним ресурсом, не является гарантией зачисления'."
+      },
+      {
+        "severity": "low",
+        "location": "show.js, function renderScene()",
+        "quote": "<p data-scene-context>${livingApproximate ? \"<strong>Пример на другой квартире той же комнатности.</strong> \" : \"\"}${escaped((frame.contextPrefix || \"\") + copyLine(frame.context || scene.context, edition))}</p>",
+        "problem": "Риск попадания инструкций менеджера в клиентский визуал. Если `frame.context` содержит текст типа 'Проверить цену', он отобразится клиенту.",
+        "fix": "Усилить фильтрацию контента в `copyLine` или `renderScene`, чтобы `edition === 'brand'` (клиентская) никогда не получала поля, помеченные как `manager-only` в `compiler.py`."
+      },
+      {
+        "severity": "low",
+        "location": "manager.js, function compareCopy()",
+        "quote": "const manager = cueFields.map(([id, label], i) => [label, oldCue?.[fields[i]] || byId(id).dataset.copy, \"\", oldCue?.revisedAction && fields[i] === \"action\" ? oldCue.revisedAction : \"\"]).filter(([, original]) => original);",
+        "problem": "Метод `filter(([, original]) => original)` может скрыть важные пустые поля в таблице сравнения, из-за чего структура колонок в `table()` может визуально 'поплыть' или запутать ревьюера.",
+        "fix": "Использовать более явную обработку пустых значений, чтобы сохранять целостность сетки таблицы."
+      }
+    ],
+    "uncertainties": [
+      "Неизвестно, как реализована функция `copyLine` (она не предоставлена), что критично для проверки выполнения требования 'не добавлять метафоры и выдуманные гарантии'.",
+      "Неизвестно содержимое `brandManagerContent` в runtime, что затрудняет оценку того, не просачиваются ли подсказки менеджера в `brandFrameFor`."
+    ]
+  },
+  "seconds": 27.0
+}

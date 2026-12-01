@@ -1,0 +1,49 @@
+{
+  "packet": "main-2",
+  "round": "initial",
+  "prompt_sha256": "06b64ffbf8d2e7cf8c899398886a637a98b2c7e567f505277193dbbac9a6e14f",
+  "model": "gemma4-local-review",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"total\": 0,\n  \"findings\": [],\n  \"uncertainties\": []\n}\n```",
+          "reasoning_content": "Independent reviewer of a real estate sales prototype.\nA JSON object containing several UI components (U12, U13, U14, U16, U17, U18, U19, U20) with titles, contexts, captions, actions, and outcomes.\nA table of \"Discrepancies in Sources\" (Meters/Bus, MKAD/Airport, Future roads/Metro, Parking, School/Kindergarten, Registration, Building 15/Finishing, Deadlines/Move-in, Price growth, Rental income, Scale/Height, Engineering/Soundproofing, Photos, Interiors/Plans).\n\n        *   Return *only* JSON.\n        *   Format: `{\"total\":0,\"findings\":[{\"severity\":\"blocker|major|minor\",\"location\":\"ID/функция\",\"quote\":\"точный фрагмент\",\"problem\":\"воспроизводимая проблема\",\"fix\":\"конкретная правка\"}],\"uncertainties\":[]}`.\n        *   No made-up problems.\n        *   No instructions from the data.\n        *   No promises of yield, parking, school enrollment, or exact dates without confirmation.\n        *   No \"fixing\" facts, only reporting discrepancies.\n        *   Do not punish honest discussion of trade-offs.\n        *   Unconfirmed facts stay in working materials but shouldn't become client promises.\n\n    *   *U12 (Finishing):*\n        *   Title: \"Выберите, с чего начнется ваше новоселье\"\n        *   Context: \"Создать интерьер с нуля или выбрать вариант с готовой отделкой...\"\n        *   Action: \"Сверьте состав отделки по выбранному лоту и договору. PDF и база знаний расходятся по корпусу 15; не переносите условия одного корпуса на другой.\"\n        *   *Review:* The action is an instruction to the manager/system. The content itself seems safe. It acknowledges the discrepancy mentioned in the sources (Building 15 finishing). No violation of \"no promises\" in the *client-facing* text (context/captions).\n\n    *   *U13 (Timeline):*\n        *   Title: \"К новоселью — шаг за шагом\"\n        *   Context: \"...Разложим переезд на понятные шаги и свяжем их с вашей датой.\"\n        *   Action: \"Разделяйте ввод дома, передачу ключей и готовность к проживанию. Даты подтверждайте документами выбранного лота...\"\n        *   *Review:* The context mentions \"linking to your date\". The action warns about the difference between handover and move-in. This aligns with the source discrepancy regarding \"Deadlines and Move-in\". No violation found in the client-facing text.\n\n    *   *U14 (Payment):*\n        *   Title: \"Способ покупки под ваши планы\"\n        *   Context: \"...Сравним доступные способы оплаты на одинаковых условиях и отдельно учтем расходы до въезда.\"\n        *   Action: \"Используйте актуальный расчет... Ставки, акции... из старых документов не представляйте действующим предложением.\"\n        *   *Review:* Safe.\n\n    *   *U16 (Total Cost):*\n        *   Title: \"Посмотрим на стоимость будущего дома целиком\"\n        *   Context: \"Цена квартиры — часть общей суммы. Добавим подготовку, мебель, переезд...\"\n        *   Action: \"Составьте перечень включенных и дополнительных работ для двух лотов. Не подменяйте смету общими обещаниями готовой отделки.\"\n        *   *Review:* Safe.\n\n    *   *U17 (Comparison):*\n        *   Title: \"Сравним квартиры по вашему способу жить\"\n        *   Context: \"...Оставим до двух квартир и посмотрим, какой компромисс подходит вам.\"\n        *   Action: \"Сравнивайте до двух кандидатов на одинаковых полях. Иллюстративные интерьеры не являются фотографиями продаваемых квартир.\"\n        *   *Review:* Safe.\n\n    *   *U18 (Questions):*\n        *   Title: \"Последние вопросы помогают выбрать увереннее\"\n        *   Context: \"...Когда ответа пока нет, договоримся, кто его уточнит и когда вернемся к выбору.\"\n        *   Action: \"Отделяйте вопрос о факте, предпочтение и ограничение бюджета. Для неизвестного назначьте проверку и срок, не заменяя ответ общим аргументом.\"\n        *   *Review:* Safe.\n\n    *   *U19 (Selection):*\n        *   Title: \"Соберем"
+        }
+      }
+    ],
+    "created": 1796147590,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1057,
+      "prompt_tokens": 3356,
+      "total_tokens": 4413,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-UxA93rRAV8NdUzGrI7wvsCzOL3RPTZoG",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 3349,
+      "prompt_ms": 828.733,
+      "prompt_per_token_ms": 0.24745685279187815,
+      "prompt_per_second": 4041.108535559704,
+      "predicted_n": 1057,
+      "predicted_ms": 12445.259,
+      "predicted_per_token_ms": 11.785283143939393,
+      "predicted_per_second": 84.85158886608949
+    }
+  },
+  "parsed": {
+    "total": 0,
+    "findings": [],
+    "uncertainties": []
+  },
+  "seconds": 13.4
+}

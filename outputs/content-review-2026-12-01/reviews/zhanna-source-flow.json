@@ -1,0 +1,68 @@
+{
+  "packet": "source-flow",
+  "model": "gemma4-local-review",
+  "prompt_sha256": "eaac8bfddf1342e3f41b141829ba531447b9a7569bef8b2dd24d5b4ba94ef3dd",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n \"score_100\": 92,\n \"reason\": \"Структура логически выстроена согласно методологии 'от общего к частному' и 'от ценности к деталям'. Перенос генплана (Stage 9) перед подбором решает проблему когнитивной нагрузки, позволяя сначала закрыть эмоциональные и функциональные потребности (локация, среда, архитектура), а затем переходить к техническому сравнению вариантов. Разделение на базовую ценность (U15) и инвестиционную (по запросу) соответствует правилам эффективных продаж.\",\n \"findings\": [\n  {\n   \"location\": \"navigation[8].scenes\",\n   \"problem\": \"Перегруженность сцен в девятом этапе (12 сцен: B09, P03, U09-U20). Это создает риск 'информационного взрыва' при переходе от концепции к конкретным планировкам.\",\n   \"fix\": \"Рекомендовать группировку сцен внутри этапа 9 на под-этапы (например, 'Визуализация выбора' и 'Финансовый расчет'), чтобы не превращать навигацию в линейный список из 12 пунктов.\"\n  },\n  {\n   \"location\": \"branchGates\",\n   \"problem\": \"Несоответствие логики ветвления и навигации. В навигации Stage 9 (Подбор) указаны сцены U09-U20, но в branchGates для них прописаны только L-ворота (L01-L04). Сцены U14, U17, U18, U19, U20 не имеют явных логических триггеров в gate-списке.\",\n   \"fix\": \"Дополнить branchGates логическими переходами для всех сцен этапа 9, чтобы система понимала, на каком этапе ветвления находится пользователь (например, переход от выбора квартиры к расчету ипотеки).\"\n  },\n  {\n   \"location\": \"navigation[9].scenes\",\n   \"problem\": \"Потенциальный разрыв пользовательского опыта (UX) при переходе от Stage 9 к Stage 10. Stage 10 (Отделка) является опциональным и возвращает к кандидатам, но в навигации он выглядит как завершающий этап, а не как 'возврат к выбору'.\",\n   \"fix\": \"В UI-логике явно обозначить Stage 10 как 'Дополнительный слой к выбранному объекту', чтобы не создавать иллюзию завершения процесса презентации.\"\n  }\n ],\n \"uncertainties\": [\n  \"Неясно, как именно реализован переход от 'Базовой ценности' (U15) к 'Инвестиционным деталям' (U158) в интерфейсе: это переключатель внутри одной сцены или отдельная ветка?\",\n  \"Неизвестно, как 'Генплан' (Idea 4) интегрирован в сцену B09 (Stage 9) — является ли он точкой входа или фоновым слоем.\"\n ]\n}\n```",
+          "reasoning_content": "Model Reviewer (local Gemma).\nA JSON structure representing a redesigned presentation/sales flow for real estate (from \"From Zhanna\" source, brand Draw.io context, MD context).\n\n        *   9 main stages + 1 extra (Stage 10: Finishing).\n        *   Master plan (Genplan) is placed before selection (Stage 9).\n        *   Navigation/Stages: Intro $\\to$ Needs $\\to$ Company $\\to$ Hub $\\to$ Project.\n        *   Plans are hidden until project selection.\n        *   Basic value is for everyone; investment details are interest-based.\n        *   Finishing (Stage 10) returns to candidates.\n        *   Functional phaseFor (5 old technical phases) is for comparison, not UI stages.\n        *   No federal map or fact confirmation (prototype limits).\n        *   Do not suggest deleting real source links or replacing history with brand scheme.\nScore 0..100, findings (max 4), uncertainties, JSON format.\n\n    *   *Primary Source Analysis:*\n        *   `CECX07Jpddp6mMRO_vbX-18`: Intro/Needs.\n        *   `CECX07Jpddp6mMRO_vbX-27`: Company/Project choice.\n        *   `CECX07Jpddp6mMRO_vbX-28`: Project concept.\n        *   `CECX07Jpddp6mMRO_vbX-29`: Routes/Transport.\n        *   `CECX07Jpddp6mMRO_vbX-30`: Infrastructure.\n        *   `CECX07Jpddp6mMRO_vbX-31`: Amenities/Leisure.\n        *   `CECX07Jpddp6mMRO_vbX-32`: Architecture/Engineering.\n        *   `CECX07Jpddp6mMRO_vbX-33`: Value/Investment (General).\n        *   `CECX07Jpddp6mMRO_vbX-34`: Selection/Budget.\n        *   `CECX07Jpddp6mMRO_vbX-150/158`: Investment details (specific).\n        *   `CECX07Jpddp6mMRO_vbX-162`: Genplan idea (before selection).\n        *   `CECX07Jpddp6mMRO_vbX-332`: Finishing.\n\n    *   *Navigation Analysis:*\n        1.  Intro (P01, P04) - OK.\n        2.  Company/Project (P02) - OK.\n        3.  Project Concept (U01-U04) - OK.\n        4.  Routes (U05-U06) - OK.\n        5.  Infrastructure (U07) - OK.\n        6.  Amenities (B06) - OK.\n        7.  Architecture (B07, U08) - OK.\n        8.  Value (U15) - OK.\n        9.  Selection (B09, P03, U09-U20) - This is the \"Hub\" where plans appear.\n        10. Finishing (U12, U16) - Optional.\n\n    *   *Branching/Logic Analysis:*\n        *   `branchGates` seems to map logic to scenes.\n        *   `T01`, `T02` $\\to$ `U05` (Routes).\n        *   `F01`, `F02` $\\to$ `U07` (Infrastructure).\n        *   `N01`, `N03` $\\to$ `B06` (Amenities).\n        *   `H01`, `H02` $\\to$ `U08` (Architecture).\n        *   `L01-L04` $\\to$ `U09-U11` (Selection/Plans).\n        *   `R01-R03` $\\to$ `U12-U13` (Finishing/Selection details).\n        *   `I01-I02` $\\to$ `U15` (Investment).\n        *   `D01` $\\to$ `U17` (Selection/Next steps).\n\n    *   *Issue 1: Logic Gap in Stage 9 (Selection).*\n        The `navigation` for Stage 9 includes `B09`"
+        }
+      }
+    ],
+    "created": 1796149187,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1720,
+      "prompt_tokens": 4093,
+      "total_tokens": 5813,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-F9tijdfgkQYnlFKhzwiP6v50hbLewbZZ",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 4093,
+      "prompt_ms": 1355.027,
+      "prompt_per_token_ms": 0.33105961397507944,
+      "prompt_per_second": 3020.6040174845225,
+      "predicted_n": 1720,
+      "predicted_ms": 22045.725,
+      "predicted_per_token_ms": 12.824738219895288,
+      "predicted_per_second": 77.97430114001695
+    }
+  },
+  "parsed": {
+    "score_100": 92,
+    "reason": "Структура логически выстроена согласно методологии 'от общего к частному' и 'от ценности к деталям'. Перенос генплана (Stage 9) перед подбором решает проблему когнитивной нагрузки, позволяя сначала закрыть эмоциональные и функциональные потребности (локация, среда, архитектура), а затем переходить к техническому сравнению вариантов. Разделение на базовую ценность (U15) и инвестиционную (по запросу) соответствует правилам эффективных продаж.",
+    "findings": [
+      {
+        "location": "navigation[8].scenes",
+        "problem": "Перегруженность сцен в девятом этапе (12 сцен: B09, P03, U09-U20). Это создает риск 'информационного взрыва' при переходе от концепции к конкретным планировкам.",
+        "fix": "Рекомендовать группировку сцен внутри этапа 9 на под-этапы (например, 'Визуализация выбора' и 'Финансовый расчет'), чтобы не превращать навигацию в линейный список из 12 пунктов."
+      },
+      {
+        "location": "branchGates",
+        "problem": "Несоответствие логики ветвления и навигации. В навигации Stage 9 (Подбор) указаны сцены U09-U20, но в branchGates для них прописаны только L-ворота (L01-L04). Сцены U14, U17, U18, U19, U20 не имеют явных логических триггеров в gate-списке.",
+        "fix": "Дополнить branchGates логическими переходами для всех сцен этапа 9, чтобы система понимала, на каком этапе ветвления находится пользователь (например, переход от выбора квартиры к расчету ипотеки)."
+      },
+      {
+        "location": "navigation[9].scenes",
+        "problem": "Потенциальный разрыв пользовательского опыта (UX) при переходе от Stage 9 к Stage 10. Stage 10 (Отделка) является опциональным и возвращает к кандидатам, но в навигации он выглядит как завершающий этап, а не как 'возврат к выбору'.",
+        "fix": "В UI-логике явно обозначить Stage 10 как 'Дополнительный слой к выбранному объекту', чтобы не создавать иллюзию завершения процесса презентации."
+      }
+    ],
+    "uncertainties": [
+      "Неясно, как именно реализован переход от 'Базовой ценности' (U15) к 'Инвестиционным деталям' (U158) в интерфейсе: это переключатель внутри одной сцены или отдельная ветка?",
+      "Неизвестно, как 'Генплан' (Idea 4) интегрирован в сцену B09 (Stage 9) — является ли он точкой входа или фоновым слоем."
+    ]
+  },
+  "seconds": 31.5
+}

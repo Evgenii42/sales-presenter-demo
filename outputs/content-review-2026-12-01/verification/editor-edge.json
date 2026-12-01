@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "name": "Text glyphs have equal screen scale",
+      "ok": true,
+      "details": {
+        "x": 0.828,
+        "y": 0.8280000000000001
+      }
+    },
+    {
+      "name": "Resize changes text font size",
+      "ok": true
+    },
+    {
+      "name": "Zero captions removes all pills",
+      "ok": true
+    },
+    {
+      "name": "Can add after zero captions",
+      "ok": true
+    },
+    {
+      "name": "Manager label edit is scoped to slide",
+      "ok": true
+    },
+    {
+      "name": "Scoped manager label restored on return",
+      "ok": true
+    },
+    {
+      "name": "Undo global text after changing slide",
+      "ok": true
+    },
+    {
+      "name": "Missing object ID is rejected without crashing",
+      "ok": true
+    },
+    {
+      "name": "Null conflict baseline survives later remote update",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "Shifted legacy caption remains editable",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ],
+  "errors": []
+}

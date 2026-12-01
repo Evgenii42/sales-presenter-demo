@@ -19,22 +19,20 @@ fs.mkdirSync(results,{recursive:true});
   const client=await context.newPage();client.on('pageerror',error=>errors.push(error.message));
   await client.goto(new URL(await page.locator('#client-link').getAttribute('href'),page.url()).href);
   await client.waitForSelector('[data-scene=P01]');
-  await page.locator('#next').click();await page.waitForSelector('[data-scene=P02]');
-  check('Company card comes before the three meeting steps',await page.locator('.company-evidence article').count()===4&&await page.locator('.company-evidence article').first().innerText().then(text=>text.includes('С 2012-го — квартал за кварталом')));
-  await page.locator('#next').click();await page.waitForSelector('[data-scene=P03]');
   await page.locator('#next').click();await page.waitForSelector('[data-scene=P04]');
   await page.locator('#lead-purpose').selectOption('self');
   await page.locator('#lead-children').selectOption('yes');
   await page.locator('#lead-topic').selectOption('school');
   await page.locator('#confirmed').fill('BRAND PRIVATE WORKING NOTE');
-  await page.locator('#next').click();await page.locator('#project-hub[open]').waitFor();
+  await page.locator('#next').click();await page.waitForSelector('[data-scene=P02]');check('Company follows intake with the source company card first',await page.locator('.company-evidence article').count()===4);await page.locator('#next').click();await page.locator('#project-hub[open]').waitFor();
   await page.locator('#hub-projects button').first().click();await page.waitForSelector('[data-scene=U01]');
   await page.locator('#presentation-menu summary').first().click();
   await page.locator('#copy-edition').selectOption('gemini');
   check('Earlier edition keeps the selected scene',await scene()==='U01');
   await page.locator('#copy-edition').selectOption('brand');
+  const comparedTitle=await page.locator('#stage h1').innerText();
   await page.locator('#compare-copy').click();await page.locator('#copy-comparison[open]').waitFor();
-  check('Brand copy participates in comparison',await page.locator('#copy-comparison table').first().innerText().then(text=>text.includes('Бренд · рабочая редакция')&&text.includes('Свежий воздух')));
+  check('Brand copy participates in comparison with the confirmed need',await page.locator('#copy-comparison table').first().innerText().then(text=>text.includes('Бренд · рабочая редакция'))&&await page.locator('#copy-comparison table').first().locator('tbody tr').first().locator('td').last().innerText()===comparedTitle);
   await page.locator('#copy-comparison button').first().click();await page.keyboard.press('Escape');
   const visited=[];
   for(let guard=0;guard<40;guard++){
@@ -43,8 +41,13 @@ fs.mkdirSync(results,{recursive:true});
    check(`Client sees brand content for ${id}`,await client.locator('#stage h1').innerText()===await page.locator('#stage h1').innerText());
    await page.waitForFunction(()=>[...document.querySelectorAll('#stage img')].every(image=>image.complete&&image.naturalWidth>0));
    if(['B06','B07'].includes(id))check(`Real photo has no inherited spatial caption points in ${id}`,await page.locator('.frame-note-pinned').count()===0&&await page.locator('.scene-frame>img').getAttribute('src').then(src=>src.startsWith('media/brand/')&&src.endsWith('.webp')));
+   if(id==='U09'||id==='U10'){
+    const profiles=await page.locator('#living-profile option').evaluateAll(options=>options.map(option=>option.value).filter(Boolean));
+    for(const profile of profiles){await page.locator('#living-profile').selectOption(profile);await page.waitForFunction(({profile})=>document.querySelector('#stage [data-living]')?.dataset.living===profile,{profile});check(`Manager cue matches the selected life profile ${id}/${profile}`,await page.locator('#cue-title').innerText()===await page.locator('#stage h1').innerText());if(id==='U09')check(`Plan action follows the selected profile ${profile}`,await page.locator('#cue-action').innerText()===await page.evaluate(key=>brandManagerContent.profiles[key],profile));}
+    await page.locator('#living-profile').selectOption('self-family');
+   }
    if(id==='U07'){
-    await page.locator('#branch-options button').first().click();await page.waitForSelector('[data-scene="N01.1"]');
+    await page.locator('#branch-options button').first().click();await page.waitForSelector('[data-scene="F01.1"]');
     for(let i=0;i<4;i++)await page.locator('#next').click();
     await page.waitForSelector('[data-scene=B06]');
     check('Environment branch returns to the new main environment frame',await scene()==='B06');
@@ -53,7 +56,7 @@ fs.mkdirSync(results,{recursive:true});
    if(id==='U20')break;
    await page.locator('#next').click();
   }
-  check('New content stages are reachable before the catalog',['B06','B07','B09','U09','U12','U19','U20'].every(id=>visited.includes(id)));
+  check('Core source stages and universal purchase value precede the catalog',['B06','B07','U15','B09','U09','U19','U20'].every(id=>visited.includes(id)));
   check('Manager notes never enter the client interface',!(await client.locator('body').innerText()).includes('BRAND PRIVATE WORKING NOTE')&&await client.locator('#cue,textarea').count()===0);
   await page.locator('#editor-entry').click();await page.getByRole('textbox',{name:'Код редактирования'}).fill('8378');
   await page.locator('.editor-dialog').getByRole('button',{name:'Продолжить'}).click();

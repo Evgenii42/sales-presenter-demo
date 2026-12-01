@@ -1,0 +1,138 @@
+{
+  "createdAt": "2026-12-01T18:24:26.620Z",
+  "target": "http://127.0.0.1:1321/?demo=1",
+  "checks": [
+    {
+      "name": "Intro loads",
+      "ok": true
+    },
+    {
+      "name": "Two-window initial sync",
+      "ok": true
+    },
+    {
+      "name": "Manager-only privacy",
+      "ok": true
+    },
+    {
+      "name": "Captions remain visible",
+      "ok": true
+    },
+    {
+      "name": "Keyboard pane resize",
+      "ok": true,
+      "details": 48
+    },
+    {
+      "name": "Transport changes narrative",
+      "ok": true,
+      "details": {
+        "lastTitle": "Свобода выбирать свой путь",
+        "otherTitle": "От дома — к метро и любимым местам"
+      }
+    },
+    {
+      "name": "Branch opens",
+      "ok": true
+    },
+    {
+      "name": "Layout to life scenario",
+      "ok": true
+    },
+    {
+      "name": "Rehearsal opens",
+      "ok": true
+    },
+    {
+      "name": "Escape closes menu",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1920",
+      "ok": true,
+      "details": {
+        "viewport": 1920,
+        "scroll": 1920,
+        "tools": 936,
+        "preview": 936,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1920",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1366",
+      "ok": true,
+      "details": {
+        "viewport": 1366,
+        "scroll": 1366,
+        "tools": 659,
+        "preview": 659,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1366",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1024",
+      "ok": true,
+      "details": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "tools": 496,
+        "preview": 496,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1024",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "scroll": 768,
+        "tools": 368,
+        "preview": 368,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 768",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "tools": 374,
+        "preview": 374,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 390",
+      "ok": true
+    },
+    {
+      "name": "No script errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "No missing local assets",
+      "ok": true,
+      "details": []
+    }
+  ],
+  "errors": [],
+  "failedRequests": []
+}

@@ -43,7 +43,7 @@ function verifyBrandData(sources) {
  check('Every original visual variant is adapted',uncovered.length===0,uncovered);
  const manager=sources[prefix+'manager.js'];
  const nextSource=manager.slice(manager.indexOf('  function nextMain(id)'),manager.indexOf('  function futureReviewReturn()'));
- const makeRoute=new Function('order','managerStory','publicStory','projectScenes','phaseFor',`const openingOrder=[...publicStory.companyOpening,'P04']; const branchSteps=new Map(); for(const [gate,branches] of Object.entries(managerStory.gates))for(const branch of branches)branch.scenes.forEach((id,i)=>branchSteps.set(id,{gate,branch,i})); const futureReviewReturn=()=>undefined;\n${nextSource}\nreturn {nextMain,nextFor};`);
+ const makeRoute=new Function('order','managerStory','publicStory','projectScenes','phaseFor',`const openingOrder=publicStory.meetingOpening||[...publicStory.companyOpening,'P04']; const branchSteps=new Map(); for(const [gate,branches] of Object.entries(managerStory.gates))for(const branch of branches)branch.scenes.forEach((id,i)=>branchSteps.set(id,{gate,branch,i})); const futureReviewReturn=()=>undefined;\n${nextSource}\nreturn {nextMain,nextFor};`);
  for(const route of ['main','short']){
   const helpers=makeRoute(api.managerStory[route],api.managerStory,api.publicStory,api.projectScenes,api.phaseFor);
   for(const [gate,branches]of Object.entries(api.managerStory.gates))for(const branch of branches){

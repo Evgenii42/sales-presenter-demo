@@ -1,0 +1,75 @@
+{
+  "packet": "branches-1",
+  "round": "current",
+  "prompt_sha256": "b37d8c9008a664caffa5f6297ea8a6968ba088c494d603ca0d141a0a885ef2e6",
+  "model": "gemma4-local-review",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"score_reason\": \"Прототип демонстрирует высокий уровень соответствия правилам: менеджерские инструкции (внутренние заметки) не содержат прямых обещаний (гарантий зачисления в школу, наличия мест на парковке или отсутствия шума) и фокусируются на проверке фактов. Клиентские сценарии эмоциональны, но не переходят в область вымышленных гарантий. Соблюдено требование не обещать доходность и точные сроки. Все критические расхождения из источников (метро, школа, паркинг) корректно обработаны в инструкциях менеджера как задачи для уточнения, а не как утвержденные факты для клиента.\",\n  \"findings\": [\n    {\n      \"severity\": \"low\",\n      \"location\": \"T01, step 1, customer text\",\n      \"quote\": \"Начинать путь в город с прогулки по лесу\",\n      \"problem\": \"Использование метафоричного/поэтичного описания («прогулка по лесу») может быть избыточным, если в реальности путь к метро проходит через промзону или дорогу, что противоречит требованию «не добавлять метафоры ради продажи».\",\n      \"fix\": \"Заменить на более нейтральное описание маршрута, если топография не гарантирует лесную зону непосредственно у выхода.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"location\": \"N01, step 2, manager instruction\",\n      \"quote\": \"Покажите реальные тихие зоны на фотографиях, не обещая отсутствия шума.\",\n      \"problem\": \"Инструкция корректна, но требует осторожности: если на фото видна дорога, акцент на «тишине» может быть воспринят как обещание, даже если менеджер говорит об обратном.\",\n      \"fix\": \"Добавить в инструкцию: «Акцентировать внимание на возможности выбора места, а не на гарантированном уровне децибел».\"\n    },\n    {\n      \"severity\": \"low\",\n      \"location\": \"L01, step 2, manager instruction\",\n      \"quote\": \"Нанесите реальные размеры мебели на выбранный план.\",\n      \"problem\": \"Риск того, что менеджер может использовать 2D-план для визуализации, что может исказить восприятие объема (проблема «геометрии» из источников).\",\n      \"fix\": \"Добавить: «Использовать только утвержденные планировки с указанием реальных габаритов, избегая визуальных искажений».\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, является ли 'прогулка по лесу' в T01 фактическим преимуществом локации или художественным приемом.\",\n    \"Неясно, будет ли менеджер использовать интерактивные карты или статичные изображения для реализации шагов 'увидеть дорогу целиком' (T01) и 'пройти маршрут' (N01).\"\n  ]\n}\n```",
+          "reasoning_content": "Independent reviewer of a real estate sales prototype.\nA JSON object containing several \"branches\" (T01, T02, F01, F02, N01, N02, N03, H01, H02, L01, L02). Each branch contains \"steps\" (customer-facing stories/scenarios) and \"manager instructions\" (internal notes).\nA table of \"Discrepancies in Sources\" (the ground truth/constraints).\n\n        *   Score 0-100.\n        *   `score_reason` (explanation).\n        *   `findings` (array of objects: `severity`, `location`, `quote`, `problem`, `fix`).\n        *   `uncertainties` (array of strings).\n        *   Max 6 findings per package.\n        *   No inventing problems.\n        *   No fixing facts, just identifying discrepancies.\n        *   Do not promise returns, lack of traffic/parking, school enrollment, or exact dates.\n        *   Customer stories must be universal, cross-segment, and dynamic.\n        *   Manager instructions must *not* be visible to the client.\n        *   Do not demand deleting all manager questions.\n        *   Do not punish honest discussion of trade-offs.\n        *   Unconfirmed facts stay in working materials but shouldn't become promises.\n\n    *   *T01 (Commute - Metro/Bus):*\n        *   Customer: \"Start walk in forest\", \"Metro part of morning\", \"Start at home\", \"Choose stop\", \"See whole route\", \"Leave route\".\n        *   Manager: \"Don't promise time\", \"Clarify stop/direction\", \"Save result/open question\".\n        *   *Check against sources:* Sources say times vary (20-30 mins). Manager instruction \"don't promise time\" is good.\n        *   *Issue:* The customer story \"Start walk in forest\" is a bit poetic/metaphorical, but the prompt says \"Don't add metaphors... for the sake of sale\". However, it's framed as a \"life story\". Let's look closer. The prompt says \"Don't add metaphors... for the sake of sale\". \"Start walk in forest\" is a bit flowery, but it's a scenario.\n        *   *Potential Issue:* \"Выберите точку старта... не обещайте время\" (Manager instruction). This is fine.\n\n    *   *T02 (Commute - Driving/Parking):*\n        *   Customer: \"Live by forest\", \"Start day with clear exit\", \"Compare road in rush hour\", \"Home ends at home\".\n        *   Manager: \"Confirm destination/time\", \"Check actual scheme\", \"Account for traffic\", \"Don't promise free space/future parking\".\n        *   *Check against sources:* Sources say parking is 2027, PDF says shortage, Brand says no search for space. Manager instruction \"Don't promise free space\" is correct.\n\n    *   *F01 (School):*\n        *   Customer: \"School morning\", \"Get to know school closer\", \"Start route at door\", \"Leave time for morning together\".\n        *   Manager: \"Confirm school/class\", \"Clarify venue/program/admission (don't promise enrollment)\", \"Save corridor/entrance/time/status separately\".\n        *   *Check against sources:* Sources say capacity/dates vary. Manager instruction \"don't promise enrollment\" is correct.\n\n    *   *F02 (Daycare):*\n        *   Customer: \"Daycare and errands\", \"Adjust route to family rhythm\", \"Account for every stop\", \"Think of backup plan\".\n        *   Manager: \"Clarify age/group/date\", \"Check schedule/conditions\", \"Save time/admission status separately\", \"Assign check for admission\".\n        *   *Check against sources:* Sources say capacity/dates vary. Manager instruction is good.\n\n    *   *N01 (Walk/Park):*\n        *   Customer: \"Short walk\", \"Find quiet place\", \"Link walk to home\", \"Walk your future route\".\n        *   Manager: \"Clarify how client likes to spend evening\", \"Show real quiet zones, don't promise no noise\", \"Check route to/from building\", \"Add to viewing plan\".\n        *   *Check against sources:* Sources say noise/lighting/access need checking. Manager instruction \"don't promise no noise\" is correct.\n\n    *   *N02 (Shops):*\n        *   Customer: \"Stop by on way home\", \"Choose convenient time\", \"Leave evening for what you like\", \""
+        }
+      }
+    ],
+    "created": 1796147820,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1717,
+      "prompt_tokens": 6871,
+      "total_tokens": 8588,
+      "prompt_tokens_details": {
+        "cached_tokens": 1489
+      }
+    },
+    "id": "chatcmpl-oNitf7V8Llm8FifDpngsql0y1jQVIwlb",
+    "timings": {
+      "cache_n": 1489,
+      "prompt_n": 5382,
+      "prompt_ms": 1185.227,
+      "prompt_per_token_ms": 0.22022054998141957,
+      "prompt_per_second": 4540.902291291035,
+      "predicted_n": 1717,
+      "predicted_ms": 20984.299,
+      "predicted_per_token_ms": 12.22861247086247,
+      "predicted_per_second": 81.77542647481339
+    }
+  },
+  "parsed": {
+    "score_100": 95,
+    "score_reason": "Прототип демонстрирует высокий уровень соответствия правилам: менеджерские инструкции (внутренние заметки) не содержат прямых обещаний (гарантий зачисления в школу, наличия мест на парковке или отсутствия шума) и фокусируются на проверке фактов. Клиентские сценарии эмоциональны, но не переходят в область вымышленных гарантий. Соблюдено требование не обещать доходность и точные сроки. Все критические расхождения из источников (метро, школа, паркинг) корректно обработаны в инструкциях менеджера как задачи для уточнения, а не как утвержденные факты для клиента.",
+    "findings": [
+      {
+        "severity": "low",
+        "location": "T01, step 1, customer text",
+        "quote": "Начинать путь в город с прогулки по лесу",
+        "problem": "Использование метафоричного/поэтичного описания («прогулка по лесу») может быть избыточным, если в реальности путь к метро проходит через промзону или дорогу, что противоречит требованию «не добавлять метафоры ради продажи».",
+        "fix": "Заменить на более нейтральное описание маршрута, если топография не гарантирует лесную зону непосредственно у выхода."
+      },
+      {
+        "severity": "low",
+        "location": "N01, step 2, manager instruction",
+        "quote": "Покажите реальные тихие зоны на фотографиях, не обещая отсутствия шума.",
+        "problem": "Инструкция корректна, но требует осторожности: если на фото видна дорога, акцент на «тишине» может быть воспринят как обещание, даже если менеджер говорит об обратном.",
+        "fix": "Добавить в инструкцию: «Акцентировать внимание на возможности выбора места, а не на гарантированном уровне децибел»."
+      },
+      {
+        "severity": "low",
+        "location": "L01, step 2, manager instruction",
+        "quote": "Нанесите реальные размеры мебели на выбранный план.",
+        "problem": "Риск того, что менеджер может использовать 2D-план для визуализации, что может исказить восприятие объема (проблема «геометрии» из источников).",
+        "fix": "Добавить: «Использовать только утвержденные планировки с указанием реальных габаритов, избегая визуальных искажений»."
+      }
+    ],
+    "uncertainties": [
+      "Неизвестно, является ли 'прогулка по лесу' в T01 фактическим преимуществом локации или художественным приемом.",
+      "Неясно, будет ли менеджер использовать интерактивные карты или статичные изображения для реализации шагов 'увидеть дорогу целиком' (T01) и 'пройти маршрут' (N01)."
+    ]
+  },
+  "seconds": 22.2
+}

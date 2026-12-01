@@ -1,0 +1,68 @@
+{
+  "packet": "source-flow",
+  "model": "gemma4-local-review",
+  "prompt_sha256": "70da0495aed719a8488ada700261add59f89b4fbb561f3af900410b2fc53eeaa",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n \"score_100\": 94,\n \"reason\": \"Структура логически выверена и соответствует бизнес-цели: переход от эмоционального погружения в проект к рациональному выбору через фильтр потребностей. Удачное решение с выносом Генплана (B09) в начало 9-го этапа как 'точки входа' в подбор. Навигация и ветвление (branchGates) корректно разделяют базовый контент и глубокую детализацию (инвестиции, отделка). Архитектура данных позволяет масштабировать сценарии без изменения ядра.\",\n \"findings\": [\n  {\n   \"location\": \"navigation[8] (Stage 9)\",\n   \"problem\": \"Избыточная плотность сцен в одном этапе (12 сцен: B09...U20). Несмотря на группировку, это создает риск перегрузки интерфейса при попытке отобразить 'текущий прогресс' в навигационной полосе.\",\n   \"fix\": \"Рассмотреть возможность визуального разделения 9-го этапа на два под-этапа в навигации (например, 'Пространство' и 'Сделка'), не нарушая логику 9-х основных стадий.\"\n  },\n  {\n   \"location\": \"branchGates (I01, I02) $\\\\to$ U15\",\n   \"problem\": \"Риск 'тупиковой ветки' для не-инвесторов. Если клиент не заинтересован в инвестициях, переход от U15 к B09 (Stage 9) может выглядеть резким скачком от 'ценности актива' к 'выбору конкретной квартиры'.\",\n   \"fix\": \"Добавить промежуточный логический узел (bridge scene) между U15 и B09, который мягко переводит фокус с 'почему это выгодно' на 'давайте посмотрим, что именно мы покупаем'.\"\n  },\n  {\n   \"location\": \"navigation[9] (Stage 10)\",\n   \"problem\": \"Неопределенность точки возврата. В описании указано 'Отделка возвращает к кандидатам', но в структуре Stage 10 является финальным (optional) этапом после выбора.\",\n   \"fix\": \"Явно прописать в логике навигации (UI) возможность возврата из U16 (Финал отделки) к U12 (Выбор варианта отделки) или к Stage 9 для смены квартиры, чтобы избежать линейного тупика.\"\n  }\n ],\n \"uncertainties\": [\n  \"Неизвестно, как визуально обрабатывается 'Masterplan' (B09) в контексте навигации: является ли он статичным фоном или интерактивным слоем, влияющим на масштаб (zoom) сцен.\",\n  \"Неясно, как реализована 'привязка веток к стадиям' в UI: будут ли неактивные ветки (например, инвестиционные) скрыты из навигации или просто заблокированы.\"\n ]\n}\n```",
+          "reasoning_content": "Model Reviewer (local Gemma).\nA new restructuring of a presentation/sales flow for real estate.\n\"From Zhanna\" (primary), Draw.io (branding/start), MD (context).\n9 main stages + Stage 10 (Finishing/Add-on). Masterplan is a gatekeeper before selection.\nRedesigned start (Intro $\\to$ Needs $\\to$ Company $\\to$ Hub $\\to$ Project), top navigation, branch binding to stages.\nPlans only show after project selection. Basic value for all, investment details for interested. Finishing returns to candidates.\n`Functional phaseFor` (5 old technical phases for comparison, not UI stages). UI uses `navigation` and `stageForScene`.\nPhotos/paths unchanged. No deletion of real links. No replacement of history with brand scheme. No federal map/fact confirmation (prototype limits).\nJSON with `score_100`, `reason`, `findings` (array of location/problem/fix), `uncertainties` (array). Max 4 significant findings. No artificial warnings.\n\n    *   *Primary Source Data:*\n        *   P01: Intro/Needs (Stage 1).\n        *   P02: Company/Experience (Stage 2).\n        *   U01-U04: Project Concept (Stage 3).\n        *   U05-U06: Routes/Transport (Stage 4).\n        *   U07: Infrastructure (Stage 5).\n        *   B06: Environment/Leisure (Stage 6).\n        *   B07, U08: Architecture/Tech (Stage 7).\n        *   U15: Value/Investment (Stage 8).\n        *   B09, P03, U09-U20: Selection/Plans/Purchase (Stage 9).\n        *   U12, U16: Finishing (Stage 10).\n\n    *   *Navigation Structure:*\n        *   Stage 1: Intro (P01, P04).\n        *   Stage 2: Company (P02).\n        *   Stage 3: Project (U01-U04).\n        *   Stage 4: Routes (U05-U06).\n        *   Stage 5: Infrastructure (U07).\n        *   Stage 6: Environment (B06).\n        *   Stage 7: Architecture (B07, U08).\n        *   Stage 8: Value (U15).\n        *   Stage 9: Selection (B09, P03, U09-U20) - *Note: This is a huge group.*\n        *   Stage 10: Finishing (U12, U16) - *Optional.*\n\n    *   *Branching/Gates:*\n        *   `T01`, `T02` $\\to$ U05 (Routes).\n        *   `F01`, `F02` $\\to$ U07 (Infrastructure).\n        *   `N01`, `N02`, `N03` $\\to$ B06 (Environment).\n        *   `H01`, `H02` $\\to$ U08 (Architecture).\n        *   `L01-L04` $\\to$ U09-U11 (Space/Life).\n        *   `R01-R03` $\\to$ U12, U13 (Finishing/Purchase).\n        *   `I01-I02` $\\to$ U15 (Investment).\n        *   `F03` $\\to$ U14 (Purchase).\n        *   `D01` $\\to$ U17 (Next Step).\n\n    *   *Logic Check:*\n        *   The flow follows: Intro $\\to$ Needs $\\to$ Company $\\to$ Project $\\to$ Details (Routes, Infra, Env, Arch, Value) $\\to$ Selection (Plans/Price) $\\to$ Finishing.\n        *   The \"Masterplan\" (B09) is correctly placed at the start of Stage 9, acting as the transition from \"learning about the project\" to \"choosing a specific unit\".\n        *   The \"Investment\" (U15) is a branch/gate. If interested, they see more. If not, they move to selection.\n        *   Stage 10 (Finishing) is optional and follows the selection.\n\n    *   *Potential Issues/Findings:*\n        1.  *Stage 9 Complexity:* Stage 9 is extremely heavy. It contains"
+        }
+      }
+    ],
+    "created": 1796149604,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1711,
+      "prompt_tokens": 5110,
+      "total_tokens": 6821,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-I6CCkmrxw4Q4xkrdQCA7Wx12FdlxMLbN",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 5110,
+      "prompt_ms": 1549.487,
+      "prompt_per_token_ms": 0.30322641878669276,
+      "prompt_per_second": 3297.865680705937,
+      "predicted_n": 1711,
+      "predicted_ms": 22552.765,
+      "predicted_per_token_ms": 13.188751461988304,
+      "predicted_per_second": 75.82218854317863
+    }
+  },
+  "parsed": {
+    "score_100": 94,
+    "reason": "Структура логически выверена и соответствует бизнес-цели: переход от эмоционального погружения в проект к рациональному выбору через фильтр потребностей. Удачное решение с выносом Генплана (B09) в начало 9-го этапа как 'точки входа' в подбор. Навигация и ветвление (branchGates) корректно разделяют базовый контент и глубокую детализацию (инвестиции, отделка). Архитектура данных позволяет масштабировать сценарии без изменения ядра.",
+    "findings": [
+      {
+        "location": "navigation[8] (Stage 9)",
+        "problem": "Избыточная плотность сцен в одном этапе (12 сцен: B09...U20). Несмотря на группировку, это создает риск перегрузки интерфейса при попытке отобразить 'текущий прогресс' в навигационной полосе.",
+        "fix": "Рассмотреть возможность визуального разделения 9-го этапа на два под-этапа в навигации (например, 'Пространство' и 'Сделка'), не нарушая логику 9-х основных стадий."
+      },
+      {
+        "location": "branchGates (I01, I02) $\\to$ U15",
+        "problem": "Риск 'тупиковой ветки' для не-инвесторов. Если клиент не заинтересован в инвестициях, переход от U15 к B09 (Stage 9) может выглядеть резким скачком от 'ценности актива' к 'выбору конкретной квартиры'.",
+        "fix": "Добавить промежуточный логический узел (bridge scene) между U15 и B09, который мягко переводит фокус с 'почему это выгодно' на 'давайте посмотрим, что именно мы покупаем'."
+      },
+      {
+        "location": "navigation[9] (Stage 10)",
+        "problem": "Неопределенность точки возврата. В описании указано 'Отделка возвращает к кандидатам', но в структуре Stage 10 является финальным (optional) этапом после выбора.",
+        "fix": "Явно прописать в логике навигации (UI) возможность возврата из U16 (Финал отделки) к U12 (Выбор варианта отделки) или к Stage 9 для смены квартиры, чтобы избежать линейного тупика."
+      }
+    ],
+    "uncertainties": [
+      "Неизвестно, как визуально обрабатывается 'Masterplan' (B09) в контексте навигации: является ли он статичным фоном или интерактивным слоем, влияющим на масштаб (zoom) сцен.",
+      "Неясно, как реализована 'привязка веток к стадиям' в UI: будут ли неактивные ветки (например, инвестиционные) скрыты из навигации или просто заблокированы."
+    ]
+  },
+  "seconds": 34.5
+}

@@ -1,0 +1,61 @@
+{
+  "packet": "main-2",
+  "round": "current",
+  "prompt_sha256": "192882c89750d49db53d3176e54573635a2b81ff4af41203ffacf9ddef81865d",
+  "model": "gemma4-local-review",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"score_reason\": \"Прототип демонстрирует высокий уровень соблюдения ограничений: в тексты для клиента (context, captions, title) не проникают внутренние инструкции менеджера, не даются ложных гарантий по школам, парковкам или доходности. Инструкции (action) корректно разделяют этапы ввода дома и передачи ключей, а также предупреждают о различиях в данных по корпусу 15. Тексты ориентированы на жизненные ситуации (переезд, бюджет, комфорт), что соответствует запросу на 'историю жизни'. Небольшое снижение балла обусловлено тем, что в U12 и U16 'Action' поле содержит критически важную информацию о расхождениях в источниках, которая должна быть строго скрыта от клиента, что требует жесткой программной реализации разделения слоев данных.\",\n  \"findings\": [\n    {\n      \"severity\": \"low\",\n      \"location\": \"U12, U13, U14, U16, U17, U18, U19, U20\",\n      \"quote\": \"action: ...\",\n      \"problem\": \"Потенциальный риск утечки инструкций менеджера в клиентский интерфейс. Поля 'action' и 'outcome' содержат критические указания (например, 'PDF и база знаний расходятся по корпусу 15'), которые не должны попадать в UI клиента.\",\n      \"fix\": \"Обеспечить строгую программную изоляцию полей 'action' и 'outcome' от клиентского фронтенда. В клиентский интерфейс должны рендериться только 'title', 'context', 'captions' и 'artwork'.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неясно, является ли поле 'action' частью клиентского интерфейса или это метаданные для агента; если это часть UI, то это критическая ошибка проектирования.\",\n    \"В U19 'photo' указана как 'brand-3c4717b90f4764bb58ec', но в источниках указано, что новые фото — это реальные виды квартала, а не брендовые иллюстрации. Требуется проверка соответствия визуального ряда.\"\n  ]\n}\n```",
+          "reasoning_content": "Independent reviewer of a real estate sales prototype.\nA JSON object containing several UI components (U12, U13, U14, U16, U17, U18, U19, U20) representing different stages of a sales flow.\nA table of \"Discrepancies in Sources\" (Meters/Bus, MKAD/Airport, Future roads/Metro, Parking, School/Kindergarten, Registration, Building 15/Finishing, Deadlines, Price growth, Rental income, Scale/Height, Engineering/Noise, Photos, Interiors/Plans).\n\n        *   Score 0-100.\n        *   `score_reason` (explanation).\n        *   `findings` (array of objects: `severity`, `location`, `quote`, `problem`, `fix`).\n        *   `uncertainties` (array of strings).\n        *   Max 6 findings.\n        *   No \"hallucinated\" problems.\n        *   No \"fixing\" facts, just pointing out discrepancies.\n        *   Do not promise returns, no parking/traffic guarantees, no school enrollment guarantees, no exact dates without confirmation.\n        *   The user wants a \"compelling life story\" for different purposes (self, family, investment) that is understandable to a manager.\n        *   Manager's answers/hints must *not* reach the client.\n        *   The prototype is *not* production.\n\n    *   *U12 (Finishing):*\n        *   Title: \"Choose how your housewarming starts\".\n        *   Context: \"Create from scratch or choose ready finishing...\".\n        *   Action: \"Check finishing composition... PDF and KB differ for Building 15...\".\n        *   *Review:* The \"Action\" field contains internal instructions/warnings for the manager (\"PDF and KB differ...\"). The prompt says: \"Manager's answers and hints must not reach the client.\" While \"Action\" is likely an internal field, if this entire JSON is the \"prototype\" being reviewed for the *client-facing* experience, the \"Action\" field is a huge leak. However, in many prototype structures, \"Action\" is for the agent. Let's look at the prompt: \"Manager's answers and hints must not reach the client.\" If the \"Action\" is part of the UI shown to the client, it's a failure. If it's a metadata field for the agent, it's fine. Looking at the structure, \"Action\" and \"Outcome\" look like internal metadata for the agent/system. *But*, the prompt says \"Manager's answers and hints must not reach the client.\" This implies the *output* to the client should be clean. The \"Action\" field here is clearly an instruction to the manager. I will treat \"Action\" as an internal instruction field.\n        *   *Check against constraints:* \"Don't promise finishing/no parking/school/dates.\" U12 mentions \"unconfirmed works\" in the outcome. This is good.\n\n    *   *U13 (Timeline):*\n        *   Title: \"Step by step to housewarming\".\n        *   Context: \"Get keys, finish works, move...\".\n        *   Action: \"Separate building handover, key transfer, and readiness...\".\n        *   *Review:* Good, follows the rule of separating handover/keys/readiness.\n\n    *   *U14 (Payment):*\n        *   Title: \"Way of purchase for your plans\".\n        *   Context: \"Compare payment methods...\".\n        *   Action: \"Use actual calculation... don't present old rates/promotions as current.\"\n        *   *Review:* Good.\n\n    *   *U16 (Total Cost):*\n        *   Title: \"Look at the cost of the future home as a whole\".\n        *   Context: \"Price is part of the total... add furniture, moving...\".\n        *   Action: \"Don't substitute estimate with general promises of ready finishing.\"\n        *   *Review:* Good.\n\n    *   *U17 (Comparison):*\n        *   Title: \"Compare apartments by your way of living\".\n        *   Context: \"One wants a separate room, another wants location/readiness...\".\n        *   Action: \"Illustrative interiors are not photos of sold apartments.\"\n        *   *Review:* Good.\n\n    *   *U18 (Questions):*\n        *   Title: \"Last questions help choose more confidently\".\n        *   Context: \"If a detail bothers you, look at plan/map/viewing...\".\n        *   Action: \"Separate fact questions, preferences, and"
+        }
+      }
+    ],
+    "created": 1796147797,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1549,
+      "prompt_tokens": 3538,
+      "total_tokens": 5087,
+      "prompt_tokens_details": {
+        "cached_tokens": 1307
+      }
+    },
+    "id": "chatcmpl-7YaimJcpfYmJubkSmXHf6FoiYZTdYlGm",
+    "timings": {
+      "cache_n": 1307,
+      "prompt_n": 2231,
+      "prompt_ms": 717.808,
+      "prompt_per_token_ms": 0.3217427162707306,
+      "prompt_per_second": 3108.0734681140357,
+      "predicted_n": 1549,
+      "predicted_ms": 18358.547,
+      "predicted_per_token_ms": 11.859526485788113,
+      "predicted_per_second": 84.32039855877484
+    }
+  },
+  "parsed": {
+    "score_100": 95,
+    "score_reason": "Прототип демонстрирует высокий уровень соблюдения ограничений: в тексты для клиента (context, captions, title) не проникают внутренние инструкции менеджера, не даются ложных гарантий по школам, парковкам или доходности. Инструкции (action) корректно разделяют этапы ввода дома и передачи ключей, а также предупреждают о различиях в данных по корпусу 15. Тексты ориентированы на жизненные ситуации (переезд, бюджет, комфорт), что соответствует запросу на 'историю жизни'. Небольшое снижение балла обусловлено тем, что в U12 и U16 'Action' поле содержит критически важную информацию о расхождениях в источниках, которая должна быть строго скрыта от клиента, что требует жесткой программной реализации разделения слоев данных.",
+    "findings": [
+      {
+        "severity": "low",
+        "location": "U12, U13, U14, U16, U17, U18, U19, U20",
+        "quote": "action: ...",
+        "problem": "Потенциальный риск утечки инструкций менеджера в клиентский интерфейс. Поля 'action' и 'outcome' содержат критические указания (например, 'PDF и база знаний расходятся по корпусу 15'), которые не должны попадать в UI клиента.",
+        "fix": "Обеспечить строгую программную изоляцию полей 'action' и 'outcome' от клиентского фронтенда. В клиентский интерфейс должны рендериться только 'title', 'context', 'captions' и 'artwork'."
+      }
+    ],
+    "uncertainties": [
+      "Неясно, является ли поле 'action' частью клиентского интерфейса или это метаданные для агента; если это часть UI, то это критическая ошибка проектирования.",
+      "В U19 'photo' указана как 'brand-3c4717b90f4764bb58ec', но в источниках указано, что новые фото — это реальные виды квартала, а не брендовые иллюстрации. Требуется проверка соответствия визуального ряда."
+    ]
+  },
+  "seconds": 19.1
+}

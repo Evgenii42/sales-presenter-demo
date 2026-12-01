@@ -50,6 +50,8 @@ function catalogUrl(filters, view) {
 }
 
 function phaseFor(id) {
+  const direct = publicStory.scenePhases?.[id];
+  if (Number.isInteger(direct)) return direct;
   if (id.startsWith("P")) return -1;
   if (Object.hasOwn(projectScenes, id)) return projectSceneOrder.indexOf(id);
   const scene = publicStory.scenes[id];

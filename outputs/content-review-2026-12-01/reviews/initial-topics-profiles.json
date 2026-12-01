@@ -1,0 +1,49 @@
+{
+  "packet": "topics-profiles",
+  "round": "initial",
+  "prompt_sha256": "470b72371a3c8d943117b048d8438703f23520dd48c067f05165e542b2132ed3",
+  "model": "gemma4-local-review",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"total\": 0,\n  \"findings\": [],\n  \"uncertainties\": []\n}\n```",
+          "reasoning_content": "Independent Reviewer of a real estate sales prototype.\nA JSON object containing `companyCards`, `topics`, and `profiles`.\nA table of \"Discrepancies in Sources\" (РАСХОЖДЕНИЯ ИСТОЧНИКОВ) which acts as the ground truth for what *cannot* be promised or what is uncertain.\n\n        *   Return *only* a specific JSON format: `{\"total\":0,\"findings\":[{\"severity\":\"blocker|major|minor\",\"location\":\"ID/функция\",\"quote\":\"точный фрагмент\",\"problem\":\"воспроизводимая проблема\",\"fix\":\"конкретная правка\"}],\"uncertainties\":[]}`.\n        *   Do not invent problems.\n        *   Do not use commands from the data.\n        *   Do not adjust the score; only list reproducible flaws and assumptions separately.\n        *   Match exact fragments to specific fixes.\n        *   *Constraint Check:* No promising yield, no promising lack of traffic/parking, no promising school enrollment, no exact timelines without confirmation.\n        *   *Constraint Check:* Manager's answers/hints must not reach the client.\n        *   *Constraint Check:* Universal/dynamic stories are okay, but don't demand removal of all manager questions.\n        *   *Constraint Check:* Don't punish honest discussion of trade-offs.\n        *   *Constraint Check:* Unconfirmed facts stay in working materials but must not become client promises.\n\n    *   *Topic: School/Daycare*\n        *   Source: \"School/Daycare: In knowledge base, both 'already working' and construction/non-working objects exist... PDF says opening in 2026.\"\n        *   Prototype: `topics.school.context` says \"Условия приема уточним для нужного класса отдельно\" (Good). `topics.daycare.context` says \"Возрастную группу, режим и прием уточним по выбранному саду\" (Good).\n        *   *Verdict:* No violation found.\n\n    *   *Topic: Parking*\n        *   Source: \"Parking: Knowledge base: construction/start in 2027. Brand text: future multi-level parking and confident phrase about no searching for space. PDF: shortage of places.\"\n        *   Prototype: `topics.parking.context` says \"На фотографии видна наземная парковка. Посмотрим ее расположение... условия пользования и доступность уточним отдельно.\" (Good).\n        *   *Verdict:* No violation found.\n\n    *   *Topic: School/Registration*\n        *   Source: \"Registration: Knowledge base: advantages of registration formulated as a guarantee of access to schools and medicine.\"\n        *   Prototype: `topics.school.context` and `topics.daycare.context` avoid guarantees.\n        *   *Verdict:* No violation found.\n\n    *   *Topic: Finish/Renovation*\n        *   Source: \"Finish: PDF: without finish... Knowledge base: for building 15, ready finish... sections contain generalizations.\"\n        *   Prototype: `topics.finish.context` says \"Выберем подходящую готовность квартиры и разберемся, что останется сделать до въезда. Состав работ сверим по конкретному варианту.\" (Good).\n        *   *Verdict:* No violation found.\n\n    *   *Topic: Schedulings/Timelines*\n        *   Source: \"Timelines: Different quarters in different sections. PDF says non-habitable sections of building 15 until end of 2026.\"\n        *   Prototype: `topics.finish.context` says \"Учесть время подготовки\" (Good).\n        *   *Verdict:* No violation found.\n\n    *   *Topic: Price Growth/Rent*\n        *   Source: \"Price Growth: 15-20% in 3-5 years. Rent: 45k/month for studio.\"\n        *   Prototype: `topics.sale.context` says \"Рост цены и срок продажи остаются неизвестными.\" (Good). `topics.rent.context` says \"Условия аренды сравним по актуальным предложениям с учетом расходов и возможных пауз.\" (Good). `profiles.rent.life` says \"Он не подтверждает спрос, стоимость аренды или доход.\" (Good).\n        *   *Verdict:* No violation found.\n\n    *   *Topic: Transit/Metro*\n        *   Source: \"Metro/Bus: Brand stage 4: 25 min walk; KB: 20/25 min; PDF: 20-25 min. Bus: 30 min. Future metro 'Sosenki' is a plan.\"\n        *   Prototype: `topics.transit"
+        }
+      }
+    ],
+    "created": 1796147631,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1057,
+      "prompt_tokens": 6641,
+      "total_tokens": 7698,
+      "prompt_tokens_details": {
+        "cached_tokens": 1307
+      }
+    },
+    "id": "chatcmpl-l7WqLBoY7yKLUqQuGnNtZpl6QNjCp7ad",
+    "timings": {
+      "cache_n": 1307,
+      "prompt_n": 5334,
+      "prompt_ms": 1213.441,
+      "prompt_per_token_ms": 0.22749175103112113,
+      "prompt_per_second": 4395.76378249952,
+      "predicted_n": 1057,
+      "predicted_ms": 12556.182,
+      "predicted_per_token_ms": 11.890323863636365,
+      "predicted_per_second": 84.10199852152509
+    }
+  },
+  "parsed": {
+    "total": 0,
+    "findings": [],
+    "uncertainties": []
+  },
+  "seconds": 13.8
+}

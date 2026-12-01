@@ -7,22 +7,28 @@
 ## Requirements
 
 ### Requirement: Compare narrative editions on the same presentation state
-
-The presenter SHALL be able to compare baseline, Kimi, revised, Gemini 3.8 Flash and DeepSeek V4.1 Flash copy for the active scene and switch the visible edition while preserving the selected project, visual, branch, layout and catalog filters. Gemini is the default for new presentations.
+The presenter SHALL compare baseline, Kimi, revised, Gemini, DeepSeek and brand copy on the same presentation state. Brand SHALL be the default and include customer copy, captions and private manager guidance. Edition changes SHALL preserve project, scene, visual variant, branch, layout and catalog filters. Earlier editions and existing functional scene and gate identifiers SHALL remain available.
 
 #### Scenario: Compare after confirming a need
-
 - **WHEN** the presenter has confirmed a need and switches editions or opens the comparison
 - **THEN** the active scene and its visual remain tied to the same need
-- **AND** the presenter sees all five editions and the Gemini and DeepSeek columns highlight changes against the working revision
-- **AND** private answers and the first-lot verification stay in the presenter view
+- **AND** all six editions are available and Gemini and DeepSeek highlight changes against the working revision
+- **AND** private answers and first-lot verification stay in the presenter view
 
 #### Scenario: Carry a confirmed need into the catalog
-
-- **WHEN** the presenter reaches the catalog handoff in the revised, Gemini or DeepSeek edition
+- **WHEN** the presenter reaches the catalog handoff in the revised, Gemini, DeepSeek or brand edition
 - **THEN** the presenter sees an action to verify the confirmed need on the first suitable apartment
 - **AND** only agreed room count and maximum price become catalog filters
 - **AND** the presenter checks a route against the building of the apartment being considered
+
+#### Scenario: Open the working brand edition
+- **WHEN** the presenter selects the brand edition
+- **THEN** the complete working copy and supplied photographs are displayed on the current presentation state
+- **AND** private guidance remains in the manager interface and existing shared editor overrides remain available
+
+#### Scenario: Follow the expanded main narrative
+- **WHEN** the presenter follows the main brand route
+- **THEN** dedicated environment, architecture and masterplan frames appear before the catalog
 
 ### Requirement: Confirm incoming preferences
 
@@ -382,3 +388,30 @@ The presenter SHALL be able to compare baseline, Kimi, revised, Gemini 3.8 Flash
 - **THEN** менеджер подтверждает понимание и уточняет только недостающий параметр
 - **AND** клиентский рассказ не превращается в повторную анкету
 
+
+
+### Requirement: Follow the primary Zhanna story
+The presentation SHALL follow the primary Zhanna diagram, using brand materials as draft content within that structure. It SHALL expose numbered navigation for its nine core stages and additional finish stage. Intake SHALL precede project selection, the general purchase-value frame SHALL remain available to every client, and the masterplan SHALL precede layout selection. Detailed branches SHALL return to the appropriate main stage. Photo source sections SHALL remain traceable.
+
+#### Scenario: Begin a meeting
+- **WHEN** a manager starts the presentation
+- **THEN** the flow presents an introduction, confirms or completes needs, introduces the company and opens project selection
+- **AND** a layout teaser does not interrupt intake before project selection
+
+#### Scenario: Open a detail and return
+- **WHEN** the manager opens a school, leisure or architecture detail
+- **THEN** the active navigation identifies its corresponding stage
+- **AND** completing it returns to that stage's main continuation
+
+#### Scenario: Inspect finish after selecting a candidate
+- **WHEN** the manager opens the additional finish stage
+- **THEN** the manager can review finish details and return to candidate selection without restarting the story
+
+
+### Requirement: Reviewed brand release
+A reviewed brand release SHALL retain source provenance, obtain its first model review from local Gemma, and pass content and browser checks before being reported as verified. Together AI SHALL remain disabled until the user resumes it. Shared editor data SHALL survive publication.
+
+#### Scenario: Correct an imported content issue
+- **WHEN** model or browser review finds a reproducible defect in the imported brand edition
+- **THEN** the defect and correction are recorded with the original negative evidence
+- **AND** the relevant checks pass before the corrected release is published

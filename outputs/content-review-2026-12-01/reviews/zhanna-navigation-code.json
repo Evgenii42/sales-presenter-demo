@@ -1,0 +1,69 @@
+{
+  "packet": "navigation-code",
+  "model": "gemma4-local-review",
+  "prompt_sha256": "6c3e91f8a5a091e6db8906dbcc66d03e96d57077ad0d376e2a40ce9aee770f3b",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 88,\n  \"reason\": \"Структура логически разделена на навигацию (storyStages), контент (brandManagerContent) и управление состоянием (managerStory). Реализована сложная логика ветвления (branchSteps) и фильтрации контента по интересам (suggestedNext), что соответствует требованию 'детали по интересу'. Код чистый, использует современные API (ResizeObserver, MutationObserver, replaceChildren). Однако наблюдается высокая связность (coupling) между ID сцен и жестко зашитыми индексами этапов.\",\n  \"findings\": [\n    {\n      \"location\": \"stageForScene (const comparison = {X01:3,X02:4,X03:9,X04:9,X05:9}[id];)\",\n      \"problem\": \"Hardcoded mapping: Привязка сцен (X01-X05) к номерам этапов (3, 4, 9) через объект-константу внутри функции создает риск рассинхронизации при изменении структуры JSON (storyStages).\",\n      \"fix\": \"Вынести маппинг сцен и этапов в конфигурационный файл или вычислять принадлежность на основе метаданных сцен в JSON.\"\n    },\n    {\n      \"location\": \"suggestedNext (while (optionalEpisodes[suggested] && ...))\",\n      \"problem\": \"Potential infinite loop: Цикл while в функции `suggestedNext` зависит от корректности `nextMain` и наличия условий выхода. Если `nextMain` вернет ID, который не является 'end of story' и не попадает в `optionalEpisodes`, цикл может зациклиться.\",\n      \"fix\": \"Добавить ограничение по количеству итераций (max iterations) или проверку на достижение конца массива `managerStory.main`.\"\n    },\n    {\n      \"location\": \"chapters (button.addEventListener('click', ...))\",\n      \"problem\": \"Dependency on global state: Логика перехода `go(projectSceneOrder[phaseFor(id)]...)` сильно завязана на внешние переменные `currentProject` и `demoProject`, которые не передаются в функцию явно.\",\n      \"fix\": \"Инкапсулировать состояние навигации в объект-контроллер или передавать текущий контекст проекта как аргумент.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, является ли функция `escaped()` безопасной (защита от XSS) или это просто обертка над `textContent`.\",\n    \"Неясно, как обрабатывается ситуация, если `stageForScene` не найдет подходящий этап (вернет `undefined`), что может привести к ошибке в `activeStage.number` при рендеринге outline.\",\n    \"Гипотеза: `phaseFor(id)` может возвращать отрицательные значения, что обрабатывается в `if (phaseFor(id) >= 0...)`, но это может скрывать ошибки в логике `stageForScene`.\"\n  ]\n}\n```",
+          "reasoning_content": "First model reviewer of a new refactoring (local Gemma).\nA mix of JavaScript (logic for navigation, scene management, chapter rendering), HTML (structure of a manager panel), and JSON (story stages configuration).\n\n        *   *Source:* \"From Zhanna\" (main story), Draw.io (start of filling), MD (context).\n        *   *Structure:* 9 main stages + stage 10 (finishing/decoration).\n        *   *Navigation:* Top nav, branch binding to stages.\n        *   *Logic:* Plans hidden until project selection. Basic value for all, investment details on interest. Finishing returns to candidates. Private answers.\n        *   *Technical:* `Functional phaseFor` uses 5 old technical phases for comparison (not UI stages). Interface uses `navigation` and `stageForScene`.\n        *   *Constraints:* No deleting real source links, no replacing history with brand scheme. No federal map/fact confirmation (prototype limits).\nScore 0..100, reproducible problems (findings), hypotheses (separately). Max 4 significant findings. No artificial warnings. JSON format.\n\n    *   *Code Snippet 1 (Navigation/Chapters):*\n        *   `stageForScene`: Uses a hardcoded `comparison` object (`X01:3`, etc.) to map scenes to stages. This looks like a maintenance risk if scene IDs change.\n        *   `chapters` rendering: Uses `escaped(title)`. `escaped` is not defined in the snippet (likely a utility, but worth noting if it's a dependency).\n        *   `button.addEventListener(\"click\", ...)`: Logic for `phaseFor(id) >= 0 && currentProject !== demoProject`. This handles the \"plans hidden until project selection\" requirement.\n        *   `updateChapterScroll`: Standard scroll logic.\n\n    *   *Code Snippet 2 (Navigation Logic - `nextMain`, `nextFor`, `suggestedNext`):*\n        *   `nextMain`: Uses `order.indexOf(id)` and `managerStory.main.indexOf(id)`.\n        *   `nextFor`: Complex logic involving `projectScenes`, `openingOrder`, `branchSteps`, and `futureReviewReturn`.\n        *   `suggestedNext`: A loop that skips optional episodes if they don't match topics. This is the \"investment details by interest\" logic.\n\n    *   *Code Snippet 3 (UI/DOM Manipulation):*\n        *   `activeStage` logic: Updates `aria-current` and scrolls into view.\n        *   `outline` logic: Populates the sub-navigation for the current stage.\n        *   `stage.number === 2` special case: \"To selected project\" button.\n\n    *   *Code Snippet 4 (HTML/Structure):*\n        *   `data-role=\"manager\"`: Correctly identifies the context.\n        *   `top-navigation`: Contains the chapter list.\n        *   `presentation-menu`: Contains the \"Rehearsal\" and \"Copy Edition\" (Gemini, DeepSeek, etc.).\n\n    *   *Code Snippet 5 (JSON/Data):*\n        *   `storyStages`: Defines the 9 stages + stage 10.\n        *   `stage 9` (B09...U20) is the \"Selection\" phase.\n        *   `stage 10` (U12, U16) is \"Finishing\" (optional).\n\n    *   *Code Snippet 6 (Data Mapping):*\n        *   `brandCueFor`: Merges brand content with original content. Handles profile-specific titles for U09/U10.\n\n    *   *Problem 1: Hardcoded Mapping in `stageForScene`.*\n        The `comparison` object `{X01:3,X02:4,X03:9,X04:9,X05:9}` is hardcoded. If the story structure changes (e.g., stage 9 becomes stage 10), this logic breaks. It's a \"magic number\" issue.\n\n    *   *Problem 2: Potential Infinite Loop in `suggestedNext`.*\n        The `while` loop in `suggestedNext` relies on `nextMain(suggested)` to eventually hit a condition that breaks the loop (either `!next` or a match). If `nextMain` cycles or if `optionalEpisodes` and `storyStages` are misconfigured, this could hang the UI thread.\n\n    *   *Problem 3: Inconsistent Navigation Logic (Complexity).*\n        There are three different \"next\" functions: `nextMain`, `nextFor`,"
+        }
+      }
+    ],
+    "created": 1796149211,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1715,
+      "prompt_tokens": 5726,
+      "total_tokens": 7441,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-gXL14PPdMQkSjPxyPUWpxkhgw6YejgHD",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 5719,
+      "prompt_ms": 1326.154,
+      "prompt_per_token_ms": 0.23188564434341669,
+      "prompt_per_second": 4312.470497393214,
+      "predicted_n": 1715,
+      "predicted_ms": 22003.583,
+      "predicted_per_token_ms": 12.83756301050175,
+      "predicted_per_second": 77.89640441740784
+    }
+  },
+  "parsed": {
+    "score_100": 88,
+    "reason": "Структура логически разделена на навигацию (storyStages), контент (brandManagerContent) и управление состоянием (managerStory). Реализована сложная логика ветвления (branchSteps) и фильтрации контента по интересам (suggestedNext), что соответствует требованию 'детали по интересу'. Код чистый, использует современные API (ResizeObserver, MutationObserver, replaceChildren). Однако наблюдается высокая связность (coupling) между ID сцен и жестко зашитыми индексами этапов.",
+    "findings": [
+      {
+        "location": "stageForScene (const comparison = {X01:3,X02:4,X03:9,X04:9,X05:9}[id];)",
+        "problem": "Hardcoded mapping: Привязка сцен (X01-X05) к номерам этапов (3, 4, 9) через объект-константу внутри функции создает риск рассинхронизации при изменении структуры JSON (storyStages).",
+        "fix": "Вынести маппинг сцен и этапов в конфигурационный файл или вычислять принадлежность на основе метаданных сцен в JSON."
+      },
+      {
+        "location": "suggestedNext (while (optionalEpisodes[suggested] && ...))",
+        "problem": "Potential infinite loop: Цикл while в функции `suggestedNext` зависит от корректности `nextMain` и наличия условий выхода. Если `nextMain` вернет ID, который не является 'end of story' и не попадает в `optionalEpisodes`, цикл может зациклиться.",
+        "fix": "Добавить ограничение по количеству итераций (max iterations) или проверку на достижение конца массива `managerStory.main`."
+      },
+      {
+        "location": "chapters (button.addEventListener('click', ...))",
+        "problem": "Dependency on global state: Логика перехода `go(projectSceneOrder[phaseFor(id)]...)` сильно завязана на внешние переменные `currentProject` и `demoProject`, которые не передаются в функцию явно.",
+        "fix": "Инкапсулировать состояние навигации в объект-контроллер или передавать текущий контекст проекта как аргумент."
+      }
+    ],
+    "uncertainties": [
+      "Неизвестно, является ли функция `escaped()` безопасной (защита от XSS) или это просто обертка над `textContent`.",
+      "Неясно, как обрабатывается ситуация, если `stageForScene` не найдет подходящий этап (вернет `undefined`), что может привести к ошибке в `activeStage.number` при рендеринге outline.",
+      "Гипотеза: `phaseFor(id)` может возвращать отрицательные значения, что обрабатывается в `if (phaseFor(id) >= 0...)`, но это может скрывать ошибки в логике `stageForScene`."
+    ]
+  },
+  "seconds": 23.4
+}

@@ -9,6 +9,7 @@
   function labelChapters() {
     const labels = {P01:['Презентация','Самолет и ваш запрос'],U01:['Первый вариант','От запроса к проверке'],U05:['Обычный день','Дорога, двор и вход'],U09:['Жизнь дома','Вечер, работа и вещи'],U13:['Переезд и расходы','Даты, деньги и планы'],U17:['Выбор','Критерии и подбор']};
     document.querySelectorAll('#chapters .chapter').forEach((el,i) => {
+      if (el.dataset.storyStage) return;
       const label = labels[el.dataset.chapter];
       if (!label) return;
       if (!el.querySelector('b').hasAttribute('data-editor-field')) el.querySelector('b').textContent = label[0];
