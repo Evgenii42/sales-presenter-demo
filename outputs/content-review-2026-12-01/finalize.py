@@ -54,7 +54,7 @@ for p in sorted((LAB/'reviews').glob('*.json')):
  d=json.loads(read(p));parsed=d.get('parsed',{});reviews.append({'file':str(p.relative_to(ROOT)).replace('\\','/'),'score':parsed.get('score_100'),'note':'Initial total field was ambiguous, not a quality score' if p.name.startswith('initial-') else None,'error':d.get('error')})
 summary={'version':version,'base':'03bdadecd4e0e03e2f5c29c77b5ebf2b86d57510','storySource':'От Жанны','browserChecks':counts,'browserCheckTotal':sum(counts.values()),'dataChecks':len(json.loads(read(verification/'brand-data.json'))['checks']),'renderedVariants':json.loads(read(verification/'brand-visual-audit.json'))['rendered'],'modelReviews':reviews,'togetherRequests':0,'sourceIntegrity':source_integrity,'sharedEditorDataPreserved':True,'teamAcceptance':'pending','deployment':'verified' if deployed else 'pending'}
 if deployed:
- public=json.loads(read(ROOT/'test-results/public-zhanna/verification.json'));assert all(x['ok']for x in public['checks']);shutil.copy2(ROOT/'test-results/public-zhanna/verification.json',verification/'public-zhanna.json');summary['publicChecks']=len(public['checks'])
+ public=json.loads(read(ROOT/'test-results/public-zhanna/verification.json'));assert len(public['checks'])==28 and all(x['ok']for x in public['checks']) and not public['errors'];shutil.copy2(ROOT/'test-results/public-zhanna/verification.json',verification/'public-zhanna.json');summary['publicChecks']=len(public['checks'])
 write(LAB/'verification.json',json.dumps(summary,ensure_ascii=False,indent=2)+'\n')
 release_scores={p.stem:json.loads(read(p)).get('parsed',{}).get('score_100')for p in (LAB/'reviews').glob('release-*.json')}
 report=f'''# Проверка и переработка истории, v{version}
@@ -93,5 +93,5 @@ for name in subprocess.check_output(['git','ls-files','-z','--cached','--others'
   try:raw=raw.decode('utf8').replace('\r\n','\n').encode('utf8')
   except UnicodeDecodeError:pass
  files.append({'file':name,'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest()})
-manifest['files']=files;manifest['checksum_note']='Repository files excluding this manifest; text LF normalized, binaries preserved. Updated for the verified Zhanna story v0.14.';write(manifest_path,json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
+manifest['files']=sorted(files,key=lambda item:item['file']);manifest['checksum_note']='Repository files excluding this manifest; text LF normalized, binaries preserved. Updated for the verified Zhanna story v0.14.';write(manifest_path,json.dumps(manifest,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({'browserChecks':summary['browserCheckTotal'],'dataChecks':summary['dataChecks'],'renderedVariants':summary['renderedVariants'],'deployment':summary['deployment']}))
