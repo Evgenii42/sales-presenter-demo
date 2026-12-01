@@ -159,7 +159,7 @@
       for(const c of items){const active=baseCaptions.find(b=>b.id===c.id)?.active;const li=element('li',{class:`frame-note frame-note-free${active?' is-accent':''}`,'data-caption-id':c.id});li.append(element('span',{},c.text));fragment.append(li);}
       list.replaceChildren(fragment);list.dataset.editorSignature=signature;
     }
-    for(const li of list.children){li.dataset.captionId ||= `caption-${[...list.children].indexOf(li)}`;li.firstElementChild.dataset.editorCaption=li.dataset.captionId;}
+    for(const li of list.children){li.dataset.captionId ||= `caption-${[...list.children].indexOf(li)}`;const span=li.querySelector(':scope>span');if(span)span.dataset.editorCaption=li.dataset.captionId;}
   }
   function geometry(){
     if(!frameEl||!imageEl?.naturalWidth)return null;
