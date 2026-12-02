@@ -269,9 +269,7 @@ function startManager(session, send) {
   const copyDialog = byId("copy-comparison");
   const copyEdition = byId("copy-edition");
   const cueFields = [["cue-title", "Подсказка"], ["cue", "Реплика"], ["cue-action", "Действие"], ["cue-outcome", "Результат"], ["cue-proof", "Проверка"]];
-  const requestedEdition = new URLSearchParams(location.search).get("edition");
-  copyEdition.value = requestedEdition === "base" ? ""
-    : hasCopyEdition(requestedEdition) ? requestedEdition : "brand";
+  copyEdition.value = "brand";
   const edition = () => copyEdition.value;
 
   function setCueCopy(id, original, revised = "") {

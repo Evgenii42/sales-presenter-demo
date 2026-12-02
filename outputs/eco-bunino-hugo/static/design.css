@@ -132,3 +132,24 @@ button:disabled{opacity:.42;cursor:not-allowed}.secondary{background:#e5f1ff;col
 @media(max-width:1100px){[data-role=client] [data-scene=P01] .company-evidence{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:800px){[data-scene=P01] .company-evidence{gap:8px}[data-scene=P01] .company-evidence-copy{padding:12px}[data-scene=P01] .company-evidence h2{font-size:15px}}
 @media(max-width:480px){[data-role=client] [data-scene=P01] .company-evidence{grid-template-columns:1fr}[data-role=client] [data-scene=P01] .company-evidence h2{font-size:20px}}
+
+/* A single shared composition, scaled as a whole in both windows. */
+.stage.shared-slide-viewport{display:flex;align-items:flex-start;justify-content:center;overflow:hidden!important}
+.presentation-surface{position:relative;flex-shrink:0}
+.eco-story.presentation-canvas{position:absolute;left:0;top:0;width:1200px!important;height:1000px!important;max-width:none!important;margin:0!important;padding:24px!important;transform-origin:top left;overflow:hidden;display:block;background:#fff}
+.presentation-canvas .scene-heading{position:relative;padding-top:58px!important}
+.presentation-canvas .slide-brand{position:absolute;right:0;top:0;width:230px;height:36px}
+.eco-story.presentation-canvas h1{font-size:30px!important;line-height:1.2!important;letter-spacing:-.6px!important;margin:0!important}
+.presentation-canvas[data-scene=P01] .company-intro{font-size:18px!important;line-height:1.4!important;margin:12px 0 0!important}
+.presentation-canvas[data-scene=P01] .company-evidence{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important;margin-top:24px!important}
+.presentation-canvas[data-scene=P01] .company-evidence article{border-radius:24px!important}
+.presentation-canvas[data-scene=P01] .company-evidence-visual{aspect-ratio:auto!important;height:215px!important}
+.presentation-canvas[data-scene=P01] .company-evidence-copy{padding:18px 20px!important;gap:8px!important;min-height:145px}
+.presentation-canvas[data-scene=P01] .company-evidence h2{font-size:24px!important;line-height:1.2!important}
+.presentation-canvas[data-scene=P01] .company-evidence .scene-label{font-size:12px!important}
+.presentation-canvas[data-scene=P01] .company-evidence p:not(.scene-label){font-size:18px!important;line-height:1.4!important}
+.presentation-canvas[data-scene=P01] .company-evidence-visual figcaption{font-size:14px!important;padding:8px 11px!important;left:12px;bottom:12px;max-width:calc(100% - 24px)}
+.presentation-canvas[data-scene=P01] .company-evidence .frame-note span{font-size:14px!important;padding:8px 11px!important}
+[data-role=client].shared-slide{grid-template-rows:minmax(0,1fr)}
+[data-role=client].shared-slide>.bar{display:none}
+[data-role=client].shared-slide .client-panel{grid-row:1;border-radius:28px;padding:12px}

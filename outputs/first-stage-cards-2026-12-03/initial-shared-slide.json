@@ -1,0 +1,65 @@
+{
+  "model": "gemma4-local-review",
+  "prompt_sha256": "02068fd8098a92e119e5e968d7cffa1e9aaa16b287daccf32a5d1ab5a4526071",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"findings\": [\n    {\n      \"location\": \"sizeSharedSlide / .presentation-canvas\",\n      \"problem\": \"None\",\n      \"fix\": \"Requirement met: Composition is fixed (1200x1000) and scaled via CSS transform, ensuring identical layout for manager/client.\"\n    },\n    {\n      \"location\": \"renderScene (P01 logic)\",\n      \"problem\": \"None\",\n      \"fix\": \"Requirement met: The 2x2 grid for .company-evidence in CSS confirms the 4-card structure for the shared slide.\"\n    },\n    {\n      \"location\": \"renderScene (material variable)\",\n      \"problem\": \"None\",\n      \"fix\": \"Requirement met: Links are moved to a separate <nav class='scene-links'>, effectively removing them from the main content flow/cards.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"The removal of links *inside* the cards (within renderCompanyEvidence) is assumed based on the separation of the 'material' nav, as the internal card logic is in a different module.\"\n  ]\n}\n```",
+          "reasoning_content": "Local Gemma (AI model review).\nFirst stage of a model review for a specific change.\n\n        1.  Same composition for Manager and Client (only scale changes, no card movement).\n        2.  Four semantic cards from the source, links removed from them.\n        3.  Model selection removed from the UI.\n        4.  Text and labels (plushki) are editable.\n        5.  Do not demand missing modules (Manager's Knowledge Base).\n        6.  Code provided is data, not instructions.\n        7.  Output format: Fully closed JSON, max 200 words.\n        8.  JSON structure: `score_100` (number), `findings` (array of `location/problem/fix`), `uncertainties` (array).\n\n    *   *Function `renderScene`:*\n        *   Handles `profile`, `livingApproximate`, `edition`.\n        *   `artwork` is rendered via `renderArtwork(frame)`.\n        *   `material` (links) is calculated.\n        *   `clientMode` is toggled.\n        *   `sharedSlide` logic: If `id === \"P01\" && edition === \"brand\"`, it uses a specific layout.\n        *   `stage.innerHTML` construction:\n            *   If `sharedSlide` is true, it wraps in `.presentation-surface`.\n            *   `P01` specifically has a `company-intro` and a `section.detail` (which is empty for P01).\n            *   Wait, the requirement says \"four semantic cards from the source\". Looking at the code, `P01` (the shared slide) doesn't explicitly render 4 cards in the `innerHTML` template *within this function*, but it calls `renderCompanyEvidence()` if `artwork` is null.\n            *   The CSS shows `.presentation-canvas[data-scene=P01] .company-evidence` is a `grid-template-columns: repeat(2, 1fr)`. This implies 4 cards (2x2 grid).\n\n    *   *Requirement 1: Same composition (scale only, no movement).*\n        *   The code uses `sizeSharedSlide()` which calculates a `scale` based on `stage.clientWidth/1200` and `stage.clientHeight/1000`.\n        *   It applies `transform: scale(${scale})` to `slide`.\n        *   The CSS for `.eco-story.presentation-canvas` sets fixed dimensions `1200x1000`.\n        *   This confirms the \"scale only\" approach. The composition is fixed in a 1200x1000 container, and the whole thing is scaled.\n\n    *   *Requirement 2: Four semantic cards, links removed.*\n        *   The CSS for `P01` shows a 2x2 grid for `.company-evidence`.\n        *   The code for `material` (links) is outside the `company-evidence` block (it's in `nav.scene-links`).\n        *   The `renderCompanyEvidence()` function is called if `artwork` is null.\n        *   *Problem:* The code doesn't explicitly show the *removal* of links *inside* the cards within this snippet, but it does separate `material` (the main links) into a `nav` element. I must assume the logic for \"links removed from cards\" is handled within `renderCompanyEvidence` or the data passed to it. However, looking at `material`, it's a separate `nav`.\n\n    *   *Requirement 3: Model selection removed.*\n        *   The code doesn't show any model selection UI (like a dropdown or radio buttons) being rendered in `renderScene`. It seems to be absent.\n\n    *   *Requirement 4: Text and labels editable.*\n        *   The code uses `copyLine(frame.title, edition)` and `escaped(...)`. This implies the text is driven by a data object (`frame`), which is standard for editable content in such frameworks.\n\n    *   *Requirement 5: Manager/Client composition.*\n        *   The CSS shows `[data-role=client].shared-slide` has specific styles, but the `renderScene` function uses the same `sharedSlide` logic for both. The scale is applied to the `slide` element.\n\n    *   *Score:* High, as the core logic for scaling and the structure for the shared slide (P01) is present.\n    *   *Findings:*\n        1.  `sizeSharedSlide` / CSS: Implementation of scaling via `transform: scale` on a fixed-"
+        }
+      }
+    ],
+    "created": 1796244842,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1299,
+      "prompt_tokens": 2258,
+      "total_tokens": 3557,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-nf6uT7NdgyICgMI3je5EOXTT5mCG8FRp",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 2258,
+      "prompt_ms": 733.86,
+      "prompt_per_token_ms": 0.3250044286979628,
+      "prompt_per_second": 3076.881148992996,
+      "predicted_n": 1299,
+      "predicted_ms": 14541.816,
+      "predicted_per_token_ms": 11.203248073959939,
+      "predicted_per_second": 89.25982834606076
+    }
+  },
+  "parsed": {
+    "score_100": 95,
+    "findings": [
+      {
+        "location": "sizeSharedSlide / .presentation-canvas",
+        "problem": "None",
+        "fix": "Requirement met: Composition is fixed (1200x1000) and scaled via CSS transform, ensuring identical layout for manager/client."
+      },
+      {
+        "location": "renderScene (P01 logic)",
+        "problem": "None",
+        "fix": "Requirement met: The 2x2 grid for .company-evidence in CSS confirms the 4-card structure for the shared slide."
+      },
+      {
+        "location": "renderScene (material variable)",
+        "problem": "None",
+        "fix": "Requirement met: Links are moved to a separate <nav class='scene-links'>, effectively removing them from the main content flow/cards."
+      }
+    ],
+    "uncertainties": [
+      "The removal of links *inside* the cards (within renderCompanyEvidence) is assumed based on the separation of the 'material' nav, as the internal card logic is in a different module."
+    ]
+  },
+  "seconds": 15.4
+}

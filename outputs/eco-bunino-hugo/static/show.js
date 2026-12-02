@@ -95,7 +95,7 @@ function renderCompanyEvidence() {
         <p class="scene-label">${escaped(eyebrow)}</p>
         <h2>${escaped(copyLine(title, currentEdition))}</h2>
         <p>${escaped(copyLine(description, currentEdition))}</p>
-        ${externalLink(url, link)}
+        ${currentEdition === "brand" && currentScene === "P01" ? "" : externalLink(url, link)}
       </div>
     </article>`).join("")}
   </section>`;
@@ -185,8 +185,12 @@ function renderScene(id, project = demoProject, living = "", approximate = false
     clientMode.textContent = phase < 0 ? "" : place.name;
     document.title = phase < 0 ? "Самолёт" : `Самолёт · ${place.name}`;
   }
-  stage.innerHTML = `<article class="story eco-story${id === "P01" ? " company-cover" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>
+  const sharedSlide=id === "P01" && edition === "brand";
+  document.body.classList.toggle("shared-slide",sharedSlide);
+  stage.classList.toggle("shared-slide-viewport",sharedSlide);
+  stage.innerHTML = `${sharedSlide ? '<div class="presentation-surface">' : ''}<article class="story eco-story${id === "P01" ? " company-cover" : ""}${sharedSlide ? " presentation-canvas" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>
     <header class="story-block scene-heading" data-anchor="intro">
+      ${sharedSlide ? '<img class="slide-brand" src="media/ui/brand-full.svg" alt="Самолет" width="230" height="36">' : ''}
       <h1>${escaped((id === "X01" ? `${place.name}. ` : "") + copyLine(frame.title, edition))}</h1>
       ${id === "P01" ? `<p class="company-intro">${escaped(copyLine(frame.context || scene.context, edition))}</p>` : ""}
       ${material ? `<nav class="scene-links" aria-label="Материалы по проекту">${material}</nav>` : ""}
@@ -197,12 +201,20 @@ function renderScene(id, project = demoProject, living = "", approximate = false
       ${scene.gate && edition !== "brand" ? "" : `<p data-scene-context>${livingApproximate ? "<strong>Пример на другой квартире той же комнатности.</strong> " : ""}${escaped((frame.contextPrefix || "") + copyLine(frame.context || scene.context, edition))}</p>`}
       ${id === "U01" ? '<span id="scene-evidence"></span>' : ""}
     </section>`}
-  </article><div class="pointer" aria-hidden="true"></div>`;
+  </article>${sharedSlide ? '</div>' : ''}<div class="pointer" aria-hidden="true"></div>`;
   pointer = stage.querySelector(".pointer");
   stage.scrollTop = 0;
+  sizeSharedSlide();
   if (!manager) showStartupReady();
   window.dispatchEvent(new Event('presenter:frame'));
 }
+
+function sizeSharedSlide(){
+  const surface=stage.querySelector('.presentation-surface'),slide=surface?.querySelector('.presentation-canvas');if(!slide)return;
+  const scale=Math.min(stage.clientWidth/1200,stage.clientHeight/1000);if(!Number.isFinite(scale)||scale<=0)return;
+  surface.style.width=`${1200*scale}px`;surface.style.height=`${1000*scale}px`;slide.style.transform=`scale(${scale})`;
+}
+new ResizeObserver(sizeSharedSlide).observe(stage);
 
 function applyVisualAccent(index) {
   if (currentLiving) return;

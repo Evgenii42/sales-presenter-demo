@@ -26,14 +26,7 @@ fs.mkdirSync(results,{recursive:true});
   await page.locator('#manager-notes > summary').click();await page.locator('#confirmed').fill('BRAND PRIVATE WORKING NOTE');
   await page.locator('#next').click();await page.waitForSelector('[data-scene=P02]');check('Company stage follows intake',await page.locator('.scene-frame>img').count()===1);await page.locator('#next').click();await page.locator('#project-hub[open]').waitFor();
   await page.locator('#hub-projects button').first().click();await page.waitForSelector('[data-scene=U01]');
-  await page.locator('#presentation-menu summary').first().click();
-  await page.locator('#copy-edition').selectOption('gemini');
-  check('Earlier edition keeps the selected scene',await scene()==='U01');
-  await page.locator('#copy-edition').selectOption('brand');
-  const comparedTitle=await page.locator('#stage h1').innerText();
-  await page.locator('#compare-copy').click();await page.locator('#copy-comparison[open]').waitFor();
-  check('Brand copy participates in comparison with the confirmed need',await page.locator('#copy-comparison table').first().innerText().then(text=>text.includes('Бренд · рабочая редакция'))&&await page.locator('#copy-comparison table').first().locator('tbody tr').first().locator('td').last().innerText()===comparedTitle);
-  await page.locator('#copy-comparison button').first().click();await page.keyboard.press('Escape');
+  check('One working edition is shown',await page.locator('#copy-edition').inputValue()==='brand'&&await page.locator('#compare-copy').isHidden());
   const visited=[];
   for(let guard=0;guard<40;guard++){
    const id=await scene();visited.push(id);
