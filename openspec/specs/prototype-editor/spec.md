@@ -49,18 +49,24 @@ The editor SHALL persist local drafts, support undo/redo and validated JSON impo
 - **THEN** the editor shows an error and preserves the existing draft
 
 ### Requirement: Publish through GitHub
-Shared edits SHALL be stored in the root presentation-edits.json using GitHub Contents API. A user-supplied repository write token SHALL be required and SHALL NOT enter localStorage, exported data or preview messages. The editor SHALL compare per-record baselines and file SHA before writing, preserve unrelated records and reject conflicting updates. Existing shared edits SHALL survive interface releases.
+Shared edits SHALL be stored in root presentation-edits.json using GitHub Contents API. A user-supplied repository write token SHALL be required and SHALL NOT enter localStorage, exported data or preview messages. Publication SHALL replace the previous remote document with the complete current snapshot, without merging earlier remote records. A stale SHA SHALL be retried once with the same snapshot and a fresh SHA. Existing shared edits SHALL survive code releases. The latest API snapshot SHALL take precedence over an older deployed file and obsolete local drafts; an obsolete draft SHALL be retained as an importable backup.
 
-#### Scenario: Conflict
-- **WHEN** another editor changes the same record after the local draft was created
-- **THEN** publication stops and does not overwrite the remote edit
-- **AND** the user can export the draft, discard local changes, reload and reconcile manually
+#### Scenario: Replace a prior publication
+- **WHEN** the user publishes the current presentation
+- **THEN** the complete current snapshot replaces the prior snapshot
+- **AND** older unrelated records are not merged into it
 
-#### Scenario: Empty or unsupported shared file
-- **WHEN** GitHub returns an empty file or a response without supported Base64 content
-- **THEN** the editor shows a clear message about the shared JSON instead of silently replacing it
+#### Scenario: SHA changes during publication
+- **WHEN** the first PUT returns 409
+- **THEN** the editor reads a fresh SHA and retries the same snapshot once
 
+#### Scenario: Invalid token
+- **WHEN** GitHub rejects authentication with 401
+- **THEN** the draft remains available and the UI explains that the editor code is not a GitHub token
 
+#### Scenario: Read a new publication
+- **WHEN** the API has a newer snapshot than Pages or a saved draft
+- **THEN** the newer snapshot is displayed and an obsolete local draft remains available as a separate backup
 
 ### Requirement: Replace presentation images
 The editor SHALL let a manager replace the main illustration and company-card images using an existing library asset or an uploaded JPG/PNG/WebP. It SHALL offer placement, preview and original-image restore. Caption edits SHALL remain associated with the same frame; drawings SHALL be cleared by default unless the editor chooses to keep them.
@@ -75,7 +81,7 @@ New picture bytes SHALL be validated, optimized and stored outside undo snapshot
 
 #### Scenario: JSON conflict after asset upload
 - **WHEN** the image file is uploaded but the JSON SHA becomes stale
-- **THEN** publication does not overwrite shared JSON
+- **THEN** the current snapshot is retried once with a fresh SHA
 - **AND** a retry reuses the already uploaded identical image
 
 ### Requirement: Compatible image edit format
@@ -85,3 +91,17 @@ The editor SHALL read v1 and v2 edit files and migrate a v1 local draft. New sha
 - **WHEN** a v1 draft is present on first use of the new editor
 - **THEN** its textual and object changes remain available
 - **AND** future changes are saved in the new local storage format
+
+
+
+### Requirement: Position captions on images
+The prototype editor SHALL allow managers to position captions freely inside their image, including first-stage card captions. Positions SHALL use normalized coordinates and survive reload, JSON transfer, shared publication and client preview. Existing files without positions SHALL retain their original layout. Drawing tools and text editing SHALL continue to work.
+
+#### Scenario: Move a caption
+- **WHEN** an editor drags a caption on an image
+- **THEN** its position changes within that image and is saved as a local draft
+- **AND** undo restores the prior position
+
+#### Scenario: Share a caption position
+- **WHEN** an editor exports or publishes positions
+- **THEN** another viewer displays the same relative positions at a different viewport width

@@ -19,13 +19,10 @@ fs.mkdirSync(results,{recursive:true});
   const client=await context.newPage();client.on('pageerror',error=>errors.push(error.message));
   await client.goto(new URL(await page.locator('#client-link').getAttribute('href'),page.url()).href);
   await client.waitForSelector('[data-scene=P01]');
-  await page.locator('#next').click();await page.waitForSelector('[data-scene=P04]');
-  await page.locator('#lead-purpose').selectOption('self');
-  await page.locator('#lead-children').selectOption('yes');
-  await page.locator('#lead-topic').selectOption('school');
-  await page.locator('#manager-notes > summary').click();await page.locator('#confirmed').fill('BRAND PRIVATE WORKING NOTE');
+  await page.locator('#all-needs').click();await page.locator('#needs-dialog[open]').waitFor();await page.locator('#needs-purpose').selectOption('self');await page.locator('#needs-children').selectOption('yes');await page.locator('#needs-topic').selectOption('school');await page.locator('#needs-form button[type=submit]').click();
   await page.locator('#next').click();await page.waitForSelector('[data-scene=P02]');check('Company stage follows intake',await page.locator('.scene-frame>img').count()===1);await page.locator('#next').click();await page.locator('#project-hub[open]').waitFor();
   await page.locator('#hub-projects button').first().click();await page.waitForSelector('[data-scene=U01]');
+  await page.locator('#manager-notes>summary').click();await page.locator('#confirmed').fill('BRAND PRIVATE WORKING NOTE');
   check('One working edition is shown',await page.locator('#copy-edition').inputValue()==='brand'&&await page.locator('#compare-copy').isHidden());
   const visited=[];
   for(let guard=0;guard<40;guard++){

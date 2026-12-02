@@ -1,0 +1,121 @@
+{
+  "checks": [
+    {
+      "name": "All ten titles literally match referenced source cells",
+      "ok": true
+    },
+    {
+      "name": "Finish is an equal stage with no additional label",
+      "ok": true
+    },
+    {
+      "name": "Opening uses the common author text for every client",
+      "ok": true
+    },
+    {
+      "name": "Opening has company first and three meeting steps",
+      "ok": true
+    },
+    {
+      "name": "No extra hero duplicates the opening cards",
+      "ok": true
+    },
+    {
+      "name": "Left column has only cue, conditional knowledge and needs cards",
+      "ok": true
+    },
+    {
+      "name": "No empty knowledge card at introduction",
+      "ok": true
+    },
+    {
+      "name": "Scene list is collapsed in header",
+      "ok": true
+    },
+    {
+      "name": "Empty knowledge can be added in editor and stays visible after exit",
+      "ok": true
+    },
+    {
+      "name": "Added knowledge persists after reload",
+      "ok": true
+    },
+    {
+      "name": "Available knowledge is shown",
+      "ok": true
+    },
+    {
+      "name": "Knowledge can collapse",
+      "ok": true
+    },
+    {
+      "name": "Knowledge collapse survives scene changes",
+      "ok": true
+    },
+    {
+      "name": "Knowledge reopens by keyboard",
+      "ok": true
+    },
+    {
+      "name": "Compact needs update the authoritative fields without changing scene",
+      "ok": true
+    },
+    {
+      "name": "Complete needs keep the previous scene",
+      "ok": true
+    },
+    {
+      "name": "Client never sees needs controls or private note",
+      "ok": true
+    },
+    {
+      "name": "Selection continues directly to stage 10 finish",
+      "ok": true
+    },
+    {
+      "name": "Finish returns to candidates",
+      "ok": true
+    },
+    {
+      "name": "Completed finish does not force another finish loop",
+      "ok": true
+    },
+    {
+      "name": "Page remains within viewport 1440",
+      "ok": true
+    },
+    {
+      "name": "Need fields fit the card 1440",
+      "ok": true
+    },
+    {
+      "name": "Page remains within viewport 1103",
+      "ok": true
+    },
+    {
+      "name": "Need fields fit the card 1103",
+      "ok": true
+    },
+    {
+      "name": "Page remains within viewport 768",
+      "ok": true
+    },
+    {
+      "name": "Need fields fit the card 768",
+      "ok": true
+    },
+    {
+      "name": "Page remains within viewport 390",
+      "ok": true
+    },
+    {
+      "name": "Need fields fit the card 390",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

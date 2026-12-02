@@ -1,0 +1,66 @@
+{
+  "model": "gemma4-local-review",
+  "prompt_sha256": "27f55322bed2ffa00449ac0b7d8a0fe944b23cd5ae0468c9a10360a0012c352a",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"findings\": [\n    {\n      \"location\": \"publishGitHub -> 409 handling\",\n      \"problem\": \"Логика повторной попытки (retry) при 409 корректна для стратегии 'last-write-wins', так как она получает актуальный SHA перед повторным PUT, минимизируя конфликты при одновременной работе.\",\n      \"fix\": \"Оставить как есть; это соответствует требованию замены снимка без слияния.\"\n    },\n    {\n      \"location\": \"loadPublished -> draft protection\",\n      \"problem\": \"Механизм архивации черновика при несовпадении revision (savedRevision !== next.revision) предотвращает перезапись новой публикации старым состоянием.\",\n      \"fix\": \"Оставить как есть; логика корректно изолирует устаревшие правки в .previous.\"\n    },\n    {\n      \"location\": \"publishGitHub -> binary encoding\",\n      \"problem\": \"Использование цикла для создания строки из байтов перед btoa может быть медленным на больших объемах, но ограничение в 900 КБ делает это безопасным для браузера.\",\n      \"fix\": \"Оставить как есть (в рамках лимита).\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Зависимость от внешнего модуля imageTools (предполагается корректная работа с API)\",\n    \"Поведение btoa при наличии не-ASCII символов в бинарной строке (хотя TextEncoder + String.fromCharCode обычно нивелирует это)\"\n  ]\n}\n```",
+          "reasoning_content": "*   Context: Local Gemma, first model review of the current change.\n    *   Goal: Review the provided code (JavaScript).\n    *   Constraints:\n        *   Only publication (the user wants to publish the current snapshot entirely).\n        *   Last published snapshot replaces the previous one (no 3-way merge).\n        *   Demo public repo.\n        *   GET is needed for SHA.\n        *   409 (Conflict) is expected once (retry logic).\n        *   Opening reads from GitHub API (no waiting for Pages), local file is fallback.\n        *   Old drafts with different `baseRevision` should not overwrite new publication.\n        *   Check for reproducible defects.\n        *   Do not suggest 3-way merge.\n        *   Output: Closed JSON, max 200 words.\n        *   JSON structure: `score_100` (number), `findings` (array of `location/problem/fix`), `uncertainties` (array).\n\n    *   `mergedDoc()`: Merges `published` with `drafts` (scenes/layout).\n    *   `publishGitHub()`:\n        *   Checks if there are changes.\n        *   Asks for GitHub token.\n        *   Fetches current file from GitHub to get `sha`.\n        *   Validates `mergedDoc()`.\n        *   Encodes to binary (Base64 via `btoa(binary)`).\n        *   Calls `imageTools.publish`.\n        *   Performs `PUT` with `sha`.\n        *   Handles 409: If conflict, fetches new SHA and retries once.\n        *   On success: Clears `drafts`, updates `published`, calls `persist`, `reconcile`.\n    *   `loadPublished()`:\n        *   Tries to fetch local file (GitHub Pages/local server).\n        *   If not manager/remotePreview, tries to fetch directly from GitHub API.\n        *   If `isManager` and `savedRevision` (from `localStorage`) differs from the newly loaded `next.revision` AND there are active drafts, it archives the current draft to `.previous` and clears `drafts`. This prevents an old draft from overwriting a new publication.\n        *   Calls `reconcile`, `sendPreview`.\n\n    *   *Issue 1: Binary encoding/Base64.*\n        `const encoded=new TextEncoder().encode(JSON.stringify(latest,null,2));let binary='';for(const byte of encoded)binary+=String.fromCharCode(byte);...btoa(binary)`\n        This is a common way to handle binary-to-string for `btoa`, but for large files, `String.fromCharCode(...encoded)` is faster, though `btoa` on a very long string can hit stack limits. However, the code has a 900KB limit, so it's likely safe.\n    *   *Issue 2: The 409 logic.*\n        `if(put.status===409){ ... put=await putSnapshot((await current.json()).sha); }`\n        This is correct for a \"last-write-wins\" approach where we want to ensure we are writing against the *absolute* latest SHA to avoid a conflict loop, even if we don't want to merge. The user specifically said \"last published snapshot replaces the previous one\", which implies we want to force the update.\n    *   *Issue 3: The \"Old draft\" protection.*\n        `if(isManager&&savedRevision&&savedRevision!==next.revision&&(Object.keys(drafts.scenes).length||Object.keys(drafts.layout).length))`\n        This logic in `loadPublished` handles the case where a user has a draft based on an old version, but a new version was published in the meantime. It archives the draft and clears it. This matches the requirement \"Старый черновик с другим baseRevision не должен перекрывать новую публикацию\".\n    *   *Issue 4: Error handling in `publishGitHub`.*\n        If `imageTools.publish` fails, the `try...finally` ensures `input.value` is cleared, but the `drafts` aren't cleared (correct).\n    *   *Issue 5: Potential race condition/logic error in `publishGitHub`.*\n        The `putSnapshot` uses `file.sha` (from the initial GET). If someone else pushed between the initial GET and the `imageTools.publish` (which might take time), the `PUT` will return 409. The code handles this by retrying once with the new SHA. This is robust for a demo."
+        }
+      }
+    ],
+    "created": 1796245833,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1398,
+      "prompt_tokens": 2070,
+      "total_tokens": 3468,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-rBYxkSdmdHMl4myTMPa9z93RYLPkCo43",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 2063,
+      "prompt_ms": 540.071,
+      "prompt_per_token_ms": 0.2617891420261755,
+      "prompt_per_second": 3819.8681284497775,
+      "predicted_n": 1398,
+      "predicted_ms": 16295.52,
+      "predicted_per_token_ms": 11.664652827487474,
+      "predicted_per_second": 85.72908382181114
+    }
+  },
+  "parsed": {
+    "score_100": 95,
+    "findings": [
+      {
+        "location": "publishGitHub -> 409 handling",
+        "problem": "Логика повторной попытки (retry) при 409 корректна для стратегии 'last-write-wins', так как она получает актуальный SHA перед повторным PUT, минимизируя конфликты при одновременной работе.",
+        "fix": "Оставить как есть; это соответствует требованию замены снимка без слияния."
+      },
+      {
+        "location": "loadPublished -> draft protection",
+        "problem": "Механизм архивации черновика при несовпадении revision (savedRevision !== next.revision) предотвращает перезапись новой публикации старым состоянием.",
+        "fix": "Оставить как есть; логика корректно изолирует устаревшие правки в .previous."
+      },
+      {
+        "location": "publishGitHub -> binary encoding",
+        "problem": "Использование цикла для создания строки из байтов перед btoa может быть медленным на больших объемах, но ограничение в 900 КБ делает это безопасным для браузера.",
+        "fix": "Оставить как есть (в рамках лимита)."
+      }
+    ],
+    "uncertainties": [
+      "Зависимость от внешнего модуля imageTools (предполагается корректная работа с API)",
+      "Поведение btoa при наличии не-ASCII символов в бинарной строке (хотя TextEncoder + String.fromCharCode обычно нивелирует это)"
+    ]
+  },
+  "seconds": 16.9
+}

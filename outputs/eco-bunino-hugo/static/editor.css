@@ -8,6 +8,16 @@
 .knowledge-add{display:none}
 .editor-on #knowledge-card:has(#cue-proof:empty) .knowledge-add{display:inline-flex;font-size:12px;min-height:32px;padding:8px 12px;margin-top:8px}
 .editor-on #cue-proof:empty{min-height:32px;min-width:40px}
+.frame-notes.has-placements{inset:0;height:100%}
+.editor-on[data-editor-tool=select] [data-editor-placement]{cursor:move;touch-action:none}
+.editor-on[data-editor-tool=select] [data-editor-placement] span{cursor:move}
+.editor-on .company-evidence-visual figcaption{pointer-events:auto}
+.company-evidence-visual .frame-notes{inset:0;height:100%;margin:0;list-style:none;padding:8px;z-index:2}
+.company-evidence-visual figcaption:empty{display:none}
+.editor-on .company-evidence-visual figcaption:empty{display:block;min-width:60px;min-height:26px}
+.editor-dialog select{width:100%;max-width:100%;min-height:40px;padding:8px;border:1px solid #dce1eb;border-radius:12px;background:#f0f1f4;font:inherit}
+.editor-on[data-editor-tool=select] .presentation-canvas>.annotation-layer{pointer-events:none}
+.editor-on .presentation-canvas .company-evidence-visual figcaption,.editor-on .presentation-canvas .company-evidence-visual .frame-notes{z-index:3}
 .editor-on .editor-block-handle{pointer-events:auto}
 .editor-toolbar select{max-width:150px;min-height:36px;padding:7px 10px;border:1px solid #dce1eb;border-radius:16px;background:#f7f8fb;font:inherit;font-size:12px}
 .editor-image-dialog{max-height:calc(100dvh - 24px);overflow:auto}.editor-image-dialog select{width:100%;min-height:40px;border:1px solid #dce1eb;border-radius:12px;padding:8px;font:inherit}.editor-image-preview{display:block;width:100%;height:180px;object-fit:contain;border-radius:16px;margin:12px 0;background:#f0f1f4}.editor-image-dialog .editor-keep-drawings{display:flex;align-items:center;gap:8px}.editor-image-dialog .editor-keep-drawings input{width:auto}

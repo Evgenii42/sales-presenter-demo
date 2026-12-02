@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "name": "Both windows use one 1200 by 1000 canvas",
+      "ok": true
+    },
+    {
+      "name": "Client does not rearrange the two-by-two card layout",
+      "ok": true
+    },
+    {
+      "name": "Only scale differs",
+      "ok": true
+    },
+    {
+      "name": "Opening cards have no links",
+      "ok": true
+    },
+    {
+      "name": "Model selector is absent from the interface",
+      "ok": true
+    },
+    {
+      "name": "Rehearsal block is absent from the interface",
+      "ok": true
+    },
+    {
+      "name": "Older client URLs load the latest composition without a version error",
+      "ok": true
+    },
+    {
+      "name": "Narrow client retains the same composition",
+      "ok": true
+    },
+    {
+      "name": "Shared composition fits client viewport",
+      "ok": true
+    }
+  ]
+}

@@ -250,6 +250,8 @@ function startManager(session, send) {
   let route;
   let order = managerStory.main;
   let answers = {};
+  let additionalNeeds = new Set();
+  let needsExtra = {};
   let intakeDraft;
   let intakeEditing;
   let confirmedTopic;
@@ -329,6 +331,43 @@ function startManager(session, send) {
   }
 
   const sceneKey = (id = currentScene, project = currentProject) => project === demoProject ? id : `${project}/${id}`;
+
+  const needsDialog=byId("needs-dialog");
+  const needsBindings={purpose:"lead-purpose",children:"lead-children",topic:"lead-topic",rooms:"lead-rooms",budget:"lead-budget",when:"lead-when",date:"lead-date",transport:"lead-transport",place:"lead-place",detail:"lead-detail"};
+  for(const key of ["purpose","topic","rooms","when"])byId("needs-"+key).replaceChildren(...Array.from(byId(needsBindings[key]).options,o=>new Option(o.text,o.value)));
+  const needsGroups={"needs-infrastructure":{school:"Школа",daycare:"Детский сад",outdoors:"Парки и прогулки",health:"Поликлиники и аптеки",shops:"Магазины и кафе",sport:"Спорт"},"needs-transport-topics":{commute:"Дорога до важных мест",parking:"Поездки на машине"},"needs-comfort":{access:"Удобный вход",storage:"Места для хранения",work:"Место для работы",finish:"Готовность к въезду"}};
+  for(const[id,topics]of Object.entries(needsGroups))for(const[key,label]of Object.entries(topics)){
+    const item=document.createElement("label"),input=document.createElement("input"),span=document.createElement("span");input.type="checkbox";input.name="topics";input.value=key;span.textContent=label;item.append(input,span);byId(id).append(item);
+  }
+  const extraFields=["property","region","location","payment","area","floor","finish","plan-feature","view","text"];
+  function updateNeedsRanges(){byId("needs-area-value").textContent=`от 14 до ${byId("needs-area").value} м²`;byId("needs-floor-value").textContent=byId("needs-floor").value==="0"?"не важно":`до ${byId("needs-floor").value}`;}
+  function openNeedsDialog(){
+    for(const[key,source]of Object.entries(needsBindings))byId("needs-"+key).value=get(source);
+    for(const key of extraFields)byId("needs-"+key).value=needsExtra[key]??({property:"flat",region:"Москва и Московская область",area:"150",floor:"0"}[key]||"");
+    const topics=new Set([...additionalNeeds,...meetingTopics(),get("lead-topic")]);
+    needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>input.checked=topics.has(input.value));
+    needsDialog.querySelectorAll('input[name="preferences"]').forEach(input=>input.checked=needsExtra.preferences?.includes(input.value)||false);
+    byId("needs-distribute-status").textContent="";updateNeedsRanges();needsDialog.showModal();
+  }
+  byId("needs-close").addEventListener("click",()=>needsDialog.close(),options);
+  for(const id of ["needs-area","needs-floor"])byId(id).addEventListener("input",updateNeedsRanges,options);
+  byId("needs-reset").addEventListener("click",()=>{byId("needs-form").reset();updateNeedsRanges();byId("needs-distribute-status").textContent="";},options);
+  byId("needs-distribute").addEventListener("click",()=>{
+    const text=byId("needs-text").value.toLowerCase();const words={school:/школ/,daycare:/детский сад|детского сада|садик/,outdoors:/парк|лес|прогул/,health:/поликлин|аптек|медицин/,shops:/магазин|кафе/,sport:/спорт|бассейн/,commute:/метро|дорог|ездить|добираться/,parking:/машин|парков|паркинг/,access:/без ступен|коляск|вход/,storage:/хранен|кладов|гардероб/,work:/кабинет|работа дома|работать дома|удален|удалён/,finish:/отделк|въезд|въехать/};let count=0;
+    needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>{if(words[input.value]?.test(text)){input.checked=true;count++;}});
+    if(/для себя/.test(text))byId("needs-purpose").value="self";else if(/для родителей/.test(text))byId("needs-purpose").value="relative";else if(/сдавать|сдач\w* в аренду/.test(text))byId("needs-purpose").value="rent";
+    if(/без детей/.test(text))byId("needs-children").value="no";else if(/с детьми/.test(text))byId("needs-children").value="yes";
+    if(!byId("needs-topic").value)byId("needs-topic").value=needsDialog.querySelector('input[name="topics"]:checked')?.value||"";
+    byId("needs-distribute-status").textContent=`Выделено тем: ${count}. Проверьте отметки перед сохранением.`;
+  },options);
+  byId("needs-form").addEventListener("submit",event=>{
+    event.preventDefault();if(!event.currentTarget.reportValidity())return;
+    for(const[key,target]of Object.entries(needsBindings))byId(target).value=byId("needs-"+key).value;
+    additionalNeeds=new Set([...needsDialog.querySelectorAll('input[name="topics"]:checked')].map(input=>input.value));
+    needsExtra=Object.fromEntries(extraFields.map(key=>[key,byId("needs-"+key).value]));needsExtra.preferences=[...needsDialog.querySelectorAll('input[name="preferences"]:checked')].map(input=>input.value);
+    if(needsExtra.finish)additionalNeeds.add("finish");if(needsExtra["plan-feature"]==="Место для работы")additionalNeeds.add("work");
+    confirmIntake();intakeDraft={...intakeDraft,purpose:get("lead-purpose"),children:get("lead-children"),topic:get("lead-topic"),userSaved:true};needsDialog.close();show(true);
+  },options);
 
   function nextMain(id) {
     if (id === "U12") return "U16";
@@ -547,7 +586,7 @@ function startManager(session, send) {
     const topic = intakeTopics[intakeDraft.topic]?.label;
     const household = intakeDraft.children === "yes" ? "С детьми" : intakeDraft.children === "no" ? "Без детей" : "";
     const summary = [purpose, household, topic].filter(Boolean).join(" · ");
-    byId("intake-summary").textContent = summary ? `Из учебной заявки · ${summary}` : "";
+    byId("intake-summary").textContent = summary ? `${intakeDraft.userSaved ? "Подтверждено на встрече" : "Из учебной заявки"} · ${summary}` : "";
     byId("intake-summary").hidden = !summary || intakeEditing;
     setCueCopy("cue", verify ? `«Правильно понимаю, что сейчас главное — ${topic.toLowerCase()}?»`
       : byId("intake-purpose").hidden ? "«Что сильнее всего повлияет на выбор?»"
@@ -736,7 +775,7 @@ function startManager(session, send) {
     const work = get("work") === "yes" && "work";
     const future = ["sale", "rent"].includes(get("future")) && get("future");
     const chosen = intakeTopics[confirmedTopic]?.field ? "" : confirmedTopic;
-    const eligible = [school, work, future, chosen, get("lead-place").trim() && "commute"].filter(Boolean);
+    const eligible = [school, work, future, chosen, get("lead-place").trim() && "commute", ...additionalNeeds].filter(Boolean);
     const accent = accents.get(sceneKey()) - 1;
     const shown = visualContexts[currentScene]?.[accent]?.topic || ecoVisualTopics[currentScene]?.[accent];
     const branch = branchTopics[currentScene.split(".")[0]];
@@ -1092,7 +1131,7 @@ function startManager(session, send) {
     const sample = sampleInputs[get("practice")] || sampleInputs.none;
     order = get("route-mode") === "short" ? managerStory.short : managerStory.main;
     route = [{ id: openingOrder[0], project: demoProject }];
-    answers = {};
+    answers = {};additionalNeeds=new Set();needsExtra={};
     intakeDraft = sample;
     const guide = byId("practice-guide");
     guide.hidden = sample === sampleInputs.none || sample === sampleInputs.partial;
@@ -1223,7 +1262,7 @@ function startManager(session, send) {
     continueAfterFuture();
   }, options);
   byId("intake-edit").addEventListener("click", () => { intakeEditing = true; showIntake(); }, options);
-  byId("all-needs").addEventListener("click", () => byId("edit-meeting").click(), options);
+  byId("all-needs").addEventListener("click", openNeedsDialog, options);
   for (const [quick, source] of [["quick-purpose", "lead-purpose"], ["quick-topic", "lead-topic"], ["quick-children", "lead-children"]]) {
     byId(quick).addEventListener("change", () => {
       byId(source).value = get(quick);
@@ -1231,10 +1270,7 @@ function startManager(session, send) {
       show(true);
     }, options);
   }
-  byId("edit-meeting").addEventListener("click", () => {
-    intakeEditing = true;
-    go("P04", demoProject, undefined, true);
-  }, options);
+  byId("edit-meeting").addEventListener("click", openNeedsDialog, options);
   for (const field of ["school-institution", "school-intake", "school-admission"]) {
     byId(field).addEventListener("input", () => {
       const key = byId("school-check").dataset.key;

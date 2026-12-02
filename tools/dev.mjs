@@ -10,6 +10,9 @@ const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=
 http.createServer(async(req,res)=>{
  try{
   const requestPath=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
+  if(process.env.PRESENTER_TEST_EDITS==='empty'&&requestPath==='/presentation-edits.json'){
+    res.writeHead(200,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Presenter-Test-Fixture':'1'});res.end(JSON.stringify({schemaVersion:2,revision:'test-fixture',scenes:{},layout:{}}));return;
+  }
   const file=path.resolve(source,'.'+(requestPath==='/'?'/index.html':requestPath));
   if(!file.startsWith(source+path.sep)){res.writeHead(403);res.end();return;}
   const data=await fs.readFile(file);res.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream','Cache-Control':'no-store'});res.end(data);

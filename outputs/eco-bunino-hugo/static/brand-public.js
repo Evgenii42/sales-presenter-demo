@@ -2342,7 +2342,6 @@ const brandContent = {
   },
   "openingOrder": [
     "P01",
-    "P04",
     "P02"
   ],
   "branchGates": {
@@ -2381,8 +2380,7 @@ const brandContent = {
       "detail": "Ориентируемся в задаче клиента",
       "entry": "P01",
       "scenes": [
-        "P01",
-        "P04"
+        "P01"
       ],
       "optional": false,
       "titleSourceCell": "CECX07Jpddp6mMRO_vbX-181",

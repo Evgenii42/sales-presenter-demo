@@ -1738,8 +1738,7 @@ const brandManagerContent = {
       "detail": "Ориентируемся в задаче клиента",
       "entry": "P01",
       "scenes": [
-        "P01",
-        "P04"
+        "P01"
       ],
       "goal": "Подтвердить известную цель, уточнить недостающее и объяснить ход встречи.",
       "sourceCell": "CECX07Jpddp6mMRO_vbX-18",

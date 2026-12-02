@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "name": "Editor code cannot be used as GitHub token",
+      "ok": true
+    },
+    {
+      "name": "401 explains invalid token and preserves draft",
+      "ok": true
+    },
+    {
+      "name": "Publish writes the complete visible snapshot",
+      "ok": true
+    },
+    {
+      "name": "Older remote snapshot is not merged",
+      "ok": true
+    },
+    {
+      "name": "Published draft becomes clean",
+      "ok": true
+    },
+    {
+      "name": "409 retries once with the same snapshot",
+      "ok": true
+    },
+    {
+      "name": "Token never enters local storage",
+      "ok": true
+    },
+    {
+      "name": "GitHub API snapshot wins over stale Pages and stale local draft",
+      "ok": true
+    },
+    {
+      "name": "Old local draft is preserved as an importable backup",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "notes": "GitHub API mocked; no real token and no actual publication."
+}
