@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "name": "Stage menu lists its own slide without an exit shortcut",
+      "ok": true
+    },
+    {
+      "name": "Company composition is shared and scaled",
+      "ok": true
+    },
+    {
+      "name": "Official source map is available only to manager",
+      "ok": true
+    },
+    {
+      "name": "Company text fits shared composition",
+      "ok": true
+    },
+    {
+      "name": "Project-map frames reach client",
+      "ok": true
+    },
+    {
+      "name": "Capture requests browser tab without audio or own panel",
+      "ok": true
+    },
+    {
+      "name": "Client map overlay contains no private controls",
+      "ok": true
+    },
+    {
+      "name": "Manager preview shows the same live map",
+      "ok": true
+    },
+    {
+      "name": "Stopping reveals the current company slide",
+      "ok": true
+    },
+    {
+      "name": "Client leaves slide before the picker finishes",
+      "ok": true
+    },
+    {
+      "name": "A late client receives pending map mode",
+      "ok": true
+    },
+    {
+      "name": "Stopping while the picker is pending prevents a stale stream restart",
+      "ok": true
+    },
+    {
+      "name": "Return preserves the confirmed need and scene",
+      "ok": true
+    },
+    {
+      "name": "Cancelling capture keeps the current stage",
+      "ok": true
+    },
+    {
+      "name": "Comparison is Moscow only",
+      "ok": true
+    },
+    {
+      "name": "Explicit project choice starts stage three",
+      "ok": true
+    },
+    {
+      "name": "Project map controls leave the project story",
+      "ok": true
+    },
+    {
+      "name": "Reload retains the linked client session",
+      "ok": true
+    },
+    {
+      "name": "A fresh manager tab starts an independent meeting",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
