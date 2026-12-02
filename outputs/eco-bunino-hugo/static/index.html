@@ -5,35 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Самолёт · Панель менеджера</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="show.css?v=0.16.1">
-  <link rel="stylesheet" href="design.css?v=0.16.1">
-  <link rel="stylesheet" href="editor.css?v=0.16.1">
-  <script src="startup.js?v=0.16.1" defer></script>
-  <script src="network-config.js?v=0.16.1" defer></script>
-  <script src="catalog-share.js?v=0.16.1" defer></script>
-  <script src="story-public.js?v=0.16.1" defer></script>
-  <script src="projects.js?v=0.16.1" defer></script>
-  <script src="audience-story.js?v=0.16.1" defer></script>
-  <script src="eco-layouts.js?v=0.16.1" defer></script>
-  <script src="living-scenes.js?v=0.16.1" defer></script>
-  <script src="visual-context.js?v=0.16.1" defer></script>
-  <script src="story-manager.js?v=0.16.1" defer></script>
-  <script src="kimi-copy.js?v=0.16.1" defer></script>
-  <script src="kimi-manager-copy.js?v=0.16.1" defer></script>
-  <script src="revised-copy.js?v=0.16.1" defer></script>
-  <script src="gemini-copy.js?v=0.16.1" defer></script>
-  <script src="gemini-manager-copy.js?v=0.16.1" defer></script>
-  <script src="deepseek-copy.js?v=0.16.1" defer></script>
-  <script src="deepseek-manager-copy.js?v=0.16.1" defer></script>
-  <script src="brand-public.js?v=0.16.1" defer></script>
-  <script src="brand-manager.js?v=0.16.1" defer></script>
-  <script src="show.js?v=0.16.1" defer></script>
-  <script src="route-planner.js?v=0.16.1" defer></script>
-  <script src="meeting-selection.js?v=0.16.1" defer></script>
-  <script src="manager.js?v=0.16.1" defer></script>
-  <script src="design.js?v=0.16.1" defer></script>
-  <script src="editor-images.js?v=0.16.1" defer></script>
-  <script src="editor.js?v=0.16.1" defer></script>
+  <link rel="stylesheet" href="show.css?v=0.16.2">
+  <link rel="stylesheet" href="design.css?v=0.16.2">
+  <link rel="stylesheet" href="editor.css?v=0.16.2">
+  <script src="startup.js?v=0.16.2" defer></script>
+  <script src="network-config.js?v=0.16.2" defer></script>
+  <script src="catalog-share.js?v=0.16.2" defer></script>
+  <script src="story-public.js?v=0.16.2" defer></script>
+  <script src="projects.js?v=0.16.2" defer></script>
+  <script src="audience-story.js?v=0.16.2" defer></script>
+  <script src="eco-layouts.js?v=0.16.2" defer></script>
+  <script src="living-scenes.js?v=0.16.2" defer></script>
+  <script src="visual-context.js?v=0.16.2" defer></script>
+  <script src="story-manager.js?v=0.16.2" defer></script>
+  <script src="kimi-copy.js?v=0.16.2" defer></script>
+  <script src="kimi-manager-copy.js?v=0.16.2" defer></script>
+  <script src="revised-copy.js?v=0.16.2" defer></script>
+  <script src="gemini-copy.js?v=0.16.2" defer></script>
+  <script src="gemini-manager-copy.js?v=0.16.2" defer></script>
+  <script src="deepseek-copy.js?v=0.16.2" defer></script>
+  <script src="deepseek-manager-copy.js?v=0.16.2" defer></script>
+  <script src="brand-public.js?v=0.16.2" defer></script>
+  <script src="brand-manager.js?v=0.16.2" defer></script>
+  <script src="show.js?v=0.16.2" defer></script>
+  <script src="route-planner.js?v=0.16.2" defer></script>
+  <script src="meeting-selection.js?v=0.16.2" defer></script>
+  <script src="manager.js?v=0.16.2" defer></script>
+  <script src="design.js?v=0.16.2" defer></script>
+  <script src="editor-images.js?v=0.16.2" defer></script>
+  <script src="editor.js?v=0.16.2" defer></script>
 </head>
 <body data-role="manager">
   <section id="startup-notice" class="startup-notice" aria-label="Загрузка показа">
@@ -48,10 +48,8 @@
     </div>
     <nav class="top-navigation" aria-label="Этапы истории Жанны"><button id="chapter-prev" class="chapter-scroll" type="button" aria-label="Предыдущие этапы">‹</button><ol id="chapters" class="steps"></ol><button id="chapter-next" class="chapter-scroll" type="button" aria-label="Следующие этапы">›</button></nav>
     <div class="connection" id="show-actions" hidden>
-      <details id="presentation-menu" class="presentation-menu"><summary>Репетиция <img src="media/ui/chevron.svg" alt="" width="16" height="16"></summary><div class="menu-content">      <span id="status" role="status">Клиентский экран закрыт</span>
-      <input id="copy-edition" type="hidden" value="brand"><button id="compare-copy" type="button" hidden aria-hidden="true">Сравнить текст</button>
-      <button id="sign-out" type="button" hidden>Завершить показ и выйти</button>
-<div id="rehearsal-slot"></div></div></details>
+      <div id="presentation-menu" hidden><span id="status" role="status">Клиентский экран закрыт</span><input id="copy-edition" type="hidden" value="brand"><button id="compare-copy" type="button" hidden>Сравнить текст</button><div id="rehearsal-slot"></div></div>
+      <button id="sign-out" class="icon-button" type="button" title="Завершить показ и выйти" aria-label="Завершить показ и выйти" hidden>⏻</button>
       <details id="scene-menu" class="scene-menu"><summary class="icon-button" title="Экраны текущего этапа" aria-label="Экраны текущего этапа">☷</summary><section id="stage-outline" class="stage-outline" hidden><h2></h2><p></p><nav aria-label="Экраны текущего этапа"></nav></section></details>
       <button id="open-hub" class="icon-button" title="Проекты под запрос клиента" aria-label="Проекты под запрос клиента" type="button" hidden><img src="media/ui/projects.svg" alt="" width="16" height="16"></button>
       <a id="client-link" class="button icon-button" title="Открыть клиентский экран" aria-label="Открыть клиентский экран" target="_blank" rel="noopener"><img src="media/ui/presentation.svg" alt="" width="16" height="16"></a>
@@ -91,32 +89,7 @@
   </main>
   <div id="workspace" class="layout" hidden>
     <aside class="rail" aria-label="Маршрут показа">
-      <details class="rehearsal" open>
-        <summary>Репетиция</summary>
-        <label for="practice">Вводные</label>
-        <select id="practice">
-          <option value="none">Свои ответы</option>
-          <option value="partial">Известна только цель</option>
-          <optgroup label="Восемь историй">
-            <option value="family">Семья и школа</option>
-            <option value="work">Без детей, работа дома</option>
-            <option value="upgrade">Квартира побольше</option>
-            <option value="parents">Для родителей</option>
-            <option value="child-home">Жильё ребёнку</option>
-            <option value="rent">Сдавать в аренду</option>
-            <option value="resale">Купить для перепродажи</option>
-            <option value="independent">Съехать от родных</option>
-          </optgroup>
-          <option value="move">Семья и переезд · демо</option>
-        </select>
-        <label for="route-mode">Маршрут</label>
-        <select id="route-mode">
-          <option value="full">Полный · 10:00</option>
-          <option value="short">Короткий · основные сцены</option>
-        </select>
-        <button id="restart-story" class="secondary" type="button">Начать заново</button>
-        <p id="practice-guide" class="footnote" hidden></p>
-      </details>
+      <div class="rehearsal" hidden><input id="practice" type="hidden" value="none"><input id="route-mode" type="hidden" value="full"><button id="restart-story" type="button" hidden>Начать заново</button><p id="practice-guide" hidden></p></div>
     </aside>
     <main class="panel">
       <section class="client-preview" aria-label="Предпросмотр клиентского экрана"><span class="audience-label">Видит клиент</span><section id="stage" class="stage" aria-label="Общий кадр"></section></section>

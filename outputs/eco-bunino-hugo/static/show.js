@@ -371,10 +371,7 @@ if (location.protocol === "file:") {
   showCompanyPreview();
 } else if (!manager) {
   const session = location.hash.slice(1);
-  const requestedRelease = new URLSearchParams(location.search).get("v");
-  if (requestedRelease && requestedRelease !== showRelease) {
-    showClientMessage("Версия показа обновилась. Обновите панель менеджера и откройте клиентский экран заново.");
-  } else if (!/^[a-f\d-]{36}$/i.test(session)) {
+  if (!/^[a-f\d-]{36}$/i.test(session)) {
     showClientMessage("Откройте клиентский экран кнопкой из панели менеджера.");
   } else {
     startCatalogViewer(session);
