@@ -28,6 +28,15 @@ The manager SHALL see three primary cards: a conversation cue and action, option
 - **WHEN** the manager collapses available knowledge and changes scene
 - **THEN** the available knowledge stays collapsed and can be reopened by keyboard
 
+
+### Requirement: Common authored first-stage content
+The brand opening SHALL show the common authored text and four cards from the brand stage-1 document before intake, with the company card first and the three presentation steps following. Purpose selection SHALL not replace this common introduction. Stage 2 SHALL retain the company and project-selection narrative. Historical editions SHALL remain available for comparison.
+
+#### Scenario: Start for any purpose
+- **WHEN** a meeting starts in the brand edition
+- **THEN** the common opening uses the source text and four cards before needs intake
+- **AND** an extra hero does not duplicate those cards
+
 ## MODIFIED Requirements
 
 ### Requirement: Follow the primary Zhanna story

@@ -10,6 +10,10 @@ const out=path.resolve(process.env.REFERENCE_RESULT_DIR||'test-results/zhanna-re
  const titles=await p.locator('#chapters b').allTextContents();
  check('All ten titles literally match referenced source cells',titles.length===10&&copy.navigation.every((s,i)=>titles[i]===source.find(c=>c.id===s.titleSourceCell).text));
  check('Finish is an equal stage with no additional label',!copy.navigation.some(s=>s.optional)&&titles[9]==='Отделка');
+ const openingSource=JSON.parse(fs.readFileSync('content/brand-2026-12-01/diagrams/brand.json','utf8')).pages[0].cells;
+ check('Opening uses the common author text for every client',await p.locator('.company-intro').innerText()===openingSource.find(c=>c.id==='3U-olvYXrnjAg9Qvoc7M-9').text);
+ check('Opening has company first and three meeting steps',await p.locator('.company-evidence article').count()===4&&(await p.locator('.company-evidence h2').allTextContents()).join('|')===copy.companyCards.map(c=>c.title).join('|'));
+ check('No extra hero duplicates the opening cards',await p.locator('#stage .scene-frame').count()===0);
  check('Left column has only cue, conditional knowledge and needs cards',await p.locator('.tools-fields').evaluate(el=>Array.from(el.children).map(e=>e.id||e.className).join('|')==='cue-card|knowledge-card|needs-card'));
  check('No empty knowledge card at introduction',await p.locator('#knowledge-card').isHidden());
  check('Scene list is collapsed in header',!await p.locator('#scene-menu').evaluate(el=>el.open));

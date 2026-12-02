@@ -183,7 +183,7 @@ function brandCueFor(id, original, profile = "") {
         frame, cue = scenes[identifier], cues[identifier]
         lines += [f"## {identifier} · стадия {provenance[identifier]['stage']} · {frame['title']}", "", frame["context"], "",
                   "Подписи: " + (" / ".join(frame["captions"]) or "отдельные карточки"), "", "Менеджеру: " + cue["action"], "", "Граница: " + cue["proof"], ""]
-        if identifier == "P02":
+        if identifier == "P01":
             for card in public["companyCards"]:
                 lines += ["### " + card["title"], "", card["caption"], "", card["description"], ""]
     lines += ["# Тематические варианты кадров", ""]

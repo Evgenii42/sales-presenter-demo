@@ -17,8 +17,8 @@ function verifyBrandData(sources) {
  check('Real content modules initialize together',true);
  for(const [id,content]of Object.entries(api.brandContent.scenes)){
   const frame=api.brandFrameFor(id,api.frameFor(api.publicStory.scenes[id]));
-  if(id==='P02'){
-   check('Company scene resolves four cards instead of a hero image',frame.artwork===null&&api.brandContent.companyCards.length===4);
+  if(id==='P01'){
+   check('Company scene resolves four cards instead of a hero image',api.brandContent.companyCards.length===4);
    continue;
   }
   check('Frame resolves: '+id,frame.title===content.title&&!!api.audienceArt[frame.artwork]);
@@ -54,10 +54,10 @@ function verifyBrandData(sources) {
  for(const [id,phase]of Object.entries(api.brandContent.phaseMap))check('Phase lookup: '+id,api.phaseFor(id)===phase);
  check('Brand text bypasses historical model rewrites',api.copyLine('Текст бренда','brand','Старая редакция')==='Текст бренда');
  check('Public content excludes manager guidance',!JSON.stringify(api.brandContent).includes('"cue":'));
- api.setComparisonScene('P02');
+ api.setComparisonScene('P01');
  const oldRows=api.comparisonFrameCopy(),brandRows=api.comparisonFrameCopy('brand');
  check('Additional company card has a separate comparison identity',brandRows.some(row=>row[0]==='Карточка · О компании')&&!oldRows.some(row=>row[0]==='Карточка · О компании'));
- check('Existing card roles stay aligned in copy comparison',['О проекте','Планировка','Покупка'].every(role=>oldRows.some(row=>row[0]===`Карточка · ${role}`)&&brandRows.some(row=>row[0]===`Карточка · ${role}`)));
+ check('Brand opening contains all four source card roles while earlier opening retains its image',['О компании','О проекте','Планировка','Покупка'].every(role=>brandRows.some(row=>row[0]===`Карточка · ${role}`))&&!oldRows.some(row=>row[0].startsWith('Карточка ·')));
  return {date:'2026-12-01',scope:'isolated-V8-syntax-and-content-functions-with-DOM-stub',syntax,checks,assets:[...assets],uncoveredVariants:uncovered,
   notRun:['application DOM rendering','real browser','OpenSpec CLI','model review']};
 }

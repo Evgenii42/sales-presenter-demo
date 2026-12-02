@@ -80,6 +80,10 @@ function renderSelection() {
     </section>`;
 }
 
+function isCompanyOverview(id, edition = currentEdition) {
+  return id === (edition === "brand" ? "P01" : "P02");
+}
+
 function renderCompanyEvidence() {
   return `<section class="company-evidence story-block" data-anchor="visual" aria-label="Что Самолёт покажет на встрече">
     ${(currentEdition === "brand" ? brandContent.companyCards : companyEvidence).map(({ eyebrow, title, caption, description, image, alt, url, link }) => `<article>
@@ -160,7 +164,7 @@ function renderScene(id, project = demoProject, living = "", approximate = false
   const originalFrame = profile ? livingFrame(id, profile) : alternative || frameFor(scene);
   const frame = edition === "brand" && project === demoProject ? brandFrameFor(id, originalFrame, profile) : originalFrame;
   currentEdition = edition;
-  const artwork = id === "P02" ? null : renderArtwork(frame);
+  const artwork = isCompanyOverview(id, edition) ? null : renderArtwork(frame);
   const place = hubProjects[project];
   const phase = phaseFor(id);
   currentScene = id;
@@ -228,7 +232,7 @@ function comparisonFrameCopy(edition = "") {
   const originalOption = currentAccent ? visualContexts[currentScene]?.[currentAccent - 1] : undefined;
   const option = edition === "brand" && currentProject === demoProject ? brandVisualOption(currentScene, currentAccent, originalOption) : originalOption;
   const items = [["Заголовок", option?.title || frame.title, "", option?.revisedTitle]];
-  if (currentScene === "P02") {
+  if (isCompanyOverview(currentScene, edition)) {
     const roles = { company: "О компании", project: "О проекте", layout: "Планировка", purchase: "Покупка" };
     for (const card of edition === "brand" ? brandContent.companyCards : companyEvidence) {
       const role = card.role || { "company-quarter.webp": "project", "company-apartment.webp": "layout", "company-keys.webp": "purchase" }[card.image];

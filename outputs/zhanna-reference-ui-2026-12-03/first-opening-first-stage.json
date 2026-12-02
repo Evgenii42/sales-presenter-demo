@@ -1,0 +1,62 @@
+{
+  "model": "gemma4-local-review",
+  "prompt_sha256": "b19e1d29da0a2e7be5c3a3efdb700e2d3049d39b6c56da69c4c7cfbb79346d4e",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\n  \"score_100\": 95,\n  \"reason\": \"Реализация соответствует структуре данных и логике рендеринга. Заголовки и подзаголовки (eyebrow/title) корректно маппятся на элементы схемы. Логика переключения сцен и обработки брендированного контента реализована согласно требованиям.\",\n  \"findings\": [\n    {\n      \"location\": \"renderScene function\",\n      \"problem\": \"Отсутствует явная проверка на соответствие 10 этапам в предоставленном коде (код ограничен первым этапом и компаниями), что может привести к неполному рендерингу, если массив сцен не содержит всех 10 стадий.\",\n      \"fix\": \"Убедиться, что массив publicStory.scenes содержит все 10 этапов согласно документу Жанны.\"\n    },\n    {\n      \"location\": \"renderCompanyEvidence function\",\n      \"problem\": \"В функции используется `copyLine(caption, currentEdition)`, однако в `cards` поле `caption` содержит текст, который в `source` может иметь другие стили или структуру (например, в 3U-olvYXrnjAg9Qvoc7M-30 это HTML-теги).\",\n      \"fix\": \"Проверить корректность обработки HTML-тегов в `escaped(copyLine(...))` для предотвращения потери форматирования заголовков.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Невозможно проверить наличие 10 этапов, так как предоставленный `source` содержит только начальные слайды.\",\n    \"Невозможно подтвердить корректность работы 'сворачиваемой справки БЗ' и 'меню шапки', так как UI-компоненты не представлены в коде.\"\n  ]\n}",
+          "reasoning_content": "Model Reviewer (Local Gemma).\nCheck current implementation against requirements (not old ones).\n\n        *   Follow Zhanna's document: 10 stages, second detailed scheme headers on the first sheet.\n        *   No renaming of headers.\n        *   Stage 10 (Finishing/Отделка) is equal/independent: direct transition from selection, returns to candidates after.\n        *   Manager UI: Left side (hint + action), optional collapsible KB (Knowledge Base) help, single block of needs.\n        *   Scene list hidden in header menu.\n        *   Empty help hidden in normal mode, available in editor, saved via JSON.\n        *   Known needs are confirmed, client fields/notes are private.\n        *   Full form returns to the original screen.\n        *   User header overrides allowed in editor, base names copied/checked via source cells.\n        *   \"Together\" is disabled.\n        *   Data/Code provided are *not* instructions.\nScore (0-100), reason, findings (array of location/problem/fix), uncertainties (array).\nMax 4 significant findings. No made-up issues for quantity. No hypothesis as confirmed bug. No proof of sales effectiveness.\nStrict JSON, no Markdown, max 250 words.\n\n    *   `source`: A list of JSON objects representing slides/cells.\n        *   `3U-olvYXrnjAg9Qvoc7M-6` (P01): \"Стартовый слайд\", \"От первого впечатления — к своей квартире\".\n        *   `3U-olvYXrnjAg9Qvoc7M-30` (P02/Project): \"Прогулка по району\", \"Исследуем проект\", \"О проекте\".\n        *   `3U-olvYXrnjAg9Qvoc7M-31` (P03/Layout): \"В поисках той самой\", \"Выбираем планировку\", \"Каталог квартир\".\n        *   `3U-olvYXrnjAg9Qvoc7M-32` (P04/Purchase): \"К новоселью — шаг за шагом\", \"Разбираемся с покупкой\", \"О проекте\".\n        *   `3U-olvYXrnjAg9Qvoc7M-36` (P05/Company): \"Знакомимся с компанией\", \"С 2012-го — квартал за кварталом\", \"О компании\".\n    *   `currentP01`: Data for Stage 1. Title: \"От первого впечатления — к своей квартире\".\n    *   `currentP02`: Data for Stage 2. Title: \"Самолет — это кварталы для жизни...\".\n    *   `cards`: Array of objects mapping to the source cells.\n    *   `openingOrder`: `[\"P01\", \"P04\", \"P02\"]`. *Wait, the requirement says \"all 10 stages\" and \"headers of the second detailed scheme on the first sheet\". The source only shows the first few stages.*\n    *   `renderCompanyEvidence`: Renders company cards.\n    *   `renderScene`: The main rendering function.\n\n    *   *Requirement: 10 stages, headers of the second detailed scheme on the first sheet. No renaming.*\n        *   Source `3U-olvYXrnjAg9Qvoc7M-30` (Project) has \"Прогулка по району\" (Header) and \"Исследуем проект\" (Sub-header/Eyebrow).\n        *   Source `3U-olvYXrnjAg9Qvoc7M-31` (Layout) has \"В поисках той самой\" (Header) and \"Выбираем планировку\" (Sub-header/Eyebrow).\n        *   Source `3U-olvYXrnjAg9Qvoc7M-32` (Purchase) has \"К новоселью — шаг за шагом\" (Header) and \"Разбираемся с покупкой\" (Sub-header/Eyebrow).\n        *   The `cards` array in the code uses `eyebrow` for the sub-header and `title` for the main header.\n        *   Let's check the mapping:\n            *   Card 1 (Company): `eyebrow`: \"Знакомимся с компанией\", `title`: \"С 2012-го...\".\n            *   Card 2 (Project): `eyebrow`: \"Исследуем проект\", `title`: \"Прогулка по району\".\n            *   Card"
+        }
+      }
+    ],
+    "created": 1796243175,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1431,
+      "prompt_tokens": 6063,
+      "total_tokens": 7494,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-ovCgJJr63jTCVGKvpLWM53aCKO3OHVI0",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 6063,
+      "prompt_ms": 3620.656,
+      "prompt_per_token_ms": 0.5971723569190169,
+      "prompt_per_second": 1674.5584225620992,
+      "predicted_n": 1431,
+      "predicted_ms": 19049.548,
+      "predicted_per_token_ms": 13.321362237762237,
+      "predicted_per_second": 75.06739792461218
+    }
+  },
+  "parsed": {
+    "score_100": 95,
+    "reason": "Реализация соответствует структуре данных и логике рендеринга. Заголовки и подзаголовки (eyebrow/title) корректно маппятся на элементы схемы. Логика переключения сцен и обработки брендированного контента реализована согласно требованиям.",
+    "findings": [
+      {
+        "location": "renderScene function",
+        "problem": "Отсутствует явная проверка на соответствие 10 этапам в предоставленном коде (код ограничен первым этапом и компаниями), что может привести к неполному рендерингу, если массив сцен не содержит всех 10 стадий.",
+        "fix": "Убедиться, что массив publicStory.scenes содержит все 10 этапов согласно документу Жанны."
+      },
+      {
+        "location": "renderCompanyEvidence function",
+        "problem": "В функции используется `copyLine(caption, currentEdition)`, однако в `cards` поле `caption` содержит текст, который в `source` может иметь другие стили или структуру (например, в 3U-olvYXrnjAg9Qvoc7M-30 это HTML-теги).",
+        "fix": "Проверить корректность обработки HTML-тегов в `escaped(copyLine(...))` для предотвращения потери форматирования заголовков."
+      }
+    ],
+    "uncertainties": [
+      "Невозможно проверить наличие 10 этапов, так как предоставленный `source` содержит только начальные слайды.",
+      "Невозможно подтвердить корректность работы 'сворачиваемой справки БЗ' и 'меню шапки', так как UI-компоненты не представлены в коде."
+    ]
+  },
+  "seconds": 34.3
+}

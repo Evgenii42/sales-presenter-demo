@@ -4,9 +4,9 @@
 
 ---
 
-Актуальное состояние 3 декабря 2026: v0.15.0. Сначала читай OpenSpec `zhanna-reference-ui`, `content/brand-2026-12-01/STORY_STRUCTURE.md` и отчет `outputs/zhanna-reference-ui-2026-12-03/REPORT.md`. Все десять стадий берутся дословно из подробной схемы Жанны. Начальное брендовое наполнение не заменяет ее. На подготовленном ПК выполнены локальная Gemma и браузерные проверки. На новой машине подключить зависимости и модель отдельно. Together AI отключен.
+Актуальное состояние 3 декабря 2026: v0.15.1. Сначала читай OpenSpec `zhanna-reference-ui`, `content/brand-2026-12-01/STORY_STRUCTURE.md` и отчет `outputs/zhanna-reference-ui-2026-12-03/REPORT.md`. Все десять стадий берутся дословно из подробной схемы Жанны. Начальное брендовое наполнение не заменяет ее. На подготовленном ПК выполнены локальная Gemma и браузерные проверки. На новой машине подключить зависимости и модель отдельно. Together AI отключен.
 
-Ты продолжаешь существующий проект Самолета: интерактивную нарративную презентацию продаж от потребностей клиента. Репозиторий: https://github.com/Evgenii42/sales-presenter-demo. Прототип: https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.15.0. Я перешел на другую, корпоративную машину; прежние локальные пути и доступы здесь не существуют.
+Ты продолжаешь существующий проект Самолета: интерактивную нарративную презентацию продаж от потребностей клиента. Репозиторий: https://github.com/Evgenii42/sales-presenter-demo. Прототип: https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.15.1. Я перешел на другую, корпоративную машину; прежние локальные пути и доступы здесь не существуют.
 
 Сначала прочитай AGENTS.md, docs/handoff/START_HERE.md, docs/handoff/ARTIFACTS.md, openspec/config.yaml, актуальные openspec/specs, изменения visual-prototype-editor, replace-presentation-images и portable-project-handoff. Затем изучи openspec/changes/universal-sales-story: story.md, segment-stories.md, cross-segment-story.md, design.md, tasks.md, team-communication-plan.md и последние документы об интерфейсе/редакторе. Документы Word/Excel/Draw.io сохранены в outputs; это исторические версии, не автоматически обновленные под последний UI. Работай через OpenSpec, сохраняя решения и реальные результаты проверок.
 
