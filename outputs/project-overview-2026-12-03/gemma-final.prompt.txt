@@ -1,0 +1,126 @@
+Первое модельное ревью этого инкремента уже выполнила локальная Gemma (98/100). Это повторная проверка финальной реализации. Stage 3 только обзор из 4 последовательных слайдов, без вопросов/развилок; ответы уже собраны, приватные плашки, исправление в отдельной модалке. Просмотри конкретный код и оцени только воспроизводимые дефекты. В первом ревью предположения о confirmedTopic и акцентах не подтвердились: strict equality с undefined безопасна, helper проверяет edition, project и presentation, кастомные слайды не имеют presentation:overview, текущий проект/редакция явно передаются до обновления глобальных переменных. После renderScene глобальные currentProject/currentEdition соответствуют отображенному кадру. В браузере уже проверены пустой запрос, дети/школа, машина, аренда, игнорирование устаревшего акцента клиентом, одинаковые кадры менеджера/клиента, сохранение нужд и редактирование приватной справки. Pointer-events у подписей включается существующим editor.css .editor-on[data-editor-tool=select] .frame-notes>li, а inline position override работает после удаления !important. Не выдавай глобальные переменные текущего отрисованного кадра сами по себе за баг. Проверь текст и механику, отделяй гипотезы от дефектов. Ответ: JSON score_100, findings (массив конкретных location/problem/fix), uncertainties. В JSON текстовых полях не цитируй код с двойными кавычками.
+{"U01": {"stage": "03", "sourcePage": "Этап 3", "sourceCells": ["5PRW30rSFFt9EJKKOpry-3", "5PRW30rSFFt9EJKKOpry-5", "5PRW30rSFFt9EJKKOpry-7", "5PRW30rSFFt9EJKKOpry-10"], "title": "Эко Бунино. Москва с лесом по соседству", "photo": "brand-3c4717b90f4764bb58ec", "context": "Вы выбираете квартиру в Новой Москве, рядом с лесом и уже сложившимся кварталом. Здесь дома, места для прогулок и повседневная инфраструктура образуют одну среду. Посмотрим, из чего складывается жизнь в этом районе.", "captions": ["Лес по соседству с домами", "Повседневные дела в своем квартале", "Места для прогулок и занятий спортом"], "action": "Покажите общий вид: жилые дома, лес у границы квартала и ледовую арену. Свяжите рассказ с одной потребностью на плашках, без нового опроса. Затем перейдите к прогулкам.", "outcome": "Клиент представляет расположение домов и характер квартала.", "proof": "Где находится: Новая Москва, район Коммунарка, проспект Куприна. Проект граничит с лесными массивами с трех сторон.\nКак объяснить масштаб: на панораме видны несколько жилых групп и отдельное здание ледовой арены. Это район из нескольких домов, а не один дом с двором.\nЧто не обобщать: в источниках расходятся числа домов и статусы очередей. Готовность, ключи и вид из окна проверяются для выбранного корпуса и квартиры.", "presentation": "overview"}, "U02": {"stage": "03", "sourcePage": "Этап 3", "sourceCells": ["5PRW30rSFFt9EJKKOpry-3", "5PRW30rSFFt9EJKKOpry-5", "5PRW30rSFFt9EJKKOpry-7", "5PRW30rSFFt9EJKKOpry-10"], "title": "За прогулкой не нужно выезжать из района", "photo": "brand-36380eb4e973ec004fe9", "context": "Лес находится рядом с домами. Можно выйти на короткую прогулку среди недели или выбрать длинный маршрут в выходной. До метро «Новомосковская» тоже есть путь по лесной экотропе. Позже посмотрим его от нужного корпуса.", "captions": ["Выйти на прогулку рядом с домом", "Добраться до метро по экотропе"], "action": "Расскажите, как можно пользоваться лесом в обычный день: короткая прогулка после работы или длинная в выходной. Не называйте время до метро для всего квартала. Маршруты покажем на следующем этапе.", "outcome": "Клиент видит, как близость леса может войти в его повседневную жизнь.", "proof": "Что на фотографии: фасад дома, березовый лес и дорога вдоль квартала. Это реальный вид из набора этапа 3; он не гарантирует вид из каждой квартиры.\nЧто известно: в брендовом Draw.io есть лес с трех сторон и экотропа к «Новомосковской».\nКак отвечать о времени: в материалах встречаются разные оценки пути. На этапе «Маршруты» считаем от нужного подъезда до конкретного входа в метро, с учетом способа передвижения.", "presentation": "overview"}, "U03": {"stage": "03", "sourcePage": "Этап 3", "sourceCells": ["5PRW30rSFFt9EJKKOpry-3", "5PRW30rSFFt9EJKKOpry-5", "5PRW30rSFFt9EJKKOpry-7", "5PRW30rSFFt9EJKKOpry-10"], "title": "Привычные дела можно решать в своем квартале", "context": "На первых этажах домов есть магазины и сервисы. В квартале предусмотрены школа и детские сады. За повседневными делами можно начать с ближайших адресов, а нужные именно вам объекты мы отдельно посмотрим на этапе «Инфраструктура».", "captions": ["Школьный корпус в своем квартале", "Магазины и сервисы на первых этажах домов"], "action": "Дайте общий ориентир: магазины, сервисы, школа и детские сады. Если детей нет, не разворачивайте школьную тему. Для семей напомните, что подробности по нужному учреждению будут на этапе инфраструктуры.", "outcome": "Клиент понимает, какие повседневные объекты есть в квартале и где будут подробности.", "photo": "brand-7e40464b374c568f54aa", "proof": "Что на фотографии: школьный корпус №338 из исходной папки «03 Главное о проекте».\nЧто можно сказать: в квартале есть здания школы и детских садов, на первых этажах размещаются магазины и сервисы.\nЕсли спросят о приеме: наличие здания не подтверждает места в нужном классе или группе. В документах расходятся статусы объектов. На этапе инфраструктуры уточняем площадку, адрес, действующий прием и режим работы, а не обещаем зачисление.", "presentation": "overview"}, "U04": {"stage": "03", "sourcePage": "Этап 3", "sourceCells": ["5PRW30rSFFt9EJKKOpry-3", "5PRW30rSFFt9EJKKOpry-5", "5PRW30rSFFt9EJKKOpry-7", "5PRW30rSFFt9EJKKOpry-10"], "title": "Для занятий спортом есть место по соседству", "photo": "brand-895978c89817e4486ab5", "context": "Ледовая арена находится рядом с жилыми домами. Здесь можно познакомиться с занятиями хоккеем и фигурным катанием. Для прогулок и игр в квартале есть бульвар и игровой парк. Теперь посмотрим, как из этого района добираться до важных вам адресов.", "captions": ["Ледовая арена рядом с жилыми домами", "Хоккей и фигурное катание в своем районе"], "action": "Покажите арену как один из вариантов досуга рядом с домом. Секции не обязательны для всех: расскажите об общей возможности, не задавая новый вопрос. Завершите переходом к привычным маршрутам клиента.", "outcome": "Общий образ района собран. Следующий этап проверяет реальные маршруты клиента.", "proof": "Что на фотографии: отдельное здание «Самолет Арены» из предоставленного набора фотографий.\nЧто дает клиенту: возможность рассматривать тренировки рядом с домом; бульвар и игровой парк дополняют выбор досуга.\nЧто уточнить при интересе: расписание, возрастные группы, наличие мест, стоимость занятий и путь от нужного дома. Эти условия нельзя вывести из фотографии или обещать без проверки.", "presentation": "overview"}}function isProjectOverview(id, edition = currentEdition, project = currentProject) {
+  return edition === "brand" && project === demoProject && brandContent.scenes[id]?.presentation === "overview";
+}
+
+function renderScene(id, project = demoProject, living = "", approximate = false, edition = "") {
+  if(id?.startsWith('C-')&&!publicStory.scenes[id]){pendingCustomRender=[id,project,living,approximate,edition];return;}
+  pendingCustomRender=undefined;
+  const profile = project === demoProject && isLivingScene(id) && Object.hasOwn(livingProfiles, living)
+    ? living : "";
+  const livingApproximate = id === "U10" && Boolean(profile) && approximate === true;
+  edition = hasCopyEdition(edition) ? edition : "";
+  if (currentScene === id && currentProject === project && currentLiving === profile && currentLivingApproximate === livingApproximate && currentEdition === edition) return;
+  const alternative = projectScenes[id];
+  const scene = alternative || publicStory.scenes[id];
+  const originalFrame = profile ? livingFrame(id, profile) : alternative || frameFor(scene);
+  const frame = edition === "brand" && project === demoProject ? brandFrameFor(id, originalFrame, profile) : originalFrame;
+  currentEdition = edition;
+  const artwork = isCompanyOverview(id, edition) ? null : renderArtwork(frame);
+  const place = hubProjects[project];
+  const phase = phaseFor(id);
+  currentScene = id;
+  currentProject = project;
+  currentLiving = profile;
+  currentLivingApproximate = livingApproximate;
+  currentAccent = 0;
+  const material = profile && frame.source ? externalLink(frame.source, "Источник плана")
+    : alternative ? externalLink(place.page, id === "X05" ? "Открыть предложения проекта" : "Страница проекта") : {
+    U01: externalLink(publicStory.projectPage, "Страница проекта"),
+    U05: externalLink(publicStory.projectPage + "#block-genplan", "Генплан на сайте проекта"),
+    U07: externalLink(publicStory.projectPage, "Посмотреть инфраструктуру проекта"),
+    U20: externalLink("https://samolet.ru/lp/how-to-buy/", "Как купить онлайн")
+  }[id] || "";
+  const clientMode = byId("client-mode");
+  if (clientMode) {
+    clientMode.hidden = phase < 0;
+    clientMode.textContent = phase < 0 ? "" : place.name;
+    document.title = phase < 0 ? "Самолёт" : `Самолёт · ${place.name}`;
+  }
+  const sharedSlide=(id === "P01" || id === "P02" || scene.custom || isProjectOverview(id, edition, project)) && edition === "brand";
+  document.body.classList.toggle("shared-slide",sharedSlide);
+  stage.classList.toggle("shared-slide-viewport",sharedSlide);
+  stage.innerHTML = `${sharedSlide ? '<div class="presentation-surface">' : ''}<article class="story eco-story${id === "P01" ? " company-cover" : ""}${sharedSlide ? " presentation-canvas" : ""}${isProjectOverview(id, edition, project) ? " project-overview" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>
+    <header class="story-block scene-heading" data-anchor="intro">
+      ${sharedSlide ? '<img class="slide-brand" src="media/ui/brand-full.svg" alt="Самолет" width="230" height="36">' : ''}
+      <h1>${escaped((id === "X01" ? `${place.name}. ` : "") + copyLine(frame.title, edition))}</h1>
+      ${id === "P01" || scene.custom ? `<p class="company-intro">${escaped(copyLine(scene.custom ? frame.intro || "" : frame.context || scene.context || "", edition))}</p>` : ""}
+      ${material ? `<nav class="scene-links" aria-label="Материалы по проекту">${material}</nav>` : ""}
+    </header>
+    ${artwork ? `<figure class="scene-frame story-block${profile && id === "U09" ? " exact-layout" : ""}" data-anchor="visual" aria-live="polite">${artwork}</figure>` : renderCompanyEvidence()}
+    ${id === "U20" ? renderSelection() : ""}
+    ${id === "P01" ? "" : `<section class="detail story-block" data-anchor="detail">
+      ${scene.gate && edition !== "brand" ? "" : `<p data-scene-context>${livingApproximate ? "<strong>Пример на другой квартире той же комнатности.</strong> " : ""}${escaped((frame.contextPrefix || "") + copyLine(frame.context ?? scene.context ?? "", edition))}</p>`}
+      ${id === "U01" ? '<span id="scene-evidence"></span>' : ""}
+    </section>`}
+  </article>${sharedSlide ? '</div>' : ''}<div class="pointer" aria-hidden="true"></div>`;
+  pointer = stage.querySelector(".pointer");
+  stage.scrollTop = 0;
+  sizeSharedSlide();
+  if (!manager) showStartupReady();
+  window.dispatchEvent(new Event('presenter:frame'));
+}
+
+function applyVisualAccent(index) {
+  if (currentLiving) return;
+  const alternative = projectScenes[currentScene];
+  const scene = alternative || publicStory.scenes[currentScene];
+  const sourceOption = !isProjectOverview(currentScene) && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
+  const option = currentEdition === "brand" && currentProject === demoProject ? brandVisualOption(currentScene, index, sourceOption) : sourceOption;
+  const accent = option ? index : 0;
+  if (currentAccent === accent) return;
+  currentAccent = accent;
+  const originalFrame = alternative || frameFor(scene);
+  const frame = currentEdition === "brand" && currentProject === demoProject ? brandFrameFor(currentScene, originalFrame) : originalFrame;
+  anchor("intro").querySelector("h1").textContent = copyLine(option?.title || frame.title, currentEdition, option?.revisedTitle);
+  anchor("visual").innerHTML = renderArtwork(frame, option);
+  const context = stage.querySelector("[data-scene-context]");
+  if (context) context.textContent = copyLine(option?.context ?? frame.context ?? scene.context ?? "", currentEdition, option?.revisedContext);
+  if (currentScene === "U01") {
+    byId("scene-evidence").innerHTML = option?.topic === "school" ? externalLink("https://t.me/s/school338official/24648?q=%23%D0%92%D0%A1%D0%95%D0%9B%D0%95%D0%9D%D0%9D%D0%90%D0%AF338", "Площадка «Альфа» · школа №338") : "";
+  }
+  window.dispatchEvent(new Event('presenter:frame'));
+}
+
+  function publish() {
+    const living = currentLiving;
+    const accent = living || isProjectOverview(currentScene) ? 0 : accents.get(sceneKey());
+    send({
+      scene: currentScene, position: currentPosition(), point: currentPoint(),
+      ...(edition() && { edition: edition() }),
+      ...(currentProject !== demoProject && { project: currentProject }),
+      ...(living && { living }),
+      ...(currentLivingApproximate && { livingApproximate: true }),
+      ...(accent && { accent }),
+      ...(currentScene === "U20" && catalog ? { catalog } : {})
+    });
+  }
+
+  function showKnownNeeds(){
+    const overview=isProjectOverview(currentScene),box=byId('known-needs');
+    box.hidden=!overview;
+    byId('needs-card').classList.toggle('overview-needs',overview);
+    byId('needs-title').textContent=overview?'Потребности клиента':'Потребности по текущему слайду';
+    const purpose=get('lead-purpose'),children=get('lead-children');
+    const labels=[purpose&&byId('lead-purpose').selectedOptions[0].textContent,
+      purpose==='self'&&children&&({yes:'С детьми',no:'Без детей'})[children],
+      ...criteriaFor(meetingRequest()),...additionalNeeds].map(value=>intakeTopics[value]?.label||value).filter(Boolean);
+    if(get('work')==='yes')labels.push('Место для работы дома');
+    box.replaceChildren(...[...new Set(labels)].map(text=>{const chip=document.createElement('span');chip.className='known-need';chip.textContent=text;return chip;}));
+    byId('known-needs-empty').hidden=!overview||Boolean(labels.length);
+  }
+  function showAuthoredNeeds(doc){
+    const custom=Boolean(publicStory.scenes[currentScene]?.custom),definition=doc.scenes?.['$slide:'+currentScene]?.fields||{},mode=definition.needsMode||'common';
+    byId('needs-card').dataset.needsMode=custom?mode:'common';
+    byId('configure-needs').hidden=!custom;
+    showKnownNeeds();
+    byId('quick-needs').hidden=custom?mode!=='common':isProjectOverview(currentScene)||currentScene==='P04';
+    byId('authored-needs').hidden=!custom||mode!=='question';
+    const options=byId('authored-answers');options.replaceChildren();
+    if(!custom||mode!=='question')return;
+    byId('authored-question').textContent=definition.question||'';
+    for(const[index,label]of [[0,'Пока не уточнили'],...Object.entries(definition).filter(([key,text])=>/^choice-([1-9]|1[0-9]|20)$/.test(key)&&text.trim()).map(([key,text])=>[Number(key.slice(7)),text]).sort((a,b)=>a[0]-b[0])]){
+      const button=document.createElement('button');button.type='button';button.textContent=label;button.dataset.answer=String(index);button.setAttribute('aria-pressed',String(index===(accents.get(sceneKey())||0)));
+      button.addEventListener('click',()=>window.PresenterSlideController.selectChoice(index));options.append(button);
+    }
+  }

@@ -53,6 +53,8 @@ def main():
         frame["points"] = None
         if item.get("fit") in ("contain", "cover"):
             frame["fit"] = item["fit"]
+        if item.get("presentation") == "overview":
+            frame["presentation"] = "overview"
         scenes[identifier] = frame
         cues[identifier] = {"title": item["title"], "cue": "«" + item["context"] + "»",
             "action": item["action"], "outcome": item["outcome"],

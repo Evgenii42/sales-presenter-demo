@@ -421,7 +421,7 @@ function startManager(session, send) {
 
   function publish() {
     const living = currentLiving;
-    const accent = living ? 0 : accents.get(sceneKey());
+    const accent = living || isProjectOverview(currentScene) ? 0 : accents.get(sceneKey());
     send({
       scene: currentScene, position: currentPosition(), point: currentPoint(),
       ...(edition() && { edition: edition() }),
@@ -512,7 +512,7 @@ function startManager(session, send) {
   }
 
   function showVisualControls(id) {
-    const choices = ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
+    const choices = isProjectOverview(id) || ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
     byId("visual-controls").hidden = !choices;
     const options = byId("visual-options");
     options.replaceChildren();
@@ -714,7 +714,7 @@ function startManager(session, send) {
         : admission?.status === "no" ? "Учреждение пока не подтвердило приём" : "Приём нужно уточнить";
       items.push(`<li>${escaped([text, admission?.institution, admission?.intake].filter(Boolean).join(" · "))}</li>`);
     }
-    byId("meeting-summary").hidden = phaseFor(currentScene) < 0;
+    byId("meeting-summary").hidden = phaseFor(currentScene) < 0 || isProjectOverview(currentScene);
     byId("meeting-criteria").innerHTML = items.length ? items.join("") : "<li>Условия ещё уточняются.</li>";
   }
 
@@ -914,9 +914,11 @@ function startManager(session, send) {
       ? brandCueFor(id, originalCue, living) : originalCue;
     const branch = branchSteps.get(id);
     const phase = phaseFor(id);
+    const overview = isProjectOverview(id, edition(), project);
     mouse = undefined;
     byId("manager-mode").textContent = phase < 0 ? "Самолёт · Общая презентация" : `Проект · ${hubProjects[project].name}`;
     renderScene(id, project, living, lifePreview?.approximate, edition());
+    if (overview) accents.set(sceneKey(), 0);
     if(publicStory.scenes[id]?.custom&&!visualContexts[id]?.[(accents.get(sceneKey())||0)-1])accents.set(sceneKey(),0);
     if (id === "U15") accents.set("U15", { sale: 1, rent: 2 }[answers.future] || 0);
     applyVisualAccent(accents.get(sceneKey()));
@@ -983,7 +985,7 @@ function startManager(session, send) {
     if (id === "U19") setCueCopy("cue-action", scene.action, "Сверьте число комнат и верхнюю цену. Согласуйте, что проверите у первой квартиры.");
     showFirstLotCheck(request);
     const sources = byId("cue-sources");
-    sources.hidden = !(id === "U01" || id === "X02" || branch?.branch.id === "F01");
+    sources.hidden = overview || !(id === "U01" || id === "X02" || branch?.branch.id === "F01");
     if (!sources.hidden) {
       const focus = branch?.branch.id === "F01" ? "school" : request.topic;
       const fact = hubCriteria[project]?.[focus];
@@ -1001,11 +1003,11 @@ function startManager(session, send) {
       proof.textContent += condition;
     }
     byId("confirmed").value = notes.get(sceneKey()) || "";
-    byId("confirmed").closest(".answer").hidden = phase < 0 && id !== "P04";
+    byId("confirmed").closest(".answer").hidden = overview || (phase < 0 && id !== "P04");
     byId("back").disabled = route.length === 1;
     byId("back").hidden = Boolean(lifePreview);
     byId("back").textContent = "Назад";
-    byId("jump-to-selection").hidden = Boolean(lifePreview) || project !== demoProject || phase < 1 || id === "U19" || id === "U20";
+    byId("jump-to-selection").hidden = overview || Boolean(lifePreview) || project !== demoProject || phase < 1 || id === "U19" || id === "U20";
     const next = nextFor(id);
     const isSelection = id === "U20" || id === "X05";
     byId("next").hidden = !next && !lifePreview && !isSelection;
@@ -1018,7 +1020,7 @@ function startManager(session, send) {
     else if (id === "U09" && next === "U10") byId("next").textContent = "Показать жизнь дома";
     const skipped = suggestedNext(id);
     const skip = byId("skip-scene");
-    skip.hidden = Boolean(lifePreview) || project !== demoProject || !skipped || (!optionalEpisodes[id] && skipped === next);
+    skip.hidden = overview || Boolean(lifePreview) || project !== demoProject || !skipped || (!optionalEpisodes[id] && skipped === next);
     skip.textContent = optionalEpisodes[id] && skipped === next ? "Пропустить эпизод" : "Дальше по запросу";
     const recommendSkip = !skip.hidden && skipped !== next;
     skip.className = recommendSkip ? "primary" : "secondary";
@@ -1026,20 +1028,20 @@ function startManager(session, send) {
     if (recommendSkip) byId("next").textContent = branch ? "Вернуться к полной истории" : "Показать следующий эпизод";
     byId("intake-fields").hidden = id !== "P04";
     if (id === "P04") showIntake();
-    if (id === "U02" && confirmedTopic) {
+    if (!overview && id === "U02" && confirmedTopic) {
       setCueCopy("cue", "«Покажу, как это влияет на ваш обычный день».");
       setCueCopy("cue-action", "Вернитесь к уже подтверждённой задаче. Уточните только деталь, которая меняет маршрут или планировку.");
       byId("next").textContent = "Далее";
     }
-    if (id === "U03" && (confirmedTopic === "sale" || confirmedTopic === "rent")) {
+    if (!overview && id === "U03" && (confirmedTopic === "sale" || confirmedTopic === "rent")) {
       setCueCopy("cue", "«Возьмём этот вопрос с собой и проверим его, когда дойдём до конкретных вариантов».");
       setCueCopy("cue-action", "Горизонт уже обсудили. Продолжите, если планы не изменились.");
-    } else if (id === "U03" && answers.purpose === "investment") {
+    } else if (!overview && id === "U03" && answers.purpose === "investment") {
       setCueCopy("cue", "«Что важнее для покупки — оценить аренду или будущую продажу?»");
       setCueCopy("cue-action", "Сохраните выбранную задачу для подходящей ветки. Если клиент ещё выбирает, оставьте оба варианта для обсуждения.");
     }
     const isInvestment = answers.purpose === "investment" || Boolean(investmentGoals[answers.purpose]);
-    if (["U03", "U15"].includes(id) && isInvestment) {
+    if (!overview && ["U03", "U15"].includes(id) && isInvestment) {
       setCueCopy("cue", "«Сверим, какие данные нужны вам для решения о покупке».");
       setCueCopy("cue-action", id === "U15" ? "Откройте ветку по основной цели покупки. Сопоставимые предложения дают ориентир на дату проверки."
         : "Подтвердите цель. Подробности можно обсудить после примерки планировки.");
@@ -1047,8 +1049,8 @@ function startManager(session, send) {
     if (id === "U16" && request.budget > 0) {
       setCueCopy("cue", `«За квартиру берём предел ${request.budget.toLocaleString("ru-RU")} ₽. Отдельно проверим, сколько понадобится на въезд».`);
     }
-    byId("household-fields").hidden = id !== "U02";
-    byId("future-fields").hidden = !["U03", "U15"].includes(id) || Boolean(investmentGoals[answers.purpose]);
+    byId("household-fields").hidden = overview || id !== "U02";
+    byId("future-fields").hidden = overview || !["U03", "U15"].includes(id) || Boolean(investmentGoals[answers.purpose]);
     byId("future-title").textContent = isInvestment ? "Цель покупки" : "Дополнительная цель";
     byId("future-label").textContent = isInvestment ? "Какие данные нужны покупателю" : "Что будет важно при переезде";
     byId("future-guide").textContent = isInvestment ? "Выберите, что покупатель хочет проверить в первую очередь."
@@ -1057,7 +1059,7 @@ function startManager(session, send) {
         : "Основной запрос сохраняется. Добавьте проверку, если покупатель подтвердил, что она влияет на выбор.";
     byId("withdraw-future").hidden = branch?.gate !== "U15" || !getAdditionalGoal();
     byId("review-future").hidden = project !== demoProject || !["U19", "U20"].includes(id) || isInvestment;
-    byId("priority-fields").hidden = id !== "U04" && id !== "U19";
+    byId("priority-fields").hidden = overview || (id !== "U04" && id !== "U19");
     byId("catalog-filters").hidden = id !== "U19";
     byId("selection-fields").hidden = id !== "U20";
     if (id === "U20") {
@@ -1078,7 +1080,8 @@ function startManager(session, send) {
     showHubSuggestions();
     showRouteControls(id, project);
     showMeetingSummary();
-    byId("quick-needs").hidden = id === "P04";
+    showKnownNeeds();
+    byId("quick-needs").hidden = overview || id === "P04";
     for (const [quick, source] of [["quick-purpose", "lead-purpose"], ["quick-topic", "lead-topic"], ["quick-children", "lead-children"]]) byId(quick).value = get(source);
     byId("quick-children-row").hidden = get("lead-purpose") !== "self";
     byId("knowledge-context").textContent = `К слайду «${scene.title}»`;
@@ -1088,7 +1091,7 @@ function startManager(session, send) {
     }
     byId("knowledge-card").hidden = !proof.textContent.trim() && sources.hidden;
     byId("manager-notes").hidden = byId("confirmed").closest(".answer").hidden;
-    byId("more-projects").hidden = byId("hub-suggestions").hidden;
+    byId("more-projects").hidden = overview || byId("hub-suggestions").hidden;
     document.dispatchEvent(new CustomEvent("presenter:scene"));
     if (["F01.4", "F02.4"].includes(id)) byId("meeting-summary").open = true;
     tools.scrollTop = keepScroll ? previousToolsScroll : 0;
@@ -1178,6 +1181,7 @@ function startManager(session, send) {
   }
 
   function saveCurrentAnswers() {
+    if (isProjectOverview(currentScene)) return;
     if (currentScene === "U02") {
       answers = { ...answers, children: get("children"), school: get("school"), work: get("work") };
     }
@@ -1359,11 +1363,25 @@ function startManager(session, send) {
   const observer = new ResizeObserver(schedulePublish);
   observer.observe(stage);
   const firstStage=storyStages[0],baseFirstSlides=[...brandContent.navigation[0].scenes],laterOpening=brandContent.navigation[1].scenes;
+  function showKnownNeeds(){
+    const overview=isProjectOverview(currentScene),box=byId('known-needs');
+    box.hidden=!overview;
+    byId('needs-card').classList.toggle('overview-needs',overview);
+    byId('needs-title').textContent=overview?'Потребности клиента':'Потребности по текущему слайду';
+    const purpose=get('lead-purpose'),children=get('lead-children');
+    const labels=[purpose&&byId('lead-purpose').selectedOptions[0].textContent,
+      purpose==='self'&&children&&({yes:'С детьми',no:'Без детей'})[children],
+      ...criteriaFor(meetingRequest()),...additionalNeeds].map(value=>intakeTopics[value]?.label||value).filter(Boolean);
+    if(get('work')==='yes')labels.push('Место для работы дома');
+    box.replaceChildren(...[...new Set(labels)].map(text=>{const chip=document.createElement('span');chip.className='known-need';chip.textContent=text;return chip;}));
+    byId('known-needs-empty').hidden=!overview||Boolean(labels.length);
+  }
   function showAuthoredNeeds(doc){
     const custom=Boolean(publicStory.scenes[currentScene]?.custom),definition=doc.scenes?.['$slide:'+currentScene]?.fields||{},mode=definition.needsMode||'common';
     byId('needs-card').dataset.needsMode=custom?mode:'common';
     byId('configure-needs').hidden=!custom;
-    byId('quick-needs').hidden=custom?mode!=='common':currentScene==='P04';
+    showKnownNeeds();
+    byId('quick-needs').hidden=custom?mode!=='common':isProjectOverview(currentScene)||currentScene==='P04';
     byId('authored-needs').hidden=!custom||mode!=='question';
     const options=byId('authored-answers');options.replaceChildren();
     if(!custom||mode!=='question')return;
