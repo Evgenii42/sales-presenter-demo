@@ -1,0 +1,77 @@
+{
+  "checks": [
+    {
+      "name": "Card caption moves freely within its image",
+      "ok": true
+    },
+    {
+      "name": "Normalized card position is saved",
+      "ok": true
+    },
+    {
+      "name": "Undo restores default caption position",
+      "ok": true
+    },
+    {
+      "name": "Redo restores moved position",
+      "ok": true
+    },
+    {
+      "name": "Moved card caption remains editable",
+      "ok": true
+    },
+    {
+      "name": "Caption can move with the keyboard",
+      "ok": true
+    },
+    {
+      "name": "New caption can target a chosen opening card",
+      "ok": true
+    },
+    {
+      "name": "Additional card caption also moves",
+      "ok": true
+    },
+    {
+      "name": "Linked client receives relative position",
+      "ok": true
+    },
+    {
+      "name": "Drawing tools work on the complete first-stage canvas",
+      "ok": true
+    },
+    {
+      "name": "Position survives reload",
+      "ok": true
+    },
+    {
+      "name": "JSON export contains caption positions",
+      "ok": true
+    },
+    {
+      "name": "Mock publication preserves coordinates",
+      "ok": true
+    },
+    {
+      "name": "Mock token is never saved",
+      "ok": true
+    },
+    {
+      "name": "JSON import restores position on another viewport",
+      "ok": true
+    },
+    {
+      "name": "Hero captions also move away from the top",
+      "ok": true
+    },
+    {
+      "name": "Moved hero caption remains editable",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
