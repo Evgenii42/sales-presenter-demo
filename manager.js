@@ -207,6 +207,7 @@ function startManager(session, send) {
     button.className = "chapter";
     button.dataset.chapter = id;
     button.dataset.storyStage = number;
+    button.title = `Этап ${number}. ${title}. ${detail}`;
     button.innerHTML = `<span class="chapter-number">${String(number).padStart(2, "0")}</span><span><b>${escaped(title)}</b><small>${escaped(detail)}</small></span>`;
     button.addEventListener("click", () => {
       if (phaseFor(id) >= 0 && currentProject !== demoProject) go(projectSceneOrder[phaseFor(id)], currentProject);
@@ -239,6 +240,9 @@ function startManager(session, send) {
   byId("show-actions").hidden = false;
   byId("lead-topic").replaceChildren(new Option("Пока неизвестно или другое", ""),
     ...Object.entries(intakeTopics).map(([id, topic]) => new Option(topic.label, id)));
+  for (const [quick, source] of [["quick-purpose", "lead-purpose"], ["quick-topic", "lead-topic"]]) {
+    byId(quick).replaceChildren(...Array.from(byId(source).options, item => new Option(item.text, item.value)));
+  }
   byId("living-profile").replaceChildren(new Option("Общий сценарий", ""),
     ...Object.entries(livingProfiles).map(([id, profile]) => new Option(profile.label, id)));
 
@@ -330,7 +334,7 @@ function startManager(session, send) {
 
   function nextMain(id) {
     if (id === "U12") return "U16";
-    if (id === "U16") return "U19";
+    if (id === "U16") return "U20";
     const index = order.indexOf(id);
     if (index >= 0) return order[index + 1];
     const fullIndex = managerStory.main.indexOf(id);
@@ -339,7 +343,7 @@ function startManager(session, send) {
 
   function nextFor(id) {
     if (id === "U12") return "U16";
-    if (id === "U16") return "U19";
+    if (id === "U16") return "U20";
     if (Object.hasOwn(projectScenes, id)) return projectSceneOrder[phaseFor(id) + 1];
     const openingIndex = openingOrder.indexOf(id);
     if (openingIndex >= 0) return openingOrder[openingIndex + 1] || order[0];
@@ -886,6 +890,7 @@ function startManager(session, send) {
       updateCatalogLinks(catalog);
     }
     const activeStage = stageForScene(id);
+    byId("scene-menu").open = false;
     chapters.forEach((item, index) => {
       const button = item.firstElementChild;
       if (storyStages[index] === activeStage) button.setAttribute("aria-current", "step");
@@ -896,7 +901,7 @@ function startManager(session, send) {
     const outline = byId("stage-outline");
     outline.hidden = !activeStage;
     if (activeStage) {
-      outline.querySelector("h2").textContent = `${activeStage.number}. ${activeStage.title}${activeStage.optional ? " · дополнительно" : ""}`;
+      outline.querySelector("h2").textContent = `${activeStage.number}. ${activeStage.title}`;
       outline.querySelector("p").textContent = activeStage.goal;
       const steps = outline.querySelector("nav");steps.replaceChildren();
       for (const group of activeStage.groups || [{title:"",scenes:activeStage.scenes}]) {
@@ -923,7 +928,7 @@ function startManager(session, send) {
     byId("run-progress").textContent = branch
       ? `Ветка · ${branch.i + 1}/${branch.branch.scenes.length}`
       : activeStage ? `Этап ${activeStage.number} из 10` : `Сцена ${index + 1} из ${order.length}`;
-    byId("cue-meta").textContent = `Только у менеджера · ${scene.seconds} с`;
+    byId("cue-meta").textContent = `Видит только менеджер · ${scene.seconds} сек`;
     setCueCopy("cue-title", scene.title);
     setCueCopy("cue", scene.cue);
     setCueCopy("cue-action", scene.action, scene.revisedAction);
@@ -968,8 +973,9 @@ function startManager(session, send) {
     byId("next").hidden = !next && !lifePreview && !isSelection;
     byId("next").textContent = {
       P01: "Перейти к вашей задаче", P02: "Выбрать проект", P03: "К планировкам", U02: "Сохранить и далее", U03: "Далее", U16: "К кандидатам", U19: "Открыть подбор",
-      U20: "К кандидатам", X05: "К кандидатам"
+      U20: "К отделке", X05: "К кандидатам"
     }[id] || (branch && branch.i === branch.branch.scenes.length - 1 ? "Вернуться к истории" : "Далее");
+    if (id === "U20" && route.some(step => step.id === "U16")) byId("next").textContent = "К кандидатам";
     if (lifePreview) byId("next").textContent = lifePreview.fromShortlist ? "К списку кандидатов" : "К выбранной планировке";
     else if (id === "U09" && next === "U10") byId("next").textContent = "Показать жизнь дома";
     const skipped = suggestedNext(id);
@@ -993,10 +999,6 @@ function startManager(session, send) {
     } else if (id === "U03" && answers.purpose === "investment") {
       setCueCopy("cue", "«Что важнее для покупки — оценить аренду или будущую продажу?»");
       setCueCopy("cue-action", "Сохраните выбранную задачу для подходящей ветки. Если клиент ещё выбирает, оставьте оба варианта для обсуждения.");
-    }
-    if (id === "U15" && !["sale", "rent"].includes(get("future"))) {
-      setCueCopy("cue", "«Если понадобится переехать, к этому вопросу можно вернуться отдельно».");
-      setCueCopy("cue-action", "Пропустите эпизод, если клиент не поднимал вопрос о продаже или аренде.");
     }
     const isInvestment = answers.purpose === "investment" || Boolean(investmentGoals[answers.purpose]);
     if (["U03", "U15"].includes(id) && isInvestment) {
@@ -1038,6 +1040,18 @@ function startManager(session, send) {
     showHubSuggestions();
     showRouteControls(id, project);
     showMeetingSummary();
+    byId("quick-needs").hidden = id === "P04";
+    for (const [quick, source] of [["quick-purpose", "lead-purpose"], ["quick-topic", "lead-topic"], ["quick-children", "lead-children"]]) byId(quick).value = get(source);
+    byId("quick-children-row").hidden = get("lead-purpose") !== "self";
+    byId("knowledge-context").textContent = `К слайду «${scene.title}»`;
+    const proof = byId("cue-proof");
+    if (proof.textContent.startsWith("Рабочая редакция по материалам пользователя.")) {
+      setCueCopy("cue-proof", originalCue.proof || "");
+    }
+    byId("knowledge-card").hidden = !proof.textContent.trim() && sources.hidden;
+    byId("manager-notes").hidden = byId("confirmed").closest(".answer").hidden;
+    byId("more-projects").hidden = byId("hub-suggestions").hidden;
+    document.dispatchEvent(new CustomEvent("presenter:scene"));
     if (["F01.4", "F02.4"].includes(id)) byId("meeting-summary").open = true;
     tools.scrollTop = keepScroll ? previousToolsScroll : 0;
     if (keepScroll) stage.scrollTop = previousScroll;
@@ -1137,7 +1151,12 @@ function startManager(session, send) {
       back();
       return;
     }
-    if (currentScene === "U20" || currentScene === "X05") {
+    if (currentScene === "U20" && currentProject === demoProject) {
+      if (route.some(step => step.id === "U16")) meetingSelection.focus();
+      else go("U12");
+      return;
+    }
+    if (currentScene === "X05") {
       meetingSelection.focus();
       return;
     }
@@ -1206,6 +1225,14 @@ function startManager(session, send) {
     continueAfterFuture();
   }, options);
   byId("intake-edit").addEventListener("click", () => { intakeEditing = true; showIntake(); }, options);
+  byId("all-needs").addEventListener("click", () => byId("edit-meeting").click(), options);
+  for (const [quick, source] of [["quick-purpose", "lead-purpose"], ["quick-topic", "lead-topic"], ["quick-children", "lead-children"]]) {
+    byId(quick).addEventListener("change", () => {
+      byId(source).value = get(quick);
+      confirmIntake();
+      show(true);
+    }, options);
+  }
   byId("edit-meeting").addEventListener("click", () => {
     intakeEditing = true;
     go("P04", demoProject, undefined, true);

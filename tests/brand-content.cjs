@@ -23,7 +23,7 @@ fs.mkdirSync(results,{recursive:true});
   await page.locator('#lead-purpose').selectOption('self');
   await page.locator('#lead-children').selectOption('yes');
   await page.locator('#lead-topic').selectOption('school');
-  await page.locator('#confirmed').fill('BRAND PRIVATE WORKING NOTE');
+  await page.locator('#manager-notes > summary').click();await page.locator('#confirmed').fill('BRAND PRIVATE WORKING NOTE');
   await page.locator('#next').click();await page.waitForSelector('[data-scene=P02]');check('Company follows intake with the source company card first',await page.locator('.company-evidence article').count()===4);await page.locator('#next').click();await page.locator('#project-hub[open]').waitFor();
   await page.locator('#hub-projects button').first().click();await page.waitForSelector('[data-scene=U01]');
   await page.locator('#presentation-menu summary').first().click();

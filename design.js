@@ -20,10 +20,26 @@
   labelChapters();
   // The account flow can create the chapter buttons after this script loads.
   new MutationObserver(labelChapters).observe(document.getElementById('chapters'), {childList:true});
+  const sceneMenu = document.getElementById('scene-menu');
+  const segmented = ['quick-children', 'lead-children', 'children', 'work'].map(id => {
+    const select = document.getElementById(id);
+    const group = document.createElement('div');group.className='segmented';
+    group.setAttribute('role','group');group.setAttribute('aria-label',document.querySelector(`label[for="${id}"]`).textContent);
+    select.classList.add('sr-only');select.tabIndex=-1;select.after(group);
+    const sync = () => group.querySelectorAll('button').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.value===select.value)));
+    for (const option of select.options) {
+      const button=document.createElement('button');button.type='button';button.textContent=option.value ? option.text : 'Пока не знаю';button.dataset.value=option.value;
+      button.addEventListener('click',()=>{select.value=option.value;select.dispatchEvent(new Event('change',{bubbles:true}));sync();});group.append(button);
+    }
+    select.addEventListener('change',sync);sync();return sync;
+  });
+  document.addEventListener('presenter:scene',()=>segmented.forEach(sync=>sync()));
   document.addEventListener('pointerdown', event => {
+    if (sceneMenu.open && !sceneMenu.contains(event.target)) sceneMenu.open=false;
     if (menu.open && !menu.contains(event.target)) menu.open = false;
   });
   document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && sceneMenu.open) {sceneMenu.open=false;sceneMenu.querySelector('summary').focus();}
     if (event.key === 'Escape' && menu.open) {
       menu.open = false;
       menu.querySelector('summary').focus();

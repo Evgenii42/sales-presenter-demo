@@ -1,0 +1,45 @@
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const target=process.env.PROTOTYPE_URL||'http://127.0.0.1:1321/?demo=1';
+const out=path.resolve(process.env.REFERENCE_RESULT_DIR||'test-results/zhanna-reference-ui');fs.mkdirSync(out,{recursive:true});
+(async()=>{const browser=await chromium.launch(require('./browser-options.cjs')()),checks=[],errors=[];try{
+ const ctx=await browser.newContext({viewport:{width:1440,height:1000}}),p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));
+ const check=(name,ok)=>{checks.push({name,ok});if(!ok)throw Error(name);};
+ await p.goto(target);await p.waitForSelector('[data-scene=P01]');
+ const source=JSON.parse(fs.readFileSync('content/brand-2026-12-01/diagrams/zhanna.json','utf8')).pages[0].cells;
+ const copy=JSON.parse(fs.readFileSync('content/brand-2026-12-01/copy.json','utf8'));
+ const titles=await p.locator('#chapters b').allTextContents();
+ check('All ten titles literally match referenced source cells',titles.length===10&&copy.navigation.every((s,i)=>titles[i]===source.find(c=>c.id===s.titleSourceCell).text));
+ check('Finish is an equal stage with no additional label',!copy.navigation.some(s=>s.optional)&&titles[9]==='Отделка');
+ check('Left column has only cue, conditional knowledge and needs cards',await p.locator('.tools-fields').evaluate(el=>Array.from(el.children).map(e=>e.id||e.className).join('|')==='cue-card|knowledge-card|needs-card'));
+ check('No empty knowledge card at introduction',await p.locator('#knowledge-card').isHidden());
+ check('Scene list is collapsed in header',!await p.locator('#scene-menu').evaluate(el=>el.open));
+ await p.locator('#editor-entry').click();await p.getByRole('textbox',{name:'Код редактирования'}).fill('8378');await p.keyboard.press('Enter');
+ await p.locator('#knowledge-add').click();await p.keyboard.insertText('Тестовая справка менеджеру');await p.keyboard.press('Enter');
+ await p.locator('.editor-toolbar').getByRole('button',{name:'Готово',exact:true}).click();
+ check('Empty knowledge can be added in editor and stays visible after exit',await p.locator('#knowledge-card').isVisible()&&(await p.locator('#cue-proof').innerText())==='Тестовая справка менеджеру');
+ await p.reload();await p.waitForSelector('[data-scene=P01]');
+ check('Added knowledge persists after reload',await p.locator('#knowledge-card').isVisible()&&(await p.locator('#cue-proof').innerText())==='Тестовая справка менеджеру');
+ await p.locator('#chapters [data-story-stage="3"]').click();await p.waitForSelector('[data-scene=U01]');
+ check('Available knowledge is shown',await p.locator('#knowledge-card').isVisible());
+ await p.locator('#knowledge-card>summary').click();check('Knowledge can collapse',!await p.locator('#knowledge-card').evaluate(el=>el.open));
+ await p.locator('#chapters [data-story-stage="4"]').click();await p.waitForSelector('[data-scene=U05]');
+ check('Knowledge collapse survives scene changes',!await p.locator('#knowledge-card').evaluate(el=>el.open));
+ await p.locator('#chapters [data-story-stage="3"]').click();await p.waitForSelector('[data-scene=U01]');
+ await p.locator('#knowledge-card>summary').focus();await p.keyboard.press('Enter');check('Knowledge reopens by keyboard',await p.locator('#knowledge-card').evaluate(el=>el.open));
+ await p.locator('#quick-purpose').selectOption('self');await p.locator('#quick-children-row .segmented button[data-value="yes"]').click();await p.locator('#quick-topic').selectOption('school');
+ check('Compact needs update the authoritative fields without changing scene',await p.locator('#lead-purpose').inputValue()==='self'&&await p.locator('#lead-children').inputValue()==='yes'&&await p.locator('#lead-topic').inputValue()==='school'&&await p.locator('#stage [data-scene]').getAttribute('data-scene')==='U01');
+ await p.locator('#all-needs').click();await p.waitForSelector('[data-scene=P04]');await p.locator('#next').click();await p.waitForSelector('[data-scene=U01]');check('Complete needs return to the previous scene',true);
+ await p.locator('#manager-notes>summary').click();await p.locator('#confirmed').fill('PRIVATE REFERENCE NOTE');
+ const client=await ctx.newPage();await client.goto(new URL(await p.locator('#client-link').getAttribute('href'),p.url()).href);await client.waitForSelector('[data-scene=U01]');
+ check('Client never sees needs controls or private note',await client.locator('#quick-purpose,#confirmed,#cue').count()===0&&!(await client.locator('body').innerText()).includes('PRIVATE REFERENCE NOTE'));
+ await p.locator('#chapters [data-story-stage="9"]').click();await p.waitForSelector('[data-scene=B09]');await p.locator('#scene-menu>summary').click();await p.locator('#stage-outline summary').filter({hasText:'Сравнение'}).click();await p.locator('#stage-outline [data-stage-scene="U20"]').click();await p.waitForSelector('[data-scene=U20]');
+ await p.locator('#next').click();await p.waitForSelector('[data-scene=U12]');check('Selection continues directly to stage 10 finish',await p.locator('#chapters [aria-current]').getAttribute('data-story-stage')==='10');
+ await p.locator('#next').click();await p.waitForSelector('[data-scene=U16]');await p.locator('#next').click();await p.waitForSelector('[data-scene=U20]');check('Finish returns to candidates',true);await p.locator('#next').click();check('Completed finish does not force another finish loop',await p.locator('#stage [data-scene]').getAttribute('data-scene')==='U20');
+ for(const width of [1440,1103,768,390]){
+  await p.setViewportSize({width,height:1000});await p.locator('#chapters [data-story-stage="2"]').click();await p.waitForSelector('[data-scene=P02]');
+  check('Page remains within viewport '+width,await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  check('Need fields fit the card '+width,await p.locator('#quick-needs').evaluate(el=>el.scrollWidth<=el.clientWidth+1));
+  await p.screenshot({path:path.join(out,'manager-company-'+width+'.png')});
+ }
+ check('No runtime errors',errors.length===0);console.log(JSON.stringify({passed:checks.length,errors}));
+}finally{fs.writeFileSync(path.join(out,'verification.json'),JSON.stringify({checks,errors},null,2));await browser.close();}})().catch(e=>{console.error(e);process.exit(1);});

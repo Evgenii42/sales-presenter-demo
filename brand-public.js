@@ -2282,7 +2282,9 @@ const brandContent = {
     "U09",
     "U13",
     "U19",
-    "U20"
+    "U20",
+    "U12",
+    "U16"
   ],
   "phases": [
     [
@@ -2374,29 +2376,33 @@ const brandContent = {
   "navigation": [
     {
       "number": 1,
-      "title": "Знакомство",
-      "detail": "Задача клиента и ход встречи",
+      "title": "Старт истории",
+      "detail": "Ориентируемся в задаче клиента",
       "entry": "P01",
       "scenes": [
         "P01",
         "P04"
       ],
-      "optional": false
+      "optional": false,
+      "titleSourceCell": "CECX07Jpddp6mMRO_vbX-181",
+      "detailSourceCell": "CECX07Jpddp6mMRO_vbX-172"
     },
     {
       "number": 2,
-      "title": "Компания и выбор проекта",
-      "detail": "Опыт компании и подходящий адрес",
+      "title": "Карта проектов + о компании",
+      "detail": "Смотрим многообразие выбора, знакомимся с компанией",
       "entry": "P02",
       "scenes": [
         "P02"
       ],
-      "optional": false
+      "optional": false,
+      "titleSourceCell": "CECX07Jpddp6mMRO_vbX-183",
+      "detailSourceCell": "CECX07Jpddp6mMRO_vbX-173"
     },
     {
       "number": 3,
       "title": "Главное о проекте",
-      "detail": "Концепция и ключевые преимущества",
+      "detail": "Знакомимся с проектом",
       "entry": "U01",
       "scenes": [
         "U01",
@@ -2404,64 +2410,76 @@ const brandContent = {
         "U03",
         "U04"
       ],
-      "optional": false
+      "optional": false,
+      "titleSourceCell": "CECX07Jpddp6mMRO_vbX-175",
+      "detailSourceCell": "CECX07Jpddp6mMRO_vbX-197"
     },
     {
       "number": 4,
       "title": "Маршруты",
-      "detail": "Транспорт и привычные направления",
+      "detail": "Понимаем, насколько удобно жить в локации",
       "entry": "U05",
       "scenes": [
         "U05",
         "U06"
       ],
-      "optional": false
+      "optional": false,
+      "titleSourceCell": "CECX07Jpddp6mMRO_vbX-174",
+      "detailSourceCell": "CECX07Jpddp6mMRO_vbX-182"
     },
     {
       "number": 5,
       "title": "Инфраструктура",
-      "detail": "Повседневные дела рядом с домом",
+      "detail": "Представляем повседневную жизнь",
       "entry": "U07",
       "scenes": [
         "U07"
       ],
-      "optional": false
+      "optional": false,
+      "titleSourceCell": "CECX07Jpddp6mMRO_vbX-198",
+      "detailSourceCell": "CECX07Jpddp6mMRO_vbX-185"
     },
     {
       "number": 6,
       "title": "Окружение и благоустройство",
-      "detail": "Отдых, прогулки и досуг",
+      "detail": "Представляем досуг",
       "entry": "B06",
       "scenes": [
         "B06"
       ],
-      "optional": false
+      "optional": false,
+      "titleSourceCell": "CECX07Jpddp6mMRO_vbX-186",
+      "detailSourceCell": "CECX07Jpddp6mMRO_vbX-177"
     },
     {
       "number": 7,
       "title": "Архитектура и технологии",
-      "detail": "Дом, входы и инженерные решения",
+      "detail": "Убеждаемся в безопасности и надежности",
       "entry": "B07",
       "scenes": [
         "B07",
         "U08"
       ],
-      "optional": false
+      "optional": false,
+      "titleSourceCell": "CECX07Jpddp6mMRO_vbX-187",
+      "detailSourceCell": "CECX07Jpddp6mMRO_vbX-178"
     },
     {
       "number": 8,
-      "title": "Ценность покупки",
-      "detail": "Жизнь сейчас и будущие планы",
+      "title": "Инвест привлекательность",
+      "detail": "Оцениваем ценность покупки",
       "entry": "U15",
       "scenes": [
         "U15"
       ],
-      "optional": false
+      "optional": false,
+      "titleSourceCell": "CECX07Jpddp6mMRO_vbX-184",
+      "detailSourceCell": "CECX07Jpddp6mMRO_vbX-176"
     },
     {
       "number": 9,
-      "title": "Подбор квартиры и покупка",
-      "detail": "Генплан, планировки и следующий шаг",
+      "title": "Подбор",
+      "detail": "Выбираем квартиру и способ покупки",
       "entry": "B09",
       "scenes": [
         "B09",
@@ -2504,18 +2522,22 @@ const brandContent = {
             "U20"
           ]
         }
-      ]
+      ],
+      "titleSourceCell": "CECX07Jpddp6mMRO_vbX-188",
+      "detailSourceCell": "CECX07Jpddp6mMRO_vbX-179"
     },
     {
       "number": 10,
       "title": "Отделка",
-      "detail": "Дополнительный этап по выбранному варианту",
+      "detail": "Варианты отделки с визуализацией основных параметров того или иного вида отделки с УТП и с основными нюансами",
       "entry": "U12",
       "scenes": [
         "U12",
         "U16"
       ],
-      "optional": true
+      "optional": false,
+      "titleSourceCell": "CECX07Jpddp6mMRO_vbX-331",
+      "detailSourceCell": "CECX07Jpddp6mMRO_vbX-332"
     }
   ]
 };

@@ -82,6 +82,11 @@ def main():
     # Functional phases support old project comparisons; explicit navigation owns story order.
     assert set(copy["openingOrder"]).issubset(scenes)
     assert len(copy["navigation"]) == 10
+    primary_cells = {cell['id']: cell for cell in load(PACKAGE / 'diagrams' / 'zhanna.json')['pages'][0]['cells']}
+    for stage in copy['navigation']:
+        assert stage['title'] == primary_cells[stage['titleSourceCell']]['text'], f"Renamed source stage: {stage['number']}"
+        assert stage['detail'] == ' '.join(primary_cells[stage['detailSourceCell']]['text'].split()), stage['number']
+        assert not stage.get('optional'), stage['number']
     assert {s for stage in copy["navigation"] for s in stage["scenes"]} == set(copy["main"] + copy["openingOrder"])
     assert [stage["number"] for stage in copy["navigation"]] == list(range(1, 11))
     assert all(stage["entry"] in stage["scenes"] for stage in copy["navigation"])

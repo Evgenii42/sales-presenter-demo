@@ -45,3 +45,66 @@ button:disabled{opacity:.42;cursor:not-allowed}.secondary{background:#e5f1ff;col
 [data-role=client] .app-identity{max-width:none}
 
 .stage-outline nav>details{width:100%;border:1px solid #e5eaf2;border-radius:12px;padding:8px 10px}.stage-outline nav>details>summary{padding:0;background:transparent;font-size:12px;font-weight:600;color:#34455f;cursor:pointer}.stage-outline nav>details>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+
+/* Manager view follows the supplied reference: cue, knowledge, current needs. */
+.tools-fields{gap:8px;padding-bottom:82px}
+.cue-card,.knowledge-card,.needs-card{padding:20px;border:0;border-radius:24px;background:#fff}
+.cue-card .cue{font-size:17px;line-height:1.35;letter-spacing:-.3px;font-weight:600}
+.cue-card .eyebrow{font-size:11px;padding:4px 7px;margin-bottom:8px}
+.cue-card .manager-action{font-size:13px;line-height:1.4;padding:12px 14px 12px 39px;margin-top:12px;border-radius:12px}
+.manager-action::before{left:12px;top:11px;width:19px;height:19px;background-size:19px}
+.knowledge-card h2,.needs-header h2{font-size:17px;font-weight:600;letter-spacing:-.3px;margin:0}
+.knowledge-context{font-size:12px;margin:10px 0;color:#575972}
+.knowledge-card #cue-proof{font-size:13px;line-height:1.45;padding:0 0 0 34px;background-size:24px}
+.knowledge-card .cue-sources{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.knowledge-card .cue-sources a{font-size:12px}
+.knowledge-card>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none}
+.knowledge-card>summary::-webkit-details-marker{display:none}
+.knowledge-card>summary::after{content:"⌄";font-size:18px;color:#73758c}
+.knowledge-card[open]>summary::after{transform:rotate(180deg)}
+.knowledge-empty{font-size:12px}
+.needs-card{min-width:0}
+.needs-header{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px}
+.needs-header .secondary{font-size:11px;min-height:32px;padding:8px 12px;flex-shrink:0}
+.quick-needs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quick-needs>div{min-width:0}
+.quick-needs label{display:block;font-size:11px;margin-bottom:6px}
+.quick-needs select{width:100%;border:0;border-radius:10px;padding:9px 10px;min-height:36px;background:#f0f1f4;font-size:12px;color:#202028}
+.segmented{display:flex;gap:5px}
+.segmented button{background:#f0f1f4;color:#202028;border:1px solid transparent;border-radius:10px;min-height:36px;padding:7px 10px;flex:1;font-size:12px;white-space:nowrap}
+.segmented button[aria-pressed=true]{background:#e5f1ff;border-color:#94c7ff;color:#007bfc}
+.quick-needs select.sr-only,.needs-card select.sr-only{width:1px!important;min-width:0!important;height:1px!important;min-height:0!important;padding:0!important;margin:0!important;border:0!important}
+.needs-card .catalog-filters,.needs-card .visual-controls,.needs-card #branch-options,.needs-card .hub-suggestions,.needs-card .answer{background:transparent;border:0;border-radius:0;padding:14px 0 0;margin:0;box-shadow:none}
+.needs-card fieldset legend{float:none;font-size:13px;letter-spacing:0;margin:0 0 10px;padding:0;font-weight:600}
+.needs-card fieldset label{font-size:11px}
+.needs-card fieldset input:not([type=checkbox]),.needs-card fieldset select{min-height:36px;font-size:12px;padding:9px 10px;margin-bottom:8px;border-radius:10px}
+.needs-card .footnote,.needs-card .manager-outcome{font-size:12px}
+.needs-card .intake-fields{padding-top:0}
+.needs-card .intake-fields legend,.needs-card .intake-preview,.needs-card .intake-fields>.tailoring,.needs-card .intake-fields>.footnote{display:none}
+.needs-card #intake-topic{grid-column:auto}
+.needs-card .visual-controls{padding-top:16px}
+.needs-card .visual-controls .footnote{display:none}
+.needs-card .visual-options{gap:6px}
+.needs-card .visual-option{font-size:12px;min-height:32px;padding:7px 12px}
+.needs-card .branch-option{padding:10px 12px;border-radius:12px;min-height:36px;font-size:13px}
+.needs-card .branch-option small{font-size:11px}
+.needs-card #branch-options .eyebrow{font-size:12px;color:#575972}
+.needs-disclosure,.needs-card>#meeting-summary{border-top:1px solid #eceef3!important;margin-top:14px!important;padding-top:12px!important}
+.needs-disclosure>summary,.needs-card>#meeting-summary>summary{font-size:12px;font-weight:500;cursor:pointer;color:#007bfc}
+.needs-card .answer label{display:none}
+.needs-card .answer textarea{font-size:12px;min-height:70px}
+.controls{padding:5px;bottom:8px;border:0;box-shadow:none;gap:4px}
+.controls button{min-height:36px;padding:9px 20px;font-size:12px;min-width:125px}
+.controls #skip-scene,.controls #jump-to-selection{min-height:28px;font-size:11px;padding:5px 10px}
+.scene-menu{position:relative}
+.scene-menu>summary{list-style:none;cursor:pointer;font-size:22px}
+.scene-menu>summary::-webkit-details-marker{display:none}
+.scene-menu .stage-outline{position:absolute;top:calc(100% + 12px);right:0;width:360px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 130px);overflow:auto;border:1px solid #e4e6ed;box-shadow:0 16px 70px #20202824;z-index:6}
+.scene-menu .stage-outline h2{font-size:14px}
+.scene-menu .stage-outline p{font-size:12px}
+.top-navigation .steps>li{flex-basis:185px}
+.top-navigation .chapter b{font-size:12px;font-weight:500;line-height:15px}
+.top-navigation .chapter small{font-size:10px;line-height:12px}
+@media(max-width:1300px){.cue-card,.knowledge-card,.needs-card{padding:16px}.cue-card .cue{font-size:15px}.knowledge-card h2,.needs-header h2{font-size:15px}.needs-header{gap:8px}.needs-header .secondary{padding:7px 10px;font-size:10px}.quick-needs{gap:10px}.segmented button{padding-inline:7px;font-size:11px}}
+@media(max-width:1000px){.needs-header{flex-wrap:wrap}.quick-needs{grid-template-columns:1fr}.scene-menu .stage-outline{position:fixed;right:12px;top:76px}}
+@media(max-width:680px){.quick-needs{grid-template-columns:1fr 1fr}.needs-header{flex-wrap:nowrap}.controls{max-width:calc(100% - 16px)}.controls button{min-width:105px}.scene-menu .stage-outline{top:68px}.segmented{flex-wrap:wrap}.segmented button{white-space:normal}}

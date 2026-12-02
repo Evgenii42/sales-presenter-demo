@@ -5,35 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Самолёт · Панель менеджера</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="show.css?v=0.14.0">
-  <link rel="stylesheet" href="design.css?v=0.14.0">
-  <link rel="stylesheet" href="editor.css?v=0.14.0">
-  <script src="startup.js?v=0.14.0" defer></script>
-  <script src="network-config.js?v=0.14.0" defer></script>
-  <script src="catalog-share.js?v=0.14.0" defer></script>
-  <script src="story-public.js?v=0.14.0" defer></script>
-  <script src="projects.js?v=0.14.0" defer></script>
-  <script src="audience-story.js?v=0.14.0" defer></script>
-  <script src="eco-layouts.js?v=0.14.0" defer></script>
-  <script src="living-scenes.js?v=0.14.0" defer></script>
-  <script src="visual-context.js?v=0.14.0" defer></script>
-  <script src="story-manager.js?v=0.14.0" defer></script>
-  <script src="kimi-copy.js?v=0.14.0" defer></script>
-  <script src="kimi-manager-copy.js?v=0.14.0" defer></script>
-  <script src="revised-copy.js?v=0.14.0" defer></script>
-  <script src="gemini-copy.js?v=0.14.0" defer></script>
-  <script src="gemini-manager-copy.js?v=0.14.0" defer></script>
-  <script src="deepseek-copy.js?v=0.14.0" defer></script>
-  <script src="deepseek-manager-copy.js?v=0.14.0" defer></script>
-  <script src="brand-public.js?v=0.14.0" defer></script>
-  <script src="brand-manager.js?v=0.14.0" defer></script>
-  <script src="show.js?v=0.14.0" defer></script>
-  <script src="route-planner.js?v=0.14.0" defer></script>
-  <script src="meeting-selection.js?v=0.14.0" defer></script>
-  <script src="manager.js?v=0.14.0" defer></script>
-  <script src="design.js?v=0.14.0" defer></script>
-  <script src="editor-images.js?v=0.14.0" defer></script>
-  <script src="editor.js?v=0.14.0" defer></script>
+  <link rel="stylesheet" href="show.css?v=0.15.0">
+  <link rel="stylesheet" href="design.css?v=0.15.0">
+  <link rel="stylesheet" href="editor.css?v=0.15.0">
+  <script src="startup.js?v=0.15.0" defer></script>
+  <script src="network-config.js?v=0.15.0" defer></script>
+  <script src="catalog-share.js?v=0.15.0" defer></script>
+  <script src="story-public.js?v=0.15.0" defer></script>
+  <script src="projects.js?v=0.15.0" defer></script>
+  <script src="audience-story.js?v=0.15.0" defer></script>
+  <script src="eco-layouts.js?v=0.15.0" defer></script>
+  <script src="living-scenes.js?v=0.15.0" defer></script>
+  <script src="visual-context.js?v=0.15.0" defer></script>
+  <script src="story-manager.js?v=0.15.0" defer></script>
+  <script src="kimi-copy.js?v=0.15.0" defer></script>
+  <script src="kimi-manager-copy.js?v=0.15.0" defer></script>
+  <script src="revised-copy.js?v=0.15.0" defer></script>
+  <script src="gemini-copy.js?v=0.15.0" defer></script>
+  <script src="gemini-manager-copy.js?v=0.15.0" defer></script>
+  <script src="deepseek-copy.js?v=0.15.0" defer></script>
+  <script src="deepseek-manager-copy.js?v=0.15.0" defer></script>
+  <script src="brand-public.js?v=0.15.0" defer></script>
+  <script src="brand-manager.js?v=0.15.0" defer></script>
+  <script src="show.js?v=0.15.0" defer></script>
+  <script src="route-planner.js?v=0.15.0" defer></script>
+  <script src="meeting-selection.js?v=0.15.0" defer></script>
+  <script src="manager.js?v=0.15.0" defer></script>
+  <script src="design.js?v=0.15.0" defer></script>
+  <script src="editor-images.js?v=0.15.0" defer></script>
+  <script src="editor.js?v=0.15.0" defer></script>
 </head>
 <body data-role="manager">
   <section id="startup-notice" class="startup-notice" aria-label="Загрузка показа">
@@ -64,6 +64,7 @@
 
       <button id="sign-out" type="button" hidden>Завершить показ и выйти</button>
 <div id="rehearsal-slot"></div></div></details>
+      <details id="scene-menu" class="scene-menu"><summary class="icon-button" title="Экраны текущего этапа" aria-label="Экраны текущего этапа">☷</summary><section id="stage-outline" class="stage-outline" hidden><h2></h2><p></p><nav aria-label="Экраны текущего этапа"></nav></section></details>
       <button id="open-hub" class="icon-button" title="Проекты под запрос клиента" aria-label="Проекты под запрос клиента" type="button" hidden><img src="media/ui/projects.svg" alt="" width="16" height="16"></button>
       <a id="client-link" class="button icon-button" title="Открыть клиентский экран" aria-label="Открыть клиентский экран" target="_blank" rel="noopener"><img src="media/ui/presentation.svg" alt="" width="16" height="16"></a>
     </div>
@@ -133,17 +134,23 @@
       <section class="client-preview" aria-label="Предпросмотр клиентского экрана"><span class="audience-label">Видит клиент</span><section id="stage" class="stage" aria-label="Общий кадр"></section></section>
       <aside class="tools" aria-label="Рабочая панель">
         <div class="tools-fields">
-          <section id="stage-outline" class="stage-outline" hidden><h2></h2><p></p><nav aria-label="Экраны текущего этапа"></nav></section>
           <div class="cue-card">
             <p id="cue-meta" class="eyebrow">Только у менеджера</p>
-            <h2 id="cue-title"></h2>
+            <h2 id="cue-title" class="sr-only"></h2>
             <p id="cue" class="cue"></p>
             <p id="cue-action" class="manager-action"></p>
-            <p id="cue-outcome" class="manager-outcome"></p>
+            <p id="cue-outcome" class="sr-only"></p>
 
           </div>
-          <section class="knowledge-card" aria-labelledby="knowledge-title"><h2 id="knowledge-title">Справка по текущему слайду</h2>            <p id="cue-proof" class="footnote"></p>
-            <div id="cue-sources" class="cue-sources" hidden></div><p class="knowledge-empty">Источники и условия проверки появятся здесь по ходу истории.</p></section>
+          <details id="knowledge-card" class="knowledge-card" aria-labelledby="knowledge-title" open hidden><summary><h2 id="knowledge-title">Справка из базы знаний</h2></summary><p id="knowledge-context" class="knowledge-context"></p>            <p id="cue-proof" class="footnote"></p>
+            <button id="knowledge-add" type="button" class="secondary knowledge-add">Добавить справку</button><div id="cue-sources" class="cue-sources" hidden></div></details>
+          <section id="needs-card" class="needs-card" aria-labelledby="needs-title">
+            <header class="needs-header"><h2 id="needs-title">Потребности по текущему слайду</h2><button id="all-needs" type="button" class="secondary">Уточнить все потребности</button></header>
+            <div id="quick-needs" class="quick-needs">
+              <div><label for="quick-purpose">Для кого выбираете квартиру?</label><select id="quick-purpose"></select></div>
+              <div id="quick-children-row"><label for="quick-children">Дети будут жить с вами?</label><select id="quick-children"><option value="yes">Да</option><option value="no">Нет</option><option value="">Пока не знаю</option></select></div>
+              <div><label for="quick-topic">Что сильнее всего повлияет на выбор?</label><select id="quick-topic"></select></div>
+            </div>
           <details id="meeting-summary" class="catalog-filters" hidden>
             <summary>Запрос и проверки</summary>
             <ul id="meeting-criteria" class="check-list"></ul>
@@ -320,7 +327,7 @@
             <input id="priority" type="text" maxlength="180" placeholder="Например, путь от входа без ступеней">
           </fieldset>
           <div id="branch-options" class="branch-options" hidden></div>
-          <section id="hub-suggestions" class="hub-suggestions" aria-label="Проекты для сравнения" hidden></section>
+          <details id="more-projects" class="needs-disclosure" hidden><summary>Другие подходящие проекты</summary><section id="hub-suggestions" class="hub-suggestions" aria-label="Проекты для сравнения" hidden></section></details>
           <p id="first-lot-check" class="manager-outcome" hidden></p>
           <fieldset id="catalog-filters" class="catalog-filters" hidden>
             <legend>Согласованные параметры</legend>
@@ -381,10 +388,11 @@
             <input id="follow-up-note" maxlength="180" placeholder="Например, подтвердить дату ключей по кандидату">
             <p id="follow-up-status" class="footnote" aria-live="polite"></p>
           </section>
-          <div class="answer">
+          <details id="manager-notes" class="needs-disclosure"><summary>Заметка по слайду</summary><div class="answer">
             <label for="confirmed">Ответ клиента · только у менеджера</label>
             <textarea id="confirmed" rows="4" placeholder="Запишите ответ словами клиента"></textarea>
-          </div>
+          </div></details>
+          </section>
         </div>
         <div class="controls">
           <button id="next" type="button" class="primary">Далее</button>

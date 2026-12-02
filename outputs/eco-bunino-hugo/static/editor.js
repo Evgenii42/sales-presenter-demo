@@ -144,10 +144,11 @@
     stageEl.querySelectorAll('.company-evidence-copy').forEach((card,i)=>{card.dataset.editorCardIndex ||= String(i);const id=card.dataset.editorCardIndex;add(card.querySelector('h2'),`evidence-title-${id}`);add(card.querySelector('p:not(.scene-label)'),`evidence-text-${id}`);});
     if(isManager){
       for(const id of ['cue-title','cue','cue-action','cue-outcome','cue-proof','visual-guide','future-guide','intake-title'])add(document.getElementById(id),`manager-${id}`);
+      add(document.getElementById('knowledge-title'),'manager-label-knowledge-card-0');
       document.querySelectorAll('.tools-fields>*').forEach((block,index)=>{
         const blockId=block.id||block.classList[0]||`block-${index}`;
         block.querySelectorAll('h2,legend,summary,label').forEach((node,i)=>{
-          if(![...fields.values()].some(desc=>desc.node===node))add(node,`manager-label-${blockId}-${i}`);
+          if(!node.querySelector('h2,legend,summary,label')&&![...fields.values()].some(desc=>desc.node===node))add(node,`manager-label-${blockId}-${i}`);
         });
       });
       document.querySelectorAll('#chapters .chapter').forEach(button=>{
@@ -267,6 +268,10 @@
         const text=Object.hasOwn(source,id)?source[id]:desc.original;
         if(desc.node.textContent!==text)desc.node.textContent=text;
         desc.applied=text;
+      }
+      if(isManager){
+        const knowledge=document.getElementById('knowledge-card'),proof=document.getElementById('cue-proof');
+        knowledge.hidden=!enabled&&!proof.textContent.trim()&&document.getElementById('cue-sources').hidden;
       }
       for(const target of imageTools.targets(stageEl)){
         const image=value.images[target.id],src=image?(imageCache.get(image.src)||image.src):target.node.dataset.editorOriginalSrc;
@@ -457,7 +462,7 @@
     });
     dialog.classList.add('editor-image-dialog');dialog.querySelector('.dialog-actions .primary').textContent='Заменить';
   }
-  function enable(){enabled=true;document.body.classList.add('editor-on');toolbar.hidden=false;chooseTool('select');reconcile();report('Режим правок. Двойной щелчок по тексту; рисунки создаются на изображении. Код 8378 — переключатель прототипа, не защита доступа.');}
+  function enable(){enabled=true;document.body.classList.add('editor-on');const knowledge=document.getElementById('knowledge-card');if(knowledge?.hidden)knowledge.open=true;toolbar.hidden=false;chooseTool('select');reconcile();report('Режим правок. Двойной щелчок по тексту; рисунки создаются на изображении. Код 8378 — переключатель прототипа, не защита доступа.');}
   function buildUI(){
     const entry=element('button',{id:'editor-entry',type:'button',class:'editor-entry',title:'Редактировать прототип','aria-label':'Открыть режим редактирования'},'✎');
     entry.onclick=()=>{if(enabled)return;modal('Режим редактирования',body=>{body.append(element('label',{},'Код прототипа'));body.append(element('input',{type:'password',inputmode:'numeric',maxlength:4,autocomplete:'off','aria-label':'Код редактирования'}));body.append(element('p',{},'Правки сначала сохраняются в этом браузере. Общая публикация требует доступа к GitHub.'));},body=>{if(body.querySelector('input').value!=='8378')throw Error('Неверный код.');enable();});};document.body.append(entry);
@@ -486,6 +491,11 @@
   if(isManager){
     try{const saved=JSON.parse(localStorage.getItem(storageKey)||localStorage.getItem('samolet.presenter.edits.v1')||'null');if(saved){for(const [src,dataUrl]of Object.entries(saved.assets||{}))imageCache.set(src,imageTools.validate({src,dataUrl}).dataUrl);for(const group of ['scenes','layout'])for(const [key,entry]of Object.entries(saved[group]||{})){const normalized={};for(const side of ['before','after']){if(entry[side]===null)normalized[side]=null;else{const doc=emptyDoc();doc[group][key]=entry[side];normalized[side]=imageTools.ingest(validateDoc(doc),imageCache)[group][key];}}drafts[group][key]=normalized;}}}catch(_){drafts={scenes:{},layout:{}};imageCache.clear();}
     buildUI();
+    document.getElementById('knowledge-add')?.addEventListener('click',()=>{
+      if(!enabled)return;
+      chooseTool('select');
+      editNative(document.getElementById('cue-proof'));
+    });
     // Manager controllers update cues after changing the public frame.
     const cueObserver=new MutationObserver(()=>schedule());
     document.querySelectorAll('#cue,#cue-action,#cue-title,#cue-proof').forEach(node=>cueObserver.observe(node,{childList:true,characterData:true,subtree:true}));
