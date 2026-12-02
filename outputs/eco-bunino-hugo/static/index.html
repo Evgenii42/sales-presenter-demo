@@ -5,35 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Самолёт · Панель менеджера</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="show.css?v=0.18.1">
-  <link rel="stylesheet" href="design.css?v=0.18.1">
-  <link rel="stylesheet" href="editor.css?v=0.18.1">
-  <script src="startup.js?v=0.18.1" defer></script>
-  <script src="network-config.js?v=0.18.1" defer></script>
-  <script src="catalog-share.js?v=0.18.1" defer></script>
-  <script src="story-public.js?v=0.18.1" defer></script>
-  <script src="projects.js?v=0.18.1" defer></script>
-  <script src="audience-story.js?v=0.18.1" defer></script>
-  <script src="eco-layouts.js?v=0.18.1" defer></script>
-  <script src="living-scenes.js?v=0.18.1" defer></script>
-  <script src="visual-context.js?v=0.18.1" defer></script>
-  <script src="story-manager.js?v=0.18.1" defer></script>
-  <script src="kimi-copy.js?v=0.18.1" defer></script>
-  <script src="kimi-manager-copy.js?v=0.18.1" defer></script>
-  <script src="revised-copy.js?v=0.18.1" defer></script>
-  <script src="gemini-copy.js?v=0.18.1" defer></script>
-  <script src="gemini-manager-copy.js?v=0.18.1" defer></script>
-  <script src="deepseek-copy.js?v=0.18.1" defer></script>
-  <script src="deepseek-manager-copy.js?v=0.18.1" defer></script>
-  <script src="brand-public.js?v=0.18.1" defer></script>
-  <script src="brand-manager.js?v=0.18.1" defer></script>
-  <script src="show.js?v=0.18.1" defer></script>
-  <script src="route-planner.js?v=0.18.1" defer></script>
-  <script src="meeting-selection.js?v=0.18.1" defer></script>
-  <script src="manager.js?v=0.18.1" defer></script>
-  <script src="design.js?v=0.18.1" defer></script>
-  <script src="editor-images.js?v=0.18.1" defer></script>
-  <script src="editor.js?v=0.18.1" defer></script>
+  <link rel="stylesheet" href="show.css?v=0.19.0">
+  <link rel="stylesheet" href="design.css?v=0.19.0">
+  <link rel="stylesheet" href="editor.css?v=0.19.0">
+  <script src="startup.js?v=0.19.0" defer></script>
+  <script src="network-config.js?v=0.19.0" defer></script>
+  <script src="catalog-share.js?v=0.19.0" defer></script>
+  <script src="story-public.js?v=0.19.0" defer></script>
+  <script src="projects.js?v=0.19.0" defer></script>
+  <script src="audience-story.js?v=0.19.0" defer></script>
+  <script src="eco-layouts.js?v=0.19.0" defer></script>
+  <script src="living-scenes.js?v=0.19.0" defer></script>
+  <script src="visual-context.js?v=0.19.0" defer></script>
+  <script src="story-manager.js?v=0.19.0" defer></script>
+  <script src="kimi-copy.js?v=0.19.0" defer></script>
+  <script src="kimi-manager-copy.js?v=0.19.0" defer></script>
+  <script src="revised-copy.js?v=0.19.0" defer></script>
+  <script src="gemini-copy.js?v=0.19.0" defer></script>
+  <script src="gemini-manager-copy.js?v=0.19.0" defer></script>
+  <script src="deepseek-copy.js?v=0.19.0" defer></script>
+  <script src="deepseek-manager-copy.js?v=0.19.0" defer></script>
+  <script src="brand-public.js?v=0.19.0" defer></script>
+  <script src="brand-manager.js?v=0.19.0" defer></script>
+  <script src="show.js?v=0.19.0" defer></script>
+  <script src="route-planner.js?v=0.19.0" defer></script>
+  <script src="meeting-selection.js?v=0.19.0" defer></script>
+  <script src="manager.js?v=0.19.0" defer></script>
+  <script src="design.js?v=0.19.0" defer></script>
+  <script src="editor-images.js?v=0.19.0" defer></script>
+  <script src="editor.js?v=0.19.0" defer></script>
 </head>
 <body data-role="manager">
   <section id="startup-notice" class="startup-notice" aria-label="Загрузка показа">
@@ -107,6 +107,8 @@
             <button id="knowledge-add" type="button" class="secondary knowledge-add">Добавить справку</button><div id="cue-sources" class="cue-sources" hidden></div></details>
           <section id="needs-card" class="needs-card" aria-labelledby="needs-title">
             <header class="needs-header"><h2 id="needs-title">Потребности по текущему слайду</h2><button id="all-needs" type="button" class="secondary">Уточнить все потребности</button></header>
+            <div id="authored-needs" hidden><h3 id="authored-question"></h3><div id="authored-answers" class="authored-answers"></div></div>
+            <button id="configure-needs" class="secondary configure-needs" type="button" hidden>Настроить потребности</button>
             <div id="quick-needs" class="quick-needs">
               <div><label for="quick-purpose">Для кого выбираете квартиру?</label><select id="quick-purpose"></select></div>
               <div id="quick-children-row"><label for="quick-children">Дети будут жить с вами?</label><select id="quick-children"><option value="yes">Да</option><option value="no">Нет</option><option value="">Пока не знаю</option></select></div>

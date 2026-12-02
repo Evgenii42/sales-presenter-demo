@@ -16,7 +16,7 @@ function syncCustomSlides(doc) {
   const definitions=Object.entries(doc.scenes||{}).filter(([key])=>key.startsWith('$slide:'));
   const desired=new Set(definitions.map(([key])=>key.slice(7)));
   for(const id of registeredCustomSlides)if(!desired.has(id)){
-    delete publicStory.scenes[id];delete audienceScenes[id];delete audienceArt['custom-'+id];delete brandContent.scenes[id];delete publicStory.scenePhases[id];
+    delete publicStory.scenes[id];delete audienceScenes[id];delete audienceArt['custom-'+id];delete brandContent.scenes[id];delete publicStory.scenePhases[id];delete visualContexts[id];
     if(typeof managerStory!=='undefined'){delete managerStory.scenes[id];delete brandManagerContent.scenes[id];}
     registeredCustomSlides.delete(id);
   }
@@ -25,6 +25,7 @@ function syncCustomSlides(doc) {
     const image=record.images?.hero||{src:'media/ui/brand-full.svg',fit:'contain'};
     audienceArt[artwork]={file:image.src.replace(/^media\//,''),alt:'Самолет'};
     publicStory.scenes[id]={id,custom:true};publicStory.scenePhases[id]=-1;
+    visualContexts[id]=Array.from({length:20},(_,i)=>record.fields.needsMode==='question'&&record.fields['choice-'+(i+1)]?.trim()?{control:record.fields['choice-'+(i+1)],step:1,points:null}:null);
     audienceScenes[id]=[title,artwork,[]];
     brandContent.scenes[id]={title,context,artwork,captions:[],points:null,fit:image.fit};
     if(typeof managerStory!=='undefined'){

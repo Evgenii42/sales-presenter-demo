@@ -511,7 +511,7 @@ function startManager(session, send) {
   }
 
   function showVisualControls(id) {
-    const choices = ["P04", "U15"].includes(id) || currentLiving ? undefined : visualContexts[id];
+    const choices = ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
     byId("visual-controls").hidden = !choices;
     const options = byId("visual-options");
     options.replaceChildren();
@@ -915,6 +915,7 @@ function startManager(session, send) {
     mouse = undefined;
     byId("manager-mode").textContent = phase < 0 ? "Самолёт · Общая презентация" : `Проект · ${hubProjects[project].name}`;
     renderScene(id, project, living, lifePreview?.approximate, edition());
+    if(publicStory.scenes[id]?.custom&&!visualContexts[id]?.[(accents.get(sceneKey())||0)-1])accents.set(sceneKey(),0);
     if (id === "U15") accents.set("U15", { sale: 1, rent: 2 }[answers.future] || 0);
     applyVisualAccent(accents.get(sceneKey()));
     if (id === "U20") {
@@ -1360,10 +1361,24 @@ function startManager(session, send) {
   const observer = new ResizeObserver(schedulePublish);
   observer.observe(stage);
   const firstStage=storyStages[0],baseFirstSlides=[...brandContent.navigation[0].scenes],laterOpening=brandContent.navigation[1].scenes;
+  function showAuthoredNeeds(doc){
+    const custom=Boolean(publicStory.scenes[currentScene]?.custom),definition=doc.scenes?.['$slide:'+currentScene]?.fields||{},mode=definition.needsMode||'common';
+    byId('needs-card').dataset.needsMode=custom?mode:'common';
+    byId('configure-needs').hidden=!custom;
+    byId('quick-needs').hidden=custom?mode!=='common':currentScene==='P04';
+    byId('authored-needs').hidden=!custom||mode!=='question';
+    const options=byId('authored-answers');options.replaceChildren();
+    if(!custom||mode!=='question')return;
+    byId('authored-question').textContent=definition.question||'';
+    for(const[index,label]of [[0,'Пока не уточнили'],...Object.entries(definition).filter(([key,text])=>/^choice-([1-9]|1[0-9]|20)$/.test(key)&&text.trim()).map(([key,text])=>[Number(key.slice(7)),text]).sort((a,b)=>a[0]-b[0])]){
+      const button=document.createElement('button');button.type='button';button.textContent=label;button.dataset.answer=String(index);button.setAttribute('aria-pressed',String(index===(accents.get(sceneKey())||0)));
+      button.addEventListener('click',()=>window.PresenterSlideController.selectChoice(index));options.append(button);
+    }
+  }
   let firstSlidesSignature=JSON.stringify([[],[]]);
   const slideTitle=(id,doc)=>{
     for(const[key,record]of Object.entries(doc.scenes||{})){
-      try{const parts=JSON.parse(key);if(Array.isArray(parts)&&parts[0]===demoProject&&parts[1]===id&&parts[2]==='brand'&&Object.hasOwn(record.fields||{},'title'))return record.fields.title||'Без названия';}catch(_){}
+      try{const parts=JSON.parse(key);if(Array.isArray(parts)&&parts[0]===demoProject&&parts[1]===id&&parts[2]==='brand'&&(!id.startsWith('C-')||parts[4]===0)&&Object.hasOwn(record.fields||{},'title'))return record.fields.title||'Без названия';}catch(_){}
     }
     return brandContent.scenes[id]?.title||'Новый слайд';
   };
@@ -1380,10 +1395,12 @@ function startManager(session, send) {
       if(route?.length){
         if(invalid(currentScene)){const next=slides[Math.max(0,Math.min(oldIndex,slides.length-1))]||openingOrder[0]||order[0];route=[{id:next,project:demoProject}];}
         else route=route.filter(step=>!invalid(step.id));
+        if(publicStory.scenes[currentScene]?.custom)currentScene=undefined;
         show(true);
       }
     },
-    refreshTitles(doc){if(stageForScene(currentScene)?.number!==1)return;for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
+    refreshTitles(doc){showAuthoredNeeds(doc);if(stageForScene(currentScene)?.number!==1)return;for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
+    selectChoice(index){if(!publicStory.scenes[currentScene]?.custom)return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;accents.set(sceneKey(),index);show(true);},
     after(){return firstStage.scenes.includes(currentScene)?currentScene:firstStage.scenes.at(-1)||'';},
     open(id){if(firstStage.scenes.includes(id))go(id,demoProject);},
     canDelete(){return firstStage.scenes.includes(currentScene);}
