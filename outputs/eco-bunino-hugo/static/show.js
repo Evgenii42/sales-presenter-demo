@@ -216,7 +216,7 @@ function renderScene(id, project = demoProject, living = "", approximate = false
     clientMode.textContent = phase < 0 ? "" : place.name;
     document.title = phase < 0 ? "Самолёт" : `Самолёт · ${place.name}`;
   }
-  const sharedSlide=(id === "P01" || scene.custom) && edition === "brand";
+  const sharedSlide=(id === "P01" || id === "P02" || scene.custom) && edition === "brand";
   document.body.classList.toggle("shared-slide",sharedSlide);
   stage.classList.toggle("shared-slide-viewport",sharedSlide);
   stage.innerHTML = `${sharedSlide ? '<div class="presentation-surface">' : ''}<article class="story eco-story${id === "P01" ? " company-cover" : ""}${sharedSlide ? " presentation-canvas" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>

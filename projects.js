@@ -1,10 +1,10 @@
 const demoProject = "eko-bunino";
 
 const hubProjects = {
-  [demoProject]: { name: "Эко Бунино", area: "Новая Москва · проспект Куприна", page: publicStory.projectPage },
-  alhimovo: { name: "Алхимово", area: "Новая Москва · Щербинка", page: "https://samolet.ru/project/alhimovo/" },
-  ostafevo: { name: "Остафьево", area: "Новая Москва · Щербинка", page: "https://samolet.ru/project/ostafevo/" },
-  "prigorod-lesnoe": { name: "Пригород Лесное", area: "Московская область · Ленинский округ", page: "https://samolet.ru/project/prigorod-lesnoe/" }
+  [demoProject]: { name: "Эко Бунино", region:"moscow", area: "Новая Москва · проспект Куприна", page: publicStory.projectPage },
+  alhimovo: { name: "Алхимово", region:"moscow", area: "Новая Москва · Щербинка", page: "https://samolet.ru/project/alhimovo/" },
+  ostafevo: { name: "Остафьево", region:"moscow", area: "Новая Москва · Щербинка", page: "https://samolet.ru/project/ostafevo/" },
+  "prigorod-lesnoe": { name: "Пригород Лесное", region:"moscow-oblast", area: "Московская область · Ленинский округ", page: "https://samolet.ru/project/prigorod-lesnoe/" }
 };
 
 const projectScenes = {

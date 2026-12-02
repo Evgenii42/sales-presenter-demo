@@ -1,0 +1,6 @@
+{
+  "source": "https://samolet.ru/",
+  "checkedAt": "2026-12-02T22:14:13.380Z",
+  "errors": [],
+  "error": "TimeoutError: locator.waitFor: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('iframe').contentFrame().getByRole('button', { name: 'На карте' }) to be visible\u001b[22m\n"
+}

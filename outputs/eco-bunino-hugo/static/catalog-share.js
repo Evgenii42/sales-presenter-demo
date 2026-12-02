@@ -28,8 +28,9 @@ function startCatalogPublisher(session) {
       channel.postMessage({ type: "stop" });
     }
     button.disabled = !available;
-    button.textContent = kind === "map" ? "Показать карту клиенту" : "Показать вкладку";
-    const instructions = kind === "map" ? "Откройте Яндекс Карты и выберите их вкладку."
+    button.textContent = kind === "map" || kind === "projects" ? "Показать карту клиенту" : "Показать вкладку";
+    const instructions = kind === "projects" ? "Выберите вкладку samolet.ru с открытой картой проектов."
+      : kind === "map" ? "Откройте Яндекс Карты и выберите их вкладку."
       : "Откройте каталог или карту квартир, затем выберите эту вкладку Chrome или Edge.";
     status.textContent = available ? message || instructions : "Для показа вкладки откройте панель в Chrome или Edge.";
   }
@@ -86,7 +87,7 @@ function startCatalogPublisher(session) {
     }
     const attempt = ++request;
     button.disabled = true;
-    status.textContent = kind === "map" ? "Выберите вкладку с Яндекс Картами." : "Выберите вкладку с каталогом или картой квартир.";
+    status.textContent = kind === "projects" ? "Выберите вкладку с картой проектов Самолета." : kind === "map" ? "Выберите вкладку с Яндекс Картами." : "Выберите вкладку с каталогом или картой квартир.";
     let stream;
     try {
       stream = await navigator.mediaDevices.getDisplayMedia({
@@ -213,7 +214,7 @@ function startCatalogViewer(session) {
     if (data.type === "start") waitForFrames();
     if (data.type === "stop") reset();
     if (data.type === "frame" && data.image instanceof Blob) {
-      title.textContent = data.kind === "map" ? "Маршрут на карте" : "Подбор квартир · Прямой показ";
+      title.textContent = data.kind === "projects" ? "Карта проектов Москвы" : data.kind === "map" ? "Маршрут на карте" : "Подбор квартир · Прямой показ";
       void drawFrames(data.image);
     }
   };

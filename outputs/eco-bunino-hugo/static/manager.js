@@ -748,7 +748,8 @@ function startManager(session, send) {
       byId("school-admission").value = saved?.status || "";
       byId("school-admission").disabled = !saved?.intake || !byId("school-institution").value;
     }
-    catalogShare.show(id === "U20" || id === "X05" ? "catalog" : isRoute ? "map" : "", `${project}/${id}`);
+    catalogShare.show(id === "P02" ? "projects" : id === "U20" || id === "X05" ? "catalog" : isRoute ? "map" : "", `${project}/${id}`);
+    byId('company-map-controls').hidden=id!=='P02';
   }
 
   function selectedLiving() {
@@ -793,7 +794,7 @@ function startManager(session, send) {
     const fallback = byCar && topics.includes("commute")
       ? "Сравнить выезд и время в пути в привычный час"
       : "Сравнить район, планировки и доступные предложения";
-    return Object.keys(hubProjects).map((id) => {
+    return Object.keys(hubProjects).filter(id=>hubProjects[id].region==='moscow').map((id) => {
       const checks = hubCriteria[id] || {};
       const matches = topics.filter((topic) => checks[topic] && !(byCar && topic === "commute"));
       return {
@@ -822,7 +823,7 @@ function startManager(session, send) {
     const inProject = phaseFor(currentScene) >= 0;
     const first = request.topic || topics[0];
     const priorities = criteriaFor(request);
-    byId("hub-priority").textContent = priorities.length ? `Сравниваем по запросу · ${priorities.join(" · ")}` : "Общий обзор по Москве и области";
+    byId("hub-priority").textContent = priorities.length ? `Москва · сравниваем по запросу · ${priorities.join(" · ")}` : "Москва, включая Новую Москву";
     byId("hub-resume").hidden = !inProject;
     if (inProject) {
       const [phase] = publicStory.phases[comparisonPhase(first)];
@@ -958,10 +959,6 @@ function startManager(session, send) {
         if (target === id) button.setAttribute("aria-current","step");
         button.addEventListener("click",()=>go(target),{once:true});parent.append(button);
         }
-      }
-      if (activeStage.number === 2) {
-        const ready = document.createElement("button");ready.type="button";ready.textContent="К выбранному проекту";
-        ready.addEventListener("click",()=>go(currentProject === demoProject ? "U01" : "X01",currentProject),{once:true});steps.append(ready);
       }
     }
     const index = order.indexOf(branch?.gate || id);
