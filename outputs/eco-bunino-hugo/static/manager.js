@@ -210,8 +210,10 @@ function startManager(session, send) {
     button.title = `Этап ${number}. ${title}. ${detail}`;
     button.innerHTML = `<span class="chapter-number">${String(number).padStart(2, "0")}</span><span><b>${escaped(title)}</b><small>${escaped(detail)}</small></span>`;
     button.addEventListener("click", () => {
-      if (phaseFor(id) >= 0 && currentProject !== demoProject) go(projectSceneOrder[phaseFor(id)], currentProject);
-      else go(id);
+      const target=storyStages.find(stage=>stage.number===number).entry;
+      if(!target)return;
+      if (phaseFor(target) >= 0 && currentProject !== demoProject) go(projectSceneOrder[phaseFor(target)], currentProject);
+      else go(target);
     }, options);
     item.append(button);
     return item;
@@ -1009,7 +1011,7 @@ function startManager(session, send) {
     const isSelection = id === "U20" || id === "X05";
     byId("next").hidden = !next && !lifePreview && !isSelection;
     byId("next").textContent = {
-      P01: "Перейти к вашей задаче", P02: "Выбрать проект", P03: "К планировкам", U02: "Сохранить и далее", U03: "Далее", U16: "К кандидатам", U19: "Открыть подбор",
+      P01: "Далее", P02: "Выбрать проект", P03: "К планировкам", U02: "Сохранить и далее", U03: "Далее", U16: "К кандидатам", U19: "Открыть подбор",
       U20: "К отделке", X05: "К кандидатам"
     }[id] || (branch && branch.i === branch.branch.scenes.length - 1 ? "Вернуться к истории" : "Далее");
     if (id === "U20" && route.some(step => step.id === "U16")) byId("next").textContent = "К кандидатам";
@@ -1357,6 +1359,35 @@ function startManager(session, send) {
   stage.addEventListener("pointerleave", () => { mouse = undefined; schedulePublish(); }, options);
   const observer = new ResizeObserver(schedulePublish);
   observer.observe(stage);
+  const firstStage=storyStages[0],baseFirstSlides=[...brandContent.navigation[0].scenes],laterOpening=brandContent.navigation[1].scenes;
+  let firstSlidesSignature=JSON.stringify([[],[]]);
+  const slideTitle=(id,doc)=>{
+    for(const[key,record]of Object.entries(doc.scenes||{})){
+      try{const parts=JSON.parse(key);if(Array.isArray(parts)&&parts[0]===demoProject&&parts[1]===id&&parts[2]==='brand'&&Object.hasOwn(record.fields||{},'title'))return record.fields.title||'Без названия';}catch(_){}
+    }
+    return brandContent.scenes[id]?.title||'Новый слайд';
+  };
+  window.PresenterSlideController={
+    apply(doc){
+      const definitions=Object.entries(doc.scenes||{}).filter(([key,record])=>key.startsWith('$slide:')&&record.fields.stage==='1');
+      const hidden=new Set(doc.layout?.['hidden-slides']||[]),signature=JSON.stringify([definitions,[...hidden]]);if(signature===firstSlidesSignature)return;
+      firstSlidesSignature=signature;const oldSlides=[...firstStage.scenes],oldIndex=oldSlides.indexOf(currentScene);
+      const slides=baseFirstSlides.filter(id=>!hidden.has(id));
+      for(const[key,record]of definitions){const id=key.slice(7);if(hidden.has(id))continue;const after=slides.indexOf(record.fields.after);slides.splice(after>=0?after+1:slides.length,0,id);}
+      firstStage.scenes=slides;firstStage.entry=slides[0];chapters[0].firstElementChild.disabled=!slides.length;
+      openingOrder.splice(0,openingOrder.length,...slides,...laterOpening);
+      const invalid=id=>hidden.has(id)||(id.startsWith('C-')&&!slides.includes(id));
+      if(route?.length){
+        if(invalid(currentScene)){const next=slides[Math.max(0,Math.min(oldIndex,slides.length-1))]||openingOrder[0]||order[0];route=[{id:next,project:demoProject}];}
+        else route=route.filter(step=>!invalid(step.id));
+        show(true);
+      }
+    },
+    refreshTitles(doc){if(stageForScene(currentScene)?.number!==1)return;for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
+    after(){return firstStage.scenes.includes(currentScene)?currentScene:firstStage.scenes.at(-1)||'';},
+    open(id){if(firstStage.scenes.includes(id))go(id,demoProject);},
+    canDelete(){return firstStage.scenes.includes(currentScene);}
+  };
   restart();
   showStartupReady();
 

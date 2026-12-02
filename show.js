@@ -8,6 +8,34 @@ let currentLivingApproximate = false;
 let currentAccent = 0;
 let pointer;
 let currentEdition = "";
+let pendingCustomRender;
+let pendingCustomState;
+const registeredCustomSlides = new Set();
+
+function syncCustomSlides(doc) {
+  const definitions=Object.entries(doc.scenes||{}).filter(([key])=>key.startsWith('$slide:'));
+  const desired=new Set(definitions.map(([key])=>key.slice(7)));
+  for(const id of registeredCustomSlides)if(!desired.has(id)){
+    delete publicStory.scenes[id];delete audienceScenes[id];delete audienceArt['custom-'+id];delete brandContent.scenes[id];delete publicStory.scenePhases[id];
+    if(typeof managerStory!=='undefined'){delete managerStory.scenes[id];delete brandManagerContent.scenes[id];}
+    registeredCustomSlides.delete(id);
+  }
+  for(const[key,record]of definitions){
+    const id=key.slice(7),title=record.fields.title||'Новый слайд',context=record.fields.context||'',artwork='custom-'+id;
+    const image=record.images?.hero||{src:'media/ui/brand-full.svg',fit:'contain'};
+    audienceArt[artwork]={file:image.src.replace(/^media\//,''),alt:'Самолет'};
+    publicStory.scenes[id]={id,custom:true};publicStory.scenePhases[id]=-1;
+    audienceScenes[id]=[title,artwork,[]];
+    brandContent.scenes[id]={title,context,artwork,captions:[],points:null,fit:image.fit};
+    if(typeof managerStory!=='undefined'){
+      const cue={title,cue:context,action:'Раскройте тему слайда и свяжите ее с задачей клиента.',outcome:'',proof:'',seconds:20};
+      managerStory.scenes[id]=cue;brandManagerContent.scenes[id]=cue;
+    }
+    registeredCustomSlides.add(id);
+  }
+  if(pendingCustomRender&&publicStory.scenes[pendingCustomRender[0]]){const args=pendingCustomRender;pendingCustomRender=undefined;renderScene(...args);}
+  if(pendingCustomState&&publicStory.scenes[pendingCustomState.scene]){const state=pendingCustomState;pendingCustomState=undefined;applyPublicState(state);}
+}
 
 const modelCopy = {
   kimi: { public: kimiCopy, private: manager ? kimiManagerCopy : null },
@@ -149,11 +177,13 @@ function renderArtwork(frame, option) {
       <span>${escaped(caption)}</span>
     </li>`;
   });
-  return `<img src="${artworkUrl(artwork)}" alt="${escaped(art.alt || "")}" width="960" height="540">
+  return `<img src="${artworkUrl(artwork)}" alt="${escaped(art.alt || "")}"${frame.fit === "contain" ? ' style="object-fit:contain"' : ''} width="960" height="540">
     <ul class="frame-notes" aria-label="Подписи к изображению">${labels.join("")}</ul>`;
 }
 
 function renderScene(id, project = demoProject, living = "", approximate = false, edition = "") {
+  if(id?.startsWith('C-')&&!publicStory.scenes[id]){pendingCustomRender=[id,project,living,approximate,edition];return;}
+  pendingCustomRender=undefined;
   const profile = project === demoProject && isLivingScene(id) && Object.hasOwn(livingProfiles, living)
     ? living : "";
   const livingApproximate = id === "U10" && Boolean(profile) && approximate === true;
@@ -185,7 +215,7 @@ function renderScene(id, project = demoProject, living = "", approximate = false
     clientMode.textContent = phase < 0 ? "" : place.name;
     document.title = phase < 0 ? "Самолёт" : `Самолёт · ${place.name}`;
   }
-  const sharedSlide=id === "P01" && edition === "brand";
+  const sharedSlide=(id === "P01" || scene.custom) && edition === "brand";
   document.body.classList.toggle("shared-slide",sharedSlide);
   stage.classList.toggle("shared-slide-viewport",sharedSlide);
   stage.innerHTML = `${sharedSlide ? '<div class="presentation-surface">' : ''}<article class="story eco-story${id === "P01" ? " company-cover" : ""}${sharedSlide ? " presentation-canvas" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>
@@ -282,11 +312,12 @@ function currentPosition() {
 function applyPublicState(state) {
   if (!state) return;
   const { scene, project } = state;
+  pendingCustomState=undefined;
   if (Object.hasOwn(projectScenes, scene)) {
     if (!Object.hasOwn(hubProjects, project) || project === demoProject) return;
     renderScene(scene, project, "", false, state.edition);
   } else {
-    if (!Object.hasOwn(publicStory.scenes, scene)) return;
+    if (!Object.hasOwn(publicStory.scenes, scene)) {if(/^C-[a-f0-9-]{36}$/i.test(scene))pendingCustomState=state;return;}
     renderScene(scene, demoProject, state.living, state.livingApproximate, state.edition);
   }
   applyVisualAccent(state.accent);

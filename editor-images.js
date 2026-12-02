@@ -78,6 +78,7 @@
       const src=`media/${art.file||`${id}.${art.type}`}`;if(/\.(png|jpe?g|webp|svg)$/i.test(src))entries.set(src,id.startsWith('brand-')?art.label:art.alt||art.label||id);
     }
     if(typeof companyEvidence!=='undefined')for(const item of companyEvidence)entries.set(`media/${item.image}`,item.title);
+    if(typeof brandContent!=='undefined')for(const item of brandContent.companyCards)entries.set(`media/${item.image}`,item.title);
     for(const scene of Object.values(doc.scenes))for(const image of Object.values(scene.images||{}))if(!entries.has(image.src))entries.set(image.src,'Добавленное изображение');
     return [...entries].filter(([src])=>{try{validate({src});return true;}catch{return false;}}).map(([src,label])=>({src,label}));
   }

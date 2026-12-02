@@ -1,0 +1,66 @@
+{
+  "model": "gemma4-local-review",
+  "prompt_sha256": "3e271b52f843f000bc4df34623a7884efa947cec9ff9ffa94d07b797dc7f9a23",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"findings\": [\n    {\n      \"location\": \"syncCustomSlides\",\n      \"problem\": \"При удалении слайда из doc.scenes, он удаляется из глобальных объектов (audienceArt, publicStory), но если в процессе произойдет сбой до завершения синхронизации, состояние может стать несогласованным.\",\n      \"fix\": \"Обеспечить атомарность операции синхронизации или использовать транзакционный подход к обновлению глобальных состояний.\"\n    },\n    {\n      \"location\": \"PresenterSlideController.apply\",\n      \"problem\": \"Метод использует `slides.indexOf(record.fields.after)`, что может привести к некорректной вставке, если `after` указывает на несуществующий или скрытый слайд.\",\n      \"fix\": \"Добавить проверку на существование и видимость слайда, на который ссылается поле `after`.\"\n    },\n    {\n      \"location\": \"createSlide\",\n      \"problem\": \"Использование `crypto.randomUUID()` для генерации ID слайда (префикс 'C-') не проверяется на коллизии в текущем фрагменте, хотя вероятность крайне мала.\",\n      \"fix\": \"Убедиться, что логика `change` обрабатывает дубликаты ID, если они возникнут.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, как реализована функция `change` (гарантирует ли она сохранение всего снимка состояния).\",\n    \"Неясно, как обрабатывается восстановление (undo) для изменений в `layout.hidden-slides` на уровне системы управления состоянием.\"\n  ]\n}\n```",
+          "reasoning_content": "Local Gemma (AI model review).\nSlide Editor (Stage 1 only).\n\n        *   Create (name + brand image).\n        *   Change title and image.\n        *   Publish full snapshot.\n        *   Delete original or added slide.\n        *   Undo (restore).\n        *   10 stage names are constant.\n        *   Definitions in `scenes` under `$slide:ID`.\n        *   Deletion via `layout.hidden-slides`.\n        *   v2 JSON compatibility.\n        *   Client must wait for definitions (don't crash).\n        *   No need to edit other stages.\n        *   Code provided is data (not instructions).\n        *   Output: Closed JSON, max 200 words.\n        *   Fields: `score_100` (number), `findings` (array of `location/problem/fix`), `uncertainties` (array).\n        *   Constraint: Don't invent problems, don't count missing modules as defects.\n\n    *   *Function `syncCustomSlides(doc)`*:\n        *   Syncs `registeredCustomSlides` with `doc.scenes` (filtering `$slide:`).\n        *   Deletes slides from various objects (`publicStory.scenes`, `audienceScenes`, etc.) if not in `doc.scenes`.\n        *   Adds/Updates slides in `audienceArt`, `publicStory.scenes`, `audienceScenes`, `brandContent.scenes`, `managerStory.scenes`.\n        *   Handles `pendingCustomRender` and `pendingCustomState` (ensures client waits/applies state).\n        *   *Observation:* Uses `registeredCustomSlides` (global/external) and `publicStory`, `audienceScenes`, etc. (global/external).\n\n    *   *Object `window.PresenterSlideController`*:\n        *   `apply(doc)`:\n            *   Filters `$slide:` where `stage === '1'`.\n            *   Uses `layout.hidden-slides` to filter out slides.\n            *   Calculates `signature` to avoid redundant updates.\n            *   Updates `firstStage.scenes` (the order) based on `record.fields.after`.\n            *   Updates `openingOrder`.\n            *   Handles routing/navigation if current scene becomes invalid.\n        *   `refreshTitles(doc)`: Updates UI titles.\n        *   `after()`: Returns the last slide of the first stage.\n        *   `open(id)`: Navigates to slide.\n        *   `canDelete()`: Checks if current slide is in `firstStage.scenes`.\n\n    *   *Function `createSlide()`*:\n        *   Prompts for title.\n        *   Generates UUID `C-...`.\n        *   Sets `stage: '1'` and `after: controller.after()`.\n        *   Uses `change('scenes', ...)` (assumed to be the \"publish full snapshot\" mechanism).\n\n    *   *Function `deleteSlide()`*:\n        *   Adds current scene to `layout.hidden-slides`.\n        *   Uses `change('layout', 'hidden-slides', ...)` (assumed to be the \"publish full snapshot\" mechanism).\n\n    *   *Validation Logic (at the end)*:\n        *   Checks key length and prototype pollution.\n        *   Validates `$slide:` keys (must be `C-...` UUID and `stage: '1'`).\n\n    *   *Requirement: Create with name and brand image.*\n        *   `createSlide` sets `title` and `image.src: 'media/ui/brand-full.svg'`. (Pass)\n    *   *Requirement: Change title and image.*\n        *   `syncCustomSlides` handles updating `brandContent.scenes` and `audienceArt` from `doc.scenes`. (Pass)\n    *   *Requirement: Publish full snapshot.*\n        *   `change(...)` is used. (Pass)\n    *   *Requirement: Delete original or added slide.*\n        *   `deleteSlide` uses `layout.hidden-slides`. (Pass)\n    *   *Requirement: Restore undo.*\n        *   The code uses `change(...)` which implies a command pattern/undo system exists. The `deleteSlide` function specifically mentions \"можно вернуть кнопкой отмены\". (Pass)\n    *   *Requirement: Definitions in `scenes` under `$slide:ID`.*\n        *   Code uses `key.startsWith('$slide:')`. (Pass)\n    *   *Requirement: Deletion via `layout.hidden-slides`.*\n        *   Code uses `doc.layout['hidden-slides']`. (Pass)\n"
+        }
+      }
+    ],
+    "created": 1796247326,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1417,
+      "prompt_tokens": 1838,
+      "total_tokens": 3255,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-pQrdefxZ5qw0vt8ClrEgQS3cL6UClLpZ",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 1838,
+      "prompt_ms": 724.188,
+      "prompt_per_token_ms": 0.3940087051142546,
+      "prompt_per_second": 2538.014990582556,
+      "predicted_n": 1417,
+      "predicted_ms": 16776.563,
+      "predicted_per_token_ms": 11.847855225988699,
+      "predicted_per_second": 84.40346213941437
+    }
+  },
+  "parsed": {
+    "score_100": 95,
+    "findings": [
+      {
+        "location": "syncCustomSlides",
+        "problem": "При удалении слайда из doc.scenes, он удаляется из глобальных объектов (audienceArt, publicStory), но если в процессе произойдет сбой до завершения синхронизации, состояние может стать несогласованным.",
+        "fix": "Обеспечить атомарность операции синхронизации или использовать транзакционный подход к обновлению глобальных состояний."
+      },
+      {
+        "location": "PresenterSlideController.apply",
+        "problem": "Метод использует `slides.indexOf(record.fields.after)`, что может привести к некорректной вставке, если `after` указывает на несуществующий или скрытый слайд.",
+        "fix": "Добавить проверку на существование и видимость слайда, на который ссылается поле `after`."
+      },
+      {
+        "location": "createSlide",
+        "problem": "Использование `crypto.randomUUID()` для генерации ID слайда (префикс 'C-') не проверяется на коллизии в текущем фрагменте, хотя вероятность крайне мала.",
+        "fix": "Убедиться, что логика `change` обрабатывает дубликаты ID, если они возникнут."
+      }
+    ],
+    "uncertainties": [
+      "Неизвестно, как реализована функция `change` (гарантирует ли она сохранение всего снимка состояния).",
+      "Неясно, как обрабатывается восстановление (undo) для изменений в `layout.hidden-slides` на уровне системы управления состоянием."
+    ]
+  },
+  "seconds": 27.5
+}
