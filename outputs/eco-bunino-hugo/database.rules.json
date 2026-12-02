@@ -21,7 +21,7 @@
           ".read": "data.exists() && data.parent().child('createdAt').val() + 28800000 > now",
           ".validate": "newData.hasChildren(['scene', 'position']) && (newData.child('scene').val().matches(/^X0[1-5]$/) === newData.hasChild('project'))",
           "scene": {
-            ".validate": "newData.isString() && newData.val().matches(/^(P0[1-4]|X0[1-5]|U(0[1-9]|1[0-9]|20)|(T0[12]|F0[123]|N0[123]|H0[12]|L0[1234]|R0[123]|I0[12]|D01)[.][1-4])$/)"
+            ".validate": "newData.isString() && newData.val().matches(/^(P0[1-4]|B0[679]|C-[a-f0-9-]{36}|X0[1-5]|U(0[1-9]|1[0-9]|20)|(T0[12]|F0[123]|N0[123]|H0[12]|L0[1234]|R0[123]|I0[12]|D01)[.][1-4])$/)"
           },
           "project": {
             ".validate": "newData.isString() && newData.val().matches(/^(alhimovo|ostafevo|prigorod-lesnoe)$/)"
@@ -33,7 +33,7 @@
             ".validate": "newData.val() === true && newData.parent().child('scene').val() === 'U10' && newData.parent().hasChild('living')"
           },
           "edition": {
-            ".validate": "newData.val() === 'kimi' || newData.val() === 'revised' || newData.val() === 'gemini' || newData.val() === 'deepseek'"
+            ".validate": "newData.val() === 'kimi' || newData.val() === 'revised' || newData.val() === 'gemini' || newData.val() === 'deepseek' || newData.val() === 'brand'"
           },
           "accent": {
             ".validate": "(newData.parent().child('scene').val().matches(/^(P04|U01)$/) && (newData.val() === 1 || newData.val() === 2 || newData.val() === 3 || newData.val() === 4 || newData.val() === 5 || newData.val() === 6 || newData.val() === 7 || newData.val() === 8 || newData.val() === 9 || newData.val() === 10 || newData.val() === 11 || newData.val() === 12 || newData.val() === 13 || newData.val() === 14)) || (newData.parent().child('scene').val() === 'P04' && (newData.val() === 15 || newData.val() === 16 || newData.val() === 17)) || ((newData.val() === 1 || newData.val() === 2 || newData.val() === 3) && newData.parent().child('scene').val().matches(/^U(02|03|05|06|07|08|10|15|19)$/) && (newData.val() !== 3 || newData.parent().child('scene').val().matches(/^U(02|03|06|07|19)$/))) || (newData.parent().child('scene').val() === 'U06' && newData.val() === 4) || (newData.parent().child('scene').val().matches(/^X0[2-4]$/) && (newData.val() === 1 || (newData.val() === 2 && newData.parent().child('scene').val() !== 'X03') || (newData.val() === 3 && newData.parent().child('scene').val() === 'X02')))"

@@ -1,7 +1,7 @@
 ## MODIFIED Requirements
 
 ### Requirement: Publish through GitHub
-Shared edits SHALL be stored in root presentation-edits.json using GitHub Contents API. A user-supplied repository write token SHALL be required and SHALL NOT enter localStorage, exported data or preview messages. Publication SHALL replace the previous remote document with the complete current snapshot, without merging earlier remote records. A stale SHA SHALL be retried once with the same snapshot and a fresh SHA. Existing shared edits SHALL survive code releases. The latest API snapshot SHALL take precedence over an older deployed file and obsolete local drafts; an obsolete draft SHALL be retained as an importable backup.
+Shared edits SHALL use root presentation-edits.json and GitHub Contents API. A repository token SHALL be required and never stored or previewed. Publication SHALL replace the complete snapshot without merging remote records. A stale SHA SHALL be retried once. The latest API snapshot SHALL take precedence over stale Pages and drafts; superseded drafts SHALL remain as importable backups. Code releases SHALL preserve shared edits.
 
 #### Scenario: Replace a prior publication
 - **WHEN** the user publishes the current presentation

@@ -399,6 +399,15 @@
       change('scenes','$slide:'+id,value);controller.open(id);
     });
   }
+  function editSlideTexts(){
+    const editable=['title','intro','context','manager-cue','manager-cue-action'].filter(key=>fields.get(key)?.node.isConnected);
+    const labels={title:'Заголовок для клиента',intro:'Текст под заголовком',context:'Текст под картинкой','manager-cue':'Реплика менеджера','manager-cue-action':'Подсказка менеджеру'};
+    const dialog=modal('Тексты слайда',body=>{
+      body.append(element('p',{},'Реплику и подсказку видит только менеджер. Клиент видит заголовок и обычный текст.'));
+      for(const key of editable){const label=element('label',{},labels[key]),input=element('textarea',{'data-text-key':key,'aria-label':labels[key],rows:key==='title'?2:3,maxlength:1200});input.value=fields.get(key).node.textContent;label.append(input);body.append(label);}
+    },body=>{const value=record();body.querySelectorAll('[data-text-key]').forEach(input=>value.fields[input.dataset.textKey]=input.value);commit(value);});
+    dialog.querySelector('.dialog-actions .primary').textContent='Сохранить';
+  }
   function deleteSlide(){
     const controller=window.PresenterSlideController;if(!controller?.canDelete())return;
     const value=[...new Set([...(mergedDoc().layout['hidden-slides']||[]),currentScene])];
@@ -568,7 +577,7 @@
     for(const [id,label]of [['select','↖ Выбрать'],['move','⠿ Блоки'],['circle','○ Круг'],['rect','□ Квадрат'],['pencil','✎ Карандаш'],['arrow','↗ Стрелка'],['text','Т Текст']]){const b=element('button',{type:'button','data-tool':id,'aria-pressed':false},label);b.onclick=()=>chooseTool(id);tools.append(b);}toolbar.append(tools);
     const objectList=element('select',{id:'editor-object-list','aria-label':'Выбрать рисунок или текст'});objectList.onchange=()=>{const id=objectList.value;chooseTool('select');if(id)selected={id};renderObjects();};toolbar.append(objectList);
     const action=(label,fn,attrs={})=>{const b=element('button',{type:'button',...attrs},label);b.onclick=fn;toolbar.append(b);return b;};
-    action('+ Слайд',createSlide);action('Удалить слайд',deleteSlide,{id:'editor-delete-slide'});action('Картинка',replaceImage);action('+ Плашка',addCaption);action('Изменить текст',editSelected);action('Удалить',removeSelected);action('↶',()=>undo(),{'aria-label':'Отменить'});action('↷',()=>undo(true),{'aria-label':'Повторить'});action('↑',()=>moveSelected(-1),{'aria-label':'Переместить блок раньше'});action('↓',()=>moveSelected(1),{'aria-label':'Переместить блок позже'});
+    action('+ Слайд',createSlide);action('Удалить слайд',deleteSlide,{id:'editor-delete-slide'});action('Тексты',editSlideTexts);action('Картинка',replaceImage);action('+ Плашка',addCaption);action('Изменить текст',editSelected);action('Удалить',removeSelected);action('↶',()=>undo(),{'aria-label':'Отменить'});action('↷',()=>undo(true),{'aria-label':'Повторить'});action('↑',()=>moveSelected(-1),{'aria-label':'Переместить блок раньше'});action('↓',()=>moveSelected(1),{'aria-label':'Переместить блок позже'});
     const label=element('label',{},'Цвет'),picker=element('input',{type:'color',value:color,'aria-label':'Цвет объекта'});picker.oninput=()=>{color=picker.value;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.color=color;commit(value);}}};label.append(picker);toolbar.append(label);
     const widthLabel=element('label',{},'Линия'),width=element('input',{type:'number',min:1,max:12,value:3,'aria-label':'Толщина линии'});width.onchange=()=>{stroke=bounded(Number(width.value)||3,1,12);width.value=stroke;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.stroke=stroke;commit(value);}}};widthLabel.append(width);toolbar.append(widthLabel);
     const extra=element('details'),summary=element('summary',{},'Файл и сброс'),extraBody=element('div',{class:'editor-extra'});extra.append(summary,extraBody);

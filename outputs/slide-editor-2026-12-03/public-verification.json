@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "name": "Default first stage has one slide",
+      "ok": true
+    },
+    {
+      "name": "New slide opens with the Samolet default image",
+      "ok": true
+    },
+    {
+      "name": "New slide is inserted in the first stage",
+      "ok": true
+    },
+    {
+      "name": "Renaming updates the slide and its menu entry",
+      "ok": true
+    },
+    {
+      "name": "Default image can be replaced",
+      "ok": true
+    },
+    {
+      "name": "New slide supports image captions",
+      "ok": true
+    },
+    {
+      "name": "Linked client receives the new slide and its edits",
+      "ok": true
+    },
+    {
+      "name": "Publication includes the slide definition and all edits",
+      "ok": true
+    },
+    {
+      "name": "Fresh browser opens the published custom slide",
+      "ok": true
+    },
+    {
+      "name": "Delete removes the custom slide from navigation",
+      "ok": true
+    },
+    {
+      "name": "Undo restores the deleted slide",
+      "ok": true
+    },
+    {
+      "name": "An unnecessary original slide can also be removed",
+      "ok": true
+    },
+    {
+      "name": "Deletion is included in the complete published snapshot",
+      "ok": true
+    },
+    {
+      "name": "Fresh reload starts with the remaining slide",
+      "ok": true
+    },
+    {
+      "name": "Story continues to the company stage after custom slides",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

@@ -222,13 +222,13 @@ function renderScene(id, project = demoProject, living = "", approximate = false
     <header class="story-block scene-heading" data-anchor="intro">
       ${sharedSlide ? '<img class="slide-brand" src="media/ui/brand-full.svg" alt="Самолет" width="230" height="36">' : ''}
       <h1>${escaped((id === "X01" ? `${place.name}. ` : "") + copyLine(frame.title, edition))}</h1>
-      ${id === "P01" ? `<p class="company-intro">${escaped(copyLine(frame.context || scene.context, edition))}</p>` : ""}
+      ${id === "P01" || scene.custom ? `<p class="company-intro">${escaped(copyLine(scene.custom ? frame.intro || "" : frame.context || scene.context || "", edition))}</p>` : ""}
       ${material ? `<nav class="scene-links" aria-label="Материалы по проекту">${material}</nav>` : ""}
     </header>
     ${artwork ? `<figure class="scene-frame story-block${profile && id === "U09" ? " exact-layout" : ""}" data-anchor="visual" aria-live="polite">${artwork}</figure>` : renderCompanyEvidence()}
     ${id === "U20" ? renderSelection() : ""}
     ${id === "P01" ? "" : `<section class="detail story-block" data-anchor="detail">
-      ${scene.gate && edition !== "brand" ? "" : `<p data-scene-context>${livingApproximate ? "<strong>Пример на другой квартире той же комнатности.</strong> " : ""}${escaped((frame.contextPrefix || "") + copyLine(frame.context || scene.context, edition))}</p>`}
+      ${scene.gate && edition !== "brand" ? "" : `<p data-scene-context>${livingApproximate ? "<strong>Пример на другой квартире той же комнатности.</strong> " : ""}${escaped((frame.contextPrefix || "") + copyLine(frame.context ?? scene.context ?? "", edition))}</p>`}
       ${id === "U01" ? '<span id="scene-evidence"></span>' : ""}
     </section>`}
   </article>${sharedSlide ? '</div>' : ''}<div class="pointer" aria-hidden="true"></div>`;
@@ -260,7 +260,7 @@ function applyVisualAccent(index) {
   anchor("intro").querySelector("h1").textContent = copyLine(option?.title || frame.title, currentEdition, option?.revisedTitle);
   anchor("visual").innerHTML = renderArtwork(frame, option);
   const context = stage.querySelector("[data-scene-context]");
-  if (context) context.textContent = copyLine(option?.context || frame.context || scene.context, currentEdition, option?.revisedContext);
+  if (context) context.textContent = copyLine(option?.context ?? frame.context ?? scene.context ?? "", currentEdition, option?.revisedContext);
   if (currentScene === "U01") {
     byId("scene-evidence").innerHTML = option?.topic === "school" ? externalLink("https://t.me/s/school338official/24648?q=%23%D0%92%D0%A1%D0%95%D0%9B%D0%95%D0%9D%D0%9D%D0%90%D0%AF338", "Площадка «Альфа» · школа №338") : "";
   }
