@@ -15,9 +15,9 @@ assert run['conclusion']=='success',run['conclusion']
 def check(file):
  status,raw=get('https://evgenii42.github.io/sales-presenter-demo/'+file+'?verify='+sha)
  normalized=raw.replace(b'\r\n',b'\n');return {'file':file,'status':status,'match':normalized==subprocess.check_output(['git','show',sha+':'+file],cwd=ROOT).replace(b'\r\n',b'\n'),'sha256':hashlib.sha256(normalized).hexdigest()}
-files=['index.html','client.html','show.js','manager.js','design.js','design.css','editor.js','editor.css','brand-public.js','brand-manager.js','projects.js','catalog-share.js','presentation-edits.json']
+files=['index.html','client.html','show.js','manager.js','design.js','design.css','editor.js','editor.css','brand-public.js','brand-manager.js','projects.js','catalog-share.js','media/company-scale-reference.webp','presentation-edits.json']
 with ThreadPoolExecutor(max_workers=3)as executor:assets=list(executor.map(check,files))
 record={'runtimeCommit':sha,'workflow':run['html_url'],'deployment':run['conclusion'],'assets':assets}
 (Path(sys.argv[1]) if len(sys.argv)>1 else LAB/'deployment-opening.json').write_text(json.dumps(record,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 assert all(x['status']==200 and x['match']for x in assets if x['file']!='presentation-edits.json')
-print(json.dumps({'deployment':run['conclusion'],'matched':len(assets),'commit':sha}))
+print(json.dumps({'deployment':run['conclusion'],'matched':sum(x['match'] for x in assets),'assets':len(assets),'commit':sha}))
