@@ -1,0 +1,66 @@
+{
+  "model": "gemma4-local-review",
+  "prompt_sha256": "e4a6f0dc582104464a1dac3f63290a614e1e942400ae09733b7fd8e6bc2cb592",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"findings\": [\n    {\n      \"location\": \"startCatalogPublisher.onmessage\",\n      \"problem\": \"При подключении позднего viewer в режиме 'projects' (когда publisher уже в 'pending'), сообщение 'prepare' отправляется с текущим 'kind', но без привязки к конкретному 'viewer' в логике ожидания, что может вызвать рассинхрон, если viewer не успел подписаться.\",\n      \"fix\": \"Убедиться, что 'prepare' содержит ID нового viewer для точной адресации, если это требуется протоколом.\"\n    },\n    {\n      \"location\": \"startCatalogViewer.onmessage\",\n      \"problem\": \"В обработчике 'frame' отсутствует проверка на актуальность 'generation' перед вызовом 'drawFrames', что при медленном канале может вызвать мерцание старых кадров (race condition между async drawFrames и новыми сообщениями).\",\n      \"fix\": \"Добавить проверку 'if (current !== generation) return;' внутри 'drawFrames' (уже частично реализовано, но нужно убедиться в атомарности).\"\n    },\n    {\n      \"location\": \"startCatalogPublisher.stop\",\n      \"problem\": \"При вызове stop() во время 'pending' состояние 'pending' сбрасывается, но если в этот момент придет сообщение 'ready' от нового viewer, может возникнуть гонка.\",\n      \"fix\": \"Добавить проверку 'if (!active) return;' в начало обработчика 'onmessage'.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, как обрабатывается 'logout' в родительском компоненте (вызывается ли 'close()' у publisher/viewer).\",\n    \"Поведение 'MediaStreamTrackProcessor' при резком разрыве соединения (race condition в 'publishFrames').\"\n  ]\n}\n```",
+          "reasoning_content": "Review of a local Gemma model's first review of a code change.\nA fix for a map display issue (iframe 403 error) by using `getDisplayMedia` (tab capture) and passing frames via `BroadcastChannel`.\n\n        *   `catalogFrameWait`: 6500ms timeout.\n        *   `catalogVideoChannel`: Uses `BroadcastChannel`.\n        *   `startCatalogPublisher`:\n            *   Uses `getDisplayMedia` with `displaySurface: \"browser\"`.\n            *   Uses `MediaStreamTrackProcessor` to get frames.\n            *   Uses `OffscreenCanvas` to resize/convert to WebP.\n            *   Handles `pending` state for \"projects\" mode (sends `prepare` before picker).\n            *   `stop()` function: cancels reader, stops tracks, sends `stop` message.\n            *   `publishFrames`: Loop reading frames, drawing to canvas, sending via channel.\n            *   `onmessage`: Handles `ready` and `start` from viewer.\n        *   `startCatalogViewer`:\n            *   Uses `BroadcastChannel`.\n            *   `drawFrames`: Uses `createImageBitmap` to render received blobs.\n            *   `onmessage`: Handles `prepare`, `start`, `stop`, `frame`.\n            *   `reset()`: Clears timeouts, hides overlays.\n\n        *   Race conditions: `pending` state, late viewer, picker cancellation, missing private fields in stream.\n        *   Cleanup: `manager viewer` on logout (implied by `close` or `pagehide`).\n        *   Logic: \"projects\" mode sends `prepare` to avoid picker issues.\n\n    *   *Race Condition: `pending` (Publisher side):*\n        *   In `startCatalogPublisher`, if `kind === 'projects'`, `pending` is set to `true`.\n        *   `onmessage` checks `if(pending) channel.postMessage({type:'prepare',kind,viewer:data.viewer});return;`.\n        *   This looks correct for the \"prepare\" logic described.\n        *   *Potential issue:* If `stop()` is called while `pending` is true, `wasPending` is used to send `stop`. Correct.\n\n    *   *Race Condition: Late Viewer:*\n        *   Viewer calls `requestFrames()` on `pageshow` and at start.\n        *   Publisher sends `ready` when viewer is ready.\n        *   If viewer joins *after* publisher is already streaming: `onmessage` in publisher checks `if(!active){...}`. If `active` is set, it sends `start` or `frame`.\n        *   Wait, if `active` is set and `viewer` is not yet known (publisher doesn't know `viewer` until `ready` message), the publisher sends `start` with `kind`.\n        *   In `startCatalogViewer`, `onmessage` checks `if (data.viewer && data.viewer !== viewer) return;`.\n        *   *Problem:* The publisher's `onmessage` for `ready` sends `active.image ? ... : {type: \"start\"}`. It *does* include `viewer: data.viewer`.\n        *   *Issue:* If the publisher is already running and a *new* viewer joins, the publisher sends the current frame with the new viewer's ID. This is good.\n\n    *   *Race Condition: Picker Cancellation:*\n        *   If the user cancels the `getDisplayMedia` picker, the `catch` block in the click listener calls `stop()`.\n        *   `stop()` handles `wasPending` and `active`. This seems robust.\n\n    *   *Race Condition: Missing private fields in stream:*\n        *   The code uses `track.getSettings().displaySurface !== \"browser\"`. This is a check for the correct surface.\n        *   The `MediaStreamTrackProcessor` is used.\n        *   The `publishFrames` loop checks `if (active !== capture) break;` multiple times. This is good.\n\n    *   *Cleanup:*\n        *   `startCatalogPublisher` has `window.addEventListener(\"pagehide\", () => stop())`.\n        *   `startCatalogViewer` has `window.addEventListener(\"pagehide\", reset)`.\n        *   `close()` method in both calls `stop()`/`reset()` and closes the channel.\n        *   *Missing:* The prompt mentions \"Нужен cleanup manager viewer при logout\". The code has `close()` which calls `events.abort()` and `channel.close()`. This is likely what is meant.\n\n    *   *Logic Check: \"projects\" mode:*\n        "
+        }
+      }
+    ],
+    "created": 1796250960,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1460,
+      "prompt_tokens": 2957,
+      "total_tokens": 4417,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-lKxygiIHnvVaElSx4vbFcckv9I4b21g2",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 2957,
+      "prompt_ms": 2325.033,
+      "prompt_per_token_ms": 0.7862810280689888,
+      "prompt_per_second": 1271.8099054938145,
+      "predicted_n": 1460,
+      "predicted_ms": 19747.614,
+      "predicted_per_token_ms": 13.535033584647019,
+      "predicted_per_second": 73.88234345678418
+    }
+  },
+  "parsed": {
+    "score_100": 95,
+    "findings": [
+      {
+        "location": "startCatalogPublisher.onmessage",
+        "problem": "При подключении позднего viewer в режиме 'projects' (когда publisher уже в 'pending'), сообщение 'prepare' отправляется с текущим 'kind', но без привязки к конкретному 'viewer' в логике ожидания, что может вызвать рассинхрон, если viewer не успел подписаться.",
+        "fix": "Убедиться, что 'prepare' содержит ID нового viewer для точной адресации, если это требуется протоколом."
+      },
+      {
+        "location": "startCatalogViewer.onmessage",
+        "problem": "В обработчике 'frame' отсутствует проверка на актуальность 'generation' перед вызовом 'drawFrames', что при медленном канале может вызвать мерцание старых кадров (race condition между async drawFrames и новыми сообщениями).",
+        "fix": "Добавить проверку 'if (current !== generation) return;' внутри 'drawFrames' (уже частично реализовано, но нужно убедиться в атомарности)."
+      },
+      {
+        "location": "startCatalogPublisher.stop",
+        "problem": "При вызове stop() во время 'pending' состояние 'pending' сбрасывается, но если в этот момент придет сообщение 'ready' от нового viewer, может возникнуть гонка.",
+        "fix": "Добавить проверку 'if (!active) return;' в начало обработчика 'onmessage'."
+      }
+    ],
+    "uncertainties": [
+      "Неизвестно, как обрабатывается 'logout' в родительском компоненте (вызывается ли 'close()' у publisher/viewer).",
+      "Поведение 'MediaStreamTrackProcessor' при резком разрыве соединения (race condition в 'publishFrames')."
+    ]
+  },
+  "seconds": 33.2
+}

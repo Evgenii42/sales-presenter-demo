@@ -1,5 +1,17 @@
 ## ADDED Requirements
 
+### Requirement: Mirror the live map and return to the slide
+The Samolet map link SHALL target https://samolet.ru/flats/?view_mode=map. Preparing capture SHALL replace the slide with a map waiting view in both windows. Captured frames SHALL appear in both previews. The manager SHALL have an explicit return button that stops capture and restores the current slide without clearing needs. Reloading a demo manager tab SHALL preserve its linked client session; a fresh manager tab SHALL start an independent meeting.
+
+#### Scenario: Cancel before capture starts
+- **WHEN** the manager returns to the presentation before the picker resolves
+- **THEN** both windows restore the current slide
+- **AND** a delayed picker response cannot restart the stopped stream
+
+#### Scenario: Connect and reload
+- **WHEN** a late client joins pending capture or the manager reloads
+- **THEN** the client remains connected to the current meeting and receives the current mode
+
 ### Requirement: Present the Moscow company and project stage
 Stage two SHALL retain its source name and contain only its own slides in the slide menu. Project selection SHALL be explicit. The comparison list SHALL include only Moscow projects, including New Moscow. P02 SHALL use the same scaled composition in both views. Managers SHALL be able to open the official Samolet map and share that browser tab; clients SHALL receive only its frames. Ending or cancelling capture SHALL retain the story.
 

@@ -16,20 +16,23 @@ function startCatalogPublisher(session) {
   let kind;
   let sceneKey;
   let request = 0;
+  let pending = false;
 
   function stop(message) {
     request++;
     const previous = active;
     active = undefined;
+    const wasPending=pending;pending=false;
     if (previous) {
       clearTimeout(previous.waiting);
       previous.reader.cancel().catch(() => {});
       previous.stream.getTracks().forEach((track) => track.stop());
       channel.postMessage({ type: "stop" });
     }
+    else if(wasPending)channel?.postMessage({type:'stop'});
     button.disabled = !available;
     button.textContent = kind === "map" || kind === "projects" ? "Показать карту клиенту" : "Показать вкладку";
-    const instructions = kind === "projects" ? "Выберите вкладку samolet.ru с открытой картой проектов."
+    const instructions = kind === "projects" ? "Выберите вкладку «Подбор квартир» с картой Самолета. После подтверждения карта появится в обоих окнах панели."
       : kind === "map" ? "Откройте Яндекс Карты и выберите их вкладку."
       : "Откройте каталог или карту квартир, затем выберите эту вкладку Chrome или Edge.";
     status.textContent = available ? message || instructions : "Для показа вкладки откройте панель в Chrome или Edge.";
@@ -74,7 +77,8 @@ function startCatalogPublisher(session) {
   }
 
   if (channel) channel.onmessage = ({ data }) => {
-    if (data?.type !== "ready" || typeof data.viewer !== "string" || !active) return;
+    if (data?.type !== "ready" || typeof data.viewer !== "string") return;
+    if(!active){if(pending)channel.postMessage({type:'prepare',kind,viewer:data.viewer});return;}
     channel.postMessage(active.image
       ? { type: "frame", image: active.image, kind: active.kind, viewer: data.viewer }
       : { type: "start", kind: active.kind, viewer: data.viewer });
@@ -86,8 +90,9 @@ function startCatalogPublisher(session) {
       return;
     }
     const attempt = ++request;
+    if(kind==='projects'){pending=true;channel?.postMessage({type:'prepare',kind});}
     button.disabled = true;
-    status.textContent = kind === "projects" ? "Выберите вкладку с картой проектов Самолета." : kind === "map" ? "Выберите вкладку с Яндекс Картами." : "Выберите вкладку с каталогом или картой квартир.";
+    status.textContent = kind === "projects" ? "Подтвердите вкладку «Подбор квартир» с картой Самолета. Браузер требует ваш выбор." : kind === "map" ? "Выберите вкладку с Яндекс Картами." : "Выберите вкладку с каталогом или картой квартир.";
     let stream;
     try {
       stream = await navigator.mediaDevices.getDisplayMedia({
@@ -109,6 +114,7 @@ function startCatalogPublisher(session) {
       }, catalogFrameWait);
       const capture = { stream, reader, waiting, kind };
       active = capture;
+      pending=false;
       track.addEventListener("ended", () => {
         if (active === capture) stop("Показ вкладки завершён.");
       }, { once: true });
@@ -124,6 +130,7 @@ function startCatalogPublisher(session) {
   }, { signal: events.signal });
 
   window.addEventListener("pagehide", () => stop(), { signal: events.signal });
+  document.getElementById('stop-catalog-preview')?.addEventListener('click',()=>stop('Показ завершен. Продолжаем презентацию с текущего слайда.'),{signal:events.signal});
   stop();
   return {
     show(nextKind, nextScene) {
@@ -152,6 +159,9 @@ function startCatalogViewer(session) {
   const context = canvas.getContext("2d", { alpha: false });
   const stage = document.getElementById("stage");
   const status = document.getElementById("catalog-view-status");
+  const events = new AbortController();
+  const waitLabel=overlay.querySelector('.catalog-wait')||document.createElement('p');
+  waitLabel.className='catalog-wait';waitLabel.textContent='Открываем карту…';waitLabel.hidden=true;if(!waitLabel.parentElement)overlay.append(waitLabel);
   let waiting;
   let generation = 0;
   let pending;
@@ -163,13 +173,16 @@ function startCatalogViewer(session) {
     generation++;
     pending = undefined;
     overlay.hidden = true;
+    waitLabel.hidden=true;canvas.hidden=false;
     stage.inert = false;
     canvas.width = 1;
     canvas.height = 1;
   }
 
-  function waitForFrames() {
+  function waitForFrames(kind) {
     reset();
+    title.textContent = kind === 'projects' ? 'Карта квартир Москвы' : kind === 'map' ? 'Маршрут на карте' : 'Подбор квартир · Прямой показ';
+    if(kind==='projects'){overlay.hidden=false;canvas.hidden=true;waitLabel.hidden=false;stage.inert=true;}
     status.textContent = "Подключаем показ вкладки…";
     status.hidden = false;
     waiting = setTimeout(() => {
@@ -195,6 +208,7 @@ function startCatalogViewer(session) {
         clearTimeout(waiting);
         status.hidden = true;
         overlay.hidden = false;
+        canvas.hidden=false;waitLabel.hidden=true;
         stage.inert = true;
       } catch {
         // Keep the current scene available while waiting for a valid frame.
@@ -211,14 +225,15 @@ function startCatalogViewer(session) {
 
   channel.onmessage = ({ data }) => {
     if (!data || (data.viewer && data.viewer !== viewer)) return;
-    if (data.type === "start") waitForFrames();
+    if (data.type === "prepare" || data.type === "start") waitForFrames(data.kind);
     if (data.type === "stop") reset();
     if (data.type === "frame" && data.image instanceof Blob) {
-      title.textContent = data.kind === "projects" ? "Карта проектов Москвы" : data.kind === "map" ? "Маршрут на карте" : "Подбор квартир · Прямой показ";
+      title.textContent = data.kind === "projects" ? "Карта квартир Москвы" : data.kind === "map" ? "Маршрут на карте" : "Подбор квартир · Прямой показ";
       void drawFrames(data.image);
     }
   };
-  window.addEventListener("pagehide", reset);
-  window.addEventListener("pageshow", requestFrames);
+  window.addEventListener("pagehide", reset,{signal:events.signal});
+  window.addEventListener("pageshow", requestFrames,{signal:events.signal});
   requestFrames();
+  return {close(){events.abort();channel.close();reset();}};
 }

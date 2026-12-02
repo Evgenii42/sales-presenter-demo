@@ -1,0 +1,218 @@
+Hub buttons [ 'Начать показ' ]
+Visual choices [ 'Пока не уточнили', 'Без машины', 'На машине' ]
+{
+  "passed": 21,
+  "checks": [
+    {
+      "name": "Intro loads",
+      "ok": true
+    },
+    {
+      "name": "Two-window initial sync",
+      "ok": true
+    },
+    {
+      "name": "Manager-only privacy",
+      "ok": true
+    },
+    {
+      "name": "Captions remain visible",
+      "ok": true
+    },
+    {
+      "name": "Keyboard pane resize",
+      "ok": true,
+      "details": 48
+    },
+    {
+      "name": "Transport changes narrative",
+      "ok": true,
+      "details": {
+        "lastTitle": "Свобода выбирать свой путь",
+        "otherTitle": "От дома — к метро и любимым местам"
+      }
+    },
+    {
+      "name": "Branch opens",
+      "ok": true
+    },
+    {
+      "name": "Layout to life scenario",
+      "ok": true
+    },
+    {
+      "name": "Rehearsal is removed",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1920",
+      "ok": true,
+      "details": {
+        "viewport": 1920,
+        "scroll": 1920,
+        "tools": 936,
+        "preview": 936,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1920",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1366",
+      "ok": true,
+      "details": {
+        "viewport": 1366,
+        "scroll": 1366,
+        "tools": 659,
+        "preview": 659,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1366",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1024",
+      "ok": true,
+      "details": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "tools": 496,
+        "preview": 496,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1024",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "scroll": 768,
+        "tools": 368,
+        "preview": 368,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 768",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "tools": 374,
+        "preview": 374,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 390",
+      "ok": true
+    },
+    {
+      "name": "No script errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "No missing local assets",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{
+  "passed": 8,
+  "checks": [
+    {
+      "name": "Pointer resize",
+      "ok": true,
+      "data": "41"
+    },
+    {
+      "name": "Width survives reload",
+      "ok": true
+    },
+    {
+      "name": "Minimum manager width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Minimum client width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Only the working edition is exposed",
+      "ok": true
+    },
+    {
+      "name": "Mobile menu stays in viewport",
+      "ok": true,
+      "data": {
+        "x": 18,
+        "y": 68,
+        "width": 360,
+        "height": 132.296875
+      }
+    },
+    {
+      "name": "Client assets load",
+      "ok": true,
+      "data": [
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 0,
+          "height": 0,
+          "loaded": true
+        },
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 202.4000244140625,
+          "height": 31.680004119873047,
+          "loaded": true
+        },
+        {
+          "src": "media/company-quarter.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/brand/photo-75dae61d400df1bcc659.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/opening-apartment-v2.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/company-keys.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "name": "Desktop header height 84px",
+      "ok": true
+    }
+  ]
+}
+{"passed":9}

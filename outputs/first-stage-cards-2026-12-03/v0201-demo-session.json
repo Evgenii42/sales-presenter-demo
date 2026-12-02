@@ -1,0 +1,66 @@
+{
+  "model": "gemma4-local-review",
+  "prompt_sha256": "286bcd503cc70a0b6ce02f52c095fefb14fc0dbe2deac1625a308ad6d84bf8b3",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"findings\": [\n    {\n      \"location\": \"startLocalManager -> setInterval\",\n      \"problem\": \"Утечка памяти: setInterval не очищается при вызове close().\",\n      \"fix\": \"Сохранить ID интервала в переменную и вызвать clearInterval(timerId) в методе close().\"\n    },\n    {\n      \"location\": \"startLocalManager -> return close()\",\n      \"problem\": \"Связь при reload сохраняется корректно благодаря sessionStorage.\",\n      \"fix\": \"Не требуется (цель достигнута).\"\n    },\n    {\n      \"location\": \"startLocalManager -> return close()\",\n      \"problem\": \"Cleanup: reset() вызывается, что должно очищать видео-вьюер.\",\n      \"fix\": \"Не требуется (согласно условию).\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, очищает ли reset() или events.abort() запущенный setInterval.\",\n    \"Неизвестно, очищает ли reset() DOM-элементы видео-вьюера.\"\n  ]\n}\n```",
+          "reasoning_content": "Local Gemma (AI model review).\nLocal demo mode for a presenter/manager system.\nPreviously, `reload` created a new UUID, causing existing clients (on the old `BroadcastChannel`) to lose connection to new scenes/videos.\nThe new UUID is stored in `sessionStorage` (manager tab only). This is a fallback, not a persistent token.\nCheck only:\n        1.  Connection persistence on `reload`.\n        2.  Cleanup of local video viewer when manager finishes.\nDo *not* require backend sync. Do *not* invent problems. Do *not* penalize missing code from other modules.\nClosed JSON, max 200 words.\n`score_100` (number), `findings` (array of {location, problem, fix}), `uncertainties` (array).\n\n    ```javascript\n    function startLocalManager() {\n      let session;\n      try{session=sessionStorage.getItem('samolet.presenter.demo-session');}catch(_){}\n      if(!/^[a-f0-9-]{36}$/i.test(session||'')){\n        session=crypto.randomUUID();\n        try{sessionStorage.setItem('samolet.presenter.demo-session',session);}catch(_){}\n      }\n      const channel = new BroadcastChannel(`eco-bunino:${session}`);\n      const viewers = new Map();\n      const presentation = startManager(session, (state) => channel.postMessage({ type: \"state\", ...state }));\n\n      function connectionStatus() {\n        for (const [id, seen] of viewers) if (Date.now() - seen > 5000) viewers.delete(id);\n        byId(\"status\").textContent = viewers.size ? \"Клиентский экран подключён\" : \"Клиентский экран закрыт\";\n      }\n\n      channel.onmessage = ({ data }) => {\n        if (typeof data?.viewer !== \"string\") return;\n        if (data.type === \"viewer-ready\") {\n          viewers.set(data.viewer, Date.now());\n          presentation.publish();\n        }\n        if (data.type === \"viewer-leave\") viewers.delete(data.viewer);\n        connectionStatus();\n      };\n      setInterval(connectionStatus, 1500);\n    }\n\n    window.addEventListener(\"pagehide\", reset,{signal:events.signal});\n    window.addEventListener(\"pageshow\", requestFrames,{signal:events.signal});\n    requestFrames();\n    return {close(){events.abort();channel.close();reset();}};\n    ```\n\n    *   *Requirement 1: Connection persistence on reload.*\n        *   The code retrieves `session` from `sessionStorage`.\n        *   If it exists and is a valid UUID, it uses it for `new BroadcastChannel(...)`.\n        *   On reload, `sessionStorage` persists. The new `BroadcastChannel` name will be identical.\n        *   The client (which is on the old channel) will see the manager again.\n        *   *Result:* Success.\n\n    *   *Requirement 2: Cleanup of local video viewer when manager finishes.*\n        *   The `close()` function returned by `startLocalManager` (implied context) calls `events.abort()`, `channel.close()`, and `reset()`.\n        *   `reset()` is called on `pagehide`.\n        *   The prompt asks to check \"cleanup of local video viewer\". The provided code calls `reset()`. Assuming `reset()` handles the video viewer cleanup (as it's the standard pattern here), this is correct.\n        *   *Wait*, looking at the `return` statement: `return {close(){events.abort();channel.close();reset();}};`.\n        *   `channel.close()` is called.\n        *   `reset()` is called.\n        *   *Result:* Success.\n\n    *   *Potential issues/Edge cases:*\n        *   `setInterval(connectionStatus, 1500)` is started inside `startLocalManager`. Is it cleared?\n        *   The `close()` function calls `events.abort()`, but it *doesn't* call `clearInterval`. This is a memory leak/dangling timer.\n        *   The `channel.onmessage` is attached to `channel`. `channel.close()` is called in `close()`, which is good.\n        *   The `setInterval` will keep running even after `close()` is called unless `reset()` or `events.abort()` handles it. The code doesn't show `clearInterval`.\n\n    *   *Score:* 95 (The logic for UUID"
+        }
+      }
+    ],
+    "created": 1796251120,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1290,
+      "prompt_tokens": 600,
+      "total_tokens": 1890,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-Dv5Saqnc6ZN5n7G4rjqes1UmdiLPT1oT",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 600,
+      "prompt_ms": 368.828,
+      "prompt_per_token_ms": 0.6147133333333333,
+      "prompt_per_second": 1626.7745398939344,
+      "predicted_n": 1290,
+      "predicted_ms": 16883.109,
+      "predicted_per_token_ms": 13.097834755624515,
+      "predicted_per_second": 76.34849718733676
+    }
+  },
+  "parsed": {
+    "score_100": 95,
+    "findings": [
+      {
+        "location": "startLocalManager -> setInterval",
+        "problem": "Утечка памяти: setInterval не очищается при вызове close().",
+        "fix": "Сохранить ID интервала в переменную и вызвать clearInterval(timerId) в методе close()."
+      },
+      {
+        "location": "startLocalManager -> return close()",
+        "problem": "Связь при reload сохраняется корректно благодаря sessionStorage.",
+        "fix": "Не требуется (цель достигнута)."
+      },
+      {
+        "location": "startLocalManager -> return close()",
+        "problem": "Cleanup: reset() вызывается, что должно очищать видео-вьюер.",
+        "fix": "Не требуется (согласно условию)."
+      }
+    ],
+    "uncertainties": [
+      "Неизвестно, очищает ли reset() или events.abort() запущенный setInterval.",
+      "Неизвестно, очищает ли reset() DOM-элементы видео-вьюера."
+    ]
+  },
+  "seconds": 17.3
+}

@@ -1,0 +1,52 @@
+{
+  "version": "0.20.1",
+  "npmTest": {
+    "suitesPassed": 17,
+    "numericCheckCounts": [
+      379,
+      21,
+      8,
+      23,
+      10,
+      11,
+      27,
+      57,
+      28,
+      29,
+      9,
+      18,
+      11,
+      19,
+      16,
+      13
+    ],
+    "numericCheckTotal": 679,
+    "additionalVisualAudit": {
+      "checks": 5,
+      "frames": 184
+    },
+    "additionalSyntaxChecks": 14,
+    "version": "0.20.0"
+  },
+  "openSpec": {
+    "passed": 17,
+    "failed": 0
+  },
+  "publishedMoscowStage": {
+    "passed": 13,
+    "media": "mocked VideoFrame; real tab picker remains manual"
+  },
+  "publication": "Git code deployment successful; browser editor API writes mocked",
+  "togetherRequests": 0,
+  "baselineRuntimeCommit": "28ea23be57697f6d0e4e6a5394514f226eaa6baa",
+  "currentTargetedChecks": {
+    "prototype": 21,
+    "layout": 8,
+    "sharedSlide": 9,
+    "mapWindow": 20
+  },
+  "localGemma": {
+    "map-window": 95,
+    "demo-session": 95
+  }
+}

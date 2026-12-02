@@ -159,6 +159,7 @@ function startManager(session, send) {
   const events = new AbortController();
   const options = { signal: events.signal };
   const catalogShare = startCatalogPublisher(session);
+  const catalogPreview = startCatalogViewer(session);
   const routePlanner = startRoutePlanner(options, () => {
     showMeetingSummary();
     meetingSelection.refresh();
@@ -1414,6 +1415,7 @@ function startManager(session, send) {
       meetingSelection.reset();
       admissions.clear();
       catalogShare.close();
+      catalogPreview?.close();
       events.abort();
       observer.disconnect();
       if (frame !== null) cancelAnimationFrame(frame);
@@ -1431,7 +1433,10 @@ function startManager(session, send) {
 }
 
 function startLocalManager() {
-  const session = crypto.randomUUID();
+  let session;
+  const navigation=performance.getEntriesByType('navigation')[0]?.type;
+  if(navigation==='reload'||navigation==='back_forward')try{session=sessionStorage.getItem('samolet.presenter.demo-session');}catch(_){}
+  if(!/^[a-f0-9-]{36}$/i.test(session||'')){session=crypto.randomUUID();try{sessionStorage.setItem('samolet.presenter.demo-session',session);}catch(_){}}
   const channel = new BroadcastChannel(`eco-bunino:${session}`);
   const viewers = new Map();
   const presentation = startManager(session, (state) => channel.postMessage({ type: "state", ...state }));
