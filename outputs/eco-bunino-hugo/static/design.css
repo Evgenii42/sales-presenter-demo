@@ -108,3 +108,27 @@ button:disabled{opacity:.42;cursor:not-allowed}.secondary{background:#e5f1ff;col
 @media(max-width:1300px){.cue-card,.knowledge-card,.needs-card{padding:16px}.cue-card .cue{font-size:15px}.knowledge-card h2,.needs-header h2{font-size:15px}.needs-header{gap:8px}.needs-header .secondary{padding:7px 10px;font-size:10px}.quick-needs{gap:10px}.segmented button{padding-inline:7px;font-size:11px}}
 @media(max-width:1000px){.needs-header{flex-wrap:wrap}.quick-needs{grid-template-columns:1fr}.scene-menu .stage-outline{position:fixed;right:12px;top:76px}}
 @media(max-width:680px){.quick-needs{grid-template-columns:1fr 1fr}.needs-header{flex-wrap:nowrap}.controls{max-width:calc(100% - 16px)}.controls button{min-width:105px}.scene-menu .stage-outline{top:68px}.segmented{flex-wrap:wrap}.segmented button{white-space:normal}}
+
+/* First stage: image above copy, as in the brand reference. */
+[data-scene=P01] .company-intro{font-size:14px;line-height:1.45;margin:10px 0 0}
+[data-scene=P01] .company-evidence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+[data-scene=P01] .company-evidence article{display:flex;flex-direction:column;min-height:0;border:0;border-radius:20px;overflow:hidden;background:#edf6ff}
+[data-scene=P01] .company-evidence article:first-child{background:#007bfc;color:#fff}
+[data-scene=P01] .company-evidence-visual{position:relative;min-width:0;aspect-ratio:16/10;width:100%;overflow:hidden}
+[data-scene=P01] .company-evidence-image{display:block;width:100%;height:100%;min-height:0;aspect-ratio:auto;object-fit:cover}
+[data-scene=P01] .company-evidence-visual figcaption{max-width:calc(100% - 16px);font-size:10px;line-height:1.3;padding:6px 8px;left:8px;bottom:8px;border-radius:10px;overflow-wrap:anywhere;backdrop-filter:blur(8px)}
+[data-scene=P01] .company-evidence-copy{display:flex;flex-direction:column;flex:1;gap:8px;padding:14px}
+[data-scene=P01] .company-evidence .scene-label{display:block;font-size:9px;line-height:1.35;letter-spacing:.3px;text-transform:uppercase;margin:0;color:inherit;opacity:.85}
+[data-scene=P01] .company-evidence h2{font-size:17px;line-height:1.2;letter-spacing:-.4px;margin:0}
+[data-scene=P01] .company-evidence p:not(.scene-label){font-size:12px;line-height:1.45;margin:0}
+[data-scene=P01] .company-evidence .source-link{margin-top:auto;padding-top:12px;font-size:11px}
+[data-scene=P01] .company-evidence article:first-child .source-link{color:#fff}
+[data-role=client] [data-scene=P01] .company-evidence{grid-template-columns:repeat(4,minmax(0,1fr))}
+[data-role=client] [data-scene=P01] .company-evidence-copy{padding:20px}
+[data-role=client] [data-scene=P01] .company-evidence h2{font-size:22px}
+[data-role=client] [data-scene=P01] .company-evidence p:not(.scene-label){font-size:15px}
+[data-role=client] [data-scene=P01] .company-evidence-visual figcaption{font-size:12px}
+[data-role=client] [data-scene=P01] .company-intro{font-size:16px}
+@media(max-width:1100px){[data-role=client] [data-scene=P01] .company-evidence{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){[data-scene=P01] .company-evidence{gap:8px}[data-scene=P01] .company-evidence-copy{padding:12px}[data-scene=P01] .company-evidence h2{font-size:15px}}
+@media(max-width:480px){[data-role=client] [data-scene=P01] .company-evidence{grid-template-columns:1fr}[data-role=client] [data-scene=P01] .company-evidence h2{font-size:20px}}

@@ -1,0 +1,67 @@
+{
+  "model": "gemma4-local-review",
+  "prompt_sha256": "7c295213471f93f2f11d13ea28d363f973d8a03173144c7db0837f7d2ec245a7",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 85,\n  \"reason\": \"Реализация соответствует структуре данных source cells и логике рендеринга этапов (P01, P02). Логика переключения контекста и обработки 'brand' версии присутствует. Однако в предоставленном коде отсутствуют элементы Manager UI (сворачиваемая справка, единый блок потребностей) и логика перехода от 10-го этапа.\",\n  \"findings\": [\n    {\n      \"location\": \"renderScene function\",\n      \"problem\": \"Отсутствует визуальное разделение на 'подсказку/действие' и 'справку БЗ' согласно требованиям Manager UI; контент рендерится единым блоком detail.\",\n      \"fix\": \"Разделить section.detail на два компонента: один для action/hint (слева), другой для сворачиваемой справки (справа/опционально).\"\n    },\n    {\n      \"location\": \"renderCompanyEvidence function\",\n      \"problem\": \"Использование copyLine(caption, currentEdition) может привести к несоответствию заголовков, если в редакторе сделан override, не учтенный в логике рендеринга карточек.\",\n      \"fix\": \"Убедиться, что renderCompanyEvidence учитывает пользовательские override заголовков из редактора, а не только базовые значения из source.\"\n    },\n    {\n      \"location\": \"renderScene function\",\n      \"problem\": \"Не реализован механизм возврата на исходный экран после заполнения полной формы (требование: 'Полная форма возвращает на исходный экран').\",\n      \"fix\": \"Добавить callback или состояние в renderScene для обработки завершения формы с возвратом к текущему id сцены.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Невозможно проверить наличие 10 этапов и заголовков второй схемы, так как в source предоставлены только P01, P02 и карточки компании.\",\n    \"Невозможно подтвердить работу механизма сохранения пустой справки в JSON, так как отсутствует код сохранения/загрузки состояния редактора.\"\n  ]\n}\n```",
+          "reasoning_content": "Model Reviewer (local Gemma).\nCheck current implementation against requirements, UX, and reproducible defects.\nScore (0-100), reason, findings (array of location/problem/fix), uncertainties (array).\nStrictly JSON. No Markdown. Max 250 words. Max 4 significant findings.\n\n        *   Follow Zhanna's document: 10 stages, specific headers from the 2nd detailed scheme on the 1st sheet. No renaming.\n        *   Stage 10 (Finishing/Отделка) is equal/independent. Direct transition from Selection (подбор), then return to candidates.\n        *   Manager UI: Left side (hint + action), optional collapsible Knowledge Base (KB/справка), single block of needs.\n        *   Scene list: Hidden in header menu.\n        *   Empty KB: Hidden in normal mode, available in editor, saved via JSON.\n        *   Known needs: Confirmed.\n        *   Client fields/notes: Private.\n        *   Full form: Returns to the original screen.\n        *   User header overrides: Allowed in editor, but base names are copied and checked against `source cells`.\n        *   \"Together\" is disabled.\n        *   Data/Code provided: `source` (JSON with slide content), `currentP01`, `currentP02`, `cards`, `openingOrder`, and JS functions (`isCompanyOverview`, `renderCompanyEvidence`, `renderScene`).\n\n    *   *Source Data Analysis:*\n        *   `currentP01`: Stage 1. Title: \"От первого впечатления — к своей квартире\". Context: \"Мы создаем кварталы...\". Action: \"Назовите три шага...\".\n        *   `currentP02`: Stage 2. Title: \"Самолет — это кварталы для жизни...\".\n        *   `cards`:\n            *   P01: \"Знакомимся с компанией\" (eyebrow), \"Кварталы для жизни\" (title), \"Узнаем, кто строит ваш дом\" (caption).\n            *   P02: \"Смотрим проект\" (eyebrow), \"Знакомство с районом\" (title), \"Представим ваш день в новом районе\" (caption).\n            *   P03 (implied/layout): \"Выбираем планировку\" (eyebrow), \"Место вашим привычкам\" (title), \"Примерим квартиру к вашей жизни\" (caption).\n            *   P04 (implied/purchase): \"Разбираемся с покупкой\" (eyebrow), \"Покупка шаг за шагом\" (title), \"Пройдем путь к ключам вместе\" (caption).\n        *   `openingOrder`: `[\"P01\", \"P04\", \"P02\"]`. Wait, the requirement says \"all 10 stages\" and \"headers of the second detailed scheme\". The `openingOrder` looks like a specific sequence for the intro.\n\n    *   *Code Analysis:*\n        *   `renderCompanyEvidence`: Renders cards. Uses `copyLine(caption, currentEdition)`.\n        *   `renderScene`:\n            *   Handles `P01` specifically (adds `company-cover` class and `company-intro` paragraph).\n            *   Handles `U20` (Selection) by calling `renderSelection()`.\n            *   Handles `U09` (Layout/Planning) with `exact-layout` class.\n            *   Handles `U01` (Project) with `scene-evidence` span.\n            *   `material` logic: Links to project pages or \"How to buy\".\n            *   `clientMode`: Shows/hides based on `phase`.\n\n    *   *Requirement Check:*\n        *   *10 stages/Headers:* The `source` only shows P01, P02, and some company cards. I can't verify all 10 stages from the snippet, but I can check if the *provided* ones match the `source` cells.\n        *   *Stage 10 (Finishing):* Not present in the code/data.\n        *   *Manager UI (Left hint/action, KB, Needs):* The code for `renderScene` shows `<section class=\"detail story-block\" data-anchor=\"detail\">` which contains `scene.gate` and `frame.context`. This seems to be the \"detail\" block. The \"hint/action\" isn't explicitly a separate \"left\" component in this snippet, but `scene-links` is present.\n        *   *Scene list in header:* Not visible in"
+        }
+      }
+    ],
+    "created": 1796243638,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1513,
+      "prompt_tokens": 6070,
+      "total_tokens": 7583,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-Q8ZNfgKNN9mLVrDThrISRU7c7MWbgHMY",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 6070,
+      "prompt_ms": 3286.009,
+      "prompt_per_token_ms": 0.5413523887973641,
+      "prompt_per_second": 1847.2256162414649,
+      "predicted_n": 1513,
+      "predicted_ms": 19099.209,
+      "predicted_per_token_ms": 12.631751984126984,
+      "predicted_per_second": 79.16558219767113
+    }
+  },
+  "parsed": {
+    "score_100": 85,
+    "reason": "Реализация соответствует структуре данных source cells и логике рендеринга этапов (P01, P02). Логика переключения контекста и обработки 'brand' версии присутствует. Однако в предоставленном коде отсутствуют элементы Manager UI (сворачиваемая справка, единый блок потребностей) и логика перехода от 10-го этапа.",
+    "findings": [
+      {
+        "location": "renderScene function",
+        "problem": "Отсутствует визуальное разделение на 'подсказку/действие' и 'справку БЗ' согласно требованиям Manager UI; контент рендерится единым блоком detail.",
+        "fix": "Разделить section.detail на два компонента: один для action/hint (слева), другой для сворачиваемой справки (справа/опционально)."
+      },
+      {
+        "location": "renderCompanyEvidence function",
+        "problem": "Использование copyLine(caption, currentEdition) может привести к несоответствию заголовков, если в редакторе сделан override, не учтенный в логике рендеринга карточек.",
+        "fix": "Убедиться, что renderCompanyEvidence учитывает пользовательские override заголовков из редактора, а не только базовые значения из source."
+      },
+      {
+        "location": "renderScene function",
+        "problem": "Не реализован механизм возврата на исходный экран после заполнения полной формы (требование: 'Полная форма возвращает на исходный экран').",
+        "fix": "Добавить callback или состояние в renderScene для обработки завершения формы с возвратом к текущему id сцены."
+      }
+    ],
+    "uncertainties": [
+      "Невозможно проверить наличие 10 этапов и заголовков второй схемы, так как в source предоставлены только P01, P02 и карточки компании.",
+      "Невозможно подтвердить работу механизма сохранения пустой справки в JSON, так как отсутствует код сохранения/загрузки состояния редактора."
+    ]
+  },
+  "seconds": 33.2
+}
