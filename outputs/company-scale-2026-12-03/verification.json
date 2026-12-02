@@ -1,0 +1,57 @@
+{
+  "checks": [
+    {
+      "name": "Source infographic is copied without pixel changes",
+      "ok": true
+    },
+    {
+      "name": "Complete infographic is contained in manager",
+      "ok": true
+    },
+    {
+      "name": "Complete infographic is contained in client",
+      "ok": true
+    },
+    {
+      "name": "Company description remains in the client story",
+      "ok": true
+    },
+    {
+      "name": "Undated source figures have a private manager note",
+      "ok": true
+    },
+    {
+      "name": "Knowledge note can be collapsed",
+      "ok": true
+    },
+    {
+      "name": "Collapsed note does not obscure the image",
+      "ok": true
+    },
+    {
+      "name": "Exact apartment-map entry remains available",
+      "ok": true
+    },
+    {
+      "name": "Photo sections remain intact and illustration is separate",
+      "ok": true
+    },
+    {
+      "name": "Infographic composition fits at 1440",
+      "ok": true
+    },
+    {
+      "name": "Infographic composition fits at 1920",
+      "ok": true
+    },
+    {
+      "name": "Infographic composition fits at 1024",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

@@ -17,8 +17,9 @@ const brandContent = {
       "title": "Самолет — это кварталы для жизни с заботой о будущем",
       "context": "Мы строим кварталы для жизни со всей социальной инфраструктурой: школами, детскими садами, поликлиниками, спортивными и развивающими центрами, кафе и магазинами. Формируем долгосрочные отношения с жителями, сообществами, партнерами и инвесторами. Вместе мы создаем надежную основу для роста и уверенности в завтрашнем дне.",
       "captions": [],
-      "artwork": "brand-71450e7a5df7da1ce35a",
-      "points": null
+      "artwork": "company-scale-reference",
+      "points": null,
+      "fit": "contain"
     },
     "P03": {
       "title": "В поисках той самой планировки",
@@ -1140,6 +1141,16 @@ const brandContent = {
       "url": "https://samolet.ru/lp/how-to-buy/",
       "link": "Как проходит покупка",
       "role": "purchase"
+    }
+  ],
+  "illustrations": [
+    {
+      "id": "company-scale-reference",
+      "file": "company-scale-reference.webp",
+      "label": "Самолет · масштаб компании · этап 2",
+      "alt": "Карта присутствия Самолета в России: 14 регионов. 127+ проектов, 600 000+ семей, 130+ школ и детских садов, 400+ домов. Земельный банк 41,5 млн м².",
+      "sourcePage": "Этап 2",
+      "sourceCell": "Vu0rcMMMx9uB4_MjXaKA-10"
     }
   ],
   "topics": {
@@ -2542,6 +2553,7 @@ const brandContent = {
 };
 
 for (const photo of brandContent.photoLibrary) audienceArt[photo.id] = photo;
+for (const art of brandContent.illustrations) audienceArt[art.id] = art;
 publicStory.phases = brandContent.phases;
 publicStory.scenePhases = brandContent.phaseMap;
 publicStory.meetingOpening = brandContent.openingOrder;
