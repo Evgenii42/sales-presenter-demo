@@ -468,9 +468,9 @@
   function configureNeeds(){
     const id=currentScene,custom=Boolean(publicStory.scenes[id]?.custom),definitionKey=(custom?'$slide:':'$screen:')+id,definition=clone(mergedDoc().scenes[definitionKey]||emptyRecord());
     definition.fields ||= {};
-    if(!custom&&!mergedDoc().scenes[definitionKey]&&(!document.getElementById('visual-controls').hidden||id==='U07'&&isInfrastructureStory(id))){
-      definition.fields.needsMode='question';definition.fields.question=id==='U05'?'Как вы обычно добираетесь?':id==='U07'&&isInfrastructureStory(id)?'Что важно в повседневной жизни?':'Что важнее на этом слайде?';
-      (visualContexts[id]||[]).forEach((option,i)=>{if(option){definition.fields['choice-'+(i+1)]=id==='U05'?['Общественный транспорт','Личный автомобиль'][i]||option.control:option.control;if(id==='U05'){definition.fields['next-'+(i+1)]=i===0?'T01.1':'T02.1';definition.fields['transport-'+(i+1)]=i===0?'mt':'auto';}else if(id==='U07'&&isInfrastructureStory(id)){definition.fields['next-'+(i+1)]=brandContent.infrastructure.choices[i]?.first||'';}}});
+    if(!custom&&!mergedDoc().scenes[definitionKey]&&(!document.getElementById('visual-controls').hidden||id==='U07'&&isInfrastructureStory(id)||sourceStoryExperience(id)?.entry===id&&sourceStoryExperience(id).choices.length)){
+      definition.fields.needsMode='question';definition.fields.question=id==='U05'?'Как вы обычно добираетесь?':id==='U07'&&isInfrastructureStory(id)?'Что важно в повседневной жизни?':sourceStoryExperience(id)?.entry===id?'Что хотите рассмотреть подробнее?':'Что важнее на этом слайде?';
+      (visualContexts[id]||[]).forEach((option,i)=>{if(option){definition.fields['choice-'+(i+1)]=id==='U05'?['Общественный транспорт','Личный автомобиль'][i]||option.control:option.control;if(id==='U05'){definition.fields['next-'+(i+1)]=i===0?'T01.1':'T02.1';definition.fields['transport-'+(i+1)]=i===0?'mt':'auto';}else if(id==='U07'&&isInfrastructureStory(id)){definition.fields['next-'+(i+1)]=brandContent.infrastructure.choices[i]?.first||'';}else if(sourceStoryExperience(id)?.entry===id){definition.fields['next-'+(i+1)]=sourceStoryExperience(id).choices[i]?.first||'';}}});
     }
 
     const existing=Object.entries(definition.fields).filter(([key])=>key.startsWith('choice-'));

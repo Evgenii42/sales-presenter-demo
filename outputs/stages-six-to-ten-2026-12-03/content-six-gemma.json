@@ -1,0 +1,64 @@
+{
+  "model": "gemma4-local-review",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"findings\": [\n    {\n      \"location\": \"S61.5 (Менять привычный игровой маршрут)\",\n      \"severity\": \"low\",\n      \"problem\": \"Риск дезинформации: в инструкции указано, что фото не соответствует конкретному месту (парку у ОП), а в контенте это может быть воспринято как гарантия наличия именно этой площадки.\",\n      \"fix\": \"Добавить в текст (captions) или в комментарий для менеджера акцент на том, что это пример разнообразия оборудования, а не конкретный вид из окна.\"\n    },\n    {\n      \"location\": \"S64.1 (Добавить занятия в прогулку с собакой)\",\n      \"severity\": \"low\",\n      \"problem\": \"Несоответствие визуального ряда и функции: в инструкции сказано, что фото площадки не найдено и использована прогулочная среда, что может запутать клиента при встрече с реальностью.\",\n      \"fix\": \"Использовать в качестве фото именно ту среду, которая соответствует контенту (лес/тропа), чтобы не создавать ложных ожиданий от площадки.\"\n    }\n  ],\n  \"limits\": [\n    \"Не обещана полная тишина (соблюдено)\",\n    \"Не обещана доходность и рост цены (соблюдено)\",\n    \"Не обещана конкретная дата или наличие всех пакетов отделки (соблюдено)\",\n    \"Не обещана анимация в Зоополисе (соблюдено)\"\n  ]\n}\n```",
+          "reasoning_content": "Independent Reviewer (Local Gemma).\nReal estate sales prototype (Russian language).\n\n        *   Follow sources.\n        *   Useful storytelling about life.\n        *   Minimum repetitive questions.\n        *   Private choice for the manager (manager-led selection).\n        *   *Strict Prohibitions:* Do not promise total silence, price growth, specific returns, specific dates, or unproven amenities/completions.\n        *   *Output Format:* JSON only: `{\"score_100\":number,\"findings\":[{\"location\":\"ID or topic\",\"severity\":\"high|medium|low\",\"problem\":\"specific\",\"fix\":\"suggestion\"}],\"limits\":[]}`.\n        *   *Evaluation Criteria:* Clarity/naturalness of Russian, usefulness for choice, adherence to sources, absence of false promises.\n        *   *Constraint:* Don't invent problems. Distinguish between missing data and implemented functions.\n\n    *   *Scope:* Stage 6 (Environment and Landscaping).\n    *   *Source Rules:*\n        *   Stage names must match the methodology.\n        *   Full branding only for stage 6.\n        *   Stage 7 is incomplete (not relevant here).\n        *   Archive data (50 rub/m2, 15-20% growth, 45k rent) is *not* current.\n        *   *Crucial:* Do not promise \"total silence\", \"no elevator waiting\", or \"all finishing packages\" (unconfirmed).\n    *   *Content Analysis (Stage 6 - Environment):*\n        *   *B06 (General):* Focus on leisure, habits. Mentions \"quiet zones\" and \"active zones\".\n        *   *B06R (Transition):* Summarize and move to the house.\n        *   *Branch: For Children:*\n            *   S61.1: Active vs quiet zones.\n            *   S61.2: Age-appropriate equipment.\n            *   S61.3: Sports courts.\n            *   S61.4: \"Zoopolis\" park (open environment, not animation).\n            *   S61.5: Different playgrounds (warning: don't misattribute photos).\n            *   S61.6: Parking outside (no cars in yard).\n        *   *Branch: Active Weekends:*\n            *   S62.1: Outdoor workout equipment.\n            *   S62.2: Scooters/kicksharing.\n            *   S62.3: Forest trails.\n            *   S62.4: Ice arena (Samolyot Arena).\n        *   *Branch: Silver Age (Parents):*\n            *   S63.1: Walking paths/accessibility.\n            *   S63.2: Pergolas/seating/table games.\n        *   *Branch: Dog Owners:*\n            *   S64.1: Dog playground (check fencing/rules).\n            *   S64.2: Forest walks.\n            *   S64.3: Pet services (shops/vets).\n        *   *Branch: Silence and Solitude:*\n            *   S65.1: Quiet spots (Warning: don't promise total silence).\n            *   S65.2: Evening leisure/cafes.\n\n    *   *Clarity/Naturalness:* The Russian is professional, empathetic, and narrative-driven. It avoids \"salesy\" clichés and focuses on lifestyle.\n    *   *Usefulness:* High. It segments by user persona (parents, seniors, dog owners, active people), which is great for a sales prototype.\n    *   *Adherence to Sources:*\n        *   The \"Zoopolis\" note is good (clarifies it's an environment, not animation).\n        *   The \"Parking\" note is good (clarifies the layout).\n        *   The \"Ice Arena\" note is good (mentions checking schedules).\n    *   *False Promises Check:*\n        *   *Silence:* The \"proof\" notes explicitly say \"don't promise total silence.\" The \"action\" for the manager says \"check the regime.\" This is handled correctly in the *instructions* to the manager, but I need to check if the *content* itself makes the promise.\n        *   *Content check:* \"Найти свой уголок для спокойного отдыха\" (Find your corner for quiet rest) is a lifestyle suggestion, not a guarantee of decibel levels.\n        *   *Finishing/Amenities:* No mention of unconfirmed finishing packages.\n        *   *Price/Growth:* No mention of price growth or specific returns.\n    *   *Potential Issues:*\n        *   *"
+        }
+      }
+    ],
+    "created": 1796306446,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1391,
+      "prompt_tokens": 6898,
+      "total_tokens": 8289,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-sGVmB0A5Ngv7Uoh9qPrfJ7cbM3mmcIHK",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 6898,
+      "prompt_ms": 4248.617,
+      "prompt_per_token_ms": 0.6159201217744273,
+      "prompt_per_second": 1623.5871578916149,
+      "predicted_n": 1391,
+      "predicted_ms": 19989.744,
+      "predicted_per_token_ms": 14.381110791366906,
+      "predicted_per_second": 69.53565788536362
+    }
+  },
+  "review": {
+    "score_100": 95,
+    "findings": [
+      {
+        "location": "S61.5 (Менять привычный игровой маршрут)",
+        "severity": "low",
+        "problem": "Риск дезинформации: в инструкции указано, что фото не соответствует конкретному месту (парку у ОП), а в контенте это может быть воспринято как гарантия наличия именно этой площадки.",
+        "fix": "Добавить в текст (captions) или в комментарий для менеджера акцент на том, что это пример разнообразия оборудования, а не конкретный вид из окна."
+      },
+      {
+        "location": "S64.1 (Добавить занятия в прогулку с собакой)",
+        "severity": "low",
+        "problem": "Несоответствие визуального ряда и функции: в инструкции сказано, что фото площадки не найдено и использована прогулочная среда, что может запутать клиента при встрече с реальностью.",
+        "fix": "Использовать в качестве фото именно ту среду, которая соответствует контенту (лес/тропа), чтобы не создавать ложных ожиданий от площадки."
+      }
+    ],
+    "limits": [
+      "Не обещана полная тишина (соблюдено)",
+      "Не обещана доходность и рост цены (соблюдено)",
+      "Не обещана конкретная дата или наличие всех пакетов отделки (соблюдено)",
+      "Не обещана анимация в Зоополисе (соблюдено)"
+    ]
+  },
+  "seconds": 40.7
+}

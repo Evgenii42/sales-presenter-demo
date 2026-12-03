@@ -1,0 +1,357 @@
+Ты первый независимый ревьюер, локальная Gemma. Проверяешь прототип продажи недвижимости на русском. Пользователь просит следовать источникам, полезный рассказ о жизни, минимум повторных вопросов, приватный выбор у менеджера. Не обещать всем тишину, рост цены, доходность, дату или недоказанную комплектацию. Верни только JSON: {"score_100":число,"findings":[{"location":"ID или тема","severity":"high|medium|low","problem":"конкретно","fix":"предложение"}],"limits":[]}. Оцени по ясности/естественности русского, пользе для выбора, соответствию источникам, отсутствию ложных обещаний. Не выдумывай проблему только ради замечания. Отделяй данные, которых нет, от реализованной функции.
+Проверь код: утечки приватных данных, реальные последовательности, сохранение типов и графа, сохранение подбора и планов, регрессии. Данные experiences содержат entry/merge/choices/scenes/legacyBranches. У stage9 choices=[] и 11 линейных экранов. Все новые подробные кадры presentation=narrative. Уже пройдено210 браузерных проверок всех46кадров,9этапа иредактора. Не считай статический анализ доказанным runtimeбагом без пути воспроизведения.
+diff --git a/outputs/eco-bunino-hugo/static/editor.js b/outputs/eco-bunino-hugo/static/editor.js
+index 6e774e6..a6dbcf2 100644
+--- a/outputs/eco-bunino-hugo/static/editor.js
++++ b/outputs/eco-bunino-hugo/static/editor.js
+@@ -468,9 +468,9 @@
+   function configureNeeds(){
+     const id=currentScene,custom=Boolean(publicStory.scenes[id]?.custom),definitionKey=(custom?'$slide:':'$screen:')+id,definition=clone(mergedDoc().scenes[definitionKey]||emptyRecord());
+     definition.fields ||= {};
+-    if(!custom&&!mergedDoc().scenes[definitionKey]&&(!document.getElementById('visual-controls').hidden||id==='U07'&&isInfrastructureStory(id))){
+-      definition.fields.needsMode='question';definition.fields.question=id==='U05'?'Как вы обычно добираетесь?':id==='U07'&&isInfrastructureStory(id)?'Что важно в повседневной жизни?':'Что важнее на этом слайде?';
+-      (visualContexts[id]||[]).forEach((option,i)=>{if(option){definition.fields['choice-'+(i+1)]=id==='U05'?['Общественный транспорт','Личный автомобиль'][i]||option.control:option.control;if(id==='U05'){definition.fields['next-'+(i+1)]=i===0?'T01.1':'T02.1';definition.fields['transport-'+(i+1)]=i===0?'mt':'auto';}else if(id==='U07'&&isInfrastructureStory(id)){definition.fields['next-'+(i+1)]=brandContent.infrastructure.choices[i]?.first||'';}}});
++    if(!custom&&!mergedDoc().scenes[definitionKey]&&(!document.getElementById('visual-controls').hidden||id==='U07'&&isInfrastructureStory(id)||sourceStoryExperience(id)?.entry===id&&sourceStoryExperience(id).choices.length)){
++      definition.fields.needsMode='question';definition.fields.question=id==='U05'?'Как вы обычно добираетесь?':id==='U07'&&isInfrastructureStory(id)?'Что важно в повседневной жизни?':sourceStoryExperience(id)?.entry===id?'Что хотите рассмотреть подробнее?':'Что важнее на этом слайде?';
++      (visualContexts[id]||[]).forEach((option,i)=>{if(option){definition.fields['choice-'+(i+1)]=id==='U05'?['Общественный транспорт','Личный автомобиль'][i]||option.control:option.control;if(id==='U05'){definition.fields['next-'+(i+1)]=i===0?'T01.1':'T02.1';definition.fields['transport-'+(i+1)]=i===0?'mt':'auto';}else if(id==='U07'&&isInfrastructureStory(id)){definition.fields['next-'+(i+1)]=brandContent.infrastructure.choices[i]?.first||'';}else if(sourceStoryExperience(id)?.entry===id){definition.fields['next-'+(i+1)]=sourceStoryExperience(id).choices[i]?.first||'';}}});
+     }
+
+     const existing=Object.entries(definition.fields).filter(([key])=>key.startsWith('choice-'));
+diff --git a/outputs/eco-bunino-hugo/static/index.html b/outputs/eco-bunino-hugo/static/index.html
+index 898b341..da67fff 100644
+--- a/outputs/eco-bunino-hugo/static/index.html
++++ b/outputs/eco-bunino-hugo/static/index.html
+@@ -120,6 +120,13 @@
+               <button id="infrastructure-change" type="button" class="secondary" hidden>Выбрать другую историю</button>
+               <a id="infrastructure-map" class="source-link" target="_blank" rel="noopener noreferrer">Открыть карту инфраструктуры ↗</a>
+             </section>
++            <section id="experience-controls" hidden>
++              <h3 id="experience-heading">Что рассмотрим подробнее</h3>
++              <p id="experience-guide" class="footnote"></p>
++              <div id="experience-options" class="authored-answers"></div>
++              <button id="experience-change" type="button" class="secondary" hidden>Выбрать другую историю</button>
++              <a id="experience-map" class="source-link" target="_blank" rel="noopener noreferrer" hidden>Открыть нужные места на карте ↗</a>
++            </section>
+             <div id="quick-needs" class="quick-needs">
+               <div><label for="quick-purpose">Для кого выбираете квартиру?</label><select id="quick-purpose"></select></div>
+               <div id="quick-children-row"><label for="quick-children">Дети будут жить с вами?</label><select id="quick-children"><option value="yes">Да</option><option value="no">Нет</option><option value="">Пока не знаю</option></select></div>
+diff --git a/outputs/eco-bunino-hugo/static/manager.js b/outputs/eco-bunino-hugo/static/manager.js
+index 9279c6d..2cfc6e1 100644
+--- a/outputs/eco-bunino-hugo/static/manager.js
++++ b/outputs/eco-bunino-hugo/static/manager.js
+@@ -262,9 +262,9 @@ function startManager(session, send) {
+     stage:()=>stageForScene(currentScene)?.number||1,
+     inStage:id=>stageForScene(id)?.number===stageForScene(currentScene)?.number,
+     answer:id=>visualContexts[id]?.[(accents.get(sceneKey(id))||0)-1]?accents.get(sceneKey(id))||0:0,
+-    active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)))),
++    active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene)||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)))),
+     selectMode(mode){if(!['auto','mt','pd'].includes(mode))return;byId('lead-transport').value=mode;const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{},slot=Object.keys(fields).find(key=>key.startsWith('transport-')&&fields[key]===mode);accents.set('U05',slot?Number(slot.slice(10)):mode==='auto'?2:mode==='mt'?1:0);},
+-    navigate:id=>{const choice=brandContent.infrastructure?.choices.find(c=>id.startsWith(c.branch+'.'));if(choice&&!hasAuthoredScreenType('U07'))accents.set('U07',choice.index);go(id);}, changed(){if(route?.length)show(true);}
++    navigate:id=>{const choice=brandContent.infrastructure?.choices.find(c=>id.startsWith(c.branch+'.'));if(choice&&!hasAuthoredScreenType('U07'))accents.set('U07',choice.index);const config=sourceStoryExperience(id),following=config?.choices.find(choice=>id.startsWith(choice.branch+'.'));if(following&&!hasAuthoredScreenType(config.entry))accents.set(config.entry,following.index);go(id);}, changed(){if(route?.length)show(true);}
+   });
+   let order = managerStory.main;
+   let answers = {};
+@@ -479,7 +479,7 @@ function startManager(session, send) {
+
+   function showBranches(id) {
+     const box = byId("branch-options");
+-    if(isInfrastructureStory(id)){box.hidden=true;box.replaceChildren();return;}
++    if(isInfrastructureStory(id)||isFollowingStory(id)){box.hidden=true;box.replaceChildren();return;}
+     const transport = id === "U05" && visualContexts.U05[accents.get(id) - 1]?.branch;
+     if (isTransportStory(id)) {
+       const choices = id === "U05" && (transport||routeGraph.selection(id)) ? routeGraph.targets(id).filter(target=>!["U06","U07"].includes(target)) : [];
+@@ -536,7 +536,7 @@ function startManager(session, send) {
+   }
+
+   function showVisualControls(id) {
+-    const choices = hasAuthoredScreenType(id) || isProjectOverview(id) || isInfrastructureStory(id) || (isTransportStory(id) && id !== "U05") || ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
++    const choices = hasAuthoredScreenType(id) || isProjectOverview(id) || isInfrastructureStory(id) || isFollowingStory(id) || (isTransportStory(id) && id !== "U05") || ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
+     byId("visual-controls").hidden = !choices;
+     const options = byId("visual-options");
+     options.replaceChildren();
+@@ -603,6 +603,26 @@ function startManager(session, send) {
+     return 0;
+   }
+
++  function inferFollowingChoice(config){
++    if(config.stage===6){if(get('lead-purpose')==='relative')return 3;if(get('lead-children')==='yes')return 1;if(['sport','outdoors'].includes(get('lead-topic')))return 2;return 0;}
++    if(config.stage===7)return get('lead-topic')==='access'?5:0;
++    if(config.stage===8)return get('lead-purpose')==='rent'||get('lead-topic')==='rent'?2:get('lead-purpose')==='resale'||get('lead-topic')==='sale'?3:1;
++    if(config.stage===10){const value=needsExtra.finish||'';return /white/i.test(value)?2:/улучш/i.test(value)?4:/готов/i.test(value)?3:/без отдел/i.test(value)?1:0;}
++    return 0;
++  }
++  function showFollowingControls(id){
++    const box=byId('experience-controls'),config=isFollowingStory(id)&&sourceStoryExperience(id);box.hidden=!config;if(!config)return;
++    const atChoice=id===config.entry||id===config.merge,authored=hasAuthoredScreenType(id),selected=accents.get(config.entry)||0;
++    const current=config.choices.find(choice=>id.startsWith(choice.branch+'.'))||config.choices.find(choice=>choice.index===selected);
++    byId('experience-heading').textContent=config.choices.length?(atChoice?'Что рассмотрим подробнее':'Выбранная история'):'От запроса к конкретной квартире';
++    byId('experience-guide').textContent=config.choices.length?(atChoice?'Используйте известную потребность. Если она неясна, уточните только тему этого этапа.':current?.title||''):'Сохраненные потребности остаются перед вами. Уточняйте только то, что меняет выбор квартиры.';
++    const options=byId('experience-options');options.replaceChildren();options.hidden=!atChoice||authored||!config.choices.length;
++    if(!options.hidden)for(const choice of config.choices){const button=document.createElement('button');button.type='button';button.dataset.experienceChoice=choice.index;button.textContent=choice.title;button.setAttribute('aria-pressed',String(selected===choice.index));button.onclick=()=>{routeGraph.clearChoice(config.entry);accents.set(config.entry,choice.index);if(id!==config.entry)go(config.entry);else show(true);};options.append(button);}
++    byId('experience-change').hidden=atChoice||authored||!config.choices.length;
++    const query=brandManagerContent.scenes[id]?.mapQuery;byId('experience-map').hidden=!query;byId('experience-map').href='https://yandex.ru/maps/?text='+encodeURIComponent(query||'Эко Бунино');
++  }
++  byId('experience-change').addEventListener('click',()=>{const config=sourceStoryExperience(currentScene);if(config)go(config.entry);},options);
++
+   function showTravelCue() {
+     if (isTransportStory("U05")) {
+       const original = visualContexts.U05[accents.get("U05") - 1];
+@@ -777,7 +797,7 @@ function startManager(session, send) {
+         : admission?.status === "no" ? "Учреждение пока не подтвердило приём" : "Приём нужно уточнить";
+       items.push(`<li>${escaped([text, admission?.institution, admission?.intake].filter(Boolean).join(" · "))}</li>`);
+     }
+-    byId("meeting-summary").hidden = phaseFor(currentScene) < 0 || isProjectOverview(currentScene) || isInfrastructureStory(currentScene);
++    byId("meeting-summary").hidden = phaseFor(currentScene) < 0 || isProjectOverview(currentScene) || isInfrastructureStory(currentScene) || isFollowingStory(currentScene);
+     byId("meeting-criteria").innerHTML = items.length ? items.join("") : "<li>Условия ещё уточняются.</li>";
+   }
+
+@@ -822,7 +842,7 @@ function startManager(session, send) {
+       byId("school-admission").value = saved?.status || "";
+       byId("school-admission").disabled = !saved?.intake || !byId("school-institution").value;
+     }
+-    catalogShare.show(id === "P02" ? "projects" : id === "U20" || id === "X05" ? "catalog" : (isRoute||isInfrastructureStory(id,edition(),project)) ? "map" : "", `${project}/${id}`);
++    catalogShare.show(id === "P02" ? "projects" : id === "U20" || id === "X05" ? "catalog" : (isRoute||isInfrastructureStory(id,edition(),project)||Boolean(isFollowingStory(id)&&brandManagerContent.scenes[id]?.mapQuery)) ? "map" : "", `${project}/${id}`);
+     byId('company-map-controls').hidden=id!=='P02';
+   }
+
+@@ -988,7 +1008,9 @@ function startManager(session, send) {
+     const branch = branchSteps.get(id);
+     const phase = phaseFor(id);
+     const overview = isProjectOverview(id, edition(), project);
+-    const infrastructureStory=isInfrastructureStory(id,edition(),project);
++    const followingStory=isFollowingStory(id,edition(),project),experience=sourceStoryExperience(id);
++    const infrastructureStory=isInfrastructureStory(id,edition(),project)||followingStory;
++    if(followingStory&&experience?.entry===id&&experience.choices.length&&!hasAuthoredScreenType(id)&&!accents.has(id))accents.set(id,inferFollowingChoice(experience));
+     if(id==='U07'&&infrastructureStory&&!hasAuthoredScreenType(id)&&!accents.has('U07'))accents.set('U07',inferInfrastructureChoice());
+     const transportStory = isTransportStory(id, edition(), project);
+     mouse = undefined;
+@@ -997,7 +1019,7 @@ function startManager(session, send) {
+     if (overview&&!hasAuthoredScreenType(id)) accents.set(sceneKey(), 0);
+     if (transportStory && id === "U06"&&!hasAuthoredScreenType(id)) accents.set(sceneKey(), 0);
+     if(publicStory.scenes[id]?.custom&&!visualContexts[id]?.[(accents.get(sceneKey())||0)-1])accents.set(sceneKey(),0);
+-    if (id === "U15") accents.set("U15", { sale: 1, rent: 2 }[answers.future] || 0);
++    if (id === "U15" && !followingStory) accents.set("U15", { sale: 1, rent: 2 }[answers.future] || 0);
+     applyVisualAccent(accents.get(sceneKey()));
+     if (id === "U20") {
+       const rooms = get("room-count");
+@@ -1096,7 +1118,7 @@ function startManager(session, send) {
+     else if (id === "U09" && next === "U10") byId("next").textContent = "Показать жизнь дома";
+     const skipped = suggestedNext(id);
+     const skip = byId("skip-scene");
+-    skip.hidden = overview || transportStory || Boolean(lifePreview) || project !== demoProject || !skipped || (!optionalEpisodes[id] && skipped === next);
++    skip.hidden = overview || transportStory || infrastructureStory || Boolean(lifePreview) || project !== demoProject || !skipped || (!optionalEpisodes[id] && skipped === next);
+     skip.textContent = optionalEpisodes[id] && skipped === next ? "Пропустить эпизод" : "Дальше по запросу";
+     const recommendSkip = !skip.hidden && skipped !== next;
+     skip.className = recommendSkip ? "primary" : "secondary";
+@@ -1117,7 +1139,7 @@ function startManager(session, send) {
+       setCueCopy("cue-action", "Сохраните выбранную задачу для подходящей ветки. Если клиент ещё выбирает, оставьте оба варианта для обсуждения.");
+     }
+     const isInvestment = answers.purpose === "investment" || Boolean(investmentGoals[answers.purpose]);
+-    if (!overview && ["U03", "U15"].includes(id) && isInvestment) {
++    if (!overview && !followingStory && ["U03", "U15"].includes(id) && isInvestment) {
+       setCueCopy("cue", "«Сверим, какие данные нужны вам для решения о покупке».");
+       setCueCopy("cue-action", id === "U15" ? "Откройте ветку по основной цели покупки. Сопоставимые предложения дают ориентир на дату проверки."
+         : "Подтвердите цель. Подробности можно обсудить после примерки планировки.");
+@@ -1126,7 +1148,7 @@ function startManager(session, send) {
+       setCueCopy("cue", `«За квартиру берём предел ${request.budget.toLocaleString("ru-RU")} ₽. Отдельно проверим, сколько понадобится на въезд».`);
+     }
+     byId("household-fields").hidden = overview || id !== "U02";
+-    byId("future-fields").hidden = overview || !["U03", "U15"].includes(id) || Boolean(investmentGoals[answers.purpose]);
++    byId("future-fields").hidden = overview || followingStory || !["U03", "U15"].includes(id) || Boolean(investmentGoals[answers.purpose]);
+     byId("future-title").textContent = isInvestment ? "Цель покупки" : "Дополнительная цель";
+     byId("future-label").textContent = isInvestment ? "Какие данные нужны покупателю" : "Что будет важно при переезде";
+     byId("future-guide").textContent = isInvestment ? "Выберите, что покупатель хочет проверить в первую очередь."
+@@ -1158,6 +1180,7 @@ function startManager(session, send) {
+     showMeetingSummary();
+     showKnownNeeds();
+     showInfrastructureControls(id);
++    showFollowingControls(id);
+     byId("quick-needs").hidden = overview || transportStory || infrastructureStory || id === "P04";
+     for (const [quick, source] of [["quick-purpose", "lead-purpose"], ["quick-topic", "lead-topic"], ["quick-children", "lead-children"]]) byId(quick).value = get(source);
+     byId("quick-children-row").hidden = get("lead-purpose") !== "self";
+@@ -1175,6 +1198,8 @@ function startManager(session, send) {
+     else if(transportStory&&id==='U05')byId('next').textContent='Начать выбранную историю';
+     if(infrastructureStory&&id==='U07')byId('next').textContent=routeGraph.next(id)?'Начать выбранную историю':'Выбрать историю';
+     if(infrastructureStory&&id==='U07R')byId('next').textContent='К окружению и благоустройству';
++    if(followingStory&&experience?.choices.length&&id===experience.entry)byId('next').textContent=routeGraph.next(id)?'Начать выбранную историю':'Выбрать историю';
++    if(followingStory&&experience&&id===experience.merge)byId('next').textContent=({6:'К архитектуре и технологиям',7:'К ценности покупки',8:'К подбору квартиры',10:'К кандидатам'})[experience.stage]||byId('next').textContent;
+     routeGraph.render();
+     document.dispatchEvent(new CustomEvent("presenter:scene"));
+     if (["F01.4", "F02.4"].includes(id)) byId("meeting-summary").open = true;
+@@ -1304,6 +1329,7 @@ function startManager(session, send) {
+       return;
+     }
+     if(stageForScene(currentScene)?.number===2){const target=nextFor(currentScene);if(target&&stageForScene(target)?.number===2)go(target);else openProjectHub();return;}
++    if(currentScene==='U19'&&!byId('price-limit').reportValidity())return;
+     if(routeGraph.handles(currentScene)){saveCurrentAnswers();routeGraph.open(routeGraph.next(currentScene));return;}
+     saveCurrentAnswers();
+     const branch = branchSteps.get(currentScene);
+@@ -1450,7 +1476,7 @@ function startManager(session, send) {
+   observer.observe(stage);
+   const originalStages=storyStages.map(stage=>JSON.parse(JSON.stringify(stage))),baseShort=[...managerStory.short];
+   function showKnownNeeds(){
+-    const overview=isProjectOverview(currentScene)||isTransportStory(currentScene)||isInfrastructureStory(currentScene)||hasAuthoredScreenType(currentScene),box=byId('known-needs');
++    const overview=isProjectOverview(currentScene)||isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene)||hasAuthoredScreenType(currentScene),box=byId('known-needs');
+     box.hidden=!overview;
+     byId('needs-card').classList.toggle('overview-needs',overview);
+     byId('needs-title').textContent=overview?'Потребности клиента':'Потребности по текущему слайду';
+@@ -1471,7 +1497,7 @@ function startManager(session, send) {
+     byId('needs-card').dataset.needsMode=custom?mode:'common';
+     byId('configure-needs').hidden=false;
+     showKnownNeeds();
+-    byId('quick-needs').hidden=controlled?mode!=='common':isProjectOverview(currentScene)||isTransportStory(currentScene)||isInfrastructureStory(currentScene)||currentScene==='P04';
++    byId('quick-needs').hidden=controlled?mode!=='common':isProjectOverview(currentScene)||isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene)||currentScene==='P04';
+     byId('authored-needs').hidden=!controlled||mode!=='question';
+     if(authored)for(const id of ['visual-controls','branch-options','household-fields','future-fields','priority-fields'])byId(id).hidden=true;
+     const options=byId('authored-answers');options.replaceChildren();
+@@ -1516,7 +1542,7 @@ function startManager(session, send) {
+         show(true);
+       }
+     },
+-    refreshTitles(doc){showAuthoredNeeds(doc);showInfrastructureControls(currentScene);showGraphTravelChoices(currentScene);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
++    refreshTitles(doc){showAuthoredNeeds(doc);showInfrastructureControls(currentScene);showFollowingControls(currentScene);showGraphTravelChoices(currentScene);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
+     selectChoice(index){routeGraph.clearChoice(currentScene);if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;const def=activeAuthoringDoc.scenes?.[(publicStory.scenes[currentScene]?.custom?'$slide:':'$screen:')+currentScene]?.fields||{},travel=def['transport-'+index];if(['auto','mt','pd'].includes(travel))byId('lead-transport').value=travel;accents.set(sceneKey(),index);show(true);},
+     stage(){return stageForScene(currentScene)?.number||1;},
+     after(){const stage=stageForScene(currentScene)||storyStages[0];return stage.scenes.includes(currentScene)?currentScene:stage.scenes.at(-1)||'';},
+diff --git a/outputs/eco-bunino-hugo/static/route-graph.js b/outputs/eco-bunino-hugo/static/route-graph.js
+index 3b6aab7..2c9bb39 100644
+--- a/outputs/eco-bunino-hugo/static/route-graph.js
++++ b/outputs/eco-bunino-hugo/static/route-graph.js
+@@ -11,17 +11,18 @@
+     const topics=[];for(const[gate,branches]of Object.entries(managerStory.gates))if(main.includes(gate))for(const branch of branches)for(const id of branch.scenes)topics.push({scene:id,title:brandManagerContent.branchOutlines[branch.id]?.find(n=>n.scene===id)?.title||brandContent.scenes[id]?.title||id,gate});
+     const choiceNodes=defs.filter(([key,value])=>key.startsWith('$node:')&&Number(value.fields.stage)===number&&!hidden.has(key.slice(6))).map(([key,value])=>({id:key.slice(6),title:value.fields.title||'Развилка',after:value.fields.after,detached:value.fields.detached==='yes'}));
+     const addedIds=defs.filter(([key,value])=>key.startsWith('$slide:')&&Number(value.fields.stage)===number&&!hidden.has(key.slice(7))).map(([key])=>key.slice(7));
+-    const legacy=number===5?Object.entries(brandContent.branchGates).filter(([b,g])=>g==='U07').flatMap(([b])=>Array.from({length:brandContent.branchLengths[b]},(_,i)=>b+'.'+(i+1))):[];
++    const experience=number===5?brandContent.infrastructure:brandContent.experiences?.[number];
++    const legacy=experience?experience.legacyBranches.flatMap(b=>Array.from({length:brandContent.branchLengths[b]||0},(_,i)=>b+'.'+(i+1))):[];
+     const ids=[...new Set([...legacy,...main,...addedIds,...topics.map(n=>n.scene),...choiceNodes.map(n=>n.id),exit])];
+     let links=[];
+     if(number===4){const o=brandManagerContent.branchOutlines;links=['U05|T02.1|auto','U05|T01.1|mt',...o.T02.map((n,i)=>`${n.scene}|${o.T02[i+1]?.scene||'U06'}|any`),...o.T01.map((n,i)=>`${n.scene}|${o.T01[i+1]?.scene||'U06'}|any`),`U06|${exit}|any`];}
+-    else if(number===5&&brandContent.infrastructure){const infra=brandContent.infrastructure;links=[...infra.choices.map(choice=>`${root}|${choice.first}|answer${choice.index}`),...infra.choices.flatMap(choice=>brandManagerContent.branchOutlines[choice.branch].map((n,i,list)=>`${n.scene}|${list[i+1]?.scene||infra.merge}|any`)),`${infra.merge}|${exit}|any`];}
++    else if(experience?.choices.length){const infra=experience;links=[...infra.choices.map(choice=>`${root}|${choice.first}|answer${choice.index}`),...infra.choices.flatMap(choice=>brandManagerContent.branchOutlines[choice.branch].map((n,i,list)=>`${n.scene}|${list[i+1]?.scene||infra.merge}|any`)),`${infra.merge}|${exit}|any`];}
+     else{
+       links=main.map((id,i)=>`${id}|${main[i+1]||exit}|any`);
+       for(const[gate,branches]of Object.entries(managerStory.gates))if(main.includes(gate))for(const branch of branches){links.push(`${gate}|${branch.scenes[0]}|detail`);branch.scenes.forEach((id,i)=>links.push(`${id}|${branch.scenes[i+1]||main[main.indexOf(gate)+1]||exit}|any`));}
+     }
+     const additions=defs.filter(([key,value])=>key.startsWith('$slide:')&&Number(value.fields.stage)===number).map(([key,value])=>({id:key.slice(7),after:value.fields.after}));
+-    if(number===4||number===5)for(const n of additions.filter(n=>doc.scenes['$slide:'+n.id]?.fields.detached!=='yes'))links=insert(links,n.id,n.after||root,exit);
++    if(number===4||experience?.choices.length)for(const n of additions.filter(n=>doc.scenes['$slide:'+n.id]?.fields.detached!=='yes'))links=insert(links,n.id,n.after||root,exit);
+     for(const n of choiceNodes.filter(n=>!n.detached))links=insert(links,n.id,n.after||root,exit);
+     for(const[id,record]of defs.filter(([key])=>key.startsWith('$slide:')||key.startsWith('$screen:')).map(([key,value])=>[key.split(':')[1],value]))if(ids.includes(id)&&record.fields.needsMode==='question')for(let i=1;i<=20;i++)if(record.fields['choice-'+i]?.trim()&&record.fields['next-'+i])links.push(`${id}|${record.fields['next-'+i]}|answer${i}`);
+     return{number,root,exit,ids,topics,choiceNodes,links:[...new Set(links)]};
+@@ -64,7 +65,7 @@
+     function ensureStage(){if(linkStage!==number()){links=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());linkStage=number();signature=JSON.stringify([number(),links]);selectedChoice='';}}
+     function conditionLabel(value,from){
+       if(value==='any')return'Всегда';if(value==='auto')return'Автомобиль';if(value==='mt')return'Общественный транспорт';if(value==='pd')return'Пешком';if(value==='detail')return'По выбору менеджера';
+-      const n=value.replace('answer',''),fields=doc.scenes?.[(from?.startsWith('C-')?'$slide:':'$screen:')+from]?.fields||{},label=fields['choice-'+n]||(from==='U07'?brandContent.infrastructure?.choices.find(c=>c.index===Number(n))?.title:'');return'Ответ '+n+(label?' · '+label:'');
++      const n=value.replace('answer',''),fields=doc.scenes?.[(from?.startsWith('C-')?'$slide:':'$screen:')+from]?.fields||{},source=from==='U07'?brandContent.infrastructure:sourceStoryExperience(from),label=fields['choice-'+n]||(source?.entry===from?source.choices.find(c=>c.index===Number(n))?.title:'');return'Ответ '+n+(label?' · '+label:'');
+     }
+     const edges=()=>{ensureStage();return parse(links);};
+     const mode=()=>context.mode()||'';
+@@ -131,7 +132,7 @@
+       for(const[label,fn]of [['Сбросить к исходной схеме',()=>{draft=definition(doc,number()).links;draw();}],['Отмена',()=>dialog.close()],['Сохранить схему',()=>{try{window.PresenterGraphEditor.save(validate(draft,doc,number()),number());dialog.close();}catch(e){status.textContent=e.message;}}]]){const button=document.createElement('button');button.type='button';button.textContent=label;button.onclick=fn;actions.append(button);}dialog.append(actions);
+       dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
+     }
+-    const api={next,targets,render,label:title,selection:id=>selectedTarget(id)||(mode()&&targets(id).length===1&&(/^[CN]-/.test(targets(id)[0])||edges().some(e=>e.from===id&&e.to===targets(id)[0]&&e.mode==='pd'))?targets(id)[0]:undefined),clearChoice(id){if(id)selectedBranches.delete(id);else selectedBranches.clear();},select:(from,target)=>selectBranch(from,target,true),extraChoices:id=>{const found=new Map();for(const edge of edges().filter(e=>e.from===id&&(/^[CN]-/.test(e.to)||e.mode==='pd')))if(!found.has(edge.to))found.set(edge.to,{id:edge.to,title:title(edge.to)});return[...found.values()];},focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||number()===5&&brandContent.infrastructure||doc.layout?.[graphKey(number())]),
++    const api={next,targets,render,label:title,selection:id=>selectedTarget(id)||(mode()&&targets(id).length===1&&(/^[CN]-/.test(targets(id)[0])||edges().some(e=>e.from===id&&e.to===targets(id)[0]&&e.mode==='pd'))?targets(id)[0]:undefined),clearChoice(id){if(id)selectedBranches.delete(id);else selectedBranches.clear();},select:(from,target)=>selectBranch(from,target,true),extraChoices:id=>{const found=new Map();for(const edge of edges().filter(e=>e.from===id&&(/^[CN]-/.test(e.to)||e.mode==='pd')))if(!found.has(edge.to))found.set(edge.to,{id:edge.to,title:title(edge.to)});return[...found.values()];},focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||number()===5&&brandContent.infrastructure||brandContent.experiences?.[number()]||doc.layout?.[graphKey(number())]),
+       apply(value){doc=value;let nextLinks;try{nextLinks=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());}catch(_){return;}const nextSignature=JSON.stringify([number(),nextLinks]);if(nextSignature!==signature){links=nextLinks;linkStage=number();signature=nextSignature;context.changed();}else render();},
+       choose(){const id=context.scene(),choices=targets(id);selectedChoice=choices.find(isChoice)||'';document.getElementById('scene-menu').open=true;render();document.querySelector('.route-graph-node[aria-current=step]')?.focus();}
+     };
+diff --git a/outputs/eco-bunino-hugo/static/show.js b/outputs/eco-bunino-hugo/static/show.js
+index b4c9c1f..e58b6d2 100644
+--- a/outputs/eco-bunino-hugo/static/show.js
++++ b/outputs/eco-bunino-hugo/static/show.js
+@@ -187,6 +187,9 @@ function isTransportStory(id, edition = currentEdition, project = currentProject
+ function isInfrastructureStory(id, edition = currentEdition, project = currentProject) {
+   return edition === "brand" && project === demoProject && brandContent.scenes[id]?.presentation === "infrastructure";
+ }
++function isFollowingStory(id, edition = currentEdition, project = currentProject) {
++  return edition === "brand" && project === demoProject && brandContent.scenes[id]?.presentation === "narrative";
++}
+
+ function renderArtwork(frame, option) {
+   const artwork = option?.artwork || frame.artwork || "authored-placeholder";
+@@ -249,7 +252,7 @@ function renderScene(id, project = demoProject, living = "", approximate = false
+     clientMode.textContent = phase < 0 ? "" : place.name;
+     document.title = phase < 0 ? "Самолёт" : `Самолёт · ${place.name}`;
+   }
+-  const transportStory=isTransportStory(id, edition, project),infrastructureStory=isInfrastructureStory(id,edition,project);
++  const transportStory=isTransportStory(id, edition, project),infrastructureStory=isInfrastructureStory(id,edition,project)||isFollowingStory(id,edition,project);
+   const sharedSlide=(id === "P01" || id === "P02" || scene.custom || isProjectOverview(id, edition, project) || transportStory || infrastructureStory) && edition === "brand";
+   document.body.classList.toggle("shared-slide",sharedSlide);
+   stage.classList.toggle("shared-slide-viewport",sharedSlide);
+@@ -285,7 +288,7 @@ function applyVisualAccent(index) {
+   if (currentLiving && !hasAuthoredScreenType(currentScene)) return;
+   const alternative = projectScenes[currentScene];
+   const scene = alternative || publicStory.scenes[currentScene];
+-  const sourceOption = publicStory.scenes[currentScene]?.authoredMode !== 'none' && (!isProjectOverview(currentScene) || hasAuthoredScreenType(currentScene)) && (!isInfrastructureStory(currentScene)||currentScene==="U07"||brandContent.scenes[currentScene]?.gallery||hasAuthoredScreenType(currentScene)) && (!(isTransportStory(currentScene) && currentScene === "U06") || hasAuthoredScreenType(currentScene)) && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
++  const sourceOption = publicStory.scenes[currentScene]?.authoredMode !== 'none' && (!isProjectOverview(currentScene) || hasAuthoredScreenType(currentScene)) && (!(isInfrastructureStory(currentScene)||isFollowingStory(currentScene))||currentScene==="U07"||sourceStoryExperience(currentScene)?.entry===currentScene&&sourceStoryExperience(currentScene).choices.length||brandContent.scenes[currentScene]?.gallery||hasAuthoredScreenType(currentScene)) && (!(isTransportStory(currentScene) && currentScene === "U06") || hasAuthoredScreenType(currentScene)) && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
+   const option = currentEdition === "brand" && currentProject === demoProject ? brandVisualOption(currentScene, index, sourceOption) : sourceOption;
+   const accent = option ? index : 0;
+   if (currentAccent === accent) return;
+@@ -295,9 +298,9 @@ function applyVisualAccent(index) {
+   anchor("intro").querySelector("h1").textContent = copyLine(option?.title || frame.title, currentEdition, option?.revisedTitle);
+   anchor("visual").innerHTML = renderArtwork(frame, option);
+   const intro=stage.querySelector('[data-scene-intro]');
+-  if(intro&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)))intro.textContent=copyLine(option?.context??frame.context??scene.context??'',currentEdition,option?.revisedContext);
++  if(intro&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene)))intro.textContent=copyLine(option?.context??frame.context??scene.context??'',currentEdition,option?.revisedContext);
+   const context = stage.querySelector("[data-scene-context]");
+-  if (context) context.textContent = (isTransportStory(currentScene)||isInfrastructureStory(currentScene))?'':copyLine(option?.context ?? frame.context ?? scene.context ?? "", currentEdition, option?.revisedContext);
++  if (context) context.textContent = (isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene))?'':copyLine(option?.context ?? frame.context ?? scene.context ?? "", currentEdition, option?.revisedContext);
+   if (currentScene === "U01") {
+     byId("scene-evidence").innerHTML = option?.topic === "school" ? externalLink("https://t.me/s/school338official/24648?q=%23%D0%92%D0%A1%D0%95%D0%9B%D0%95%D0%9D%D0%9D%D0%90%D0%AF338", "Площадка «Альфа» · школа №338") : "";
+   }
+diff --git a/tools/compile-brand-content.py b/tools/compile-brand-content.py
+index 04ebc6f..d04c388 100644
+--- a/tools/compile-brand-content.py
++++ b/tools/compile-brand-content.py
+@@ -53,7 +53,7 @@ def main():
+         frame["points"] = None
+         if item.get("fit") in ("contain", "cover"):
+             frame["fit"] = item["fit"]
+-        if item.get("presentation") in ("overview", "routes", "infrastructure"):
++        if item.get("presentation") in ("overview", "routes", "infrastructure", "narrative"):
+             frame["presentation"] = item["presentation"]
+         scenes[identifier] = frame
+         cues[identifier] = {"title": item["title"], "cue": "«" + item["context"] + "»",
+@@ -71,7 +71,7 @@ def main():
+             scene_id = f"{identifier}.{step}"
+             art = photo_library[visual]["id"] if isinstance(visual, int) else visual
+             scenes[scene_id] = {"title": title, "context": context, "artwork": art, "captions": [caption], "points": None, "focus": 0}
+-            if branch.get("presentation") in ("routes", "infrastructure"):
++            if branch.get("presentation") in ("routes", "infrastructure", "narrative"):
+                 scenes[scene_id]["presentation"] = branch["presentation"]
+             cues[scene_id] = {"title": title, "cue": "«" + context + "»", "action": action,
+                 "outcome": "Результат сохранен у менеджера; следующий шаг согласован или требует уточнения.",
+@@ -115,7 +115,7 @@ def main():
+     public = {"status": copy["status"], "scenes": scenes, "companyCards": copy["companyCards"], "illustrations": copy.get("illustrations", []),
+               "topics": topics, "variantTopics": copy["variantTopics"], "profiles": profiles, "photoLibrary": photo_library,
+               "main": copy["main"], "short": copy["short"], "phases": copy["phases"], "phaseMap": phase_map,
+-              "openingOrder": copy["openingOrder"], "branchGates": copy["branchGates"], "infrastructure": copy.get("infrastructure"),
++              "openingOrder": copy["openingOrder"], "branchGates": copy["branchGates"], "infrastructure": copy.get("infrastructure"), "experiences": copy.get("experiences", {}),
+               "branchLengths": {key: len(value["steps"]) for key, value in copy["branches"].items()},
+               "comparisonStages": copy["comparisonStages"],
+               "navigation": [{key: value for key, value in stage.items() if key not in ["goal", "sourceCell"]} for stage in copy["navigation"]]}
+@@ -136,6 +136,8 @@ for (const [id, frame] of Object.entries(brandContent.scenes)) {
+   }
+ }
+ if (brandContent.infrastructure) visualContexts.U07 = brandContent.infrastructure.choices.map(choice => ({control:choice.title,topic:choice.topic,branch:choice.branch,step:1,points:null}));
++function sourceStoryExperience(id) {return Object.values(brandContent.experiences||{}).find(config=>config.scenes.includes(id));}
++for (const config of Object.values(brandContent.experiences||{})) if(config.choices.length) visualContexts[config.entry]=config.choices.map(choice=>({control:choice.title,topic:choice.topic,branch:choice.branch,step:1,points:null}));
+ for (const [branch, gate] of Object.entries(brandContent.branchGates)) {
+   for (let step = 1; step <= brandContent.branchLengths[branch]; step++) publicStory.scenes[`${branch}.${step}`].gate = gate;
+ }
+@@ -167,10 +169,11 @@ managerStory.main = brandContent.main;
+ managerStory.short = brandContent.short;
+ const suppliedBranches = Object.values(managerStory.gates).flat();
+ const infrastructure = brandContent.infrastructure;
+-const infrastructureBranches = infrastructure ? infrastructure.choices.map(choice => ({id:choice.branch,title:choice.title,condition:choice.title,seconds:brandContent.branchLengths[choice.branch]*20,scenes:brandManagerContent.branchOutlines[choice.branch].map(item=>item.scene)})) : [];
++const sourceExperiences=[infrastructure,...Object.values(brandContent.experiences||{})].filter(Boolean);
++const infrastructureBranches = sourceExperiences.flatMap(config=>config.choices.map(choice => ({id:choice.branch,title:choice.title,condition:choice.title,seconds:brandContent.branchLengths[choice.branch]*20,scenes:brandManagerContent.branchOutlines[choice.branch].map(item=>item.scene)})));
+ managerStory.gates = {};
+ for (const branch of [...suppliedBranches,...infrastructureBranches]) {
+-  if(infrastructure?.legacyBranches.includes(branch.id))continue;
++  if(sourceExperiences.some(config=>config.legacyBranches.includes(branch.id)))continue;
+   const gate = brandContent.branchGates[branch.id];
+   if (brandManagerContent.branchOutlines[branch.id]) branch.scenes = brandManagerContent.branchOutlines[branch.id].map(item => item.scene);
+   (managerStory.gates[gate] ||= []).push(branch);

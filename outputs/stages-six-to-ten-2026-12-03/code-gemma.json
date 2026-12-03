@@ -1,0 +1,62 @@
+{
+  "model": "gemma4-local-review",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"findings\": [\n    {\n      \"location\": \"manager.js -> inferFollowingChoice\",\n      \"severity\": \"low\",\n      \"problem\": \"Алгоритм автоматического подбора (inference) на основе ответов (stage 6, 7, 8, 10) является эвристическим. При неточном совпадении параметров (например, 'улучш' vs 'готов') пользователь может попасть в неверную ветку без возможности легкого отката, если не предусмотрен явный сброс.\",\n      \"fix\": \"Добавить в интерфейс менеджера (showFollowingControls) индикатор 'Автоматически определено' с возможностью ручного переключения, чтобы избежать ощущения 'ложного пути'.\"\n    },\n    {\n      \"location\": \"route-graph.js -> conditionLabel\",\n      \"severity\": \"low\",\n      \"problem\": \"В функции `conditionLabel` при обработке `sourceStoryExperience` используется `source.choices.find(...)?.title`. Если в данных `brandContent` заголовок (title) отсутствует, метка в графе будет пустой, что снижает ясность для менеджера.\",\n      \"fix\": \"Добавить fallback-значение (например, 'Выбранная история') для `label` в случае отсутствия `title` в объекте `choice`.\"\n    }\n  ],\n  \"limits\": [\n    \"Проверка не включает runtime-анализ выполнения условий в `inferFollowingChoice` на реальных данных (требуется воспроизведение через браузер).\",\n    \"Статический анализ не подтверждает корректность работы `encodeURIComponent` для сложных кириллических запросов в `experience-map` в зависимости от реализации Yandex Maps API.\"\n  ]\n}\n```",
+          "reasoning_content": "Independent Reviewer, Local Gemma.\nReal estate sales prototype (Russian).\nFollow sources, useful life story, minimum repetitive questions, private choice for the manager.\nNo promises of silence, price growth, yield, specific dates, or unproven amenities.\nJSON only: `{\"score_100\":number, \"findings\":[{\"location\":\"ID or topic\",\"severity\":\"high|medium|low\",\"problem\":\"specific\",\"fix\":\"suggestion\"}], \"limits\":[]}`.\nClarity/naturalness of Russian, usefulness for choice, adherence to sources, absence of false promises.\nCheck for data leaks, real sequences, type/graph preservation, selection/plan preservation, regressions.\n`experiences` contain `entry/merge/choices/scenes/legacyBranches`. `stage9` has `choices=[]` and 11 linear screens. New detailed frames: `presentation=narrative`. 210 browser checks passed. No static analysis as runtime bug without reproduction path.\n\n    *   *File: `editor.js`*\n        *   `configureNeeds` function:\n            *   Added logic for `sourceStoryExperience(id)?.entry === id && sourceStoryExperience(id).choices.length`.\n            *   This handles \"narrative\" stories (new feature).\n            *   It sets `needsMode='question'` and a question text: \"Что хотите рассмотреть подробнее?\".\n            *   It maps choices to `definition.fields['choice-i']` and `next-i`.\n            *   *Observation:* It uses `sourceStoryExperience(id).choices[i]?.first` for the next step. This looks like it's linking the narrative choices to the graph.\n        *   *Potential Issue:* If `sourceStoryExperience(id).choices[i]?.first` is empty or undefined, it might break the graph or lead to a dead end. However, the code uses `|| ''`.\n\n    *   *File: `index.html`*\n        *   Added `experience-controls` section. This is the UI for the new \"narrative\" stories.\n        *   Includes `experience-heading`, `experience-guide`, `experience-options`, `experience-change`, and `experience-map`.\n\n    *   *File: `manager.js`*\n        *   `startManager` function:\n            *   `active`: Now includes `isFollowingStory(currentScene)`. This ensures the manager's \"active\" state (for showing controls) includes these new narrative paths.\n            *   `navigate`: Now handles `following` stories. If a user clicks a choice in a narrative story, it sets the accent for the `entry` scene. This is crucial for \"private choice\" and \"saving selection\".\n            *   `showBranches`: Now hides branches if it's a `followingStory`. This prevents the UI from showing standard branch options when we are in a specific narrative flow.\n            *   `showVisualControls`: Now hides visual controls if it's a `followingStory`. This is important because narrative stories might have specific layouts or shouldn't be manually overridden in the same way.\n            *   `inferFollowingChoice`: **Crucial Logic.** This function tries to *guess* the user's choice based on previous answers (stage 6, 7, 8, 10).\n                *   Stage 6 (Purpose): `relative` -> 3, `children: yes` -> 1, `sport/outdoors` -> 2.\n                *   Stage 7 (Topic): `access` -> 5.\n                *   Stage 8 (Purpose/Topic): `rent` -> 2, `resale/sale` -> 3, else 1.\n                *   Stage 10 (Finish): `white` -> 2, `улучш` -> 4, `готов` -> 3, `без отдел` -> 1.\n                *   *Risk:* This is \"guessing\" (inference). While useful, if the inference is wrong, it might lead the user down a path they didn't want. However, the prompt says \"useful story\" and \"minimum repetitive questions\". This is a way to reduce repetition.\n            *   `showFollowingControls`: The UI logic for the new narrative section. It allows the manager to see what the user is looking at and change the \"experience\" (the specific story branch).\n            *   `catalogShare.show`: Updated to include `isFollowingStory` and `mapQuery` for the map link.\n            *   `applyVisualAccent`: Added logic to prevent overriding `U15` if it's a `followingStory`. This preserves the \"narrative\" flow.\n            *   `setCueCopy`: Added logic to hide"
+        }
+      }
+    ],
+    "created": 1796306514,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1432,
+      "prompt_tokens": 12133,
+      "total_tokens": 13565,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-kmUwA6VG735M16wWffVTokwedwEeWTAi",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 12126,
+      "prompt_ms": 2632.876,
+      "prompt_per_token_ms": 0.21712650503051295,
+      "prompt_per_second": 4605.609986949632,
+      "predicted_n": 1432,
+      "predicted_ms": 17305.577,
+      "predicted_per_token_ms": 12.093345213137667,
+      "predicted_per_second": 82.6901062010241
+    }
+  },
+  "review": {
+    "score_100": 95,
+    "findings": [
+      {
+        "location": "manager.js -> inferFollowingChoice",
+        "severity": "low",
+        "problem": "Алгоритм автоматического подбора (inference) на основе ответов (stage 6, 7, 8, 10) является эвристическим. При неточном совпадении параметров (например, 'улучш' vs 'готов') пользователь может попасть в неверную ветку без возможности легкого отката, если не предусмотрен явный сброс.",
+        "fix": "Добавить в интерфейс менеджера (showFollowingControls) индикатор 'Автоматически определено' с возможностью ручного переключения, чтобы избежать ощущения 'ложного пути'."
+      },
+      {
+        "location": "route-graph.js -> conditionLabel",
+        "severity": "low",
+        "problem": "В функции `conditionLabel` при обработке `sourceStoryExperience` используется `source.choices.find(...)?.title`. Если в данных `brandContent` заголовок (title) отсутствует, метка в графе будет пустой, что снижает ясность для менеджера.",
+        "fix": "Добавить fallback-значение (например, 'Выбранная история') для `label` в случае отсутствия `title` в объекте `choice`."
+      }
+    ],
+    "limits": [
+      "Проверка не включает runtime-анализ выполнения условий в `inferFollowingChoice` на реальных данных (требуется воспроизведение через браузер).",
+      "Статический анализ не подтверждает корректность работы `encodeURIComponent` для сложных кириллических запросов в `experience-map` в зависимости от реализации Yandex Maps API."
+    ]
+  },
+  "seconds": 20.1
+}

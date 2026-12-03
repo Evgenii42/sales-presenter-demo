@@ -1,0 +1,75 @@
+{
+  "model": "gemma4-local-review",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 92,\n  \"findings\": [\n    {\n      \"location\": \"Шумоизоляция (S71.1, S71.2)\",\n      \"severity\": \"medium\",\n      \"problem\": \"В подписях (captions) используются эмоциональные маркеры 'спокойная комната' и 'тишина' (quiet), что может быть интерпретировано как обещание акустического комфорта, который не подтвержден документально.\",\n      \"fix\": \"Заменить эмоциональные утверждения на функциональные: 'Проверить звукоизоляцию стен' или 'Узнать конструкцию перегородок'.\"\n    },\n    {\n      \"location\": \"Параметры квартиры (S73.1)\",\n      \"severity\": \"low\",\n      \"problem\": \"Риск смешивания разных систем измерений (2,65 м после отделки и 2,77 м от плиты до плиты) в интерфейсе, что может запутать пользователя.\",\n      \"fix\": \"Четко разграничить в интерфейсе 'чистовую высоту' и 'высоту по плитам' с указанием, к какому корпусу относится параметр.\"\n    },\n    {\n      \"location\": \"Коммунальные платежи (S72.1)\",\n      \"severity\": \"low\",\n      \"problem\": \"В материалах (БЗ) содержатся неактуальные данные (50 руб/м²), которые не перенесены в текст, но риск их случайного появления в подсказках для менеджера сохраняется.\",\n      \"fix\": \"Добавить в инструкции для менеджера жесткое ограничение: 'Запрещено называть любые суммы, использовать только запрос актуальной квитанции'.\"\n    },\n    {\n      \"location\": \"Эстетика (S76.3)\",\n      \"severity\": \"low\",\n      \"problem\": \"Использование фото с видом на лес/город может создать ложное ожидание неизменности ландшафта для всех лотов.\",\n      \"fix\": \"Добавить дисклеймер: 'Вид из окна может отличаться в зависимости от этажа и корпуса'.\"\n    }\n  ],\n  \"limits\": [\n    \"Отсутствие подтвержденных данных по времени ожидания лифта и бесшумности.\",\n    \"Отсутствие точных тарифов ЖКХ (используется только методология запроса).\",\n    \"Отсутствие гарантий по инсоляции и конкретным видам из окон.\"\n  ]\n}\n```",
+          "reasoning_content": "Independent Reviewer (Local Gemma).\nReal estate sales prototype (Russian language).\n\n        *   Follow sources.\n        *   Useful storytelling about life.\n        *   Minimum repetitive questions.\n        *   Private choice for the manager (manager-led selection/privacy).\n        *   *Strict Prohibitions:* No promises of silence, price growth, high yield, specific dates, or unproven equipment/finishing.\n        *   *Output Format:* JSON only: `{\"score_100\":number,\"findings\":[{\"location\":\"ID or topic\",\"severity\":\"high|medium|low\",\"problem\":\"specific\",\"fix\":\"suggestion\"}],\"limits\":[]}`.\n        *   *Evaluation Criteria:* Clarity/naturalness of Russian, usefulness for choice, adherence to sources, absence of false promises.\n        *   *Constraint:* Don't invent problems. Distinguish between missing data and implemented functions.\n\n    *   *Scope:* Stage 7 (Architecture and Technologies).\n    *   *Source Rules:*\n        *   Stage names must match the methodology.\n        *   Full branding only for stage 6.\n        *   Stage 7 has sketches, not a full history.\n        *   Base Knowledge (BZ) is outdated (50 rub/m2, 15-20% growth, 45k rent are NOT current).\n        *   *Prohibitions:* No \"full silence\", no \"no elevator waiting\", no \"all finishing packages confirmed\".\n    *   *Content Breakdown:*\n        *   *B07 (Architecture):* Focus on facades, materials, windows. *Action:* Show real photos, confirm ceiling height/windows/engineering via docs. *Warning:* Don't promise silent elevators.\n        *   *U08 (Comfort/Entry):* Path from street to door. *Action:* Check thresholds, doors, elevator access, storage. Don't transfer properties from one building to another.\n        *   *Branch: Soundproofing:* Focus on walls/rooms. *Warning:* Material $\\neq$ acoustic result. Don't promise \"quiet\" or \"no sound\".\n        *   *Branch: Utilities:* Focus on costs and meters. *Warning:* 50 rub/m2 is old. Don't promise specific amounts.\n        *   *Branch: Apartment Parameters:* Furniture/view. *Warning:* Don't mix measurements (2.65 vs 2.77). Don't promise views/sunlight for all lots.\n        *   *Branch: Engineering:* Kitchen/bath/maintenance. *Warning:* Don't promise reaction times or specific functions without a manual.\n        *   *Branch: Elevators:* *Warning:* Don't promise silence or no waiting.\n        *   *Branch: Aesthetics:* Facades/Lobby/View. *Warning:* Don't promise specific materials (brick) for all houses or specific views for all lots.\n\n    *   *Clarity/Naturalness:* The Russian text in the \"context\" and \"steps\" sections is very natural and life-oriented (e.g., \"Зайти с покупками\", \"Вернуться домой без лишних переносов вещей\").\n    *   *Usefulness:* High. It focuses on practical scenarios (carrying groceries, placing furniture, checking bills).\n    *   *Adherence to Sources:* The \"proof\" sections show that the prototype *is* being careful. It explicitly mentions what *not* to promise (silence, specific prices, specific views).\n    *   *False Promises:* The prototype seems to have built-in safeguards (the \"action\" and \"proof\" fields act as instructions to the system/manager to avoid these).\n\n    *   *Potential Issue 1 (Soundproofing):* The \"details\" section for soundproofing notes that \"quiet\" is a caption, but the \"proof\" says \"indices of soundproofing and absence of sound are not confirmed.\" This is a risk. If the UI shows \"quiet\" as a benefit, it's a violation.\n    *   *Potential Issue 2 (Utilities):* The \"details\" for utilities mention the 50 rub/m2 is old. The prototype correctly avoids using it in the client text, but the \"proof\" notes the discrepancy.\n    *   *Potential Issue 3 (Apartment Parameters):* Mixing measurements (2.65 vs 2.77). The prototype notes this.\n    *   *Potential Issue 4 (Elevators/Silence):* The \"action\" explicitly says \"don't promise silence.\"\n\n    *   *Score:* The prototype is very well-structured and follows the \"don't promise\" rules in its logic/instructions. It's a high-quality prototype. Let's say **92/100"
+        }
+      }
+    ],
+    "created": 1796306470,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1603,
+      "prompt_tokens": 5861,
+      "total_tokens": 7464,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-Mabaek4ZPAHHgbp4fS3Y3rFSvPTJNIsq",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 5854,
+      "prompt_ms": 1515.289,
+      "prompt_per_token_ms": 0.25884677143833273,
+      "prompt_per_second": 3863.2894451157504,
+      "predicted_n": 1603,
+      "predicted_ms": 22554.272,
+      "predicted_per_token_ms": 14.078821473158552,
+      "predicted_per_second": 71.0286725282022
+    }
+  },
+  "review": {
+    "score_100": 92,
+    "findings": [
+      {
+        "location": "Шумоизоляция (S71.1, S71.2)",
+        "severity": "medium",
+        "problem": "В подписях (captions) используются эмоциональные маркеры 'спокойная комната' и 'тишина' (quiet), что может быть интерпретировано как обещание акустического комфорта, который не подтвержден документально.",
+        "fix": "Заменить эмоциональные утверждения на функциональные: 'Проверить звукоизоляцию стен' или 'Узнать конструкцию перегородок'."
+      },
+      {
+        "location": "Параметры квартиры (S73.1)",
+        "severity": "low",
+        "problem": "Риск смешивания разных систем измерений (2,65 м после отделки и 2,77 м от плиты до плиты) в интерфейсе, что может запутать пользователя.",
+        "fix": "Четко разграничить в интерфейсе 'чистовую высоту' и 'высоту по плитам' с указанием, к какому корпусу относится параметр."
+      },
+      {
+        "location": "Коммунальные платежи (S72.1)",
+        "severity": "low",
+        "problem": "В материалах (БЗ) содержатся неактуальные данные (50 руб/м²), которые не перенесены в текст, но риск их случайного появления в подсказках для менеджера сохраняется.",
+        "fix": "Добавить в инструкции для менеджера жесткое ограничение: 'Запрещено называть любые суммы, использовать только запрос актуальной квитанции'."
+      },
+      {
+        "location": "Эстетика (S76.3)",
+        "severity": "low",
+        "problem": "Использование фото с видом на лес/город может создать ложное ожидание неизменности ландшафта для всех лотов.",
+        "fix": "Добавить дисклеймер: 'Вид из окна может отличаться в зависимости от этажа и корпуса'."
+      }
+    ],
+    "limits": [
+      "Отсутствие подтвержденных данных по времени ожидания лифта и бесшумности.",
+      "Отсутствие точных тарифов ЖКХ (используется только методология запроса).",
+      "Отсутствие гарантий по инсоляции и конкретным видам из окон."
+    ]
+  },
+  "seconds": 24.2
+}

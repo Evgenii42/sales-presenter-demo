@@ -1,0 +1,46 @@
+Локальная Gemma, проверь финальные исправления после первого ревью. Верни JSON score_100/findings/limits. Ранее код оценен95. Найден реальный баг: при U20→U12 синхронный go менял currentScene, проверка после него уже смотрела на новый этап и проваливалась дальше в routeGraph.open(undefined). Исправлено явным return после перехода. Добавлен guard графа. Этап9 по умолчанию линейный с прежними группами, граф включается редактором или сохраненной схемой. 6,7,8,10 имеют choices. U15R дополнительно возвращает в вызвавший экран, когда обсуждение второй цели вызвано оттуда. Жизненные превью обрабатываются перед graph-продолжением. Проверь конкретные регрессии, не предполагай отсутствующие глобальные определения. currentScene обновляется go синхронно, ids() возвращает разрешенные идентификаторы этапа.
+  function moveForward(skipEpisodes = false) {
+    if(currentScene==='U15R'&&futureReviewReturn()){continueAfterFuture();return;}
+    if(routeGraph.handles(currentScene)&&!routeGraph.next(currentScene)){if(currentScene==='U05'&&!get('lead-transport')&&!hasAuthoredScreenType(currentScene)){byId('visual-controls').scrollIntoView({block:'nearest'});byId('visual-options').querySelector('button:nth-child(2)')?.focus();}else routeGraph.choose();return;}
+    if (route.at(-1).lifePreview) {
+      back();
+      return;
+    }
+    if (currentScene === "U20" && currentProject === demoProject) {
+      if (route.some(step => step.id === "U16")) {meetingSelection.focus();return;}
+      if(!routeGraph.handles(currentScene)){go("U12");return;}
+    }
+    if (currentScene === "X05") {
+      meetingSelection.focus();
+      return;
+    }
+    if (currentScene === "P04") {
+      const invalid = ["lead-budget", "lead-route-limit"].map(byId).find((input) => !input.checkValidity());
+      if (invalid) {
+        invalid.closest("details").open = true;
+        invalid.reportValidity();
+        return;
+      }
+      confirmIntake();
+      if (route.at(-1).editingRequest) {
+        const previous = route.at(-2);
+        previous.accent = accents.get(sceneKey(previous.id, previous.project));
+        back();
+      } else go("P02");
+      return;
+    }
+    if(stageForScene(currentScene)?.number===2){const target=nextFor(currentScene);if(target&&stageForScene(target)?.number===2)go(target);else openProjectHub();return;}
+    if(currentScene==='U19'&&!byId('price-limit').reportValidity())return;
+    if(routeGraph.handles(currentScene)){saveCurrentAnswers();routeGraph.open(routeGraph.next(currentScene));return;}
+
+    function openNode(id,preserveMode=false){
+      if(typeof id!=="string"||!ids().includes(id)){render();return;}
+      selectBranch(context.scene(),id);
+      if(isChoice(id)){selectedChoice=id;const target=next(id);if(target)return openNode(target,preserveMode);render();return;}selectedChoice='';
+      const start=edges().find(e=>e.from==='U05'&&e.to===id&&['auto','mt','pd'].includes(e.mode));
+      if(start&&(!preserveMode||!context.mode()))context.selectMode(start.mode);else if((!preserveMode||!context.mode())&&id.startsWith('T02.'))context.selectMode('auto');else if((!preserveMode||!context.mode())&&id.startsWith('T01.'))context.selectMode('mt');
+      context.navigate(id);
+    }
+
+    active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||Boolean(isFollowingStory(currentScene)&&sourceStoryExperience(currentScene)?.choices.length)||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)&&!isFollowingStory(currentScene)))),
+    const api={next,targets,render,label:title,selection:id=>selectedTarget(id)||(mode()&&targets(id).length===1&&(/^[CN]-/.test(targets(id)[0])||edges().some(e=>e.from===id&&e.to===targets(id)[0]&&e.mode==='pd'))?targets(id)[0]:undefined),clearChoice(id){if(id)selectedBranches.delete(id);else selectedBranches.clear();},select:(from,target)=>selectBranch(from,target,true),extraChoices:id=>{const found=new Map();for(const edge of edges().filter(e=>e.from===id&&(/^[CN]-/.test(e.to)||e.mode==='pd')))if(!found.has(edge.to))found.set(edge.to,{id:edge.to,title:title(edge.to)});return[...found.values()];},focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||number()===5&&brandContent.infrastructure||brandContent.experiences?.[number()]?.choices.length||doc.layout?.[graphKey(number())]),

@@ -187,6 +187,9 @@ function isTransportStory(id, edition = currentEdition, project = currentProject
 function isInfrastructureStory(id, edition = currentEdition, project = currentProject) {
   return edition === "brand" && project === demoProject && brandContent.scenes[id]?.presentation === "infrastructure";
 }
+function isFollowingStory(id, edition = currentEdition, project = currentProject) {
+  return edition === "brand" && project === demoProject && brandContent.scenes[id]?.presentation === "narrative";
+}
 
 function renderArtwork(frame, option) {
   const artwork = option?.artwork || frame.artwork || "authored-placeholder";
@@ -249,7 +252,7 @@ function renderScene(id, project = demoProject, living = "", approximate = false
     clientMode.textContent = phase < 0 ? "" : place.name;
     document.title = phase < 0 ? "Самолёт" : `Самолёт · ${place.name}`;
   }
-  const transportStory=isTransportStory(id, edition, project),infrastructureStory=isInfrastructureStory(id,edition,project);
+  const transportStory=isTransportStory(id, edition, project),infrastructureStory=isInfrastructureStory(id,edition,project)||isFollowingStory(id,edition,project);
   const sharedSlide=(id === "P01" || id === "P02" || scene.custom || isProjectOverview(id, edition, project) || transportStory || infrastructureStory) && edition === "brand";
   document.body.classList.toggle("shared-slide",sharedSlide);
   stage.classList.toggle("shared-slide-viewport",sharedSlide);
@@ -285,7 +288,7 @@ function applyVisualAccent(index) {
   if (currentLiving && !hasAuthoredScreenType(currentScene)) return;
   const alternative = projectScenes[currentScene];
   const scene = alternative || publicStory.scenes[currentScene];
-  const sourceOption = publicStory.scenes[currentScene]?.authoredMode !== 'none' && (!isProjectOverview(currentScene) || hasAuthoredScreenType(currentScene)) && (!isInfrastructureStory(currentScene)||currentScene==="U07"||brandContent.scenes[currentScene]?.gallery||hasAuthoredScreenType(currentScene)) && (!(isTransportStory(currentScene) && currentScene === "U06") || hasAuthoredScreenType(currentScene)) && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
+  const sourceOption = publicStory.scenes[currentScene]?.authoredMode !== 'none' && (!isProjectOverview(currentScene) || hasAuthoredScreenType(currentScene)) && (!(isInfrastructureStory(currentScene)||isFollowingStory(currentScene))||currentScene==="U07"||sourceStoryExperience(currentScene)?.entry===currentScene&&sourceStoryExperience(currentScene).choices.length||brandContent.scenes[currentScene]?.gallery||hasAuthoredScreenType(currentScene)) && (!(isTransportStory(currentScene) && currentScene === "U06") || hasAuthoredScreenType(currentScene)) && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
   const option = currentEdition === "brand" && currentProject === demoProject ? brandVisualOption(currentScene, index, sourceOption) : sourceOption;
   const accent = option ? index : 0;
   if (currentAccent === accent) return;
@@ -295,9 +298,9 @@ function applyVisualAccent(index) {
   anchor("intro").querySelector("h1").textContent = copyLine(option?.title || frame.title, currentEdition, option?.revisedTitle);
   anchor("visual").innerHTML = renderArtwork(frame, option);
   const intro=stage.querySelector('[data-scene-intro]');
-  if(intro&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)))intro.textContent=copyLine(option?.context??frame.context??scene.context??'',currentEdition,option?.revisedContext);
+  if(intro&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene)))intro.textContent=copyLine(option?.context??frame.context??scene.context??'',currentEdition,option?.revisedContext);
   const context = stage.querySelector("[data-scene-context]");
-  if (context) context.textContent = (isTransportStory(currentScene)||isInfrastructureStory(currentScene))?'':copyLine(option?.context ?? frame.context ?? scene.context ?? "", currentEdition, option?.revisedContext);
+  if (context) context.textContent = (isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene))?'':copyLine(option?.context ?? frame.context ?? scene.context ?? "", currentEdition, option?.revisedContext);
   if (currentScene === "U01") {
     byId("scene-evidence").innerHTML = option?.topic === "school" ? externalLink("https://t.me/s/school338official/24648?q=%23%D0%92%D0%A1%D0%95%D0%9B%D0%95%D0%9D%D0%9D%D0%90%D0%AF338", "Площадка «Альфа» · школа №338") : "";
   }

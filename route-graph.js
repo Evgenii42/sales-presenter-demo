@@ -11,17 +11,18 @@
     const topics=[];for(const[gate,branches]of Object.entries(managerStory.gates))if(main.includes(gate))for(const branch of branches)for(const id of branch.scenes)topics.push({scene:id,title:brandManagerContent.branchOutlines[branch.id]?.find(n=>n.scene===id)?.title||brandContent.scenes[id]?.title||id,gate});
     const choiceNodes=defs.filter(([key,value])=>key.startsWith('$node:')&&Number(value.fields.stage)===number&&!hidden.has(key.slice(6))).map(([key,value])=>({id:key.slice(6),title:value.fields.title||'Развилка',after:value.fields.after,detached:value.fields.detached==='yes'}));
     const addedIds=defs.filter(([key,value])=>key.startsWith('$slide:')&&Number(value.fields.stage)===number&&!hidden.has(key.slice(7))).map(([key])=>key.slice(7));
-    const legacy=number===5?Object.entries(brandContent.branchGates).filter(([b,g])=>g==='U07').flatMap(([b])=>Array.from({length:brandContent.branchLengths[b]},(_,i)=>b+'.'+(i+1))):[];
+    const experience=number===5?brandContent.infrastructure:brandContent.experiences?.[number];
+    const legacy=experience?experience.legacyBranches.flatMap(b=>Array.from({length:brandContent.branchLengths[b]||0},(_,i)=>b+'.'+(i+1))):[];
     const ids=[...new Set([...legacy,...main,...addedIds,...topics.map(n=>n.scene),...choiceNodes.map(n=>n.id),exit])];
     let links=[];
     if(number===4){const o=brandManagerContent.branchOutlines;links=['U05|T02.1|auto','U05|T01.1|mt',...o.T02.map((n,i)=>`${n.scene}|${o.T02[i+1]?.scene||'U06'}|any`),...o.T01.map((n,i)=>`${n.scene}|${o.T01[i+1]?.scene||'U06'}|any`),`U06|${exit}|any`];}
-    else if(number===5&&brandContent.infrastructure){const infra=brandContent.infrastructure;links=[...infra.choices.map(choice=>`${root}|${choice.first}|answer${choice.index}`),...infra.choices.flatMap(choice=>brandManagerContent.branchOutlines[choice.branch].map((n,i,list)=>`${n.scene}|${list[i+1]?.scene||infra.merge}|any`)),`${infra.merge}|${exit}|any`];}
+    else if(experience?.choices.length){const infra=experience;links=[...infra.choices.map(choice=>`${root}|${choice.first}|answer${choice.index}`),...infra.choices.flatMap(choice=>brandManagerContent.branchOutlines[choice.branch].map((n,i,list)=>`${n.scene}|${list[i+1]?.scene||infra.merge}|any`)),`${infra.merge}|${exit}|any`];}
     else{
       links=main.map((id,i)=>`${id}|${main[i+1]||exit}|any`);
       for(const[gate,branches]of Object.entries(managerStory.gates))if(main.includes(gate))for(const branch of branches){links.push(`${gate}|${branch.scenes[0]}|detail`);branch.scenes.forEach((id,i)=>links.push(`${id}|${branch.scenes[i+1]||main[main.indexOf(gate)+1]||exit}|any`));}
     }
     const additions=defs.filter(([key,value])=>key.startsWith('$slide:')&&Number(value.fields.stage)===number).map(([key,value])=>({id:key.slice(7),after:value.fields.after}));
-    if(number===4||number===5)for(const n of additions.filter(n=>doc.scenes['$slide:'+n.id]?.fields.detached!=='yes'))links=insert(links,n.id,n.after||root,exit);
+    if(number===4||experience?.choices.length)for(const n of additions.filter(n=>doc.scenes['$slide:'+n.id]?.fields.detached!=='yes'))links=insert(links,n.id,n.after||root,exit);
     for(const n of choiceNodes.filter(n=>!n.detached))links=insert(links,n.id,n.after||root,exit);
     for(const[id,record]of defs.filter(([key])=>key.startsWith('$slide:')||key.startsWith('$screen:')).map(([key,value])=>[key.split(':')[1],value]))if(ids.includes(id)&&record.fields.needsMode==='question')for(let i=1;i<=20;i++)if(record.fields['choice-'+i]?.trim()&&record.fields['next-'+i])links.push(`${id}|${record.fields['next-'+i]}|answer${i}`);
     return{number,root,exit,ids,topics,choiceNodes,links:[...new Set(links)]};
@@ -64,7 +65,7 @@
     function ensureStage(){if(linkStage!==number()){links=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());linkStage=number();signature=JSON.stringify([number(),links]);selectedChoice='';}}
     function conditionLabel(value,from){
       if(value==='any')return'Всегда';if(value==='auto')return'Автомобиль';if(value==='mt')return'Общественный транспорт';if(value==='pd')return'Пешком';if(value==='detail')return'По выбору менеджера';
-      const n=value.replace('answer',''),fields=doc.scenes?.[(from?.startsWith('C-')?'$slide:':'$screen:')+from]?.fields||{},label=fields['choice-'+n]||(from==='U07'?brandContent.infrastructure?.choices.find(c=>c.index===Number(n))?.title:'');return'Ответ '+n+(label?' · '+label:'');
+      const n=value.replace('answer',''),fields=doc.scenes?.[(from?.startsWith('C-')?'$slide:':'$screen:')+from]?.fields||{},source=from==='U07'?brandContent.infrastructure:sourceStoryExperience(from),label=fields['choice-'+n]||(source?.entry===from?source.choices.find(c=>c.index===Number(n))?.title:'');return'Ответ '+n+(label?' · '+label:'');
     }
     const edges=()=>{ensureStage();return parse(links);};
     const mode=()=>context.mode()||'';
@@ -79,6 +80,7 @@
     const isChoice=id=>model().choiceNodes.some(n=>n.id===id);
     const next=(id,seen=new Set())=>{if(id==='U05'&&number()===4&&!mode()&&!selectedTarget(id)&&!edges().some(e=>e.from===id&&e.mode==='answer'+(context.answer?.(id)||0)))return;const found=targets(id);if(found.length!==1)return;const target=found[0];if(!isChoice(target))return target;if(seen.has(target))return;seen.add(target);return next(target,seen);};
     function openNode(id,preserveMode=false){
+      if(typeof id!=="string"||!ids().includes(id)){render();return;}
       selectBranch(context.scene(),id);
       if(isChoice(id)){selectedChoice=id;const target=next(id);if(target)return openNode(target,preserveMode);render();return;}selectedChoice='';
       const start=edges().find(e=>e.from==='U05'&&e.to===id&&['auto','mt','pd'].includes(e.mode));
@@ -131,7 +133,7 @@
       for(const[label,fn]of [['Сбросить к исходной схеме',()=>{draft=definition(doc,number()).links;draw();}],['Отмена',()=>dialog.close()],['Сохранить схему',()=>{try{window.PresenterGraphEditor.save(validate(draft,doc,number()),number());dialog.close();}catch(e){status.textContent=e.message;}}]]){const button=document.createElement('button');button.type='button';button.textContent=label;button.onclick=fn;actions.append(button);}dialog.append(actions);
       dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
     }
-    const api={next,targets,render,label:title,selection:id=>selectedTarget(id)||(mode()&&targets(id).length===1&&(/^[CN]-/.test(targets(id)[0])||edges().some(e=>e.from===id&&e.to===targets(id)[0]&&e.mode==='pd'))?targets(id)[0]:undefined),clearChoice(id){if(id)selectedBranches.delete(id);else selectedBranches.clear();},select:(from,target)=>selectBranch(from,target,true),extraChoices:id=>{const found=new Map();for(const edge of edges().filter(e=>e.from===id&&(/^[CN]-/.test(e.to)||e.mode==='pd')))if(!found.has(edge.to))found.set(edge.to,{id:edge.to,title:title(edge.to)});return[...found.values()];},focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||number()===5&&brandContent.infrastructure||doc.layout?.[graphKey(number())]),
+    const api={next,targets,render,label:title,selection:id=>selectedTarget(id)||(mode()&&targets(id).length===1&&(/^[CN]-/.test(targets(id)[0])||edges().some(e=>e.from===id&&e.to===targets(id)[0]&&e.mode==='pd'))?targets(id)[0]:undefined),clearChoice(id){if(id)selectedBranches.delete(id);else selectedBranches.clear();},select:(from,target)=>selectBranch(from,target,true),extraChoices:id=>{const found=new Map();for(const edge of edges().filter(e=>e.from===id&&(/^[CN]-/.test(e.to)||e.mode==='pd')))if(!found.has(edge.to))found.set(edge.to,{id:edge.to,title:title(edge.to)});return[...found.values()];},focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||number()===5&&brandContent.infrastructure||brandContent.experiences?.[number()]?.choices.length||doc.layout?.[graphKey(number())]),
       apply(value){doc=value;let nextLinks;try{nextLinks=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());}catch(_){return;}const nextSignature=JSON.stringify([number(),nextLinks]);if(nextSignature!==signature){links=nextLinks;linkStage=number();signature=nextSignature;context.changed();}else render();},
       choose(){const id=context.scene(),choices=targets(id);selectedChoice=choices.find(isChoice)||'';document.getElementById('scene-menu').open=true;render();document.querySelector('.route-graph-node[aria-current=step]')?.focus();}
     };

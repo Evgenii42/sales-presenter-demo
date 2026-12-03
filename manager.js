@@ -262,9 +262,9 @@ function startManager(session, send) {
     stage:()=>stageForScene(currentScene)?.number||1,
     inStage:id=>stageForScene(id)?.number===stageForScene(currentScene)?.number,
     answer:id=>visualContexts[id]?.[(accents.get(sceneKey(id))||0)-1]?accents.get(sceneKey(id))||0:0,
-    active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)))),
+    active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||Boolean(isFollowingStory(currentScene)&&sourceStoryExperience(currentScene)?.choices.length)||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)&&!isFollowingStory(currentScene)))),
     selectMode(mode){if(!['auto','mt','pd'].includes(mode))return;byId('lead-transport').value=mode;const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{},slot=Object.keys(fields).find(key=>key.startsWith('transport-')&&fields[key]===mode);accents.set('U05',slot?Number(slot.slice(10)):mode==='auto'?2:mode==='mt'?1:0);},
-    navigate:id=>{const choice=brandContent.infrastructure?.choices.find(c=>id.startsWith(c.branch+'.'));if(choice&&!hasAuthoredScreenType('U07'))accents.set('U07',choice.index);go(id);}, changed(){if(route?.length)show(true);}
+    navigate:id=>{const choice=brandContent.infrastructure?.choices.find(c=>id.startsWith(c.branch+'.'));if(choice&&!hasAuthoredScreenType('U07'))accents.set('U07',choice.index);const config=sourceStoryExperience(id),following=config?.choices.find(choice=>id.startsWith(choice.branch+'.'));if(following&&!hasAuthoredScreenType(config.entry))accents.set(config.entry,following.index);go(id);}, changed(){if(route?.length)show(true);}
   });
   let order = managerStory.main;
   let answers = {};
@@ -479,7 +479,7 @@ function startManager(session, send) {
 
   function showBranches(id) {
     const box = byId("branch-options");
-    if(isInfrastructureStory(id)){box.hidden=true;box.replaceChildren();return;}
+    if(isInfrastructureStory(id)||isFollowingStory(id)){box.hidden=true;box.replaceChildren();return;}
     const transport = id === "U05" && visualContexts.U05[accents.get(id) - 1]?.branch;
     if (isTransportStory(id)) {
       const choices = id === "U05" && (transport||routeGraph.selection(id)) ? routeGraph.targets(id).filter(target=>!["U06","U07"].includes(target)) : [];
@@ -536,7 +536,7 @@ function startManager(session, send) {
   }
 
   function showVisualControls(id) {
-    const choices = hasAuthoredScreenType(id) || isProjectOverview(id) || isInfrastructureStory(id) || (isTransportStory(id) && id !== "U05") || ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
+    const choices = hasAuthoredScreenType(id) || isProjectOverview(id) || isInfrastructureStory(id) || isFollowingStory(id) || (isTransportStory(id) && id !== "U05") || ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
     byId("visual-controls").hidden = !choices;
     const options = byId("visual-options");
     options.replaceChildren();
@@ -602,6 +602,26 @@ function startManager(session, send) {
     if(['sport','outdoors'].includes(get('lead-topic'))||additionalNeeds.has('sport'))return 2;
     return 0;
   }
+
+  function inferFollowingChoice(config){
+    if(config.stage===6){if(get('lead-purpose')==='relative')return 3;if(get('lead-children')==='yes')return 1;if(['sport','outdoors'].includes(get('lead-topic')))return 2;return 0;}
+    if(config.stage===7)return get('lead-topic')==='access'?5:0;
+    if(config.stage===8)return get('lead-purpose')==='rent'||get('lead-topic')==='rent'?2:get('lead-purpose')==='resale'||get('lead-topic')==='sale'?3:1;
+    if(config.stage===10){const value=needsExtra.finish||'';return /white/i.test(value)?2:/улучш/i.test(value)?4:/готов/i.test(value)?3:/без отдел/i.test(value)?1:0;}
+    return 0;
+  }
+  function showFollowingControls(id){
+    const box=byId('experience-controls'),config=isFollowingStory(id)&&sourceStoryExperience(id);box.hidden=!config;if(!config)return;
+    const atChoice=id===config.entry||id===config.merge,authored=hasAuthoredScreenType(id),selected=accents.get(config.entry)||0;
+    const current=config.choices.find(choice=>id.startsWith(choice.branch+'.'))||config.choices.find(choice=>choice.index===selected);
+    byId('experience-heading').textContent=config.choices.length?(atChoice?'Что рассмотрим подробнее':'Выбранная история'):'От запроса к конкретной квартире';
+    byId('experience-guide').textContent=config.choices.length?(atChoice?'Используйте известную потребность. Если она неясна, уточните только тему этого этапа.':current?.title||''):'Сохраненные потребности остаются перед вами. Уточняйте только то, что меняет выбор квартиры.';
+    const options=byId('experience-options');options.replaceChildren();options.hidden=!atChoice||authored||!config.choices.length;
+    if(!options.hidden)for(const choice of config.choices){const button=document.createElement('button');button.type='button';button.dataset.experienceChoice=choice.index;button.textContent=choice.title;button.setAttribute('aria-pressed',String(selected===choice.index));button.onclick=()=>{routeGraph.clearChoice(config.entry);accents.set(config.entry,choice.index);if(id!==config.entry)go(config.entry);else show(true);};options.append(button);}
+    byId('experience-change').hidden=atChoice||authored||!config.choices.length;
+    const query=brandManagerContent.scenes[id]?.mapQuery;byId('experience-map').hidden=!query;byId('experience-map').href='https://yandex.ru/maps/?text='+encodeURIComponent(query||'Эко Бунино');
+  }
+  byId('experience-change').addEventListener('click',()=>{const config=sourceStoryExperience(currentScene);if(config)go(config.entry);},options);
 
   function showTravelCue() {
     if (isTransportStory("U05")) {
@@ -777,7 +797,7 @@ function startManager(session, send) {
         : admission?.status === "no" ? "Учреждение пока не подтвердило приём" : "Приём нужно уточнить";
       items.push(`<li>${escaped([text, admission?.institution, admission?.intake].filter(Boolean).join(" · "))}</li>`);
     }
-    byId("meeting-summary").hidden = phaseFor(currentScene) < 0 || isProjectOverview(currentScene) || isInfrastructureStory(currentScene);
+    byId("meeting-summary").hidden = phaseFor(currentScene) < 0 || isProjectOverview(currentScene) || isInfrastructureStory(currentScene) || isFollowingStory(currentScene);
     byId("meeting-criteria").innerHTML = items.length ? items.join("") : "<li>Условия ещё уточняются.</li>";
   }
 
@@ -822,7 +842,7 @@ function startManager(session, send) {
       byId("school-admission").value = saved?.status || "";
       byId("school-admission").disabled = !saved?.intake || !byId("school-institution").value;
     }
-    catalogShare.show(id === "P02" ? "projects" : id === "U20" || id === "X05" ? "catalog" : (isRoute||isInfrastructureStory(id,edition(),project)) ? "map" : "", `${project}/${id}`);
+    catalogShare.show(id === "P02" ? "projects" : id === "U20" || id === "X05" ? "catalog" : (isRoute||isInfrastructureStory(id,edition(),project)||Boolean(isFollowingStory(id)&&brandManagerContent.scenes[id]?.mapQuery)) ? "map" : "", `${project}/${id}`);
     byId('company-map-controls').hidden=id!=='P02';
   }
 
@@ -988,7 +1008,9 @@ function startManager(session, send) {
     const branch = branchSteps.get(id);
     const phase = phaseFor(id);
     const overview = isProjectOverview(id, edition(), project);
-    const infrastructureStory=isInfrastructureStory(id,edition(),project);
+    const followingStory=isFollowingStory(id,edition(),project),experience=sourceStoryExperience(id);
+    const infrastructureStory=isInfrastructureStory(id,edition(),project)||followingStory;
+    if(followingStory&&experience?.entry===id&&experience.choices.length&&!hasAuthoredScreenType(id)&&!accents.has(id))accents.set(id,inferFollowingChoice(experience));
     if(id==='U07'&&infrastructureStory&&!hasAuthoredScreenType(id)&&!accents.has('U07'))accents.set('U07',inferInfrastructureChoice());
     const transportStory = isTransportStory(id, edition(), project);
     mouse = undefined;
@@ -997,7 +1019,7 @@ function startManager(session, send) {
     if (overview&&!hasAuthoredScreenType(id)) accents.set(sceneKey(), 0);
     if (transportStory && id === "U06"&&!hasAuthoredScreenType(id)) accents.set(sceneKey(), 0);
     if(publicStory.scenes[id]?.custom&&!visualContexts[id]?.[(accents.get(sceneKey())||0)-1])accents.set(sceneKey(),0);
-    if (id === "U15") accents.set("U15", { sale: 1, rent: 2 }[answers.future] || 0);
+    if (id === "U15" && !followingStory) accents.set("U15", { sale: 1, rent: 2 }[answers.future] || 0);
     applyVisualAccent(accents.get(sceneKey()));
     if (id === "U20") {
       const rooms = get("room-count");
@@ -1096,7 +1118,7 @@ function startManager(session, send) {
     else if (id === "U09" && next === "U10") byId("next").textContent = "Показать жизнь дома";
     const skipped = suggestedNext(id);
     const skip = byId("skip-scene");
-    skip.hidden = overview || transportStory || Boolean(lifePreview) || project !== demoProject || !skipped || (!optionalEpisodes[id] && skipped === next);
+    skip.hidden = overview || transportStory || infrastructureStory || Boolean(lifePreview) || project !== demoProject || !skipped || (!optionalEpisodes[id] && skipped === next);
     skip.textContent = optionalEpisodes[id] && skipped === next ? "Пропустить эпизод" : "Дальше по запросу";
     const recommendSkip = !skip.hidden && skipped !== next;
     skip.className = recommendSkip ? "primary" : "secondary";
@@ -1117,7 +1139,7 @@ function startManager(session, send) {
       setCueCopy("cue-action", "Сохраните выбранную задачу для подходящей ветки. Если клиент ещё выбирает, оставьте оба варианта для обсуждения.");
     }
     const isInvestment = answers.purpose === "investment" || Boolean(investmentGoals[answers.purpose]);
-    if (!overview && ["U03", "U15"].includes(id) && isInvestment) {
+    if (!overview && !followingStory && ["U03", "U15"].includes(id) && isInvestment) {
       setCueCopy("cue", "«Сверим, какие данные нужны вам для решения о покупке».");
       setCueCopy("cue-action", id === "U15" ? "Откройте ветку по основной цели покупки. Сопоставимые предложения дают ориентир на дату проверки."
         : "Подтвердите цель. Подробности можно обсудить после примерки планировки.");
@@ -1126,7 +1148,7 @@ function startManager(session, send) {
       setCueCopy("cue", `«За квартиру берём предел ${request.budget.toLocaleString("ru-RU")} ₽. Отдельно проверим, сколько понадобится на въезд».`);
     }
     byId("household-fields").hidden = overview || id !== "U02";
-    byId("future-fields").hidden = overview || !["U03", "U15"].includes(id) || Boolean(investmentGoals[answers.purpose]);
+    byId("future-fields").hidden = overview || followingStory || !["U03", "U15"].includes(id) || Boolean(investmentGoals[answers.purpose]);
     byId("future-title").textContent = isInvestment ? "Цель покупки" : "Дополнительная цель";
     byId("future-label").textContent = isInvestment ? "Какие данные нужны покупателю" : "Что будет важно при переезде";
     byId("future-guide").textContent = isInvestment ? "Выберите, что покупатель хочет проверить в первую очередь."
@@ -1158,6 +1180,7 @@ function startManager(session, send) {
     showMeetingSummary();
     showKnownNeeds();
     showInfrastructureControls(id);
+    showFollowingControls(id);
     byId("quick-needs").hidden = overview || transportStory || infrastructureStory || id === "P04";
     for (const [quick, source] of [["quick-purpose", "lead-purpose"], ["quick-topic", "lead-topic"], ["quick-children", "lead-children"]]) byId(quick).value = get(source);
     byId("quick-children-row").hidden = get("lead-purpose") !== "self";
@@ -1175,6 +1198,8 @@ function startManager(session, send) {
     else if(transportStory&&id==='U05')byId('next').textContent='Начать выбранную историю';
     if(infrastructureStory&&id==='U07')byId('next').textContent=routeGraph.next(id)?'Начать выбранную историю':'Выбрать историю';
     if(infrastructureStory&&id==='U07R')byId('next').textContent='К окружению и благоустройству';
+    if(followingStory&&experience?.choices.length&&id===experience.entry)byId('next').textContent=routeGraph.next(id)?'Начать выбранную историю':'Выбрать историю';
+    if(followingStory&&experience&&id===experience.merge)byId('next').textContent=({6:'К архитектуре и технологиям',7:'К ценности покупки',8:'К подбору квартиры',10:'К кандидатам'})[experience.stage]||byId('next').textContent;
     routeGraph.render();
     document.dispatchEvent(new CustomEvent("presenter:scene"));
     if (["F01.4", "F02.4"].includes(id)) byId("meeting-summary").open = true;
@@ -1274,15 +1299,15 @@ function startManager(session, send) {
   }
 
   function moveForward(skipEpisodes = false) {
+    if(currentScene==='U15R'&&futureReviewReturn()){continueAfterFuture();return;}
     if(routeGraph.handles(currentScene)&&!routeGraph.next(currentScene)){if(currentScene==='U05'&&!get('lead-transport')&&!hasAuthoredScreenType(currentScene)){byId('visual-controls').scrollIntoView({block:'nearest'});byId('visual-options').querySelector('button:nth-child(2)')?.focus();}else routeGraph.choose();return;}
     if (route.at(-1).lifePreview) {
       back();
       return;
     }
     if (currentScene === "U20" && currentProject === demoProject) {
-      if (route.some(step => step.id === "U16")) meetingSelection.focus();
-      else if(!routeGraph.handles(currentScene))go("U12");
-      if(route.some(step=>step.id==='U16')||!routeGraph.handles(currentScene))return;
+      if (route.some(step => step.id === "U16")) {meetingSelection.focus();return;}
+      if(!routeGraph.handles(currentScene)){go("U12");return;}
     }
     if (currentScene === "X05") {
       meetingSelection.focus();
@@ -1304,6 +1329,7 @@ function startManager(session, send) {
       return;
     }
     if(stageForScene(currentScene)?.number===2){const target=nextFor(currentScene);if(target&&stageForScene(target)?.number===2)go(target);else openProjectHub();return;}
+    if(currentScene==='U19'&&!byId('price-limit').reportValidity())return;
     if(routeGraph.handles(currentScene)){saveCurrentAnswers();routeGraph.open(routeGraph.next(currentScene));return;}
     saveCurrentAnswers();
     const branch = branchSteps.get(currentScene);
@@ -1450,7 +1476,7 @@ function startManager(session, send) {
   observer.observe(stage);
   const originalStages=storyStages.map(stage=>JSON.parse(JSON.stringify(stage))),baseShort=[...managerStory.short];
   function showKnownNeeds(){
-    const overview=isProjectOverview(currentScene)||isTransportStory(currentScene)||isInfrastructureStory(currentScene)||hasAuthoredScreenType(currentScene),box=byId('known-needs');
+    const overview=isProjectOverview(currentScene)||isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene)||hasAuthoredScreenType(currentScene),box=byId('known-needs');
     box.hidden=!overview;
     byId('needs-card').classList.toggle('overview-needs',overview);
     byId('needs-title').textContent=overview?'Потребности клиента':'Потребности по текущему слайду';
@@ -1471,7 +1497,7 @@ function startManager(session, send) {
     byId('needs-card').dataset.needsMode=custom?mode:'common';
     byId('configure-needs').hidden=false;
     showKnownNeeds();
-    byId('quick-needs').hidden=controlled?mode!=='common':isProjectOverview(currentScene)||isTransportStory(currentScene)||isInfrastructureStory(currentScene)||currentScene==='P04';
+    byId('quick-needs').hidden=controlled?mode!=='common':isProjectOverview(currentScene)||isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene)||currentScene==='P04';
     byId('authored-needs').hidden=!controlled||mode!=='question';
     if(authored)for(const id of ['visual-controls','branch-options','household-fields','future-fields','priority-fields'])byId(id).hidden=true;
     const options=byId('authored-answers');options.replaceChildren();
@@ -1516,7 +1542,7 @@ function startManager(session, send) {
         show(true);
       }
     },
-    refreshTitles(doc){showAuthoredNeeds(doc);showInfrastructureControls(currentScene);showGraphTravelChoices(currentScene);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
+    refreshTitles(doc){showAuthoredNeeds(doc);showInfrastructureControls(currentScene);showFollowingControls(currentScene);showGraphTravelChoices(currentScene);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
     selectChoice(index){routeGraph.clearChoice(currentScene);if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;const def=activeAuthoringDoc.scenes?.[(publicStory.scenes[currentScene]?.custom?'$slide:':'$screen:')+currentScene]?.fields||{},travel=def['transport-'+index];if(['auto','mt','pd'].includes(travel))byId('lead-transport').value=travel;accents.set(sceneKey(),index);show(true);},
     stage(){return stageForScene(currentScene)?.number||1;},
     after(){const stage=stageForScene(currentScene)||storyStages[0];return stage.scenes.includes(currentScene)?currentScene:stage.scenes.at(-1)||'';},

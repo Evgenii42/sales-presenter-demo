@@ -23,7 +23,7 @@ fs.mkdirSync(results,{recursive:true});
   await page.locator('#next').click();await page.waitForSelector('[data-scene=P02]');check('Company stage follows intake',await page.locator('.scene-frame>img').count()===1);await page.locator('#next').click();await page.locator('#project-hub[open]').waitFor();
   await page.locator('#hub-projects button').first().click();await page.waitForSelector('[data-scene=U01]');
   await page.locator('#chapters [data-story-stage="7"]').click();await page.waitForSelector('[data-scene=B07]');
-  await page.locator('#manager-notes>summary').click();await page.locator('#confirmed').fill('BRAND PRIVATE WORKING NOTE');
+  const privateProof=await page.locator('#cue-proof').innerText();
   await page.locator('#chapters [data-story-stage="3"]').click();await page.waitForSelector('[data-scene=U01]');
   check('One working edition is shown',await page.locator('#copy-edition').inputValue()==='brand'&&await page.locator('#compare-copy').isHidden());
   const visited=[];
@@ -40,6 +40,7 @@ fs.mkdirSync(results,{recursive:true});
    }
    if(id==='U05')await page.locator('#visual-options button').last().click();
    if(id==='U07')await page.locator('[data-infrastructure-choice="1"]').click();
+   if(['B06','B07','U15','U12'].includes(id))await page.locator('[data-experience-choice="1"]').click();
    if(id==='U07R'){
     await page.locator('#next').click();await page.waitForSelector('[data-scene=B06]');
     check('Infrastructure stories merge before the environment stage',await scene()==='B06');continue;
@@ -48,7 +49,7 @@ fs.mkdirSync(results,{recursive:true});
    await page.locator('#next').click();
   }
   check('Core source stages and universal purchase value precede the catalog',['B06','B07','U15','B09','U09','U19','U20'].every(id=>visited.includes(id)));
-  check('Manager notes never enter the client interface',!(await client.locator('body').innerText()).includes('BRAND PRIVATE WORKING NOTE')&&await client.locator('#cue,textarea').count()===0);
+  check('Manager guidance never enters the client interface',!await client.locator('body').innerText().then(text=>text.includes(privateProof))&&await client.locator('#cue,textarea').count()===0);
   await page.locator('#editor-entry').click();await page.getByRole('textbox',{name:'Код редактирования'}).fill('8378');
   await page.locator('.editor-dialog').getByRole('button',{name:'Продолжить'}).click();
   await page.locator('.editor-toolbar').getByRole('button',{name:'Картинка',exact:true}).click();

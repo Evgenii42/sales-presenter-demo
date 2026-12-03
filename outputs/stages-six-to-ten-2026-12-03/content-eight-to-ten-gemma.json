@@ -1,0 +1,76 @@
+{
+  "model": "gemma4-local-review",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"findings\": [\n    {\n      \"location\": \"U15 (Инвест привлекательность)\",\n      \"severity\": \"low\",\n      \"problem\": \"Риск использования устаревших данных из БЗ (рост 15-20%, аренда 45к) в коммуникации с клиентом.\",\n      \"fix\": \"Строго следовать инструкции: не использовать цифры из архива БЗ как прогноз, а приводить только актуальные данные по конкретному лоту или рынку.\"\n    },\n    {\n      \"location\": \"U12 (Отделка)\",\n      \"severity\": \"medium\",\n      \"problem\": \"Несоответствие данных по корпусам (в БЗ и PDF могут различаться) и риск ложного ожидания наличия всех пакетов отделки.\",\n      \"fix\": \"Акцентировать внимание на том, что состав отделки и её наличие подтверждаются только спецификацией конкретного лота/договора, а не общим каталогом.\"\n    },\n    {\n      \"location\": \"U16 (Стоимость дома целиком)\",\n      \"severity\": \"low\",\n      \"problem\": \"Риск подмены сметы общими обещаниями готовой отделки.\",\n      \"fix\": \"Четко разделять в расчетах стоимость самой квартиры и стоимость дополнительных работ/мебели, чтобы не создавать иллюзию 'всё включено'.\"\n    },\n    {\n      \"location\": \"U104.2 (Улучшенная отделка)\",\n      \"severity\": \"medium\",\n      \"problem\": \"Отсутствие подтвержденной доступности улучшенного пакета во всех корпусах.\",\n      \"fix\": \"Добавить дисклеймер или проверку: 'Наличие данного пакета уточняется по выбранному корпусу'.\"\n    }\n  ],\n  \"limits\": [\n    \"Не гарантируется рост цены и доходность (согласно source_rules)\",\n    \"Не подтверждена полная тишина и отсутствие ожидания лифта\",\n    \"Не гарантируется наличие всех пакетов отделки в каждом лоте\",\n    \"Иллюстрации интерьеров являются схематичными сценариями, а не фото реальных квартир\"\n  ]\n}\n```",
+          "reasoning_content": "Independent Reviewer, local Gemma.\nReal estate sales prototype (Russian).\n\n        *   Follow sources (source_rules).\n        *   Useful life story (narrative).\n        *   Minimum repetitive questions.\n        *   Private choice for the manager (manager's choice/private selection).\n        *   *Strict Prohibitions:* Do not promise silence, price growth, specific yield, specific dates, or unproven/unconfirmed amenities/completions.\n        *   *Output Format:* JSON only: `{\"score_100\":number,\"findings\":[{\"location\":\"ID or topic\",\"severity\":\"high|medium|low\",\"problem\":\"specific\",\"fix\":\"suggestion\"}],\"limits\":[]}`.\n        *   *Evaluation Criteria:* Clarity/naturalness of Russian, usefulness for choice, compliance with sources, absence of false promises.\n        *   *Constraint:* Do not invent problems. Distinguish between missing data and implemented functions.\n\n    *   *Scope:* Stages 8, 9, 10.\n    *   *Source Rules:*\n        *   Stage 8: \"Investment attractiveness\" (U15).\n        *   Stage 9: \"Selection\" (B09, P03, U09, U10, U11, U13, U14, U17, U18, U19, U20).\n        *   Stage 10: \"Finishing\" (U12, U16).\n        *   *Critical Constraints:*\n            *   Archive data (50 rub/m2, 15-20% growth, 45k rent) is *not* current/valid.\n            *   \"Full silence\" (noise levels) is not confirmed.\n            *   \"Waiting for elevator\" is not confirmed.\n            *   \"All finishing packages available\" is not confirmed.\n            *   \"Full brand detail\" only for stage 6 (not in scope).\n            *   Stage 7 is not in scope.\n\n    *   **Stage 8 (Investment/Life/Rent/Resale):**\n        *   *U15 (Investment):* Goal is to show value. Action: Don't use old growth/rent numbers from BK. *Status:* The prototype text seems to avoid these numbers, which is good.\n        *   *U15R (Transition):* Confirms interest.\n        *   *Branches (Life/Rent/Resale):*\n            *   *Life:* Focus on utility. Avoid \"price growth\" promises.\n            *   *Rent:* Use actual comparable offers. Don't promise specific income.\n            *   *Resale:* Don't promise metro opening or price growth.\n\n    *   **Stage 9 (Selection):**\n        *   *B09 (Genplan):* Shows location. Note: Doesn't confirm construction status or availability.\n        *   *P03/U09/U10/U11 (Layouts/Life):* Focus on lifestyle scenarios. Note: Illustrative interiors are not photos of actual units.\n        *   *U13 (Moving):* Focus on steps. Note: Dates must be confirmed by documents, not general tables.\n        *   *U14 (Payment):* Use actual calculations. Don't use old rates/promotions.\n        *   *U17 (Comparison):* Compare up to 2 candidates.\n        *   *U18 (Questions):* Distinguish between facts and preferences.\n        *   *U19/U20 (Selection/Catalog):* Transfer only confirmed filters.\n\n    *   **Stage 10 (Finishing):**\n        *   *U12 (Finishing options):* Compare packages. Note: Check specific lot/contract. Don't assume all packages are available in all buildings.\n        *   *U16 (Total cost):* Include prep/furniture.\n        *   *Finishing Types (Bare, White Box, Ready, Improved):*\n            *   *Bare:* Don't promise universal repair costs.\n            *   *White Box:* Check specification.\n            *   *Ready:* Don't promise kitchen/furniture included by default.\n            *   *Improved:* Check availability (not confirmed for all buildings).\n\n    *   *Clarity/Naturalness:* The Russian text in the `context` and `captions` fields is very natural and professional. It uses \"lifestyle\" language (e.g., \"Примерить расположение к своему дню\", \"Собрать интерьер под свои привычки\").\n    *   *Usefulness:* High. It guides the user through scenarios (living, renting"
+        }
+      }
+    ],
+    "created": 1796306494,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1543,
+      "prompt_tokens": 11434,
+      "total_tokens": 12977,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-UJb3k5cVTJ0HXPjC10JoMM7Rp93N2ejr",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 11427,
+      "prompt_ms": 2607.908,
+      "prompt_per_token_ms": 0.22822333070797235,
+      "prompt_per_second": 4381.672973126352,
+      "predicted_n": 1543,
+      "predicted_ms": 20860.754,
+      "predicted_per_token_ms": 13.528374837872892,
+      "predicted_per_second": 73.91870878684442
+    }
+  },
+  "review": {
+    "score_100": 95,
+    "findings": [
+      {
+        "location": "U15 (Инвест привлекательность)",
+        "severity": "low",
+        "problem": "Риск использования устаревших данных из БЗ (рост 15-20%, аренда 45к) в коммуникации с клиентом.",
+        "fix": "Строго следовать инструкции: не использовать цифры из архива БЗ как прогноз, а приводить только актуальные данные по конкретному лоту или рынку."
+      },
+      {
+        "location": "U12 (Отделка)",
+        "severity": "medium",
+        "problem": "Несоответствие данных по корпусам (в БЗ и PDF могут различаться) и риск ложного ожидания наличия всех пакетов отделки.",
+        "fix": "Акцентировать внимание на том, что состав отделки и её наличие подтверждаются только спецификацией конкретного лота/договора, а не общим каталогом."
+      },
+      {
+        "location": "U16 (Стоимость дома целиком)",
+        "severity": "low",
+        "problem": "Риск подмены сметы общими обещаниями готовой отделки.",
+        "fix": "Четко разделять в расчетах стоимость самой квартиры и стоимость дополнительных работ/мебели, чтобы не создавать иллюзию 'всё включено'."
+      },
+      {
+        "location": "U104.2 (Улучшенная отделка)",
+        "severity": "medium",
+        "problem": "Отсутствие подтвержденной доступности улучшенного пакета во всех корпусах.",
+        "fix": "Добавить дисклеймер или проверку: 'Наличие данного пакета уточняется по выбранному корпусу'."
+      }
+    ],
+    "limits": [
+      "Не гарантируется рост цены и доходность (согласно source_rules)",
+      "Не подтверждена полная тишина и отсутствие ожидания лифта",
+      "Не гарантируется наличие всех пакетов отделки в каждом лоте",
+      "Иллюстрации интерьеров являются схематичными сценариями, а не фото реальных квартир"
+    ]
+  },
+  "seconds": 23.6
+}
