@@ -1,0 +1,35 @@
+npm notice run samolet-sales-presenter-prototype@0.27.0 spec:validate
+npm notice run openspec validate --all --strict
+✓ change/align-zhanna-story
+  ℹ [INFO] universal-sales-story/spec.md: Archive would refuse this delta: universal-sales-story ADDED failed for header "### Requirement: Follow the primary Zhanna story" - already exists
+✓ change/authored-branch-entry
+✓ change/company-scale-visual
+✓ change/editor-workspaces-and-video
+✓ change/first-stage-cards
+✓ change/first-stage-slide-editor
+✓ change/import-brand-content
+✓ change/infrastructure-stage-five
+✓ change/moscow-company-map
+✓ change/portable-project-handoff
+✓ change/project-overview-story
+  ℹ [INFO] project-portability/spec.md: Archive would refuse this delta: project-portability ADDED failed for header "### Requirement: Gemma first review" - already exists
+✓ spec/project-portability
+✓ spec/prototype-editor
+✓ spec/prototype-ui
+✓ change/remove-selection-shortcut
+✓ change/replace-presentation-images
+  ℹ [INFO] prototype-editor/spec.md: Archive would refuse this delta: prototype-editor ADDED failed for header "### Requirement: Publish image files without another host" - already exists
+✓ change/review-brand-release
+✓ change/routes-source-graph
+✓ change/slide-content-and-choices
+✓ change/snapshot-publication
+✓ change/stages-six-to-ten
+✓ change/team-content-service
+✓ spec/universal-sales-story
+✓ change/universal-sales-story
+✓ change/universal-story-authoring
+  ℹ [INFO] universal-sales-story/spec.md: Archive would refuse this delta: universal-sales-story ADDED failed for header "### Requirement: Compare narrative editions on the same presentation state" - already exists
+✓ change/visual-prototype-editor
+  ℹ [INFO] prototype-editor/spec.md: Archive would refuse this delta: prototype-editor ADDED failed for header "### Requirement: Publish through GitHub" - already exists
+✓ change/zhanna-reference-ui
+Totals: 27 passed, 0 failed (27 items)

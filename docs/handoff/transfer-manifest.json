@@ -17,8 +17,8 @@
     },
     {
       "file": "AGENTS.md",
-      "bytes": 12797,
-      "sha256": "2984740fb5a8a51e798f5ced39232d18b308d4e6fa9fac3f7792fe452ac0fbcf"
+      "bytes": 13545,
+      "sha256": "28548902967dfbc14eed3c080ebc73654f4182602de2c7b54985dca631d0da59"
     },
     {
       "file": "EDITOR.md",
@@ -27,8 +27,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 10058,
-      "sha256": "b24d9c4e0f34cd67f402f89d6de241764abd04b30af106340402f8eb7cb3fde7"
+      "bytes": 10081,
+      "sha256": "ae00d2fabcf090a623f3166cb001a91930fdc611fb111438de8a1f20a8f280ea"
     },
     {
       "file": "WORKSPACES.md",
@@ -252,8 +252,8 @@
     },
     {
       "file": "docs/decisions/team-editing.md",
-      "bytes": 28219,
-      "sha256": "f88dc89a15054c2738b7c0f8a234481e7d9d48f8f0720abec7b9d17d59fec070"
+      "bytes": 21467,
+      "sha256": "7a0c3d1178c31d2b17171ec50339ad7bcb3b7c9eb42e5ce8f1075bb613440db4"
     },
     {
       "file": "docs/handoff/AGENT_KICKOFF.md",
@@ -267,8 +267,8 @@
     },
     {
       "file": "docs/handoff/START_HERE.md",
-      "bytes": 25482,
-      "sha256": "27595f92911050e45e586c082c63cfc45bf79102b8cac1d5b79a59cfb0742b08"
+      "bytes": 25505,
+      "sha256": "b0de7ac6ab84b688d8997abe25be06632d18e3bf25feace0c8e5ee7c2095c61d"
     },
     {
       "file": "docs/handoff/verification/deployed-assets-v012.json",
@@ -1927,23 +1927,23 @@
     },
     {
       "file": "openspec/changes/team-content-service/design.md",
-      "bytes": 2252,
-      "sha256": "0ed23226c6f472f0087f3e8c658106ab2b833e04157ca5515542e15083b8ff76"
+      "bytes": 2575,
+      "sha256": "6a5d4ff4b9f27eda7d143de895b196ebe0e9326c89876b1d1db93d984b864451"
     },
     {
       "file": "openspec/changes/team-content-service/proposal.md",
-      "bytes": 1260,
-      "sha256": "1ec2c3db0ba4645415bd6cb7ddc1cb08794dcc993abbeeff896aed9f328bad63"
+      "bytes": 1324,
+      "sha256": "12a979899e4a1a5eb6799e429345626dc7d2353727eb2aa07239d9ad6e30ffe2"
     },
     {
       "file": "openspec/changes/team-content-service/specs/prototype-editor/spec.md",
-      "bytes": 2738,
-      "sha256": "1d098671fc97a3c4f74b97de0a98448463f9f5b5a3da8936b46a76051dc1a7e1"
+      "bytes": 2132,
+      "sha256": "ddb791bbaeedfe446ab55e356637cba2d280719ccaa3f312c62f650a5b4a0a16"
     },
     {
       "file": "openspec/changes/team-content-service/tasks.md",
-      "bytes": 1209,
-      "sha256": "94d9cd03d9f6ca92a1ac8e5e100714c97cdd1ad99aee188ed7ea11cd920507bd"
+      "bytes": 1191,
+      "sha256": "df53b153fe6a6f44428148f0737dde9245228ba22b4264670d668a5c733ae296"
     },
     {
       "file": "openspec/changes/universal-sales-story/.openspec.yaml",
@@ -2142,8 +2142,8 @@
     },
     {
       "file": "openspec/config.yaml",
-      "bytes": 3821,
-      "sha256": "41e254e1b00932cc38436a6885169a26646f87813ba6ca90a92a7aa6623e2345"
+      "bytes": 4295,
+      "sha256": "a68bf29ba56aa8ee9643474a4a3ac937f8d467d022be822fc493646054aeaa69"
     },
     {
       "file": "openspec/specs/project-portability/spec.md",
@@ -15636,9 +15636,14 @@
       "sha256": "e2285ee73e2e8091af5570bfcef450f5741e5af8c51b2ac4a4eddbdadeaaa20c"
     },
     {
+      "file": "outputs/team-editing-architecture/GITHUB_ONLY_REVIEW.md",
+      "bytes": 2575,
+      "sha256": "64c73459e1e859cdae3e688b012898a46e9be9b8ba752ba655314068f08d6dd3"
+    },
+    {
       "file": "outputs/team-editing-architecture/REVIEW.md",
-      "bytes": 3177,
-      "sha256": "67180908a83e6890cdfeea0046903402a67c12336eb42297a667185398282516"
+      "bytes": 3474,
+      "sha256": "1b94e94747a7088e05cba1ad34153633a85342d43f8995ac39788ba6cdb7df0f"
     },
     {
       "file": "outputs/team-editing-architecture/gemma-first.json",
@@ -15649,6 +15654,26 @@
       "file": "outputs/team-editing-architecture/gemma-first.prompt.txt",
       "bytes": 25862,
       "sha256": "67ae697aef9fcb9ad6243947d528d9f4b4d6ec2922b938179661d48766ecc770"
+    },
+    {
+      "file": "outputs/team-editing-architecture/github-only-gemma.json",
+      "bytes": 9552,
+      "sha256": "49df90544a43f7665c8f68856cf63fefd9a31176f6cd2f6002a3af2593ad37e4"
+    },
+    {
+      "file": "outputs/team-editing-architecture/github-only-gemma.prompt.txt",
+      "bytes": 22098,
+      "sha256": "1cc70a96bf8ae04b7ad87ebe93fbc3d571c90ae38dfeb4b0ab006a1202c8f984"
+    },
+    {
+      "file": "outputs/team-editing-architecture/github-only-spec-validation.txt",
+      "bytes": 1982,
+      "sha256": "0b93d515a6110bc4c7129c3608e8a5cc900c4a2d8182eba30609e37d394629f8"
+    },
+    {
+      "file": "outputs/team-editing-architecture/provider-proposal-superseded.md",
+      "bytes": 28476,
+      "sha256": "9ab7025fac54bc3bd1f05e2e18f6fe42be2ad1049293fe2b37f51eaa4cecf3fb"
     },
     {
       "file": "outputs/team-editing-architecture/spec-validation.txt",
