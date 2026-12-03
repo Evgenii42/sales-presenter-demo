@@ -114,5 +114,13 @@
     "togetherUsed": false
   },
   "githubWriteTests": "mocked; no test writes to published documents",
-  "publicDeployment": "pending separate verification"
+  "publicDeployment": {
+    "runtimeCommit": "817fc9ca6bad924616f0de2775d840ca30bd8298",
+    "result": "success",
+    "assetMatches": 23,
+    "publicWorkspaceChecks": 21,
+    "publicVideoChecks": 21,
+    "realGitHubRead": "passed, all three match base",
+    "realGitHubWrites": "not performed by automated tests"
+  }
 }
