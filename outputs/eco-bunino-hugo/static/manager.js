@@ -480,7 +480,7 @@ function startManager(session, send) {
     if (isTransportStory(id)) {
       const choices = id === "U05" && transport ? routeGraph.targets(id).filter(target=>!["U06","U07"].includes(target)) : [];
       box.replaceChildren();box.hidden=!choices.length;
-      if(choices.length){const heading=document.createElement('p');heading.className='eyebrow';heading.textContent='Темы по вашему способу поездки';box.append(heading);}
+      if(choices.length){const heading=document.createElement('p');heading.className='eyebrow';heading.textContent='Выбранная история';box.append(heading);}
       for(const target of choices){const button=document.createElement('button');button.type='button';button.className='branch-option';button.dataset.branch=target.split('.')[0];button.dataset.routeTopic=target;button.textContent=Object.values(brandManagerContent.branchOutlines).flat().find(item=>item.scene===target)?.title||brandContent.scenes[target]?.title;button.onclick=()=>go(target);box.append(button);}
       return;
     }
@@ -557,7 +557,7 @@ function startManager(session, send) {
           byId("lead-transport").value = transport;
           routePlanner.selectMode(transport);
           showTravelCue();
-          showBranches(id);
+          showBranches(id);byId('next').hidden=false;byId('next').textContent=transport?'Начать выбранную историю':'Выбрать способ поездки';
         }
         if (id === "U06" || id === "X02") showRouteControls(id, currentProject);
         showHubSuggestions();
@@ -1133,8 +1133,9 @@ function startManager(session, send) {
     byId("knowledge-card").hidden = !proof.textContent.trim() && sources.hidden;
     byId("manager-notes").hidden = byId("confirmed").closest(".answer").hidden;
     byId("more-projects").hidden = overview || transportStory || byId("hub-suggestions").hidden;
-    if(transportStory&&!routeGraph.next(id)){byId('next').disabled=false;byId('next').textContent='Выбрать переход';}
-    else if(transportStory&&id==='U05'&&routeGraph.next(id)==='U06')byId('next').textContent='Проверить свой маршрут';
+    if(transportStory)byId('next').hidden=false;
+    if(transportStory&&!routeGraph.next(id)){byId('next').disabled=false;byId('next').textContent=id==='U05'?'Выбрать способ поездки':'Выбрать переход';}
+    else if(transportStory&&id==='U05')byId('next').textContent='Начать выбранную историю';
     routeGraph.render();
     document.dispatchEvent(new CustomEvent("presenter:scene"));
     if (["F01.4", "F02.4"].includes(id)) byId("meeting-summary").open = true;
@@ -1233,7 +1234,7 @@ function startManager(session, send) {
   }
 
   function moveForward(skipEpisodes = false) {
-    if(isTransportStory(currentScene)&&!routeGraph.next(currentScene)){routeGraph.choose();return;}
+    if(isTransportStory(currentScene)&&!routeGraph.next(currentScene)){if(currentScene==='U05'&&!get('lead-transport')){byId('visual-controls').scrollIntoView({block:'nearest'});byId('visual-options').querySelector('button:nth-child(2)')?.focus();}else routeGraph.choose();return;}
     if (route.at(-1).lifePreview) {
       back();
       return;

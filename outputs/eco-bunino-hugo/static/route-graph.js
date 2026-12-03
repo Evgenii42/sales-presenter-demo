@@ -5,9 +5,12 @@
   const topics=[...outlines.T02,...outlines.T01];
   const ids=['U05',...topics.map(n=>n.scene),'U06','U07'];
   const allowed=new Set(ids);
-  const defaults=['U05|U06|any',...topics.flatMap(n=>[
-    `U05|${n.scene}|${n.scene.startsWith('T02')?'auto':'mt'}`,`${n.scene}|U06|any`
-  ]),'U06|U07|any'];
+  const defaults=[
+    'U05|T02.1|auto','U05|T01.1|mt',
+    ...outlines.T02.map((node,i)=>`${node.scene}|${outlines.T02[i+1]?.scene||'U06'}|any`),
+    ...outlines.T01.map((node,i)=>`${node.scene}|${outlines.T01[i+1]?.scene||'U06'}|any`),
+    'U06|U07|any'
+  ];
   const parse=links=>links.map(s=>{const[from,to,mode]=s.split('|');return{from,to,mode};});
   function validate(input){
     if(!Array.isArray(input)||!input.length||input.length>80)throw Error('В схеме должно быть от 1 до 80 связей.');
@@ -40,9 +43,9 @@
       return topics.find(n=>n.scene===id)?.title||brandContent.scenes[id]?.title||id;
     };
     const edges=()=>parse(links);
-    const mode=()=>context.mode()==='auto'?'auto':'mt';
+    const mode=()=>context.mode()==='auto'?'auto':context.mode()?'mt':'';
     const targets=id=>edges().filter(e=>e.from===id&&(e.mode==='any'||e.mode===mode())).map(e=>e.to);
-    const next=id=>{const found=targets(id);return id==='U05'&&found.includes('U06')?'U06':found.length===1?found[0]:undefined;};
+    const next=id=>{if(id==='U05'&&!mode())return;const found=targets(id);return found.length===1?found[0]:undefined;};
     function openNode(id){
       const start=edges().find(e=>e.from==='U05'&&e.to===id&&e.mode!=='any');
       if(start)context.selectMode(start.mode);
