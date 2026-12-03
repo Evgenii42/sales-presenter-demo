@@ -160,7 +160,13 @@ function startManager(session, send) {
   const options = { signal: events.signal };
   const catalogShare = startCatalogPublisher(session);
   const catalogPreview = startCatalogViewer(session);
-  const routePlanner = startRoutePlanner(options, () => {
+  const routePlanner = startRoutePlanner(options, (field) => {
+    if (field === "route-travel" && isTransportStory(currentScene) && ["U05", "U06"].includes(currentScene)) {
+      byId("lead-transport").value = byId("route-travel").value;
+      accents.set("U05", get("lead-transport") === "auto" ? 2 : 1);
+      if (currentScene === "U05") show(true);
+      else showKnownNeeds();
+    }
     showMeetingSummary();
     meetingSelection.refresh();
   });
@@ -251,6 +257,12 @@ function startManager(session, send) {
 
   const get = (id) => byId(id).value;
   let route;
+  const routeGraph = window.PresenterRouteGraph = createRouteGraph({
+    scene:()=>currentScene, mode:()=>get('lead-transport'),
+    active:()=>isTransportStory(currentScene),
+    selectMode(mode){byId('lead-transport').value=mode;accents.set('U05',mode==='auto'?2:1);},
+    navigate:id=>go(id), changed(){if(route?.length&&isTransportStory(currentScene))show(true);}
+  });
   let order = managerStory.main;
   let answers = {};
   let additionalNeeds = new Set();
@@ -382,6 +394,7 @@ function startManager(session, send) {
   }
 
   function nextFor(id) {
+    if (isTransportStory(id)) return routeGraph.next(id);
     if (id === "U12") return "U16";
     if (id === "U16") return "U20";
     if (Object.hasOwn(projectScenes, id)) return projectSceneOrder[phaseFor(id) + 1];
@@ -464,13 +477,20 @@ function startManager(session, send) {
   function showBranches(id) {
     const box = byId("branch-options");
     const transport = id === "U05" && visualContexts.U05[accents.get(id) - 1]?.branch;
+    if (isTransportStory(id)) {
+      const choices = id === "U05" && transport ? routeGraph.targets(id).filter(target=>!["U06","U07"].includes(target)) : [];
+      box.replaceChildren();box.hidden=!choices.length;
+      if(choices.length){const heading=document.createElement('p');heading.className='eyebrow';heading.textContent='Темы по вашему способу поездки';box.append(heading);}
+      for(const target of choices){const button=document.createElement('button');button.type='button';button.className='branch-option';button.dataset.branch=target.split('.')[0];button.dataset.routeTopic=target;button.textContent=Object.values(brandManagerContent.branchOutlines).flat().find(item=>item.scene===target)?.title||brandContent.scenes[target]?.title;button.onclick=()=>go(target);box.append(button);}
+      return;
+    }
     const choices = managerStory.gates[id]?.filter((branch) => allowed(branch) && (id !== "U05" || branch.id === transport)) || [];
     box.replaceChildren();
     box.hidden = !choices.length;
     if (box.hidden) return;
     const heading = document.createElement("p");
     heading.className = "eyebrow";
-    heading.textContent = "Готовые ветки · 1:15";
+    heading.textContent = isTransportStory(id) ? "Подробнее о поездке" : "Готовые ветки · 1:15";
     box.append(heading);
     if (order.length < managerStory.main.length || !hasBranchTime(id)) {
       const status = document.createElement("p");
@@ -512,11 +532,12 @@ function startManager(session, send) {
   }
 
   function showVisualControls(id) {
-    const choices = isProjectOverview(id) || ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
+    const choices = isProjectOverview(id) || (isTransportStory(id) && id !== "U05") || ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
     byId("visual-controls").hidden = !choices;
     const options = byId("visual-options");
     options.replaceChildren();
     if (!choices) return;
+    byId("visual-controls").querySelector("legend").textContent = isTransportStory(id) ? "Способ поездки" : "Сегмент и потребность";
     const selected = accents.get(sceneKey(id)) || 0;
     byId("visual-guide").textContent = id === "U05" ? "Как клиент обычно ездит в будни? Выбор сразу меняет историю."
       : "Выберите, что важнее клиенту. История подстроится.";
@@ -524,7 +545,7 @@ function startManager(session, send) {
     for (const [index, title] of [id === "U05" ? "Пока не уточнили" : "Общий сценарий", ...choices.map(({ control }) => control)].entries()) {
       const button = document.createElement("button");
       button.type = "button";
-      button.textContent = title;
+      button.textContent = isTransportStory(id) && index ? ['','Общественный транспорт','Личный автомобиль'][index] || title : title;
       button.setAttribute("aria-pressed", String(index === selected));
       button.addEventListener("click", () => {
         accents.set(sceneKey(id), index);
@@ -541,6 +562,7 @@ function startManager(session, send) {
         if (id === "U06" || id === "X02") showRouteControls(id, currentProject);
         showHubSuggestions();
         showMeetingSummary();
+        showKnownNeeds();
         publish();
       });
       options.append(button);
@@ -548,6 +570,13 @@ function startManager(session, send) {
   }
 
   function showTravelCue() {
+    if (isTransportStory("U05")) {
+      const original = visualContexts.U05[accents.get("U05") - 1];
+      const frame = brandVisualOption("U05", accents.get("U05"), original) || brandContent.scenes.U05;
+      setCueCopy("cue", "«" + frame.context + "»");
+      setCueCopy("cue-action", brandManagerContent.scenes.U05.action);
+      return;
+    }
     const choice = visualContexts.U05[accents.get("U05") - 1];
     const [cue, action] = travelCues[choice?.branch] || [managerStory.scenes.U05.cue, managerStory.scenes.U05.action];
     setCueCopy("cue", cue);
@@ -719,6 +748,7 @@ function startManager(session, send) {
   }
 
   function showRouteControls(id, project) {
+    const transportStory = isTransportStory(id, edition(), project);
     const request = meetingRequest();
     const lot = route.at(-1).routeLot;
     const checkedProject = lot?.project || project;
@@ -730,13 +760,22 @@ function startManager(session, send) {
     const via = id === "U06" && school && request.place ? routeDestinations[0][1].find(([key]) => key === school)[2] : "";
     const isRoute = Boolean(lot || school || ["U05", "U06", "X02"].includes(id) || branch === "commute");
     const admissionsVisible = Boolean(school && (lot || ["F01", "F02"].includes(id.split(".")[0]) || id === "X02"));
-    const scope = lot ? lotRouteScope(lot) : via ? `via-${school}` : school || "daily";
+    const routePreset = transportStory ? {
+      'T01.1':{focus:'stop',travel:'pd'},'T01.2':{focus:'novomoskovskaya',travel:'mt'},'T01.3':{focus:'novomoskovskaya',travel:'mt'},
+      'T02.1':{focus:'mkad',travel:'auto'},'T02.3':{focus:'red-square',travel:'auto'},'T02.4':{focus:'butovo-park',travel:'auto'},'T02.6':{focus:'novomoskovskaya',travel:'pd'}
+    }[id] : undefined;
+    const scope = lot ? lotRouteScope(lot) : transportStory && id.startsWith('T') ? `transport-${id.replace('.','-')}` : via ? `via-${school}` : school || "daily";
     routePlanner.show(isRoute, checkedProject, {
       scope, focus: via ? "" : school, place: school && !via ? "" : request.place, via,
       travel: school && !via ? "pd" : (id === "U06" && accent === 4 ? "auto" : request.travel),
       limit: !via && (!["school", "daycare"].includes(request.topic) || school) ? request.limit : undefined,
-      origin: lot?.origin
+      origin: lot?.origin, ...routePreset
     });
+    const routePanel=byId('route-panel');routePanel.hidden=!isRoute;
+    const panelKey=project+'/'+id;
+    if(routePanel.dataset.scene!==panelKey){routePanel.dataset.scene=panelKey;routePanel.open=id==='U06'||Boolean(lot);}
+    byId("metro-map").hidden = !transportStory;
+    byId("route-extra").open = Boolean(via || get("route-via").trim());
     byId("school-check").hidden = !admissionsVisible;
     if (admissionsVisible) {
       const key = admissionKey(checkedProject, school);
@@ -915,10 +954,12 @@ function startManager(session, send) {
     const branch = branchSteps.get(id);
     const phase = phaseFor(id);
     const overview = isProjectOverview(id, edition(), project);
+    const transportStory = isTransportStory(id, edition(), project);
     mouse = undefined;
     byId("manager-mode").textContent = phase < 0 ? "Самолёт · Общая презентация" : `Проект · ${hubProjects[project].name}`;
     renderScene(id, project, living, lifePreview?.approximate, edition());
     if (overview) accents.set(sceneKey(), 0);
+    if (transportStory && id === "U06") accents.set(sceneKey(), 0);
     if(publicStory.scenes[id]?.custom&&!visualContexts[id]?.[(accents.get(sceneKey())||0)-1])accents.set(sceneKey(),0);
     if (id === "U15") accents.set("U15", { sale: 1, rent: 2 }[answers.future] || 0);
     applyVisualAccent(accents.get(sceneKey()));
@@ -1003,7 +1044,7 @@ function startManager(session, send) {
       proof.textContent += condition;
     }
     byId("confirmed").value = notes.get(sceneKey()) || "";
-    byId("confirmed").closest(".answer").hidden = overview || (phase < 0 && id !== "P04");
+    byId("confirmed").closest(".answer").hidden = overview || transportStory || (phase < 0 && id !== "P04");
     byId("back").disabled = route.length === 1;
     byId("back").hidden = Boolean(lifePreview);
     byId("back").textContent = "Назад";
@@ -1020,7 +1061,7 @@ function startManager(session, send) {
     else if (id === "U09" && next === "U10") byId("next").textContent = "Показать жизнь дома";
     const skipped = suggestedNext(id);
     const skip = byId("skip-scene");
-    skip.hidden = overview || Boolean(lifePreview) || project !== demoProject || !skipped || (!optionalEpisodes[id] && skipped === next);
+    skip.hidden = overview || transportStory || Boolean(lifePreview) || project !== demoProject || !skipped || (!optionalEpisodes[id] && skipped === next);
     skip.textContent = optionalEpisodes[id] && skipped === next ? "Пропустить эпизод" : "Дальше по запросу";
     const recommendSkip = !skip.hidden && skipped !== next;
     skip.className = recommendSkip ? "primary" : "secondary";
@@ -1081,7 +1122,7 @@ function startManager(session, send) {
     showRouteControls(id, project);
     showMeetingSummary();
     showKnownNeeds();
-    byId("quick-needs").hidden = overview || id === "P04";
+    byId("quick-needs").hidden = overview || transportStory || id === "P04";
     for (const [quick, source] of [["quick-purpose", "lead-purpose"], ["quick-topic", "lead-topic"], ["quick-children", "lead-children"]]) byId(quick).value = get(source);
     byId("quick-children-row").hidden = get("lead-purpose") !== "self";
     byId("knowledge-context").textContent = `К слайду «${scene.title}»`;
@@ -1091,7 +1132,10 @@ function startManager(session, send) {
     }
     byId("knowledge-card").hidden = !proof.textContent.trim() && sources.hidden;
     byId("manager-notes").hidden = byId("confirmed").closest(".answer").hidden;
-    byId("more-projects").hidden = overview || byId("hub-suggestions").hidden;
+    byId("more-projects").hidden = overview || transportStory || byId("hub-suggestions").hidden;
+    if(transportStory&&!routeGraph.next(id)){byId('next').disabled=false;byId('next').textContent='Выбрать переход';}
+    else if(transportStory&&id==='U05'&&routeGraph.next(id)==='U06')byId('next').textContent='Проверить свой маршрут';
+    routeGraph.render();
     document.dispatchEvent(new CustomEvent("presenter:scene"));
     if (["F01.4", "F02.4"].includes(id)) byId("meeting-summary").open = true;
     tools.scrollTop = keepScroll ? previousToolsScroll : 0;
@@ -1189,6 +1233,7 @@ function startManager(session, send) {
   }
 
   function moveForward(skipEpisodes = false) {
+    if(isTransportStory(currentScene)&&!routeGraph.next(currentScene)){routeGraph.choose();return;}
     if (route.at(-1).lifePreview) {
       back();
       return;
@@ -1364,14 +1409,14 @@ function startManager(session, send) {
   observer.observe(stage);
   const firstStage=storyStages[0],baseFirstSlides=[...brandContent.navigation[0].scenes],laterOpening=brandContent.navigation[1].scenes;
   function showKnownNeeds(){
-    const overview=isProjectOverview(currentScene),box=byId('known-needs');
+    const overview=isProjectOverview(currentScene)||isTransportStory(currentScene),box=byId('known-needs');
     box.hidden=!overview;
     byId('needs-card').classList.toggle('overview-needs',overview);
     byId('needs-title').textContent=overview?'Потребности клиента':'Потребности по текущему слайду';
     const purpose=get('lead-purpose'),children=get('lead-children');
     const labels=[purpose&&byId('lead-purpose').selectedOptions[0].textContent,
       purpose==='self'&&children&&({yes:'С детьми',no:'Без детей'})[children],
-      ...criteriaFor(meetingRequest()),...additionalNeeds].map(value=>intakeTopics[value]?.label||value).filter(Boolean);
+      ...criteriaFor({...meetingRequest(),topic:get('lead-topic')}),...additionalNeeds].map(value=>intakeTopics[value]?.label||value).filter(Boolean);
     if(get('work')==='yes')labels.push('Место для работы дома');
     box.replaceChildren(...[...new Set(labels)].map(text=>{const chip=document.createElement('span');chip.className='known-need';chip.textContent=text;return chip;}));
     byId('known-needs-empty').hidden=!overview||Boolean(labels.length);
@@ -1381,7 +1426,7 @@ function startManager(session, send) {
     byId('needs-card').dataset.needsMode=custom?mode:'common';
     byId('configure-needs').hidden=!custom;
     showKnownNeeds();
-    byId('quick-needs').hidden=custom?mode!=='common':isProjectOverview(currentScene)||currentScene==='P04';
+    byId('quick-needs').hidden=custom?mode!=='common':isProjectOverview(currentScene)||isTransportStory(currentScene)||currentScene==='P04';
     byId('authored-needs').hidden=!custom||mode!=='question';
     const options=byId('authored-answers');options.replaceChildren();
     if(!custom||mode!=='question')return;
@@ -1434,6 +1479,7 @@ function startManager(session, send) {
       admissions.clear();
       catalogShare.close();
       catalogPreview?.close();
+      routeGraph.close();
       events.abort();
       observer.disconnect();
       if (frame !== null) cancelAnimationFrame(frame);

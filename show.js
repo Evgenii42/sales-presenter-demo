@@ -161,6 +161,10 @@ function isProjectOverview(id, edition = currentEdition, project = currentProjec
   return edition === "brand" && project === demoProject && brandContent.scenes[id]?.presentation === "overview";
 }
 
+function isTransportStory(id, edition = currentEdition, project = currentProject) {
+  return edition === "brand" && project === demoProject && brandContent.scenes[id]?.presentation === "routes";
+}
+
 function renderArtwork(frame, option) {
   const artwork = option?.artwork || frame.artwork;
   const art = audienceArt[artwork];
@@ -220,10 +224,11 @@ function renderScene(id, project = demoProject, living = "", approximate = false
     clientMode.textContent = phase < 0 ? "" : place.name;
     document.title = phase < 0 ? "Самолёт" : `Самолёт · ${place.name}`;
   }
-  const sharedSlide=(id === "P01" || id === "P02" || scene.custom || isProjectOverview(id, edition, project)) && edition === "brand";
+  const transportStory=isTransportStory(id, edition, project);
+  const sharedSlide=(id === "P01" || id === "P02" || scene.custom || isProjectOverview(id, edition, project) || transportStory) && edition === "brand";
   document.body.classList.toggle("shared-slide",sharedSlide);
   stage.classList.toggle("shared-slide-viewport",sharedSlide);
-  stage.innerHTML = `${sharedSlide ? '<div class="presentation-surface">' : ''}<article class="story eco-story${id === "P01" ? " company-cover" : ""}${sharedSlide ? " presentation-canvas" : ""}${isProjectOverview(id, edition, project) ? " project-overview" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>
+  stage.innerHTML = `${sharedSlide ? '<div class="presentation-surface">' : ''}<article class="story eco-story${id === "P01" ? " company-cover" : ""}${sharedSlide ? " presentation-canvas" : ""}${isProjectOverview(id, edition, project) ? " project-overview" : ""}${transportStory ? " transport-story" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>
     <header class="story-block scene-heading" data-anchor="intro">
       ${sharedSlide ? '<img class="slide-brand" src="media/ui/brand-full.svg" alt="Самолет" width="230" height="36">' : ''}
       <h1>${escaped((id === "X01" ? `${place.name}. ` : "") + copyLine(frame.title, edition))}</h1>
@@ -255,7 +260,7 @@ function applyVisualAccent(index) {
   if (currentLiving) return;
   const alternative = projectScenes[currentScene];
   const scene = alternative || publicStory.scenes[currentScene];
-  const sourceOption = !isProjectOverview(currentScene) && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
+  const sourceOption = !isProjectOverview(currentScene) && !(isTransportStory(currentScene) && currentScene === "U06") && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
   const option = currentEdition === "brand" && currentProject === demoProject ? brandVisualOption(currentScene, index, sourceOption) : sourceOption;
   const accent = option ? index : 0;
   if (currentAccent === accent) return;

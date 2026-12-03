@@ -14,6 +14,10 @@ const routeDestinations = [
   ["Городские ориентиры", [
     ["red-square", "Красная площадь", "Москва, Красная площадь", "55.753550,37.621090"],
     ["city", "Москва-Сити", "Москва, Московский международный деловой центр Москва-Сити"],
+    ["mgu", "МГУ · главное здание", "Москва, Ленинские горы, 1"],
+    ["luzhniki", "Спорткомплекс «Лужники»", "Москва, улица Лужники, 24"],
+    ["butovo-park", "Ландшафтный парк «Южное Бутово»", "Москва, ландшафтный парк Южное Бутово"],
+    ["rudn", "РУДН · главный корпус", "Москва, улица Миклухо-Маклая, 6"],
     ["mega", "МЕГА Тёплый Стан", "Москва, Калужское шоссе, 21-й километр, с1", "55.604484,37.489526"],
     ["airport", "Аэропорт Внуково · терминал А", "Москва, аэропорт Внуково, терминал А", "55.604911,37.285819"]
   ]]
@@ -93,10 +97,12 @@ function startRoutePlanner(options, onChange) {
     } else search.removeAttribute("href");
     const next = JSON.stringify(route);
     if (next !== signature) {
+      const previous = signature && JSON.parse(signature);
+      const sameConfirmedOrigin = originConfirmed.checked && previous?.from === from;
       signature = next;
       const check = checks.get(key);
       const sameRoute = check?.signature === signature;
-      originConfirmed.checked = sameRoute && check.confirmed;
+      originConfirmed.checked = sameRoute ? check.confirmed : sameConfirmedOrigin || Boolean(check?.confirmed && check.from === from);
       minutes.value = sameRoute ? check.minutes : "";
       departure.value = sameRoute ? check.departure : "";
       note.value = sameRoute ? check.note : "";
@@ -108,10 +114,10 @@ function startRoutePlanner(options, onChange) {
     byId("route-origin-note").textContent = from === demoRouteOrigin && !originConfirmed.checked
       ? "Учебная точка. Сверьте адрес корпуса выбранной квартиры." : "Сверьте точку с корпусом и входом на карте.";
     const check = checks.get(key);
-    saved.hidden = !check || check.signature !== signature;
+    saved.hidden = !check;
     const sameTarget = !route.via && (!limitTarget || limitTarget === route.focus)
       && (!limitPlace || limitPlace === route.place?.address);
-    saved.textContent = saved.hidden ? "" : routeCheckText(check, sameTarget ? limit : undefined);
+    saved.textContent = !check ? "" : (check.signature === signature ? "" : "Предыдущая проверка: параметры маршрута изменены. ") + routeCheckText(check, check.signature === signature && sameTarget ? limit : undefined);
   }
 
   function openRoute(event) {
@@ -128,7 +134,7 @@ function startRoutePlanner(options, onChange) {
   form.addEventListener("submit", openRoute, options);
   form.addEventListener("input", (event) => {
     update();
-    if ([start, destination, custom, mode, via].includes(event.target)) onChange();
+    if ([start, destination, custom, mode, via].includes(event.target)) onChange(event.target.id);
   }, options);
   start.addEventListener("input", () => origins.set(project, start.value), options);
   byId("route-save").addEventListener("click", () => {
@@ -157,18 +163,20 @@ function startRoutePlanner(options, onChange) {
       const preset = JSON.stringify([setup.focus, setup.place, setup.travel, setup.via]);
       const oldPreset = presets.get(next);
       const changed = oldPreset !== undefined && oldPreset !== preset;
+      const oldSetup = oldPreset && JSON.parse(oldPreset);
+      const onlyTravelChanged = changed && [0, 1, 3].every(i => oldSetup[i] === JSON.parse(preset)[i]);
       if (key !== next || changed || (setup.origin && start.value !== setup.origin)) {
         project = selectedProject;
         key = next;
         presets.set(key, preset);
         signature = undefined;
         const previous = drafts.get(key);
-        const draft = changed ? undefined : previous;
+        const draft = changed && !onlyTravelChanged ? undefined : previous;
         start.value = setup.origin || previous?.origin || (setup.scope?.startsWith("lot-") ? "" : origins.get(project) ?? (project === demoProject ? demoRouteOrigin : ""));
         const focus = project === demoProject && setup.focus ? setup.focus : "";
         destination.value = draft?.destination ?? (focus || (setup.place || setup.focus ? "custom" : ""));
         custom.value = draft?.custom ?? setup.place ?? "";
-        mode.value = draft?.mode ?? setup.travel ?? "mt";
+        mode.value = (onlyTravelChanged ? setup.travel : draft?.mode) ?? setup.travel ?? "mt";
         via.value = draft?.via ?? setup.via ?? "";
         byId("route-result").open = false;
       }

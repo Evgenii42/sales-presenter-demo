@@ -99,6 +99,7 @@
     for (const [key,value] of Object.entries(input.layout||{})) {
       if(!/^[a-z-]{1,50}$/.test(key)||!Array.isArray(value)||value.length>200||value.some(v=>typeof v!=='string'||v.length>120))throw Error('Некорректный порядок блоков.');
       out.layout[key]=[...new Set(value)];
+      if(key==='route-links'&&window.RouteGraphModel)out.layout[key]=window.RouteGraphModel.validate(out.layout[key]);
     }
     const assets=Object.entries(input.assets||{});if(assets.length>400)throw Error('Слишком много файлов изображений.');
     if(assets.length){out.assets={};for(const [src,dataUrl]of assets)out.assets[src]=imageTools.validate({src,dataUrl}).dataUrl;}
@@ -312,6 +313,7 @@
       connectPreview();
       const doc=mergedDoc();syncCustomSlides(doc);
       if(isManager)window.PresenterSlideController?.apply(doc);
+      if(isManager)window.PresenterRouteGraph?.apply(doc);
       const key=getKey();if(!key)return;
       const nextFrame=stageEl.querySelector('.scene-frame,.presentation-canvas'),nextImage=nextFrame?.querySelector(':scope>img');
       if(key!==currentKey||nextFrame!==frameEl||nextImage!==imageEl){
@@ -674,6 +676,7 @@
     }catch(_){report('Публикация не загрузилась. Локальный черновик сохранен.');reconcile();}
     finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=false;}
   }
+  if(isManager)window.PresenterGraphEditor={enabled:()=>enabled,save:links=>change('layout','route-links',window.RouteGraphModel.validate(links))};
   loadPublished();
   reconcile();
   addEventListener('pagehide',()=>{channel?.close();channel=undefined;channelSession=undefined;});

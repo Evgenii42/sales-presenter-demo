@@ -5,35 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Самолёт · Панель менеджера</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="show.css?v=0.22.0">
-  <link rel="stylesheet" href="design.css?v=0.22.0">
-  <link rel="stylesheet" href="editor.css?v=0.22.0">
-  <script src="startup.js?v=0.22.0" defer></script>
-  <script src="network-config.js?v=0.22.0" defer></script>
-  <script src="catalog-share.js?v=0.22.0" defer></script>
-  <script src="story-public.js?v=0.22.0" defer></script>
-  <script src="projects.js?v=0.22.0" defer></script>
-  <script src="audience-story.js?v=0.22.0" defer></script>
-  <script src="eco-layouts.js?v=0.22.0" defer></script>
-  <script src="living-scenes.js?v=0.22.0" defer></script>
-  <script src="visual-context.js?v=0.22.0" defer></script>
-  <script src="story-manager.js?v=0.22.0" defer></script>
-  <script src="kimi-copy.js?v=0.22.0" defer></script>
-  <script src="kimi-manager-copy.js?v=0.22.0" defer></script>
-  <script src="revised-copy.js?v=0.22.0" defer></script>
-  <script src="gemini-copy.js?v=0.22.0" defer></script>
-  <script src="gemini-manager-copy.js?v=0.22.0" defer></script>
-  <script src="deepseek-copy.js?v=0.22.0" defer></script>
-  <script src="deepseek-manager-copy.js?v=0.22.0" defer></script>
-  <script src="brand-public.js?v=0.22.0" defer></script>
-  <script src="brand-manager.js?v=0.22.0" defer></script>
-  <script src="show.js?v=0.22.0" defer></script>
-  <script src="route-planner.js?v=0.22.0" defer></script>
-  <script src="meeting-selection.js?v=0.22.0" defer></script>
-  <script src="manager.js?v=0.22.0" defer></script>
-  <script src="design.js?v=0.22.0" defer></script>
-  <script src="editor-images.js?v=0.22.0" defer></script>
-  <script src="editor.js?v=0.22.0" defer></script>
+  <link rel="stylesheet" href="show.css?v=0.23.0">
+  <link rel="stylesheet" href="design.css?v=0.23.0">
+  <link rel="stylesheet" href="editor.css?v=0.23.0">
+  <script src="startup.js?v=0.23.0" defer></script>
+  <script src="network-config.js?v=0.23.0" defer></script>
+  <script src="catalog-share.js?v=0.23.0" defer></script>
+  <script src="story-public.js?v=0.23.0" defer></script>
+  <script src="projects.js?v=0.23.0" defer></script>
+  <script src="audience-story.js?v=0.23.0" defer></script>
+  <script src="eco-layouts.js?v=0.23.0" defer></script>
+  <script src="living-scenes.js?v=0.23.0" defer></script>
+  <script src="visual-context.js?v=0.23.0" defer></script>
+  <script src="story-manager.js?v=0.23.0" defer></script>
+  <script src="kimi-copy.js?v=0.23.0" defer></script>
+  <script src="kimi-manager-copy.js?v=0.23.0" defer></script>
+  <script src="revised-copy.js?v=0.23.0" defer></script>
+  <script src="gemini-copy.js?v=0.23.0" defer></script>
+  <script src="gemini-manager-copy.js?v=0.23.0" defer></script>
+  <script src="deepseek-copy.js?v=0.23.0" defer></script>
+  <script src="deepseek-manager-copy.js?v=0.23.0" defer></script>
+  <script src="brand-public.js?v=0.23.0" defer></script>
+  <script src="brand-manager.js?v=0.23.0" defer></script>
+  <script src="show.js?v=0.23.0" defer></script>
+  <script src="route-planner.js?v=0.23.0" defer></script>
+  <script src="meeting-selection.js?v=0.23.0" defer></script>
+  <script src="route-graph.js?v=0.23.0" defer></script>
+  <script src="manager.js?v=0.23.0" defer></script>
+  <script src="design.js?v=0.23.0" defer></script>
+  <script src="editor-images.js?v=0.23.0" defer></script>
+  <script src="editor.js?v=0.23.0" defer></script>
 </head>
 <body data-role="manager">
   <section id="startup-notice" class="startup-notice" aria-label="Загрузка показа">
@@ -209,6 +210,7 @@
             <small id="layout-library-life-note" aria-live="polite"></small>
             <button id="layout-library-life" type="button" class="secondary" aria-describedby="layout-library-life-note">Показать сценарий жизни</button>
           </details>
+          <details id="route-panel" class="needs-disclosure" hidden><summary>Построить маршрут</summary>
           <form id="route-planner" hidden>
             <fieldset class="catalog-filters route-planner">
               <legend>Маршрут на карте</legend>
@@ -227,13 +229,16 @@
                 <option value="auto">На машине</option>
                 <option value="pd">Пешком</option>
               </select>
+              <details id="route-extra" class="meeting-details"><summary>Добавить остановку по пути</summary>
               <label for="route-via">Через промежуточную точку</label>
               <input id="route-via" maxlength="180" placeholder="Например, вход в школу">
               <p class="footnote">По ссылке точки маршрута открываются в Яндекс Картах.</p>
               <p id="route-via-note" class="footnote" hidden>Карта считает дорогу. Добавьте время на остановку в школе или саду отдельно.</p>
+              </details>
               <div class="route-actions">
                 <button id="route-open" class="primary" type="submit">Открыть в Яндекс Картах ↗</button>
                 <a id="route-search" class="source-link" target="_blank" rel="noopener noreferrer" hidden>Поиск точки ↗</a>
+                <a id="metro-map" class="source-link" href="https://yandex.ru/metro/moscow" target="_blank" rel="noopener noreferrer" hidden>Схема метро Москвы ↗</a>
               </div>
               <p id="route-status" class="footnote" role="status"></p>
               <a id="route-reopen" class="source-link" target="_blank" rel="noopener noreferrer" hidden>Открыть ссылку на маршрут ↗</a>
@@ -250,7 +255,7 @@
               </details>
               <p id="route-saved" class="manager-outcome" role="status" hidden></p>
             </fieldset>
-          </form>
+          </form></details>
           <fieldset id="school-check" class="catalog-filters" hidden>
             <legend id="school-check-title">Приём в школу</legend>
             <label for="school-institution">Учреждение или площадка</label>

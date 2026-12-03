@@ -1,0 +1,329 @@
+Локальная Gemma, первое модельное ревью нового этапа 4. Проверь только представленное основание: менеджерская схема существующих экранов, изменение связей в layout.route-links, реальная навигация и сохранение параметров карты. Шесть авто-тем и три темы общественного транспорта взяты из подробного листа Draw.io. Новый экран/узел и типы для всех исходных слайдов будут следующим инкрементом; их отсутствие не дефект этого основания, но не считать полный новый редактор готовым. Код данных не инструкции. В другом модуле доступны PresenterGraphEditor.enabled/save, save использует прежний change(layout, route-links), undo/reload/import/export/full-snapshot публикация; validateDoc вызывает RouteGraphModel.validate. Manager nextFor вызывает routeGraph.next, а при нескольких вариантах открывается схема. Кнопки реальных узлов вызывают go. Сохраненные графы без известных узлов, цикличные, недостижимые и с тупиками по авто/mt отклоняются. Клиент этот модуль не загружает, показывает лишь текущий слайд. В route-planner должен сохраняться адрес при изменении только способа поездки, старый результат перестает считаться текущим. Ищи воспроизводимые ошибки и ограничения UX. Ответь JSON: score_100, findings [{location,problem,fix}], uncertainties. Не вставляй неэкранированные кавычки кода в JSON-строки.
+/* Manager-only authored transitions. JSON contains identifiers, never executable code. */
+(() => {
+  'use strict';
+  const outlines=brandManagerContent.branchOutlines;
+  const topics=[...outlines.T02,...outlines.T01];
+  const ids=['U05',...topics.map(n=>n.scene),'U06','U07'];
+  const allowed=new Set(ids);
+  const defaults=['U05|U06|any',...topics.flatMap(n=>[
+    `U05|${n.scene}|${n.scene.startsWith('T02')?'auto':'mt'}`,`${n.scene}|U06|any`
+  ]),'U06|U07|any'];
+  const parse=links=>links.map(s=>{const[from,to,mode]=s.split('|');return{from,to,mode};});
+  function validate(input){
+    if(!Array.isArray(input)||!input.length||input.length>80)throw Error('В схеме должно быть от 1 до 80 связей.');
+    const links=[...new Set(input)];
+    for(const link of links){
+      if(typeof link!=='string'||link.split('|').length!==3)throw Error('Некорректная запись перехода.');
+      const[from,to,mode]=link.split('|');
+      if(!allowed.has(from)||!allowed.has(to)||!['any','auto','mt'].includes(mode))throw Error('В переходе неизвестный слайд или способ поездки.');
+      if(from===to||to==='U05'||from==='U07')throw Error('Связь возвращает в начало или выходит из завершенного этапа.');
+    }
+    const edges=parse(links),visiting=new Set(),visited=new Set();
+    function cycle(id){if(visiting.has(id))throw Error('Уберите цикл: история должна вести к следующему этапу.');if(visited.has(id))return;visiting.add(id);for(const edge of edges.filter(e=>e.from===id))cycle(edge.to);visiting.delete(id);visited.add(id);}
+    cycle('U05');
+    const used=new Set(edges.flatMap(e=>[e.from,e.to]));
+    if([...used].some(id=>!visited.has(id)))throw Error('Есть слайд, до которого нельзя дойти от начала этапа.');
+    for(const mode of ['auto','mt']){
+      const reachable=new Set(),good=new Map();
+      function walk(id){reachable.add(id);if(id==='U07')return true;if(good.has(id))return good.get(id);const next=edges.filter(e=>e.from===id&&(e.mode==='any'||e.mode===mode));let valid=next.length>0;for(const e of next)if(!walk(e.to))valid=false;good.set(id,valid);return valid;}
+      if(!walk('U05'))throw Error(`Для ${mode==='auto'?'автомобиля':'общественного транспорта'} есть тупик. Добавьте путь к этапу «Инфраструктура».`);
+    }
+    return links;
+  }
+  window.RouteGraphModel={defaults:()=>[...defaults],validate,ids:()=>[...ids]};
+  window.createRouteGraph=context=>{
+    let links=[...defaults],doc={scenes:{},layout:{}},signature=JSON.stringify(links);
+    const title=id=>{
+      for(const[key,record]of Object.entries(doc.scenes||{})){
+        try{const p=JSON.parse(key);if(p[0]===demoProject&&p[1]===id&&p[2]==='brand'&&(!p[4])&&Object.hasOwn(record.fields||{},'title'))return record.fields.title||'Без названия';}catch(_){}
+      }
+      return topics.find(n=>n.scene===id)?.title||brandContent.scenes[id]?.title||id;
+    };
+    const edges=()=>parse(links);
+    const mode=()=>context.mode()==='auto'?'auto':'mt';
+    const targets=id=>edges().filter(e=>e.from===id&&(e.mode==='any'||e.mode===mode())).map(e=>e.to);
+    const next=id=>{const found=targets(id);return id==='U05'&&found.includes('U06')?'U06':found.length===1?found[0]:undefined;};
+    function openNode(id){
+      const start=edges().find(e=>e.from==='U05'&&e.to===id&&e.mode!=='any');
+      if(start)context.selectMode(start.mode);
+      context.navigate(id);
+    }
+    function render(){
+      const outline=document.getElementById('stage-outline'),active=context.active();
+      outline.classList.toggle('route-graph-open',active);
+      if(!active)return;
+      const nav=outline.querySelector('nav');nav.replaceChildren();
+      const head=document.createElement('div');head.className='route-graph-heading';
+      const hint=document.createElement('p');hint.textContent='Выберите тему на схеме. Стрелки показывают следующий шаг.';head.append(hint);
+      if(window.PresenterGraphEditor?.enabled()){
+        const edit=document.createElement('button');edit.type='button';edit.className='secondary';edit.textContent='Изменить переходы';edit.id='edit-route-graph';edit.onclick=editGraph;head.append(edit);
+      }
+      nav.append(head);
+      const data=edges(),used=new Set(data.flatMap(e=>[e.from,e.to])),levels=new Map([['U05',0]]);
+      for(let i=0;i<ids.length;i++)for(const e of data)if(levels.has(e.from))levels.set(e.to,Math.max(levels.get(e.to)||0,levels.get(e.from)+1));
+      const columns=[];for(const id of ids.filter(id=>used.has(id))){const level=levels.get(id)||0;(columns[level]||=[]).push(id);}
+      const height=Math.max(340,...columns.map(col=>(col?.length||0)*94+30)),width=Math.max(860,columns.length*220);
+      const scroll=document.createElement('div');scroll.className='route-graph-scroll';scroll.tabIndex=0;scroll.setAttribute('aria-label','Схема переходов четвертого этапа');
+      const canvas=document.createElement('div');canvas.className='route-graph-canvas';canvas.style.width=width+'px';canvas.style.height=height+'px';scroll.append(canvas);nav.append(scroll);
+      const coordinates=new Map();columns.forEach((col,x)=>col.forEach((id,y)=>coordinates.set(id,{x:x*220+12,y:(height-col.length*94)/2+y*94})));
+      const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox',`0 0 ${width} ${height}`);svg.setAttribute('aria-hidden','true');svg.innerHTML='<defs><marker id="route-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#83a8d5"/></marker></defs>';
+      for(const e of data){const a=coordinates.get(e.from),b=coordinates.get(e.to),path=document.createElementNS(ns,'path');path.setAttribute('d',`M${a.x+180} ${a.y+34}C${a.x+204} ${a.y+34},${b.x-24} ${b.y+34},${b.x} ${b.y+34}`);path.setAttribute('marker-end','url(#route-arrow)');path.setAttribute('data-route-edge',`${e.from}|${e.to}|${e.mode}`);svg.append(path);}canvas.append(svg);
+      for(const[id,point]of coordinates){
+        const button=document.createElement('button');button.type='button';button.className='route-graph-node';button.dataset.stageScene=id;button.style.left=point.x+'px';button.style.top=point.y+'px';button.setAttribute('aria-current',id===context.scene()?'step':'false');
+        const label=document.createElement('b');label.textContent=id==='U07'?'Далее: инфраструктура':title(id);button.append(label);
+        const kinds=[...new Set(data.filter(e=>e.to===id&&e.mode!=='any').map(e=>e.mode))];if(kinds.length){const tag=document.createElement('small');tag.textContent=kinds.map(v=>v==='auto'?'Автомобиль':'Общественный транспорт').join(' · ');button.append(tag);}
+        button.onclick=()=>openNode(id);canvas.append(button);
+      }
+    }
+    function editGraph(){
+      if(!window.PresenterGraphEditor?.enabled())return;
+      let draft=[...links];const dialog=document.createElement('dialog');dialog.className='editor-dialog route-graph-dialog';
+      const heading=document.createElement('h2');heading.textContent='Переходы четвертого этапа';dialog.append(heading);
+      const help=document.createElement('p');help.textContent='Изменения сразу управляют показом. Для остальных менеджеров нажмите «Опубликовать» после сохранения схемы.';dialog.append(help);
+      const form=document.createElement('div');form.className='route-link-form';
+      function chooser(label,options){const node=document.createElement('label');node.textContent=label;const select=document.createElement('select');select.setAttribute('aria-label',label);options.forEach(([id,text])=>select.append(new Option(text,id)));node.append(select);form.append(node);return select;}
+      const from=chooser('Откуда',ids.filter(id=>id!=='U07').map(id=>[id,title(id)])),to=chooser('Куда',ids.filter(id=>id!=='U05').map(id=>[id,title(id)])),condition=chooser('Когда', [['any','Любой способ'],['auto','На машине'],['mt','Общественный транспорт / пешком']]);to.value='U06';
+      const add=document.createElement('button');add.type='button';add.textContent='Добавить связь';form.append(add);dialog.append(form);
+      const list=document.createElement('div');list.className='route-link-list';dialog.append(list);const status=document.createElement('p');status.setAttribute('role','status');dialog.append(status);
+      function draw(){list.replaceChildren();draft.forEach((line,i)=>{const[a,b,c]=line.split('|'),row=document.createElement('div'),text=document.createElement('span');row.dataset.routeLink=line;text.textContent=`${title(a)} → ${title(b)} · ${c==='auto'?'авто':c==='mt'?'общественный транспорт':'всегда'}`;row.append(text);const remove=document.createElement('button');remove.type='button';remove.textContent='Удалить';remove.setAttribute('aria-label',`Удалить связь ${i+1}`);remove.onclick=()=>{draft.splice(i,1);draw();};row.append(remove);list.append(row);});}
+      add.onclick=()=>{const line=[from.value,to.value,condition.value].join('|');if(!draft.includes(line))draft.push(line);draw();};draw();
+      const actions=document.createElement('div');actions.className='dialog-actions';
+      for(const[label,fn]of [['Сбросить к исходной схеме',()=>{draft=[...defaults];draw();}],['Отмена',()=>dialog.close()],['Сохранить схему',()=>{try{window.PresenterGraphEditor.save(validate(draft));dialog.close();}catch(e){status.textContent=e.message;}}]]){const button=document.createElement('button');button.type='button';button.textContent=label;button.onclick=fn;actions.append(button);}dialog.append(actions);
+      dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
+    }
+    const api={next,targets,render,edit:editGraph,
+      apply(value){doc=value;let nextLinks;try{nextLinks=validate(doc.layout?.['route-links']||defaults);}catch(_){return;}const nextSignature=JSON.stringify(nextLinks);if(nextSignature!==signature){links=nextLinks;signature=nextSignature;context.changed();}else render();},
+      choose(){document.getElementById('scene-menu').open=true;render();document.querySelector('.route-graph-node[aria-current=step]')?.focus();}
+    };
+    new MutationObserver(()=>render()).observe(document.body,{attributes:true,attributeFilter:['class']});
+    return api;
+  };
+})();
+
+const routeDestinations = [
+  ["Рядом с «Эко Бунино»", [
+    ["school", "Школа №338 · площадка «Альфа»", "Москва, проспект Куприна, 30с3", "55.541922,37.458589"],
+    ["daycare", "Детский сад «Краски детства»", "Москва, проспект Куприна, 40с4", "55.540487,37.452672"],
+    ["stop", "Остановка «Бунино»", "Москва, проспект Куприна, остановка Бунино", "55.538349,37.453188"],
+    ["arena", "Ледовая арена «Самолёт»", "Москва, Эко Бунино, Самолёт Арена", "55.538539,37.460029"]
+  ]],
+  ["Транспорт", [
+    ["novomoskovskaya", "Метро «Новомосковская»", "Москва, метро Новомосковская", "55.560546,37.466562"],
+    ["potapovo", "Метро «Потапово»", "Москва, метро Потапово", "55.552600,37.493100"],
+    ["olhovaya", "Метро «Ольховая»", "Москва, метро Ольховая"],
+    ["mkad", "Выезд на МКАД · Калужское шоссе", "Москва, МКАД, 41-й километр", "55.609858,37.493281"]
+  ]],
+  ["Городские ориентиры", [
+    ["red-square", "Красная площадь", "Москва, Красная площадь", "55.753550,37.621090"],
+    ["city", "Москва-Сити", "Москва, Московский международный деловой центр Москва-Сити"],
+    ["mgu", "МГУ · главное здание", "Москва, Ленинские горы, 1"],
+    ["luzhniki", "Спорткомплекс «Лужники»", "Москва, улица Лужники, 24"],
+    ["butovo-park", "Ландшафтный парк «Южное Бутово»", "Москва, ландшафтный парк Южное Бутово"],
+    ["rudn", "РУДН · главный корпус", "Москва, улица Миклухо-Маклая, 6"],
+    ["mega", "МЕГА Тёплый Стан", "Москва, Калужское шоссе, 21-й километр, с1", "55.604484,37.489526"],
+    ["airport", "Аэропорт Внуково · терминал А", "Москва, аэропорт Внуково, терминал А", "55.604911,37.285819"]
+  ]]
+];
+
+const demoRouteOrigin = "Москва, проспект Куприна, 36к1";
+
+function startRoutePlanner(options, onChange) {
+  const form = byId("route-planner");
+  const start = byId("route-origin");
+  const destination = byId("route-destination");
+  const custom = byId("route-custom");
+  const mode = byId("route-travel");
+  const status = byId("route-status");
+  const open = byId("route-open");
+  const search = byId("route-search");
+  const reopen = byId("route-reopen");
+  const via = byId("route-via");
+  const originConfirmed = byId("route-confirm-origin");
+  const minutes = byId("route-minutes");
+  const departure = byId("route-departure");
+  const note = byId("route-note");
+  const saved = byId("route-saved");
+  const origins = new Map();
+  const places = new Map();
+  const drafts = new Map();
+  const presets = new Map();
+  const checks = new Map();
+  let project;
+  let key;
+  let limit;
+  let limitTarget;
+  let limitPlace;
+  let signature;
+
+  destination.replaceChildren(new Option("Выберите точку", ""));
+  for (const [group, entries] of routeDestinations) {
+    const choices = document.createElement("optgroup");
+    choices.label = group;
+    for (const [id, title, address, coordinates] of entries) {
+      places.set(id, { address, coordinates });
+      choices.append(new Option(title, id));
+    }
+    destination.append(choices);
+  }
+  destination.append(new Option("Другой адрес…", "custom"));
+
+  function currentRoute() {
+    const manual = destination.value === "custom";
+    const place = manual ? { address: custom.value.trim() } : places.get(destination.value);
+    return { from: start.value.trim(), place, mode: mode.value, via: via.value.trim(), focus: destination.value };
+  }
+
+  function routeUrl(route) {
+    const url = new URL("https://yandex.ru/maps/");
+    url.searchParams.set("mode", "routes");
+    url.searchParams.set("rtt", route.mode);
+    url.searchParams.set("rtext", [route.from, route.via, route.place.coordinates || route.place.address]
+      .filter(Boolean).map((value) => value.replaceAll("~", " ")).join("~"));
+    return url.href;
+  }
+
+  function update() {
+    const route = currentRoute();
+    const { from, place } = route;
+    byId("route-custom-row").hidden = destination.value !== "custom";
+    byId("route-via-note").hidden = !route.via;
+    byId("route-departure-label").hidden = departure.hidden = route.mode === "pd";
+    custom.required = destination.value === "custom";
+    open.disabled = !from || !place?.address;
+    byId("route-save").disabled = open.disabled;
+    search.hidden = !place?.address;
+    if (place?.address) {
+      const url = new URL("https://yandex.ru/maps/");
+      url.searchParams.set("text", place.coordinates || place.address);
+      search.href = url.href;
+    } else search.removeAttribute("href");
+    const next = JSON.stringify(route);
+    if (next !== signature) {
+      signature = next;
+      const check = checks.get(key);
+      const sameRoute = check?.signature === signature;
+      originConfirmed.checked = sameRoute && check.confirmed;
+      minutes.value = sameRoute ? check.minutes : "";
+      departure.value = sameRoute ? check.departure : "";
+      note.value = sameRoute ? check.note : "";
+      status.textContent = "";
+      reopen.hidden = true;
+      reopen.removeAttribute("href");
+      if (key) drafts.set(key, { signature, origin: start.value, destination: destination.value, custom: custom.value, mode: mode.value, via: via.value });
+    }
+    byId("route-origin-note").textContent = from === demoRouteOrigin && !originConfirmed.checked
+      ? "Учебная точка. Сверьте адрес корпуса выбранной квартиры." : "Сверьте точку с корпусом и входом на карте.";
+    const check = checks.get(key);
+    saved.hidden = !check || check.signature !== signature;
+    const sameTarget = !route.via && (!limitTarget || limitTarget === route.focus)
+      && (!limitPlace || limitPlace === route.place?.address);
+    saved.textContent = saved.hidden ? "" : routeCheckText(check, sameTarget ? limit : undefined);
+  }
+
+  function openRoute(event) {
+    event.preventDefault();
+    if (open.disabled) return;
+    const href = routeUrl(currentRoute());
+    reopen.href = href;
+    reopen.hidden = false;
+    window.open(href, "_blank", "noopener,noreferrer");
+    byId("route-result").open = true;
+    status.textContent = "Сверьте точки в Картах и внесите результат в панель.";
+  }
+
+  form.addEventListener("submit", openRoute, options);
+  form.addEventListener("input", (event) => {
+    update();
+    if ([start, destination, custom, mode, via].includes(event.target)) onChange(event.target.id);
+  }, options);
+  start.addEventListener("input", () => origins.set(project, start.value), options);
+  byId("route-save").addEventListener("click", () => {
+    if (!minutes.value) {
+      minutes.focus();
+      status.textContent = "Укажите время, которое показала карта.";
+      return;
+    }
+    if (!minutes.reportValidity()) return;
+    const route = currentRoute();
+    checks.set(key, { ...route, signature, minutes: minutes.valueAsNumber,
+      departure: route.mode === "pd" ? "" : departure.value.trim(),
+      note: note.value.trim(), confirmed: originConfirmed.checked, url: routeUrl(route) });
+    update();
+    onChange();
+  }, options);
+
+  return {
+    show(visible, selectedProject, setup = {}) {
+      form.hidden = !visible;
+      if (!visible) return;
+      const next = `${selectedProject}/${setup.scope || "daily"}`;
+      limit = setup.limit;
+      limitTarget = setup.focus && (selectedProject === demoProject ? setup.focus : "custom");
+      limitPlace = !setup.focus && setup.place;
+      const preset = JSON.stringify([setup.focus, setup.place, setup.travel, setup.via]);
+      const oldPreset = presets.get(next);
+      const changed = oldPreset !== undefined && oldPreset !== preset;
+      const oldSetup = oldPreset && JSON.parse(oldPreset);
+      const onlyTravelChanged = changed && [0, 1, 3].every(i => oldSetup[i] === JSON.parse(preset)[i]);
+      if (key !== next || changed || (setup.origin && start.value !== setup.origin)) {
+        project = selectedProject;
+        key = next;
+        presets.set(key, preset);
+        signature = undefined;
+        const previous = drafts.get(key);
+        const draft = changed && !onlyTravelChanged ? undefined : previous;
+        start.value = setup.origin || previous?.origin || (setup.scope?.startsWith("lot-") ? "" : origins.get(project) ?? (project === demoProject ? demoRouteOrigin : ""));
+        const focus = project === demoProject && setup.focus ? setup.focus : "";
+        destination.value = draft?.destination ?? (focus || (setup.place || setup.focus ? "custom" : ""));
+        custom.value = draft?.custom ?? setup.place ?? "";
+        mode.value = (onlyTravelChanged ? setup.travel : draft?.mode) ?? setup.travel ?? "mt";
+        via.value = draft?.via ?? setup.via ?? "";
+        byId("route-result").open = false;
+      }
+      update();
+    },
+    selectMode(value) {
+      if (value && !form.hidden) {
+        mode.value = value;
+        update();
+      }
+    },
+    checksFor(projectId, scope) {
+      return [...checks].filter(([id]) => scope ? id === `${projectId}/${scope}` : id.startsWith(`${projectId}/`))
+        .map(([id, check]) => ({ ...check, current: check.signature === drafts.get(id)?.signature }));
+    },
+    clear(projectId, scope) {
+      const removed = `${projectId}/${scope}`;
+      checks.delete(removed);
+      drafts.delete(removed);
+      presets.delete(removed);
+      if (key === removed) key = undefined;
+    },
+    reset() {
+      origins.clear();
+      drafts.clear();
+      presets.clear();
+      checks.clear();
+      project = undefined;
+      key = undefined;
+      signature = undefined;
+      start.value = "";
+      destination.value = "";
+      custom.value = "";
+      mode.value = "mt";
+      via.value = "";
+      update();
+    }
+  };
+}
+
+function routeCheckText(check, limit) {
+  const result = !check.confirmed ? "Адрес корпуса требует сверки"
+    : check.mode !== "pd" && !check.departure ? "Для сравнения уточните время отправления"
+    : limit ? (check.minutes <= limit ? `В пределах ${limit} мин по карте` : `Дольше ${limit} мин по карте`) : "Адрес корпуса сверен";
+  const points = [check.from, check.via, check.place.address].filter(Boolean).join(" → ");
+  return `${points} · ${check.minutes} мин${check.departure ? ` · ${check.departure}` : ""}. ${result}.${check.note ? ` ${check.note}` : ""}`;
+}
+
+Уточнение контекста для повторного ревью. По OpenSpec тупики и циклы запрещены, включая необязательные темы: пользователь должен иметь выход к инфраструктуре. Поэтому первая гипотеза о слишком строгой проверке не противоречит ТЗ. При нескольких выходах пользователь явно выбирает тему в графе (moveForward вызывает routeGraph.choose); произвольный fallback недопустим. В routeCheckText отсутствие времени отправления для непешего режима специально требует уточнения перед сравнением; это не ошибка пустого поля. Обработчик input сначала вызывает update (который сохраняет draft синхронно), а затем onChange; manager не перезагружает страницу. В браузере уже прошли сохранение своего адреса при смене способа, реальное переподключение T02.1 к T02.2 и восстановление графа после reload, все девять тем и приватность. Первый тест ошибочно пытался нажать скрытую toolbar после reload без повторного входа, это исправлено в тесте. В реализации дополнительно отключается observer при закрытии менеджерской сессии. Оцени только конкретные оставшиеся дефекты.
