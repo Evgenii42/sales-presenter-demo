@@ -1,0 +1,15 @@
+Insertion at the stage exit preserves the opening and merges incoming paths true
+New base screens belong to the current stage true
+A new ordinary screen starts with Samolet artwork true
+A named choice node is created in the menu true
+A choice node does not replace the client slide true
+A real fork waits for the manager to choose true
+First branch reaches its merge screen true
+page.waitForSelector: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator('[data-scene=U08]') to be visible
+
+    at C:\Users\ZEA\Documents\ChatGPT\sales-presenter-demo\tests\story-authoring.cjs:19:270 {
+  log: [ "  - waiting for locator('[data-scene=U08]') to be visible" ],
+  name: 'TimeoutError'
+}

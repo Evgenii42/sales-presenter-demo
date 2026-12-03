@@ -5,8 +5,9 @@ import http from 'node:http';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const source=path.join(root,'outputs','eco-bunino-hugo','static');
 try{await fs.copyFile(path.join(root,'presentation-edits.json'),path.join(source,'presentation-edits.json'));}catch(error){if(error.code!=='ENOENT')throw error;}
+try{await fs.cp(path.join(root,'workspaces'),path.join(source,'workspaces'),{recursive:true});}catch(error){if(error.code!=='ENOENT')throw error;}
 try{await fs.cp(path.join(root,'media','editor'),path.join(source,'media','editor'),{recursive:true});}catch(error){if(error.code!=='ENOENT')throw error;}
-const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.md':'text/plain; charset=utf-8'};
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.webm':'video/webm','.png':'image/png','.jpg':'image/jpeg','.md':'text/plain; charset=utf-8'};
 http.createServer(async(req,res)=>{
  try{
   const requestPath=decodeURIComponent(new URL(req.url,'http://localhost').pathname);

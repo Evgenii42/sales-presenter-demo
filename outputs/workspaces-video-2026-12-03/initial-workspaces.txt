@@ -1,0 +1,52 @@
+The other author does not inherit local edits true
+The final presentation does not inherit author drafts true
+Client links preserve the author workspace true
+Author preview goes to its own client true
+Author A publication touches only its document true
+Author A cannot change the final through its publish button true
+Author B publication touches only its document true
+A and B use separate browser draft keys true
+Stale author publication cannot overwrite a newer document true
+Three distinct workspace links are available true
+A shared text conflict blocks synchronization true
+Only published author changes enter the evening comparison true
+An explicit conflict choice enables a validated merge true
+A newer main ref stops a stale merge before tree creation true
+locator.click: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator('#sync-workspaces')
+    - locator resolved to <button id="sync-workspaces">Объединить и синхронизировать все</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    29 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+    at C:\Users\ZEA\Documents\ChatGPT\sales-presenter-demo\tests\workspaces.cjs:34:84 {
+  log: [
+    "  - waiting for locator('#sync-workspaces')",
+    '    - locator resolved to <button id="sync-workspaces">Объединить и синхронизировать все</button>',
+    '  - attempting click action',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not enabled',
+    '    - retrying click action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not enabled',
+    '    - retrying click action',
+    '      - waiting 100ms',
+    '    29 × waiting for element to be visible, enabled and stable',
+    '       - element is not enabled',
+    '     - retrying click action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}

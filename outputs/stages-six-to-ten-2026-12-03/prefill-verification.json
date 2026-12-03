@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "stage": 6,
+      "purpose": "relative",
+      "children": "",
+      "topic": "",
+      "expected": 3,
+      "ok": true
+    },
+    {
+      "stage": 6,
+      "purpose": "self",
+      "children": "yes",
+      "topic": "school",
+      "expected": 1,
+      "ok": true
+    },
+    {
+      "stage": 6,
+      "purpose": "self",
+      "children": "no",
+      "topic": "sport",
+      "expected": 2,
+      "ok": true
+    },
+    {
+      "stage": 8,
+      "purpose": "rent",
+      "children": "",
+      "topic": "",
+      "expected": 2,
+      "ok": true
+    },
+    {
+      "stage": 8,
+      "purpose": "resale",
+      "children": "",
+      "topic": "",
+      "expected": 3,
+      "ok": true
+    },
+    {
+      "stage": 10,
+      "purpose": "self",
+      "children": "no",
+      "topic": "",
+      "finish": "White box",
+      "expected": 2,
+      "ok": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+Insertion at the stage exit preserves the opening and merges incoming paths true
+New base screens belong to the current stage true
+A new ordinary screen starts with Samolet artwork true
+A named choice node is created in the menu true
+A choice node does not replace the client slide true
+A real fork waits for the manager to choose true
+First branch reaches its merge screen true
+Second branch reaches the same merge screen true
+There are exactly two screen types true
+A new answer starts with an independent frame true
+Answer one restores its own image and labels true
+Questions and answer buttons stay private true
+Answer one controls the real next screen true
+Answer two controls its distinct next screen true
+locator.click: Timeout 15000ms exceeded.
+Call log:
+  - waiting for locator('#authored-answers [data-answer="1"]')
+
+    at C:\Users\ZEA\Documents\ChatGPT\sales-presenter-demo\tests\story-authoring.cjs:26:666 {
+  log: [ `  - waiting for locator('#authored-answers [data-answer="1"]')` ],
+  name: 'TimeoutError'
+}

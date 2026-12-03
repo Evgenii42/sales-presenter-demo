@@ -1,0 +1,79 @@
+{
+  "model": "gemma4-local-review",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 92,\n  \"findings\": [\n    {\n      \"category\": \"Atomicity\",\n      \"status\": \"Strong\",\n      \"description\": \"Использование одного Git-коммита для обновления всех трех пространств (Root, Base, Editors) решает проблему частичной синхронизации. Принцип Fast-forward и запрет на последовательные PUT-запросы минимизируют риск 'развала' состояния репозитория.\"\n    },\n    {\n      \"category\": \"Isolation\",\n      \"status\": \"Excellent\",\n      \"description\": \"Разделение через URL-параметры (?workspace=...) и физическое разделение файлов в папках `workspaces/` обеспечивает чистую изоляцию черновиков. Использование IndexedDB для медиа предотвращает переполнение localStorage и конфликты квот.\"\n    },\n    {\n      \"category\": \"Conflict Resolution\",\n      \"status\": \"Robust\",\n      \"description\": \"Грамотное разделение на автоматическое слияние (независимые ID) и ручное (конфликты порядка/удаления). Введение 'ручных переходов' для осиротевших ветвей в редакторе историй предотвращает поломку графа при изменении логики ответов.\"\n    },\n    {\n      \"category\": \"Media Handling\",\n      \"status\": \"Correct\",\n      \"description\": \"Обход ограничения GitHub Contents API (1MB) через использование Blob SHA — единственно верный путь для WebM. Валидация контейнера (защита от HTML/SVG) закрывает вектор атак через подмену типов медиа.\"\n    }\n  ],\n  \"limits\": [\n    {\n      \"type\": \"Concurrency\",\n      \"detail\": \"Несмотря на атомарность коммита, возможна ситуация 'race condition' на уровне менеджера: если два менеджера одновременно откроют экран слияния, один из них получит 409 при попытке пуша, что требует четкой реализации логики 'Reload -> Re-merge -> Push'.\"\n    },\n    {\n      \"type\": \"Data Persistence\",\n      \"detail\": \"Поскольку это статический прототип на GitHub, IndexedDB является локальным состоянием. При очистке кэша браузера пользователем 'тяжелые' WebM-файлы, не успевшие уйти в Git, будут безвозвратно утеряны (так как в JSON только ссылки).\"\n    },\n    {\n      \"type\": \"Browser Policy\",\n      \"detail\": \"Автовоспроизведение WebM без звука зависит от политики 'Autoplay Policy' конкретного браузера (Chrome/Safari могут блокировать даже беззвучный автоплей, если не было взаимодействия с DOM).\"\n    }\n  ]\n}\n```",
+          "reasoning_content": "*   Role: First reviewer of a new increment (Local Gemma).\n    *   Task: Evaluate a design for two editorial copies, an evening merge process, and WebM support.\n    *   Criteria: Look for lost edits, incorrect atomicity, isolation of local state, and browser/media constraints.\n    *   Output Format: JSON (`score_100`, `findings`, `limits`).\n    *   Context: Static prototype hosted on GitHub Pages (no external DB).\n\n    *   *Three Spaces:*\n        *   Root (Final): `presentation-edits.json`.\n        *   Editor 1: `workspaces/editor-1/presentation-edits.json`.\n        *   Editor 2: `workspaces/editor-2/presentation-edits.json`.\n        *   Base: `workspaces/base.json`.\n        *   *Logic:* Isolation via URL params. Publication updates the root and new media.\n        *   *Conflict Handling:* 409 Conflict handling (no auto-overwrite).\n\n    *   *Evening Merge:*\n        *   Manager screen reads Root, Base, and both Editors.\n        *   Automatic merge for independent fields/objects.\n        *   Manual resolution for conflicts (same field, delete vs. edit, order, transitions).\n        *   Graph validation post-merge.\n        *   *Atomicity:* Single Git commit for all three spaces. Fast-forward only. No partial sync (no sequential PUTs).\n\n    *   *WebP & WebM:*\n        *   WebP = Image. WebM = Video in same container.\n        *   Storage: Large files in IndexedDB (not localStorage).\n        *   Security: Validate container/size/reproducibility (no HTML/SVG spoofing).\n        *   Client: Same composition, manager controls playback/pause/position.\n        *   GitHub: Use blob SHA for large files (avoiding 1MB base64 limit).\n\n    *   *Story Editor Fix:*\n        *   Changing source answers shouldn't orphan branches.\n        *   Orphaned branches become manual transitions until explicitly changed.\n\n    *   *Lost Edits:*\n        *   The \"Fast-forward only\" and \"No sequential PUTs\" approach is strong.\n        *   The \"409 Conflict\" handling prevents overwriting.\n        *   *Risk:* If the merge process fails *after* the Git commit is attempted but before all three files are updated (though the design says \"one commit\", which is atomic in Git), there's a risk if the client-side logic tries to push multiple files. However, since it's a \"Manager screen\" (likely a single action), a single Git commit is the correct way to ensure atomicity.\n        *   *Risk:* \"Unsaved drafts on another computer are unavailable.\" This is a design choice, but it means \"lost work\" is a possibility if a user expects real-time sync across devices.\n\n    *   *Atomicity:*\n        *   The design explicitly addresses this: \"One Git commit for all three spaces.\" This is the gold standard for this architecture.\n        *   \"No sequential independent PUTs\" is a key win.\n\n    *   *Isolation of Local State:*\n        *   Workspaces are isolated by path/URL.\n        *   IndexedDB for large files is correct.\n        *   *Risk:* If the user clears browser data, IndexedDB is gone. Since it's a \"static prototype,\" this is acceptable, but worth noting.\n\n    *   *Browser/Media Constraints:*\n        *   Autoplay without sound is handled.\n        *   Large file handling via SHA/Blob is correct for GitHub.\n        *   Security (HTML/SVG spoofing) is addressed.\n\n    *   *Story Editor:*\n        *   The \"manual transition\" fallback is a clever way to prevent broken graphs.\n\n    *   *Score:* High. The design is robust for a static/Git-based architecture. 92/100.\n\n    *   *Findings:*\n        1.  *Atomicity:* The single-commit approach for the three-way merge is excellent.\n        2.  *Conflict Resolution:* The distinction between automatic (independent) and manual (conflicting) is well-defined.\n        3.  *Media:* Using IndexedDB for large files and SHA for GitHub is the correct way to bypass browser/API limits.\n        4.  *Graph Integrity:* The \"manual transition\" fallback for story branches prevents broken logic.\n\n    *   *Limits/Risks:*\n        1.  *Concurrency:* While Git handles the commit, the \"Manager screen\" is a single point of failure. If"
+        }
+      }
+    ],
+    "created": 1796309790,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1646,
+      "prompt_tokens": 780,
+      "total_tokens": 2426,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-zE7nvUm7qziHpbVfe7gMRfrLUH81QwRL",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 780,
+      "prompt_ms": 1780.108,
+      "prompt_per_token_ms": 2.2821897435897434,
+      "prompt_per_second": 438.175661252014,
+      "predicted_n": 1646,
+      "predicted_ms": 20851.048,
+      "predicted_per_token_ms": 12.675409118541033,
+      "predicted_per_second": 78.89291703707173
+    }
+  },
+  "review": {
+    "score_100": 92,
+    "findings": [
+      {
+        "category": "Atomicity",
+        "status": "Strong",
+        "description": "Использование одного Git-коммита для обновления всех трех пространств (Root, Base, Editors) решает проблему частичной синхронизации. Принцип Fast-forward и запрет на последовательные PUT-запросы минимизируют риск 'развала' состояния репозитория."
+      },
+      {
+        "category": "Isolation",
+        "status": "Excellent",
+        "description": "Разделение через URL-параметры (?workspace=...) и физическое разделение файлов в папках `workspaces/` обеспечивает чистую изоляцию черновиков. Использование IndexedDB для медиа предотвращает переполнение localStorage и конфликты квот."
+      },
+      {
+        "category": "Conflict Resolution",
+        "status": "Robust",
+        "description": "Грамотное разделение на автоматическое слияние (независимые ID) и ручное (конфликты порядка/удаления). Введение 'ручных переходов' для осиротевших ветвей в редакторе историй предотвращает поломку графа при изменении логики ответов."
+      },
+      {
+        "category": "Media Handling",
+        "status": "Correct",
+        "description": "Обход ограничения GitHub Contents API (1MB) через использование Blob SHA — единственно верный путь для WebM. Валидация контейнера (защита от HTML/SVG) закрывает вектор атак через подмену типов медиа."
+      }
+    ],
+    "limits": [
+      {
+        "type": "Concurrency",
+        "detail": "Несмотря на атомарность коммита, возможна ситуация 'race condition' на уровне менеджера: если два менеджера одновременно откроют экран слияния, один из них получит 409 при попытке пуша, что требует четкой реализации логики 'Reload -> Re-merge -> Push'."
+      },
+      {
+        "type": "Data Persistence",
+        "detail": "Поскольку это статический прототип на GitHub, IndexedDB является локальным состоянием. При очистке кэша браузера пользователем 'тяжелые' WebM-файлы, не успевшие уйти в Git, будут безвозвратно утеряны (так как в JSON только ссылки)."
+      },
+      {
+        "type": "Browser Policy",
+        "detail": "Автовоспроизведение WebM без звука зависит от политики 'Autoplay Policy' конкретного браузера (Chrome/Safari могут блокировать даже беззвучный автоплей, если не было взаимодействия с DOM)."
+      }
+    ]
+  }
+}

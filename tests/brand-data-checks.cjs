@@ -61,5 +61,5 @@ function verifyBrandData(sources) {
  return {date:'2026-12-01',scope:'isolated-V8-syntax-and-content-functions-with-DOM-stub',syntax,checks,assets:[...assets],uncoveredVariants:uncovered,
   notRun:['application DOM rendering','real browser','OpenSpec CLI','model review']};
 }
-verifyBrandData.files=['story-public.js','projects.js','audience-story.js','eco-layouts.js','living-scenes.js','visual-context.js','story-manager.js','brand-public.js','brand-manager.js','show.js','manager.js','editor-images.js'].map(file=>'outputs/eco-bunino-hugo/static/'+file).concat(['tests/brand-content.cjs','tests/editor-images.cjs']);
+verifyBrandData.files=['story-public.js','projects.js','audience-story.js','eco-layouts.js','living-scenes.js','visual-context.js','story-manager.js','brand-public.js','brand-manager.js','show.js','manager.js','editor-images.js','editor-media-store.js','media-playback.js','editor-model.js','workspaces.js','workspace-merge.js','workspace-github.js','workspace-dashboard.js'].map(file=>'outputs/eco-bunino-hugo/static/'+file).concat(['tests/brand-content.cjs','tests/editor-images.cjs']);
 module.exports=verifyBrandData;

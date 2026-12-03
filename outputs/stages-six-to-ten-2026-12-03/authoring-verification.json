@@ -1,0 +1,113 @@
+{
+  "checks": [
+    {
+      "name": "Insertion at the stage exit preserves the opening and merges incoming paths",
+      "ok": true
+    },
+    {
+      "name": "New base screens belong to the current stage",
+      "ok": true
+    },
+    {
+      "name": "A new ordinary screen starts with Samolet artwork",
+      "ok": true
+    },
+    {
+      "name": "A named choice node is created in the menu",
+      "ok": true
+    },
+    {
+      "name": "A choice node does not replace the client slide",
+      "ok": true
+    },
+    {
+      "name": "A real fork waits for the manager to choose",
+      "ok": true
+    },
+    {
+      "name": "First branch reaches its merge screen",
+      "ok": true
+    },
+    {
+      "name": "Second branch reaches the same merge screen",
+      "ok": true
+    },
+    {
+      "name": "There are exactly two screen types",
+      "ok": true
+    },
+    {
+      "name": "A new answer starts with an independent frame",
+      "ok": true
+    },
+    {
+      "name": "Answer one restores its own image and labels",
+      "ok": true
+    },
+    {
+      "name": "Questions and answer buttons stay private",
+      "ok": true
+    },
+    {
+      "name": "Answer one controls the real next screen",
+      "ok": true
+    },
+    {
+      "name": "Answer two controls its distinct next screen",
+      "ok": true
+    },
+    {
+      "name": "An original screen can become interactive",
+      "ok": true
+    },
+    {
+      "name": "An original screen can return to ordinary",
+      "ok": true
+    },
+    {
+      "name": "Choice labels can be changed",
+      "ok": true
+    },
+    {
+      "name": "Choice node can be deleted without breaking its branches",
+      "ok": true
+    },
+    {
+      "name": "Undo restores a deleted choice node and its connections",
+      "ok": true
+    },
+    {
+      "name": "Local draft survives reload",
+      "ok": true
+    },
+    {
+      "name": "JSON export includes screens, choices and transitions",
+      "ok": true
+    },
+    {
+      "name": "JSON import restores an independent answer frame",
+      "ok": true
+    },
+    {
+      "name": "JSON import restores actual authored navigation",
+      "ok": true
+    },
+    {
+      "name": "One snapshot contains definitions, modes, answer visuals and graph",
+      "ok": true
+    },
+    {
+      "name": "New browser restores an authored frame without rebuilding",
+      "ok": true
+    },
+    {
+      "name": "New browser restores its authored transition",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

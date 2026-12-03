@@ -1,0 +1,296 @@
+Проведи строгое ревью реального кода статического прототипа. Не оценивай намерения вместо кода.
+Выдай JSON: score_100, findings[{severity,function,problem,fix,test}], limits.
+Ищи реальные потери правок, неправильное слияние, гонки, нарушения изоляции, неработающее видео.
+Не придумывай проблемы, различай ограничения браузера и дефекты. Не считай тесты доказательством безошибочности.
+Графы после слияния проверяет общий validateDoc и RouteGraphModel, рабочие ссылки пока не опубликованы.
+IndexedDB и BroadcastChannel находятся в том же origin/профиле браузера; удаленный видеострим между ПК не обещан.
+Участники имеют собственный доступ Contents read/write в одном репозитории. PIN только переключает интерфейс.
+Известные проверки: изоляция A/B/final, конфликт текста, запрет устаревшей публикации и ref, атомарность 8 файлов,
+WebM >1 МБ, IndexedDB после reload, пауза/seek/play в клиенте. APIs в QA замоканы, живая синхронизация пока не выполнялась.
+FILE workspaces.js
+/* Three presentation documents share one runtime and immutable media assets. */
+(() => {
+  'use strict';
+  const choices=[{id:'final',title:'Итоговая версия',path:'presentation-edits.json'},{id:'editor-1',title:'Редактор 1',path:'workspaces/editor-1/presentation-edits.json'},{id:'editor-2',title:'Редактор 2',path:'workspaces/editor-2/presentation-edits.json'}];
+  const requested=new URL(location.href).searchParams.get('workspace')||'final',current=choices.find(x=>x.id===requested);
+  const apiRoot='https://api.github.com/repos/Evgenii42/sales-presenter-demo';
+  function url(id,client=false){const u=new URL(client?'client.html':'index.html',location.href);u.searchParams.set('demo','1');u.searchParams.set('workspace',id);return u.href;}
+  window.PresenterWorkspace={...current||choices[0],valid:Boolean(current),choices,apiRoot,contentsRoot:apiRoot+'/contents',apiPath:apiRoot+'/contents/'+(current||choices[0]).path,key:base=>requested==='final'?base:base+'.workspace.'+requested,url};
+})();
+
+
+FILE workspace-merge.js
+/* Logical three-way merge. No mutation of inputs and no last-writer-wins conflicts. */
+((root,factory)=>{const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.PresenterMerge=api;})(globalThis,()=>{
+  'use strict';
+  const MISSING=Symbol('missing'),unsafe=new Set(['__proto__','constructor','prototype']);
+  const copy=v=>v===MISSING?MISSING:JSON.parse(JSON.stringify(v));
+  function canonical(v){if(v===MISSING)return'!missing';if(Array.isArray(v))return'['+v.map(canonical).join(',')+']';if(v&&typeof v==='object')return'{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canonical(v[k])).join(',')+'}';return JSON.stringify(v);}
+  const equal=(a,b)=>canonical(a)===canonical(b),object=v=>v!==MISSING&&v!==null&&typeof v==='object'&&!Array.isArray(v),at=(v,k)=>object(v)&&Object.hasOwn(v,k)?v[k]:MISSING;
+  const payload=d=>({schemaVersion:2,scenes:d.scenes||{},layout:d.layout||{}});
+  function merge(base,versions,resolutions={}){
+    const conflicts=[],labels=versions.map(v=>v.label),docs=versions.map(v=>payload(v.doc));
+    function conflict(path,b,values,reason='Один и тот же элемент изменен по-разному'){
+      const key=JSON.stringify(path),chosen=resolutions[key],options=[{label:'base',title:'Общая база',value:b},...values.map((value,i)=>({label:labels[i],title:labels[i],value}))];
+      const selected=options.find(o=>o.label===chosen);
+      conflicts.push({key,path,reason,resolved:Boolean(selected),options:options.map(o=>({label:o.label,title:o.title,exists:o.value!==MISSING,...(o.value===MISSING?{}:{value:copy(o.value)})}))});
+      return copy(selected?selected.value:b);
+    }
+    function walk(path,b,values){
+      const changed=values.filter(v=>!equal(v,b)),unique=changed.filter((v,i)=>!changed.slice(0,i).some(other=>equal(v,other)));
+      if(!unique.length)return copy(b);if(unique.length===1)return copy(unique[0]);
+      if(unique.includes(MISSING))return conflict(path,b,values,'Удаление пересекается с изменением');
+      if(path.at(-2)==='images')return conflict(path,b,values,'Разные медиа или настройки одного визуала');
+      if(unique.every(object)&&(b===MISSING||object(b))){
+        const out={},keys=new Set([...(object(b)?Object.keys(b):[]),...values.filter(object).flatMap(Object.keys)]);
+        for(const key of keys){if(unsafe.has(key))throw Error('Недопустимый ключ в документе');const v=walk([...path,key],at(b,key),values.map(x=>at(x,key)));if(v!==MISSING)out[key]=v;}return out;
+      }
+      if(unique.every(Array.isArray)&&(b===MISSING||Array.isArray(b))){
+        const arrays=[b===MISSING?[]:b,...values.map(v=>v===MISSING?[]:v)],last=path.at(-1);
+        if(['objects','captions'].includes(last)&&arrays.every(a=>a.every(x=>object(x)&&typeof x.id==='string')&&new Set(a.map(x=>x.id)).size===a.length)){
+          const maps=arrays.map(a=>Object.fromEntries(a.map(x=>[x.id,x]))),merged=walk([...path,'$items'],maps[0],maps.slice(1));
+          const original=arrays[0].map(x=>x.id),orders=arrays.slice(1).map(a=>a.map(x=>x.id)),existing=new Set(original);
+          const relative=order=>order.filter(id=>existing.has(id)&&Object.hasOwn(merged,id));
+          const changedOrders=orders.filter(order=>!equal(relative(order),relative(original))),distinct=changedOrders.filter((v,i)=>!changedOrders.slice(0,i).some(x=>equal(relative(x),relative(v))));
+          let order=distinct.length>1?conflict([...path,'$order'],original,orders,'Разный порядок одних и тех же объектов'):distinct[0]||original;
+          order=[...new Set([...order,...orders.flat(),...Object.keys(merged)])].filter(id=>Object.hasOwn(merged,id));return order.map(id=>merged[id]);
+        }
+        if(path[0]==='layout'&&(last==='route-links'||last.startsWith('story-links-'))&&arrays.every(a=>a.every(x=>typeof x==='string'&&x.split('|').length===3))){
+          const group=a=>{const out={};for(const line of a){const[from,to,mode]=line.split('|'),key=from+'|'+mode;(out[key]||=[]).push(to);}for(const key in out)out[key].sort();return out;};
+          const grouped=walk([...path,'$transitions'],group(arrays[0]),arrays.slice(1).map(group));return Object.entries(grouped).flatMap(([key,targets])=>{const[from,mode]=key.split('|');return targets.map(to=>from+'|'+to+'|'+mode);});
+        }
+        if(path[0]==='layout'&&last==='hidden-slides'){
+          const ids=[...new Set(arrays.flat())],sets=arrays.map(a=>new Set(a));return ids.filter(id=>walk([...path,id],sets[0].has(id),sets.slice(1).map(s=>s.has(id))));
+        }
+      }
+      return conflict(path,b,values);
+    }
+    const candidate=walk([],payload(base),docs);
+    // A caption's text and position are separate JSON fields but one visible object.
+    for(const[key,scene]of Object.entries(base.scenes||{})){
+      const crossed=(scene.captions||[]).some(c=>{
+        const values=docs.map(d=>at(d.scenes,key)),removed=values.map(v=>object(v)&&Array.isArray(v.captions)&&!v.captions.some(item=>item.id===c.id));
+        const moved=values.map(v=>object(v)&&!equal(at(v.positions||{},'caption:'+c.id),at(scene.positions||{},'caption:'+c.id)));
+        return removed.some((r,i)=>r&&moved.some((m,j)=>m&&j!==i&&!removed[j]));
+      });
+      if(crossed){const selected=conflict(['scenes',key,'$caption-placement'],scene,docs.map(d=>at(d.scenes,key)),'Один автор удаляет плашку, другой перемещает ее. Выберите вариант слайда.');if(selected===MISSING)delete candidate.scenes[key];else candidate.scenes[key]=selected;}
+    }
+    // Hiding a screen must not silently conceal the other author's edits to it.
+    const hidden=new Set(base.layout?.['hidden-slides']||[]),allHidden=new Set(docs.flatMap(d=>d.layout['hidden-slides']||[]));
+    for(const id of allHidden){
+      if(hidden.has(id))continue;
+      const relevant=key=>{if(key===('$slide:'+id)||key===('$node:'+id)||key===('$screen:'+id)||key===('$label:'+id))return true;try{return JSON.parse(key)[1]===id;}catch{return false;}};
+      const hides=docs.map(d=>(d.layout['hidden-slides']||[]).includes(id)),edits=docs.map(d=>[...new Set([...Object.keys(base.scenes||{}),...Object.keys(d.scenes)])].filter(relevant).some(key=>!equal(at(d.scenes,key),at(base.scenes||{},key))));
+      if(hides.some((value,i)=>value&&edits.some((edited,j)=>edited&&j!==i&&!hides[j]))){
+        const value=conflict(['layout','hidden-slides','$screen:'+id],false,hides,'Один автор удаляет экран, другой меняет его');
+        const out=new Set(candidate.layout['hidden-slides']||[]);if(value)out.add(id);else out.delete(id);candidate.layout['hidden-slides']=[...out];
+      }
+    }
+    return{doc:{...candidate,revision:'merge-preview'},conflicts,unresolved:conflicts.filter(c=>!c.resolved).length};
+  }
+  function changes(base,doc){
+    const rows=[];function visit(path,a,b){if(equal(a,b))return;if(object(a)&&object(b)){for(const key of new Set([...Object.keys(a),...Object.keys(b)]))visit([...path,key],at(a,key),at(b,key));}else rows.push({path,kind:a===MISSING?'added':b===MISSING?'removed':'changed'});}visit([],payload(base),payload(doc));return rows;
+  }
+  return{merge,changes,equal,payload};
+});
+
+
+FILE workspace-github.js
+/* Publish a resolved merge as one commit, then fast-forward main without a force update. */
+(() => {
+  'use strict';
+  const config=window.PresenterWorkspace,root=config.apiRoot;
+  const headers=token=>({Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(token?{Authorization:'Bearer '+token}:{})});
+  async function request(path,options={}){
+    const response=await fetch(root+path,{cache:'no-store',...options});
+    if(!response.ok){const error=Error(response.status===401?'GitHub не принял токен. Проверьте его полное значение.':response.status===409||response.status===422?'Во время сборки появились новые изменения. Загрузите версии заново: устаревшая сборка не опубликована.':'GitHub: '+response.status+'. Операция не выполнена.');error.status=response.status;throw error;}
+    return response.json();
+  }
+  function decode(file){if(typeof file.content!=='string')throw Error('GitHub не вернул документ');try{return JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0))));}catch{throw Error('GitHub вернул поврежденный документ. Правки не опубликованы.');}}
+  async function load(token=''){
+    const h=headers(token),ref=await request('/git/ref/heads/main',{headers:h}),head=ref.object.sha;
+    const paths=['workspaces/base.json',...config.choices.map(x=>x.path)];
+    const values=await Promise.all(paths.map(path=>request('/contents/'+path+'?ref='+encodeURIComponent(head),{headers:h})));
+    return{head,docs:Object.fromEntries(paths.map((path,i)=>[path,decode(values[i])]))};
+  }
+  async function synchronize(snapshot,doc,token){
+    if(!token?.trim())throw Error('Для общей синхронизации нужен GitHub-токен с правом Contents: Read and write.');
+    const h=headers(token),ref=await request('/git/ref/heads/main',{headers:h});if(ref.object.sha!==snapshot.head)throw Error('После сравнения появились новые изменения. Загрузите версии заново.');
+    const commit=await request('/git/commits/'+snapshot.head,{headers:h});
+    const final={...doc,schemaVersion:2,revision:crypto.randomUUID(),updatedAt:new Date().toISOString()};delete final.assets;
+    const content=JSON.stringify(final,null,2)+'\n';if(new TextEncoder().encode(content).byteLength>900000)throw Error('Документ превышает 900 КБ. Сначала сократите его.');
+    const paths=['presentation-edits.json','workspaces/editor-1/presentation-edits.json','workspaces/editor-2/presentation-edits.json','workspaces/base.json'];
+    const tree=await request('/git/trees',{method:'POST',headers:{...h,'Content-Type':'application/json'},body:JSON.stringify({base_tree:commit.tree.sha,tree:paths.flatMap(path=>[path,'outputs/eco-bunino-hugo/static/'+path]).map(path=>({path,mode:'100644',type:'blob',content}))})});
+    const next=await request('/git/commits',{method:'POST',headers:{...h,'Content-Type':'application/json'},body:JSON.stringify({message:'Merge author workspaces and synchronize all presentations',tree:tree.sha,parents:[snapshot.head]})});
+    await request('/git/refs/heads/main',{method:'PATCH',headers:{...h,'Content-Type':'application/json'},body:JSON.stringify({sha:next.sha,force:false})});
+    return{doc:final,commit:next.sha};
+  }
+  window.PresenterWorkspaceGitHub={load,synchronize,decode};
+})();
+
+
+FILE workspace-dashboard.js
+(() => {
+  'use strict';
+  const W=PresenterWorkspace,M=PresenterMerge,G=PresenterWorkspaceGitHub,{validateDoc}=PresenterEditsModel(PresenterImages);
+  const $=id=>document.getElementById(id),node=(tag,text,className)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(className)n.className=className;return n;};
+  let snapshot,versions,base,result,resolutions={},graphOverrides={},busy=false;
+  function setStatus(text){$('merge-status').textContent=text;}
+  const description=id=>id==='final'?'Согласованная версия для показа и основа следующего дня.':'Отдельный черновик. Публикация не меняет чужую копию и итог.';
+  for(const copy of W.choices){const card=node('article',undefined,'copy');card.append(node('h2',copy.title),node('p',description(copy.id)));const state=node('p','Версия еще не загружена','version-state');state.dataset.workspaceState=copy.id;const a=node('a','Открыть презентацию ↗');a.href=W.url(copy.id);a.target='_blank';a.rel='noopener noreferrer';card.append(state,a);$('workspace-cards').append(card);}
+  function title(path){
+    if(path[0]==='layout'){const stage=RouteGraphModel.stageFromKey(path[1]);return stage>0?brandManagerContent.navigation[stage-1].title+' · схема переходов':'Расположение и порядок блоков';}
+    let id=path[1]||'';try{id=JSON.parse(id)[1];}catch{if(id.includes(':'))id=id.slice(id.indexOf(':')+1);}
+    const authored=versions?.flatMap(v=>Object.entries(v.doc.scenes)).find(([k])=>k==='$slide:'+id||k==='$node:'+id)?.[1];
+    return (authored?.fields.title||brandContent.scenes[id]?.title||'Слайд')+' · '+({title:'заголовок',context:'рассказ',objects:'объекты',captions:'подписи',images:'медиа',positions:'позиции'}[path.at(-1)]||path.at(-1)||'изменения');
+  }
+  function preview(option){if(!option.exists)return'Удалено';return typeof option.value==='string'?option.value:JSON.stringify(option.value,null,2);}
+  function calculate(){
+    if(!snapshot)return;result=M.merge(base,versions,resolutions);
+    for(const[key,label]of Object.entries(graphOverrides))if(label){const source=label==='base'?base:versions.find(v=>v.label===label).doc;if(source.layout[key])result.doc.layout[key]=structuredClone(source.layout[key]);else delete result.doc.layout[key];}
+    let error='';try{validateDoc(result.doc);}catch(e){error=e.message;}
+    const total=versions.reduce((n,v)=>n+M.changes(base,v.doc).length,0);
+    $('merge-validation').textContent=result.unresolved?`Осталось спорных мест: ${result.unresolved}.`:error?'Нужно проверить схему или документ: '+error:total?'Сборка прошла проверку. Можно синхронизировать три версии.':'Все три версии совпадают с общей базой.';
+    $('merge-validation').dataset.error=String(Boolean(error));$('sync-workspaces').disabled=busy||!total||Boolean(error)||result.unresolved>0;$('download-merge').disabled=busy||Boolean(error)||result.unresolved>0;
+    return error;
+  }
+  function render(){
+    calculate();$('merge-review').hidden=false;const changes=$('change-list'),summary=$('change-summary');changes.replaceChildren();summary.replaceChildren();
+    for(const version of versions){const rows=M.changes(base,version.doc),p=node('p',version.label+': '+rows.length+' изменений');summary.append(p);const id=W.choices.find(x=>x.title===version.label)?.id;if(id)document.querySelector('[data-workspace-state="'+id+'"]').textContent=rows.length?rows.length+' опубликованных изменений':'Совпадает с общей базой';for(const row of rows.slice(0,200))changes.append(node('li',version.label+' · '+title(row.path)));}
+    $('conflict-panel').hidden=!result.conflicts.length;const list=$('merge-conflicts');list.replaceChildren();
+    for(const conflict of result.conflicts){const box=node('article',undefined,'conflict');box.append(node('h3',title(conflict.path)),node('p',conflict.reason));const options=node('div',undefined,'conflict-options');for(const option of conflict.options){const label=node('label',undefined,'conflict-option'),input=node('input');input.type='radio';input.name=conflict.key;input.value=option.label;input.checked=resolutions[conflict.key]===option.label;input.onchange=()=>{resolutions[conflict.key]=option.label;calculate();};label.append(input,node('b',option.title),node('pre',preview(option)));options.append(label);}box.append(options);list.append(box);}
+    const overrides=$('graph-overrides');overrides.replaceChildren();const keys=[...new Set([base,...versions.map(v=>v.doc)].flatMap(d=>Object.keys(d.layout||{})))].filter(key=>key==='route-links'||key.startsWith('story-links-'));
+    for(const key of keys){const label=node('label',title(['layout',key])),select=node('select');select.setAttribute('aria-label',title(['layout',key]));select.append(new Option('Объединить независимые изменения',''),new Option('Общая база','base'),...versions.map(v=>new Option(v.label,v.label)));select.value=graphOverrides[key]||'';select.onchange=()=>{graphOverrides[key]=select.value;calculate();};label.append(select);overrides.append(label);}
+  }
+  async function load(){if(busy)return;busy=true;$('merge-review').hidden=true;$('load-workspaces').disabled=true;setStatus('Загружаем опубликованные версии из одной ревизии…');try{snapshot=await G.load($('merge-token').value.trim());base=validateDoc(snapshot.docs['workspaces/base.json']);versions=W.choices.map(copy=>({label:copy.title,doc:validateDoc(snapshot.docs[copy.path])}));resolutions={};graphOverrides={};busy=false;render();setStatus('Версии загружены. Независимые изменения объединены; спорные места требуют выбора.');}catch(e){snapshot=undefined;$('merge-review').hidden=true;setStatus(e.message+' Итоговая версия не изменена.');}finally{busy=false;$('load-workspaces').disabled=false;}}
+  $('load-workspaces').onclick=load;
+  $('download-merge').onclick=()=>{if(!result||result.unresolved||calculate())return;const blob=new Blob([JSON.stringify(result.doc,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=node('a');a.href=url;a.download='merged-presentation.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+  $('sync-workspaces').onclick=async()=>{if(busy||!snapshot||result.unresolved||calculate())return;busy=true;calculate();$('load-workspaces').disabled=true;setStatus('Публикуем одну сборку во все три версии…');try{const saved=await G.synchronize(snapshot,validateDoc(result.doc),$('merge-token').value.trim());snapshot={head:saved.commit,docs:{}};base=validateDoc(saved.doc);versions=W.choices.map(copy=>({label:copy.title,doc:validateDoc(saved.doc)}));resolutions={};graphOverrides={};busy=false;render();setStatus('Готово. Итог и обе рабочие копии синхронизированы. Редакторам нужно обновить страницу.');}catch(e){busy=false;calculate();setStatus(e.message);}finally{$('merge-token').value='';$('load-workspaces').disabled=false;}};
+})();
+
+EDITOR INTEGRATION
+  async function publishGitHub(){
+    if(!Object.keys(drafts.scenes).length&&!Object.keys(drafts.layout).length){report('Нет неопубликованных правок.');return;}
+    modal('Опубликовать: '+workspace.title,body=>{
+      body.append(element('p',{},'Опубликуется текущий вариант этой рабочей копии: тексты, медиа, плашки и их расположение. Другие копии не изменятся. Ответы клиента и заметки встречи не публикуются.'));
+      body.append(element('label',{},'GitHub-токен: Contents → Read and write для sales-presenter-demo'));
+      body.append(element('input',{type:'password',autocomplete:'off','aria-label':'GitHub-токен',placeholder:'github_pat_… или ghp_…'}));
+      body.append(element('p',{},'Вставьте полное значение токена, не его название или ссылку. Код 8378 открывает редактор и не дает доступа к GitHub.'));
+      body.append(element('a',{href:'https://github.com/settings/personal-access-tokens',target:'_blank',rel:'noopener noreferrer'},'Открыть настройки токенов GitHub ↗'));
+    },async(body,status)=>{
+      const input=body.querySelector('input'),token=input.value.trim();if(!token)throw Error('Нужен токен GitHub. Код 8378 только открывает инструменты.');
+      if(token==='8378')throw Error('8378 — код редактора. Для публикации нужно полное значение GitHub-токена. Локальные правки сохранены.');
+      status.textContent='Проверяем актуальную версию в GitHub…';
+      if(!workspace.valid)throw Error('Неизвестная рабочая копия. Откройте одну из трех рабочих ссылок.');
+      const url=workspace.apiPath;
+      const headers={Accept:'application/vnd.github+json',Authorization:`Bearer ${token}`,'X-GitHub-Api-Version':'2022-11-28'};
+      try{
+        const response=await fetch(url+'?ref=main',{headers,cache:'no-store'});
+        if(!response.ok)throw Error(response.status===401?'GitHub: 401. Токен не принят. Вставьте полное значение токена; если оно уже полное, перевыпустите токен в настройках GitHub. Локальные правки сохранены.':`GitHub: ${response.status}. Проверьте токен и доступ к репозиторию.`);
+        const file=await response.json();const remote=validateDoc(PresenterWorkspaceGitHub.decode(file));if(remote.revision!==published.revision&&!PresenterMerge.equal(PresenterMerge.payload(remote),PresenterMerge.payload(published)))throw Error('Эта рабочая копия изменилась после открытия. Локальный черновик сохранен. Скачайте его и загрузите свежую версию перед объединением.');
+        const latest=validateDoc(mergedDoc());
+        latest.revision=crypto.randomUUID();latest.updatedAt=new Date().toISOString();
+        const encoded=new TextEncoder().encode(JSON.stringify(latest,null,2));let binary='';for(const byte of encoded)binary+=String.fromCharCode(byte);
+        if(encoded.byteLength>900000)throw Error('Файл правок больше 900 КБ. Скачайте JSON и сократите тексты или количество фигур перед публикацией.');
+        await imageTools.publish(latest,imageCache,workspace.contentsRoot,headers,text=>{status.textContent=text;});
+        const putSnapshot=sha=>fetch(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Publish current presentation snapshot',content:btoa(binary),sha,branch:'main'})});
+        let put=await putSnapshot(file.sha);
+        if(!put.ok)throw Error(put.status===409?'Версия в GitHub изменилась. Повторите публикацию: чужие правки не перезаписаны. Загруженные картинки останутся в репозитории.':put.status===401?'GitHub: 401. Токен не принят. Проверьте полное значение или перевыпустите его. Локальные правки сохранены.':`GitHub: ${put.status}. Публикация не выполнена. Загруженные картинки можно использовать при повторе.`);
+        published=validateDoc(latest);drafts={scenes:{},layout:{}};histories=[];redos=[];persist();reconcile();report('Текущая версия опубликована. В других окнах она загрузится при обновлении страницы.');
+      }finally{input.value='';}
+    });
+  }
+
+DESIGN
+# Устройство
+
+## Три пространства
+
+- Итог: корневой presentation-edits.json и прежний адрес.
+- Редактор 1: ?workspace=editor-1, файл workspaces/editor-1/presentation-edits.json.
+- Редактор 2: ?workspace=editor-2, файл workspaces/editor-2/presentation-edits.json.
+- Общая база последней синхронизации: workspaces/base.json.
+
+Все используют один код, медиа с уникальными именами и существующий GitHub Pages. Черновики, архивы и каналы менеджер/клиент должны быть изолированы по пространству. Клиент получает пространство своего менеджера. Публикация изменяет только документ выбранной копии и новые медиа. Токен не сохраняется. Изменившаяся удаленная ревизия блокирует устаревшую публикацию; автоматическое повторное затирание после 409 удаляется.
+
+## Вечернее объединение
+
+Отдельный менеджерский экран читает итог, общую базу и две копии. Независимые текстовые поля, объекты по ID, изображения и позиции объединяются автоматически. Разные изменения одного поля, удаления против изменения, конфликтующие порядки и переходы требуют выбора. Граф проверяется после разрешения конфликтов. Слияние касается только опубликованных изменений: несохраненный в GitHub черновик другого компьютера недоступен.
+
+После проверки единый результат и новая база записываются сразу во все три пространства одним Git-коммитом. Обновление Git ref только fast-forward; если за время сборки появились чужие изменения, повторно загрузить данные и не публиковать устаревшую сборку. Никаких последовательных независимых PUT с риском частичной синхронизации.
+
+## WebP и WebM
+
+Сохранить совместимость images-слота текущего JSON. WebM добавляется как видео в тот же визуальный контейнер, WebP остается изображением. Поддержать загрузку, локальное сохранение, импорт/экспорт, публикацию, удаление и замену. Видео хранится отдельным файлом, не в опубликованном JSON. Для больших локальных файлов использовать IndexedDB, чтобы не переполнять localStorage. Проверять контейнер, размер и воспроизводимость, не принимать HTML или SVG под видом медиа.
+
+Клиент видит ту же композицию, управляющие элементы редактора остаются у менеджера. Проигрывание, пауза и позиция синхронизируются; автоматическое воспроизведение на клиенте допускается без звука с обработкой ограничений браузера. GitHub проверяет крупный файл по blob SHA, поскольку Contents API может не вернуть base64 для файла больше 1 МБ.
+
+## Связанное исправление редактора историй
+
+При изменении назначения исходного ответа прежние ветви не должны становиться недостижимыми и блокировать сохранение. Сохранять оставшиеся ветви как ручные переходы, пока автор явно не изменит схему. Это необходимо для новых исходных вопросов этапов 6–10 и безопасного объединения авторских правок.
+
+ПРЕЖНЕЕ РЕВЬЮ
+```json
+{
+  "score_100": 82,
+  "findings": [
+    {
+      "severity": "high",
+      "function": "PresenterMerge.walk (Array merging)",
+      "problem": "При слиянии массивов объектов (objects/captions) используется `maps[0]` (базовая версия) как основа для рекурсивного вызова `walk`. Если в базовой версии (base) объект был удален, но в одной из новых версий он изменен, `walk` может не распознать это как конфликт удаления/изменения, так как `maps[0]` не содержит этого объекта, и логика `unique.length` может сработать некорректно относительно `base`.",
+      "fix": "В рекурсивном вызове `walk` для `$items` необходимо явно передавать состояние объекта из `base`, а не просто `maps[0]`, чтобы `walk` мог сравнить `base.id` с `values.id`.",
+      "test": "Создать base с объектом {id:1, text:'A'}, editor-1 с {id:1, text:'B'}, editor-2 без объекта (удаление). Проверить, возникнет ли конфликт в `walk`."
+    },
+    {
+      "severity": "high",
+      "function": "PresenterWorkspaceGitHub.synchronize",
+      "problem": "Риск частичного обновления (Partial Update) при использовании `base_tree`. Хотя коммит атомарен, метод создает дерево на основе `commit.tree.sha` (текущий head). Если в процессе подготовки `tree` в репозитории изменились другие файлы (не входящие в список `paths`), они будут заменены на состояние из `base_tree`, фактически откатывая чужие изменения в файлах, не входящих в `paths` (например, в README или других конфигах).",
+      "fix": "Использовать `git-tree` API для создания дерева, где старые файлы (не входящие в `paths`) сохраняются из текущего `head`, а не просто копируются из `base_tree`.",
+      "test": "Изменить файл `README.md` в GitHub, запустить `synchronize`. Проверить, не исчезли ли изменения в `README.md` после коммита."
+    },
+    {
+      "severity": "medium",
+      "function": "PresenterMerge.walk (Object merging)",
+      "problem": "Отсутствует защита от циклической зависимости и глубокой рекурсии при `JSON.parse(JSON.stringify(v))`. Хотя данные приходят из JSON, логика `walk` может войти в бесконечный цикл, если структура данных (например, через `custom` свойства) содержит ссылки на саму себя.",
+      "fix": "Добавить ограничение глубины рекурсии или проверку на посещенные объекты (WeakSet).",
+      "test": "Подать объект с циклической ссылкой (через `Object.defineProperty`) в `merge`."
+    },
+    {
+      "severity": "medium",
+      "function": "PresenterWorkspaceGitHub.decode",
+      "problem": "Метод `decode` использует `atob` и `TextDecoder` без проверки на корректность кодировки. Если GitHub вернет бинарные данные или некорректный base64 (например, из-за спецсимволов в JSON), `atob` выбросит исключение, которое не перехватывается внутри `decode`, что приведет к падению `load`.",
+      "fix": "Обернуть `atob` в `try-catch` и возвращать понятную ошибку декодирования.",
+      "test": "Подать строку, не являющуюся валидным base64."
+    },
+    {
+      "severity": "low",
+      "function": "PresenterMerge.canonical",
+      "problem": "Метод `canonical` для массивов использует `join(',')`. Это приведет к тому, что `[1, 2]` и `["1", "2"]` могут быть интерпретированы как одинаковые строки, что нарушает строгую типизацию при сравнении (хотя `JSON.stringify` внутри `canonical` частично это нивелирует, это избыточно и опасно).",
+      "fix": "Использовать `JSON.stringify` для элементов массива внутри `map(canonical)`.",
+      "test": "Сравнить `[1]` и `["1"]` через `equal`."
+    }
+  ],
+  "limits": {
+    "github_api_limit": "Content API не возвращает base64 для файлов > 1MB (ограничение GitHub).",
+    "file_size_limit": "900 KB (проверка в коде перед отправкой).",
+    "concurrency": "Fast-forward merge только если `head` не изменился (защита от race condition).",
+    "isolation": "IndexedDB/LocalStorage разделены по `workspace.key`."
+  }
+}
+```
+ПРОВЕРКА ЗАМЕЧАНИЙ
+
+Проверяем прошлое ревью, не принимай его выводы на веру. Изменения: decode дает понятную ошибку;
+ingest копирует вход; новая IMG/VIDEO получает собственный fallback-listener; второй ролик отправляет свой target.
+Факты, которые нужно перепроверить по приведенному коду:
+1. maps[0] сформирован именно из base array. Test base=[{id:x,text:До}], A=[], B=[{id:x,text:После}] уже проходит и дает конфликт.
+2. Коммит имеет parent=snapshot.head, PATCH ref force:false. Изменение любого файла после snapshot.head
+делает этот коммит не fast-forward. Тест 422 оставляет все документы неизменными. base_tree сохраняет остальные файлы текущего snapshot.
+3. equal([1],["1"]) === false, тесты проходят. Строки canonical кодирует JSON.stringify, кавычки сохраняются.
+4. Внешние документы проходят JSON.parse и validateDoc до merge, циклических ссылок там не бывает.
+5. Медиа не перезаписывается PUT без sha. На 409/422 идет GET с проверкой SHA/контента и без повторного PUT.
+6. transaction.onerror=transaction.onabort уже были в первоначальном коде, сохранение файла awaited до commit черновика.
+7. GitHub Contents: ограничение 1MB касается inline content при ЧТЕНИИ, а не общего запрета PUT >1MB.
+Реальный WebM >1MB в браузерном QA воспроизводится, сохраняется после reload, pause/seek/play клиентом повторяются.
+Ограничения: JSON API в QA замокан; автозвук может блокироваться; тяжелое декодирование выполняется в основном потоке.
+Дай самостоятельную оценку обновленного кода и только воспроизводимые дефекты. Если прошлое замечание ошибочно, явно отзови его.

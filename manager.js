@@ -244,7 +244,7 @@ function startManager(session, send) {
   chapterList.addEventListener("scroll",updateChapterScroll,options);
   const chapterObserver = new ResizeObserver(ensureActiveChapter);chapterObserver.observe(chapterList);
   events.signal.addEventListener("abort",()=>chapterObserver.disconnect(),{once:true});
-  byId("client-link").href = `client.html?v=${showRelease}#${session}`;
+  byId("client-link").href = `client.html?v=${showRelease}&workspace=${PresenterWorkspace.id}#${session}`;
   byId("workspace").hidden = false;
   byId("show-actions").hidden = false;
   byId("lead-topic").replaceChildren(new Option("Пока неизвестно или другое", ""),
@@ -1582,9 +1582,9 @@ function startManager(session, send) {
 function startLocalManager() {
   let session;
   const navigation=performance.getEntriesByType('navigation')[0]?.type;
-  if(navigation==='reload'||navigation==='back_forward')try{session=sessionStorage.getItem('samolet.presenter.demo-session');}catch(_){}
-  if(!/^[a-f0-9-]{36}$/i.test(session||'')){session=crypto.randomUUID();try{sessionStorage.setItem('samolet.presenter.demo-session',session);}catch(_){}}
-  const channel = new BroadcastChannel(`eco-bunino:${session}`);
+  if(navigation==='reload'||navigation==='back_forward')try{session=sessionStorage.getItem(PresenterWorkspace.key('samolet.presenter.demo-session'));}catch(_){}
+  if(!/^[a-f0-9-]{36}$/i.test(session||'')){session=crypto.randomUUID();try{sessionStorage.setItem(PresenterWorkspace.key('samolet.presenter.demo-session'),session);}catch(_){}}
+  const channel = new BroadcastChannel(`eco-bunino:${PresenterWorkspace.id}:${session}`);
   const viewers = new Map();
   const presentation = startManager(session, (state) => channel.postMessage({ type: "state", ...state }));
   function connectionStatus() {

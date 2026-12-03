@@ -1,0 +1,89 @@
+{
+  "checks": [
+    {
+      "name": "A real playable WebM fixture exceeds the GitHub inline-content threshold",
+      "ok": true
+    },
+    {
+      "name": "Git blob SHA matches Git for binary media",
+      "ok": true
+    },
+    {
+      "name": "WebM replaces the image in both views",
+      "ok": true
+    },
+    {
+      "name": "The video uses an immutable WebM upload path",
+      "ok": true
+    },
+    {
+      "name": "Video settings survive document validation",
+      "ok": true
+    },
+    {
+      "name": "Large video is durable in IndexedDB and absent from localStorage",
+      "ok": true
+    },
+    {
+      "name": "Native play controls work during editing and the client follows playback",
+      "ok": true
+    },
+    {
+      "name": "Client follows pause and seek",
+      "ok": true
+    },
+    {
+      "name": "Native video controls and value captions remain visible",
+      "ok": true
+    },
+    {
+      "name": "Client does not receive editing controls",
+      "ok": true
+    },
+    {
+      "name": "An existing large GitHub media file is verified by SHA without base64",
+      "ok": true
+    },
+    {
+      "name": "Video draft survives reload with its local binary file",
+      "ok": true
+    },
+    {
+      "name": "Export includes the unpublished video binary",
+      "ok": true
+    },
+    {
+      "name": "A fresh browser imports and stores the video draft",
+      "ok": true
+    },
+    {
+      "name": "Invalid WebM cannot replace the previous media",
+      "ok": true
+    },
+    {
+      "name": "Rejecting a file preserves the selected video",
+      "ok": true
+    },
+    {
+      "name": "Removing the override restores the original image element",
+      "ok": true
+    },
+    {
+      "name": "Controls of the second video send that video rather than the first",
+      "ok": true
+    },
+    {
+      "name": "A replaced video gets its own delayed-publication fallback listener",
+      "ok": true
+    },
+    {
+      "name": "Media ingestion preserves its input snapshot",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

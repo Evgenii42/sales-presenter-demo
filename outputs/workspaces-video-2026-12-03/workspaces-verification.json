@@ -1,0 +1,89 @@
+{
+  "checks": [
+    {
+      "name": "The other author does not inherit local edits",
+      "ok": true
+    },
+    {
+      "name": "The final presentation does not inherit author drafts",
+      "ok": true
+    },
+    {
+      "name": "Client links preserve the author workspace",
+      "ok": true
+    },
+    {
+      "name": "Author preview goes to its own client",
+      "ok": true
+    },
+    {
+      "name": "Author A publication touches only its document",
+      "ok": true
+    },
+    {
+      "name": "Author A cannot change the final through its publish button",
+      "ok": true
+    },
+    {
+      "name": "Author B publication touches only its document",
+      "ok": true
+    },
+    {
+      "name": "A and B use separate browser draft keys",
+      "ok": true
+    },
+    {
+      "name": "Stale author publication cannot overwrite a newer document",
+      "ok": true
+    },
+    {
+      "name": "Three distinct workspace links are available",
+      "ok": true
+    },
+    {
+      "name": "A shared text conflict blocks synchronization",
+      "ok": true
+    },
+    {
+      "name": "Only published author changes enter the evening comparison",
+      "ok": true
+    },
+    {
+      "name": "An explicit conflict choice enables a validated merge",
+      "ok": true
+    },
+    {
+      "name": "A newer main ref stops a stale merge before tree creation",
+      "ok": true
+    },
+    {
+      "name": "A race at ref update leaves all documents unchanged",
+      "ok": true
+    },
+    {
+      "name": "The ref update never forces an overwrite",
+      "ok": true
+    },
+    {
+      "name": "One commit updates the three documents, base and canonical copies",
+      "ok": true
+    },
+    {
+      "name": "All three workspaces and the common base share the resolved snapshot",
+      "ok": true
+    },
+    {
+      "name": "The explicitly chosen author text is retained",
+      "ok": true
+    },
+    {
+      "name": "Tokens are absent from storage and cleared after synchronization",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

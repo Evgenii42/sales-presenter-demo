@@ -1,0 +1,2671 @@
+{
+  "date": "2026-12-01",
+  "scope": "isolated-V8-syntax-and-content-functions-with-DOM-stub",
+  "syntax": [
+    {
+      "file": "outputs/eco-bunino-hugo/static/story-public.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/projects.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/audience-story.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/eco-layouts.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/living-scenes.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/visual-context.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/story-manager.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/brand-public.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/brand-manager.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/show.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/manager.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/editor-images.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/editor-media-store.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/media-playback.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/editor-model.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/workspaces.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/workspace-merge.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/workspace-github.js",
+      "passed": true
+    },
+    {
+      "file": "outputs/eco-bunino-hugo/static/workspace-dashboard.js",
+      "passed": true
+    },
+    {
+      "file": "tests/brand-content.cjs",
+      "passed": true
+    },
+    {
+      "file": "tests/editor-images.cjs",
+      "passed": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "Real content modules initialize together",
+      "passed": true
+    },
+    {
+      "name": "Company scene resolves four cards instead of a hero image",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: P02",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: P03",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: P04",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: P04",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U01",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U01",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U02",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U02",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U03",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U03",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U04",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U04",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U05",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U05",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U06",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U06",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U07",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U07",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: B06",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: B06",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: B07",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: B07",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U08",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U08",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U15",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U15",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: B09",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U09",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U10",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U11",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U12",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U13",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U14",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U16",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U17",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U18",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U19",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U20",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U20",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U07R",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: U07R",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: B06R",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: B06R",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: U15R",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: T01.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: T01.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: T01.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: T01.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: T01.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: T02.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: T02.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: T02.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: T02.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: T02.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: T02.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: T02.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: T02.5",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: T02.5",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: T02.6",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F01.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: F01.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F01.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: F01.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F01.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F01.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: F01.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F02.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F02.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: F02.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F02.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F02.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: F02.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N01.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: N01.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N01.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: N01.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N01.3",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: N01.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N01.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: N01.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N02.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N02.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: N02.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N02.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N02.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: N02.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N03.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: N03.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N03.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: N03.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N03.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: N03.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: N03.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: H01.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: H01.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: H01.3",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: H01.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: H01.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: H01.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: H02.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: H02.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: H02.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: H02.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: H02.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: H02.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L01.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L01.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L01.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L01.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L02.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L02.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L02.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L02.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L03.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L03.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L03.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L03.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L04.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L04.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L04.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: L04.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R01.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R01.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R01.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R01.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R02.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: R02.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R02.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R02.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R02.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R03.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R03.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R03.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: R03.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: R03.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: I01.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: I01.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: I01.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: I01.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: I01.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: I02.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: I02.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: I02.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: I02.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F03.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F03.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F03.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: F03.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: D01.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: D01.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: D01.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: D01.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E01.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E01.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.5",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E01.5",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.6",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E01.6",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.7",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E01.7",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.8",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E01.8",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.9",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E01.9",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.10",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E01.11",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E02.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E02.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E02.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E02.3",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E02.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E02.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E02.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E02.5",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E02.5",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E02.6",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E02.7",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E02.8",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E03.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E03.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E03.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E03.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E03.5",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E03.6",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E03.6",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E03.7",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E03.7",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E04.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E04.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E04.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E04.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E04.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E04.5",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E04.6",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E04.7",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: E04.8",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: E04.8",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S61.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S61.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S61.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S61.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S61.3",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S61.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S61.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S61.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S61.5",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S61.5",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S61.6",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S61.6",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S62.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S62.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S62.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S62.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S62.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S62.4",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S62.4",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S63.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S63.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S63.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S63.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S64.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S64.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S64.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S64.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S65.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S65.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S65.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S65.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S71.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S71.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S71.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S72.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S72.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S73.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S73.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S73.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S73.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S74.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S74.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S74.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S75.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S75.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S75.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S76.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S76.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S76.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S76.3",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S76.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S81.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S81.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S81.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S82.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S82.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S82.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S83.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S83.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S83.2",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S83.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S83.3",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S101.1",
+      "passed": true
+    },
+    {
+      "name": "New photo has no inherited coordinate points: S101.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S101.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S102.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S102.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S103.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S103.2",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S104.1",
+      "passed": true
+    },
+    {
+      "name": "Frame resolves: S104.2",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: self-family/U09",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: self-family/U09",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: self-family/U10",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: self-family/U10",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: self-no-children/U09",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: self-no-children/U09",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: self-no-children/U10",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: self-no-children/U10",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: upgrade/U09",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: upgrade/U09",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: upgrade/U10",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: upgrade/U10",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: parents/U09",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: parents/U09",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: parents/U10",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: parents/U10",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: child-home/U09",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: child-home/U09",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: child-home/U10",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: child-home/U10",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: rent/U09",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: rent/U09",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: rent/U10",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: rent/U10",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: resale/U09",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: resale/U09",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: resale/U10",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: resale/U10",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: independent/U09",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: independent/U09",
+      "passed": true
+    },
+    {
+      "name": "Selected real plan/life image retained: independent/U10",
+      "passed": true
+    },
+    {
+      "name": "Brand profile copy selected: independent/U10",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/4",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/5",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/6",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/7",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/8",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/9",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/10",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/11",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/12",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/13",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/14",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/15",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/16",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: P04/17",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/4",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/5",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/6",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/7",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/8",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/9",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/10",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/11",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/12",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/13",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U01/14",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U02/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U02/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U02/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U03/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U03/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U03/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U05/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U05/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U06/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U06/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U06/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U06/4",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U07/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U07/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U07/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U07/4",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U08/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U08/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U10/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U10/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U15/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U15/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U15/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U19/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U19/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U19/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: X02/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: X02/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: X02/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: X03/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: X04/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: X04/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B06/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B06/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B06/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B06/4",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B06/5",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B07/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B07/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B07/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B07/4",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B07/5",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: B07/6",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U12/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U12/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U12/3",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: U12/4",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: E02.2/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: E02.2/2",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: E04.4/1",
+      "passed": true
+    },
+    {
+      "name": "Visual variant resolves: E04.4/2",
+      "passed": true
+    },
+    {
+      "name": "Every original visual variant is adapted",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Actual main branch continuation: T01",
+      "passed": true,
+      "details": {
+        "gate": "U05",
+        "target": "U06"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: T02",
+      "passed": true,
+      "details": {
+        "gate": "U05",
+        "target": "U06"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: E01",
+      "passed": true,
+      "details": {
+        "gate": "U07",
+        "target": "U07R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: E02",
+      "passed": true,
+      "details": {
+        "gate": "U07",
+        "target": "U07R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: E03",
+      "passed": true,
+      "details": {
+        "gate": "U07",
+        "target": "U07R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: E04",
+      "passed": true,
+      "details": {
+        "gate": "U07",
+        "target": "U07R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S61",
+      "passed": true,
+      "details": {
+        "gate": "B06",
+        "target": "B06R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S62",
+      "passed": true,
+      "details": {
+        "gate": "B06",
+        "target": "B06R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S63",
+      "passed": true,
+      "details": {
+        "gate": "B06",
+        "target": "B06R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S64",
+      "passed": true,
+      "details": {
+        "gate": "B06",
+        "target": "B06R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S65",
+      "passed": true,
+      "details": {
+        "gate": "B06",
+        "target": "B06R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S71",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S72",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S73",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S74",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S75",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S76",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S81",
+      "passed": true,
+      "details": {
+        "gate": "U15",
+        "target": "U15R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S82",
+      "passed": true,
+      "details": {
+        "gate": "U15",
+        "target": "U15R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S83",
+      "passed": true,
+      "details": {
+        "gate": "U15",
+        "target": "U15R"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S101",
+      "passed": true,
+      "details": {
+        "gate": "U12",
+        "target": "U16"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S102",
+      "passed": true,
+      "details": {
+        "gate": "U12",
+        "target": "U16"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S103",
+      "passed": true,
+      "details": {
+        "gate": "U12",
+        "target": "U16"
+      }
+    },
+    {
+      "name": "Actual main branch continuation: S104",
+      "passed": true,
+      "details": {
+        "gate": "U12",
+        "target": "U16"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: T01",
+      "passed": true,
+      "details": {
+        "gate": "U05",
+        "target": "U06"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: T02",
+      "passed": true,
+      "details": {
+        "gate": "U05",
+        "target": "U06"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: E01",
+      "passed": true,
+      "details": {
+        "gate": "U07",
+        "target": "B06"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: E02",
+      "passed": true,
+      "details": {
+        "gate": "U07",
+        "target": "B06"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: E03",
+      "passed": true,
+      "details": {
+        "gate": "U07",
+        "target": "B06"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: E04",
+      "passed": true,
+      "details": {
+        "gate": "U07",
+        "target": "B06"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S61",
+      "passed": true,
+      "details": {
+        "gate": "B06",
+        "target": "B07"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S62",
+      "passed": true,
+      "details": {
+        "gate": "B06",
+        "target": "B07"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S63",
+      "passed": true,
+      "details": {
+        "gate": "B06",
+        "target": "B07"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S64",
+      "passed": true,
+      "details": {
+        "gate": "B06",
+        "target": "B07"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S65",
+      "passed": true,
+      "details": {
+        "gate": "B06",
+        "target": "B07"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S71",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S72",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S73",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S74",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S75",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S76",
+      "passed": true,
+      "details": {
+        "gate": "B07",
+        "target": "U08"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S81",
+      "passed": true,
+      "details": {
+        "gate": "U15",
+        "target": "B09"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S82",
+      "passed": true,
+      "details": {
+        "gate": "U15",
+        "target": "B09"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S83",
+      "passed": true,
+      "details": {
+        "gate": "U15",
+        "target": "B09"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S101",
+      "passed": true,
+      "details": {
+        "gate": "U12",
+        "target": "U16"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S102",
+      "passed": true,
+      "details": {
+        "gate": "U12",
+        "target": "U16"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S103",
+      "passed": true,
+      "details": {
+        "gate": "U12",
+        "target": "U16"
+      }
+    },
+    {
+      "name": "Actual short branch continuation: S104",
+      "passed": true,
+      "details": {
+        "gate": "U12",
+        "target": "U16"
+      }
+    },
+    {
+      "name": "Phase lookup: U01",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U02",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U03",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U04",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U05",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U06",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U07",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U07R",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: B06",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: B06R",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: B07",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U08",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U15",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U15R",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: B09",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: P03",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U09",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U10",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U11",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U12",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U13",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U14",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U16",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U17",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U18",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U19",
+      "passed": true
+    },
+    {
+      "name": "Phase lookup: U20",
+      "passed": true
+    },
+    {
+      "name": "Brand text bypasses historical model rewrites",
+      "passed": true
+    },
+    {
+      "name": "Public content excludes manager guidance",
+      "passed": true
+    },
+    {
+      "name": "Additional company card has a separate comparison identity",
+      "passed": true
+    },
+    {
+      "name": "Brand opening contains all four source card roles while earlier opening retains its image",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/company-scale-reference.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/reference-layout.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-75dae61d400df1bcc659.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-3c4717b90f4764bb58ec.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-36380eb4e973ec004fe9.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-7e40464b374c568f54aa.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-895978c89817e4486ab5.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-09f123167c198a5d997f.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-f3936e37bf6f58086246.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-2fb0e3924b0fdd9e0a9c.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-3ebe1c4c263855f64a98.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-71450e7a5df7da1ce35a.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/genplan.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/dining.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/living.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/closet.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/finish.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/move-in.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/sale.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/finish-compare.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/apartment-compare.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/selection.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-32c9d37e871385bbb303.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-39a172dcfdb8f624d9ac.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-e13e7d72e0b86d7933a0.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/horizon-daily.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/routes-bus.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/routes-metro.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/routes-future-metro.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-3284951ed38c2a53306b.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/routes-city.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-d14cbcb0c8ef556a6d8a.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-9ad1267ecd18a400ac2b.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-1d55156778eb43020c2f.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/route-render.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-51e5ca0430f358daaaa2.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/daycare.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-186880ad16c9ba94884e.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-c560fa0d8451f8f213c7.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-5ab33855ab7f6af1c664.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-67739d66044e753ae118.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/shops.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/lobby.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/lift.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-c47f52f1ee435c2b874f.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/stroller.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/open-plan.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/plan-render.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/quiet.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/kids.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/hallway.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/corridor.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/ready.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-6e87723fb9d8b7cc5f40.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/rough.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/building.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/timeline.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-0b4f96ac7f5b7e02a340.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/resale.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/budget.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/rent.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/compare.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/infrastructure-clubs.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-f1b11753561f15b9fb0b.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-6afd65bee4b0aac14d4c.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-2ceb3a36b74732bf55f8.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-7885bcf6ad1bbe8b6f0d.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/infrastructure-pharmacy.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/infrastructure-clinic.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/woods.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-af02854b67ebb783991f.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/infrastructure-mall.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/infrastructure-market.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/infrastructure-social.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-7ff7458bfc8c28af85a9.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-7437391e59a835b701f2.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-a95ea575306920827b67.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/environment-dog-training.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-fe25f0bae4c46c0b5277.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-2b8bef4f2d4f7fa6499f.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/brand/photo-391bb54200e55324d85d.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/horizon-rent.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/rent.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/horizon-sale.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/deck/bare.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/plans/9844228.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/self-family.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/plans/10605732.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/self-no-children.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/plans/9654293.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/upgrade.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/plans/10773424.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/parents.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/plans/10454129.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/child-home.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/plans/10605735.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/plans/9844230.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/plans/10605726.svg",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/living/independent.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/company-apartment.webp",
+      "passed": true
+    },
+    {
+      "name": "Resolved image exists: media/entry-render.webp",
+      "passed": true
+    }
+  ],
+  "assets": [
+    "media/company-scale-reference.webp",
+    "media/deck/reference-layout.webp",
+    "media/brand/photo-75dae61d400df1bcc659.webp",
+    "media/brand/photo-3c4717b90f4764bb58ec.webp",
+    "media/brand/photo-36380eb4e973ec004fe9.webp",
+    "media/brand/photo-7e40464b374c568f54aa.webp",
+    "media/brand/photo-895978c89817e4486ab5.webp",
+    "media/brand/photo-09f123167c198a5d997f.webp",
+    "media/brand/photo-f3936e37bf6f58086246.webp",
+    "media/brand/photo-2fb0e3924b0fdd9e0a9c.webp",
+    "media/brand/photo-3ebe1c4c263855f64a98.webp",
+    "media/brand/photo-71450e7a5df7da1ce35a.webp",
+    "media/genplan.webp",
+    "media/deck/dining.webp",
+    "media/deck/living.webp",
+    "media/deck/closet.webp",
+    "media/deck/finish.webp",
+    "media/deck/move-in.webp",
+    "media/deck/sale.webp",
+    "media/deck/finish-compare.webp",
+    "media/deck/apartment-compare.webp",
+    "media/deck/selection.webp",
+    "media/brand/photo-32c9d37e871385bbb303.webp",
+    "media/brand/photo-39a172dcfdb8f624d9ac.webp",
+    "media/brand/photo-e13e7d72e0b86d7933a0.webp",
+    "media/deck/horizon-daily.webp",
+    "media/routes-bus.webp",
+    "media/routes-metro.webp",
+    "media/routes-future-metro.webp",
+    "media/brand/photo-3284951ed38c2a53306b.webp",
+    "media/routes-city.webp",
+    "media/brand/photo-d14cbcb0c8ef556a6d8a.webp",
+    "media/brand/photo-9ad1267ecd18a400ac2b.webp",
+    "media/brand/photo-1d55156778eb43020c2f.webp",
+    "media/route-render.webp",
+    "media/brand/photo-51e5ca0430f358daaaa2.webp",
+    "media/deck/daycare.webp",
+    "media/brand/photo-186880ad16c9ba94884e.webp",
+    "media/brand/photo-c560fa0d8451f8f213c7.webp",
+    "media/brand/photo-5ab33855ab7f6af1c664.webp",
+    "media/brand/photo-67739d66044e753ae118.webp",
+    "media/deck/shops.webp",
+    "media/deck/lobby.webp",
+    "media/deck/lift.webp",
+    "media/brand/photo-c47f52f1ee435c2b874f.webp",
+    "media/deck/stroller.webp",
+    "media/deck/open-plan.webp",
+    "media/plan-render.webp",
+    "media/deck/quiet.webp",
+    "media/deck/kids.webp",
+    "media/deck/hallway.webp",
+    "media/deck/corridor.webp",
+    "media/deck/ready.webp",
+    "media/brand/photo-6e87723fb9d8b7cc5f40.webp",
+    "media/deck/rough.webp",
+    "media/deck/building.webp",
+    "media/timeline.svg",
+    "media/brand/photo-0b4f96ac7f5b7e02a340.webp",
+    "media/living/resale.webp",
+    "media/budget.svg",
+    "media/living/rent.webp",
+    "media/compare.svg",
+    "media/infrastructure-clubs.webp",
+    "media/brand/photo-f1b11753561f15b9fb0b.webp",
+    "media/brand/photo-6afd65bee4b0aac14d4c.webp",
+    "media/brand/photo-2ceb3a36b74732bf55f8.webp",
+    "media/brand/photo-7885bcf6ad1bbe8b6f0d.webp",
+    "media/infrastructure-pharmacy.webp",
+    "media/infrastructure-clinic.webp",
+    "media/deck/woods.webp",
+    "media/brand/photo-af02854b67ebb783991f.webp",
+    "media/infrastructure-mall.webp",
+    "media/infrastructure-market.webp",
+    "media/infrastructure-social.webp",
+    "media/brand/photo-7ff7458bfc8c28af85a9.webp",
+    "media/brand/photo-7437391e59a835b701f2.webp",
+    "media/brand/photo-a95ea575306920827b67.webp",
+    "media/environment-dog-training.webp",
+    "media/brand/photo-fe25f0bae4c46c0b5277.webp",
+    "media/brand/photo-2b8bef4f2d4f7fa6499f.webp",
+    "media/brand/photo-391bb54200e55324d85d.webp",
+    "media/deck/horizon-rent.webp",
+    "media/deck/rent.webp",
+    "media/deck/horizon-sale.webp",
+    "media/deck/bare.webp",
+    "media/living/plans/9844228.svg",
+    "media/living/self-family.webp",
+    "media/living/plans/10605732.svg",
+    "media/living/self-no-children.webp",
+    "media/living/plans/9654293.svg",
+    "media/living/upgrade.webp",
+    "media/living/plans/10773424.svg",
+    "media/living/parents.webp",
+    "media/living/plans/10454129.svg",
+    "media/living/child-home.webp",
+    "media/living/plans/10605735.svg",
+    "media/living/plans/9844230.svg",
+    "media/living/plans/10605726.svg",
+    "media/living/independent.webp",
+    "media/company-apartment.webp",
+    "media/entry-render.webp"
+  ],
+  "uncoveredVariants": [],
+  "notRun": [
+    "application DOM rendering",
+    "real browser",
+    "OpenSpec CLI",
+    "model review"
+  ]
+}

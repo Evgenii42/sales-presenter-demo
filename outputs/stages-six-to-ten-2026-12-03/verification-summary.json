@@ -1,0 +1,35 @@
+{
+  "scope": "26 suites covered across the full run and targeted reruns",
+  "fullRun": "authoring-assumption.txt",
+  "completedBeforeAuthoring": 20,
+  "targetedAuthoring": {
+    "passed": 27,
+    "runtimeErrors": []
+  },
+  "remaining": [
+    {
+      "suite": "empty-authoring",
+      "exitCode": 0
+    },
+    {
+      "suite": "authoring-stages",
+      "exitCode": 0
+    },
+    {
+      "suite": "authored-branch-entry",
+      "exitCode": 0
+    },
+    {
+      "suite": "infrastructure-stage",
+      "exitCode": 0
+    },
+    {
+      "suite": "following-stages",
+      "exitCode": 0
+    }
+  ],
+  "publicFollowing": 210,
+  "publicHandoff": 7,
+  "knownNeeds": 6,
+  "note": "No claim of a final single npm test exit 0. Source-question editing required retaining former destinations as manual links. Stale linear-source assumptions and mutable locator enumeration in the test were updated; negative records retained."
+}

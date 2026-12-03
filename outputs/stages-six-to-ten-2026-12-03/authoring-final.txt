@@ -1,0 +1,28 @@
+Insertion at the stage exit preserves the opening and merges incoming paths true
+New base screens belong to the current stage true
+A new ordinary screen starts with Samolet artwork true
+A named choice node is created in the menu true
+A choice node does not replace the client slide true
+A real fork waits for the manager to choose true
+First branch reaches its merge screen true
+Second branch reaches the same merge screen true
+There are exactly two screen types true
+A new answer starts with an independent frame true
+Answer one restores its own image and labels true
+Questions and answer buttons stay private true
+Answer one controls the real next screen true
+Answer two controls its distinct next screen true
+An original screen can become interactive true
+An original screen can return to ordinary true
+Choice labels can be changed true
+Choice node can be deleted without breaking its branches true
+Undo restores a deleted choice node and its connections true
+Local draft survives reload true
+JSON export includes screens, choices and transitions true
+JSON import restores an independent answer frame true
+JSON import restores actual authored navigation true
+One snapshot contains definitions, modes, answer visuals and graph true
+New browser restores an authored frame without rebuilding true
+New browser restores its authored transition true
+No runtime errors true
+{"passed":27,"errors":[]}

@@ -6,6 +6,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const source=path.join(root,'outputs','eco-bunino-hugo','static');
 const shared=path.join(root,'presentation-edits.json');
 try{await fs.copyFile(shared,path.join(source,'presentation-edits.json'));}catch(error){if(error.code!=='ENOENT')throw error;}
+try{await fs.cp(path.join(root,'workspaces'),path.join(source,'workspaces'),{recursive:true});}catch(error){if(error.code!=='ENOENT')throw error;}
 try{await fs.cp(path.join(root,'media','editor'),path.join(source,'media','editor'),{recursive:true});}catch(error){if(error.code!=='ENOENT')throw error;}
 let input=source;
 if(process.argv.includes('--hugo')){
@@ -18,6 +19,7 @@ async function copy(directory,relative=''){
     const next=path.join(relative,item.name),from=path.join(directory,item.name),to=path.join(root,next);
     if(item.isDirectory()){await fs.mkdir(to,{recursive:true});await copy(from,next);}
     else if(item.isFile()){
+      if(next.startsWith('workspaces'+path.sep)&&next.endsWith('.json')){try{await fs.access(to);continue;}catch{}}
       if(next==='presentation-edits.json'){try{await fs.access(shared);continue;}catch{}}
       await fs.copyFile(from,to);
     }

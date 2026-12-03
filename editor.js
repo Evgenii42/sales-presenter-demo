@@ -5,7 +5,8 @@
   const stageEl = document.getElementById('stage');
   if (!stageEl) return;
   const SVG = 'http://www.w3.org/2000/svg';
-  const storageKey = 'samolet.presenter.edits.v2';
+  const workspace=window.PresenterWorkspace;
+  const storageKey = workspace.key('samolet.presenter.edits.v2');
   const imageTools=window.PresenterImages;
   const imageCache=new Map();
   const emptyRecord = () => ({fields:{},objects:[],images:{}});
@@ -39,82 +40,7 @@
     if (typeof value !== 'string' || value.length>max) throw Error('Слишком длинный или некорректный текст.');
     return value;
   }
-  function validateRecord(input) {
-    if (!input || typeof input !== 'object' || Array.isArray(input)) throw Error('Некорректная запись слайда.');
-    const out=emptyRecord();
-    for (const [key,value] of Object.entries(input.fields||{})) {
-      if (!/^[a-zA-Z0-9_.:-]{1,120}$/.test(key)||['__proto__','constructor','prototype'].includes(key)) throw Error('Некорректный идентификатор текста.');
-      out.fields[key]=textValue(value);
-    }
-    if(input.positions!==undefined){
-      if(!input.positions||typeof input.positions!=='object'||Array.isArray(input.positions)||Object.keys(input.positions).length>50)throw Error('Некорректные позиции плашек.');
-      out.positions={};
-      for(const [key,p]of Object.entries(input.positions)){
-        if(!/^(?:caption:[A-Za-z0-9_.:-]{1,80}|card-[0-9])$/.test(key)||!p||!Number.isFinite(p.x)||!Number.isFinite(p.y)||p.x<0||p.x>100||p.y<0||p.y>100)throw Error('Некорректная позиция плашки.');
-        out.positions[key]={x:p.x,y:p.y};
-      }
-    }
-    if (Object.keys(out.fields).length>250 || !Array.isArray(input.objects||[]) || (input.objects||[]).length>150) throw Error('Слишком много объектов.');
-    for (const shape of input.objects||[]) {
-      if (!['rect','circle','arrow','pencil','text'].includes(shape.kind)) throw Error('Неизвестный тип фигуры.');
-      const item={id:textValue(shape.id,80),kind:shape.kind,color:/^#[0-9a-f]{6}$/i.test(shape.color)?shape.color:'#ff4b4b',stroke:bounded(Number(shape.stroke)||3,1,12)};
-      for (const key of ['x','y','w','h']) {
-        const value=shape[key]??0;if (!Number.isFinite(value)||Math.abs(value)>10000) throw Error('Некорректные координаты.');item[key]=value;
-      }
-      if (shape.kind==='text') {item.text=textValue(shape.text||'',600);item.fontSize=bounded(Number(shape.fontSize)||28,10,160);}
-      if (shape.kind==='pencil') {
-        if (!Array.isArray(shape.points)||shape.points.length<2||shape.points.length>1000) throw Error('Некорректная линия.');
-        item.points=shape.points.map(p=>{if(!Array.isArray(p)||p.length!==2||p.some(n=>!Number.isFinite(n)||Math.abs(n)>10000))throw Error('Некорректная точка.');return [...p]});
-      }
-      out.objects.push(item);
-    }
-    if(out.objects.some(o=>!o.id)||new Set(out.objects.map(o=>o.id)).size!==out.objects.length)throw Error('Некорректные или повторяющиеся идентификаторы объектов.');
-    if (input.captions!==undefined) {
-      if (!Array.isArray(input.captions)||input.captions.length>30) throw Error('Допустимо до 30 плашек на слайде.');
-      out.captions=input.captions.map(c=>{
-        if(c.target!==undefined&&!/^card-[0-9]$/.test(c.target))throw Error('Некорректная картинка для плашки.');
-        return {id:textValue(c.id,80),text:textValue(c.text,600),...(c.target?{target:c.target}:{})};
-      });
-      if(new Set(out.captions.map(c=>c.id)).size!==out.captions.length)throw Error('Повторяются идентификаторы плашек.');
-    }
-    const images=Object.entries(input.images||{});if(images.length>11)throw Error('Слишком много изображений в одном кадре.');
-    for(const [key,image]of images){if(!/^(hero|card-[0-9])$/.test(key))throw Error('Неизвестное изображение кадра.');out.images[key]=imageTools.validate(image);}
-    return out;
-  }
-  function validateDoc(input,options={}) {
-    if (!input || ![1,2].includes(input.schemaVersion) || !input.scenes || typeof input.scenes!=='object' || Array.isArray(input.scenes)) throw Error('Это не файл правок презентации.');
-    const out=emptyDoc();out.revision=typeof input.revision==='string'?input.revision.slice(0,120):'import';
-    if (Object.keys(input.scenes).length>400) throw Error('Слишком много слайдов.');
-    for (const [key,value] of Object.entries(input.scenes)) {
-      if(key.length>1200 || ['__proto__','constructor','prototype'].includes(key))throw Error('Некорректный ключ.');
-      out.scenes[key]=validateRecord(value);
-      if(key.startsWith('$slide:')){
-        const fields=out.scenes[key].fields;
-        if(!/^C-[a-f0-9-]{36}$/i.test(key.slice(7))||!/^([1-9]|10)$/.test(fields.stage))throw Error('Некорректный добавленный слайд.');
-        if(fields.needsMode!==undefined&&!['common','question','none'].includes(fields.needsMode))throw Error('Неизвестный режим потребностей.');
-        for(const[name,label]of Object.entries(fields))if(name.startsWith('choice-')&&(!/^choice-([1-9]|1[0-9]|20)$/.test(name)||label.length>120))throw Error('Некорректный вариант ответа.');
-        if(fields.needsMode==='question'&&(!fields.question?.trim()||!Object.entries(fields).some(([k,v])=>k.startsWith('choice-')&&v.trim())))throw Error('Добавьте вопрос и хотя бы один ответ.');
-      }
-      if(key.startsWith('$screen:')){
-        if(!/^[A-Z][A-Z0-9.]{1,30}$/.test(key.slice(8)))throw Error('Некорректный экран.');
-        const f=out.scenes[key].fields;
-        if(!['none','common','question'].includes(f.needsMode||'none'))throw Error('Некорректный тип экрана.');
-        if(f.needsMode==='question'&&(!f.question?.trim()||!Object.entries(f).some(([k,v])=>/^choice-/.test(k)&&v.trim())))throw Error('Добавьте вопрос и хотя бы один ответ.');
-      }
-      if(key.startsWith('$node:')){
-        const f=out.scenes[key].fields;if(!/^N-[a-f0-9-]{36}$/i.test(key.slice(6))||!/^([1-9]|10)$/.test(f.stage)||f.kind!=='choice'||!f.title?.trim())throw Error('Некорректная развилка.');
-      }
-    }
-    for (const [key,value] of Object.entries(input.layout||{})) {
-      if(!/^[a-z-]{1,50}$/.test(key)||!Array.isArray(value)||value.length>200||value.some(v=>typeof v!=='string'||v.length>120))throw Error('Некорректный порядок блоков.');
-      out.layout[key]=[...new Set(value)];
-    }
-    // Graph roots depend on hidden-slides too, regardless of JSON property order.
-    if(!options.deferGraph&&window.RouteGraphModel)for(const key of Object.keys(out.layout))if(key==='route-links'||key.startsWith('story-links-'))out.layout[key]=window.RouteGraphModel.validate(out.layout[key],out,window.RouteGraphModel.stageFromKey(key));
-    const assets=Object.entries(input.assets||{});if(assets.length>400)throw Error('Слишком много файлов изображений.');
-    if(assets.length){out.assets={};for(const [src,dataUrl]of assets)out.assets[src]=imageTools.validate({src,dataUrl}).dataUrl;}
-    return out;
-  }
+  const {validateRecord,validateDoc}=window.PresenterEditsModel(imageTools);
   function mergedDoc() {
     if (!isManager && remotePreview) return remotePreview;
     const doc=clone(published);
@@ -127,7 +53,7 @@
   const captions = () => clone(record().captions??baseCaptions);
   function report(text) { if(statusEl)statusEl.textContent=text; }
   function persist() {
-    try { savedRevision=published.revision;localStorage.setItem(storageKey,JSON.stringify({...drafts,baseRevision:savedRevision,assets:imageTools.referenced(drafts,imageCache,published)}));report('Сохранено в этом браузере. Для остальных: «Опубликовать».'); }
+    try { savedRevision=published.revision;localStorage.setItem(storageKey,JSON.stringify({...drafts,baseRevision:savedRevision,assets:imageTools.forStorage(imageTools.referenced(drafts,imageCache,published))}));report('Сохранено в этом браузере. Для остальных: «Опубликовать».'); }
     catch (_) { report('Браузер не сохранил правки. Скачайте JSON, прежде чем закрывать страницу.'); }
     sendPreview();
   }
@@ -161,19 +87,21 @@
   }
   function connectPreview() {
     const id=sessionId();if(!id||channelSession===id||!window.BroadcastChannel)return;
-    channel?.close();channelSession=id;channel=new BroadcastChannel(`samolet-editor:${id}`);
+    channel?.close();channelSession=id;channel=new BroadcastChannel(`samolet-editor:${workspace.id}:${id}`);
     channel.onmessage=({data})=>{
       if(isManager){if(data?.type==='editor-ready')sendPreview();return;}
+      if(data?.type==='media-playback'){PresenterMediaPlayback.apply(stageEl,currentKey,data.state);return;}
       if(data?.type==='editor-preview'){
-        try{remotePreview=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;reconcile();}catch(_){/* Ignore invalid preview messages. */}
+        try{remotePreview=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;imageTools.hydrate(remotePreview||emptyDoc(),imageCache).then(reconcile);reconcile();}catch(_){/* Ignore invalid preview messages. */}
       }
     };
     if(!isManager)channel.postMessage({type:'editor-ready'});
   }
-  function sendPreview(){connectPreview();if(isManager)channel?.postMessage({type:'editor-preview',doc:previewEnabled?imageTools.withData(mergedDoc(),imageCache):null});}
+  function sendPreview(){connectPreview();if(isManager){channel?.postMessage({type:'editor-preview',doc:previewEnabled?imageTools.withData(mergedDoc(),imageCache,true):null});sendMediaState();}}
+  function sendMediaState(){if(!isManager)return;for(const video of stageEl.querySelectorAll('video[data-editor-media-src]')){const state=PresenterMediaPlayback.state(stageEl,currentKey,video);if(state)channel?.postMessage({type:'media-playback',state});}}
   function getKey() {
     const story=stageEl.querySelector('[data-scene]');if(!story)return '';
-    const hero=story.querySelector('.scene-frame>img');if(hero)hero.dataset.editorOriginalSrc ||= hero.getAttribute('src');
+    const hero=story.querySelector('.scene-frame>img,.scene-frame>video');if(hero)hero.dataset.editorOriginalSrc ||= hero.getAttribute('src');
     return JSON.stringify([story.dataset.project,story.dataset.scene,currentEdition,currentLiving,currentAccent,hero?.dataset.editorOriginalSrc||'']);
   }
   function collectFields(fresh=false) {
@@ -337,7 +265,7 @@
       if(isManager)window.PresenterSlideController?.apply(doc);
       if(isManager)window.PresenterRouteGraph?.apply(doc);
       const key=getKey();if(!key)return;
-      const nextFrame=stageEl.querySelector('.scene-frame,.presentation-canvas'),nextImage=nextFrame?.querySelector(':scope>img');
+      const nextFrame=stageEl.querySelector('.scene-frame,.presentation-canvas'),nextImage=stageEl.querySelector('.scene-frame>img,.scene-frame>video')||nextFrame?.querySelector(':scope>img,:scope>video');
       if(key!==currentKey||nextFrame!==frameEl||nextImage!==imageEl){
         for(const desc of fields.values())if(desc.node.isConnected&&desc.node.textContent===desc.applied)desc.node.textContent=desc.original;
         currentKey=key;frameEl=nextFrame;imageEl=nextImage;canvas=undefined;fields=new Map();selected=undefined;selectedBlock=undefined;textBounds.clear();
@@ -357,10 +285,9 @@
         knowledge.hidden=!enabled&&!proof.textContent.trim()&&document.getElementById('cue-sources').hidden;
       }
       for(const target of imageTools.targets(stageEl)){
-        const image=value.images[target.id],src=image?(imageCache.get(image.src)||image.src):target.node.dataset.editorOriginalSrc;
-        if(target.node.getAttribute('src')!==src)target.node.setAttribute('src',src);
-        target.node.style.objectFit=image?.fit||target.node.dataset.editorOriginalFit;
+        const media=imageTools.apply(target,value.images[target.id],imageCache);if(target.id==='hero')imageEl=media;
       }
+      PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});}});
       renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();
       if(enabled&&selected?.field)fields.get(selected.field)?.node.classList.add('editor-selected');
       if(enabled&&selected?.caption)[...stageEl.querySelectorAll('[data-editor-caption]')].find(n=>n.dataset.editorCaption===selected.caption)?.classList.add('editor-selected');
@@ -483,7 +410,7 @@
       const inputs=[...body.querySelectorAll('[data-answer-slot]')];
       for(const input of inputs){const text=input.value.trim();if(mode==='question'&&!text)throw Error('Заполните ответы или удалите пустую строку.');value.fields['choice-'+input.dataset.answerSlot]=text;value.fields['next-'+input.dataset.answerSlot]=body.querySelector('[data-next-slot="'+input.dataset.answerSlot+'"]').value;value.fields['transport-'+input.dataset.answerSlot]=body.querySelector('[data-transport-slot="'+input.dataset.answerSlot+'"]')?.value||'';}
       const doc=emptyDoc();doc.scenes[definitionKey]=value;const validated=validateDoc(doc).scenes[definitionKey];
-      const full=mergedDoc();full.scenes[definitionKey]=validated;const number=window.PresenterSlideController.stage(),key=window.RouteGraphModel.key(number);let links=full.layout[key]||window.RouteGraphModel.defaults(full,number);const formerAnswers=links.filter(line=>line.startsWith(id+'|')&&line.split('|')[2].startsWith('answer'));links=links.filter(line=>!formerAnswers.includes(line));if(id==='U07'&&isInfrastructureStory(id)&&mode!=='question')links.push(...formerAnswers.map(line=>line.split('|').slice(0,2).join('|')+'|detail'));if(mode==='question')for(const input of inputs){const slot=input.dataset.answerSlot,target=value.fields['next-'+slot],transport=value.fields['transport-'+slot];if(target){links.push(id+'|'+target+'|answer'+slot);if(id==='U05'&&transport){links=links.filter(line=>!(line.startsWith(id+'|')&&line.endsWith('|'+transport)));links.push(id+'|'+target+'|'+transport);}}}for(const line of [...links]){const target=line.split('|')[1];if(line.split('|')[2].startsWith('answer')&&target!==window.RouteGraphModel.definition(full,number).exit&&!links.some(edge=>edge.startsWith(target+'|')))links.push(target+'|'+(number===4&&target!=='U06'?'U06':window.RouteGraphModel.definition(full,number).exit)+'|any');}links=[...new Set(links)];full.layout[key]=links;validateDoc(full);changeMany([['scenes',definitionKey,validated],['layout',key,links]]);
+      const full=mergedDoc();full.scenes[definitionKey]=validated;const number=window.PresenterSlideController.stage(),key=window.RouteGraphModel.key(number);let links=full.layout[key]||window.RouteGraphModel.defaults(full,number);const formerAnswers=links.filter(line=>line.startsWith(id+'|')&&line.split('|')[2].startsWith('answer'));links=links.filter(line=>!formerAnswers.includes(line));const nextAnswerTargets=new Set(mode==='question'?inputs.map(input=>value.fields['next-'+input.dataset.answerSlot]).filter(Boolean):[]);links.push(...formerAnswers.filter(line=>!nextAnswerTargets.has(line.split('|')[1])).map(line=>line.split('|').slice(0,2).join('|')+'|detail'));if(mode==='question')for(const input of inputs){const slot=input.dataset.answerSlot,target=value.fields['next-'+slot],transport=value.fields['transport-'+slot];if(target){links.push(id+'|'+target+'|answer'+slot);if(id==='U05'&&transport){links=links.filter(line=>!(line.startsWith(id+'|')&&line.endsWith('|'+transport)));links.push(id+'|'+target+'|'+transport);}}}for(const line of [...links]){const target=line.split('|')[1];if(line.split('|')[2].startsWith('answer')&&target!==window.RouteGraphModel.definition(full,number).exit&&!links.some(edge=>edge.startsWith(target+'|')))links.push(target+'|'+(number===4&&target!=='U06'?'U06':window.RouteGraphModel.definition(full,number).exit)+'|any');}links=[...new Set(links)];full.layout[key]=links;validateDoc(full);changeMany([['scenes',definitionKey,validated],['layout',key,links]]);
     };
     const dialog=modal('Тип экрана и варианты показа',body=>{
       body.append(element('p',{},'Вопрос и ответы видит менеджер. Для каждого ответа можно отдельно изменить картинку, тексты и плашки.'));
@@ -526,6 +453,7 @@
   }
   function pointerDown(event){
     if(!enabled||event.button!==0||inlineEdit)return;
+    if(tool==='select'&&event.target.closest('video'))return;
     const native=event.target.closest('[data-editor-field],[data-editor-caption]');
     if(tool==='select'&&native){
       event.preventDefault();event.stopPropagation();selectNative(native);
@@ -573,8 +501,8 @@
   }
   async function publishGitHub(){
     if(!Object.keys(drafts.scenes).length&&!Object.keys(drafts.layout).length){report('Нет неопубликованных правок.');return;}
-    modal('Опубликовать правки для всех',body=>{
-      body.append(element('p',{},'Опубликуется целиком текущий вариант презентации: тексты, картинки, плашки и их расположение. Он заменит предыдущую опубликованную версию. Ответы клиента и заметки встречи не публикуются.'));
+    modal('Опубликовать: '+workspace.title,body=>{
+      body.append(element('p',{},'Опубликуется текущий вариант этой рабочей копии: тексты, медиа, плашки и их расположение. Другие копии не изменятся. Ответы клиента и заметки встречи не публикуются.'));
       body.append(element('label',{},'GitHub-токен: Contents → Read and write для sales-presenter-demo'));
       body.append(element('input',{type:'password',autocomplete:'off','aria-label':'GitHub-токен',placeholder:'github_pat_… или ghp_…'}));
       body.append(element('p',{},'Вставьте полное значение токена, не его название или ссылку. Код 8378 открывает редактор и не дает доступа к GitHub.'));
@@ -583,23 +511,20 @@
       const input=body.querySelector('input'),token=input.value.trim();if(!token)throw Error('Нужен токен GitHub. Код 8378 только открывает инструменты.');
       if(token==='8378')throw Error('8378 — код редактора. Для публикации нужно полное значение GitHub-токена. Локальные правки сохранены.');
       status.textContent='Проверяем актуальную версию в GitHub…';
-      const url='https://api.github.com/repos/Evgenii42/sales-presenter-demo/contents/presentation-edits.json';
+      if(!workspace.valid)throw Error('Неизвестная рабочая копия. Откройте одну из трех рабочих ссылок.');
+      const url=workspace.apiPath;
       const headers={Accept:'application/vnd.github+json',Authorization:`Bearer ${token}`,'X-GitHub-Api-Version':'2022-11-28'};
       try{
         const response=await fetch(url+'?ref=main',{headers,cache:'no-store'});
         if(!response.ok)throw Error(response.status===401?'GitHub: 401. Токен не принят. Вставьте полное значение токена; если оно уже полное, перевыпустите токен в настройках GitHub. Локальные правки сохранены.':`GitHub: ${response.status}. Проверьте токен и доступ к репозиторию.`);
-        const file=await response.json();
+        const file=await response.json();const remote=validateDoc(PresenterWorkspaceGitHub.decode(file));if(remote.revision!==published.revision&&!PresenterMerge.equal(PresenterMerge.payload(remote),PresenterMerge.payload(published)))throw Error('Эта рабочая копия изменилась после открытия. Локальный черновик сохранен. Скачайте его и загрузите свежую версию перед объединением.');
         const latest=validateDoc(mergedDoc());
         latest.revision=crypto.randomUUID();latest.updatedAt=new Date().toISOString();
         const encoded=new TextEncoder().encode(JSON.stringify(latest,null,2));let binary='';for(const byte of encoded)binary+=String.fromCharCode(byte);
         if(encoded.byteLength>900000)throw Error('Файл правок больше 900 КБ. Скачайте JSON и сократите тексты или количество фигур перед публикацией.');
-        await imageTools.publish(latest,imageCache,url.slice(0,url.lastIndexOf('/')),headers,text=>{status.textContent=text;});
+        await imageTools.publish(latest,imageCache,workspace.contentsRoot,headers,text=>{status.textContent=text;});
         const putSnapshot=sha=>fetch(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Publish current presentation snapshot',content:btoa(binary),sha,branch:'main'})});
         let put=await putSnapshot(file.sha);
-        if(put.status===409){
-          const current=await fetch(url+'?ref=main',{headers,cache:'no-store'});
-          if(current.ok)put=await putSnapshot((await current.json()).sha);
-        }
         if(!put.ok)throw Error(put.status===409?'Версия в GitHub изменилась. Повторите публикацию: чужие правки не перезаписаны. Загруженные картинки останутся в репозитории.':put.status===401?'GitHub: 401. Токен не принят. Проверьте полное значение или перевыпустите его. Локальные правки сохранены.':`GitHub: ${put.status}. Публикация не выполнена. Загруженные картинки можно использовать при повторе.`);
         published=validateDoc(latest);drafts={scenes:{},layout:{}};histories=[];redos=[];persist();reconcile();report('Текущая версия опубликована. В других окнах она загрузится при обновлении страницы.');
       }finally{input.value='';}
@@ -612,51 +537,39 @@
   }
   function importJSON(){
     const input=element('input',{type:'file',accept:'.json,application/json'});
-    input.onchange=async()=>{try{const file=input.files[0];if(!file)return;if(file.size>8_000_000)throw Error('Файл больше 8 МБ.');const doc=imageTools.ingest(validateDoc(JSON.parse(await file.text())),imageCache);const before=clone(drafts),future=clone(drafts);for(const [key,value]of Object.entries(doc.scenes))future.scenes[key]={before:published.scenes[key]||null,after:value};if(Object.keys(imageTools.referenced(future,imageCache,published)).length>8)throw Error('В JSON больше 8 новых картинок. Разделите импорт на несколько пакетов.');for(const group of ['scenes','layout'])for(const [key,value]of Object.entries(doc[group]))change(group,key,value,false);histories.push(before);redos=[];report('JSON импортирован в локальный черновик. Для всех: «Опубликовать».');}catch(e){report(e.message);}};input.click();
+    input.onchange=async()=>{try{const file=input.files[0];if(!file)return;if(file.size>40_000_000)throw Error('Файл больше 40 МБ.');const doc=imageTools.ingest(validateDoc(JSON.parse(await file.text())),imageCache);await imageTools.storeAll(imageCache);const before=clone(drafts),future=clone(drafts);for(const [key,value]of Object.entries(doc.scenes))future.scenes[key]={before:published.scenes[key]||null,after:value};imageTools.checkPending(imageTools.referenced(future,imageCache,published));for(const group of ['scenes','layout'])for(const [key,value]of Object.entries(doc[group]))change(group,key,value,false);histories.push(before);redos=[];report('JSON импортирован в локальный черновик. Для всех: «Опубликовать».');}catch(e){report(e.message);}};input.click();
   }
   function replaceImage(){
-    const targets=imageTools.targets(stageEl);if(!targets.length){report('На этом кадре нет картинки для замены.');return;}
+    const targets=imageTools.targets(stageEl);if(!targets.length){report('На этом кадре нет медиа для замены.');return;}
     const editingKey=currentKey;let picked,preparing=false,reset=false,preparationError=false;
-    const dialog=modal('Заменить картинку',body=>{
-      const targetLabel=element('label',{},'Какую картинку изменить'),target=element('select',{'aria-label':'Картинка на слайде'});
-      targets.forEach(t=>target.append(new Option(t.label,t.id)));body.append(targetLabel,target);
-      const preview=element('img',{class:'editor-image-preview',alt:'Предпросмотр картинки'});body.append(preview);
-      const libraryLabel=element('label',{},'Из библиотеки презентации'),library=element('select',{'aria-label':'Библиотека изображений'});
-      library.append(new Option('Выберите картинку',''));imageTools.library(mergedDoc()).forEach(item=>library.append(new Option(item.label,item.src)));body.append(libraryLabel,library);
-      const fileLabel=element('label',{},'Или загрузить с компьютера'),file=element('input',{type:'file',accept:'image/jpeg,image/png,image/webp','aria-label':'Загрузить картинку'});body.append(fileLabel,file);
-      const fitLabel=element('label',{},'Как показывать картинку'),fit=element('select',{'aria-label':'Размещение картинки'});fit.append(new Option('Заполнить кадр','cover'),new Option('Показать целиком','contain'));body.append(fitLabel,fit);
+    const dialog=modal('Картинка или видео',body=>{
+      const target=element('select',{'aria-label':'Медиа на слайде'});targets.forEach(t=>target.append(new Option(t.label,t.id)));body.append(element('label',{},'Что изменить'),target);
+      let preview=element('img',{class:'editor-image-preview',alt:'Предпросмотр медиа'});body.append(preview);
+      const library=element('select',{'aria-label':'Библиотека медиа'});library.append(new Option('Выберите медиа',''));imageTools.library(mergedDoc()).forEach(item=>library.append(new Option(item.label,item.src)));body.append(element('label',{},'Из библиотеки презентации'),library);
+      const file=element('input',{type:'file',accept:'image/jpeg,image/png,image/webp,video/webm','aria-label':'Загрузить медиа'});body.append(element('label',{},'Или загрузить изображение / WebM с компьютера'),file);
+      const fit=element('select',{'aria-label':'Размещение медиа'});fit.append(new Option('Заполнить кадр','cover'),new Option('Показать целиком','contain'));body.append(element('label',{},'Размещение'),fit);
+      const videoOptions=element('div',{class:'editor-video-options'}),muted=element('input',{type:'checkbox','aria-label':'Без звука'}),loop=element('input',{type:'checkbox','aria-label':'Повторять видео'});muted.checked=true;
+      for(const[input,text]of [[muted,'Без звука'],[loop,'Повторять видео']]){const label=element('label');label.append(input,document.createTextNode(text));videoOptions.append(label);}body.append(videoOptions);
       const keepLabel=element('label',{class:'editor-keep-drawings'}),keep=element('input',{type:'checkbox','aria-label':'Сохранить рисунки'});keepLabel.append(keep,document.createTextNode('Сохранить фигуры, стрелки и свободный текст'));body.append(keepLabel);
-      body.append(element('p',{},'Плашки останутся. Проверьте, подходят ли их тексты к новой картинке. Загружаемые файлы оптимизируются для веба, исходник на ПК не меняется.'));
-      const progress=element('p',{role:'status'}),restore=element('button',{type:'button',class:'secondary'},'Вернуть исходную картинку');body.append(progress,restore);
+      body.append(element('p',{},'Изображения сохраняются в WebP. Видео WebM: до 20 МБ; до публикации не больше 24 МБ новых файлов. Плашки останутся; проверьте, подходят ли они новому содержанию.'));
+      const progress=element('p',{role:'status'}),restore=element('button',{type:'button',class:'secondary'},'Вернуть исходное медиа');body.append(progress,restore);
       const current=()=>targets.find(t=>t.id===target.value);
-      const show=()=>{const image=record().images[target.value];preview.src=imageCache.get(image?.src)||image?.src||current().node.dataset.editorOriginalSrc;fit.value=image?.fit||getComputedStyle(current().node).objectFit||'cover';preview.style.objectFit=fit.value;picked=undefined;reset=false;preparationError=false;library.value='';file.value='';};
+      const display=(src,video=false)=>{const tag=video?'VIDEO':'IMG';if(preview.tagName!==tag){const next=element(tag.toLowerCase(),{class:'editor-image-preview'});if(preview.tagName==='VIDEO')preview.pause();preview.replaceWith(next);preview=next;}if(video){preview.controls=true;preview.muted=muted.checked;preview.loop=loop.checked;preview.playsInline=true;}preview.src=src;preview.style.objectFit=fit.value;videoOptions.hidden=!video;};
+      const show=()=>{const image=record().images[target.value];fit.value=image?.fit||getComputedStyle(current().node).objectFit||'cover';muted.checked=image?.muted!==false;loop.checked=Boolean(image?.loop);display(imageCache.get(image?.src)||image?.src||current().node.dataset.editorOriginalSrc,image?.kind==='video');picked=undefined;reset=false;preparationError=false;library.value='';file.value='';};
       target.onchange=()=>{show();dialog.querySelector('.dialog-actions .primary').disabled=false;progress.textContent='';};
-      library.onchange=()=>{if(!library.value)return;picked={src:library.value,fit:fit.value};reset=false;preparationError=false;dialog.querySelector('.dialog-actions .primary').disabled=false;preview.src=imageCache.get(picked.src)||picked.src;file.value='';progress.textContent='';};
-      fit.onchange=()=>preview.style.objectFit=fit.value;
-      file.onchange=async()=>{
-        if(!file.files[0])return;preparing=true;preparationError=false;target.disabled=library.disabled=file.disabled=true;progress.textContent='Подготавливаем картинку…';dialog.querySelector('.dialog-actions .primary').disabled=true;
-        try{picked=await imageTools.prepare(file.files[0]);reset=false;preview.src=picked.dataUrl;library.value='';progress.textContent='Картинка подготовлена. Нажмите «Заменить».';}
-        catch(error){picked=undefined;preparationError=true;progress.textContent=error.message;}
-        finally{preparing=false;target.disabled=library.disabled=file.disabled=false;dialog.querySelector('.dialog-actions .primary').disabled=preparationError;}
-      };
-      restore.onclick=()=>{if(preparing)return;reset=true;picked=undefined;preparationError=false;dialog.querySelector('.dialog-actions .primary').disabled=false;preview.src=current().node.dataset.editorOriginalSrc;progress.textContent='Исходная картинка будет восстановлена после подтверждения.';};
-      show();
+      library.onchange=()=>{if(!library.value)return;picked=imageTools.validate({src:library.value,fit:fit.value});reset=false;preparationError=false;dialog.querySelector('.dialog-actions .primary').disabled=false;muted.checked=true;loop.checked=false;display(imageCache.get(picked.src)||picked.src,picked.kind==='video');file.value='';progress.textContent='';};
+      fit.onchange=()=>preview.style.objectFit=fit.value;muted.onchange=()=>{if(preview.tagName==='VIDEO')preview.muted=muted.checked;};loop.onchange=()=>{if(preview.tagName==='VIDEO')preview.loop=loop.checked;};
+      file.onchange=async()=>{if(!file.files[0])return;preparing=true;preparationError=false;target.disabled=library.disabled=file.disabled=true;progress.textContent='Подготавливаем медиа…';dialog.querySelector('.dialog-actions .primary').disabled=true;
+        try{picked=await imageTools.prepare(file.files[0]);reset=false;muted.checked=true;loop.checked=false;display(picked.dataUrl,picked.kind==='video');library.value='';progress.textContent='Медиа подготовлено. Нажмите «Заменить».';}
+        catch(error){picked=undefined;preparationError=true;progress.textContent=error.message;}finally{preparing=false;target.disabled=library.disabled=file.disabled=false;dialog.querySelector('.dialog-actions .primary').disabled=preparationError;}};
+      restore.onclick=()=>{if(preparing)return;reset=true;picked=undefined;preparationError=false;dialog.querySelector('.dialog-actions .primary').disabled=false;display(current().node.dataset.editorOriginalSrc);progress.textContent='Исходное медиа будет восстановлено после подтверждения.';};show();
     },body=>{
-      if(editingKey!==currentKey)throw Error('Кадр изменился. Откройте замену картинки заново.');
-      if(preparing)throw Error('Дождитесь подготовки картинки.');
-      const target=body.querySelector('[aria-label="Картинка на слайде"]').value,value=record();
-      if(reset)delete value.images[target];
-      else{
-        const image=picked||value.images[target];if(!image)throw Error('Выберите картинку из библиотеки или файл.');
-        if(image.dataUrl)imageCache.set(image.src,image.dataUrl);
-        value.images[target]={src:image.src,fit:body.querySelector('[aria-label="Размещение картинки"]').value};
-        const future=clone(drafts);future.scenes[currentKey]={before:published.scenes[currentKey]||null,after:value};
-        if(Object.keys(imageTools.referenced(future,imageCache,published)).length>8)throw Error('Можно сохранить до 8 новых картинок за один пакет. Опубликуйте текущие правки, затем продолжите.');
-      }
-      if(target==='hero'&&!body.querySelector('[aria-label="Сохранить рисунки"]').checked)value.objects=[];
-      commit(value);report('Картинка изменена в черновике. Для остальных: «Опубликовать».');
-    });
-    dialog.classList.add('editor-image-dialog');dialog.querySelector('.dialog-actions .primary').textContent='Заменить';
+      if(editingKey!==currentKey)throw Error('Кадр изменился. Откройте медиа заново.');if(preparing)throw Error('Дождитесь подготовки медиа.');
+      const target=body.querySelector('[aria-label="Медиа на слайде"]').value,value=record();
+      if(reset)delete value.images[target];else{const image=picked||value.images[target];if(!image)throw Error('Выберите медиа из библиотеки или файл.');if(image.dataUrl)imageCache.set(image.src,image.dataUrl);const media={src:image.src,fit:body.querySelector('[aria-label="Размещение медиа"]').value};if(/\.webm$/i.test(image.src))Object.assign(media,{kind:'video',muted:body.querySelector('[aria-label="Без звука"]').checked,loop:body.querySelector('[aria-label="Повторять видео"]').checked});value.images[target]=media;
+        const future=clone(drafts);future.scenes[currentKey]={before:published.scenes[currentKey]||null,after:value};imageTools.checkPending(imageTools.referenced(future,imageCache,published));}
+      if(target==='hero'&&!body.querySelector('[aria-label="Сохранить рисунки"]').checked)value.objects=[];commit(value);report('Медиа изменено в черновике. Для коллег: «Опубликовать».');
+    });dialog.classList.add('editor-image-dialog');dialog.querySelector('.dialog-actions .primary').textContent='Заменить';dialog.addEventListener('close',()=>dialog.querySelectorAll('video').forEach(video=>video.pause()));
   }
   function enable(){enabled=true;document.body.classList.add('editor-on');const knowledge=document.getElementById('knowledge-card');if(knowledge?.hidden)knowledge.open=true;toolbar.hidden=false;chooseTool('select');reconcile();report('Режим правок. Двойной щелчок по тексту; рисунки создаются на изображении. Код 8378 — переключатель прототипа, не защита доступа.');}
   function buildUI(){
@@ -667,12 +580,12 @@
     for(const [id,label]of [['select','↖ Выбрать'],['move','⠿ Блоки'],['circle','○ Круг'],['rect','□ Квадрат'],['pencil','✎ Карандаш'],['arrow','↗ Стрелка'],['text','Т Текст']]){const b=element('button',{type:'button','data-tool':id,'aria-pressed':false},label);b.onclick=()=>chooseTool(id);tools.append(b);}toolbar.append(tools);
     const objectList=element('select',{id:'editor-object-list','aria-label':'Выбрать рисунок или текст'});objectList.onchange=()=>{const id=objectList.value;chooseTool('select');if(id)selected={id};renderObjects();};toolbar.append(objectList);
     const action=(label,fn,attrs={})=>{const b=element('button',{type:'button',...attrs},label);b.onclick=fn;toolbar.append(b);return b;};
-    action('+ Слайд',createSlide);action('Удалить слайд',deleteSlide,{id:'editor-delete-slide'});action('Тексты',editSlideTexts);action('Тип экрана',configureNeeds);action('Картинка',replaceImage);action('+ Плашка',addCaption);action('Изменить текст',editSelected);action('Удалить',removeSelected);action('↶',()=>undo(),{'aria-label':'Отменить'});action('↷',()=>undo(true),{'aria-label':'Повторить'});action('↑',()=>moveSelected(-1),{'aria-label':'Переместить блок раньше'});action('↓',()=>moveSelected(1),{'aria-label':'Переместить блок позже'});
+    action('+ Слайд',createSlide);action('Удалить слайд',deleteSlide,{id:'editor-delete-slide'});action('Тексты',editSlideTexts);action('Тип экрана',configureNeeds);action('Медиа',replaceImage);action('+ Плашка',addCaption);action('Изменить текст',editSelected);action('Удалить',removeSelected);action('↶',()=>undo(),{'aria-label':'Отменить'});action('↷',()=>undo(true),{'aria-label':'Повторить'});action('↑',()=>moveSelected(-1),{'aria-label':'Переместить блок раньше'});action('↓',()=>moveSelected(1),{'aria-label':'Переместить блок позже'});
     const label=element('label',{},'Цвет'),picker=element('input',{type:'color',value:color,'aria-label':'Цвет объекта'});picker.oninput=()=>{color=picker.value;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.color=color;commit(value);}}};label.append(picker);toolbar.append(label);
     const widthLabel=element('label',{},'Линия'),width=element('input',{type:'number',min:1,max:12,value:3,'aria-label':'Толщина линии'});width.onchange=()=>{stroke=bounded(Number(width.value)||3,1,12);width.value=stroke;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.stroke=stroke;commit(value);}}};widthLabel.append(width);toolbar.append(widthLabel);
     const extra=element('details'),summary=element('summary',{},'Файл и сброс'),extraBody=element('div',{class:'editor-extra'});extra.append(summary,extraBody);
     for(const [label,fn]of [['Скачать JSON',exportJSON],['Загрузить JSON',importJSON],['Очистить правки слайда',()=>{selected=undefined;commit(emptyRecord());}],['Отбросить локальный черновик',()=>modal('Отбросить локальные правки?',body=>body.append(element('p',{},'Общая версия в GitHub останется без изменений. Сначала скачайте свой JSON, если правки еще нужны. После сброса можно обновить страницу для получения общей версии.')),()=>{histories.push(clone(drafts));redos=[];drafts={scenes:{},layout:{}};selected=undefined;persist();reconcile();report('Локальный черновик отброшен. Обновите страницу, чтобы получить последнюю общую версию.');})],['Показ правок клиенту: вкл.',()=>{previewEnabled=!previewEnabled;toggle.textContent=`Показ правок клиенту: ${previewEnabled?'вкл.':'выкл.'}`;sendPreview();}]]){const b=element('button',{type:'button'},label);b.onclick=fn;extraBody.append(b);if(label.startsWith('Показ'))var toggle=b;}const previous=element('button',{id:'editor-previous',type:'button',hidden:!localStorage.getItem(storageKey+'.previous')},'Скачать предыдущий черновик');previous.onclick=exportPreviousDraft;extraBody.append(previous);toolbar.append(extra);
-    action('Опубликовать',publishGitHub,{class:'editor-publish'});action('Готово',()=>{inlineEdit?.blur();enabled=false;toolbar.hidden=true;document.body.classList.remove('editor-on');selected=undefined;reconcile();});
+    const scope=element('span',{class:'workspace-badge'},workspace.title);toolbar.append(scope);const copies=element('a',{href:'workspaces.html',target:'_blank',rel:'noopener noreferrer',class:'workspace-link'},'Рабочие копии ↗');toolbar.append(copies);action('Опубликовать',publishGitHub,{class:'editor-publish'});action('Готово',()=>{inlineEdit?.blur();enabled=false;toolbar.hidden=true;document.body.classList.remove('editor-on');selected=undefined;reconcile();});
     statusEl=element('div',{class:'editor-status',role:'status','aria-live':'polite'});toolbar.append(statusEl);document.body.append(toolbar);
     document.addEventListener('pointerdown',pointerDown,true);document.addEventListener('pointermove',pointerMove);document.addEventListener('pointerup',pointerUp);document.addEventListener('pointercancel',event=>{drawing=undefined;captionDrag=undefined;reconcile();renderObjects();});
     document.addEventListener('dblclick',event=>{if(!enabled||tool!=='select')return;const native=event.target.closest('[data-editor-field],[data-editor-caption]');if(native){event.preventDefault();event.stopPropagation();editNative(native);}else if(event.target.closest('[data-object]'))editSelected();},true);
@@ -691,8 +604,9 @@
       }
       if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='z'){event.preventDefault();undo(event.shiftKey);}if(['Delete','Backspace'].includes(event.key)){event.preventDefault();removeSelected();}if(event.key==='Escape'){selected=undefined;selectedBlock=undefined;chooseTool('select');}});
   }
+  document.addEventListener('presenter:media-error',event=>report(event.detail));
   if(isManager){
-    try{const saved=JSON.parse(localStorage.getItem(storageKey)||localStorage.getItem('samolet.presenter.edits.v1')||'null');if(saved){savedRevision=saved.baseRevision;for(const [src,dataUrl]of Object.entries(saved.assets||{}))imageCache.set(src,imageTools.validate({src,dataUrl}).dataUrl);for(const group of ['scenes','layout'])for(const [key,entry]of Object.entries(saved[group]||{})){const normalized={};for(const side of ['before','after']){if(entry[side]===null)normalized[side]=null;else{const doc=emptyDoc();doc[group][key]=entry[side];normalized[side]=imageTools.ingest(validateDoc(doc,{deferGraph:true}),imageCache)[group][key];}}drafts[group][key]=normalized;}}}catch(_){drafts={scenes:{},layout:{}};imageCache.clear();}
+    try{const saved=JSON.parse(localStorage.getItem(storageKey)||(workspace.id==='final'?localStorage.getItem('samolet.presenter.edits.v1'):null)||'null');if(saved){savedRevision=saved.baseRevision;for(const [src,dataUrl]of Object.entries(saved.assets||{}))imageCache.set(src,imageTools.validate({src,dataUrl}).dataUrl);for(const group of ['scenes','layout'])for(const [key,entry]of Object.entries(saved[group]||{})){const normalized={};for(const side of ['before','after']){if(entry[side]===null)normalized[side]=null;else{const doc=emptyDoc();doc[group][key]=entry[side];normalized[side]=imageTools.ingest(validateDoc(doc,{deferGraph:true}),imageCache)[group][key];}}drafts[group][key]=normalized;}}}catch(_){drafts={scenes:{},layout:{}};imageCache.clear();}
     buildUI();
     document.getElementById('knowledge-add')?.addEventListener('click',()=>{
       if(!enabled)return;
@@ -706,12 +620,12 @@
   }
   async function loadPublished(){
     try{
-      const local=await fetch(`presentation-edits.json?v=${showRelease}`,{cache:'no-store'});
+      const local=await fetch(`${workspace.path}?v=${showRelease}`,{cache:'no-store'});
       if(!local.ok)throw Error('Нет опубликованной презентации.');
       let doc=await local.json();
       if(!local.headers.get('X-Presenter-Test-Fixture')&&!( !isManager&&remotePreview)){
         try{
-          const response=await fetch('https://api.github.com/repos/Evgenii42/sales-presenter-demo/contents/presentation-edits.json?ref=main',{cache:'no-store',headers:{Accept:'application/vnd.github+json'}});
+          const response=await fetch(workspace.apiPath+'?ref=main',{cache:'no-store',headers:{Accept:'application/vnd.github+json'}});
           if(response.ok){const file=await response.json();const bytes=Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0));doc=JSON.parse(new TextDecoder().decode(bytes));}
           else report('Показана версия сайта. GitHub временно не отдал более свежую публикацию.');
         }catch(_){report('Показана сохраненная версия сайта.');}
@@ -721,9 +635,9 @@
         localStorage.setItem(storageKey+'.previous',JSON.stringify(imageTools.withData(mergedDoc(),imageCache)));
         drafts={scenes:{},layout:{}};histories=[];redos=[];archived=true;
       }
-      published=next;if(archived){document.getElementById('editor-previous').hidden=false;persist();report('Загружена последняя публикация. Предыдущий черновик можно скачать в меню «Файл и сброс».');}reconcile();sendPreview();
+      published=next;await imageTools.hydrate(mergedDoc(),imageCache);if(archived){document.getElementById('editor-previous').hidden=false;persist();report('Загружена последняя публикация. Предыдущий черновик можно скачать в меню «Файл и сброс».');}reconcile();sendPreview();
     }catch(_){report('Публикация не загрузилась. Локальный черновик сохранен.');reconcile();}
-    finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=false;}
+    finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=!workspace.valid;}
   }
   if(isManager)window.PresenterGraphEditor={
     enabled:()=>enabled,

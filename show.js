@@ -256,6 +256,7 @@ function renderScene(id, project = demoProject, living = "", approximate = false
   const sharedSlide=(id === "P01" || id === "P02" || scene.custom || isProjectOverview(id, edition, project) || transportStory || infrastructureStory) && edition === "brand";
   document.body.classList.toggle("shared-slide",sharedSlide);
   stage.classList.toggle("shared-slide-viewport",sharedSlide);
+  stage.querySelectorAll('video').forEach(video=>video.pause());
   stage.innerHTML = `${sharedSlide ? '<div class="presentation-surface">' : ''}<article class="story eco-story${id === "P01" ? " company-cover" : ""}${sharedSlide ? " presentation-canvas" : ""}${isProjectOverview(id, edition, project) ? " project-overview" : ""}${transportStory ? " transport-story" : ""}${infrastructureStory ? " infrastructure-story" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>
     <header class="story-block scene-heading" data-anchor="intro">
       ${sharedSlide ? '<img class="slide-brand" src="media/ui/brand-full.svg" alt="Самолет" width="230" height="36">' : ''}
@@ -451,7 +452,7 @@ if (location.protocol === "file:") {
       import(`./network.js?v=${showRelease}`).then(({ startNetworkClient }) => startNetworkClient(session))
         .catch(() => showClientMessage("Не удалось подключиться к показу. Обновите страницу."));
     } else {
-      startLocalClient(new BroadcastChannel(`eco-bunino:${session}`));
+      startLocalClient(new BroadcastChannel(`eco-bunino:${PresenterWorkspace.id}:${session}`));
     }
   }
 }

@@ -52,8 +52,8 @@ fs.mkdirSync(results,{recursive:true});
   check('Manager guidance never enters the client interface',!await client.locator('body').innerText().then(text=>text.includes(privateProof))&&await client.locator('#cue,textarea').count()===0);
   await page.locator('#editor-entry').click();await page.getByRole('textbox',{name:'Код редактирования'}).fill('8378');
   await page.locator('.editor-dialog').getByRole('button',{name:'Продолжить'}).click();
-  await page.locator('.editor-toolbar').getByRole('button',{name:'Картинка',exact:true}).click();
-  const options=page.locator('.editor-image-dialog').getByRole('combobox',{name:'Библиотека изображений'}).locator('option');
+  await page.locator('.editor-toolbar').getByRole('button',{name:'Медиа',exact:true}).click();
+  const options=page.locator('.editor-image-dialog').getByRole('combobox',{name:'Библиотека медиа'}).locator('option');
   check('All supplied WebP photos are available to the editor',await options.evaluateAll(items=>items.filter(item=>item.value.startsWith('media/brand/')).length===66));
   check('No runtime errors',errors.length===0);
  }finally{

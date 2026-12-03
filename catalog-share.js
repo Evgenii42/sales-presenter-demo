@@ -1,7 +1,7 @@
 const catalogFrameWait = 6500;
 
 function catalogVideoChannel(session) {
-  return new BroadcastChannel(`presenter-video:${session}`);
+  return new BroadcastChannel(`presenter-video:${window.PresenterWorkspace?.id||'final'}:${session}`);
 }
 
 function startCatalogPublisher(session) {

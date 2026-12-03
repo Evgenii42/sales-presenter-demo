@@ -1,0 +1,118 @@
+{
+  "version": "0.27.0",
+  "suiteCoverage": 29,
+  "singleFullNpmExitZero": false,
+  "explanation": "The full command passed suites 1-6 and stopped at an old image-button label. The corrected image suite passed separately; suites 8-28 passed in one bounded sequential runner, and suite 29 passed after the final video changes. No claim of one uninterrupted npm test exit 0.",
+  "firstSix": [
+    "brand-data",
+    "prototype",
+    "layout",
+    "editor",
+    "editor-publish",
+    "editor-edge"
+  ],
+  "remaining": [
+    {
+      "file": "tests/brand-content.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/zhanna-story.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/brand-visual-audit.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/zhanna-reference-ui.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/shared-slide.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/caption-placement.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/needs-dialog.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/slide-editor.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/slide-choices.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/moscow-map.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/company-scale.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/project-overview.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/route-graph.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/story-authoring.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/empty-authoring.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/authoring-stages.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/authored-branch-entry.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/infrastructure-stage.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/following-stages.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/workspace-merge.cjs",
+      "exitCode": 0
+    },
+    {
+      "file": "tests/workspaces.cjs",
+      "exitCode": 0
+    }
+  ],
+  "imagesChecks": 27,
+  "mergeChecks": 15,
+  "workspacesChecks": 21,
+  "videoChecks": 21,
+  "openSpec": {
+    "passed": 26,
+    "failed": 0
+  },
+  "visualStates": 290,
+  "modelReview": {
+    "first": "Gemma local",
+    "design": 92,
+    "workspaceCode": 92,
+    "mediaCode": 88,
+    "togetherUsed": false
+  },
+  "githubWriteTests": "mocked; no test writes to published documents",
+  "publicDeployment": "pending separate verification"
+}
