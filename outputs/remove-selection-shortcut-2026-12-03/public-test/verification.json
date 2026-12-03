@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "name": "Custom branch is offered beside native travel choices",
+      "ok": true
+    },
+    {
+      "name": "Clicking a conditioned choice node enters its screen",
+      "ok": true
+    },
+    {
+      "name": "Client receives the screen without manager branch controls",
+      "ok": true
+    },
+    {
+      "name": "Selecting a custom travel choice stays on the opening until start",
+      "ok": true
+    },
+    {
+      "name": "Start follows the custom branch and reaches its shared continuation",
+      "ok": true
+    },
+    {
+      "name": "Selected story action resolves a choice node instead of treating it as a slide",
+      "ok": true
+    },
+    {
+      "name": "An arbitrary branch works without inventing a transport mode",
+      "ok": true
+    },
+    {
+      "name": "A native choice clears a previous custom choice",
+      "ok": true
+    },
+    {
+      "name": "Renaming a graph choice refreshes its travel button immediately",
+      "ok": true
+    },
+    {
+      "name": "Graph navigation works while the editor is enabled",
+      "ok": true
+    },
+    {
+      "name": "Reload preserves the authored choice and its new label",
+      "ok": true
+    },
+    {
+      "name": "Reload restores the actual custom route",
+      "ok": true
+    },
+    {
+      "name": "An unconditional choice node starts without requiring a native travel answer",
+      "ok": true
+    },
+    {
+      "name": "Selection shortcut is removed",
+      "ok": true
+    },
+    {
+      "name": "Regular final apartment selection still opens",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
