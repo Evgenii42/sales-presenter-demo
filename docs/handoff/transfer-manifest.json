@@ -1898,7 +1898,7 @@
     {
       "file": "openspec/changes/universal-story-authoring/tasks.md",
       "bytes": 1104,
-      "sha256": "30e4521f89b984b2b2a64a4a74b23cd99050fb56d1c13cf09c892a7beb441773"
+      "sha256": "2cfc5e66c9d5ac8274eff44d086f6cf4a73be87659ec5ba445c6637dc0bf4a2b"
     },
     {
       "file": "openspec/changes/visual-prototype-editor/.openspec.yaml",
@@ -14972,8 +14972,8 @@
     },
     {
       "file": "outputs/universal-authoring-2026-12-03/REPORT.md",
-      "bytes": 11627,
-      "sha256": "bfc7ea9f3be8e9983e0f9889a12285d727cad677ebded2132e0d218ec50c7b9b"
+      "bytes": 12367,
+      "sha256": "abcc858628b056d564ca8cbecb8cf39a61e6bfc9a1d11f903f932f9392462664"
     },
     {
       "file": "outputs/universal-authoring-2026-12-03/authoring-client.png",
@@ -14994,6 +14994,11 @@
       "file": "outputs/universal-authoring-2026-12-03/authoring-stages-verification.json",
       "bytes": 4369,
       "sha256": "30eac508ef02d168f39a636d4597818dbe13d6752eb4041ac91c5fe22cb76cd0"
+    },
+    {
+      "file": "outputs/universal-authoring-2026-12-03/deployment.json",
+      "bytes": 3468,
+      "sha256": "c3d1b99d8b05ac9e80353b3464ab64fa4bd4029cb9920bbb4031333f19f71623"
     },
     {
       "file": "outputs/universal-authoring-2026-12-03/editor-regression-fixed.json",
@@ -15069,6 +15074,16 @@
       "file": "outputs/universal-authoring-2026-12-03/openspec-v024.txt",
       "bytes": 1657,
       "sha256": "b27fce51f90112370008cc796a212ccd62bcd8def3e31376b6a2efc450500280"
+    },
+    {
+      "file": "outputs/universal-authoring-2026-12-03/public-test/verification.json",
+      "bytes": 1108,
+      "sha256": "6ead7915c1d2def63e0e340a2046e5f6daab3b93fb4f0f7a41a1b502c21c01c5"
+    },
+    {
+      "file": "outputs/universal-authoring-2026-12-03/public-test/walking.png",
+      "bytes": 130566,
+      "sha256": "04c7d828bdd77ab3952d6b2eb2172671bf0cc3cee7ef094d2addd6603eee46e5"
     },
     {
       "file": "outputs/universal-authoring-2026-12-03/regression-initial.txt",
@@ -15147,8 +15162,8 @@
     },
     {
       "file": "outputs/universal-authoring-2026-12-03/verification.json",
-      "bytes": 3488,
-      "sha256": "259d973dd17ff9da36b379d7beab6dd782a09e2036125e3ad334652775fbf9d0"
+      "bytes": 3621,
+      "sha256": "18e647a3487d5d80d904de104d677743547c92e046f140246fba541f04644973"
     },
     {
       "file": "outputs/universal-story-v01/План пилота.xlsx",
@@ -15653,5 +15668,5 @@
     "public"
   ],
   "note": "No credentials, weights, binaries, caches or installed dependencies copied. Original user Desktop/Downloads source folders are not copied; working media and archived outputs are included.",
-  "checksum_note": "Repository files excluding this manifest; UTF-8 text LF normalized, binaries preserved. Updated for v0.24.0."
+  "checksum_note": "Repository files excluding this manifest; UTF-8 text LF normalized, binaries preserved. Updated for verified v0.24.0 including public deployment evidence."
 }
