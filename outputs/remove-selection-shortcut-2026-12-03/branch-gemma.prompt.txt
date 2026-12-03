@@ -1,0 +1,130 @@
+Локальное Gemma ревью исправления воспроизведенного бага. Схема stage4: U05 -> N-UUID с условием pd, N -> C-UUID с pd, C -> U06 any; существующие auto/mt цепочки сохранены. Раньше click N при неизвестном транспорте оставлял U05. Другая ошибка: выбранная история вызывала go(N), но N не является клиентским экраном. Теперь перед разрешением N устанавливается допустимый режим, N разрешается через граф. Дополнительные N/C-ветки видны рядом с нативными travel choices; явный ручной выбор ведет по своей связи через Next, очищается при нативном ответе и проверяется на совпадение режима/ответа и наличие ребра. Ручные выборы только в памяти встречи, не публикуются. Переименование должно обновлять подпись кнопки. activeAuthoringDoc инициализирован до пользовательских действий и restart. Проверь конкретные ошибки этого diff, не оценивай маркетинговый контент. Верни короткий JSON score_100 и findings.
+diff --git a/outputs/eco-bunino-hugo/static/manager.js b/outputs/eco-bunino-hugo/static/manager.js
+index 0d515c9..056ff94 100644
+--- a/outputs/eco-bunino-hugo/static/manager.js
++++ b/outputs/eco-bunino-hugo/static/manager.js
+@@ -263,7 +263,7 @@ function startManager(session, send) {
+     inStage:id=>stageForScene(id)?.number===stageForScene(currentScene)?.number,
+     answer:id=>visualContexts[id]?.[(accents.get(sceneKey(id))||0)-1]?accents.get(sceneKey(id))||0:0,
+     active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)))),
+-    selectMode(mode){byId('lead-transport').value=mode;accents.set('U05',mode==='auto'?2:1);},
++    selectMode(mode){if(!['auto','mt','pd'].includes(mode))return;byId('lead-transport').value=mode;const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{},slot=Object.keys(fields).find(key=>key.startsWith('transport-')&&fields[key]===mode);accents.set('U05',slot?Number(slot.slice(10)):mode==='auto'?2:mode==='mt'?1:0);},
+     navigate:id=>go(id), changed(){if(route?.length)show(true);}
+   });
+   let order = managerStory.main;
+@@ -481,10 +481,10 @@ function startManager(session, send) {
+     const box = byId("branch-options");
+     const transport = id === "U05" && visualContexts.U05[accents.get(id) - 1]?.branch;
+     if (isTransportStory(id)) {
+-      const choices = id === "U05" && transport ? routeGraph.targets(id).filter(target=>!["U06","U07"].includes(target)) : [];
++      const choices = id === "U05" && (transport||routeGraph.selection(id)) ? routeGraph.targets(id).filter(target=>!["U06","U07"].includes(target)) : [];
+       box.replaceChildren();box.hidden=!choices.length;
+       if(choices.length){const heading=document.createElement('p');heading.className='eyebrow';heading.textContent='Выбранная история';box.append(heading);}
+-      for(const target of choices){const button=document.createElement('button');button.type='button';button.className='branch-option';button.dataset.branch=target.split('.')[0];button.dataset.routeTopic=target;button.textContent=Object.values(brandManagerContent.branchOutlines).flat().find(item=>item.scene===target)?.title||brandContent.scenes[target]?.title;button.onclick=()=>go(target);box.append(button);}
++      for(const target of choices){const button=document.createElement('button');button.type='button';button.className='branch-option';button.dataset.branch=target.split('.')[0];button.dataset.routeTopic=target;button.textContent=routeGraph.label(target);button.onclick=()=>routeGraph.open(target);box.append(button);}
+       return;
+     }
+     const choices = managerStory.gates[id]?.filter((branch) => allowed(branch) && (id !== "U05" || branch.id === transport)) || [];
+@@ -551,6 +551,7 @@ function startManager(session, send) {
+       button.textContent = isTransportStory(id) && index ? ['','Общественный транспорт','Личный автомобиль'][index] || title : title;
+       button.setAttribute("aria-pressed", String(index === selected));
+       button.addEventListener("click", () => {
++        routeGraph.clearChoice(id);
+         accents.set(sceneKey(id), index);
+         if (index) recentTopic = "";
+         for (const item of options.children) item.setAttribute("aria-pressed", String(item === button));
+@@ -570,6 +571,13 @@ function startManager(session, send) {
+       });
+       options.append(button);
+     }
++    showGraphTravelChoices(id);
++  }
++  function showGraphTravelChoices(id){
++    if(id!=='U05'||!isTransportStory(id)||byId('visual-controls').hidden)return;
++    const options=byId('visual-options'),selectedBranch=routeGraph.selection(id);options.querySelectorAll('[data-graph-choice]').forEach(node=>node.remove());
++    [...options.children].forEach((button,i)=>button.setAttribute('aria-pressed',String(!selectedBranch&&i===(accents.get(sceneKey(id))||0))));
++    for(const choice of routeGraph.extraChoices(id)){const button=document.createElement('button');button.type='button';button.dataset.graphChoice=choice.id;button.textContent=choice.title;button.setAttribute('aria-pressed',String(choice.id===selectedBranch));button.onclick=()=>routeGraph.select(id,choice.id);options.append(button);}
+   }
+ 
+   function showTravelCue() {
+@@ -1051,7 +1059,6 @@ function startManager(session, send) {
+     byId("back").disabled = route.length === 1;
+     byId("back").hidden = Boolean(lifePreview);
+     byId("back").textContent = "Назад";
+-    byId("jump-to-selection").hidden = overview || Boolean(lifePreview) || project !== demoProject || phase < 1 || id === "U19" || id === "U20";
+     const next = nextFor(id);
+     const isSelection = id === "U20" || id === "X05";
+     byId("next").hidden = !next && !lifePreview && !isSelection;
+@@ -1181,6 +1188,7 @@ function startManager(session, send) {
+   }
+ 
+   function restart() {
++    routeGraph.clearChoice();
+     const sample = sampleInputs[get("practice")] || sampleInputs.none;
+     order = get("route-mode") === "short" ? managerStory.short : managerStory.main;
+     route = [{ id: openingOrder[0], project: demoProject }];
+@@ -1307,7 +1315,6 @@ function startManager(session, send) {
+   byId("restart-story").addEventListener("click", restart, options);
+   copyEdition.addEventListener("change", () => show(true), options);
+   byId("compare-copy").addEventListener("click", compareCopy, options);
+-  byId("jump-to-selection").addEventListener("click", () => go("U19"), options);
+   byId("review-future").addEventListener("click", () => {
+     go("U15", demoProject, undefined, false, currentScene);
+   }, options);
+@@ -1480,8 +1487,8 @@ function startManager(session, send) {
+         show(true);
+       }
+     },
+-    refreshTitles(doc){showAuthoredNeeds(doc);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
+-    selectChoice(index){if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;const def=activeAuthoringDoc.scenes?.[(publicStory.scenes[currentScene]?.custom?'$slide:':'$screen:')+currentScene]?.fields||{},travel=def['transport-'+index];if(['auto','mt','pd'].includes(travel))byId('lead-transport').value=travel;accents.set(sceneKey(),index);show(true);},
++    refreshTitles(doc){showAuthoredNeeds(doc);showGraphTravelChoices(currentScene);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
++    selectChoice(index){routeGraph.clearChoice(currentScene);if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;const def=activeAuthoringDoc.scenes?.[(publicStory.scenes[currentScene]?.custom?'$slide:':'$screen:')+currentScene]?.fields||{},travel=def['transport-'+index];if(['auto','mt','pd'].includes(travel))byId('lead-transport').value=travel;accents.set(sceneKey(),index);show(true);},
+     stage(){return stageForScene(currentScene)?.number||1;},
+     after(){const stage=stageForScene(currentScene)||storyStages[0];return stage.scenes.includes(currentScene)?currentScene:stage.scenes.at(-1)||'';},
+     open(id){if(publicStory.scenes[id]&&stageForScene(id))go(id,demoProject);},
+diff --git a/outputs/eco-bunino-hugo/static/route-graph.js b/outputs/eco-bunino-hugo/static/route-graph.js
+index 25f7ef5..483da7a 100644
+--- a/outputs/eco-bunino-hugo/static/route-graph.js
++++ b/outputs/eco-bunino-hugo/static/route-graph.js
+@@ -50,7 +50,7 @@
+   }
+   window.RouteGraphModel={defaults:(doc,n)=>definition(doc,n).links,validate,ids:(doc,n)=>definition(doc,n).ids,key:graphKey,definition,insert,stageFromKey:key=>key==='route-links'?4:words.indexOf(key.replace('story-links-',''))+1};
+   window.createRouteGraph=context=>{
+-    let doc={scenes:{},layout:{}},links=definition(doc,4).links,signature='',selectedChoice='',linkStage=4;
++    let doc={scenes:{},layout:{}},links=definition(doc,4).links,signature='',selectedChoice='',linkStage=4;const selectedBranches=new Map();
+     const number=()=>context.stage?.()||4,model=()=>definition(doc,number()),ids=()=>model().ids;
+     const title=id=>{
+       if(doc.scenes?.['$label:'+id]?.fields.title)return doc.scenes['$label:'+id].fields.title;
+@@ -66,12 +66,20 @@
+     }
+     const edges=()=>{ensureStage();return parse(links);};
+     const mode=()=>context.mode()||'';
+-    const targets=id=>{const all=edges().filter(e=>e.from===id),answer=context.answer?.(id)||0;const answerEdges=all.filter(e=>e.mode==='answer'+answer),modeEdges=all.filter(e=>e.mode===mode());return(answerEdges.length?answerEdges:modeEdges.length?modeEdges:all.filter(e=>e.mode==='any')).map(e=>e.to);};
++    const selectedTarget=id=>{const selected=selectedBranches.get(id);return selected&&selected.mode===mode()&&selected.answer===(context.answer?.(id)||0)&&edges().some(e=>e.from===id&&e.to===selected.target)?selected.target:undefined;};
++    function selectBranch(from,target,notify=false){
++      const link=edges().find(e=>e.from===from&&e.to===target);if(!link)return;
++      const outgoing=edges().filter(e=>e.from===target),travel=['auto','mt','pd'].includes(link.mode)?link.mode:outgoing.length&&outgoing.every(e=>e.mode===outgoing[0].mode)&&['auto','mt','pd'].includes(outgoing[0].mode)?outgoing[0].mode:'';
++      if(travel)context.selectMode(travel);
++      selectedBranches.set(from,{target,mode:mode(),answer:context.answer?.(from)||0});if(notify)context.changed();
++    }
++    const targets=id=>{const selected=selectedTarget(id);if(selected)return[selected];const all=edges().filter(e=>e.from===id),answer=context.answer?.(id)||0;const answerEdges=all.filter(e=>e.mode==='answer'+answer),modeEdges=all.filter(e=>e.mode===mode());return(answerEdges.length?answerEdges:modeEdges.length?modeEdges:all.filter(e=>e.mode==='any')).map(e=>e.to);};
+     const isChoice=id=>model().choiceNodes.some(n=>n.id===id);
+-    const next=(id,seen=new Set())=>{if(id==='U05'&&number()===4&&!mode()&&!edges().some(e=>e.from===id&&e.mode==='answer'+(context.answer?.(id)||0)))return;const found=targets(id);if(found.length!==1)return;const target=found[0];if(!isChoice(target))return target;if(seen.has(target))return;seen.add(target);return next(target,seen);};
++    const next=(id,seen=new Set())=>{if(id==='U05'&&number()===4&&!mode()&&!selectedTarget(id)&&!edges().some(e=>e.from===id&&e.mode==='answer'+(context.answer?.(id)||0)))return;const found=targets(id);if(found.length!==1)return;const target=found[0];if(!isChoice(target))return target;if(seen.has(target))return;seen.add(target);return next(target,seen);};
+     function openNode(id,preserveMode=false){
++      selectBranch(context.scene(),id);
+       if(isChoice(id)){selectedChoice=id;const target=next(id);if(target)return openNode(target,preserveMode);render();return;}selectedChoice='';
+-      const start=edges().find(e=>e.from==='U05'&&e.to===id&&e.mode!=='any');
++      const start=edges().find(e=>e.from==='U05'&&e.to===id&&['auto','mt','pd'].includes(e.mode));
+       if(start&&(!preserveMode||!context.mode()))context.selectMode(start.mode);else if((!preserveMode||!context.mode())&&id.startsWith('T02.'))context.selectMode('auto');else if((!preserveMode||!context.mode())&&id.startsWith('T01.'))context.selectMode('mt');
+       context.navigate(id);
+     }
+@@ -121,7 +129,7 @@
+       for(const[label,fn]of [['Сбросить к исходной схеме',()=>{draft=definition(doc,number()).links;draw();}],['Отмена',()=>dialog.close()],['Сохранить схему',()=>{try{window.PresenterGraphEditor.save(validate(draft,doc,number()),number());dialog.close();}catch(e){status.textContent=e.message;}}]]){const button=document.createElement('button');button.type='button';button.textContent=label;button.onclick=fn;actions.append(button);}dialog.append(actions);
+       dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
+     }
+-    const api={next,targets,render,focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||doc.layout?.[graphKey(number())]),
++    const api={next,targets,render,label:title,selection:selectedTarget,clearChoice(id){if(id)selectedBranches.delete(id);else selectedBranches.clear();},select:(from,target)=>selectBranch(from,target,true),extraChoices:id=>{const found=new Map();for(const edge of edges().filter(e=>e.from===id&&(/^[CN]-/.test(e.to)||e.mode==='pd')))if(!found.has(edge.to))found.set(edge.to,{id:edge.to,title:title(edge.to)});return[...found.values()];},focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||doc.layout?.[graphKey(number())]),
+       apply(value){doc=value;let nextLinks;try{nextLinks=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());}catch(_){return;}const nextSignature=JSON.stringify([number(),nextLinks]);if(nextSignature!==signature){links=nextLinks;linkStage=number();signature=nextSignature;context.changed();}else render();},
+       choose(){const id=context.scene(),choices=targets(id);selectedChoice=choices.find(isChoice)||'';document.getElementById('scene-menu').open=true;render();document.querySelector('.route-graph-node[aria-current=step]')?.focus();}
+     };

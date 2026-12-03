@@ -50,7 +50,7 @@
   }
   window.RouteGraphModel={defaults:(doc,n)=>definition(doc,n).links,validate,ids:(doc,n)=>definition(doc,n).ids,key:graphKey,definition,insert,stageFromKey:key=>key==='route-links'?4:words.indexOf(key.replace('story-links-',''))+1};
   window.createRouteGraph=context=>{
-    let doc={scenes:{},layout:{}},links=definition(doc,4).links,signature='',selectedChoice='',linkStage=4;
+    let doc={scenes:{},layout:{}},links=definition(doc,4).links,signature='',selectedChoice='',linkStage=4;const selectedBranches=new Map();
     const number=()=>context.stage?.()||4,model=()=>definition(doc,number()),ids=()=>model().ids;
     const title=id=>{
       if(doc.scenes?.['$label:'+id]?.fields.title)return doc.scenes['$label:'+id].fields.title;
@@ -66,12 +66,20 @@
     }
     const edges=()=>{ensureStage();return parse(links);};
     const mode=()=>context.mode()||'';
-    const targets=id=>{const all=edges().filter(e=>e.from===id),answer=context.answer?.(id)||0;const answerEdges=all.filter(e=>e.mode==='answer'+answer),modeEdges=all.filter(e=>e.mode===mode());return(answerEdges.length?answerEdges:modeEdges.length?modeEdges:all.filter(e=>e.mode==='any')).map(e=>e.to);};
+    const selectedTarget=id=>{const selected=selectedBranches.get(id);return selected&&selected.mode===mode()&&selected.answer===(context.answer?.(id)||0)&&edges().some(e=>e.from===id&&e.to===selected.target)?selected.target:undefined;};
+    function selectBranch(from,target,notify=false){
+      const link=edges().find(e=>e.from===from&&e.to===target);if(!link)return;
+      const outgoing=edges().filter(e=>e.from===target),travel=['auto','mt','pd'].includes(link.mode)?link.mode:outgoing.length&&outgoing.every(e=>e.mode===outgoing[0].mode)&&['auto','mt','pd'].includes(outgoing[0].mode)?outgoing[0].mode:'';
+      if(travel)context.selectMode(travel);
+      selectedBranches.set(from,{target,mode:mode(),answer:context.answer?.(from)||0});if(notify)context.changed();
+    }
+    const targets=id=>{const selected=selectedTarget(id);if(selected)return[selected];const all=edges().filter(e=>e.from===id),answer=context.answer?.(id)||0;const answerEdges=all.filter(e=>e.mode==='answer'+answer),modeEdges=all.filter(e=>e.mode===mode());return(answerEdges.length?answerEdges:modeEdges.length?modeEdges:all.filter(e=>e.mode==='any')).map(e=>e.to);};
     const isChoice=id=>model().choiceNodes.some(n=>n.id===id);
-    const next=(id,seen=new Set())=>{if(id==='U05'&&number()===4&&!mode()&&!edges().some(e=>e.from===id&&e.mode==='answer'+(context.answer?.(id)||0)))return;const found=targets(id);if(found.length!==1)return;const target=found[0];if(!isChoice(target))return target;if(seen.has(target))return;seen.add(target);return next(target,seen);};
+    const next=(id,seen=new Set())=>{if(id==='U05'&&number()===4&&!mode()&&!selectedTarget(id)&&!edges().some(e=>e.from===id&&e.mode==='answer'+(context.answer?.(id)||0)))return;const found=targets(id);if(found.length!==1)return;const target=found[0];if(!isChoice(target))return target;if(seen.has(target))return;seen.add(target);return next(target,seen);};
     function openNode(id,preserveMode=false){
+      selectBranch(context.scene(),id);
       if(isChoice(id)){selectedChoice=id;const target=next(id);if(target)return openNode(target,preserveMode);render();return;}selectedChoice='';
-      const start=edges().find(e=>e.from==='U05'&&e.to===id&&e.mode!=='any');
+      const start=edges().find(e=>e.from==='U05'&&e.to===id&&['auto','mt','pd'].includes(e.mode));
       if(start&&(!preserveMode||!context.mode()))context.selectMode(start.mode);else if((!preserveMode||!context.mode())&&id.startsWith('T02.'))context.selectMode('auto');else if((!preserveMode||!context.mode())&&id.startsWith('T01.'))context.selectMode('mt');
       context.navigate(id);
     }
@@ -121,7 +129,7 @@
       for(const[label,fn]of [['Сбросить к исходной схеме',()=>{draft=definition(doc,number()).links;draw();}],['Отмена',()=>dialog.close()],['Сохранить схему',()=>{try{window.PresenterGraphEditor.save(validate(draft,doc,number()),number());dialog.close();}catch(e){status.textContent=e.message;}}]]){const button=document.createElement('button');button.type='button';button.textContent=label;button.onclick=fn;actions.append(button);}dialog.append(actions);
       dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
     }
-    const api={next,targets,render,focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||doc.layout?.[graphKey(number())]),
+    const api={next,targets,render,label:title,selection:id=>selectedTarget(id)||(mode()&&targets(id).length===1&&(/^[CN]-/.test(targets(id)[0])||edges().some(e=>e.from===id&&e.to===targets(id)[0]&&e.mode==='pd'))?targets(id)[0]:undefined),clearChoice(id){if(id)selectedBranches.delete(id);else selectedBranches.clear();},select:(from,target)=>selectBranch(from,target,true),extraChoices:id=>{const found=new Map();for(const edge of edges().filter(e=>e.from===id&&(/^[CN]-/.test(e.to)||e.mode==='pd')))if(!found.has(edge.to))found.set(edge.to,{id:edge.to,title:title(edge.to)});return[...found.values()];},focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||doc.layout?.[graphKey(number())]),
       apply(value){doc=value;let nextLinks;try{nextLinks=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());}catch(_){return;}const nextSignature=JSON.stringify([number(),nextLinks]);if(nextSignature!==signature){links=nextLinks;linkStage=number();signature=nextSignature;context.changed();}else render();},
       choose(){const id=context.scene(),choices=targets(id);selectedChoice=choices.find(isChoice)||'';document.getElementById('scene-menu').open=true;render();document.querySelector('.route-graph-node[aria-current=step]')?.focus();}
     };

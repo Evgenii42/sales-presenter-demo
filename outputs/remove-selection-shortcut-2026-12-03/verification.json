@@ -1,0 +1,32 @@
+{
+  "version": "0.24.1",
+  "regression": [
+    {
+      "file": "tests/brand-data.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tests/route-graph.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tests/empty-authoring.cjs",
+      "exit": 0
+    },
+    {
+      "file": "tests/story-authoring.cjs",
+      "exit": 0
+    }
+  ],
+  "new_browser_checks": 16,
+  "errors": [],
+  "openspec": {
+    "passed": 23,
+    "failed": 0
+  },
+  "gemma": {
+    "shortcut": 100,
+    "authored_branch": 95
+  },
+  "shared_edits": "Preserved; no customer answers or tokens included"
+}

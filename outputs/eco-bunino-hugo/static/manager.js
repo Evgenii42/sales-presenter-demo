@@ -263,7 +263,7 @@ function startManager(session, send) {
     inStage:id=>stageForScene(id)?.number===stageForScene(currentScene)?.number,
     answer:id=>visualContexts[id]?.[(accents.get(sceneKey(id))||0)-1]?accents.get(sceneKey(id))||0:0,
     active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)))),
-    selectMode(mode){byId('lead-transport').value=mode;accents.set('U05',mode==='auto'?2:1);},
+    selectMode(mode){if(!['auto','mt','pd'].includes(mode))return;byId('lead-transport').value=mode;const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{},slot=Object.keys(fields).find(key=>key.startsWith('transport-')&&fields[key]===mode);accents.set('U05',slot?Number(slot.slice(10)):mode==='auto'?2:mode==='mt'?1:0);},
     navigate:id=>go(id), changed(){if(route?.length)show(true);}
   });
   let order = managerStory.main;
@@ -481,10 +481,10 @@ function startManager(session, send) {
     const box = byId("branch-options");
     const transport = id === "U05" && visualContexts.U05[accents.get(id) - 1]?.branch;
     if (isTransportStory(id)) {
-      const choices = id === "U05" && transport ? routeGraph.targets(id).filter(target=>!["U06","U07"].includes(target)) : [];
+      const choices = id === "U05" && (transport||routeGraph.selection(id)) ? routeGraph.targets(id).filter(target=>!["U06","U07"].includes(target)) : [];
       box.replaceChildren();box.hidden=!choices.length;
       if(choices.length){const heading=document.createElement('p');heading.className='eyebrow';heading.textContent='Выбранная история';box.append(heading);}
-      for(const target of choices){const button=document.createElement('button');button.type='button';button.className='branch-option';button.dataset.branch=target.split('.')[0];button.dataset.routeTopic=target;button.textContent=Object.values(brandManagerContent.branchOutlines).flat().find(item=>item.scene===target)?.title||brandContent.scenes[target]?.title;button.onclick=()=>go(target);box.append(button);}
+      for(const target of choices){const button=document.createElement('button');button.type='button';button.className='branch-option';button.dataset.branch=target.split('.')[0];button.dataset.routeTopic=target;button.textContent=routeGraph.label(target);button.onclick=()=>routeGraph.open(target);box.append(button);}
       return;
     }
     const choices = managerStory.gates[id]?.filter((branch) => allowed(branch) && (id !== "U05" || branch.id === transport)) || [];
@@ -551,6 +551,7 @@ function startManager(session, send) {
       button.textContent = isTransportStory(id) && index ? ['','Общественный транспорт','Личный автомобиль'][index] || title : title;
       button.setAttribute("aria-pressed", String(index === selected));
       button.addEventListener("click", () => {
+        routeGraph.clearChoice(id);
         accents.set(sceneKey(id), index);
         if (index) recentTopic = "";
         for (const item of options.children) item.setAttribute("aria-pressed", String(item === button));
@@ -570,6 +571,13 @@ function startManager(session, send) {
       });
       options.append(button);
     }
+    showGraphTravelChoices(id);
+  }
+  function showGraphTravelChoices(id){
+    if(id!=='U05'||!isTransportStory(id)||byId('visual-controls').hidden)return;
+    const options=byId('visual-options'),selectedBranch=routeGraph.selection(id);options.querySelectorAll('[data-graph-choice]').forEach(node=>node.remove());
+    [...options.children].forEach((button,i)=>button.setAttribute('aria-pressed',String(!selectedBranch&&i===(accents.get(sceneKey(id))||0))));
+    for(const choice of routeGraph.extraChoices(id)){const button=document.createElement('button');button.type='button';button.dataset.graphChoice=choice.id;button.textContent=choice.title;button.setAttribute('aria-pressed',String(choice.id===selectedBranch));button.onclick=()=>routeGraph.select(id,choice.id);options.append(button);}
   }
 
   function showTravelCue() {
@@ -1051,7 +1059,6 @@ function startManager(session, send) {
     byId("back").disabled = route.length === 1;
     byId("back").hidden = Boolean(lifePreview);
     byId("back").textContent = "Назад";
-    byId("jump-to-selection").hidden = overview || Boolean(lifePreview) || project !== demoProject || phase < 1 || id === "U19" || id === "U20";
     const next = nextFor(id);
     const isSelection = id === "U20" || id === "X05";
     byId("next").hidden = !next && !lifePreview && !isSelection;
@@ -1181,6 +1188,7 @@ function startManager(session, send) {
   }
 
   function restart() {
+    routeGraph.clearChoice();
     const sample = sampleInputs[get("practice")] || sampleInputs.none;
     order = get("route-mode") === "short" ? managerStory.short : managerStory.main;
     route = [{ id: openingOrder[0], project: demoProject }];
@@ -1307,7 +1315,6 @@ function startManager(session, send) {
   byId("restart-story").addEventListener("click", restart, options);
   copyEdition.addEventListener("change", () => show(true), options);
   byId("compare-copy").addEventListener("click", compareCopy, options);
-  byId("jump-to-selection").addEventListener("click", () => go("U19"), options);
   byId("review-future").addEventListener("click", () => {
     go("U15", demoProject, undefined, false, currentScene);
   }, options);
@@ -1480,8 +1487,8 @@ function startManager(session, send) {
         show(true);
       }
     },
-    refreshTitles(doc){showAuthoredNeeds(doc);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
-    selectChoice(index){if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;const def=activeAuthoringDoc.scenes?.[(publicStory.scenes[currentScene]?.custom?'$slide:':'$screen:')+currentScene]?.fields||{},travel=def['transport-'+index];if(['auto','mt','pd'].includes(travel))byId('lead-transport').value=travel;accents.set(sceneKey(),index);show(true);},
+    refreshTitles(doc){showAuthoredNeeds(doc);showGraphTravelChoices(currentScene);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
+    selectChoice(index){routeGraph.clearChoice(currentScene);if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;const def=activeAuthoringDoc.scenes?.[(publicStory.scenes[currentScene]?.custom?'$slide:':'$screen:')+currentScene]?.fields||{},travel=def['transport-'+index];if(['auto','mt','pd'].includes(travel))byId('lead-transport').value=travel;accents.set(sceneKey(),index);show(true);},
     stage(){return stageForScene(currentScene)?.number||1;},
     after(){const stage=stageForScene(currentScene)||storyStages[0];return stage.scenes.includes(currentScene)?currentScene:stage.scenes.at(-1)||'';},
     open(id){if(publicStory.scenes[id]&&stageForScene(id))go(id,demoProject);},

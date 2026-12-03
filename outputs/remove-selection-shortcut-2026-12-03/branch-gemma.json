@@ -1,0 +1,37 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "```json\n{\n  \"score_100\": 95,\n  \"findings\": [\n    \"Fix: 'routeGraph.open(target)' вместо 'go(target)' решает проблему вызова не-клиентских экранов (N).\",\n    \"Fix: Условие 'transport || routeGraph.selection(id)' в U05 позволяет корректно переходить, даже если транспорт не выбран нативно.\",\n    \"Feature: Реализована логика 'extraChoices' для отображения ручных N/C-веток рядом с нативными.\",\n    \"Feature: 'selectBranch' корректно связывает ручной выбор с режимом (auto/mt/pd) и очищает выбор при нативном ответе.\",\n    \"UI: 'routeGraph.label(target)' обновляет подписи кнопок согласно изменениям в графе.\",\n    \"Lifecycle: 'routeGraph.clearChoice()' добавлен в 'restart' и 'selectChoice', предотвращая утечку ручных выборов.\",\n    \"Potential Issue: В 'selectMode' используется 'activeAuthoringDoc.scenes['$screen:U05']'. Если структура сцен в doc изменится, поиск 'transport-' может упасть, если не проверить существование полей (хотя проверка на наличие объекта 'fields' есть).\"\n  ]\n}\n```",
+        "reasoning_content": "*   *Context:* Local Gemma review of bug fixes for a specific logic flow (Stage 4: U05 -> N-UUID with `pd`, N -> C-UUID with `pd`, C -> U06 any).\n    *   *Key Requirements:*\n        *   Preserve existing `auto/mt` chains.\n        *   Fix: Clicking N with unknown transport previously left U05.\n        *   Fix: Selected history caused `go(N)`, but N is not a client screen.\n        *   Fix: Set valid mode before resolving N; resolve N via graph.\n        *   Feature: Additional N/C branches visible near native travel choices.\n        *   Feature: Manual selection follows its own link via `Next`, clears on native response, checks mode/response/edge.\n        *   Constraint: Manual choices are in meeting memory, not published.\n        *   UI: Renaming updates button label.\n        *   Lifecycle: `activeAuthoringDoc` initialized before user actions/restart.\n    *   *Task:* Check specific errors in the provided diff (don't evaluate marketing content). Return a short JSON: `score_100` and `findings`.\n\n    *   **File 1: `manager.js`**\n        *   `selectMode(mode)`:\n            *   Old: `byId('lead-transport').value=mode; accents.set('U05',mode==='auto'?2:1);`\n            *   New: Adds validation `['auto','mt','pd'].includes(mode)`.\n            *   New: Logic to find `slot` in `activeAuthoringDoc.scenes['$screen:U05'].fields` where `transport-` matches `mode`.\n            *   New: Sets `accents.set('U05', ...)` based on the found slot or mode.\n            *   *Observation:* This implements the \"setting valid mode\" and \"mapping to slot\" logic.\n        *   `choices` in `isTransportStory(id)`:\n            *   Old: `id === \"U05\" && transport ? ...`\n            *   New: `id === \"U05\" && (transport || routeGraph.selection(id)) ? ...`\n            *   *Observation:* This allows showing choices if a manual selection exists in the graph, even if the current `transport` (native) isn't set. This addresses the \"unknown transport\" issue.\n        *   `button.onclick` for branch options:\n            *   Old: `button.onclick=()=>go(target);`\n            *   New: `button.onclick=()=>routeGraph.open(target);`\n            *   *Observation:* This addresses the \"N is not a client screen\" issue by using `routeGraph.open` (which handles the graph resolution) instead of a direct `go(target)`.\n        *   `button.textContent` for branch options:\n            *   Old: Uses `brandManagerContent` / `brandContent`.\n            *   New: `routeGraph.label(target)`.\n            *   *Observation:* This addresses the \"Renaming should update button label\" requirement.\n        *   `showGraphTravelChoices(id)`:\n            *   New function added. It handles the \"Additional N/C-ветки видны рядом с нативными travel choices\" requirement. It uses `routeGraph.extraChoices(id)`.\n        *   `selectChoice(index)`:\n            *   New: `routeGraph.clearChoice(currentScene);` at the start.\n            *   *Observation:* This addresses the \"clears on native response\" requirement.\n        *   `restart()`:\n            *   New: `routeGraph.clearChoice();`\n            *   *Observation:* Addresses the \"clears on restart\" requirement.\n        *   `refreshTitles(doc)`:\n            *   New: Calls `showGraphTravelChoices(currentScene)`.\n            *   *Observation:* Ensures UI stays in sync.\n\n    *   **File 2: `route-graph.js`**\n        *   `createRouteGraph`:\n            *   New: `const selectedBranches = new Map();` (Internal state for manual choices).\n        *   `selectedTarget(id)`:\n            *   New: Logic to check if a manual selection exists in `selectedBranches` that matches current mode and answer.\n            *   *Observation:* This is the core of the \"manual selection\" logic.\n        *   `selectBranch(from, target, notify)`:\n            *   New: Logic to find the link, determine the `travel` mode (auto/mt"
+      }
+    }
+  ],
+  "created": 1796290444,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1319,
+    "prompt_tokens": 4658,
+    "total_tokens": 5977,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-DpqrYwvx5lPrcY5PJ9jy5g3tEr35wSPe",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 4658,
+    "prompt_ms": 3001.46,
+    "prompt_per_token_ms": 0.6443666809789609,
+    "prompt_per_second": 1551.9114031171496,
+    "predicted_n": 1319,
+    "predicted_ms": 17500.653,
+    "predicted_per_token_ms": 13.278188922610013,
+    "predicted_per_second": 75.31147552037059
+  }
+}
