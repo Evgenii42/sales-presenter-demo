@@ -1,0 +1,844 @@
+npm notice run samolet-sales-presenter-prototype@0.25.0 test
+npm notice run node tests/brand-data.cjs && node tests/prototype.cjs && node tests/layout.cjs && node tests/editor.cjs && node tests/editor-publish.cjs && node tests/editor-edge.cjs && node tests/editor-images.cjs && node tests/brand-content.cjs && node tests/zhanna-story.cjs && node tests/brand-visual-audit.cjs && node tests/zhanna-reference-ui.cjs && node tests/shared-slide.cjs && node tests/caption-placement.cjs && node tests/needs-dialog.cjs && node tests/slide-editor.cjs && node tests/slide-choices.cjs && node tests/moscow-map.cjs && node tests/company-scale.cjs && node tests/project-overview.cjs && node tests/route-graph.cjs && node tests/story-authoring.cjs && node tests/empty-authoring.cjs && node tests/authoring-stages.cjs && node tests/authored-branch-entry.cjs && node tests/infrastructure-stage.cjs
+{
+  "syntax": 14,
+  "passed": 456,
+  "failures": [],
+  "report": "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\test-results\\brand-content\\data-verification.json"
+}
+Hub buttons [ 'Начать показ' ]
+Visual choices [ 'Пока не уточнили', 'Общественный транспорт', 'Личный автомобиль' ]
+{
+  "passed": 21,
+  "checks": [
+    {
+      "name": "Intro loads",
+      "ok": true
+    },
+    {
+      "name": "Two-window initial sync",
+      "ok": true
+    },
+    {
+      "name": "Manager-only privacy",
+      "ok": true
+    },
+    {
+      "name": "Captions remain visible",
+      "ok": true
+    },
+    {
+      "name": "Keyboard pane resize",
+      "ok": true,
+      "details": 48
+    },
+    {
+      "name": "Transport changes narrative",
+      "ok": true,
+      "details": {
+        "lastTitle": "На машине: выбрать дорогу под планы дня",
+        "otherTitle": "В город можно начать путь с прогулки"
+      }
+    },
+    {
+      "name": "Branch opens",
+      "ok": true
+    },
+    {
+      "name": "Layout to life scenario",
+      "ok": true
+    },
+    {
+      "name": "Rehearsal is removed",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1920",
+      "ok": true,
+      "details": {
+        "viewport": 1920,
+        "scroll": 1920,
+        "tools": 936,
+        "preview": 936,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1920",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1366",
+      "ok": true,
+      "details": {
+        "viewport": 1366,
+        "scroll": 1366,
+        "tools": 659,
+        "preview": 659,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1366",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1024",
+      "ok": true,
+      "details": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "tools": 496,
+        "preview": 496,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1024",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "scroll": 768,
+        "tools": 368,
+        "preview": 368,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 768",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "tools": 374,
+        "preview": 374,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 390",
+      "ok": true
+    },
+    {
+      "name": "No script errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "No missing local assets",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{
+  "passed": 8,
+  "checks": [
+    {
+      "name": "Pointer resize",
+      "ok": true,
+      "data": "41"
+    },
+    {
+      "name": "Width survives reload",
+      "ok": true
+    },
+    {
+      "name": "Minimum manager width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Minimum client width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Only the working edition is exposed",
+      "ok": true
+    },
+    {
+      "name": "Mobile menu stays in viewport",
+      "ok": true,
+      "data": {
+        "x": 18,
+        "y": 68,
+        "width": 360,
+        "height": 132.296875
+      }
+    },
+    {
+      "name": "Client assets load",
+      "ok": true,
+      "data": [
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 0,
+          "height": 0,
+          "loaded": true
+        },
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 202.4000244140625,
+          "height": 31.680004119873047,
+          "loaded": true
+        },
+        {
+          "src": "media/company-quarter.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/brand/photo-75dae61d400df1bcc659.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/opening-apartment-v2.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/company-keys.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "name": "Desktop header height 84px",
+      "ok": true
+    }
+  ]
+}
+{
+  "passed": 23,
+  "checks": [
+    {
+      "name": "Editor hidden initially",
+      "ok": true
+    },
+    {
+      "name": "Wrong PIN rejected",
+      "ok": true
+    },
+    {
+      "name": "Inline caption edited",
+      "ok": true
+    },
+    {
+      "name": "Client preview receives edit",
+      "ok": true
+    },
+    {
+      "name": "Caption added",
+      "ok": true
+    },
+    {
+      "name": "Caption deleted",
+      "ok": true
+    },
+    {
+      "name": "Undo caption deletion",
+      "ok": true
+    },
+    {
+      "name": "Manager text edited",
+      "ok": true
+    },
+    {
+      "name": "Manager cue stays private",
+      "ok": true
+    },
+    {
+      "name": "All drawing tools created objects",
+      "ok": true
+    },
+    {
+      "name": "Free text added",
+      "ok": true
+    },
+    {
+      "name": "Navigation block reordered",
+      "ok": true
+    },
+    {
+      "name": "Manager card reordered",
+      "ok": true
+    },
+    {
+      "name": "Client block reordered",
+      "ok": true
+    },
+    {
+      "name": "Undo block order",
+      "ok": true
+    },
+    {
+      "name": "Selection highlight hidden after closing editor",
+      "ok": true
+    },
+    {
+      "name": "Draft survives reload",
+      "ok": true
+    },
+    {
+      "name": "Shapes survive reload",
+      "ok": true
+    },
+    {
+      "name": "Tools locked after reload",
+      "ok": true
+    },
+    {
+      "name": "Publishing requires GitHub credentials",
+      "ok": true
+    },
+    {
+      "name": "Saved file contains no auth tokens",
+      "ok": true
+    },
+    {
+      "name": "Mobile toolbar within viewport",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{"passed":10,"errors":[]}
+{
+  "passed": 11,
+  "checks": [
+    {
+      "name": "Text glyphs have equal screen scale",
+      "ok": true,
+      "details": {
+        "x": 0.7360000133514404,
+        "y": 0.7360000425974533
+      }
+    },
+    {
+      "name": "Resize changes text font size",
+      "ok": true
+    },
+    {
+      "name": "Zero captions removes all pills",
+      "ok": true
+    },
+    {
+      "name": "Can add after zero captions",
+      "ok": true
+    },
+    {
+      "name": "Manager label edit is scoped to slide",
+      "ok": true
+    },
+    {
+      "name": "Scoped manager label restored on return",
+      "ok": true
+    },
+    {
+      "name": "Undo global text after changing slide",
+      "ok": true
+    },
+    {
+      "name": "Missing object ID is rejected without crashing",
+      "ok": true
+    },
+    {
+      "name": "New publication becomes the new draft baseline",
+      "ok": true,
+      "details": {
+        "fields": {
+          "title": "Чужая правка"
+        },
+        "objects": [],
+        "images": {}
+      }
+    },
+    {
+      "name": "Shifted legacy caption remains editable",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{
+  "passed": 27,
+  "checks": [
+    {
+      "name": "Library replaces hero image",
+      "ok": true
+    },
+    {
+      "name": "Original image identity stays stable",
+      "ok": true
+    },
+    {
+      "name": "Caption retained",
+      "ok": true
+    },
+    {
+      "name": "Old drawings cleared by default",
+      "ok": true
+    },
+    {
+      "name": "Undo restores image and drawing",
+      "ok": true
+    },
+    {
+      "name": "Raster file preview appears",
+      "ok": true
+    },
+    {
+      "name": "Binary cached once outside scene history",
+      "ok": true
+    },
+    {
+      "name": "Linked client receives local image",
+      "ok": true
+    },
+    {
+      "name": "Uploaded picture survives reload",
+      "ok": true
+    },
+    {
+      "name": "Caption survives image reload",
+      "ok": true
+    },
+    {
+      "name": "Portable JSON v2 includes deduplicated image asset",
+      "ok": true
+    },
+    {
+      "name": "All four brand company cards can be replaced",
+      "ok": true
+    },
+    {
+      "name": "Chosen company image changed",
+      "ok": true
+    },
+    {
+      "name": "Failed asset upload leaves shared JSON untouched",
+      "ok": true
+    },
+    {
+      "name": "JSON race retries once and keeps shared data unchanged when both writes fail",
+      "ok": true
+    },
+    {
+      "name": "Retry reuses already uploaded image",
+      "ok": true
+    },
+    {
+      "name": "Published JSON uses schema 2 and paths only",
+      "ok": true
+    },
+    {
+      "name": "Original file name never published",
+      "ok": true
+    },
+    {
+      "name": "Pending asset data cleared from local storage",
+      "ok": true
+    },
+    {
+      "name": "SVG data upload rejected",
+      "ok": true
+    },
+    {
+      "name": "Version 1 local draft migrates",
+      "ok": true
+    },
+    {
+      "name": "Migrated edits save in version 2 storage",
+      "ok": true
+    },
+    {
+      "name": "JSON import restores unpublished picture on another browser",
+      "ok": true
+    },
+    {
+      "name": "Oversized raster rejected before bitmap decoding",
+      "ok": true
+    },
+    {
+      "name": "PNG JPEG and WebP header parsing accepts real files",
+      "ok": true,
+      "details": {
+        "header": true,
+        "jpg": true,
+        "png": true,
+        "webp": true,
+        "race": true
+      }
+    },
+    {
+      "name": "Concurrent identical asset upload is reused automatically",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{
+  "passed": 75,
+  "checks": [
+    {
+      "name": "Supplied brand edition opens by default",
+      "ok": true
+    },
+    {
+      "name": "Source brand heading is visible",
+      "ok": true
+    },
+    {
+      "name": "Company stage follows intake",
+      "ok": true
+    },
+    {
+      "name": "One working edition is shown",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U01",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U02",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U03",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U04",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U05",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U06",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U07",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.7",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.8",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.9",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.10",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.11",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U07R",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure stories merge before the environment stage",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B06",
+      "ok": true
+    },
+    {
+      "name": "Real photo has no inherited spatial caption points in B06",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B07",
+      "ok": true
+    },
+    {
+      "name": "Real photo has no inherited spatial caption points in B07",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U08",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U15",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B09",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for P03",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U09",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/self-family",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile self-family",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/upgrade",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile upgrade",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/parents",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile parents",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/child-home",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile child-home",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/rent",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile rent",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/resale",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile resale",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/independent",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile independent",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U10",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/self-family",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/upgrade",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/parents",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/child-home",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/rent",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/resale",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/independent",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U11",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U13",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U14",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U17",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U18",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U19",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U20",
+      "ok": true
+    },
+    {
+      "name": "Core source stages and universal purchase value precede the catalog",
+      "ok": true
+    },
+    {
+      "name": "Manager notes never enter the client interface",
+      "ok": true
+    },
+    {
+      "name": "All supplied WebP photos are available to the editor",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ]
+}
+{"passed":28,"checks":[{"name":"Ten numbered source stages replace six old groups","ok":true},{"name":"Source titles remain intact","ok":true},{"name":"Start belongs to stage 1","ok":true},{"name":"Intake stays private in the first stage","ok":true},{"name":"Company is stage 2 after confirming needs","ok":true},{"name":"Selected project begins stage 3","ok":true},{"name":"School detail stays inside infrastructure","ok":true},{"name":"Infrastructure detail returns to the environment stage","ok":true},{"name":"Leisure detail belongs to environment","ok":true},{"name":"Leisure returns to architecture","ok":true},{"name":"Architecture substeps are selectable","ok":true},{"name":"General purchase value reaches non-investor client","ok":true},{"name":"Masterplan introduces selection","ok":true},{"name":"Plans follow the project and masterplan","ok":true},{"name":"Finish stage 10 is directly accessible","ok":true},{"name":"Finish returns to candidates without restart","ok":true},{"name":"Brief route retains masterplan and general value","ok":true},{"name":"Navigation scrolls within viewport 1920","ok":true},{"name":"Active stage is visible in the scroll strip 1920","ok":true},{"name":"Navigation scrolls within viewport 1366","ok":true},{"name":"Active stage is visible in the scroll strip 1366","ok":true},{"name":"Navigation scrolls within viewport 1024","ok":true},{"name":"Active stage is visible in the scroll strip 1024","ok":true},{"name":"Navigation scrolls within viewport 768","ok":true},{"name":"Active stage is visible in the scroll strip 768","ok":true},{"name":"Navigation scrolls within viewport 390","ok":true},{"name":"Active stage is visible in the scroll strip 390","ok":true},{"name":"No runtime errors","ok":true}]}
+{"checks":[{"name":"Every brand scene rendered","ok":true},{"name":"All life profiles and visual variants rendered","ok":true},{"name":"No horizontal overflow or cropped captions","ok":true},{"name":"No runtime errors","ok":true},{"name":"No missing assets","ok":true}],"rendered":226,"overflow":[]}
+{"passed":29,"errors":[]}
+{"passed":9}
+{"passed":18,"errors":[]}
+{"passed":11,"errors":[]}
+{"passed":19,"errors":[]}
+{"passed":16,"errors":[]}
+{"passed":20,"errors":[]}
+{"passed":13,"errors":[]}
+{"passed":50,"errors":[]}
+{"passed":24,"errors":[]}
+{"passed":27,"errors":[]}
+{"passed":12,"errors":[]}
+{"passed":52,"errors":[]}
+Custom branch is offered beside native travel choices true
+Clicking a conditioned choice node enters its screen true
+Client receives the screen without manager branch controls true
+Selecting a custom travel choice stays on the opening until start true
+Start follows the custom branch and reaches its shared continuation true
+Selected story action resolves a choice node instead of treating it as a slide true
+An arbitrary branch works without inventing a transport mode true
+A native choice clears a previous custom choice true
+Renaming a graph choice refreshes its travel button immediately true
+Graph navigation works while the editor is enabled true
+Reload preserves the authored choice and its new label true
+Reload restores the actual custom route true
+An unconditional choice node starts without requiring a native travel answer true
+Selection shortcut is removed true
+Regular final apartment selection still opens true
+No runtime errors true
+{"passed":16,"errors":[]}
+{"passed":123,"errors":[]}

@@ -1,0 +1,150 @@
+Four original infrastructure directions are available true
+Known family need is selected without another questionnaire true
+General notes and old visual variations are suppressed true
+E01.1 has a loaded scaled visual and value labels true
+E01.1 matches the client composition true
+E01.1 has useful facts and a relevant live map action true
+E01.2 has a loaded scaled visual and value labels true
+E01.2 matches the client composition true
+E01.2 has useful facts and a relevant live map action true
+E01.3 has a loaded scaled visual and value labels true
+E01.3 matches the client composition true
+E01.3 has useful facts and a relevant live map action true
+E01.4 has a loaded scaled visual and value labels true
+E01.4 matches the client composition true
+E01.4 has useful facts and a relevant live map action true
+E01.5 has a loaded scaled visual and value labels true
+E01.5 matches the client composition true
+E01.5 has useful facts and a relevant live map action true
+E01.6 has a loaded scaled visual and value labels true
+E01.6 matches the client composition true
+E01.6 has useful facts and a relevant live map action true
+E01.7 has a loaded scaled visual and value labels true
+E01.7 matches the client composition true
+E01.7 has useful facts and a relevant live map action true
+E01.8 has a loaded scaled visual and value labels true
+E01.8 matches the client composition true
+E01.8 has useful facts and a relevant live map action true
+E01.9 has a loaded scaled visual and value labels true
+E01.9 matches the client composition true
+E01.9 has useful facts and a relevant live map action true
+E01.10 has a loaded scaled visual and value labels true
+E01.10 matches the client composition true
+E01.10 has useful facts and a relevant live map action true
+E01.11 has a loaded scaled visual and value labels true
+E01.11 matches the client composition true
+E01.11 has useful facts and a relevant live map action true
+E01 reaches the common infrastructure conclusion true
+E02.1 has a loaded scaled visual and value labels true
+E02.1 matches the client composition true
+E02.1 has useful facts and a relevant live map action true
+E02.2 has a loaded scaled visual and value labels true
+E02.2 matches the client composition true
+E02.2 has useful facts and a relevant live map action true
+E02.3 has a loaded scaled visual and value labels true
+E02.3 matches the client composition true
+E02.3 has useful facts and a relevant live map action true
+E02.4 has a loaded scaled visual and value labels true
+E02.4 matches the client composition true
+E02.4 has useful facts and a relevant live map action true
+E02.5 has a loaded scaled visual and value labels true
+E02.5 matches the client composition true
+E02.5 has useful facts and a relevant live map action true
+E02.6 has a loaded scaled visual and value labels true
+E02.6 matches the client composition true
+E02.6 has useful facts and a relevant live map action true
+E02.7 has a loaded scaled visual and value labels true
+E02.7 matches the client composition true
+E02.7 has useful facts and a relevant live map action true
+E02.8 has a loaded scaled visual and value labels true
+E02.8 matches the client composition true
+E02.8 has useful facts and a relevant live map action true
+E02 reaches the common infrastructure conclusion true
+E03.1 has a loaded scaled visual and value labels true
+E03.1 matches the client composition true
+E03.1 has useful facts and a relevant live map action true
+E03.2 has a loaded scaled visual and value labels true
+E03.2 matches the client composition true
+E03.2 has useful facts and a relevant live map action true
+E03.3 has a loaded scaled visual and value labels true
+E03.3 matches the client composition true
+E03.3 has useful facts and a relevant live map action true
+E03.4 has a loaded scaled visual and value labels true
+E03.4 matches the client composition true
+E03.4 has useful facts and a relevant live map action true
+E03.5 has a loaded scaled visual and value labels true
+E03.5 matches the client composition true
+E03.5 has useful facts and a relevant live map action true
+E03.6 has a loaded scaled visual and value labels true
+E03.6 matches the client composition true
+E03.6 has useful facts and a relevant live map action true
+E03.7 has a loaded scaled visual and value labels true
+E03.7 matches the client composition true
+E03.7 has useful facts and a relevant live map action true
+E03 reaches the common infrastructure conclusion true
+E04.1 has a loaded scaled visual and value labels true
+E04.1 matches the client composition true
+E04.1 has useful facts and a relevant live map action true
+E04.2 has a loaded scaled visual and value labels true
+E04.2 matches the client composition true
+E04.2 has useful facts and a relevant live map action true
+E04.3 has a loaded scaled visual and value labels true
+E04.3 matches the client composition true
+E04.3 has useful facts and a relevant live map action true
+E04.4 has a loaded scaled visual and value labels true
+E04.4 matches the client composition true
+E04.4 has useful facts and a relevant live map action true
+E04.5 has a loaded scaled visual and value labels true
+E04.5 matches the client composition true
+E04.5 has useful facts and a relevant live map action true
+E04.6 has a loaded scaled visual and value labels true
+E04.6 matches the client composition true
+E04.6 has useful facts and a relevant live map action true
+E04.7 has a loaded scaled visual and value labels true
+E04.7 matches the client composition true
+E04.7 has useful facts and a relevant live map action true
+E04.8 has a loaded scaled visual and value labels true
+E04.8 matches the client composition true
+E04.8 has useful facts and a relevant live map action true
+E04 reaches the common infrastructure conclusion true
+Four needs use different root images true
+Client does not receive private infrastructure controls true
+The conclusion continues to environment and landscaping true
+locator.selectOption: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#needs-purpose')
+    - locator resolved to <select id="needs-purpose">…</select>
+  - attempting select option action
+    2 × waiting for element to be visible and enabled
+      - did not find some options
+    - retrying select option action
+    - waiting 20ms
+    2 × waiting for element to be visible and enabled
+      - did not find some options
+    - retrying select option action
+      - waiting 100ms
+    59 × waiting for element to be visible and enabled
+       - did not find some options
+     - retrying select option action
+       - waiting 500ms
+
+    at C:\Users\ZEA\Documents\ChatGPT\sales-presenter-demo\tests\infrastructure-stage.cjs:5:396 {
+  log: [
+    "  - waiting for locator('#needs-purpose')",
+    '    - locator resolved to <select id="needs-purpose">…</select>',
+    '  - attempting select option action',
+    '    2 × waiting for element to be visible and enabled',
+    '      - did not find some options',
+    '    - retrying select option action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible and enabled',
+    '      - did not find some options',
+    '    - retrying select option action',
+    '      - waiting 100ms',
+    '    59 × waiting for element to be visible and enabled',
+    '       - did not find some options',
+    '     - retrying select option action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}

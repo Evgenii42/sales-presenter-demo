@@ -53,13 +53,14 @@ def main():
         frame["points"] = None
         if item.get("fit") in ("contain", "cover"):
             frame["fit"] = item["fit"]
-        if item.get("presentation") in ("overview", "routes"):
+        if item.get("presentation") in ("overview", "routes", "infrastructure"):
             frame["presentation"] = item["presentation"]
         scenes[identifier] = frame
         cues[identifier] = {"title": item["title"], "cue": "«" + item["context"] + "»",
             "action": item["action"], "outcome": item["outcome"],
             "proof": item.get("proof", "Рабочая редакция по материалам пользователя. Проверяйте применимость к выбранному корпусу и лоту."),
             "seconds": original_manager["scenes"].get(identifier, {}).get("seconds", 20)}
+        if item.get("mapQuery"): cues[identifier]["mapQuery"] = item["mapQuery"]
         provenance[identifier] = {key: item[key] for key in ("stage", "sourcePage", "sourceCells", "structureCell") if key in item}
         provenance[identifier]["status"] = "adapted-draft"
 
@@ -70,13 +71,18 @@ def main():
             scene_id = f"{identifier}.{step}"
             art = photo_library[visual]["id"] if isinstance(visual, int) else visual
             scenes[scene_id] = {"title": title, "context": context, "artwork": art, "captions": [caption], "points": None, "focus": 0}
-            if branch.get("presentation") == "routes":
-                scenes[scene_id]["presentation"] = "routes"
+            if branch.get("presentation") in ("routes", "infrastructure"):
+                scenes[scene_id]["presentation"] = branch["presentation"]
             cues[scene_id] = {"title": title, "cue": "«" + context + "»", "action": action,
                 "outcome": "Результат сохранен у менеджера; следующий шаг согласован или требует уточнения.",
                 "proof": branch["proof"], "seconds": original_manager["scenes"].get(scene_id, {}).get("seconds", 20)}
+            detail = (branch.get("details") or [{}] * len(branch["steps"]))[step - 1]
+            if detail.get("captions"): scenes[scene_id]["captions"] = detail["captions"]
+            if detail.get("gallery"): scenes[scene_id]["gallery"] = detail["gallery"]
+            if detail.get("proof"): cues[scene_id]["proof"] = detail["proof"]
+            if detail.get("mapQuery"): cues[scene_id]["mapQuery"] = detail["mapQuery"]
             provenance[scene_id] = {"stage": branch["stage"], "sourcePage": branch.get("page"),
-                "sourceCells": branch.get("sourceCells", []), "structureCell": branch.get("structureCell"),
+                "sourceCells": detail.get("sourceCells", branch.get("sourceCells", [])), "structureCell": branch.get("structureCell"),
                 "status": "adapted-draft"}
     assert set(original["scenes"]).issubset(scenes), sorted(set(original["scenes"]) - scenes.keys())
     assert len(set(copy["main"])) == len(copy["main"])
@@ -109,7 +115,7 @@ def main():
     public = {"status": copy["status"], "scenes": scenes, "companyCards": copy["companyCards"], "illustrations": copy.get("illustrations", []),
               "topics": topics, "variantTopics": copy["variantTopics"], "profiles": profiles, "photoLibrary": photo_library,
               "main": copy["main"], "short": copy["short"], "phases": copy["phases"], "phaseMap": phase_map,
-              "openingOrder": copy["openingOrder"], "branchGates": copy["branchGates"],
+              "openingOrder": copy["openingOrder"], "branchGates": copy["branchGates"], "infrastructure": copy.get("infrastructure"),
               "branchLengths": {key: len(value["steps"]) for key, value in copy["branches"].items()},
               "comparisonStages": copy["comparisonStages"],
               "navigation": [{key: value for key, value in stage.items() if key not in ["goal", "sourceCell"]} for stage in copy["navigation"]]}
@@ -129,9 +135,11 @@ for (const [id, frame] of Object.entries(brandContent.scenes)) {
     audienceScenes[id] = [frame.title, frame.artwork, frame.captions];
   }
 }
+if (brandContent.infrastructure) visualContexts.U07 = brandContent.infrastructure.choices.map(choice => ({control:choice.title,topic:choice.topic,branch:choice.branch,step:1,points:null}));
 for (const [branch, gate] of Object.entries(brandContent.branchGates)) {
   for (let step = 1; step <= brandContent.branchLengths[branch]; step++) publicStory.scenes[`${branch}.${step}`].gate = gate;
 }
+for (const [id,frame] of Object.entries(brandContent.scenes)) if(frame.gallery) visualContexts[id]=frame.gallery.map(item=>({title:frame.title,context:frame.context,...item,step:1,points:null,gallery:true}));
 function brandFrameFor(id, original, profile = "") {
   const content = brandContent.scenes[id];
   if (!content) return original;
@@ -148,6 +156,7 @@ function brandFrameFor(id, original, profile = "") {
 }
 function brandVisualOption(id, index, original) {
   if (!original || original.authored) return original;
+  if (original.gallery) return {...original};
   const topic = original.branch === "T02" ? "car" : original.branch === "T01" ? "transit" : original.topic || brandContent.variantTopics[id]?.[index];
   const content = brandContent.topics[topic];
   return content ? { ...original, ...content, label: undefined, revisedTitle: undefined, revisedContext: undefined } : original;
@@ -157,8 +166,11 @@ function brandVisualOption(id, index, original) {
 managerStory.main = brandContent.main;
 managerStory.short = brandContent.short;
 const suppliedBranches = Object.values(managerStory.gates).flat();
+const infrastructure = brandContent.infrastructure;
+const infrastructureBranches = infrastructure ? infrastructure.choices.map(choice => ({id:choice.branch,title:choice.title,condition:choice.title,seconds:brandContent.branchLengths[choice.branch]*20,scenes:brandManagerContent.branchOutlines[choice.branch].map(item=>item.scene)})) : [];
 managerStory.gates = {};
-for (const branch of suppliedBranches) {
+for (const branch of [...suppliedBranches,...infrastructureBranches]) {
+  if(infrastructure?.legacyBranches.includes(branch.id))continue;
   const gate = brandContent.branchGates[branch.id];
   if (brandManagerContent.branchOutlines[branch.id]) branch.scenes = brandManagerContent.branchOutlines[branch.id].map(item => item.scene);
   (managerStory.gates[gate] ||= []).push(branch);

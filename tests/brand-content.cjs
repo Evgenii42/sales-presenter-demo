@@ -22,12 +22,12 @@ fs.mkdirSync(results,{recursive:true});
   await page.locator('#all-needs').click();await page.locator('#needs-dialog[open]').waitFor();await page.locator('#needs-purpose').selectOption('self');await page.locator('#needs-children').selectOption('yes');await page.locator('#needs-topic').selectOption('school');await page.locator('#needs-form button[type=submit]').click();
   await page.locator('#next').click();await page.waitForSelector('[data-scene=P02]');check('Company stage follows intake',await page.locator('.scene-frame>img').count()===1);await page.locator('#next').click();await page.locator('#project-hub[open]').waitFor();
   await page.locator('#hub-projects button').first().click();await page.waitForSelector('[data-scene=U01]');
-  await page.locator('#chapters [data-story-stage="5"]').click();await page.waitForSelector('[data-scene=U07]');
+  await page.locator('#chapters [data-story-stage="7"]').click();await page.waitForSelector('[data-scene=B07]');
   await page.locator('#manager-notes>summary').click();await page.locator('#confirmed').fill('BRAND PRIVATE WORKING NOTE');
   await page.locator('#chapters [data-story-stage="3"]').click();await page.waitForSelector('[data-scene=U01]');
   check('One working edition is shown',await page.locator('#copy-edition').inputValue()==='brand'&&await page.locator('#compare-copy').isHidden());
   const visited=[];
-  for(let guard=0;guard<40;guard++){
+  for(let guard=0;guard<80;guard++){
    const id=await scene();visited.push(id);
    await client.waitForSelector(`[data-scene="${id}"]`);
    check(`Client sees brand content for ${id}`,await client.locator('#stage h1').innerText()===await page.locator('#stage h1').innerText());
@@ -39,12 +39,10 @@ fs.mkdirSync(results,{recursive:true});
     await page.locator('#living-profile').selectOption('self-family');
    }
    if(id==='U05')await page.locator('#visual-options button').last().click();
-   if(id==='U07'){
-    await page.locator('#branch-options button').first().click();await page.waitForSelector('[data-scene="F01.1"]');
-    for(let i=0;i<4;i++)await page.locator('#next').click();
-    await page.waitForSelector('[data-scene=B06]');
-    check('Environment branch returns to the new main environment frame',await scene()==='B06');
-    continue;
+   if(id==='U07')await page.locator('[data-infrastructure-choice="1"]').click();
+   if(id==='U07R'){
+    await page.locator('#next').click();await page.waitForSelector('[data-scene=B06]');
+    check('Infrastructure stories merge before the environment stage',await scene()==='B06');continue;
    }
    if(id==='U20')break;
    await page.locator('#next').click();

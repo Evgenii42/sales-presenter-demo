@@ -157,6 +157,7 @@ function frameFor(scene) {
   const step = Number(part) - 1;
   const lifeProfile = { "I01.1": "resale", "I02.1": "rent" }[scene.id];
   if (lifeProfile) return { ...livingFrame("U10", lifeProfile), title: branchAudience[branch][step] };
+  if (!branchArtwork[branch] && brandContent.scenes[scene.id]) return brandContent.scenes[scene.id];
   const artwork = branchArtwork[branch][step];
   const focus = [0, 1, 1, 2][step];
   const captions = ["", "", ""];
@@ -181,6 +182,10 @@ function isProjectOverview(id, edition = currentEdition, project = currentProjec
 
 function isTransportStory(id, edition = currentEdition, project = currentProject) {
   return edition === "brand" && project === demoProject && brandContent.scenes[id]?.presentation === "routes";
+}
+
+function isInfrastructureStory(id, edition = currentEdition, project = currentProject) {
+  return edition === "brand" && project === demoProject && brandContent.scenes[id]?.presentation === "infrastructure";
 }
 
 function renderArtwork(frame, option) {
@@ -244,21 +249,21 @@ function renderScene(id, project = demoProject, living = "", approximate = false
     clientMode.textContent = phase < 0 ? "" : place.name;
     document.title = phase < 0 ? "Самолёт" : `Самолёт · ${place.name}`;
   }
-  const transportStory=isTransportStory(id, edition, project);
-  const sharedSlide=(id === "P01" || id === "P02" || scene.custom || isProjectOverview(id, edition, project) || transportStory) && edition === "brand";
+  const transportStory=isTransportStory(id, edition, project),infrastructureStory=isInfrastructureStory(id,edition,project);
+  const sharedSlide=(id === "P01" || id === "P02" || scene.custom || isProjectOverview(id, edition, project) || transportStory || infrastructureStory) && edition === "brand";
   document.body.classList.toggle("shared-slide",sharedSlide);
   stage.classList.toggle("shared-slide-viewport",sharedSlide);
-  stage.innerHTML = `${sharedSlide ? '<div class="presentation-surface">' : ''}<article class="story eco-story${id === "P01" ? " company-cover" : ""}${sharedSlide ? " presentation-canvas" : ""}${isProjectOverview(id, edition, project) ? " project-overview" : ""}${transportStory ? " transport-story" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>
+  stage.innerHTML = `${sharedSlide ? '<div class="presentation-surface">' : ''}<article class="story eco-story${id === "P01" ? " company-cover" : ""}${sharedSlide ? " presentation-canvas" : ""}${isProjectOverview(id, edition, project) ? " project-overview" : ""}${transportStory ? " transport-story" : ""}${infrastructureStory ? " infrastructure-story" : ""}" data-scene="${id}" data-project="${project}"${profile ? ` data-living="${profile}"` : ""}>
     <header class="story-block scene-heading" data-anchor="intro">
       ${sharedSlide ? '<img class="slide-brand" src="media/ui/brand-full.svg" alt="Самолет" width="230" height="36">' : ''}
       <h1>${escaped((id === "X01" ? `${place.name}. ` : "") + copyLine(frame.title, edition))}</h1>
-      <p class="company-intro scene-intro" data-scene-intro>${escaped(copyLine(id === "P01" ? frame.context || scene.context || "" : frame.intro ?? (transportStory ? frame.context || scene.context || "" : ""), edition))}</p>
+      <p class="company-intro scene-intro" data-scene-intro>${escaped(copyLine(id === "P01" ? frame.context || scene.context || "" : frame.intro ?? ((transportStory||infrastructureStory) ? frame.context || scene.context || "" : ""), edition))}</p>
       ${material ? `<nav class="scene-links" aria-label="Материалы по проекту">${material}</nav>` : ""}
     </header>
     ${artwork ? `<figure class="scene-frame story-block${profile && id === "U09" ? " exact-layout" : ""}" data-anchor="visual" aria-live="polite">${artwork}</figure>` : renderCompanyEvidence()}
     ${id === "U20" ? renderSelection() : ""}
     ${id === "P01" ? "" : `<section class="detail story-block" data-anchor="detail">
-      ${scene.gate && edition !== "brand" ? "" : `<p data-scene-context>${livingApproximate ? "<strong>Пример на другой квартире той же комнатности.</strong> " : ""}${escaped((frame.contextPrefix || "") + copyLine(transportStory ? "" : frame.context ?? scene.context ?? "", edition))}</p>`}
+      ${scene.gate && edition !== "brand" ? "" : `<p data-scene-context>${livingApproximate ? "<strong>Пример на другой квартире той же комнатности.</strong> " : ""}${escaped((frame.contextPrefix || "") + copyLine((transportStory||infrastructureStory) ? "" : frame.context ?? scene.context ?? "", edition))}</p>`}
       ${id === "U01" ? '<span id="scene-evidence"></span>' : ""}
     </section>`}
   </article>${sharedSlide ? '</div>' : ''}<div class="pointer" aria-hidden="true"></div>`;
@@ -280,7 +285,7 @@ function applyVisualAccent(index) {
   if (currentLiving && !hasAuthoredScreenType(currentScene)) return;
   const alternative = projectScenes[currentScene];
   const scene = alternative || publicStory.scenes[currentScene];
-  const sourceOption = publicStory.scenes[currentScene]?.authoredMode !== 'none' && (!isProjectOverview(currentScene) || hasAuthoredScreenType(currentScene)) && (!(isTransportStory(currentScene) && currentScene === "U06") || hasAuthoredScreenType(currentScene)) && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
+  const sourceOption = publicStory.scenes[currentScene]?.authoredMode !== 'none' && (!isProjectOverview(currentScene) || hasAuthoredScreenType(currentScene)) && (!isInfrastructureStory(currentScene)||currentScene==="U07"||brandContent.scenes[currentScene]?.gallery||hasAuthoredScreenType(currentScene)) && (!(isTransportStory(currentScene) && currentScene === "U06") || hasAuthoredScreenType(currentScene)) && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
   const option = currentEdition === "brand" && currentProject === demoProject ? brandVisualOption(currentScene, index, sourceOption) : sourceOption;
   const accent = option ? index : 0;
   if (currentAccent === accent) return;
@@ -290,9 +295,9 @@ function applyVisualAccent(index) {
   anchor("intro").querySelector("h1").textContent = copyLine(option?.title || frame.title, currentEdition, option?.revisedTitle);
   anchor("visual").innerHTML = renderArtwork(frame, option);
   const intro=stage.querySelector('[data-scene-intro]');
-  if(intro&&isTransportStory(currentScene))intro.textContent=copyLine(option?.context??frame.context??scene.context??'',currentEdition,option?.revisedContext);
+  if(intro&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)))intro.textContent=copyLine(option?.context??frame.context??scene.context??'',currentEdition,option?.revisedContext);
   const context = stage.querySelector("[data-scene-context]");
-  if (context) context.textContent = isTransportStory(currentScene)?'':copyLine(option?.context ?? frame.context ?? scene.context ?? "", currentEdition, option?.revisedContext);
+  if (context) context.textContent = (isTransportStory(currentScene)||isInfrastructureStory(currentScene))?'':copyLine(option?.context ?? frame.context ?? scene.context ?? "", currentEdition, option?.revisedContext);
   if (currentScene === "U01") {
     byId("scene-evidence").innerHTML = option?.topic === "school" ? externalLink("https://t.me/s/school338official/24648?q=%23%D0%92%D0%A1%D0%95%D0%9B%D0%95%D0%9D%D0%9D%D0%90%D0%AF338", "Площадка «Альфа» · школа №338") : "";
   }

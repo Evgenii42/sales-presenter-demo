@@ -1,8 +1,10 @@
 # Самолет: нарративная презентация от потребностей
 
+v0.25.0: этап 5 по обеим схемам, четыре истории инфраструктуры и 34 подробных экрана, карты по теме, справки и редактируемые переходы. [Источники и проверки](outputs/infrastructure-stage-2026-12-03/REPORT.md).
+
 v0.24.1: убрана дополнительная кнопка «К критериям подбора»; исправлены запуск добавленной ветки из схемы и синхронизация дополнительных транспортных вариантов. [Проверки](outputs/remove-selection-shortcut-2026-12-03/REPORT.md).
 
-**[Открыть прототип v0.24.1](https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.24.1)** · [Начать на новой машине](docs/handoff/START_HERE.md) · [Промпт новому агенту](docs/handoff/AGENT_KICKOFF.md) · [Документы и схемы](docs/handoff/ARTIFACTS.md)
+**[Открыть прототип v0.25.0](https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.25.0)** · [Начать на новой машине](docs/handoff/START_HERE.md) · [Промпт новому агенту](docs/handoff/AGENT_KICKOFF.md) · [Документы и схемы](docs/handoff/ARTIFACTS.md)
 
 Репозиторий содержит интерактивный прототип, исходник Hugo, OpenSpec, Word/Excel/Draw.io и исследования русского маркетинга с RAG. Канонический код: `outputs/eco-bunino-hugo/static/`. Корень — сборка для GitHub Pages.
 
