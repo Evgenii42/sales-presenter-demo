@@ -81,7 +81,7 @@
     for(const [key,image]of images){if(!/^(hero|card-[0-9])$/.test(key))throw Error('Неизвестное изображение кадра.');out.images[key]=imageTools.validate(image);}
     return out;
   }
-  function validateDoc(input) {
+  function validateDoc(input,options={}) {
     if (!input || ![1,2].includes(input.schemaVersion) || !input.scenes || typeof input.scenes!=='object' || Array.isArray(input.scenes)) throw Error('Это не файл правок презентации.');
     const out=emptyDoc();out.revision=typeof input.revision==='string'?input.revision.slice(0,120):'import';
     if (Object.keys(input.scenes).length>400) throw Error('Слишком много слайдов.');
@@ -95,12 +95,22 @@
         for(const[name,label]of Object.entries(fields))if(name.startsWith('choice-')&&(!/^choice-([1-9]|1[0-9]|20)$/.test(name)||label.length>120))throw Error('Некорректный вариант ответа.');
         if(fields.needsMode==='question'&&(!fields.question?.trim()||!Object.entries(fields).some(([k,v])=>k.startsWith('choice-')&&v.trim())))throw Error('Добавьте вопрос и хотя бы один ответ.');
       }
+      if(key.startsWith('$screen:')){
+        if(!/^[A-Z][A-Z0-9.]{1,30}$/.test(key.slice(8)))throw Error('Некорректный экран.');
+        const f=out.scenes[key].fields;
+        if(!['none','common','question'].includes(f.needsMode||'none'))throw Error('Некорректный тип экрана.');
+        if(f.needsMode==='question'&&(!f.question?.trim()||!Object.entries(f).some(([k,v])=>/^choice-/.test(k)&&v.trim())))throw Error('Добавьте вопрос и хотя бы один ответ.');
+      }
+      if(key.startsWith('$node:')){
+        const f=out.scenes[key].fields;if(!/^N-[a-f0-9-]{36}$/i.test(key.slice(6))||!/^([1-9]|10)$/.test(f.stage)||f.kind!=='choice'||!f.title?.trim())throw Error('Некорректная развилка.');
+      }
     }
     for (const [key,value] of Object.entries(input.layout||{})) {
       if(!/^[a-z-]{1,50}$/.test(key)||!Array.isArray(value)||value.length>200||value.some(v=>typeof v!=='string'||v.length>120))throw Error('Некорректный порядок блоков.');
       out.layout[key]=[...new Set(value)];
-      if(key==='route-links'&&window.RouteGraphModel)out.layout[key]=window.RouteGraphModel.validate(out.layout[key]);
     }
+    // Graph roots depend on hidden-slides too, regardless of JSON property order.
+    if(!options.deferGraph&&window.RouteGraphModel)for(const key of Object.keys(out.layout))if(key==='route-links'||key.startsWith('story-links-'))out.layout[key]=window.RouteGraphModel.validate(out.layout[key],out,window.RouteGraphModel.stageFromKey(key));
     const assets=Object.entries(input.assets||{});if(assets.length>400)throw Error('Слишком много файлов изображений.');
     if(assets.length){out.assets={};for(const [src,dataUrl]of assets)out.assets[src]=imageTools.validate({src,dataUrl}).dataUrl;}
     return out;
@@ -128,6 +138,18 @@
     else drafts[group][key]={before:clone(original),after:clone(value)};
     if(history){histories.push(before);if(histories.length>80)histories.shift();redos=[];}
     persist();reconcile();
+  }
+  function changeMany(operations){
+    const before=clone(drafts);
+    for(const[group,key,value]of operations){const original=Object.hasOwn(drafts[group],key)?drafts[group][key].before:published[group][key]??null;if(equal(value,original))delete drafts[group][key];else drafts[group][key]={before:clone(original),after:clone(value)};}
+    histories.push(before);if(histories.length>80)histories.shift();redos=[];persist();reconcile();
+  }
+  function addAuthoredDefinition(key,value,number,after){
+    const doc=mergedDoc();doc.scenes[key]=value;
+    const graphKey=window.RouteGraphModel.key(number),model=window.RouteGraphModel.definition(doc,number),old=doc.layout[graphKey];
+    const links=old?(value.fields.detached==='yes'?old:window.RouteGraphModel.insert(old,key.split(':')[1],after||model.root,model.exit)):model.links;
+    doc.layout[graphKey]=links;validateDoc(doc);
+    changeMany([['scenes',key,value],['layout',graphKey,links]]);
   }
   function commit(value) { change('scenes',currentKey,validateRecord(value)); }
   function undo(redo=false) {
@@ -399,12 +421,23 @@
     if(selected?.caption)return editNative([...stageEl.querySelectorAll('[data-editor-caption]')].find(n=>n.dataset.editorCaption===selected.caption));
     if(selected?.id){const object=record().objects.find(o=>o.id===selected.id);if(object?.kind==='text')askText('Изменить текст',object.text,text=>{const value=record();value.objects.find(o=>o.id===object.id).text=text;commit(value);});}
   }
-  function createSlide(){
+  function createSlide(preset={}){
     const controller=window.PresenterSlideController;if(!controller)return report('Дождитесь загрузки презентации.');
-    modal('Новый слайд текущего этапа',body=>{body.append(element('label',{},'Название слайда'));body.append(element('input',{maxlength:120,'aria-label':'Название слайда',value:'Новый слайд'}));},body=>{
+    modal('Новый экран',body=>{
+      body.append(element('label',{},'Название слайда'),element('input',{maxlength:120,'aria-label':'Название слайда',value:'Новый слайд'}));
+      const select=element('select',{'aria-label':'Этап нового экрана'});brandContent.navigation.forEach(stage=>select.append(new Option(stage.number+'. '+stage.title,String(stage.number))));select.value=String(preset.stage||controller.stage());body.append(select);const label=element('label',{}),check=element('input',{type:'checkbox','aria-label':'Создать без связей'});check.checked=Boolean(preset.detached);label.append(check,document.createTextNode(' Создать без связей'));body.append(label);
+    },body=>{
       const title=body.querySelector('input').value.trim();if(!title)throw Error('Введите название.');
-      const id='C-'+crypto.randomUUID(),value=emptyRecord();value.fields={title,context:'',stage:String(controller.stage()),after:controller.after(),needsMode:'none'};value.images={hero:{src:'media/ui/brand-full.svg',fit:'contain'}};
-      change('scenes','$slide:'+id,value);controller.open(id);
+      const number=Number(body.querySelector('select').value),after=preset.after||controller.after();
+      const id='C-'+crypto.randomUUID(),value=emptyRecord();value.fields={title,context:'',stage:String(number),after,needsMode:'none',detached:body.querySelector('[aria-label="Создать без связей"]').checked?'yes':'no'};value.images={hero:{src:'media/ui/brand-full.svg',fit:'contain'}};
+      addAuthoredDefinition('$slide:'+id,value,number,after);controller.open(id);
+    });
+  }
+  function createChoice(number,after,detached=false){
+    modal('Новая развилка',body=>{body.append(element('label',{},'Название развилки'),element('input',{'aria-label':'Название развилки',maxlength:120,value:'Выберите вариант'}));},body=>{
+      const title=body.querySelector('input').value.trim();if(!title)throw Error('Введите название развилки.');
+      const id='N-'+crypto.randomUUID(),value=emptyRecord();value.fields={title,stage:String(number),after,kind:'choice',detached:detached?'yes':'no'};
+      addAuthoredDefinition('$node:'+id,value,number,after);window.PresenterRouteGraph.focus(id);
     });
   }
   function editSlideTexts(){
@@ -416,36 +449,52 @@
     },body=>{const value=record();body.querySelectorAll('[data-text-key]').forEach(input=>value.fields[input.dataset.textKey]=input.value);commit(value);});
     dialog.querySelector('.dialog-actions .primary').textContent='Сохранить';
   }
+  function removeAuthoredNode(id,number){
+    const doc=mergedDoc(),nodeKey=id.startsWith('N-')?'$node:'+id:'$slide:'+id,graphKey=window.RouteGraphModel.key(number);
+    const links=doc.layout[graphKey]||window.RouteGraphModel.defaults(doc,number),incoming=links.filter(s=>s.split('|')[1]===id),outgoing=links.filter(s=>s.split('|')[0]===id);
+    const next=links.filter(s=>!s.startsWith(id+'|')&&s.split('|')[1]!==id);
+    for(const before of incoming)for(const after of outgoing){const[a,,condition]=before.split('|'),[,b]=after.split('|');if(a!==b)next.push(a+'|'+b+'|'+condition);}
+    const hidden=[...new Set([...(doc.layout['hidden-slides']||[]),id])];doc.layout['hidden-slides']=hidden;
+    if(id.startsWith('N-'))delete doc.scenes[nodeKey];
+    const remaining=window.RouteGraphModel.definition(doc,number).root;
+    if(remaining)doc.layout[graphKey]=[...new Set(next)];else delete doc.layout[graphKey];
+    validateDoc(doc);
+    const operations=[['layout','hidden-slides',hidden],['layout',graphKey,remaining?doc.layout[graphKey]:null]];if(id.startsWith('N-'))operations.push(['scenes',nodeKey,null]);changeMany(operations);
+  }
   function deleteSlide(){
     const controller=window.PresenterSlideController;if(!controller?.canDelete())return;
-    const value=[...new Set([...(mergedDoc().layout['hidden-slides']||[]),currentScene])];
-    change('layout','hidden-slides',value);report('Слайд удален из текущего этапа. Его можно вернуть кнопкой отмены.');
+    removeAuthoredNode(currentScene,controller.stage());report('Экран удален. Его можно вернуть кнопкой отмены.');
   }
   function configureNeeds(){
     const id=currentScene,custom=Boolean(publicStory.scenes[id]?.custom),definitionKey=(custom?'$slide:':'$screen:')+id,definition=clone(mergedDoc().scenes[definitionKey]||emptyRecord());
     definition.fields ||= {};
+    if(!custom&&!mergedDoc().scenes[definitionKey]&&!document.getElementById('visual-controls').hidden){
+      definition.fields.needsMode='question';definition.fields.question=id==='U05'?'Как вы обычно добираетесь?':'Что важнее на этом слайде?';
+      (visualContexts[id]||[]).forEach((option,i)=>{if(option){definition.fields['choice-'+(i+1)]=id==='U05'?['Общественный транспорт','Личный автомобиль'][i]||option.control:option.control;if(id==='U05'){definition.fields['next-'+(i+1)]=i===0?'T01.1':'T02.1';definition.fields['transport-'+(i+1)]=i===0?'mt':'auto';}}});
+    }
+
     const existing=Object.entries(definition.fields).filter(([key])=>key.startsWith('choice-'));
     let nextSlot=Math.max(0,...existing.map(([key])=>Number(key.slice(7))))+1;
-    const rows=existing.filter(([,label])=>label.trim()).map(([key,label])=>({slot:Number(key.slice(7)),label})).sort((a,b)=>a.slot-b.slot);
+    const rows=existing.filter(([,label])=>label.trim()).map(([key,label])=>({slot:Number(key.slice(7)),label,next:definition.fields['next-'+key.slice(7)]||'',transport:definition.fields['transport-'+key.slice(7)]||''})).sort((a,b)=>a.slot-b.slot);
     const saveConfiguration=body=>{
       const value=clone(definition),mode=body.querySelector('[name=needs-mode]').value,question=body.querySelector('[name=needs-question]').value.trim();
       value.fields.needsMode=mode;value.fields.question=question;
       for(const[key]of existing)value.fields[key]='';
       const inputs=[...body.querySelectorAll('[data-answer-slot]')];
-      for(const input of inputs){const text=input.value.trim();if(mode==='question'&&!text)throw Error('Заполните ответы или удалите пустую строку.');value.fields['choice-'+input.dataset.answerSlot]=text;}
+      for(const input of inputs){const text=input.value.trim();if(mode==='question'&&!text)throw Error('Заполните ответы или удалите пустую строку.');value.fields['choice-'+input.dataset.answerSlot]=text;value.fields['next-'+input.dataset.answerSlot]=body.querySelector('[data-next-slot="'+input.dataset.answerSlot+'"]').value;value.fields['transport-'+input.dataset.answerSlot]=body.querySelector('[data-transport-slot="'+input.dataset.answerSlot+'"]')?.value||'';}
       const doc=emptyDoc();doc.scenes[definitionKey]=value;const validated=validateDoc(doc).scenes[definitionKey];
-      change('scenes',definitionKey,validated);
+      const full=mergedDoc();full.scenes[definitionKey]=validated;const number=window.PresenterSlideController.stage(),key=window.RouteGraphModel.key(number);let links=full.layout[key]||window.RouteGraphModel.defaults(full,number);links=links.filter(line=>!(line.startsWith(id+'|')&&line.split('|')[2].startsWith('answer')));if(mode==='question')for(const input of inputs){const slot=input.dataset.answerSlot,target=value.fields['next-'+slot],transport=value.fields['transport-'+slot];if(target){links.push(id+'|'+target+'|answer'+slot);if(id==='U05'&&transport){links=links.filter(line=>!(line.startsWith(id+'|')&&line.endsWith('|'+transport)));links.push(id+'|'+target+'|'+transport);}}}for(const line of [...links]){const target=line.split('|')[1];if(line.split('|')[2].startsWith('answer')&&target!==window.RouteGraphModel.definition(full,number).exit&&!links.some(edge=>edge.startsWith(target+'|')))links.push(target+'|'+(number===4&&target!=='U06'?'U06':window.RouteGraphModel.definition(full,number).exit)+'|any');}full.layout[key]=links;validateDoc(full);changeMany([['scenes',definitionKey,validated],['layout',key,links]]);
     };
     const dialog=modal('Тип экрана и варианты показа',body=>{
       body.append(element('p',{},'Вопрос и ответы видит менеджер. Для каждого ответа можно отдельно изменить картинку, тексты и плашки.'));
-      const select=element('select',{name:'needs-mode','aria-label':'Блок потребностей'});for(const[value,label]of [['none','Обычный'],['question','Интерактивный']])select.append(new Option(label,value));select.value=definition.fields.needsMode==='question'?'question':'none';body.append(select);
+      const select=element('select',{name:'needs-mode','aria-label':'Тип экрана'});for(const[value,label]of [['none','Обычный'],['question','Интерактивный']])select.append(new Option(label,value));select.value=definition.fields.needsMode==='question'?'question':'none';body.append(select);
       const config=element('section'),label=element('label',{},'Вопрос менеджера'),question=element('input',{name:'needs-question',maxlength:240,'aria-label':'Вопрос менеджера'});question.value=definition.fields.question||'';label.append(question);config.append(label);
       const list=element('div',{'aria-label':'Варианты ответа'});config.append(list);
       const addRow=row=>{
         const wrap=element('div',{class:'editor-choice-row'}),input=element('input',{'data-answer-slot':row.slot,'aria-label':'Ответ '+row.slot,maxlength:120});input.value=row.label;
         const frame=element('button',{type:'button'},'Настроить кадр'),remove=element('button',{type:'button','aria-label':'Удалить ответ '+row.slot},'×');
         remove.onclick=()=>wrap.remove();frame.onclick=()=>{try{saveConfiguration(body);window.PresenterSlideController.selectChoice(row.slot);dialog.close();report('Выбран ответ «'+input.value.trim()+'». Меняйте картинку, тексты и плашки обычными инструментами.');}catch(error){dialog.querySelector('[role=status]').textContent=error.message;}};
-        wrap.append(input,frame,remove);list.append(wrap);
+        const next=element('select',{'data-next-slot':row.slot,'aria-label':'Переход после ответа '+row.slot});next.append(new Option('Продолжить по истории',''));const doc=mergedDoc(),number=window.PresenterSlideController.stage();window.RouteGraphModel.ids(doc,number).filter(target=>target!==id).forEach(target=>next.append(new Option(doc.scenes?.['$node:'+target]?.fields.title||doc.scenes?.['$slide:'+target]?.fields.title||brandContent.scenes[target]?.title||target,target)));next.value=row.next||'';wrap.append(input,next);if(window.PresenterSlideController.stage()===4){const transport=element('select',{'data-transport-slot':row.slot,'aria-label':'Способ поездки для ответа '+row.slot});for(const[v,t]of [['','Не менять способ поездки'],['auto','На машине'],['mt','Общественный транспорт'],['pd','Пешком']])transport.append(new Option(t,v));transport.value=row.transport||'';wrap.append(transport);}wrap.append(frame,remove);list.append(wrap);
       };
       rows.forEach(addRow);
       const add=element('button',{type:'button',class:'secondary'},'+ Ответ');add.onclick=()=>{if(nextSlot>20){dialog.querySelector('[role=status]').textContent='На слайде уже использованы 20 вариантов. Создайте новый слайд для следующего вопроса.';return;}addRow({slot:nextSlot++,label:''});list.lastElementChild.querySelector('input').focus();};config.append(add);
@@ -618,7 +667,7 @@
     for(const [id,label]of [['select','↖ Выбрать'],['move','⠿ Блоки'],['circle','○ Круг'],['rect','□ Квадрат'],['pencil','✎ Карандаш'],['arrow','↗ Стрелка'],['text','Т Текст']]){const b=element('button',{type:'button','data-tool':id,'aria-pressed':false},label);b.onclick=()=>chooseTool(id);tools.append(b);}toolbar.append(tools);
     const objectList=element('select',{id:'editor-object-list','aria-label':'Выбрать рисунок или текст'});objectList.onchange=()=>{const id=objectList.value;chooseTool('select');if(id)selected={id};renderObjects();};toolbar.append(objectList);
     const action=(label,fn,attrs={})=>{const b=element('button',{type:'button',...attrs},label);b.onclick=fn;toolbar.append(b);return b;};
-    action('+ Слайд',createSlide);action('Удалить слайд',deleteSlide,{id:'editor-delete-slide'});action('Тексты',editSlideTexts);action('Потребности',configureNeeds);action('Тип экрана',configureNeeds);action('Картинка',replaceImage);action('+ Плашка',addCaption);action('Изменить текст',editSelected);action('Удалить',removeSelected);action('↶',()=>undo(),{'aria-label':'Отменить'});action('↷',()=>undo(true),{'aria-label':'Повторить'});action('↑',()=>moveSelected(-1),{'aria-label':'Переместить блок раньше'});action('↓',()=>moveSelected(1),{'aria-label':'Переместить блок позже'});
+    action('+ Слайд',createSlide);action('Удалить слайд',deleteSlide,{id:'editor-delete-slide'});action('Тексты',editSlideTexts);action('Тип экрана',configureNeeds);action('Картинка',replaceImage);action('+ Плашка',addCaption);action('Изменить текст',editSelected);action('Удалить',removeSelected);action('↶',()=>undo(),{'aria-label':'Отменить'});action('↷',()=>undo(true),{'aria-label':'Повторить'});action('↑',()=>moveSelected(-1),{'aria-label':'Переместить блок раньше'});action('↓',()=>moveSelected(1),{'aria-label':'Переместить блок позже'});
     const label=element('label',{},'Цвет'),picker=element('input',{type:'color',value:color,'aria-label':'Цвет объекта'});picker.oninput=()=>{color=picker.value;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.color=color;commit(value);}}};label.append(picker);toolbar.append(label);
     const widthLabel=element('label',{},'Линия'),width=element('input',{type:'number',min:1,max:12,value:3,'aria-label':'Толщина линии'});width.onchange=()=>{stroke=bounded(Number(width.value)||3,1,12);width.value=stroke;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.stroke=stroke;commit(value);}}};widthLabel.append(width);toolbar.append(widthLabel);
     const extra=element('details'),summary=element('summary',{},'Файл и сброс'),extraBody=element('div',{class:'editor-extra'});extra.append(summary,extraBody);
@@ -643,7 +692,7 @@
       if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='z'){event.preventDefault();undo(event.shiftKey);}if(['Delete','Backspace'].includes(event.key)){event.preventDefault();removeSelected();}if(event.key==='Escape'){selected=undefined;selectedBlock=undefined;chooseTool('select');}});
   }
   if(isManager){
-    try{const saved=JSON.parse(localStorage.getItem(storageKey)||localStorage.getItem('samolet.presenter.edits.v1')||'null');if(saved){savedRevision=saved.baseRevision;for(const [src,dataUrl]of Object.entries(saved.assets||{}))imageCache.set(src,imageTools.validate({src,dataUrl}).dataUrl);for(const group of ['scenes','layout'])for(const [key,entry]of Object.entries(saved[group]||{})){const normalized={};for(const side of ['before','after']){if(entry[side]===null)normalized[side]=null;else{const doc=emptyDoc();doc[group][key]=entry[side];normalized[side]=imageTools.ingest(validateDoc(doc),imageCache)[group][key];}}drafts[group][key]=normalized;}}}catch(_){drafts={scenes:{},layout:{}};imageCache.clear();}
+    try{const saved=JSON.parse(localStorage.getItem(storageKey)||localStorage.getItem('samolet.presenter.edits.v1')||'null');if(saved){savedRevision=saved.baseRevision;for(const [src,dataUrl]of Object.entries(saved.assets||{}))imageCache.set(src,imageTools.validate({src,dataUrl}).dataUrl);for(const group of ['scenes','layout'])for(const [key,entry]of Object.entries(saved[group]||{})){const normalized={};for(const side of ['before','after']){if(entry[side]===null)normalized[side]=null;else{const doc=emptyDoc();doc[group][key]=entry[side];normalized[side]=imageTools.ingest(validateDoc(doc,{deferGraph:true}),imageCache)[group][key];}}drafts[group][key]=normalized;}}}catch(_){drafts={scenes:{},layout:{}};imageCache.clear();}
     buildUI();
     document.getElementById('knowledge-add')?.addEventListener('click',()=>{
       if(!enabled)return;
@@ -676,7 +725,18 @@
     }catch(_){report('Публикация не загрузилась. Локальный черновик сохранен.');reconcile();}
     finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=false;}
   }
-  if(isManager)window.PresenterGraphEditor={enabled:()=>enabled,save:links=>change('layout','route-links',window.RouteGraphModel.validate(links))};
+  if(isManager)window.PresenterGraphEditor={
+    enabled:()=>enabled,
+    hasGraph:number=>Boolean(mergedDoc().layout[window.RouteGraphModel.key(number)]),
+    save:(links,number=4)=>change('layout',window.RouteGraphModel.key(number),window.RouteGraphModel.validate(links,mergedDoc(),number)),
+    create:(kind,number,after,options={})=>kind==='choice'?createChoice(number,after,Boolean(options.detached)):createSlide({stage:number,after,...options}),
+    configure(id){window.PresenterSlideController.open(id);configureNeeds();},
+    rename(id,title){
+      title=String(title).trim();if(!title)throw Error('Введите название узла.');
+      const key=(id.startsWith('N-')?'$node:':id.startsWith('C-')?'$slide:':'$label:')+id,value=clone(mergedDoc().scenes[key]||emptyRecord());value.fields.title=title.slice(0,120);change('scenes',key,value);
+    },
+    remove:removeAuthoredNode
+  };
   loadPublished();
   reconcile();
   addEventListener('pagehide',()=>{channel?.close();channel=undefined;channelSession=undefined;});

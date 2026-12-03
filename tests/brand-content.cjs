@@ -38,6 +38,7 @@ fs.mkdirSync(results,{recursive:true});
     for(const profile of profiles){await page.locator('#living-profile').selectOption(profile);await page.waitForFunction(({profile})=>document.querySelector('#stage [data-living]')?.dataset.living===profile,{profile});check(`Manager cue matches the selected life profile ${id}/${profile}`,await page.locator('#cue-title').innerText()===await page.locator('#stage h1').innerText());if(id==='U09')check(`Plan action follows the selected profile ${profile}`,await page.locator('#cue-action').innerText()===await page.evaluate(key=>brandManagerContent.profiles[key],profile));}
     await page.locator('#living-profile').selectOption('self-family');
    }
+   if(id==='U05')await page.locator('#visual-options button').last().click();
    if(id==='U07'){
     await page.locator('#branch-options button').first().click();await page.waitForSelector('[data-scene="F01.1"]');
     for(let i=0;i<4;i++)await page.locator('#next').click();

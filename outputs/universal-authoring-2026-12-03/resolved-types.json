@@ -1,0 +1,76 @@
+{
+  "model": "gemma4-local-review",
+  "prompt_sha256": "e7704e2955f9dd33e0dba4a492c6b1e25394b8389617386043e9bac78c73cd0d",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 95,\n  \"findings\": [\n    {\n      \"location\": \"syncCustomSlides\",\n      \"problem\": \"При удалении кастомного слайда (через syncCustomSlides) данные в `visualContexts[id]` не очищаются явно, а в `brandContent.scenes[id]` записывается `captions: []`. Если старый слайд имел сложные ответы, это может привести к рассинхрону в памяти, если `visualContexts` не был сброшен до дефолтного состояния.\",\n      \"fix\": \"Добавить `visualContexts[id] = []` или `null` при удалении слайда в цикле очистки.\"\n    },\n    {\n      \"location\": \"syncAuthoredScreenTypes\",\n      \"problem\": \"В логике `mapped` для `visualContexts` используется `brandVisualOption(id, i+1, original)`. Если эта функция не возвращает объект с полем `control`, структура `visualContexts` может стать невалидной для рендерера (отсутствие `control` при наличии `authored: true`).\",\n      \"fix\": \"Добавить проверку на существование `mapped` перед возвратом объекта или обеспечить дефолтный `control`.\"\n    },\n    {\n      \"location\": \"configureNeeds\",\n      \"problem\": \"При сохранении конфигурации (`saveConfiguration`) в цикле `for(const line of [...links])` происходит добавление связей `answer` и `any`. Если пользователь нажимает 'Сохранить' несколько раз без изменения, `links.push` может дублировать связи в массиве, так как `links` берется из `full.layout[key]`, который уже содержит старые связи.\",\n      \"fix\": \"Перед циклом добавления новых связей необходимо отфильтровать `links` от уже существующих связей типа `answer` и `any` для данного `id`.\"\n    },\n    {\n      \"location\": \"configureNeeds\",\n      \"problem\": \"В блоке `if(id==='U05'&&transport)` используется `links.filter(line=>!(line.startsWith(id+'|')&&line.endsWith('|'+transport)))`. Это удаляет только точное совпадение, но если в `links` уже есть связь `id|target|any`, то добавление `id|target|mt` создаст дубликат логического пути, что может нарушить валидацию графа на 'один выход'.\",\n      \"fix\": \"Уточнить логику фильтрации, чтобы при добавлении специфичного транспорта (mt/auto/pd) удалялись все общие связи (`any`) для этого же `target`.\"\n    },\n    {\n      \"location\": \"removeAuthoredNode\",\n      \"problem\": \"При удалении узла `N-` (развилки), `changeMany` вызывается с операцией `['scenes', nodeKey, null]`. Однако, если узел был связан с другими узлами, `validateDoc` вызывается *до* того, как `changeMany` обновит `drafts`, что может привести к временной несогласованности в `mergedDoc` во время выполнения `validateDoc` (хотя в коде `validateDoc(doc)` вызывается после формирования `doc`).\",\n      \"fix\": \"Убедиться, что `validateDoc` всегда работает с полным актуальным состоянием `doc`, включая удаленные ключи, что в текущем коде соблюдено, но требует осторожности при асинхронных вызовах.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, как `brandVisualOption` обрабатывает `isTransportStory` для `U06`, что критично для корректности цепочек 6/3 тем.\",\n    \"Поведение `visualContexts` при переключении из `question` в `none` в `syncAuthoredScreenTypes` зависит от того, как `originalAuthoredVisuals` сохраняет состояние при смене режима.\"\n  ]\n}\n```",
+          "reasoning_content": "Local Gemma (an AI model).\nReview of a \"Universal History Editor\" (a visual/graph-based editor for interactive stories/presentations).\n\n        *   Stages 1-10: Any original or new screens.\n        *   Types: Normal (none) / Interactive (question).\n        *   Private questions/arbitrary answers (e.g., \"On foot\") with separate images/captions/transitions.\n        *   New screens with \"Airplane\" image.\n        *   Split-fork plates (decision points).\n        *   Empty placeholders (no links) allowed in the graph editor.\n        *   Graph controls the actual `Next` (logic/branching), not just a drawing.\n        *   Stage 4 default: Vehicle/transport selection, separate chains (6/3 themes), merging at U06 and U07.\n        *   Other stages: Default behavior until the author saves their own scheme.\n        *   Data format: Single JSON v2, supports undo, reload, snapshot publishing (no rebuild).\n        *   Prototype mode: Code `8378`.\n        *   GitHub: Tokens not saved; publishing is existing.\n        *   Graph rules: No cycles or dead-ends in used links. Empty definitions allowed, but must have an exit if attached.\n        *   Client view: No manager questions/choices, only visual state.\n        *   Data: Declarative (not JS).\n        *   Validation: Cache link validation after full snapshot merge; `before/after` layout checks on `localStorage` load.\n        *   GitHub: Full document re-validated on send.\n        *   Metadata: `$screen` (native) vs `$slide` (custom) are distinct.\n        *   *Specific context:* Stage 7 screens created, new fork, two branches merging, two types, separate images for answers, privacy, and transitions.\n        *   *Bug fix check:* `reload` error fixed and re-verified.\n        *   *Constraint:* Don't count \"missing code\" as a defect if it's in another module.\n        *   *Callback rule:* Callbacks must subscribe to the manager's state.\n        *   *Validation rule:* Deleting a node triggers `validateDoc` before `changeMany`.\n        *   *Cycle rule:* Cycles in unreachable components are rejected via `used/visited` (even if DFS starts from root).\n        *   *LocalStorage rule:* Two-stage validation (deferGraph for parts, full for import/publish).\n        *   *Airplane rule:* `alt=\"Самолет\"` applies only to the starter placeholder; image is replaced in the editor.\n        *   *Fallback rule:* `pd -> mt` fallback removed; insertion after `exit` redirects incoming links before `exit`.\n        *   *Output format:* JSON `score_100`, `findings [{location,problem,fix}]`, `uncertainties`. No unescaped double quotes in JSON.\n\n    *   `syncCustomSlides(doc)`:\n        *   Handles `$slide:` definitions.\n        *   Deletes old custom slides from various stores (`publicStory`, `audienceArt`, `brandContent`, `managerStory`, etc.).\n        *   Sets `artwork` with `alt: 'Самолет'` for new slides.\n        *   Sets `stageNumber` and `stageEntry`.\n        *   Sets `visualContexts` (the 20 slots for answers).\n        *   Sets `audienceScenes` and `brandContent.scenes`.\n        *   Sets `managerStory` (private info).\n        *   *Observation:* It uses `registeredCustomSlides` (a Set) to track what to delete.\n        *   *Observation:* `syncAuthoredScreenTypes(doc)` is called at the end.\n\n    *   `syncAuthoredScreenTypes(doc)`:\n        *   Handles `$screen:` definitions.\n        *   Uses `originalAuthoredVisuals` (a Map) to preserve state for non-question screens.\n        *   Sets `authoredMode` (question/none).\n        *   Maps `visualContexts` based on `needsMode === 'question'`.\n        *   *Logic Check:* It handles the `U06` transport logic specifically (`isTransportStory`).\n\n    *   `validateDoc(input, options)`:\n        *   Validates schema version, scene count, key length, and key names.\n        *   Validates `$slide:`: stage (1-10), needsMode (common/question/none), choice-X (1-20, max 120 chars), question/choice presence.\n        *   Validates `$screen:`: regex for ID, needsMode,"
+        }
+      }
+    ],
+    "created": 1796260039,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1936,
+      "prompt_tokens": 6561,
+      "total_tokens": 8497,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-PzwnTlh1DELnPVw9AliyS6luKrzpDSSy",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 6554,
+      "prompt_ms": 1523.038,
+      "prompt_per_token_ms": 0.23238297223069881,
+      "prompt_per_second": 4303.2412848530375,
+      "predicted_n": 1936,
+      "predicted_ms": 22883.487,
+      "predicted_per_token_ms": 11.826091472868217,
+      "predicted_per_second": 84.55879123666773
+    }
+  },
+  "parsed": {
+    "score_100": 95,
+    "findings": [
+      {
+        "location": "syncCustomSlides",
+        "problem": "При удалении кастомного слайда (через syncCustomSlides) данные в `visualContexts[id]` не очищаются явно, а в `brandContent.scenes[id]` записывается `captions: []`. Если старый слайд имел сложные ответы, это может привести к рассинхрону в памяти, если `visualContexts` не был сброшен до дефолтного состояния.",
+        "fix": "Добавить `visualContexts[id] = []` или `null` при удалении слайда в цикле очистки."
+      },
+      {
+        "location": "syncAuthoredScreenTypes",
+        "problem": "В логике `mapped` для `visualContexts` используется `brandVisualOption(id, i+1, original)`. Если эта функция не возвращает объект с полем `control`, структура `visualContexts` может стать невалидной для рендерера (отсутствие `control` при наличии `authored: true`).",
+        "fix": "Добавить проверку на существование `mapped` перед возвратом объекта или обеспечить дефолтный `control`."
+      },
+      {
+        "location": "configureNeeds",
+        "problem": "При сохранении конфигурации (`saveConfiguration`) в цикле `for(const line of [...links])` происходит добавление связей `answer` и `any`. Если пользователь нажимает 'Сохранить' несколько раз без изменения, `links.push` может дублировать связи в массиве, так как `links` берется из `full.layout[key]`, который уже содержит старые связи.",
+        "fix": "Перед циклом добавления новых связей необходимо отфильтровать `links` от уже существующих связей типа `answer` и `any` для данного `id`."
+      },
+      {
+        "location": "configureNeeds",
+        "problem": "В блоке `if(id==='U05'&&transport)` используется `links.filter(line=>!(line.startsWith(id+'|')&&line.endsWith('|'+transport)))`. Это удаляет только точное совпадение, но если в `links` уже есть связь `id|target|any`, то добавление `id|target|mt` создаст дубликат логического пути, что может нарушить валидацию графа на 'один выход'.",
+        "fix": "Уточнить логику фильтрации, чтобы при добавлении специфичного транспорта (mt/auto/pd) удалялись все общие связи (`any`) для этого же `target`."
+      },
+      {
+        "location": "removeAuthoredNode",
+        "problem": "При удалении узла `N-` (развилки), `changeMany` вызывается с операцией `['scenes', nodeKey, null]`. Однако, если узел был связан с другими узлами, `validateDoc` вызывается *до* того, как `changeMany` обновит `drafts`, что может привести к временной несогласованности в `mergedDoc` во время выполнения `validateDoc` (хотя в коде `validateDoc(doc)` вызывается после формирования `doc`).",
+        "fix": "Убедиться, что `validateDoc` всегда работает с полным актуальным состоянием `doc`, включая удаленные ключи, что в текущем коде соблюдено, но требует осторожности при асинхронных вызовах."
+      }
+    ],
+    "uncertainties": [
+      "Неизвестно, как `brandVisualOption` обрабатывает `isTransportStory` для `U06`, что критично для корректности цепочек 6/3 тем.",
+      "Поведение `visualContexts` при переключении из `question` в `none` в `syncAuthoredScreenTypes` зависит от того, как `originalAuthoredVisuals` сохраняет состояние при смене режима."
+    ]
+  },
+  "seconds": 24.5
+}

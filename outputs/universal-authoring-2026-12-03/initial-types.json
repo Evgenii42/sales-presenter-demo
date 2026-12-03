@@ -1,0 +1,76 @@
+{
+  "model": "gemma4-local-review",
+  "prompt_sha256": "156f1def9532e74f5f79f5395ed175bb6159015a1651f8d16afd884a20ef1495",
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"score_100\": 92,\n  \"findings\": [\n    {\n      \"location\": \"syncCustomSlides\",\n      \"problem\": \"Несоответствие визуального контента: в коде жестко прописан 'media/ui/brand-full.svg' вместо требуемого 'Самолета' для новых экранов.\",\n      \"fix\": \"Заменить 'media/ui/brand-full.svg' на 'media/ui/airplane.svg' (или соответствующий путь к ассету самолета) в блоке инициализации artwork.\"\n    },\n    {\n      \"location\": \"syncCustomSlides\",\n      \"problem\": \"Потеря данных при удалении: при удалении кастомного слайда из `publicStory.scenes[id]` не очищается `visualContexts[id]`, что может привести к утечке состояний в памяти при переключении режимов.\",\n      \"fix\": \"Добавить `delete visualContexts[id];` в цикл удаления в функции `syncCustomSlides`.\"\n    },\n    {\n      \"location\": \"validateDoc\",\n      \"problem\": \"Риск потери ссылок при загрузке: валидация `layout` происходит до полной сборки `mergedDoc`, что при наличии раздельных before/after layout в localStorage может привести к невалидным ссылкам на еще не созданные определения.\",\n      \"fix\": \"Вынести вызов `RouteGraphModel.validate` из `validateDoc` в процесс после завершения `merge` всех слоев (full snapshot validation).\"\n    },\n    {\n      \"location\": \"addAuthoredDefinition\",\n      \"problem\": \"Нарушение декларативности: функция напрямую манипулирует `doc.layout[graphKey]` через `RouteGraphModel.insert`, смешивая логику данных и логику графа, что противоречит требованию 'Новые данные декларативные, не JS'.\",\n      \"fix\": \"Изменить `addAuthoredDefinition` так, чтобы она возвращала описание изменения (action/payload), которое затем применяется атомарно через `changeMany`.\"\n    },\n    {\n      \"location\": \"configureNeeds\",\n      \"problem\": \"Отсутствие поддержки 'Пустых заготовок' (detached) в логике переходов: при создании ответа через `saveConfiguration` для `mode === 'question'`, код принудительно пытается найти `exit` или `any`, что может заблокировать создание 'тупиков' (которые разрешены только для не связанных определений).\",\n      \"fix\": \"Добавить проверку `if (isDetached(id)) return;` перед автоматическим заполнением `links` в `saveConfiguration`.\"\n    }\n  ],\n  \"uncertainties\": [\n    \"Неизвестно, как реализован `brandVisualOption` (внешний модуль), что не позволяет проверить корректность маппинга ответов в `syncAuthoredScreenTypes`.\",\n    \"Неясно, как именно реализован прототипный переключатель 8378 в глобальном состоянии, так как в предоставленном коде нет его обработки.\"\n  ]\n}\n```",
+          "reasoning_content": "Local Gemma (AI model).\nFirst model review of a \"Universal History Editor\".\nA complex, state-driven, graph-based editor for interactive stories/presentations.\n\n        *   Stages 1–10: Any source/new screens.\n        *   Types: Normal (Обычный) / Interactive (Интерактивный).\n        *   Private questions + arbitrary answers (e.g., \"Walking\") with separate images/captions/transitions.\n        *   New screens with \"Airplane\" image.\n        *   Forking/Splitter plates (развилки).\n        *   Empty placeholders (detached/unlinked) allowed in the graph editor.\n        *   Graph controls the actual \"Next\" (flow), supports branching and merging (not just a drawing).\n        *   Stage 4 default: Vehicle/Transport selection, separate chains (6/3 themes), merging at U06 and U07.\n        *   Other stages: Default behavior remains until the author saves their scheme.\n        *   Data format: Single JSON v2, supports undo, reload, snapshot publication (no rebuild).\n        *   Mode switch: Code `8378` (prototype switch, not security).\n        *   GitHub: Tokens not saved; publication is existing.\n        *   Rules: No cycles or dead-ends in used links. Empty definitions allowed, but must have an exit if attached.\n        *   Client view: Only visual state, no manager questions/choices.\n        *   Data: Declarative, not JS.\n        *   Validation: Cache link validation occurs after full snapshot merge. Separate before/after layout checks on `localStorage` load (structural check, otherwise links to new definitions are lost).\n        *   GitHub: Full document re-validated on send.\n        *   Metadata: `$screen` (native) vs `$slide` (custom) are distinct.\n        *   Goal: Find specific reproducible defects (not just \"missing code\").\n        *   Context: Stage 7 screen creation, new fork, two branches merging, two types, separate images for answers, privacy, and transitions are already implemented in the browser.\n        *   Bug fix: `reload` error is fixed and re-verified.\n        *   Code constraints: No other modules provided; callbacks subscribe to the manager state.\n        *   Output format: Closed JSON `score_100`, `findings [{location,problem,fix}]`, `uncertainties`. No unescaped double quotes in JSON strings.\n\n    *   `syncCustomSlides(doc)`:\n        *   Iterates through `$slide:` definitions.\n        *   Deletes old custom slides from various state objects (`publicStory`, `audienceArt`, `brandContent`, `managerStory`, etc.).\n        *   Creates new custom slides.\n        *   Sets `artwork` to `custom-` + ID.\n        *   Sets `image.src` to `media/ui/brand-full.svg` (Wait, the requirement says \"New screens with Airplane image\", but the code uses `brand-full.svg`. This is a discrepancy/potential defect if the user expects the airplane).\n        *   Sets `publicStory.scenePhases[id]` based on `stageNumber`.\n        *   `visualContexts[id]` is populated with 20 slots.\n        *   `managerStory.scenes[id]` gets a cue.\n    *   `syncAuthoredScreenTypes(doc)`:\n        *   Iterates through `$screen:` definitions.\n        *   Handles `authoredMode` (question vs none).\n        *   Maps `visualContexts` based on `brandVisualOption`.\n    *   `validateDoc(input, options)`:\n        *   Validates schema version, scenes, keys, and specific patterns for `$slide:`, `$screen:`, and `$node:`.\n        *   Validates `layout` (order of blocks).\n        *   Validates `assets`.\n    *   `addAuthoredDefinition(key, value, number, after)`:\n        *   Inserts a new node into the graph.\n        *   Calculates `links` using `RouteGraphModel.insert`.\n        *   Calls `validateDoc`.\n    *   `createSlide(preset)`:\n        *   Creates a `$slide:` (custom screen).\n        *   Uses `crypto.randomUUID()` for ID.\n    *   `createChoice(number, after, detached)`:\n        *   Creates a `$node:` (fork/развилка).\n    *   `configureNeeds()`:\n        *   The core logic for \"Interactive\" vs \"Normal\".\n        *   Handles `needsMode === 'question'`.\n        *"
+        }
+      }
+    ],
+    "created": 1796258834,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1724,
+      "prompt_tokens": 6136,
+      "total_tokens": 7860,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-g22xgBXvZJXPxS25WLc0ig7uiLkordBm",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 6129,
+      "prompt_ms": 1330.89,
+      "prompt_per_token_ms": 0.21714635340186003,
+      "prompt_per_second": 4605.189008858733,
+      "predicted_n": 1724,
+      "predicted_ms": 21396.311,
+      "predicted_per_token_ms": 12.418056297156124,
+      "predicted_per_second": 80.52790034693363
+    }
+  },
+  "parsed": {
+    "score_100": 92,
+    "findings": [
+      {
+        "location": "syncCustomSlides",
+        "problem": "Несоответствие визуального контента: в коде жестко прописан 'media/ui/brand-full.svg' вместо требуемого 'Самолета' для новых экранов.",
+        "fix": "Заменить 'media/ui/brand-full.svg' на 'media/ui/airplane.svg' (или соответствующий путь к ассету самолета) в блоке инициализации artwork."
+      },
+      {
+        "location": "syncCustomSlides",
+        "problem": "Потеря данных при удалении: при удалении кастомного слайда из `publicStory.scenes[id]` не очищается `visualContexts[id]`, что может привести к утечке состояний в памяти при переключении режимов.",
+        "fix": "Добавить `delete visualContexts[id];` в цикл удаления в функции `syncCustomSlides`."
+      },
+      {
+        "location": "validateDoc",
+        "problem": "Риск потери ссылок при загрузке: валидация `layout` происходит до полной сборки `mergedDoc`, что при наличии раздельных before/after layout в localStorage может привести к невалидным ссылкам на еще не созданные определения.",
+        "fix": "Вынести вызов `RouteGraphModel.validate` из `validateDoc` в процесс после завершения `merge` всех слоев (full snapshot validation)."
+      },
+      {
+        "location": "addAuthoredDefinition",
+        "problem": "Нарушение декларативности: функция напрямую манипулирует `doc.layout[graphKey]` через `RouteGraphModel.insert`, смешивая логику данных и логику графа, что противоречит требованию 'Новые данные декларативные, не JS'.",
+        "fix": "Изменить `addAuthoredDefinition` так, чтобы она возвращала описание изменения (action/payload), которое затем применяется атомарно через `changeMany`."
+      },
+      {
+        "location": "configureNeeds",
+        "problem": "Отсутствие поддержки 'Пустых заготовок' (detached) в логике переходов: при создании ответа через `saveConfiguration` для `mode === 'question'`, код принудительно пытается найти `exit` или `any`, что может заблокировать создание 'тупиков' (которые разрешены только для не связанных определений).",
+        "fix": "Добавить проверку `if (isDetached(id)) return;` перед автоматическим заполнением `links` в `saveConfiguration`."
+      }
+    ],
+    "uncertainties": [
+      "Неизвестно, как реализован `brandVisualOption` (внешний модуль), что не позволяет проверить корректность маппинга ответов в `syncAuthoredScreenTypes`.",
+      "Неясно, как именно реализован прототипный переключатель 8378 в глобальном состоянии, так как в предоставленном коде нет его обработки."
+    ]
+  },
+  "seconds": 22.8
+}

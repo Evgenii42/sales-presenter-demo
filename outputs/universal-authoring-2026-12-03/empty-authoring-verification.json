@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "name": "Transport story has text above its image",
+      "ok": true
+    },
+    {
+      "name": "Unknown mode requires a choice",
+      "ok": true
+    },
+    {
+      "name": "Walking does not silently use the public transport branch",
+      "ok": true
+    },
+    {
+      "name": "An empty screen can be created without any connections",
+      "ok": true
+    },
+    {
+      "name": "Unconnected screen is visible and labelled in the menu",
+      "ok": true
+    },
+    {
+      "name": "The existing travel question is editable from its graph",
+      "ok": true
+    },
+    {
+      "name": "A third arbitrary answer is available",
+      "ok": true
+    },
+    {
+      "name": "Walking updates the confirmed travel mode",
+      "ok": true
+    },
+    {
+      "name": "Third branch opens its new base screen",
+      "ok": true
+    },
+    {
+      "name": "New branch has a safe continuation",
+      "ok": true
+    },
+    {
+      "name": "Client does not receive private choices",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

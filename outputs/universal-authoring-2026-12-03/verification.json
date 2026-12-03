@@ -1,0 +1,134 @@
+{
+  "version": "0.24.0",
+  "suites_passed": 23,
+  "suites": [
+    {
+      "file": "tests/brand-data.cjs",
+      "exit": 0,
+      "evidence": "editor-regression-fixed.json"
+    },
+    {
+      "file": "tests/prototype.cjs",
+      "exit": 0,
+      "evidence": "regression-initial.txt",
+      "note": "Completed before the eighth suite failed on the superseded default transport skip."
+    },
+    {
+      "file": "tests/layout.cjs",
+      "exit": 0,
+      "evidence": "regression-initial.txt",
+      "note": "Completed before the eighth suite failed on the superseded default transport skip."
+    },
+    {
+      "file": "tests/editor.cjs",
+      "exit": 0,
+      "evidence": "editor-regression-fixed.json"
+    },
+    {
+      "file": "tests/editor-publish.cjs",
+      "exit": 0,
+      "evidence": "editor-regression-fixed.json"
+    },
+    {
+      "file": "tests/editor-edge.cjs",
+      "exit": 0,
+      "evidence": "editor-regression-fixed.json"
+    },
+    {
+      "file": "tests/editor-images.cjs",
+      "exit": 0,
+      "evidence": "editor-regression-fixed.json"
+    },
+    {
+      "file": "tests/brand-content.cjs",
+      "exit": 0,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/zhanna-story.cjs",
+      "exit": 0,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/brand-visual-audit.cjs",
+      "exit": 0,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/zhanna-reference-ui.cjs",
+      "exit": 0,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/shared-slide.cjs",
+      "exit": 0,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/caption-placement.cjs",
+      "exit": 0,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/needs-dialog.cjs",
+      "exit": 0,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/slide-editor.cjs",
+      "exit": 0,
+      "evidence": "regression-last-fixed.json"
+    },
+    {
+      "file": "tests/slide-choices.cjs",
+      "exit": 0,
+      "evidence": "regression-last-fixed.json"
+    },
+    {
+      "file": "tests/moscow-map.cjs",
+      "exit": 0,
+      "evidence": "regression-last-fixed.json"
+    },
+    {
+      "file": "tests/company-scale.cjs",
+      "exit": 0,
+      "evidence": "regression-last-fixed.json"
+    },
+    {
+      "file": "tests/project-overview.cjs",
+      "exit": 0,
+      "evidence": "regression-last-fixed.json"
+    },
+    {
+      "file": "tests/route-graph.cjs",
+      "exit": 0,
+      "evidence": "regression-last-fixed.json"
+    },
+    {
+      "file": "tests/story-authoring.cjs",
+      "exit": 0,
+      "evidence": "regression-last-fixed.json"
+    },
+    {
+      "file": "tests/empty-authoring.cjs",
+      "exit": 0,
+      "evidence": "regression-last-fixed.json"
+    },
+    {
+      "file": "tests/authoring-stages.cjs",
+      "exit": 0,
+      "evidence": "regression-last-fixed.json"
+    }
+  ],
+  "strategy": "All 23 suites passed across sequential batches. Superseded navigation assertions and picture-relative drawing coordinates were corrected. A real JSON layout-order defect was fixed; affected editor suites were repeated. Initial negative logs are retained.",
+  "openspec": {
+    "passed": 21,
+    "failed": 0
+  },
+  "gemma": {
+    "graph": 100,
+    "types": 95,
+    "layout_order_fix": 100
+  },
+  "ui_publication": "Mock GitHub responses; no customer token used. Code deployment is verified separately."
+}

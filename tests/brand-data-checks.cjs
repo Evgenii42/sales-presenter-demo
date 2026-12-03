@@ -45,7 +45,7 @@ function verifyBrandData(sources) {
  const nextSource=manager.slice(manager.indexOf('  function nextMain(id)'),manager.indexOf('  function futureReviewReturn()'));
  const makeRoute=new Function('order','managerStory','publicStory','projectScenes','phaseFor','isTransportStory','routeGraph',`const openingOrder=publicStory.meetingOpening||[...publicStory.companyOpening,'P04']; const branchSteps=new Map(); for(const [gate,branches] of Object.entries(managerStory.gates))for(const branch of branches)branch.scenes.forEach((id,i)=>branchSteps.set(id,{gate,branch,i})); const futureReviewReturn=()=>undefined;\n${nextSource}\nreturn {nextMain,nextFor};`);
  for(const route of ['main','short']){
-  const helpers=makeRoute(api.managerStory[route],api.managerStory,api.publicStory,api.projectScenes,api.phaseFor,id=>api.brandContent.scenes[id]?.presentation==='routes',{next:id=>id==='U06'?'U07':'U06'});
+  const helpers=makeRoute(api.managerStory[route],api.managerStory,api.publicStory,api.projectScenes,api.phaseFor,id=>api.brandContent.scenes[id]?.presentation==='routes',{handles:id=>api.brandContent.scenes[id]?.presentation==='routes',next:id=>id==='U06'?'U07':'U06'});
   for(const [gate,branches]of Object.entries(api.managerStory.gates))for(const branch of branches){
    const expected=helpers.nextMain(gate),actual=helpers.nextFor(branch.scenes.at(-1));
    check(`Actual ${route} branch continuation: ${branch.id}`,!!actual&&actual===expected,{gate,target:actual});
