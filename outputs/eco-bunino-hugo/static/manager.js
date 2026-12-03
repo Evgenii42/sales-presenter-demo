@@ -532,7 +532,7 @@ function startManager(session, send) {
   }
 
   function showVisualControls(id) {
-    const choices = isProjectOverview(id) || (isTransportStory(id) && id !== "U05") || ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
+    const choices = hasAuthoredScreenType(id) || isProjectOverview(id) || (isTransportStory(id) && id !== "U05") || ["P04", "U15"].includes(id) || id.startsWith('C-') || currentLiving ? undefined : visualContexts[id];
     byId("visual-controls").hidden = !choices;
     const options = byId("visual-options");
     options.replaceChildren();
@@ -798,7 +798,7 @@ function startManager(session, send) {
 
   function showLivingControls(id, project) {
     const { lifePreview, librarySelection } = route.at(-1);
-    const show = project === demoProject && isLivingScene(id) && !lifePreview;
+    const show = project === demoProject && !hasAuthoredScreenType(id) && isLivingScene(id) && !lifePreview;
     const key = project === demoProject ? selectedLiving() : "";
     const profile = livingProfiles[key];
     const lot = profile ? livingLayouts[profile.layout] : undefined;
@@ -942,7 +942,7 @@ function startManager(session, send) {
     const current = route.at(-1);
     const { id, project, lifePreview, librarySelection } = current;
     const comparison = comparisonCues[id];
-    const living = lifePreview?.key || (project === demoProject && isLivingScene(id) ? selectedLiving() : "");
+    const living = hasAuthoredScreenType(id) ? "" : lifePreview?.key || (project === demoProject && isLivingScene(id) ? selectedLiving() : "");
     const profile = livingProfiles[living];
     const originalCue = profile ? livingCue(id, profile) : comparison ? {
       title: comparison[0], cue: comparison[1], seconds: 20,
@@ -958,8 +958,8 @@ function startManager(session, send) {
     mouse = undefined;
     byId("manager-mode").textContent = phase < 0 ? "Самолёт · Общая презентация" : `Проект · ${hubProjects[project].name}`;
     renderScene(id, project, living, lifePreview?.approximate, edition());
-    if (overview) accents.set(sceneKey(), 0);
-    if (transportStory && id === "U06") accents.set(sceneKey(), 0);
+    if (overview&&!hasAuthoredScreenType(id)) accents.set(sceneKey(), 0);
+    if (transportStory && id === "U06"&&!hasAuthoredScreenType(id)) accents.set(sceneKey(), 0);
     if(publicStory.scenes[id]?.custom&&!visualContexts[id]?.[(accents.get(sceneKey())||0)-1])accents.set(sceneKey(),0);
     if (id === "U15") accents.set("U15", { sale: 1, rent: 2 }[answers.future] || 0);
     applyVisualAccent(accents.get(sceneKey()));
@@ -1407,9 +1407,9 @@ function startManager(session, send) {
   stage.addEventListener("pointerleave", () => { mouse = undefined; schedulePublish(); }, options);
   const observer = new ResizeObserver(schedulePublish);
   observer.observe(stage);
-  const firstStage=storyStages[0],baseFirstSlides=[...brandContent.navigation[0].scenes],laterOpening=brandContent.navigation[1].scenes;
+  const originalStages=storyStages.map(stage=>JSON.parse(JSON.stringify(stage))),baseShort=[...managerStory.short];
   function showKnownNeeds(){
-    const overview=isProjectOverview(currentScene)||isTransportStory(currentScene),box=byId('known-needs');
+    const overview=isProjectOverview(currentScene)||isTransportStory(currentScene)||hasAuthoredScreenType(currentScene),box=byId('known-needs');
     box.hidden=!overview;
     byId('needs-card').classList.toggle('overview-needs',overview);
     byId('needs-title').textContent=overview?'Потребности клиента':'Потребности по текущему слайду';
@@ -1422,14 +1422,16 @@ function startManager(session, send) {
     byId('known-needs-empty').hidden=!overview||Boolean(labels.length);
   }
   function showAuthoredNeeds(doc){
-    const custom=Boolean(publicStory.scenes[currentScene]?.custom),definition=doc.scenes?.['$slide:'+currentScene]?.fields||{},mode=definition.needsMode||'common';
+    const custom=Boolean(publicStory.scenes[currentScene]?.custom),authored=hasAuthoredScreenType(currentScene),controlled=custom||authored;
+    const definition=doc.scenes?.[(custom?'$slide:':'$screen:')+currentScene]?.fields||{},mode=definition.needsMode||'common';
     byId('needs-card').dataset.needsMode=custom?mode:'common';
-    byId('configure-needs').hidden=!custom;
+    byId('configure-needs').hidden=false;
     showKnownNeeds();
-    byId('quick-needs').hidden=custom?mode!=='common':isProjectOverview(currentScene)||isTransportStory(currentScene)||currentScene==='P04';
-    byId('authored-needs').hidden=!custom||mode!=='question';
+    byId('quick-needs').hidden=controlled?mode!=='common':isProjectOverview(currentScene)||isTransportStory(currentScene)||currentScene==='P04';
+    byId('authored-needs').hidden=!controlled||mode!=='question';
+    if(authored)for(const id of ['visual-controls','branch-options','household-fields','future-fields','priority-fields'])byId(id).hidden=true;
     const options=byId('authored-answers');options.replaceChildren();
-    if(!custom||mode!=='question')return;
+    if(!controlled||mode!=='question')return;
     byId('authored-question').textContent=definition.question||'';
     for(const[index,label]of [[0,'Пока не уточнили'],...Object.entries(definition).filter(([key,text])=>/^choice-([1-9]|1[0-9]|20)$/.test(key)&&text.trim()).map(([key,text])=>[Number(key.slice(7)),text]).sort((a,b)=>a[0]-b[0])]){
       const button=document.createElement('button');button.type='button';button.textContent=label;button.dataset.answer=String(index);button.setAttribute('aria-pressed',String(index===(accents.get(sceneKey())||0)));
@@ -1445,26 +1447,36 @@ function startManager(session, send) {
   };
   window.PresenterSlideController={
     apply(doc){
-      const definitions=Object.entries(doc.scenes||{}).filter(([key,record])=>key.startsWith('$slide:')&&record.fields.stage==='1');
+      const definitions=Object.entries(doc.scenes||{}).filter(([key])=>key.startsWith('$slide:'));
       const hidden=new Set(doc.layout?.['hidden-slides']||[]),signature=JSON.stringify([definitions,[...hidden]]);if(signature===firstSlidesSignature)return;
-      firstSlidesSignature=signature;const oldSlides=[...firstStage.scenes],oldIndex=oldSlides.indexOf(currentScene);
-      const slides=baseFirstSlides.filter(id=>!hidden.has(id));
-      for(const[key,record]of definitions){const id=key.slice(7);if(hidden.has(id))continue;const after=slides.indexOf(record.fields.after);slides.splice(after>=0?after+1:slides.length,0,id);}
-      firstStage.scenes=slides;firstStage.entry=slides[0];chapters[0].firstElementChild.disabled=!slides.length;
-      openingOrder.splice(0,openingOrder.length,...slides,...laterOpening);
-      const invalid=id=>hidden.has(id)||(id.startsWith('C-')&&!slides.includes(id));
+      firstSlidesSignature=signature;const previousStage=stageForScene(currentScene),previousIndex=previousStage?.scenes.indexOf(currentScene)||0;
+      const allCustom=[];
+      for(const stage of storyStages){
+        const base=originalStages.find(item=>item.number===stage.number),slides=base.scenes.filter(id=>!hidden.has(id));
+        for(const[key,record]of definitions.filter(([,record])=>Number(record.fields.stage)===stage.number)){
+          const id=key.slice(7);if(hidden.has(id))continue;const after=slides.indexOf(record.fields.after);slides.splice(after>=0?after+1:slides.length,0,id);allCustom.push(id);
+        }
+        stage.scenes=slides;stage.entry=slides.includes(base.entry)?base.entry:slides[0];
+        chapters[stage.number-1].firstElementChild.disabled=!slides.length;
+        if(base.groups){stage.groups=base.groups.map(group=>({...group,scenes:group.scenes.filter(id=>slides.includes(id))}));for(const id of slides.filter(id=>!base.scenes.includes(id))){const prior=slides[slides.indexOf(id)-1],group=stage.groups.find(item=>item.scenes.includes(prior))||stage.groups.at(-1);group.scenes.splice(group.scenes.indexOf(prior)+1,0,id);}}
+      }
+      openingOrder.splice(0,openingOrder.length,...storyStages.filter(stage=>stage.number<3).flatMap(stage=>stage.scenes));
+      const main=storyStages.filter(stage=>stage.number>=3).flatMap(stage=>stage.scenes);
+      managerStory.main.splice(0,managerStory.main.length,...main);managerStory.short.splice(0,managerStory.short.length,...main.filter(id=>baseShort.includes(id)||allCustom.includes(id)));
+      const invalid=id=>hidden.has(id)||(id.startsWith('C-')&&!allCustom.includes(id));
       if(route?.length){
-        if(invalid(currentScene)){const next=slides[Math.max(0,Math.min(oldIndex,slides.length-1))]||openingOrder[0]||order[0];route=[{id:next,project:demoProject}];}
+        if(invalid(currentScene)){const next=previousStage?.scenes[Math.min(previousIndex,previousStage.scenes.length-1)]||openingOrder[0]||order[0];route=[{id:next,project:demoProject}];}
         else route=route.filter(step=>!invalid(step.id));
         if(publicStory.scenes[currentScene]?.custom)currentScene=undefined;
         show(true);
       }
     },
-    refreshTitles(doc){showAuthoredNeeds(doc);if(stageForScene(currentScene)?.number!==1)return;for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
-    selectChoice(index){if(!publicStory.scenes[currentScene]?.custom)return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;accents.set(sceneKey(),index);show(true);},
-    after(){return firstStage.scenes.includes(currentScene)?currentScene:firstStage.scenes.at(-1)||'';},
-    open(id){if(firstStage.scenes.includes(id))go(id,demoProject);},
-    canDelete(){return firstStage.scenes.includes(currentScene);}
+    refreshTitles(doc){showAuthoredNeeds(doc);if(isTransportStory(currentScene))return;for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
+    selectChoice(index){if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;accents.set(sceneKey(),index);show(true);},
+    stage(){return stageForScene(currentScene)?.number||1;},
+    after(){const stage=stageForScene(currentScene)||storyStages[0];return stage.scenes.includes(currentScene)?currentScene:stage.scenes.at(-1)||'';},
+    open(id){if(storyStages.some(stage=>stage.scenes.includes(id)))go(id,demoProject);},
+    canDelete(){return Boolean(publicStory.scenes[currentScene]?.custom)||storyStages[0].scenes.includes(currentScene);}
   };
   restart();
   showStartupReady();

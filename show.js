@@ -24,7 +24,7 @@ function syncCustomSlides(doc) {
     const id=key.slice(7),title=record.fields.title||'Новый слайд',context=record.fields.context||'',artwork='custom-'+id;
     const image=record.images?.hero||{src:'media/ui/brand-full.svg',fit:'contain'};
     audienceArt[artwork]={file:image.src.replace(/^media\//,''),alt:'Самолет'};
-    publicStory.scenes[id]={id,custom:true};publicStory.scenePhases[id]=-1;
+    publicStory.scenes[id]={id,custom:true};const stageNumber=Number(record.fields.stage)||1,stageEntry=brandContent.navigation.find(item=>item.number===stageNumber)?.entry;publicStory.scenePhases[id]=stageNumber<3?-1:(brandContent.phaseMap[stageEntry]??0);
     visualContexts[id]=Array.from({length:20},(_,i)=>record.fields.needsMode==='question'&&record.fields['choice-'+(i+1)]?.trim()?{control:record.fields['choice-'+(i+1)],step:1,points:null}:null);
     audienceScenes[id]=[title,artwork,[]];
     brandContent.scenes[id]={title,context,artwork,captions:[],points:null,fit:image.fit};
@@ -34,9 +34,27 @@ function syncCustomSlides(doc) {
     }
     registeredCustomSlides.add(id);
   }
+  syncAuthoredScreenTypes(doc);
   if(pendingCustomRender&&publicStory.scenes[pendingCustomRender[0]]){const args=pendingCustomRender;pendingCustomRender=undefined;renderScene(...args);}
   if(pendingCustomState&&publicStory.scenes[pendingCustomState.scene]){const state=pendingCustomState;pendingCustomState=undefined;applyPublicState(state);}
 }
+
+const originalAuthoredVisuals=new Map();
+let authoredTypesSignature='[]';
+function syncAuthoredScreenTypes(doc){
+  const configs=Object.entries(doc.scenes||{}).filter(([key])=>key.startsWith('$screen:'));
+  const signature=JSON.stringify(configs);if(signature===authoredTypesSignature)return;
+  authoredTypesSignature=signature;
+  for(const[id,choices]of originalAuthoredVisuals){visualContexts[id]=choices;if(publicStory.scenes[id])delete publicStory.scenes[id].authoredMode;}
+  for(const[key,record]of configs){
+    const id=key.slice(8);if(!publicStory.scenes[id]||publicStory.scenes[id].custom)continue;
+    if(!originalAuthoredVisuals.has(id))originalAuthoredVisuals.set(id,visualContexts[id]);
+    const fields=record.fields||{};publicStory.scenes[id].authoredMode=fields.needsMode==='question'?'question':'none';
+    visualContexts[id]=Array.from({length:20},(_,i)=>fields.needsMode==='question'&&fields['choice-'+(i+1)]?.trim()?{control:fields['choice-'+(i+1)],step:1,points:null,authored:true}:null);
+  }
+  if(currentScene){const previous=[currentScene,currentProject,currentLiving,currentLivingApproximate,currentEdition];currentScene=undefined;renderScene(...previous);}
+}
+function hasAuthoredScreenType(id){return Object.hasOwn(publicStory.scenes[id]||{},'authoredMode');}
 
 const modelCopy = {
   kimi: { public: kimiCopy, private: manager ? kimiManagerCopy : null },
@@ -166,7 +184,7 @@ function isTransportStory(id, edition = currentEdition, project = currentProject
 }
 
 function renderArtwork(frame, option) {
-  const artwork = option?.artwork || frame.artwork;
+  const artwork = option?.artwork || frame.artwork || "authored-placeholder";
   const art = audienceArt[artwork];
   const captions = frameCaptions(frame, option);
   const points = option ? option.points : frame.points;
@@ -193,7 +211,7 @@ function renderArtwork(frame, option) {
 function renderScene(id, project = demoProject, living = "", approximate = false, edition = "") {
   if(id?.startsWith('C-')&&!publicStory.scenes[id]){pendingCustomRender=[id,project,living,approximate,edition];return;}
   pendingCustomRender=undefined;
-  const profile = project === demoProject && isLivingScene(id) && Object.hasOwn(livingProfiles, living)
+  const profile = project === demoProject && !hasAuthoredScreenType(id) && isLivingScene(id) && Object.hasOwn(livingProfiles, living)
     ? living : "";
   const livingApproximate = id === "U10" && Boolean(profile) && approximate === true;
   edition = hasCopyEdition(edition) ? edition : "";
@@ -203,7 +221,9 @@ function renderScene(id, project = demoProject, living = "", approximate = false
   const originalFrame = profile ? livingFrame(id, profile) : alternative || frameFor(scene);
   const frame = edition === "brand" && project === demoProject ? brandFrameFor(id, originalFrame, profile) : originalFrame;
   currentEdition = edition;
-  const artwork = isCompanyOverview(id, edition) ? null : renderArtwork(frame);
+  const authoredInteractive=publicStory.scenes[id]?.authoredMode==='question';
+  if(authoredInteractive&&isCompanyOverview(id,edition)){audienceArt['authored-placeholder']={file:'ui/brand-full.svg',alt:'Самолет'};frame.artwork='authored-placeholder';frame.captions=[];frame.fit='contain';}
+  const artwork = isCompanyOverview(id, edition)&&!authoredInteractive ? null : renderArtwork(frame);
   const place = hubProjects[project];
   const phase = phaseFor(id);
   currentScene = id;
@@ -257,10 +277,10 @@ function sizeSharedSlide(){
 new ResizeObserver(sizeSharedSlide).observe(stage);
 
 function applyVisualAccent(index) {
-  if (currentLiving) return;
+  if (currentLiving && !hasAuthoredScreenType(currentScene)) return;
   const alternative = projectScenes[currentScene];
   const scene = alternative || publicStory.scenes[currentScene];
-  const sourceOption = !isProjectOverview(currentScene) && !(isTransportStory(currentScene) && currentScene === "U06") && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
+  const sourceOption = publicStory.scenes[currentScene]?.authoredMode !== 'none' && (!isProjectOverview(currentScene) || hasAuthoredScreenType(currentScene)) && (!(isTransportStory(currentScene) && currentScene === "U06") || hasAuthoredScreenType(currentScene)) && Number.isInteger(index) && visualContexts[currentScene]?.[index - 1];
   const option = currentEdition === "brand" && currentProject === demoProject ? brandVisualOption(currentScene, index, sourceOption) : sourceOption;
   const accent = option ? index : 0;
   if (currentAccent === accent) return;

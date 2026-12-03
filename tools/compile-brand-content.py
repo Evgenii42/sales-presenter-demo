@@ -147,7 +147,7 @@ function brandFrameFor(id, original, profile = "") {
   return frame;
 }
 function brandVisualOption(id, index, original) {
-  if (!original) return original;
+  if (!original || original.authored) return original;
   const topic = original.branch === "T02" ? "car" : original.branch === "T01" ? "transit" : original.topic || brandContent.variantTopics[id]?.[index];
   const content = brandContent.topics[topic];
   return content ? { ...original, ...content, label: undefined, revisedTitle: undefined, revisedContext: undefined } : original;
