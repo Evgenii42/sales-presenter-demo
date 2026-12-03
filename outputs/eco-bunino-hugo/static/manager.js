@@ -773,7 +773,7 @@ function startManager(session, send) {
     });
     const routePanel=byId('route-panel');routePanel.hidden=!isRoute;
     const panelKey=project+'/'+id;
-    if(routePanel.dataset.scene!==panelKey){routePanel.dataset.scene=panelKey;routePanel.open=id==='U06'||Boolean(lot);}
+    if(routePanel.dataset.routeScope!==panelKey){routePanel.dataset.routeScope=panelKey;routePanel.open=id==='U06'||Boolean(lot);}
     byId("metro-map").hidden = !transportStory;
     byId("route-extra").open = Boolean(via || get("route-via").trim());
     byId("school-check").hidden = !admissionsVisible;
