@@ -1,0 +1,25 @@
+(() => {
+  'use strict';
+  window.PresenterTeamDashboard={start(){
+    const W=PresenterWorkspace,T=PresenterTeam,M=PresenterMerge,$=id=>document.getElementById(id),make=(tag,text)=>{const n=document.createElement(tag);if(text)n.textContent=text;return n;};
+    let snapshot,result,resolutions={},busy=false;
+    const status=text=>$('merge-status').textContent=text;
+    document.querySelector('.lead').textContent='У каждого автора отдельная рабочая ветка и ссылка. Сохранения не меняют итог. Владелец сравнивает опубликованные снимки, решает конфликты и выпускает согласованную презентацию.';
+    $('sync-workspaces').textContent='Выпустить согласованную версию';
+    document.querySelector('#merge-review .hint').textContent='Выпуск меняет только итог. Авторские ветки сохраняются. Следующее сравнение покажет только правки после принятого снимка. Новые сохранения во время проверки войдут в следующий выпуск.';
+    $('graph-overrides').closest('details').hidden=true;
+    for(const copy of W.choices){const card=make('article');card.className='copy';const a=make('a','Открыть презентацию ↗');a.href=W.url(copy.id);a.target='_blank';a.rel='noopener';card.append(make('h2',copy.title),make('p',copy.id==='final'?'Согласованная версия для показа.':'Сохраняется в своей ветке. Итог не меняется.'),a);$('workspace-cards').append(card);}
+    const add=make('button','Новый редактор'),name=make('input'),id=make('input'),box=make('section');box.className='panel';name.placeholder='Имя редактора';name.setAttribute('aria-label','Имя редактора');id.placeholder='ID: brand-anna';id.setAttribute('aria-label','ID редактора');box.append(make('h2','Добавить рабочую копию'),name,id,add);$('workspace-cards').after(box);
+    add.onclick=async()=>{if(busy)return;busy=true;add.disabled=true;try{const author=await T.register(id.value,name.value,$('merge-token').value.trim());status('Рабочая копия создана: '+W.url(author.id)+'. Обновите эту страницу для нового сравнения.');}catch(e){status(e.message);}finally{busy=false;add.disabled=false;$('merge-token').value='';}};
+    function calculate(){result=T.merge(snapshot,resolutions);let error='';try{PresenterEditsModel(PresenterImages).validateDoc(result.doc);}catch(e){error=e.message;}$('merge-validation').textContent=result.unresolved?`Осталось спорных мест: ${result.unresolved}`:error||'Сборка проверена.';$('sync-workspaces').disabled=busy||Boolean(error)||result.unresolved>0||!snapshot.authors.some(x=>x.changed);$('download-merge').disabled=busy||Boolean(error)||result.unresolved>0;return error;}
+    function render(){
+      calculate();$('merge-review').hidden=false;$('change-summary').replaceChildren();$('change-list').replaceChildren();
+      for(const a of snapshot.authors){const changes=M.changes(a.baseline,a.doc);$('change-summary').append(make('p',a.title+': '+changes.length+' новых изменений'));for(const c of changes)$('change-list').append(make('li',a.title+' · '+c.path.join(' / ')));}
+      const list=$('merge-conflicts');list.replaceChildren();$('conflict-panel').hidden=!result.conflicts.length;
+      for(const c of result.conflicts){const box=make('article');box.className='conflict';box.append(make('h3',c.authorTitle+' · '+c.path.join(' / ')),make('p',c.reason));for(const option of c.options){const label=make('label'),input=make('input');label.className='conflict-option';input.type='radio';input.name=c.author+c.key;input.checked=resolutions[c.author]?.[c.key]===option.label;input.onchange=()=>{(resolutions[c.author]||={})[c.key]=option.label;render();};label.append(input,make('b',option.label===c.author?c.authorTitle:option.title),make('pre',option.exists?JSON.stringify(option.value,null,2):'Удалено'));box.append(label);}list.append(box);}
+    }
+    $('load-workspaces').onclick=async()=>{if(busy)return;busy=true;$('merge-review').hidden=true;$('load-workspaces').disabled=true;status('Загружаем неизменяемые снимки авторов…');try{snapshot=await T.load($('merge-token').value.trim());resolutions={};busy=false;render();status('Версии загружены. Проверьте изменения и спорные места.');}catch(e){snapshot=undefined;status(e.message);}finally{busy=false;$('load-workspaces').disabled=false;}};
+    $('sync-workspaces').onclick=async()=>{if(busy||!snapshot||calculate()||result.unresolved)return;busy=true;calculate();$('load-workspaces').disabled=true;status('Публикуем согласованную сборку…');try{await T.release(snapshot,result.doc,$('merge-token').value.trim());snapshot=undefined;$('merge-review').hidden=true;status('Готово. Итог выпущен. Рабочие ветки авторов сохранены. Новые правки появятся при следующем сравнении.');}catch(e){busy=false;calculate();status(e.message);}finally{busy=false;$('load-workspaces').disabled=false;$('merge-token').value='';}};
+    $('download-merge').onclick=()=>{if(!snapshot||calculate()||result.unresolved)return;const url=URL.createObjectURL(new Blob([JSON.stringify(result.doc,null,2)],{type:'application/json'})),a=make('a');a.href=url;a.download='reviewed-presentation.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+  }};
+})();

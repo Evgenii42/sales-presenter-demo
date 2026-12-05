@@ -436,6 +436,7 @@ function showCompanyPreview() {
   select(scenes.includes(requested) ? requested : scenes[0]);
 }
 
+PresenterWorkspace.ready.then(() => {
 if (location.protocol === "file:") {
   if (manager) byId("workspace").hidden = false;
   showClientMessage("Откройте панель через локальный сервер Hugo.");
@@ -456,3 +457,5 @@ if (location.protocol === "file:") {
     }
   }
 }
+
+});

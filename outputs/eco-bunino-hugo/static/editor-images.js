@@ -110,7 +110,7 @@
       const result=validate({src:`media/editor/${crypto.randomUUID()}.${ext}`,fit:'cover',dataUrl});await saveAsset(result.src,dataUrl);return result;
     }finally{bitmap.close();}
   }
-  async function publish(doc,cache,apiBase,headers,onProgress){
+  async function publish(doc,cache,apiBase,headers,onProgress,ref='main'){
     const pending=new Map();
     for(const scene of Object.values(doc.scenes))for(const image of Object.values(scene.images||{}))if(cache.has(image.src))pending.set(image.src,cache.get(image.src));
     let index=0;
@@ -121,11 +121,11 @@
       onProgress(`Сохраняем медиа ${++index} из ${pending.size}…`);
       const url=`${apiBase}/${src.split('/').map(encodeURIComponent).join('/')}`;
       const sha=await blobSha(parsed.bytes),matches=file=>file.sha===sha||typeof file.content==='string'&&file.content.replace(/\s/g,'')===parsed.base64;
-      const existing=await fetch(url+'?ref=main',{headers,cache:'no-store'});
+      const existing=await fetch(url+'?ref='+encodeURIComponent(ref),{headers,cache:'no-store'});
       if(existing.ok){const file=await existing.json();if(!matches(file))throw Error('В GitHub уже есть другой файл с этим именем. Загрузите медиа заново.');continue;}
       if(existing.status!==404)throw Error(`GitHub: ${existing.status}. Не удалось проверить файл медиа.`);
-      const response=await fetch(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Add presentation media',content:parsed.base64,branch:'main'})});
-      if(response.status===422||response.status===409){const retry=await fetch(url+'?ref=main',{headers,cache:'no-store'});if(retry.ok){const file=await retry.json();if(matches(file))continue;}}
+      const response=await fetch(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Add presentation media',content:parsed.base64,branch:ref})});
+      if(response.status===422||response.status===409){const retry=await fetch(url+'?ref='+encodeURIComponent(ref),{headers,cache:'no-store'});if(retry.ok){const file=await retry.json();if(matches(file))continue;}}
       if(!response.ok)throw Error(`GitHub: ${response.status}. Медиа не опубликовано. Общий JSON не изменен; уже загруженные файлы можно использовать при повторе.`);
     }
     return pending.size;
@@ -149,10 +149,10 @@
   function apply(target,image,cache){
     const video=image?.kind==='video'||/\.webm$/i.test(image?.src||''),tag=video?'VIDEO':target.node.dataset.editorOriginalTag||'IMG';let media=target.node;
     if(media.tagName!==tag){const next=document.createElement(tag.toLowerCase());for(const attribute of media.attributes)if(!['src','controls','playsinline','preload','muted','loop','data-editor-fallback-bound'].includes(attribute.name))next.setAttribute(attribute.name,attribute.value);if(media.tagName==='VIDEO')media.pause();media.replaceWith(next);media=next;}
-    const key=image?.src||media.dataset.editorOriginalSrc,src=image?(cache.get(key)||remoteSources.get(key)||key):key;
+    const key=image?.src||media.dataset.editorOriginalSrc,branchSrc=image&&/^media\/editor\//.test(key)&&PresenterWorkspace.ref!=='main'?'https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+(PresenterWorkspace.mediaRef||PresenterWorkspace.ref)+'/'+key:null,src=image?(cache.get(key)||branchSrc||remoteSources.get(key)||key):key;
     media.dataset.editorImageTarget=target.id;if(image)media.dataset.editorMediaSrc=key;else delete media.dataset.editorMediaSrc;
     if(video){media.controls=true;media.playsInline=true;media.preload='metadata';media.muted=image.muted!==false;media.loop=image.loop===true;media.setAttribute('aria-label','Видео презентации');}
-    if(!media.dataset.editorFallbackBound){media.dataset.editorFallbackBound='true';media.addEventListener('error',event=>{const path=media.dataset.editorMediaSrc;if(path&&/^media\/editor\/[a-f0-9-]{36}\.(?:webm|webp|png|jpg)$/i.test(path)&&!remoteSources.has(path)){const url='https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/'+path;remoteSources.set(path,url);media.src=url;event.stopImmediatePropagation();}});}
+    if(!media.dataset.editorFallbackBound){media.dataset.editorFallbackBound='true';media.addEventListener('error',event=>{const path=media.dataset.editorMediaSrc;if(path&&/^media\/editor\/[a-f0-9-]{36}\.(?:webm|webp|png|jpg)$/i.test(path)&&!remoteSources.has(path)){const url='https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+(PresenterWorkspace.mediaRef||PresenterWorkspace.ref||'main')+'/'+path;remoteSources.set(path,url);media.src=url;event.stopImmediatePropagation();}});}
     if(media.getAttribute('src')!==src)media.setAttribute('src',src);media.style.objectFit=image?.fit||media.dataset.editorOriginalFit;return media;
   }
   async function blobSha(bytes){const prefix=new TextEncoder().encode('blob '+bytes.length+'\0'),all=new Uint8Array(prefix.length+bytes.length);all.set(prefix);all.set(bytes,prefix.length);return [...new Uint8Array(await crypto.subtle.digest('SHA-1',all))].map(x=>x.toString(16).padStart(2,'0')).join('');}

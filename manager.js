@@ -1603,6 +1603,7 @@ function startLocalManager() {
   setInterval(connectionStatus, 1500);
 }
 
+PresenterWorkspace.ready.then(() => {
 if (location.protocol !== "file:") {
   if (window.presenterConfig) {
     byId("login").hidden = false;
@@ -1619,3 +1620,5 @@ if (location.protocol !== "file:") {
     showStartupReady();
   }
 }
+
+});

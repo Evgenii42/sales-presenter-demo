@@ -9,7 +9,7 @@ function verifyBrandData(sources) {
  const modules=['story-public.js','projects.js','audience-story.js','eco-layouts.js','living-scenes.js','visual-context.js','story-manager.js','brand-public.js','brand-manager.js'];
  // Only data helpers are executed. The renderer's application entry is omitted.
  const prelude='const ResizeObserver=class{observe(){}}; const document={body:{dataset:{role:"manager"}},getElementById:()=>({})}; const kimiCopy={},kimiManagerCopy={},geminiCopy={},geminiManagerCopy={},deepseekCopy={},deepseekManagerCopy={},revisedCopy={};\n';
- const show=sources[prefix+'show.js'].split('if (location.protocol === "file:")')[0];
+ const show=sources[prefix+'show.js'].split('PresenterWorkspace.ready.then(() => {')[0].split('if (location.protocol === "file:")')[0];
  const bundle=prelude+modules.map(file=>sources[prefix+file]).join('\n')+'\n'+show+'\nreturn {publicStory,managerStory,brandContent,brandManagerContent,audienceArt,livingProfiles,livingFrame,frameFor,phaseFor,artworkUrl,brandFrameFor,brandVisualOption,visualContexts,projectScenes,copyLine,comparisonFrameCopy,setComparisonScene(id){currentScene=id;currentProject=demoProject;currentLiving="";currentAccent=0;}};';
  const api=new Function(bundle)();
  const checks=[],assets=new Set();

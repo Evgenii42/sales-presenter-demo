@@ -1,10 +1,7 @@
 # Продолжение работы на другой машине
 
-Ревью одновременной работы, 5 декабря: [результаты и воспроизведения](../../outputs/concurrency-review-2026-12-05/REPORT.md). В v0.27 подтверждены потери черновиков между вкладками, гонка отмененной публикации, неполное восстановление и слабая проверка revision. Это отчет, исправления runtime еще не внесены.
+Текущая версия **v0.28.0**: отдельные ветки авторов, расширяемый реестр, проверяемый выпуск с квитанциями, защита main и полное восстановление новых черновиков с WebM. [Инструкция](../../WORKSPACES.md), [отчет и проверки](../../outputs/reliable-team-editing-2026-12-05/REPORT.md). OpenSpec: `reliable-team-editing`. Сохранять root JSON, workspaces/, workspace-registry.json, team-state.json, team/ и media/editor/. Первое ревью всегда локальная Gemma; Together AI отключен.
 
-Предложение следующего инкремента: [командное редактирование на GitHub Pages](../decisions/team-editing.md). Статус: проектирование в текущем стеке GitHub Pages/API/Actions, без внешней БД; v0.27 остается рабочей версией. OpenSpec: team-content-service.
-
-Текущий инкремент **v0.27.0**: две независимые рабочие копии, итог и вечернее объединение одним коммитом, WebP/WebM и синхронизация видео. Инструкции: [WORKSPACES.md](../../WORKSPACES.md). Отчет: outputs/workspaces-video-2026-12-03/REPORT.md. Сохранять root JSON, workspaces/ и media/editor/ при обновлениях.
 
 v0.26: завершены этапы 6–10. Читать content/brand-2026-12-01/STAGES_6_10.md, OpenSpec stages-six-to-ten и outputs/stages-six-to-ten-2026-12-03/REPORT.md. Этап 9 остается линейным подбором, его обычное меню не заменять графом без настройки редактора.
 
@@ -18,7 +15,7 @@ v0.24.1 исправляет вход в добавленные ветки, вк
 
 Исходный импорт готовился на корпоративном ПК без Node.js и моделей. На подготовленном ПК выполнены build, строгий OpenSpec, полный npm test и локальное ревью Gemma. На новой машине зависимости и доступ к Gemma настраиваются отдельно. Together AI остается отключен.
 
-Прототип: https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.27.0
+Прототип: https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.28.0
 
 ## Первые действия
 

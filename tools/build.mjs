@@ -8,6 +8,8 @@ const shared=path.join(root,'presentation-edits.json');
 try{await fs.copyFile(shared,path.join(source,'presentation-edits.json'));}catch(error){if(error.code!=='ENOENT')throw error;}
 try{await fs.cp(path.join(root,'workspaces'),path.join(source,'workspaces'),{recursive:true});}catch(error){if(error.code!=='ENOENT')throw error;}
 try{await fs.cp(path.join(root,'media','editor'),path.join(source,'media','editor'),{recursive:true});}catch(error){if(error.code!=='ENOENT')throw error;}
+for(const name of ['workspace-registry.json','team-state.json']){try{await fs.copyFile(path.join(root,name),path.join(source,name));}catch(e){if(e.code!=='ENOENT')throw e;}}
+try{await fs.cp(path.join(root,'team'),path.join(source,'team'),{recursive:true});}catch(e){if(e.code!=='ENOENT')throw e;}
 let input=source;
 if(process.argv.includes('--hugo')){
   const result=spawnSync(process.env.HUGO_BIN||'hugo',['--source',path.join(root,'outputs','eco-bunino-hugo')],{stdio:'inherit'});
@@ -20,7 +22,7 @@ async function copy(directory,relative=''){
     if(item.isDirectory()){await fs.mkdir(to,{recursive:true});await copy(from,next);}
     else if(item.isFile()){
       if(next.startsWith('workspaces'+path.sep)&&next.endsWith('.json')){try{await fs.access(to);continue;}catch{}}
-      if(next==='presentation-edits.json'){try{await fs.access(shared);continue;}catch{}}
+      if(['presentation-edits.json','workspace-registry.json','team-state.json'].includes(next)||next.startsWith('team'+path.sep)){try{await fs.access(shared);continue;}catch{}}
       await fs.copyFile(from,to);
     }
   }
