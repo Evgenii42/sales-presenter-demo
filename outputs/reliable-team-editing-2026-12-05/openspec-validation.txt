@@ -1,4 +1,4 @@
-npm notice run samolet-sales-presenter-prototype@0.28.0 spec:validate
+npm notice run samolet-sales-presenter-prototype@0.28.1 spec:validate
 npm notice run openspec validate --all --strict
 ✓ change/align-zhanna-story
   ℹ [INFO] universal-sales-story/spec.md: Archive would refuse this delta: universal-sales-story ADDED failed for header "### Requirement: Follow the primary Zhanna story" - already exists
@@ -31,7 +31,7 @@ npm notice run openspec validate --all --strict
 ✓ change/universal-sales-story
   ℹ [INFO] universal-sales-story/spec.md: Archive would refuse this delta: universal-sales-story ADDED failed for header "### Requirement: Compare narrative editions on the same presentation state" - already exists
 ✓ change/universal-story-authoring
-  ℹ [INFO] prototype-editor/spec.md: Archive would refuse this delta: prototype-editor ADDED failed for header "### Requirement: Publish through GitHub" - already exists
 ✓ change/visual-prototype-editor
+  ℹ [INFO] prototype-editor/spec.md: Archive would refuse this delta: prototype-editor ADDED failed for header "### Requirement: Publish through GitHub" - already exists
 ✓ change/zhanna-reference-ui
 Totals: 29 passed, 0 failed (29 items)
