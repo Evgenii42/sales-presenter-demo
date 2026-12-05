@@ -4,10 +4,10 @@ GitHub Pages остается единственным сайтом. Автор�
 
 | Копия | Ссылка |
 | --- | --- |
-| Редактор 1 | [Открыть](https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=editor-1&v=0.28.0) |
-| Редактор 2 | [Открыть](https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=editor-2&v=0.28.0) |
-| Итог для показа | [Открыть](https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=final&v=0.28.0) |
-| Управление и выпуск | [Открыть](https://evgenii42.github.io/sales-presenter-demo/workspaces.html?v=0.28.0) |
+| Редактор 1 | [Открыть](https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=editor-1&v=0.28.1) |
+| Редактор 2 | [Открыть](https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=editor-2&v=0.28.1) |
+| Итог для показа | [Открыть](https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=final&v=0.28.1) |
+| Управление и выпуск | [Открыть](https://evgenii42.github.io/sales-presenter-demo/workspaces.html?v=0.28.1) |
 
 ## Автор
 

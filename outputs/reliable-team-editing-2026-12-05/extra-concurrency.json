@@ -1,0 +1,29 @@
+{
+  "target": "http://127.0.0.1:1341/?demo=1",
+  "rows": [
+    {
+      "name": "Same document racing PUT",
+      "expected": "one commit accepted; rejected author retains draft",
+      "actual": "CAS conflict",
+      "ok": true,
+      "details": {
+        "maxActive": 2,
+        "failed": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "Project changes stay within the author meeting",
+      "expected": "A and its client switch project; B and its client stay in Eco Bunino",
+      "actual": "A: alhimovo; B: eko-bunino",
+      "ok": true,
+      "details": {
+        "otherClient": "eko-bunino"
+      }
+    }
+  ],
+  "errors": [],
+  "note": "API mocked with immutable snapshots and deterministic overlap. ok=false is a reproduced product finding, not a harness pass."
+}

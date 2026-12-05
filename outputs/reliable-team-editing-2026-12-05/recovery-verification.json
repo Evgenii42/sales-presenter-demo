@@ -1,0 +1,28 @@
+{
+  "rows": [
+    {
+      "name": "Recovery archive after another editor deletes the custom slide through the UI",
+      "expected": "import makes the edited slide recoverable or offers a conflict decision",
+      "actual": "slide available",
+      "ok": true,
+      "details": {
+        "draftTextRetained": true,
+        "oldDefinitionRetained": true,
+        "definitionStillInRemote": true,
+        "remoteHidesSlide": true,
+        "menuHasRecoveredSlide": true
+      }
+    },
+    {
+      "name": "Recovery archive of unpublished large WebM",
+      "expected": "downloaded previous draft includes the video binary for transfer",
+      "actual": "portable archive includes large video",
+      "ok": true,
+      "details": {
+        "hasInlineVideo": true,
+        "binaryStillInThisBrowser": true
+      }
+    }
+  ],
+  "errors": []
+}

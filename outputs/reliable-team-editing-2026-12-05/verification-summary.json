@@ -1,0 +1,213 @@
+{
+  "version": "0.28.1",
+  "date": "2026-12-05",
+  "generalRegression": {
+    "scripts": 29,
+    "exitCode": 0,
+    "evidence": "regression.txt"
+  },
+  "newTeamChecks": {
+    "checks": [
+      {
+        "name": "Registry enables arbitrary authors",
+        "ok": true
+      },
+      {
+        "name": "Overlapping UI saves update independent refs",
+        "ok": true
+      },
+      {
+        "name": "Second tab cannot become a writer",
+        "ok": true
+      },
+      {
+        "name": "Lock handover reloads the latest published content",
+        "ok": true
+      },
+      {
+        "name": "Cancel is disabled after sending",
+        "ok": true
+      },
+      {
+        "name": "Late response retains newer edits",
+        "ok": true
+      },
+      {
+        "name": "Payload comparison catches unchanged revision labels",
+        "ok": true
+      },
+      {
+        "name": "Team UI blocks release on conflicting text",
+        "ok": true
+      },
+      {
+        "name": "Explicit team UI conflict choices enable release",
+        "ok": true
+      },
+      {
+        "name": "Team UI releases the selected snapshot",
+        "ok": true
+      },
+      {
+        "name": "Ten author snapshots merge independent fields",
+        "ok": true
+      },
+      {
+        "name": "Release leaves all author refs intact",
+        "ok": true
+      },
+      {
+        "name": "Only changes after accepted snapshots reappear",
+        "ok": true
+      },
+      {
+        "name": "Changed final rejects stale release",
+        "ok": true
+      },
+      {
+        "name": "Race at main ref update leaves final and receipts unchanged",
+        "ok": true
+      },
+      {
+        "name": "Owner can create an isolated additional author",
+        "ok": true
+      },
+      {
+        "name": "Registration race preserves the unpublished branch",
+        "ok": true
+      },
+      {
+        "name": "Registration retry does not reset author edits",
+        "ok": true
+      },
+      {
+        "name": "Release promotes the immutable media blob",
+        "ok": true
+      },
+      {
+        "name": "Missing media blocks the entire release",
+        "ok": true
+      },
+      {
+        "name": "Optional in-memory token recovers an API-limited author load",
+        "ok": true
+      },
+      {
+        "name": "Invalid registry fails closed instead of reverting to legacy merge",
+        "ok": true
+      },
+      {
+        "name": "No runtime exceptions",
+        "ok": true
+      }
+    ],
+    "errors": []
+  },
+  "recovery": {
+    "rows": [
+      {
+        "name": "Recovery archive after another editor deletes the custom slide through the UI",
+        "expected": "import makes the edited slide recoverable or offers a conflict decision",
+        "actual": "slide available",
+        "ok": true,
+        "details": {
+          "draftTextRetained": true,
+          "oldDefinitionRetained": true,
+          "definitionStillInRemote": true,
+          "remoteHidesSlide": true,
+          "menuHasRecoveredSlide": true
+        }
+      },
+      {
+        "name": "Recovery archive of unpublished large WebM",
+        "expected": "downloaded previous draft includes the video binary for transfer",
+        "actual": "portable archive includes large video",
+        "ok": true,
+        "details": {
+          "hasInlineVideo": true,
+          "binaryStillInThisBrowser": true
+        }
+      }
+    ],
+    "errors": []
+  },
+  "mergeUnit": {
+    "checks": [
+      {
+        "name": "Independent fields of the same scene merge",
+        "ok": true
+      },
+      {
+        "name": "The same text requires an explicit choice",
+        "ok": true
+      },
+      {
+        "name": "Revision and timestamp changes alone are not editorial changes",
+        "ok": true
+      },
+      {
+        "name": "Independent added objects keep both IDs",
+        "ok": true
+      },
+      {
+        "name": "Different properties of different objects remain independent",
+        "ok": true
+      },
+      {
+        "name": "Deleting an object while the other author edits it is a conflict",
+        "ok": true
+      },
+      {
+        "name": "Deleting a scene does not silently erase the other edit",
+        "ok": true
+      },
+      {
+        "name": "Conflicting reorders require a decision",
+        "ok": true
+      },
+      {
+        "name": "Gemma repro: content change survives another author reorder",
+        "ok": true
+      },
+      {
+        "name": "Content changes survive explicit conflicting order resolution",
+        "ok": true
+      },
+      {
+        "name": "Independent transition groups merge",
+        "ok": true
+      },
+      {
+        "name": "Two destinations for the same condition conflict",
+        "ok": true
+      },
+      {
+        "name": "Different hidden screens merge as a set",
+        "ok": true
+      },
+      {
+        "name": "Hiding a screen conflicts with the other author editing it",
+        "ok": true
+      },
+      {
+        "name": "Media is selected as one unit, preventing a WebP src with video metadata",
+        "ok": true
+      },
+      {
+        "name": "Scalar types remain distinct in nested arrays",
+        "ok": true
+      },
+      {
+        "name": "Deleting a caption conflicts with another author moving it from its default position",
+        "ok": true
+      }
+    ]
+  },
+  "syntaxFiles": 39,
+  "openSpecItems": 29,
+  "originalUserDocumentsUnchanged": true,
+  "realApi": "github-probe.json",
+  "firstModelReviewer": "gemma4-local-review",
+  "togetherUsed": false,
+  "publicDelivery": "deployment.json"
+}

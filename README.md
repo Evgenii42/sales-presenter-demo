@@ -1,6 +1,6 @@
 # Самолет: нарративная презентация от потребностей
 
-Текущая версия **v0.28.0**: отдельные ветки авторов, расширяемый реестр, проверяемый выпуск с квитанциями, защита main и полное восстановление новых черновиков с WebM. [Инструкция](WORKSPACES.md), [отчет и проверки](outputs/reliable-team-editing-2026-12-05/REPORT.md). OpenSpec: `reliable-team-editing`. Сохранять root JSON, workspaces/, workspace-registry.json, team-state.json, team/ и media/editor/. Первое ревью всегда локальная Gemma; Together AI отключен.
+Текущая версия **v0.28.1**: отдельные ветки авторов, расширяемый реестр, проверяемый выпуск с квитанциями, защита main и полное восстановление новых черновиков с WebM. [Инструкция](WORKSPACES.md), [отчет и проверки](outputs/reliable-team-editing-2026-12-05/REPORT.md). OpenSpec: `reliable-team-editing`. Сохранять root JSON, workspaces/, workspace-registry.json, team-state.json, team/ и media/editor/. Первое ревью всегда локальная Gemma; Together AI отключен.
 
 
 v0.26.0: этапы 6–10 по схемам методолога и листу бренда «Этап 6»: 46 подробных экранов, последовательные истории, сохраненные планировки и подбор, редактируемые переходы. [Описание](content/brand-2026-12-01/STAGES_6_10.md), [проверки](outputs/stages-six-to-ten-2026-12-03/REPORT.md).
@@ -9,11 +9,11 @@ v0.25.0: этап 5 по обеим схемам, четыре истории и
 
 v0.24.1: убрана дополнительная кнопка «К критериям подбора»; исправлены запуск добавленной ветки из схемы и синхронизация дополнительных транспортных вариантов. [Проверки](outputs/remove-selection-shortcut-2026-12-03/REPORT.md).
 
-**[Открыть прототип v0.28.0](https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.28.0)** · [Начать на новой машине](docs/handoff/START_HERE.md) · [Промпт новому агенту](docs/handoff/AGENT_KICKOFF.md) · [Документы и схемы](docs/handoff/ARTIFACTS.md)
+**[Открыть прототип v0.28.1](https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.28.1)** · [Начать на новой машине](docs/handoff/START_HERE.md) · [Промпт новому агенту](docs/handoff/AGENT_KICKOFF.md) · [Документы и схемы](docs/handoff/ARTIFACTS.md)
 
 Репозиторий содержит интерактивный прототип, исходник Hugo, OpenSpec, Word/Excel/Draw.io и исследования русского маркетинга с RAG. Канонический код: `outputs/eco-bunino-hugo/static/`. Корень — сборка для GitHub Pages.
 
-В `main` загружена **рабочая редакция v0.28.0** по новым материалам пользователя: [контент, схемы и каталог фотографий](content/brand-2026-12-01/README.md). Полностью обновлены тексты и менеджерские подсказки; 120 фотографий объединены в 66 WebP. Сборка и deployment GitHub Pages успешны; браузерная проверка и ревью локальной Gemma выполнены; командная приемка спорных фактов остается открытой. [Проверки текущего инкремента](outputs/content-review-2026-12-01/verification.json).
+В `main` загружена **рабочая редакция v0.28.1** по новым материалам пользователя: [контент, схемы и каталог фотографий](content/brand-2026-12-01/README.md). Полностью обновлены тексты и менеджерские подсказки; 120 фотографий объединены в 66 WebP. Сборка и deployment GitHub Pages успешны; браузерная проверка и ревью локальной Gemma выполнены; командная приемка спорных фактов остается открытой. [Проверки текущего инкремента](outputs/content-review-2026-12-01/verification.json).
 
 ```sh
 npm ci
@@ -21,6 +21,8 @@ npm run dev
 ```
 
 Открыть http://127.0.0.1:1315/?demo=1. Во втором терминале: `npm run spec:validate` и `npm test`. Нужны Node.js 22.20+ и браузер Chrome/Edge либо Playwright Chromium. Для сборки: `npm run build`; с установленным Hugo: `npm run build:hugo`.
+
+Для автоматических проверок нужен отдельный fixture-сервер: в PowerShell задайте `$env:PRESENTER_TEST_EDITS="empty"; $env:PORT="1341"; npm run dev`, а во втором окне `$env:PROTOTYPE_URL="http://127.0.0.1:1341/?demo=1"; npm test`. Такой сервер отдает тестовую базу и совместимый реестр, не меняет пользовательские JSON и не публикует данные. Настоящие API-пробы запускаются отдельно только во временных QA ветках.
 
 Редактор: маленький карандаш внизу справа, код **8378**. [Возможности и сохранение](EDITOR.md). Общий `presentation-edits.json` нужно сохранять при выпуске новых версий интерфейса.
 

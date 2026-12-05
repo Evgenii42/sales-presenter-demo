@@ -4,7 +4,8 @@
   const legacy=[{id:'final',title:'Итоговая версия',ref:'main',path:'presentation-edits.json'},...['editor-1','editor-2'].map((id,i)=>({id,title:'Редактор '+(i+1),ref:'main',path:`workspaces/${id}/presentation-edits.json`}))];
   const requested=new URL(location.href).searchParams.get('workspace')||'final';
   const apiRoot='https://api.github.com/repos/Evgenii42/sales-presenter-demo';
-  function url(id,client=false){const u=new URL(client?'client.html':'index.html',location.href);u.searchParams.set('demo','1');u.searchParams.set('workspace',id);return u.href;}
+  const release=new URL(document.currentScript.src).searchParams.get('v');
+  function url(id,client=false){const u=new URL(client?'client.html':'index.html',location.href);u.searchParams.set('demo','1');u.searchParams.set('workspace',id);if(release)u.searchParams.set('v',release);return u.href;}
   function validate(raw){
     if(raw?.schemaVersion!==1||!Array.isArray(raw.workspaces)||!raw.workspaces.length||raw.workspaces.length>100)throw Error('Поврежден реестр рабочих копий.');
     const ids=new Set(),refs=new Set();
@@ -21,7 +22,7 @@
   select(legacy);
   W.ready=(async()=>{
     const local=await fetch('workspace-registry.json',{cache:'no-store'});
-    if(!local.ok){if(local.status===404)return;throw Error('Не удалось загрузить реестр рабочих копий.');}
+    if(!local.ok)throw Error('Не удалось загрузить реестр рабочих копий. Общая сборка недоступна до восстановления реестра.');
     let registry=await local.json();
     if(local.headers.get('X-Presenter-Test-Fixture')){if(registry.legacy)return;}
     else {try{const remote=await fetch(W.contentsRoot+'/workspace-registry.json?ref=main',{cache:'no-store',signal:AbortSignal.timeout(10000),headers:{Accept:'application/vnd.github+json'}});if(remote.ok){const file=await remote.json();registry=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0))));}}catch{/* The deployed registry still opens existing copies during a transient API failure. */}}

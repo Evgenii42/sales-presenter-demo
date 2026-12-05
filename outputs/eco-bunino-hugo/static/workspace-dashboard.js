@@ -1,5 +1,6 @@
 (async () => {
   await PresenterWorkspace.ready;
+  if(!PresenterWorkspace.valid){document.getElementById('merge-status').textContent=PresenterWorkspace.error||'Неизвестная рабочая копия.';document.getElementById('load-workspaces').disabled=true;return;}
   if(PresenterWorkspace.team){PresenterTeamDashboard.start();return;}
   'use strict';
   const W=PresenterWorkspace,M=PresenterMerge,G=PresenterWorkspaceGitHub,{validateDoc}=PresenterEditsModel(PresenterImages);

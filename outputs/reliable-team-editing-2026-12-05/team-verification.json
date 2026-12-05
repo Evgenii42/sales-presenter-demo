@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "name": "Registry enables arbitrary authors",
+      "ok": true
+    },
+    {
+      "name": "Overlapping UI saves update independent refs",
+      "ok": true
+    },
+    {
+      "name": "Second tab cannot become a writer",
+      "ok": true
+    },
+    {
+      "name": "Lock handover reloads the latest published content",
+      "ok": true
+    },
+    {
+      "name": "Cancel is disabled after sending",
+      "ok": true
+    },
+    {
+      "name": "Late response retains newer edits",
+      "ok": true
+    },
+    {
+      "name": "Payload comparison catches unchanged revision labels",
+      "ok": true
+    },
+    {
+      "name": "Team UI blocks release on conflicting text",
+      "ok": true
+    },
+    {
+      "name": "Explicit team UI conflict choices enable release",
+      "ok": true
+    },
+    {
+      "name": "Team UI releases the selected snapshot",
+      "ok": true
+    },
+    {
+      "name": "Ten author snapshots merge independent fields",
+      "ok": true
+    },
+    {
+      "name": "Release leaves all author refs intact",
+      "ok": true
+    },
+    {
+      "name": "Only changes after accepted snapshots reappear",
+      "ok": true
+    },
+    {
+      "name": "Changed final rejects stale release",
+      "ok": true
+    },
+    {
+      "name": "Race at main ref update leaves final and receipts unchanged",
+      "ok": true
+    },
+    {
+      "name": "Owner can create an isolated additional author",
+      "ok": true
+    },
+    {
+      "name": "Registration race preserves the unpublished branch",
+      "ok": true
+    },
+    {
+      "name": "Registration retry does not reset author edits",
+      "ok": true
+    },
+    {
+      "name": "Release promotes the immutable media blob",
+      "ok": true
+    },
+    {
+      "name": "Missing media blocks the entire release",
+      "ok": true
+    },
+    {
+      "name": "Optional in-memory token recovers an API-limited author load",
+      "ok": true
+    },
+    {
+      "name": "Invalid registry fails closed instead of reverting to legacy merge",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
