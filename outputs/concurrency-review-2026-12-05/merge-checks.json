@@ -1,0 +1,56 @@
+{
+  "rows": [
+    {
+      "name": "Deletion versus modification is a conflict regardless of author order",
+      "ok": true
+    },
+    {
+      "name": "Hidden-screen removal versus content edit is caught",
+      "ok": true
+    },
+    {
+      "name": "Unhiding and editing an already hidden screen retains it",
+      "ok": true
+    },
+    {
+      "name": "A hostile prototype key is rejected at merge traversal",
+      "ok": true
+    },
+    {
+      "name": "Pure logical merge of 2 independent full-snapshot inputs",
+      "ok": true,
+      "detail": {
+        "inputs": 2,
+        "elapsedMs": 0,
+        "scope": "CPU merge only; not active users, network throughput or deployed author capacity"
+      }
+    },
+    {
+      "name": "Pure logical merge of 10 independent full-snapshot inputs",
+      "ok": true,
+      "detail": {
+        "inputs": 10,
+        "elapsedMs": 5,
+        "scope": "CPU merge only; not active users, network throughput or deployed author capacity"
+      }
+    },
+    {
+      "name": "Pure logical merge of 50 independent full-snapshot inputs",
+      "ok": true,
+      "detail": {
+        "inputs": 50,
+        "elapsedMs": 489,
+        "scope": "CPU merge only; not active users, network throughput or deployed author capacity"
+      }
+    },
+    {
+      "name": "Pure logical merge of 100 independent full-snapshot inputs",
+      "ok": true,
+      "detail": {
+        "inputs": 100,
+        "elapsedMs": 3088,
+        "scope": "CPU merge only; not active users, network throughput or deployed author capacity"
+      }
+    }
+  ]
+}

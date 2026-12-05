@@ -1,0 +1,63 @@
+{
+  "scope": "real GitHub API, temporary QA ref only",
+  "tests": [
+    {
+      "name": "Two writers use the same file SHA",
+      "requests": [
+        {
+          "name": "shared",
+          "status": 409,
+          "elapsedMs": 1172
+        },
+        {
+          "name": "shared",
+          "status": 200,
+          "elapsedMs": 1079
+        }
+      ],
+      "accepted": 1,
+      "protected": true
+    },
+    {
+      "name": "Four writers update different files on the same ref",
+      "requests": [
+        {
+          "name": "independent-0",
+          "status": 409,
+          "elapsedMs": 1235
+        },
+        {
+          "name": "independent-1",
+          "status": 409,
+          "elapsedMs": 1141
+        },
+        {
+          "name": "independent-2",
+          "status": 409,
+          "elapsedMs": 1016
+        },
+        {
+          "name": "independent-3",
+          "status": 200,
+          "elapsedMs": 1000
+        }
+      ],
+      "note": "Any conflict here requires an explicit retry in the deployed v0.27 editor; it does not retry blindly."
+    },
+    {
+      "name": "Stale whole-tree release after an intervening commit",
+      "status": 422,
+      "protected": true
+    }
+  ],
+  "mainWrites": 0,
+  "created": true,
+  "cleanup": {
+    "deleted": true
+  },
+  "mainBefore": "2ffda72de61b6f95d964d755741ef6bbae117ace",
+  "branch": "codex/qa-concurrency-20261205-eeaad201",
+  "mainAfter": "2ffda72de61b6f95d964d755741ef6bbae117ace",
+  "mainUnchanged": true,
+  "status": "completed"
+}

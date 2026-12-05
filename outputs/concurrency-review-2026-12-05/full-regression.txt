@@ -1,0 +1,1395 @@
+npm notice run samolet-sales-presenter-prototype@0.27.0 test
+npm notice run node tests/brand-data.cjs && node tests/prototype.cjs && node tests/layout.cjs && node tests/editor.cjs && node tests/editor-publish.cjs && node tests/editor-edge.cjs && node tests/editor-images.cjs && node tests/brand-content.cjs && node tests/zhanna-story.cjs && node tests/brand-visual-audit.cjs && node tests/zhanna-reference-ui.cjs && node tests/shared-slide.cjs && node tests/caption-placement.cjs && node tests/needs-dialog.cjs && node tests/slide-editor.cjs && node tests/slide-choices.cjs && node tests/moscow-map.cjs && node tests/company-scale.cjs && node tests/project-overview.cjs && node tests/route-graph.cjs && node tests/story-authoring.cjs && node tests/empty-authoring.cjs && node tests/authoring-stages.cjs && node tests/authored-branch-entry.cjs && node tests/infrastructure-stage.cjs && node tests/following-stages.cjs && node tests/workspace-merge.cjs && node tests/workspaces.cjs && node tests/editor-video.cjs
+{
+  "syntax": 21,
+  "passed": 569,
+  "failures": [],
+  "report": "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\test-results\\brand-content\\data-verification.json"
+}
+Hub buttons [ 'Начать показ' ]
+Visual choices [ 'Пока не уточнили', 'Общественный транспорт', 'Личный автомобиль' ]
+{
+  "passed": 21,
+  "checks": [
+    {
+      "name": "Intro loads",
+      "ok": true
+    },
+    {
+      "name": "Two-window initial sync",
+      "ok": true
+    },
+    {
+      "name": "Manager-only privacy",
+      "ok": true
+    },
+    {
+      "name": "Captions remain visible",
+      "ok": true
+    },
+    {
+      "name": "Keyboard pane resize",
+      "ok": true,
+      "details": 48
+    },
+    {
+      "name": "Transport changes narrative",
+      "ok": true,
+      "details": {
+        "lastTitle": "На машине: выбрать дорогу под планы дня",
+        "otherTitle": "В город можно начать путь с прогулки"
+      }
+    },
+    {
+      "name": "Branch opens",
+      "ok": true
+    },
+    {
+      "name": "Layout to life scenario",
+      "ok": true
+    },
+    {
+      "name": "Rehearsal is removed",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1920",
+      "ok": true,
+      "details": {
+        "viewport": 1920,
+        "scroll": 1920,
+        "tools": 936,
+        "preview": 936,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1920",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1366",
+      "ok": true,
+      "details": {
+        "viewport": 1366,
+        "scroll": 1366,
+        "tools": 659,
+        "preview": 659,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1366",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1024",
+      "ok": true,
+      "details": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "tools": 496,
+        "preview": 496,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1024",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "scroll": 768,
+        "tools": 368,
+        "preview": 368,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 768",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "tools": 374,
+        "preview": 374,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 390",
+      "ok": true
+    },
+    {
+      "name": "No script errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "No missing local assets",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{
+  "passed": 8,
+  "checks": [
+    {
+      "name": "Pointer resize",
+      "ok": true,
+      "data": "41"
+    },
+    {
+      "name": "Width survives reload",
+      "ok": true
+    },
+    {
+      "name": "Minimum manager width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Minimum client width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Only the working edition is exposed",
+      "ok": true
+    },
+    {
+      "name": "Mobile menu stays in viewport",
+      "ok": true,
+      "data": {
+        "x": 18,
+        "y": 68,
+        "width": 360,
+        "height": 132.296875
+      }
+    },
+    {
+      "name": "Client assets load",
+      "ok": true,
+      "data": [
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 0,
+          "height": 0,
+          "loaded": true
+        },
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 202.4000244140625,
+          "height": 31.680004119873047,
+          "loaded": true
+        },
+        {
+          "src": "media/company-quarter.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/brand/photo-75dae61d400df1bcc659.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/opening-apartment-v2.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/company-keys.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "name": "Desktop header height 84px",
+      "ok": true
+    }
+  ]
+}
+{
+  "passed": 23,
+  "checks": [
+    {
+      "name": "Editor hidden initially",
+      "ok": true
+    },
+    {
+      "name": "Wrong PIN rejected",
+      "ok": true
+    },
+    {
+      "name": "Inline caption edited",
+      "ok": true
+    },
+    {
+      "name": "Client preview receives edit",
+      "ok": true
+    },
+    {
+      "name": "Caption added",
+      "ok": true
+    },
+    {
+      "name": "Caption deleted",
+      "ok": true,
+      "details": [
+        {
+          "text": "Новая подпись для теста",
+          "selected": "",
+          "id": "caption-0"
+        },
+        {
+          "text": "Повседневные дела в своем квартале",
+          "selected": "",
+          "id": "caption-1"
+        },
+        {
+          "text": "Места для прогулок и занятий спортом",
+          "selected": "",
+          "id": "caption-2"
+        }
+      ]
+    },
+    {
+      "name": "Undo caption deletion",
+      "ok": true
+    },
+    {
+      "name": "Manager text edited",
+      "ok": true
+    },
+    {
+      "name": "Manager cue stays private",
+      "ok": true
+    },
+    {
+      "name": "All drawing tools created objects",
+      "ok": true
+    },
+    {
+      "name": "Free text added",
+      "ok": true
+    },
+    {
+      "name": "Navigation block reordered",
+      "ok": true
+    },
+    {
+      "name": "Manager card reordered",
+      "ok": true
+    },
+    {
+      "name": "Client block reordered",
+      "ok": true
+    },
+    {
+      "name": "Undo block order",
+      "ok": true
+    },
+    {
+      "name": "Selection highlight hidden after closing editor",
+      "ok": true
+    },
+    {
+      "name": "Draft survives reload",
+      "ok": true
+    },
+    {
+      "name": "Shapes survive reload",
+      "ok": true
+    },
+    {
+      "name": "Tools locked after reload",
+      "ok": true
+    },
+    {
+      "name": "Publishing requires GitHub credentials",
+      "ok": true
+    },
+    {
+      "name": "Saved file contains no auth tokens",
+      "ok": true
+    },
+    {
+      "name": "Mobile toolbar within viewport",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{"passed":12,"errors":[]}
+{
+  "passed": 11,
+  "checks": [
+    {
+      "name": "Text glyphs have equal screen scale",
+      "ok": true,
+      "details": {
+        "x": 0.7360000133514404,
+        "y": 0.7360000425974533
+      }
+    },
+    {
+      "name": "Resize changes text font size",
+      "ok": true
+    },
+    {
+      "name": "Zero captions removes all pills",
+      "ok": true
+    },
+    {
+      "name": "Can add after zero captions",
+      "ok": true
+    },
+    {
+      "name": "Manager label edit is scoped to slide",
+      "ok": true
+    },
+    {
+      "name": "Scoped manager label restored on return",
+      "ok": true
+    },
+    {
+      "name": "Undo global text after changing slide",
+      "ok": true
+    },
+    {
+      "name": "Missing object ID is rejected without crashing",
+      "ok": true
+    },
+    {
+      "name": "New publication becomes the new draft baseline",
+      "ok": true,
+      "details": {
+        "fields": {
+          "title": "Чужая правка"
+        },
+        "objects": [],
+        "images": {}
+      }
+    },
+    {
+      "name": "Shifted legacy caption remains editable",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{
+  "passed": 27,
+  "checks": [
+    {
+      "name": "Library replaces hero image",
+      "ok": true
+    },
+    {
+      "name": "Original image identity stays stable",
+      "ok": true
+    },
+    {
+      "name": "Caption retained",
+      "ok": true
+    },
+    {
+      "name": "Old drawings cleared by default",
+      "ok": true
+    },
+    {
+      "name": "Undo restores image and drawing",
+      "ok": true
+    },
+    {
+      "name": "Raster file preview appears",
+      "ok": true
+    },
+    {
+      "name": "Binary cached once outside scene history",
+      "ok": true
+    },
+    {
+      "name": "Linked client receives local image",
+      "ok": true
+    },
+    {
+      "name": "Uploaded picture survives reload",
+      "ok": true
+    },
+    {
+      "name": "Caption survives image reload",
+      "ok": true
+    },
+    {
+      "name": "Portable JSON v2 includes deduplicated image asset",
+      "ok": true
+    },
+    {
+      "name": "All four brand company cards can be replaced",
+      "ok": true
+    },
+    {
+      "name": "Chosen company image changed",
+      "ok": true
+    },
+    {
+      "name": "Failed asset upload leaves shared JSON untouched",
+      "ok": true
+    },
+    {
+      "name": "JSON race stops without overwriting shared data",
+      "ok": true
+    },
+    {
+      "name": "Retry reuses already uploaded image",
+      "ok": true
+    },
+    {
+      "name": "Published JSON uses schema 2 and paths only",
+      "ok": true
+    },
+    {
+      "name": "Original file name never published",
+      "ok": true
+    },
+    {
+      "name": "Pending asset data cleared from local storage",
+      "ok": true
+    },
+    {
+      "name": "SVG data upload rejected",
+      "ok": true
+    },
+    {
+      "name": "Version 1 local draft migrates",
+      "ok": true
+    },
+    {
+      "name": "Migrated edits save in version 2 storage",
+      "ok": true
+    },
+    {
+      "name": "JSON import restores unpublished picture on another browser",
+      "ok": true
+    },
+    {
+      "name": "Oversized raster rejected before bitmap decoding",
+      "ok": true
+    },
+    {
+      "name": "PNG JPEG and WebP header parsing accepts real files",
+      "ok": true,
+      "details": {
+        "header": true,
+        "jpg": true,
+        "png": true,
+        "webp": true,
+        "race": true
+      }
+    },
+    {
+      "name": "Concurrent identical asset upload is reused automatically",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{
+  "passed": 87,
+  "checks": [
+    {
+      "name": "Supplied brand edition opens by default",
+      "ok": true
+    },
+    {
+      "name": "Source brand heading is visible",
+      "ok": true
+    },
+    {
+      "name": "Company stage follows intake",
+      "ok": true
+    },
+    {
+      "name": "One working edition is shown",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U01",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U02",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U03",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U04",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U05",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U06",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U07",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.7",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.8",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.9",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.10",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.11",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U07R",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure stories merge before the environment stage",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B06",
+      "ok": true
+    },
+    {
+      "name": "Real photo has no inherited spatial caption points in B06",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B06R",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B07",
+      "ok": true
+    },
+    {
+      "name": "Real photo has no inherited spatial caption points in B07",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S71.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S71.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U08",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U15",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S81.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S81.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U15R",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B09",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for P03",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U09",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/self-family",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile self-family",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/upgrade",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile upgrade",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/parents",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile parents",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/child-home",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile child-home",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/rent",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile rent",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/resale",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile resale",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/independent",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile independent",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U10",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/self-family",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/upgrade",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/parents",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/child-home",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/rent",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/resale",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/independent",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U11",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U13",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U14",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U17",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U18",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U19",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U20",
+      "ok": true
+    },
+    {
+      "name": "Core source stages and universal purchase value precede the catalog",
+      "ok": true
+    },
+    {
+      "name": "Manager guidance never enters the client interface",
+      "ok": true
+    },
+    {
+      "name": "All supplied WebP photos are available to the editor",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ]
+}
+{"passed":28,"checks":[{"name":"Ten numbered source stages replace six old groups","ok":true},{"name":"Source titles remain intact","ok":true},{"name":"Start belongs to stage 1","ok":true},{"name":"Intake stays private in the first stage","ok":true},{"name":"Company is stage 2 after confirming needs","ok":true},{"name":"Selected project begins stage 3","ok":true},{"name":"School detail stays inside infrastructure","ok":true},{"name":"Infrastructure detail returns to the environment stage","ok":true},{"name":"Leisure detail belongs to environment","ok":true},{"name":"Leisure returns to architecture","ok":true},{"name":"Architecture substeps are selectable","ok":true},{"name":"General purchase value reaches non-investor client","ok":true},{"name":"Masterplan introduces selection","ok":true},{"name":"Plans follow the project and masterplan","ok":true},{"name":"Finish stage 10 is directly accessible","ok":true},{"name":"Finish returns to candidates without restart","ok":true},{"name":"Brief route retains masterplan and general value","ok":true},{"name":"Navigation scrolls within viewport 1920","ok":true},{"name":"Active stage is visible in the scroll strip 1920","ok":true},{"name":"Navigation scrolls within viewport 1366","ok":true},{"name":"Active stage is visible in the scroll strip 1366","ok":true},{"name":"Navigation scrolls within viewport 1024","ok":true},{"name":"Active stage is visible in the scroll strip 1024","ok":true},{"name":"Navigation scrolls within viewport 768","ok":true},{"name":"Active stage is visible in the scroll strip 768","ok":true},{"name":"Navigation scrolls within viewport 390","ok":true},{"name":"Active stage is visible in the scroll strip 390","ok":true},{"name":"No runtime errors","ok":true}]}
+{"checks":[{"name":"Every brand scene rendered","ok":true},{"name":"All life profiles and visual variants rendered","ok":true},{"name":"No horizontal overflow or cropped captions","ok":true},{"name":"No runtime errors","ok":true},{"name":"No missing assets","ok":true}],"rendered":290,"overflow":[]}
+{"passed":29,"errors":[]}
+{"passed":9}
+{"passed":18,"errors":[]}
+{"passed":11,"errors":[]}
+{"passed":19,"errors":[]}
+Custom question replaces generic needs true
+Question and answer buttons stay out of the client true
+First answer has its own picture and caption true
+Second answer starts with an independent frame true
+Client switches to the second visual without answers true
+Returning restores first picture and captions true
+Unanswered frame remains unchanged true
+Answer labels and counts can change true
+Undo restores the complete question configuration true
+New answer does not inherit a deleted answer image true
+Disabled needs are hidden outside editor true
+Hidden needs remain configurable in editor true
+Snapshot includes question and independent visual records true
+Fresh browser restores the question and first visual true
+Fresh browser retains new answer with a clean frame true
+No runtime errors true
+{"passed":16,"errors":[]}
+{"passed":20,"errors":[]}
+{"passed":13,"errors":[]}
+{"passed":50,"errors":[]}
+{"passed":24,"errors":[]}
+Insertion at the stage exit preserves the opening and merges incoming paths true
+New base screens belong to the current stage true
+A new ordinary screen starts with Samolet artwork true
+A named choice node is created in the menu true
+A choice node does not replace the client slide true
+A real fork waits for the manager to choose true
+First branch reaches its merge screen true
+Second branch reaches the same merge screen true
+There are exactly two screen types true
+A new answer starts with an independent frame true
+Answer one restores its own image and labels true
+Questions and answer buttons stay private true
+Answer one controls the real next screen true
+Answer two controls its distinct next screen true
+An original screen can become interactive true
+An original screen can return to ordinary true
+Choice labels can be changed true
+Choice node can be deleted without breaking its branches true
+Undo restores a deleted choice node and its connections true
+Local draft survives reload true
+JSON export includes screens, choices and transitions true
+JSON import restores an independent answer frame true
+JSON import restores actual authored navigation true
+One snapshot contains definitions, modes, answer visuals and graph true
+New browser restores an authored frame without rebuilding true
+New browser restores its authored transition true
+No runtime errors true
+{"passed":27,"errors":[]}
+Transport story has text above its image true
+Unknown mode requires a choice true
+Walking does not silently use the public transport branch true
+An empty screen can be created without any connections true
+Unconnected screen is visible and labelled in the menu true
+The existing travel question is editable from its graph true
+A third arbitrary answer is available true
+Walking updates the confirmed travel mode true
+Third branch opens its new base screen true
+New branch has a safe continuation true
+Client does not receive private choices true
+No runtime errors true
+{"passed":12,"errors":[]}
+Original screen has two types in stage 1 true
+Creation defaults to current stage 1 true
+Screen belongs to stage 1 true
+Added screen can be deleted in stage 1 true
+Undo restores its menu node in stage 1 true
+Original screen has two types in stage 2 true
+Creation defaults to current stage 2 true
+Screen belongs to stage 2 true
+Added screen can be deleted in stage 2 true
+Undo restores its menu node in stage 2 true
+Original screen has two types in stage 3 true
+Creation defaults to current stage 3 true
+Screen belongs to stage 3 true
+Added screen can be deleted in stage 3 true
+Undo restores its menu node in stage 3 true
+Original screen has two types in stage 4 true
+Creation defaults to current stage 4 true
+Screen belongs to stage 4 true
+Above-image text is editable on a base screen true
+Added screen can be deleted in stage 4 true
+Undo restores its menu node in stage 4 true
+Original screen has two types in stage 5 true
+Creation defaults to current stage 5 true
+Screen belongs to stage 5 true
+Added screen can be deleted in stage 5 true
+Undo restores its menu node in stage 5 true
+Original screen has two types in stage 6 true
+Creation defaults to current stage 6 true
+Screen belongs to stage 6 true
+Added screen can be deleted in stage 6 true
+Undo restores its menu node in stage 6 true
+Original screen has two types in stage 7 true
+Creation defaults to current stage 7 true
+Screen belongs to stage 7 true
+Added screen can be deleted in stage 7 true
+Undo restores its menu node in stage 7 true
+Original screen has two types in stage 8 true
+Creation defaults to current stage 8 true
+Screen belongs to stage 8 true
+Added screen can be deleted in stage 8 true
+Undo restores its menu node in stage 8 true
+Original screen has two types in stage 9 true
+Creation defaults to current stage 9 true
+Screen belongs to stage 9 true
+Added screen can be deleted in stage 9 true
+Undo restores its menu node in stage 9 true
+Original screen has two types in stage 10 true
+Creation defaults to current stage 10 true
+Screen belongs to stage 10 true
+Added screen can be deleted in stage 10 true
+Undo restores its menu node in stage 10 true
+No runtime errors true
+{"passed":52,"errors":[]}
+Custom branch is offered beside native travel choices true
+Clicking a conditioned choice node enters its screen true
+Client receives the screen without manager branch controls true
+Selecting a custom travel choice stays on the opening until start true
+Start follows the custom branch and reaches its shared continuation true
+Selected story action resolves a choice node instead of treating it as a slide true
+An arbitrary branch works without inventing a transport mode true
+A native choice clears a previous custom choice true
+Renaming a graph choice refreshes its travel button immediately true
+Graph navigation works while the editor is enabled true
+Reload preserves the authored choice and its new label true
+Reload restores the actual custom route true
+An unconditional choice node starts without requiring a native travel answer true
+Selection shortcut is removed true
+Regular final apartment selection still opens true
+No runtime errors true
+{"passed":16,"errors":[]}
+Four original infrastructure directions are available true
+Known family need is selected without another questionnaire true
+General notes and old visual variations are suppressed true
+A branch can return to its needs selector without losing confirmed needs true
+E01.1 has a loaded scaled visual and value labels true
+E01.1 matches the client composition true
+E01.1 has useful facts and a relevant live map action true
+E01.2 has a loaded scaled visual and value labels true
+E01.2 matches the client composition true
+E01.2 has useful facts and a relevant live map action true
+E01.3 has a loaded scaled visual and value labels true
+E01.3 matches the client composition true
+E01.3 has useful facts and a relevant live map action true
+E01.4 has a loaded scaled visual and value labels true
+E01.4 matches the client composition true
+E01.4 has useful facts and a relevant live map action true
+E01.5 has a loaded scaled visual and value labels true
+E01.5 matches the client composition true
+E01.5 has useful facts and a relevant live map action true
+E01.6 has a loaded scaled visual and value labels true
+E01.6 matches the client composition true
+E01.6 has useful facts and a relevant live map action true
+E01.7 has a loaded scaled visual and value labels true
+E01.7 matches the client composition true
+E01.7 has useful facts and a relevant live map action true
+E01.8 has a loaded scaled visual and value labels true
+E01.8 matches the client composition true
+E01.8 has useful facts and a relevant live map action true
+E01.9 has a loaded scaled visual and value labels true
+E01.9 matches the client composition true
+E01.9 has useful facts and a relevant live map action true
+E01.10 has a loaded scaled visual and value labels true
+E01.10 matches the client composition true
+E01.10 has useful facts and a relevant live map action true
+E01.11 has a loaded scaled visual and value labels true
+E01.11 matches the client composition true
+E01.11 has useful facts and a relevant live map action true
+E01 reaches the common infrastructure conclusion true
+E02.1 has a loaded scaled visual and value labels true
+E02.1 matches the client composition true
+E02.1 has useful facts and a relevant live map action true
+E02.2 has a loaded scaled visual and value labels true
+E02.2 matches the client composition true
+E02.2 has useful facts and a relevant live map action true
+Green-space gallery changes the client image true
+E02.3 has a loaded scaled visual and value labels true
+E02.3 matches the client composition true
+E02.3 has useful facts and a relevant live map action true
+E02.4 has a loaded scaled visual and value labels true
+E02.4 matches the client composition true
+E02.4 has useful facts and a relevant live map action true
+E02.5 has a loaded scaled visual and value labels true
+E02.5 matches the client composition true
+E02.5 has useful facts and a relevant live map action true
+E02.6 has a loaded scaled visual and value labels true
+E02.6 matches the client composition true
+E02.6 has useful facts and a relevant live map action true
+E02.7 has a loaded scaled visual and value labels true
+E02.7 matches the client composition true
+E02.7 has useful facts and a relevant live map action true
+E02.8 has a loaded scaled visual and value labels true
+E02.8 matches the client composition true
+E02.8 has useful facts and a relevant live map action true
+E02 reaches the common infrastructure conclusion true
+E03.1 has a loaded scaled visual and value labels true
+E03.1 matches the client composition true
+E03.1 has useful facts and a relevant live map action true
+E03.2 has a loaded scaled visual and value labels true
+E03.2 matches the client composition true
+E03.2 has useful facts and a relevant live map action true
+E03.3 has a loaded scaled visual and value labels true
+E03.3 matches the client composition true
+E03.3 has useful facts and a relevant live map action true
+E03.4 has a loaded scaled visual and value labels true
+E03.4 matches the client composition true
+E03.4 has useful facts and a relevant live map action true
+E03.5 has a loaded scaled visual and value labels true
+E03.5 matches the client composition true
+E03.5 has useful facts and a relevant live map action true
+E03.6 has a loaded scaled visual and value labels true
+E03.6 matches the client composition true
+E03.6 has useful facts and a relevant live map action true
+E03.7 has a loaded scaled visual and value labels true
+E03.7 matches the client composition true
+E03.7 has useful facts and a relevant live map action true
+E03 reaches the common infrastructure conclusion true
+E04.1 has a loaded scaled visual and value labels true
+E04.1 matches the client composition true
+E04.1 has useful facts and a relevant live map action true
+E04.2 has a loaded scaled visual and value labels true
+E04.2 matches the client composition true
+E04.2 has useful facts and a relevant live map action true
+E04.3 has a loaded scaled visual and value labels true
+E04.3 matches the client composition true
+E04.3 has useful facts and a relevant live map action true
+E04.4 has a loaded scaled visual and value labels true
+E04.4 matches the client composition true
+E04.4 has useful facts and a relevant live map action true
+E04.5 has a loaded scaled visual and value labels true
+E04.5 matches the client composition true
+E04.5 has useful facts and a relevant live map action true
+E04.6 has a loaded scaled visual and value labels true
+E04.6 matches the client composition true
+E04.6 has useful facts and a relevant live map action true
+E04.7 has a loaded scaled visual and value labels true
+E04.7 matches the client composition true
+E04.7 has useful facts and a relevant live map action true
+E04.8 has a loaded scaled visual and value labels true
+E04.8 matches the client composition true
+E04.8 has useful facts and a relevant live map action true
+E04 reaches the common infrastructure conclusion true
+Four needs use different root images true
+Client does not receive private infrastructure controls true
+The conclusion continues to environment and landscaping true
+Previously known need selects direction 4 true
+Previously known need selects direction 3 true
+Previously known need selects direction 2 true
+Infrastructure entry exposes its four editable source choices true
+Ordinary type retains a valid reachable graph true
+Interactive type restores the authored story transition true
+Screen configuration and graph survive reload true
+Reloaded graph starts another infrastructure direction true
+No runtime errors true
+{"passed":123,"errors":[]}
+Stage 6 exposes its original directions true
+S61.1 shows a photographic scaled story and value captions true
+S61.1 has the same client composition true
+S61.1 has useful private guidance without a repeated intake true
+S61.2 shows a photographic scaled story and value captions true
+S61.2 has the same client composition true
+S61.2 has useful private guidance without a repeated intake true
+S61.3 shows a photographic scaled story and value captions true
+S61.3 has the same client composition true
+S61.3 has useful private guidance without a repeated intake true
+S61.4 shows a photographic scaled story and value captions true
+S61.4 has the same client composition true
+S61.4 has useful private guidance without a repeated intake true
+S61.5 shows a photographic scaled story and value captions true
+S61.5 has the same client composition true
+S61.5 has useful private guidance without a repeated intake true
+S61.6 shows a photographic scaled story and value captions true
+S61.6 has the same client composition true
+S61.6 has useful private guidance without a repeated intake true
+S61 converges after its sequential story true
+S62.1 shows a photographic scaled story and value captions true
+S62.1 has the same client composition true
+S62.1 has useful private guidance without a repeated intake true
+S62.2 shows a photographic scaled story and value captions true
+S62.2 has the same client composition true
+S62.2 has useful private guidance without a repeated intake true
+S62.3 shows a photographic scaled story and value captions true
+S62.3 has the same client composition true
+S62.3 has useful private guidance without a repeated intake true
+S62.4 shows a photographic scaled story and value captions true
+S62.4 has the same client composition true
+S62.4 has useful private guidance without a repeated intake true
+S62 converges after its sequential story true
+S63.1 shows a photographic scaled story and value captions true
+S63.1 has the same client composition true
+S63.1 has useful private guidance without a repeated intake true
+S63.2 shows a photographic scaled story and value captions true
+S63.2 has the same client composition true
+S63.2 has useful private guidance without a repeated intake true
+S63 converges after its sequential story true
+S64.1 shows a photographic scaled story and value captions true
+S64.1 has the same client composition true
+S64.1 has useful private guidance without a repeated intake true
+S64.2 shows a photographic scaled story and value captions true
+S64.2 has the same client composition true
+S64.2 has useful private guidance without a repeated intake true
+S64.3 shows a photographic scaled story and value captions true
+S64.3 has the same client composition true
+S64.3 has useful private guidance without a repeated intake true
+S64 converges after its sequential story true
+S65.1 shows a photographic scaled story and value captions true
+S65.1 has the same client composition true
+S65.1 has useful private guidance without a repeated intake true
+S65.2 shows a photographic scaled story and value captions true
+S65.2 has the same client composition true
+S65.2 has useful private guidance without a repeated intake true
+S65 converges after its sequential story true
+Stage 6 reaches its intended continuation true
+Stage 7 exposes its original directions true
+S71.1 shows a photographic scaled story and value captions true
+S71.1 has the same client composition true
+S71.1 has useful private guidance without a repeated intake true
+S71.2 shows a photographic scaled story and value captions true
+S71.2 has the same client composition true
+S71.2 has useful private guidance without a repeated intake true
+S71 converges after its sequential story true
+S72.1 shows a photographic scaled story and value captions true
+S72.1 has the same client composition true
+S72.1 has useful private guidance without a repeated intake true
+S72.2 shows a photographic scaled story and value captions true
+S72.2 has the same client composition true
+S72.2 has useful private guidance without a repeated intake true
+S72 converges after its sequential story true
+S73.1 shows a photographic scaled story and value captions true
+S73.1 has the same client composition true
+S73.1 has useful private guidance without a repeated intake true
+S73.2 shows a photographic scaled story and value captions true
+S73.2 has the same client composition true
+S73.2 has useful private guidance without a repeated intake true
+S73 converges after its sequential story true
+S74.1 shows a photographic scaled story and value captions true
+S74.1 has the same client composition true
+S74.1 has useful private guidance without a repeated intake true
+S74.2 shows a photographic scaled story and value captions true
+S74.2 has the same client composition true
+S74.2 has useful private guidance without a repeated intake true
+S74 converges after its sequential story true
+S75.1 shows a photographic scaled story and value captions true
+S75.1 has the same client composition true
+S75.1 has useful private guidance without a repeated intake true
+S75.2 shows a photographic scaled story and value captions true
+S75.2 has the same client composition true
+S75.2 has useful private guidance without a repeated intake true
+S75 converges after its sequential story true
+S76.1 shows a photographic scaled story and value captions true
+S76.1 has the same client composition true
+S76.1 has useful private guidance without a repeated intake true
+S76.2 shows a photographic scaled story and value captions true
+S76.2 has the same client composition true
+S76.2 has useful private guidance without a repeated intake true
+S76.3 shows a photographic scaled story and value captions true
+S76.3 has the same client composition true
+S76.3 has useful private guidance without a repeated intake true
+S76 converges after its sequential story true
+Stage 7 reaches its intended continuation true
+Stage 8 exposes its original directions true
+S81.1 shows a photographic scaled story and value captions true
+S81.1 has the same client composition true
+S81.1 has useful private guidance without a repeated intake true
+S81.2 shows a photographic scaled story and value captions true
+S81.2 has the same client composition true
+S81.2 has useful private guidance without a repeated intake true
+S81 converges after its sequential story true
+S82.1 shows a photographic scaled story and value captions true
+S82.1 has the same client composition true
+S82.1 has useful private guidance without a repeated intake true
+S82.2 shows a photographic scaled story and value captions true
+S82.2 has the same client composition true
+S82.2 has useful private guidance without a repeated intake true
+S82.3 shows a photographic scaled story and value captions true
+S82.3 has the same client composition true
+S82.3 has useful private guidance without a repeated intake true
+S82 converges after its sequential story true
+S83.1 shows a photographic scaled story and value captions true
+S83.1 has the same client composition true
+S83.1 has useful private guidance without a repeated intake true
+S83.2 shows a photographic scaled story and value captions true
+S83.2 has the same client composition true
+S83.2 has useful private guidance without a repeated intake true
+S83.3 shows a photographic scaled story and value captions true
+S83.3 has the same client composition true
+S83.3 has useful private guidance without a repeated intake true
+S83 converges after its sequential story true
+Stage 8 reaches its intended continuation true
+Stage 10 exposes its original directions true
+S101.1 shows a photographic scaled story and value captions true
+S101.1 has the same client composition true
+S101.1 has useful private guidance without a repeated intake true
+S101.2 shows a photographic scaled story and value captions true
+S101.2 has the same client composition true
+S101.2 has useful private guidance without a repeated intake true
+S101 converges after its sequential story true
+S102.1 shows a photographic scaled story and value captions true
+S102.1 has the same client composition true
+S102.1 has useful private guidance without a repeated intake true
+S102.2 shows a photographic scaled story and value captions true
+S102.2 has the same client composition true
+S102.2 has useful private guidance without a repeated intake true
+S102 converges after its sequential story true
+S103.1 shows a photographic scaled story and value captions true
+S103.1 has the same client composition true
+S103.1 has useful private guidance without a repeated intake true
+S103.2 shows a photographic scaled story and value captions true
+S103.2 has the same client composition true
+S103.2 has useful private guidance without a repeated intake true
+S103 converges after its sequential story true
+S104.1 shows a photographic scaled story and value captions true
+S104.1 has the same client composition true
+S104.1 has useful private guidance without a repeated intake true
+S104.2 shows a photographic scaled story and value captions true
+S104.2 has the same client composition true
+S104.2 has useful private guidance without a repeated intake true
+S104 converges after its sequential story true
+Stage 10 reaches its intended continuation true
+B09 shows a photographic scaled story and value captions true
+B09 has the same client composition true
+B09 has useful private guidance without a repeated intake true
+P03 shows a photographic scaled story and value captions true
+P03 has the same client composition true
+P03 has useful private guidance without a repeated intake true
+U09 shows a photographic scaled story and value captions true
+U09 has the same client composition true
+U09 has useful private guidance without a repeated intake true
+Real layout catalog remains available true
+U10 shows a photographic scaled story and value captions true
+U10 has the same client composition true
+U10 has useful private guidance without a repeated intake true
+U11 shows a photographic scaled story and value captions true
+U11 has the same client composition true
+U11 has useful private guidance without a repeated intake true
+U13 shows a photographic scaled story and value captions true
+U13 has the same client composition true
+U13 has useful private guidance without a repeated intake true
+U14 shows a photographic scaled story and value captions true
+U14 has the same client composition true
+U14 has useful private guidance without a repeated intake true
+U17 shows a photographic scaled story and value captions true
+U17 has the same client composition true
+U17 has useful private guidance without a repeated intake true
+U18 shows a photographic scaled story and value captions true
+U18 has the same client composition true
+U18 has useful private guidance without a repeated intake true
+U19 shows a photographic scaled story and value captions true
+U19 has the same client composition true
+U19 has useful private guidance without a repeated intake true
+U20 shows a photographic scaled story and value captions true
+U20 has the same client composition true
+U20 has useful private guidance without a repeated intake true
+Client never receives the private story choices or knowledge controls true
+Stage 6 source choices and destinations are editable true
+Stage 6 edited source question follows its actual graph true
+Stage 7 source choices and destinations are editable true
+Stage 7 edited source question follows its actual graph true
+Stage 8 source choices and destinations are editable true
+Stage 8 edited source question follows its actual graph true
+Stage 10 source choices and destinations are editable true
+Stage 10 edited source question follows its actual graph true
+The source answer configuration survives reload true
+The saved finish graph follows the selected fourth story true
+No runtime errors true
+{"passed":210,"errors":[]}
+{"passed":15}
+The other author does not inherit local edits true
+The final presentation does not inherit author drafts true
+Client links preserve the author workspace true
+Author preview goes to its own client true
+Author A publication touches only its document true
+Author A cannot change the final through its publish button true
+Author B publication touches only its document true
+A and B use separate browser draft keys true
+Stale author publication cannot overwrite a newer document true
+Three distinct workspace links are available true
+A shared text conflict blocks synchronization true
+Only published author changes enter the evening comparison true
+An explicit conflict choice enables a validated merge true
+A newer main ref stops a stale merge before tree creation true
+A race at ref update leaves all documents unchanged true
+The ref update never forces an overwrite true
+One commit updates the three documents, base and canonical copies true
+All three workspaces and the common base share the resolved snapshot true
+The explicitly chosen author text is retained true
+Tokens are absent from storage and cleared after synchronization true
+No runtime errors true
+{"passed":21,"errors":[]}
+A real playable WebM fixture exceeds the GitHub inline-content threshold true
+Git blob SHA matches Git for binary media true
+WebM replaces the image in both views true
+The video uses an immutable WebM upload path true
+Video settings survive document validation true
+Large video is durable in IndexedDB and absent from localStorage true
+Native play controls work during editing and the client follows playback true
+Client follows pause and seek true
+Native video controls and value captions remain visible true
+Client does not receive editing controls true
+An existing large GitHub media file is verified by SHA without base64 true
+Video draft survives reload with its local binary file true
+Export includes the unpublished video binary true
+A fresh browser imports and stores the video draft true
+Invalid WebM cannot replace the previous media true
+Rejecting a file preserves the selected video true
+Removing the override restores the original image element true
+Controls of the second video send that video rather than the first true
+A replaced video gets its own delayed-publication fallback listener true
+Media ingestion preserves its input snapshot true
+No runtime errors true
+{"passed":21,"bytes":1951353,"errors":[]}

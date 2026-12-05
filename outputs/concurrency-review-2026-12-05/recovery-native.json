@@ -1,0 +1,30 @@
+{
+  "target": "http://127.0.0.1:1340/?demo=1",
+  "rows": [
+    {
+      "name": "Recovery archive after another editor deletes the custom slide through the UI",
+      "expected": "import makes the edited slide recoverable or offers a conflict decision",
+      "actual": "local text imported but the slide remains hidden",
+      "ok": false,
+      "details": {
+        "draftTextRetained": true,
+        "oldDefinitionRetained": false,
+        "definitionStillInRemote": true,
+        "remoteHidesSlide": true,
+        "menuHasRecoveredSlide": false
+      }
+    },
+    {
+      "name": "Recovery archive of unpublished large WebM",
+      "expected": "downloaded previous draft includes the video binary for transfer",
+      "actual": "archive has path only",
+      "ok": false,
+      "details": {
+        "hasInlineVideo": false,
+        "binaryStillInThisBrowser": true
+      }
+    }
+  ],
+  "errors": [],
+  "note": "API mocked with immutable snapshots and deterministic overlap. ok=false is a reproduced product finding, not a harness pass."
+}

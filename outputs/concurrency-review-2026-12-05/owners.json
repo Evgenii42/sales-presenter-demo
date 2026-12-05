@@ -1,0 +1,20 @@
+{
+  "target": "http://127.0.0.1:1340/?demo=1",
+  "rows": [
+    {
+      "name": "Two owners synchronize the same snapshot at once",
+      "expected": "one complete update; the other rejected; all documents consistent",
+      "actual": "one winner and one stale candidate",
+      "ok": true,
+      "details": {
+        "statuses": [
+          "Готово. Итог и обе рабочие копии синхронизированы. Редакторам нужно обновить страницу.",
+          "Во время сборки появились новые изменения. Загрузите версии заново: устаревшая сборка не опубликована."
+        ],
+        "same": true
+      }
+    }
+  ],
+  "errors": [],
+  "note": "API mocked with immutable snapshots and deterministic overlap. ok=false is a reproduced product finding, not a harness pass."
+}

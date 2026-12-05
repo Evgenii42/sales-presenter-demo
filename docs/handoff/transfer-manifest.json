@@ -27,8 +27,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 10081,
-      "sha256": "ae00d2fabcf090a623f3166cb001a91930fdc611fb111438de8a1f20a8f280ea"
+      "bytes": 10579,
+      "sha256": "4f587743046095a5957e76a094dd73988f1dd5ea860c0bc78df7f3498ba60daa"
     },
     {
       "file": "WORKSPACES.md",
@@ -267,8 +267,8 @@
     },
     {
       "file": "docs/handoff/START_HERE.md",
-      "bytes": 25505,
-      "sha256": "b0de7ac6ab84b688d8997abe25be06632d18e3bf25feace0c8e5ee7c2095c61d"
+      "bytes": 26009,
+      "sha256": "9d2b058d242537990b895360b81470b5bd4675226e29099d8cb0fc7ac0f660fd"
     },
     {
       "file": "docs/handoff/verification/deployed-assets-v012.json",
@@ -1836,6 +1836,26 @@
       "sha256": "15d712a308e568a5aa462a0ccc62514de057df30476cac87015b6c8d5eabd83e"
     },
     {
+      "file": "openspec/changes/review-concurrent-editors/design.md",
+      "bytes": 1357,
+      "sha256": "e7d20adbe84819da62547a9585c07b4c43e75c4840bb8533cdaa6e9d080bb16c"
+    },
+    {
+      "file": "openspec/changes/review-concurrent-editors/proposal.md",
+      "bytes": 979,
+      "sha256": "999c10d9812f113e456967ae2ef1dff9dce02aceddb7636fbe03b902b7f407a3"
+    },
+    {
+      "file": "openspec/changes/review-concurrent-editors/specs/prototype-editor/spec.md",
+      "bytes": 797,
+      "sha256": "211b131bf5518d46155273e794c8a53373d1ff8756639d521a1e7786bc7471ed"
+    },
+    {
+      "file": "openspec/changes/review-concurrent-editors/tasks.md",
+      "bytes": 830,
+      "sha256": "dd8c762037731a728371dc339554c582e57953b9037bdb429c9209454efaa424"
+    },
+    {
       "file": "openspec/changes/routes-source-graph/design.md",
       "bytes": 6338,
       "sha256": "f8c197ef6174a4bf3423adb362a0f0b5825c6498d3945fc563e49c64eedaae66"
@@ -2209,6 +2229,101 @@
       "file": "outputs/company-scale-2026-12-03/verification.json",
       "bytes": 1191,
       "sha256": "8e631c146bc63188de1ed480d0ea8100aa4301179f3100424d61f746c8ed8a82"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/REPORT.md",
+      "bytes": 20806,
+      "sha256": "850acda334dff6eaaa70050658a5d04ca3b53f318a9dc19945dc037d880f9f7a"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/full-regression.txt",
+      "bytes": 48284,
+      "sha256": "1f3713831c6a68fe9f22738457a520738c87ad442f2d467bec970b9784e3377d"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/gemma-author.json",
+      "bytes": 11959,
+      "sha256": "172e1bfa14661b247ff06b637848d16d3c1f98dac5f6e6d35ec69c4a24731bda"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/gemma-author.prompt.txt",
+      "bytes": 22610,
+      "sha256": "d2fb78ebd69260af820e3344cda82bb9d24ef33dc3bd327136de14141f46cc38"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/gemma-merge.json",
+      "bytes": 12115,
+      "sha256": "5bb8dafcaefdf287b13d2a30dc404ea349cdd8a6282485b907d5ee3873ca1e8b"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/gemma-merge.prompt.txt",
+      "bytes": 27667,
+      "sha256": "c8eead38c255967225b022c07e82f30f6c35d351a4769b7d2c2c889811268bcc"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/initial-probes.json",
+      "bytes": 2223,
+      "sha256": "63a0c575e1bc4703fd00f58518a334ba2af600ec1a4eb30ad264d27ad394d0a3"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/initial-probes.txt",
+      "bytes": 1463,
+      "sha256": "cdecae006c0336d66cef5a0fa0365e868818830c166d947d6668ec394a2cf1fc"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/merge-checks.json",
+      "bytes": 1557,
+      "sha256": "ffb56d4632a4311d3a3016ecc1bc88dbbb25949f53d485df9f8f75b96cd7fc5c"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/owners.json",
+      "bytes": 911,
+      "sha256": "f807829abbd1449aaf715eb44ee5b0fbc4c70936369d960a916473dbec49229a"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/public-probes.json",
+      "bytes": 2784,
+      "sha256": "e715816fa86f83b7fe68482211e9a767896151c88ca114186f4c6b386a04ce6e"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/public-recovery-native.json",
+      "bytes": 1077,
+      "sha256": "b35c6051cf747337d523b860c661281b989948a63bdc814655f4522f5daef36b"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/public-recovery-native.txt",
+      "bytes": 640,
+      "sha256": "65eb7cf8d81ee372eecbc4c3a9e8e4075e8c9783f3ada861b5c537293c66a933"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/public-runtime.json",
+      "bytes": 1380,
+      "sha256": "935e623705b09895938046119165f963630259f95fe4f10c468ff3e4c20ca403"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/real-github-api.json",
+      "bytes": 1507,
+      "sha256": "8188f4a7318c03d3d7b7f33ed1a25a43e63f2906f14f8f446b561a9afc75cb42"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/recovery-intermediate.json",
+      "bytes": 1183,
+      "sha256": "2b9d43af0a6853c65d7c535c7fda5e68d3021883a800a218065f20d03a687452"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/recovery-native.json",
+      "bytes": 1041,
+      "sha256": "3739c27bb0a82bfff42bffff5bdc0b3064349af6d0720e060850ea03cf130822"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/spec-validation.txt",
+      "bytes": 2019,
+      "sha256": "d710889288a676a55effce5784f2c16bd87a462857fd4065f6c76c21be33482f"
+    },
+    {
+      "file": "outputs/concurrency-review-2026-12-05/summary.json",
+      "bytes": 3160,
+      "sha256": "1e8bf84551821b343879ac3bf5bdeab9b6de8f05c9adfb754890dd1e0d7c93e3"
     },
     {
       "file": "outputs/content-review-2026-12-01/REPORT.md",
@@ -16426,6 +16541,16 @@
       "sha256": "6835a786d3bab7216aa0768c3f8ed72297dd9ed600017d1a3e27d8e0d705bb25"
     },
     {
+      "file": "tests/concurrency-merge.cjs",
+      "bytes": 2857,
+      "sha256": "133d2a672cfea031d00150bc8f3cc076da097f30e5c4e490e8a60b182d2cc649"
+    },
+    {
+      "file": "tests/concurrency-review.cjs",
+      "bytes": 18638,
+      "sha256": "55eb501bc21d20e3a180e62957db26bfd81c343e67fa5289c6b63bcd85ac6b2e"
+    },
+    {
       "file": "tests/editor-edge.cjs",
       "bytes": 6792,
       "sha256": "ad9c5ab1db0a99ccb16e4d1d27a32ee505720ae486eea5fcab3c26f7fd5a9cb6"
@@ -16564,6 +16689,16 @@
       "file": "tools/prepare-infrastructure-stage.py",
       "bytes": 43049,
       "sha256": "eb28d8b2cc41e668968932928fde5bfeea81f55737331091338358596d4cafe7"
+    },
+    {
+      "file": "tools/probe-github-concurrency.py",
+      "bytes": 6266,
+      "sha256": "98c27b3d3dabd53a2cd7baf89ff52a39e3edfe2fdf91f8b347247b6181ad2c65"
+    },
+    {
+      "file": "tools/review-concurrency.py",
+      "bytes": 3315,
+      "sha256": "a142aca0dc216363252c71ae4f5fcf623e8b2b44f080f98c3595cfd70c5fb826"
     },
     {
       "file": "tools/review-workspaces.py",

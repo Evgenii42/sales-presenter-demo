@@ -1,0 +1,108 @@
+{
+  "reviewedCommit": "2ffda72de61b6f95d964d755741ef6bbae117ace",
+  "runtimeVersion": "0.27.0",
+  "newArchitectureImplemented": false,
+  "regression": {
+    "command": "npm test",
+    "suites": 29,
+    "exitCode": 0,
+    "note": "Existing regression passes; new adverse audit probes deliberately record product failures."
+  },
+  "openSpec": {
+    "passed": 28,
+    "failed": 0
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "priority": 1,
+      "kind": "defect",
+      "file": "outputs/eco-bunino-hugo/static/editor.js",
+      "line": 56,
+      "title": "Shared-profile tabs overwrite drafts",
+      "reproducedPublic": true
+    },
+    {
+      "id": "F02",
+      "priority": 1,
+      "kind": "defect",
+      "file": "outputs/eco-bunino-hugo/static/editor.js",
+      "line": 529,
+      "title": "Late canceled publication clears newer local edits",
+      "reproducedPublic": true
+    },
+    {
+      "id": "F03",
+      "priority": 1,
+      "kind": "defect",
+      "file": "outputs/eco-bunino-hugo/static/editor.js",
+      "line": 635,
+      "title": "Previous-draft import cannot recover hidden edited slide and omits large WebM binary",
+      "reproducedPublic": true,
+      "note": "Text remains in JSON, old binary remains in source browser IndexedDB; portable restore is incomplete."
+    },
+    {
+      "id": "F04",
+      "priority": 2,
+      "kind": "defect",
+      "file": "outputs/eco-bunino-hugo/static/editor.js",
+      "line": 520,
+      "title": "Changed remote payload with unchanged revision is silently overwritten",
+      "reproducedPublic": true,
+      "scope": "external/manual Git JSON update"
+    },
+    {
+      "id": "L01",
+      "priority": 2,
+      "kind": "capacity limitation",
+      "file": "outputs/eco-bunino-hugo/static/workspaces.js",
+      "line": 4,
+      "title": "Only two author workspace IDs supported"
+    },
+    {
+      "id": "L02",
+      "priority": 2,
+      "kind": "concurrency limitation",
+      "file": "outputs/eco-bunino-hugo/static/editor.js",
+      "line": 526,
+      "title": "Different documents contend on the same Git ref",
+      "realApiExample": {
+        "writers": 4,
+        "accepted": 1,
+        "conflicts409": 3
+      },
+      "note": "One controlled run, not a population failure probability."
+    },
+    {
+      "id": "L03",
+      "priority": 2,
+      "kind": "release governance gap",
+      "title": "main is not protected and application publication roles are not implemented",
+      "source": "public-runtime.json",
+      "mainProtected": false
+    }
+  ],
+  "positiveChecks": [
+    "independent author drafts",
+    "same-file CAS rejection retains local changes",
+    "two-owner synchronization is atomic",
+    "project/client sessions isolated",
+    "8 merge assertions",
+    "7 public runtime files match"
+  ],
+  "liveApi": {
+    "temporaryBranch": "codex/qa-concurrency-20261205-eeaad201",
+    "deleted": true,
+    "mainUnchangedDuringProbe": true
+  },
+  "modelReview": {
+    "first": "local gemma4-local-review",
+    "packets": [
+      "gemma-author.json",
+      "gemma-merge.json"
+    ],
+    "togetherUsed": false,
+    "adjudication": "REPORT.md"
+  },
+  "runtimeChangedByReview": false
+}

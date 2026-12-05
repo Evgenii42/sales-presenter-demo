@@ -1,0 +1,7 @@
+{"name":"Parallel publication into separate documents","expected":"both author edits retained; final unchanged","actual":"two overlapping PUTs","ok":true,"details":{"maxActive":2}}
+{"name":"Same document racing PUT","expected":"one commit accepted; rejected author retains draft","actual":"CAS conflict","ok":true,"details":{"maxActive":2,"failed":[0,1]}}
+{"name":"Two tabs of one workspace before publication","expected":"both independent unsent edits survive reload","actual":"A overwritten by B local draft","ok":false,"details":{"storedHasA":false,"storedHasB":true,"visibleHasA":false}}
+{"name":"Cancel publish, edit while old PUT is in flight","expected":"the newer local edit survives the late response","actual":"СНИМОК НА ПУБЛИКАЦИЮ","ok":false,"details":{"draftHasNew":false,"remoteHasNew":false}}
+{"name":"Remote content changed without revision bump","expected":"stale publication rejects or merges the remote content","actual":"remote silently overwritten","ok":false,"details":{}}
+{"name":"Recovery archive after a newer publication","expected":"archive retains the old base needed to restore the complete presentation","actual":"unchanged old definition absent","ok":false,"details":{"draftTextRetained":true,"oldDefinitionRetained":false}}
+{"name":"Third author workspace","expected":"arbitrary multi-user workspaces are implemented","actual":"fixed workspace registry","ok":false,"details":{"valid":false,"entryDisabled":true}}

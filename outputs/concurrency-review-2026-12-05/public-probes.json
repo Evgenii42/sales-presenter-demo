@@ -1,0 +1,77 @@
+{
+  "target": "https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.27.0",
+  "rows": [
+    {
+      "name": "Two tabs of one workspace before publication",
+      "expected": "both independent unsent edits survive reload",
+      "actual": "A overwritten by B local draft",
+      "ok": false,
+      "details": {
+        "storedHasA": false,
+        "storedHasB": true,
+        "visibleHasA": false
+      }
+    },
+    {
+      "name": "Cancel publish, edit while old PUT is in flight",
+      "expected": "the newer local edit survives the late response",
+      "actual": "СНИМОК НА ПУБЛИКАЦИЮ",
+      "ok": false,
+      "details": {
+        "draftHasNew": false,
+        "remoteHasNew": false
+      }
+    },
+    {
+      "name": "Remote content changed without revision bump",
+      "expected": "stale publication rejects or merges the remote content",
+      "actual": "remote silently overwritten",
+      "ok": false,
+      "details": {}
+    },
+    {
+      "name": "Recovery archive of a remotely removed custom slide",
+      "expected": "retains the definition needed to reopen the locally edited slide",
+      "actual": "edited visual record has no slide definition",
+      "ok": false,
+      "details": {
+        "draftTextRetained": true,
+        "oldDefinitionRetained": false
+      }
+    },
+    {
+      "name": "Recovery archive of unpublished large WebM",
+      "expected": "downloaded previous draft includes the video binary for transfer",
+      "actual": "archive has path only",
+      "ok": false,
+      "details": {
+        "hasInlineVideo": false,
+        "binaryStillInThisBrowser": true
+      }
+    },
+    {
+      "name": "Project changes stay within the author meeting",
+      "expected": "A and its client switch project; B and its client stay in Eco Bunino",
+      "actual": "A: alhimovo; B: eko-bunino",
+      "ok": true,
+      "details": {
+        "otherClient": "eko-bunino"
+      }
+    },
+    {
+      "name": "Two owners synchronize the same snapshot at once",
+      "expected": "one complete update; the other rejected; all documents consistent",
+      "actual": "one winner and one stale candidate",
+      "ok": true,
+      "details": {
+        "statuses": [
+          "Готово. Итог и обе рабочие копии синхронизированы. Редакторам нужно обновить страницу.",
+          "Во время сборки появились новые изменения. Загрузите версии заново: устаревшая сборка не опубликована."
+        ],
+        "same": true
+      }
+    }
+  ],
+  "errors": [],
+  "note": "API mocked with immutable snapshots and deterministic overlap. ok=false is a reproduced product finding, not a harness pass."
+}
