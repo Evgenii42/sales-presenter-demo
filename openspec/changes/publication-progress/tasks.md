@@ -1,4 +1,4 @@
 - [x] Add real stages, elapsed time and explicit successful receipt.
 - [x] Bound requests and preserve token, draft and generation safeguards.
 - [x] Verify delayed response, incomplete acknowledgment, retry and media flow.
-- [ ] Complete Gemma review, publish and verify public Pages.
+- [x] Complete Gemma review, publish and verify public Pages.
