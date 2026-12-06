@@ -1,0 +1,122 @@
+{
+  "passed": 27,
+  "checks": [
+    {
+      "name": "Library replaces hero image",
+      "ok": true
+    },
+    {
+      "name": "Original image identity stays stable",
+      "ok": true
+    },
+    {
+      "name": "Caption retained",
+      "ok": true
+    },
+    {
+      "name": "Old drawings cleared by default",
+      "ok": true
+    },
+    {
+      "name": "Undo restores image and drawing",
+      "ok": true
+    },
+    {
+      "name": "Raster file preview appears",
+      "ok": true
+    },
+    {
+      "name": "Binary cached once outside scene history",
+      "ok": true
+    },
+    {
+      "name": "Linked client receives local image",
+      "ok": true
+    },
+    {
+      "name": "Uploaded picture survives reload",
+      "ok": true
+    },
+    {
+      "name": "Caption survives image reload",
+      "ok": true
+    },
+    {
+      "name": "Portable JSON v2 includes deduplicated image asset",
+      "ok": true
+    },
+    {
+      "name": "All four brand company cards can be replaced",
+      "ok": true
+    },
+    {
+      "name": "Chosen company image changed",
+      "ok": true
+    },
+    {
+      "name": "Failed asset upload leaves shared JSON untouched",
+      "ok": true
+    },
+    {
+      "name": "JSON race stops without overwriting shared data",
+      "ok": true
+    },
+    {
+      "name": "Retry reuses already uploaded image",
+      "ok": true
+    },
+    {
+      "name": "Published JSON uses schema 2 and paths only",
+      "ok": true
+    },
+    {
+      "name": "Original file name never published",
+      "ok": true
+    },
+    {
+      "name": "Pending asset data cleared from local storage",
+      "ok": true
+    },
+    {
+      "name": "SVG data upload rejected",
+      "ok": true
+    },
+    {
+      "name": "Version 1 local draft migrates",
+      "ok": true
+    },
+    {
+      "name": "Migrated edits save in version 2 storage",
+      "ok": true
+    },
+    {
+      "name": "JSON import restores unpublished picture on another browser",
+      "ok": true
+    },
+    {
+      "name": "Oversized raster rejected before bitmap decoding",
+      "ok": true
+    },
+    {
+      "name": "PNG JPEG and WebP header parsing accepts real files",
+      "ok": true,
+      "details": {
+        "header": true,
+        "jpg": true,
+        "png": true,
+        "webp": true,
+        "race": true
+      }
+    },
+    {
+      "name": "Concurrent identical asset upload is reused automatically",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{"passed":21,"bytes":1939551,"errors":[]}

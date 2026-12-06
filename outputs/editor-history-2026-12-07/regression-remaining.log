@@ -1,0 +1,160 @@
+RUN tests/caption-placement.cjs
+{"passed":18,"errors":[]}
+RUN tests/needs-dialog.cjs
+{"passed":11,"errors":[]}
+RUN tests/slide-editor.cjs
+{"passed":19,"errors":[]}
+RUN tests/slide-choices.cjs
+{"passed":16,"errors":[]}
+RUN tests/moscow-map.cjs
+{"passed":20,"errors":[]}
+RUN tests/company-scale.cjs
+{"passed":13,"errors":[]}
+RUN tests/project-overview.cjs
+{"passed":50,"errors":[]}
+RUN tests/route-graph.cjs
+{"passed":24,"errors":[]}
+RUN tests/story-authoring.cjs
+{"passed":27,"errors":[]}
+RUN tests/empty-authoring.cjs
+{"passed":12,"errors":[]}
+RUN tests/authoring-stages.cjs
+{"passed":52,"errors":[]}
+RUN tests/authored-branch-entry.cjs
+Custom branch is offered beside native travel choices true
+Clicking a conditioned choice node enters its screen true
+Client receives the screen without manager branch controls true
+Selecting a custom travel choice stays on the opening until start true
+Start follows the custom branch and reaches its shared continuation true
+Selected story action resolves a choice node instead of treating it as a slide true
+An arbitrary branch works without inventing a transport mode true
+A native choice clears a previous custom choice true
+Renaming a graph choice refreshes its travel button immediately true
+Graph navigation works while the editor is enabled true
+Reload preserves the authored choice and its new label true
+Reload restores the actual custom route true
+An unconditional choice node starts without requiring a native travel answer true
+Selection shortcut is removed true
+Regular final apartment selection still opens true
+No runtime errors true
+{"passed":16,"errors":[]}
+RUN tests/infrastructure-stage.cjs
+{"passed":123,"errors":[]}
+RUN tests/following-stages.cjs
+{"passed":210,"errors":[]}
+RUN tests/workspace-merge.cjs
+{"passed":17}
+RUN tests/workspaces.cjs
+{"passed":21,"errors":[]}
+RUN tests/editor-video.cjs
+{"passed":21,"bytes":1930206,"errors":[]}
+RUN tests/team-editing.cjs
+Registry enables arbitrary authors true
+Overlapping UI saves update independent refs true
+Second tab cannot become a writer true
+Lock handover reloads the latest published content true
+Cancel is disabled after sending true
+Late response retains newer edits true
+Payload comparison catches unchanged revision labels true
+Team UI blocks release on conflicting text true
+Explicit team UI conflict choices enable release true
+Team UI releases the selected snapshot true
+Ten author snapshots merge independent fields true
+Release leaves all author refs intact true
+Only changes after accepted snapshots reappear true
+Changed final rejects stale release true
+Race at main ref update leaves final and receipts unchanged true
+Owner can create an isolated additional author true
+Registration race preserves the unpublished branch true
+Registration retry does not reset author edits true
+Release promotes the immutable media blob true
+Missing media blocks the entire release true
+Optional in-memory token recovers an API-limited author load true
+Invalid registry fails closed instead of reverting to legacy merge true
+A final-only registry keeps author creation available true
+No-author comparison stays valid and cannot release an empty batch true
+Creation button has room above and below at 1600 true
+Creation button has room above and below at 390 true
+Clicking New requests its own token before any API call true
+Blank token is explained inside the popup without sending true
+Cancel before sending makes no copy true
+In-flight creation disables repeat submission and cancellation true
+Escape cannot imply cancellation after sending true
+Elapsed time and active stage show that the request is running true
+Token popup stays within viewport 1600 true
+Token popup stays within viewport 390 true
+Registration reports its actual three stages true
+First author can be created through the empty-state form true
+Success exposes a link and updates cards without reload true
+Creation token is cleared and absent from browser storage true
+A known duplicate ID offers its existing link without sending true
+Rejected token leaves retry controls usable and the secret cleared true
+Timeout ends progress and explains uncertain result without claiming success true
+Retry completes the same ID while retaining the first created author true
+A remote duplicate absent from local cards offers a link without writes true
+No runtime exceptions true
+{"passed":44,"errors":[]}
+RUN tests/recovery-regression.cjs
+{"name":"Recovery archive after another editor deletes the custom slide through the UI","expected":"import makes the edited slide recoverable or offers a conflict decision","actual":"slide available","ok":true,"details":{"draftTextRetained":true,"oldDefinitionRetained":true,"definitionStillInRemote":true,"remoteHidesSlide":true,"menuHasRecoveredSlide":true}}
+{"name":"Recovery archive of unpublished large WebM","expected":"downloaded previous draft includes the video binary for transfer","actual":"portable archive includes large video","ok":true,"details":{"hasInlineVideo":true,"binaryStillInThisBrowser":true}}
+RUN tests/publication-feedback.cjs
+Cancel before sending makes no API call true
+Slow preflight displays a live timer and active first step true
+Sending blocks duplicate submission and misleading cancellation true
+Escape keeps an in-flight publication visible true
+PUT has its own sending step true
+Progress dialog fits viewport 1600 true
+Progress dialog fits viewport 390 true
+A successful HTTP response is not acknowledged before its commit receipt true
+Success remains visible until explicit acknowledgment true
+Receipt exposes the saved commit and clears credentials true
+Missing receipt retains the unpublished local draft true
+Retry detects the already saved snapshot without a second PUT true
+Timeout stops the spinner and keeps retry usable true
+A retry can publish after a transport failure true
+No runtime exceptions true
+{"passed":15,"errors":[]}
+RUN tests/editor-history.cjs
+History lists commits of the current file at a frozen SHA true
+Snapshot preview shows pending state and locks row selection true
+Selecting another commit resets restore confirmation true
+Preview does not change the presentation true
+Restore requires an explicit confirmation true
+PIN is not a write credential true
+Archive failure blocks all remote writes and preserves the local draft true
+Pending restore locks controls and cannot be canceled true
+Pending restore also disables branch switching links true
+History fits viewport 1600 true
+History fits viewport 390 true
+Client preview receives the restored immutable media revision true
+Restore appends a commit whose parent is the former head true
+Visible presentation switches to the selected snapshot true
+Unpublished work is archived before restoration true
+Restore token is cleared and never stored true
+Normal editing and publishing continue from the restored head true
+Stale history refuses to overwrite a newer payload true
+A new named copy is registered without touching the source branch true
+New copy link includes its workspace ID true
+Fork source marker is stored in the new author branch true
+Fork inherits current runtime and selected historical content true
+Fork baseline is current final, so restoration is an explicit author change true
+Retrying the same fork preserves its branch and does not duplicate registration true
+An unrelated commit is refused true
+Older commits are accessible with frozen pagination true
+Restore promotes historical media as an existing Git blob true
+A colliding media UUID blocks restore without writes true
+Lost acknowledgment is recovered without a second restore commit true
+Opening a fork preserves the original workspace draft true
+A one-character ID is rejected consistently with the label true
+Owner merge sees the old snapshot as an intentional change from current final true
+Fork promotes a historical WebM blob without embedding its bytes true
+Registry CAS failure and retry preserve an already initialized author branch true
+Final restore changes both JSON mirrors and retains current application code true
+Final and client images resolve against an explicit restored commit true
+Concurrent forks with one ID cannot overwrite or duplicate each other true
+Concurrent media upload rejects a stale restore and preserves the upload true
+A live client window loads restored historical media from the new commit without reload true
+All ref updates use force:false true
+Restore commits touch presentation data, registry and media only true
+No runtime exceptions true
+{"passed":42,"errors":[]}

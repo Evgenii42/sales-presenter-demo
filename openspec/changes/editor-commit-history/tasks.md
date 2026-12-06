@@ -3,4 +3,4 @@
 - [x] Add new named workspace from a snapshot with safe registration retry.
 - [x] Perform first model review with local Gemma and verify findings.
 - [x] Verify browser flow, pagination, races, media, retry and draft preservation.
-- [ ] Complete regression suite, publish and verify Pages delivery.
+- [x] Complete regression suite, publish and verify Pages delivery.
