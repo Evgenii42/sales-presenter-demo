@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "name": "Cancel before sending makes no API call",
+      "ok": true
+    },
+    {
+      "name": "Slow preflight displays a live timer and active first step",
+      "ok": true
+    },
+    {
+      "name": "Sending blocks duplicate submission and misleading cancellation",
+      "ok": true
+    },
+    {
+      "name": "Escape keeps an in-flight publication visible",
+      "ok": true
+    },
+    {
+      "name": "PUT has its own sending step",
+      "ok": true
+    },
+    {
+      "name": "Progress dialog fits viewport 1600",
+      "ok": true
+    },
+    {
+      "name": "Progress dialog fits viewport 390",
+      "ok": true
+    },
+    {
+      "name": "A successful HTTP response is not acknowledged before its commit receipt",
+      "ok": true
+    },
+    {
+      "name": "Success remains visible until explicit acknowledgment",
+      "ok": true
+    },
+    {
+      "name": "Receipt exposes the saved commit and clears credentials",
+      "ok": true
+    },
+    {
+      "name": "Missing receipt retains the unpublished local draft",
+      "ok": true
+    },
+    {
+      "name": "Retry detects the already saved snapshot without a second PUT",
+      "ok": true
+    },
+    {
+      "name": "Timeout stops the spinner and keeps retry usable",
+      "ok": true
+    },
+    {
+      "name": "A retry can publish after a transport failure",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

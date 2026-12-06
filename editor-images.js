@@ -110,7 +110,7 @@
       const result=validate({src:`media/editor/${crypto.randomUUID()}.${ext}`,fit:'cover',dataUrl});await saveAsset(result.src,dataUrl);return result;
     }finally{bitmap.close();}
   }
-  async function publish(doc,cache,apiBase,headers,onProgress,ref='main'){
+  async function publish(doc,cache,apiBase,headers,onProgress,ref='main',request=fetch){
     const pending=new Map();
     for(const scene of Object.values(doc.scenes))for(const image of Object.values(scene.images||{}))if(cache.has(image.src))pending.set(image.src,cache.get(image.src));
     let index=0;
@@ -121,11 +121,11 @@
       onProgress(`Сохраняем медиа ${++index} из ${pending.size}…`);
       const url=`${apiBase}/${src.split('/').map(encodeURIComponent).join('/')}`;
       const sha=await blobSha(parsed.bytes),matches=file=>file.sha===sha||typeof file.content==='string'&&file.content.replace(/\s/g,'')===parsed.base64;
-      const existing=await fetch(url+'?ref='+encodeURIComponent(ref),{headers,cache:'no-store'});
+      const existing=await request(url+'?ref='+encodeURIComponent(ref),{headers,cache:'no-store'});
       if(existing.ok){const file=await existing.json();if(!matches(file))throw Error('В GitHub уже есть другой файл с этим именем. Загрузите медиа заново.');continue;}
       if(existing.status!==404)throw Error(`GitHub: ${existing.status}. Не удалось проверить файл медиа.`);
-      const response=await fetch(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Add presentation media',content:parsed.base64,branch:ref})});
-      if(response.status===422||response.status===409){const retry=await fetch(url+'?ref='+encodeURIComponent(ref),{headers,cache:'no-store'});if(retry.ok){const file=await retry.json();if(matches(file))continue;}}
+      const response=await request(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Add presentation media',content:parsed.base64,branch:ref})});
+      if(response.status===422||response.status===409){const retry=await request(url+'?ref='+encodeURIComponent(ref),{headers,cache:'no-store'});if(retry.ok){const file=await retry.json();if(matches(file))continue;}}
       if(!response.ok)throw Error(`GitHub: ${response.status}. Медиа не опубликовано. Общий JSON не изменен; уже загруженные файлы можно использовать при повторе.`);
     }
     return pending.size;

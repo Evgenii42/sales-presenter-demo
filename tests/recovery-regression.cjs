@@ -34,7 +34,7 @@ async function context(b){const c=await browser.newContext({viewport:{width:1600
 async function unlock(p){await p.locator('#editor-entry').click();await p.getByRole('textbox',{name:'Код редактирования'}).fill('8378');await p.keyboard.press('Enter');}
 async function text(p,label,value){await p.locator('.editor-toolbar').getByRole('button',{name:'Тексты',exact:true}).click();await p.getByRole('textbox',{name:label,exact:true}).fill(value);await p.locator('.editor-dialog .primary').click();}
 async function publish(p){await p.locator('.editor-toolbar').getByRole('button',{name:'Опубликовать',exact:true}).click();await p.getByRole('textbox',{name:'GitHub-токен'}).fill('qa-mock-token');await p.locator('.editor-dialog .primary').click();}
-async function done(p){await p.locator('.editor-dialog').waitFor({state:'detached'});}
+async function done(p){await require('./publication-helpers.cjs').finish(p);}
 async function scenario(name,fn){if(process.env.REVIEW_SCENARIOS&&!process.env.REVIEW_SCENARIOS.split('|').includes(name))return;try{await fn();}catch(e){errors.push(name+': '+e.message);fs.writeFileSync(path.join(out,'review.json'),JSON.stringify({target,rows,errors},null,2));console.error(name,e.message);}}
 function barrier(n){let arrived=0,release;const wait=new Promise(r=>release=r);return async()=>{if(++arrived===n)release();await wait;};}
 (async()=>{browser=await chromium.launch(require('./browser-options.cjs')());try{

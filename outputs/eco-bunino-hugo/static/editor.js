@@ -330,7 +330,7 @@
     const dialog=element('dialog',{class:'editor-dialog'});dialog.append(element('h2',{},title));
     const content=element('div');body(content);dialog.append(content);const status=element('p',{role:'status'});dialog.append(status);
     const actions=element('div',{class:'dialog-actions'}),cancel=element('button',{type:'button',class:'secondary'},'Отмена'),save=element('button',{type:'button',class:'primary'},'Продолжить');
-    const publication=title.startsWith('Опубликовать:');cancel.onclick=()=>dialog.close();dialog.addEventListener('cancel',event=>{if(publication&&dialog.dataset.pending)event.preventDefault();});save.onclick=async()=>{save.disabled=true;if(publication){cancel.disabled=true;dialog.dataset.pending='true';}try{await accept(content,status);dialog.close();}catch(e){status.textContent=e.message;}finally{save.disabled=false;cancel.disabled=false;delete dialog.dataset.pending;}};
+    const publication=title.startsWith('Опубликовать:');cancel.onclick=()=>dialog.close();dialog.addEventListener('cancel',event=>{if(publication&&dialog.dataset.pending)event.preventDefault();});save.onclick=async()=>{save.disabled=true;if(publication){cancel.disabled=true;dialog.dataset.pending='true';}try{const result=await accept(content,status);if(result!==false)dialog.close();}catch(e){status.textContent=e.message;if(publication)status.classList.add('publication-error');}finally{save.disabled=false;cancel.disabled=false;delete dialog.dataset.pending;}};
     actions.append(cancel,save);dialog.append(actions);dialog.addEventListener('keydown',event=>{if(event.key==='Enter'&&event.target.tagName==='INPUT'){event.preventDefault();save.click();}});dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();dialog.querySelector('input')?.focus();return dialog;
   }
   function askText(title,initial,accept){
@@ -503,34 +503,49 @@
   }
   async function publishGitHub(){
     if(!Object.keys(drafts.scenes).length&&!Object.keys(drafts.layout).length){report('Нет неопубликованных правок.');return;}
-    modal('Опубликовать: '+workspace.title,body=>{
-      body.append(element('p',{},'Опубликуется текущий вариант этой рабочей копии: тексты, медиа, плашки и их расположение. Другие копии не изменятся. Ответы клиента и заметки встречи не публикуются.'));
+    let feedback,completed=false;
+    function acknowledge(saved,sentGeneration){
+      const current=validateDoc(mergedDoc());published=validateDoc(saved);drafts={scenes:{},layout:{}};
+      if(draftGeneration!==sentGeneration)for(const group of ['scenes','layout'])for(const key of new Set([...Object.keys(published[group]),...Object.keys(current[group])])){const before=published[group][key]??null,after=current[group][key]??null;if(!equal(before,after))drafts[group][key]={before:clone(before),after:clone(after)};}
+      histories=[];redos=[];persist();reconcile();const message=draftGeneration===sentGeneration?'Текущая версия опубликована. В других окнах она загрузится при обновлении страницы.':'Отправленный снимок опубликован. Более новые правки сохранены в черновике.';report(message);return message;
+    }
+    const dialog=modal('Опубликовать: '+workspace.title,body=>{
+      body.append(element('p',{},'Сохраним текущие тексты, медиа, плашки и их расположение в копии «'+workspace.title+'». Ответы клиента и заметки встречи не публикуются.'));
       body.append(element('label',{},'GitHub-токен: Contents → Read and write для sales-presenter-demo'));
-      body.append(element('input',{type:'password',autocomplete:'off','aria-label':'GitHub-токен',placeholder:'github_pat_… или ghp_…'}));
-      body.append(element('p',{},'Вставьте полное значение токена, не его название или ссылку. Код 8378 открывает редактор и не дает доступа к GitHub.'));
-      body.append(element('a',{href:'https://github.com/settings/personal-access-tokens',target:'_blank',rel:'noopener noreferrer'},'Открыть настройки токенов GitHub ↗'));
+      body.append(element('input',{type:'password',autocomplete:'off','aria-label':'GitHub-токен',placeholder:'Полное значение токена GitHub'}));
+      body.append(element('p',{},'Код 8378 открывает редактор. Для отправки нужен GitHub-токен.'));
+      feedback=PresenterPublishFeedback(body);
     },async(body,status)=>{
-      const input=body.querySelector('input'),token=input.value.trim();if(!token)throw Error('Нужен токен GitHub. Код 8378 только открывает инструменты.');
-      if(token==='8378')throw Error('8378 — код редактора. Для публикации нужно полное значение GitHub-токена. Локальные правки сохранены.');
-      status.textContent='Проверяем актуальную версию в GitHub…';
-      if(!workspace.valid)throw Error('Неизвестная рабочая копия. Откройте одну из трех рабочих ссылок.');
-      const url=workspace.apiPath;
-      const headers={Accept:'application/vnd.github+json',Authorization:`Bearer ${token}`,'X-GitHub-Api-Version':'2022-11-28'};
+      if(completed)return;
+      const input=body.querySelector('input'),token=input.value.trim();
+      if(!token)throw Error('Нужен токен GitHub. Код 8378 только открывает инструменты.');
+      if(token==='8378'){input.value='';throw Error('8378 — код редактора. Для публикации нужно полное значение GitHub-токена. Локальные правки сохранены.');}
+      feedback.start(status);input.disabled=true;
       try{
-        const response=await fetch(url+'?ref='+encodeURIComponent(workspace.ref),{headers,cache:'no-store'});
-        if(!response.ok)throw Error(response.status===401?'GitHub: 401. Токен не принят. Вставьте полное значение токена; если оно уже полное, перевыпустите токен в настройках GitHub. Локальные правки сохранены.':`GitHub: ${response.status}. Проверьте токен и доступ к репозиторию.`);
-        const file=await response.json();const remote=validateDoc(PresenterWorkspaceGitHub.decode(file));if(!PresenterMerge.equal(PresenterMerge.payload(remote),PresenterMerge.payload(published)))throw Error('Эта рабочая копия изменилась после открытия. Локальный черновик сохранен. Скачайте его и загрузите свежую версию перед объединением.');
-        const sentGeneration=draftGeneration,latest=validateDoc(mergedDoc());
+        if(!workspace.valid)throw Error('Неизвестная рабочая копия. Откройте ее со страницы рабочих версий.');
+        const sentGeneration=draftGeneration,latest=validateDoc(mergedDoc()),url=workspace.apiPath;
         latest.revision=crypto.randomUUID();latest.updatedAt=new Date().toISOString();
+        const headers={Accept:'application/vnd.github+json',Authorization:`Bearer ${token}`,'X-GitHub-Api-Version':'2022-11-28'};
+        const response=await feedback.request(url+'?ref='+encodeURIComponent(workspace.ref),{headers,cache:'no-store'});
+        if(!response.ok)throw Error(response.status===401?'GitHub: 401. Токен не принят. Проверьте полное значение токена. Локальные правки сохранены.':`GitHub: ${response.status}. Проверьте токен и доступ к репозиторию. Локальный черновик сохранен.`);
+        const file=await feedback.json(response),remote=validateDoc(PresenterWorkspaceGitHub.decode(file));
+        if(!PresenterMerge.equal(PresenterMerge.payload(remote),PresenterMerge.payload(published))){
+          if(PresenterMerge.equal(PresenterMerge.payload(remote),PresenterMerge.payload(latest))){const message=acknowledge(remote,sentGeneration);completed=true;feedback.complete('Эти изменения уже сохранены в GitHub. Повторная запись не потребовалась. '+message);return false;}
+          throw Error('Эта рабочая копия изменилась после открытия. Локальный черновик сохранен. Скачайте его и загрузите свежую версию перед объединением.');
+        }
         const encoded=new TextEncoder().encode(JSON.stringify(latest,null,2));let binary='';for(const byte of encoded)binary+=String.fromCharCode(byte);
         if(encoded.byteLength>900000)throw Error('Файл правок больше 900 КБ. Скачайте JSON и сократите тексты или количество фигур перед публикацией.');
-        await imageTools.publish(latest,imageCache,workspace.contentsRoot,headers,text=>{status.textContent=text;},workspace.ref);
-        const putSnapshot=sha=>fetch(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Publish current presentation snapshot',content:btoa(binary),sha,branch:workspace.ref})});
-        let put=await putSnapshot(file.sha);
-        if(!put.ok)throw Error(put.status===409?'Версия в GitHub изменилась. Повторите публикацию: чужие правки не перезаписаны. Загруженные картинки останутся в репозитории.':put.status===401?'GitHub: 401. Токен не принят. Проверьте полное значение или перевыпустите его. Локальные правки сохранены.':`GitHub: ${put.status}. Публикация не выполнена. Загруженные картинки можно использовать при повторе.`);
-        const current=validateDoc(mergedDoc());published=validateDoc(latest);drafts={scenes:{},layout:{}};if(draftGeneration!==sentGeneration)for(const group of ['scenes','layout'])for(const key of new Set([...Object.keys(published[group]),...Object.keys(current[group])])){const before=published[group][key]??null,after=current[group][key]??null;if(!equal(before,after))drafts[group][key]={before:clone(before),after:clone(after)};}histories=[];redos=[];persist();reconcile();report(draftGeneration===sentGeneration?'Текущая версия опубликована. В других окнах она загрузится при обновлении страницы.':'Отправленный снимок опубликован. Более новые правки сохранены в черновике.');
-      }finally{input.value='';}
+        feedback.stage(1,'Проверяем и сохраняем картинки и видео…');
+        await imageTools.publish(latest,imageCache,workspace.contentsRoot,headers,text=>feedback.stage(1,text),workspace.ref,(url,options)=>feedback.request(url,options,90000));
+        feedback.stage(2,'Отправляем текущий снимок правок в GitHub…');
+        const put=await feedback.request(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Publish current presentation snapshot',content:btoa(binary),sha:file.sha,branch:workspace.ref})});
+        if(!put.ok)throw Error(put.status===409?'Версия в GitHub изменилась. Повторите публикацию: чужие правки не перезаписаны. Загруженные картинки останутся в репозитории.':put.status===401?'GitHub: 401. Токен не принят. Локальные правки сохранены.':`GitHub: ${put.status}. Публикация не подтверждена. Локальный черновик сохранен.`);
+        feedback.stage(3,'Получаем подтверждение сохранения от GitHub…');
+        const confirmation=await feedback.json(put);if(!confirmation.commit?.sha)throw Error('GitHub не вернул подтверждение версии. Результат отправки пока не подтвержден. Локальный черновик сохранен.');
+        const message=acknowledge(latest,sentGeneration);completed=true;feedback.complete(message,confirmation.commit.sha);return false;
+      }catch(error){feedback.fail(error);throw error;}finally{input.value='';input.disabled=false;}
     });
+    dialog.classList.add('editor-publication-dialog');dialog.addEventListener('close',()=>{feedback.close();const input=dialog.querySelector('input');if(input)input.value='';});
   }
   function exportJSON(){const pending=new Map(Object.entries(imageTools.referenced(drafts,imageCache,published)));const blob=new Blob([JSON.stringify(imageTools.withData(mergedDoc(),pending),null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=element('a',{href:url,download:'presentation-edits.json'});link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
   async function exportPreviousDraft(){
