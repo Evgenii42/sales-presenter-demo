@@ -1,6 +1,6 @@
 """Read-only Pages delivery check for the exact release commit."""
 import argparse,concurrent.futures,hashlib,json,pathlib,subprocess,time,urllib.request
-p=argparse.ArgumentParser();p.add_argument('--commit',required=True);args=p.parse_args();root=pathlib.Path(__file__).resolve().parents[1];out=root/'outputs/reliable-team-editing-2026-12-05'
+p=argparse.ArgumentParser();p.add_argument('--commit',required=True);p.add_argument('--output-dir',default='outputs/reliable-team-editing-2026-12-05');args=p.parse_args();root=pathlib.Path(__file__).resolve().parents[1];out=root/args.output_dir;out.mkdir(parents=True,exist_ok=True)
 def get(url):
  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'PresenterTeamReadOnlyVerification'}),timeout=30) as r:return r.read()
 run=None

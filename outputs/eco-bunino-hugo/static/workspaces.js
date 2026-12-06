@@ -18,7 +18,7 @@
     if(!ids.has('final'))throw Error('В реестре нет итоговой версии.');return list;
   }
   const W=window.PresenterWorkspace={choices:legacy,apiRoot,contentsRoot:apiRoot+'/contents',key:base=>requested==='final'?base:base+'.workspace.'+requested,url,validate};
-  function select(list){W.choices=list;const current=list.find(x=>x.id===requested);Object.assign(W,current||list[0],{valid:Boolean(current),apiPath:apiRoot+'/contents/'+(current||list[0]).path,team:list.some(x=>x.ref!=='main')});}
+  function select(list,team=false){W.choices=list;const current=list.find(x=>x.id===requested);Object.assign(W,current||list[0],{valid:Boolean(current),apiPath:apiRoot+'/contents/'+(current||list[0]).path,team});}
   select(legacy);
   W.ready=(async()=>{
     const local=await fetch('workspace-registry.json',{cache:'no-store'});
@@ -26,6 +26,6 @@
     let registry=await local.json();
     if(local.headers.get('X-Presenter-Test-Fixture')){if(registry.legacy)return;}
     else {try{const remote=await fetch(W.contentsRoot+'/workspace-registry.json?ref=main',{cache:'no-store',signal:AbortSignal.timeout(10000),headers:{Accept:'application/vnd.github+json'}});if(remote.ok){const file=await remote.json();registry=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0))));}}catch{/* The deployed registry still opens existing copies during a transient API failure. */}}
-    select(validate(registry));
+    select(validate(registry),true);
   })().catch(error=>{W.valid=false;W.error=error.message;console.error(error.message);});
 })();

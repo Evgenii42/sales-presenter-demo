@@ -2,7 +2,7 @@
 
 ## Обязательное ограничение для командного редактора
 
-Пользователь подтвердил сохранение GitHub Pages и текущей технологии. Развивать совместную работу средствами Hugo/JavaScript, GitHub API, refs/PR и GitHub Actions. Предложение отдельного Firebase/Firestore/Supabase backend отозвано. Не подключать внешнее хранилище или новый backend в рамках этой задачи. Актуальный план: docs/decisions/team-editing.md и OpenSpec team-content-service; это проектирование, v0.27 пока не мигрирован.
+Пользователь подтвердил сохранение GitHub Pages и текущей технологии. Развивать совместную работу средствами Hugo/JavaScript, GitHub API, refs/PR и GitHub Actions. Предложение отдельного Firebase/Firestore/Supabase backend отозвано. Не подключать внешнее хранилище или новый backend в рамках этой задачи. Авторские refs и ручной согласованный выпуск реализованы в v0.28. Актуальная инструкция WORKSPACES.md, OpenSpec reliable-team-editing. Очередь Actions остается планом. В v0.28.2 активный список стартует с final: шаблонные editor-1/editor-2 удалены только из реестра, файлы и refs сохранены; именные копии создаются через форму с токеном владельца.
 
 1. Начать с `docs/handoff/START_HERE.md` и `openspec/config.yaml`. Текущее состояние описано в `openspec/specs/`; история решений и экспериментов остается в `openspec/changes/universal-sales-story/`.
 2. Канонический код интерфейса: `outputs/eco-bunino-hugo/static/`. Файлы HTML/JS/CSS и media в корне являются сборкой GitHub Pages. Менять исходник, затем выполнять `npm run build` или `npm run build:hugo`.

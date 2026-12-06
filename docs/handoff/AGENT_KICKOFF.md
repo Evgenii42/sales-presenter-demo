@@ -1,6 +1,6 @@
 # Стартовый промпт новому агенту
 
-Текущая версия **v0.28.1**: отдельные ветки авторов, расширяемый реестр, проверяемый выпуск с квитанциями, защита main и полное восстановление новых черновиков с WebM. [Инструкция](../../WORKSPACES.md), [отчет и проверки](../../outputs/reliable-team-editing-2026-12-05/REPORT.md). OpenSpec: `reliable-team-editing`. Сохранять root JSON, workspaces/, workspace-registry.json, team-state.json, team/ и media/editor/. Первое ревью всегда локальная Gemma; Together AI отключен.
+Текущая версия **v0.28.2**: отдельные ветки авторов, расширяемый реестр, проверяемый выпуск с квитанциями, защита main и полное восстановление новых черновиков с WebM. [Инструкция](../../WORKSPACES.md), [отчет и проверки](../../outputs/reliable-team-editing-2026-12-05/REPORT.md). OpenSpec: `reliable-team-editing`. Сохранять root JSON, workspaces/, workspace-registry.json, team-state.json, team/ и media/editor/. Первое ревью всегда локальная Gemma; Together AI отключен.
 
 Исторический контекст ниже. Для работы с командными копиями v0.28 сначала читать новую инструкцию.
 
