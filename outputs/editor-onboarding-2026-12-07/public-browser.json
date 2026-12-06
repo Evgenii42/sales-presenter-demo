@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "name": "Public workspace final",
+      "ok": true,
+      "data": {
+        "version": "0.28.2",
+        "valid": true,
+        "ref": "main",
+        "id": "final"
+      }
+    },
+    {
+      "name": "Public management and registration form",
+      "ok": true
+    },
+    {
+      "name": "Public read-only comparison loads immutable author snapshots",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

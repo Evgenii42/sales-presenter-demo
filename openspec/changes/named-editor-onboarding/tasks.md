@@ -2,4 +2,4 @@
 - [x] Keep team mode with a final-only registry.
 - [x] Add registration button spacing and token guidance.
 - [x] Verify first author creation and desktop/mobile geometry.
-- [ ] Complete first Gemma review and publish verified Pages update.
+- [x] Complete first Gemma review and publish verified Pages update.
