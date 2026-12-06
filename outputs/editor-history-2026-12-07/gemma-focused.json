@@ -1,0 +1,41 @@
+{
+  "model": "gemma4-local-review",
+  "seconds": 30.5,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"findings\": [\n    {\n      \"severity\": \"high\",\n      \"trigger\": \"Параллельный fork одного ID\",\n      \"actual\": \"В функции fork проверка наличия ветки (exists) и регистрация в реестре (registry) разделены. Если два пользователя одновременно создадут fork с одним ID, оба могут пройти проверку 'exists' и 'registered', что приведет к конфликту при попытке обновить 'workspace-registry.json' в main.\",\n      \"expected\": \"Операция создания ветки и записи в реестр должна быть атомарной или защищена механизмом сравнения SHA (CAS) при обновлении реестра.\",\n      \"test\": \"Запустить два процесса fork с одинаковым ID одновременно.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"trigger\": \"Потеря медиа при restore (race condition)\",\n      \"actual\": \"В restore: `mediaEntries` проверяет существующие файлы в `destination` (текущая ветка). Если в процессе выполнения `restore` (между `mediaEntries` и `makeCommit`) в ветку будет добавлен новый медиа-файл, он не попадет в новый коммит, так как `entries` формируется на основе старого снимка.\",\n      \"expected\": \"Новый коммит должен включать актуальный набор медиа-файлов, соответствующих состоянию документа, либо проверять целостность после создания дерева.\",\n      \"test\": \"Запустить restore и одновременно загрузить новый медиа-файл в ту же ветку через API.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"trigger\": \"UX: Отсутствие индикации загрузки при snapshot\",\n      \"actual\": \"Метод `choose` вызывает `H.snapshot`, который делает сетевой запрос. В этот момент UI не блокируется (lock не вызывается), и пользователь может нажать на другую строку истории, вызывая состояние гонки в `selection` и `preview`.\",\n      \"expected\": \"Вызов `H.snapshot` должен быть обернут в `run()` или блокировать интерфейс, чтобы избежать несоответствия выбранного SHA и отображаемого превью.\",\n      \"test\": \"Быстро переключать строки истории в диалоге до завершения запроса snapshot.\"\n    }\n  ],\n  \"limits\": []\n}\n```",
+          "reasoning_content": "Reviewer Gemma.\nA JavaScript implementation of a \"Presenter History\" system (Git-based versioning for a presentation editor).\n\n        *   ID validation: `/^[a-z][a-z0-9-]{1,39}$/` (length 2-40, starts with letter).\n        *   Local drafts are namespaced and preserved when switching copies.\n        *   `media collision` error reports the specific cause.\n        *   *Constraint:* Do not repeat these three points unless a new defect is found.\n        *   *Constraint:* Check new reproducible defects, race conditions, loss of drafts, media data, UX.\n        *   *Constraint:* Output format: JSON, max 4 findings, max 80 words each.\n        *   *Constraint:* No text files as instructions.\n\n        *   `list`: Fetches commits from GitHub.\n        *   `snapshot`: Compares a specific SHA with the current tip to ensure it's part of the history.\n        *   `mediaEntries`: Checks if media files in the snapshot exist in the destination or if there's a collision (different SHA for same path).\n        *   `makeCommit`: Creates a new commit via GitHub API.\n        *   `restore`:\n            1.  Checks if the selected version is part of the current branch history.\n            2.  Checks if the current state is already identical to the selected version.\n            3.  Creates a *new* commit (append-only) with the selected content + media.\n            4.  Uses `PATCH` with `force: false` to update the branch ref.\n        *   `fork`:\n            1.  Validates ID.\n            2.  Checks if the ID is already used by another workspace.\n            3.  If ID exists and matches the marker, it returns the existing workspace.\n            4.  If ID is new, it creates a new branch, a `base.json` (snapshot of main), and a `history-source.json` (marker).\n            5.  Updates the `workspace-registry.json` on `main`.\n        *   `PresenterHistoryDialog`: UI component.\n        *   `acknowledge`/`versionHistory`: Integration with the editor's state management (saving drafts before restore).\n\n    *   *Scenario 1: Restore & Race Condition (Concurrency)*\n        *   `restore` function:\n            1. `current = await head(W.ref, token)`\n            2. `remote = await document(W.path, current, token)`\n            3. `...await makeCommit(current, entries, token, ...)`\n            4. `await api('/git/refs/heads/'+W.ref, token, 'PATCH', {sha: commit, force: false})`\n        *   *Potential Issue:* Between `head()` and `PATCH`, another user/process could push a commit. The `PATCH` uses `force: false`, which is good (GitHub will return 422/409 if the ref has moved). The `api` function handles 409/422 by throwing \"Ветка изменилась...\". This seems robust.\n\n    *   *Scenario 2: Forking & Registry Collision*\n        *   `fork` function:\n            1. `exists = await api('/git/ref/heads/'+author.ref, token, 'GET', undefined, true)`\n            2. If `exists`: checks `markerPath` (history-source.json). If it matches, it returns the existing workspace.\n            3. If `exists` but marker doesn't match: throws \"ID уже занят другой рабочей копией\".\n            4. If `exists` is false: checks `registered` (in `workspace-registry.json`). If `registered`, throws \"ID уже есть в реестре\".\n        *   *Potential Issue:* There is a gap between checking `exists` (the branch) and updating `workspace-registry.json` (the registry).\n        *   *Sequence:*\n            1. `exists` check (branch).\n            2. `registered` check (registry).\n            3. `makeCommit` (new branch).\n            4. `makeCommit` (update registry on `main`).\n            5. `PATCH` (update `main` ref).\n        *   *Race Condition:* If two users fork the same ID simultaneously:\n            - User A checks `exists` (false), checks `registered` (false).\n            - User B checks `exists` (false), checks `registered` (false).\n            - User A creates branch `workspaces/id`.\n            - User B creates branch `workspaces/id` (fails if"
+        }
+      }
+    ],
+    "created": 1796597826,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1543,
+      "prompt_tokens": 5542,
+      "total_tokens": 7085,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-cpcTWcFx7fc64K8yBvrJLiDWTcTQXH72",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 5542,
+      "prompt_ms": 1732.726,
+      "prompt_per_token_ms": 0.3126535546734031,
+      "prompt_per_second": 3198.4283724027914,
+      "predicted_n": 1543,
+      "predicted_ms": 20505.053,
+      "predicted_per_token_ms": 13.297699740596627,
+      "predicted_per_second": 75.20097607160538
+    }
+  }
+}

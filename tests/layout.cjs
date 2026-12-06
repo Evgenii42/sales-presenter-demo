@@ -3,6 +3,8 @@ const RESULTS_DIR=require('node:path').resolve(process.env.RESULT_DIR||'test-res
 const {chromium}=require('playwright');const fs=require('node:fs');const path=require('node:path');
 (async()=>{const browser=await chromium.launch(require('./browser-options.cjs')());try{
  const ctx=await browser.newContext({viewport:{width:1440,height:944}});const p=await ctx.newPage();await p.goto(TEST_URL);await p.waitForSelector('[data-scene]');const checks=[];function check(name,ok,data){checks.push({name,ok,data});if(!ok)throw Error(name+JSON.stringify(data))}
+ // ResizeObserver settles the initial 4px divider shift before taking drag coordinates.
+ await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
  let bounds=await p.locator('#pane-divider').boundingBox();await p.mouse.move(bounds.x+4,bounds.y+120);await p.mouse.down();await p.mouse.move(bounds.x-130,bounds.y+120,{steps:10});await p.mouse.up();const changed=await p.locator('#pane-divider').getAttribute('aria-valuenow');check('Pointer resize',Number(changed)<50,changed);
  await p.reload();await p.waitForSelector('[data-scene]');check('Width survives reload',await p.locator('#pane-divider').getAttribute('aria-valuenow')===changed);
  await p.locator('#pane-divider').focus();await p.keyboard.press('Home');let tools=await p.locator('.tools').boundingBox();check('Minimum manager width',tools.width>=459.5,tools.width);await p.keyboard.press('End');let preview=await p.locator('.client-preview').boundingBox();check('Minimum client width',preview.width>=459.5,preview.width);await p.locator('#pane-divider').dblclick();

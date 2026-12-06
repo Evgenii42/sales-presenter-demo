@@ -15,7 +15,7 @@
   const clone = value => JSON.parse(JSON.stringify(value));
   const equal = (a,b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
   const bounded = (value,min,max) => Math.max(min,Math.min(max,value));
-  let published = emptyDoc(), drafts = {scenes:{},layout:{}}, remotePreview;
+  let published = emptyDoc(), drafts = {scenes:{},layout:{}}, remotePreview,remotePreviewMediaRef;
   let enabled = false, tool = 'select', color = '#ff4b4b', stroke = 3;
   let currentKey = '', frameEl, imageEl, canvas, fields = new Map(), baseCaptions = [];
   let captionDrag;const placementNodes=new Map();
@@ -94,12 +94,12 @@
       if(isManager){if(data?.type==='editor-ready')sendPreview();return;}
       if(data?.type==='media-playback'){PresenterMediaPlayback.apply(stageEl,currentKey,data.state);return;}
       if(data?.type==='editor-preview'){
-        try{remotePreview=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;imageTools.hydrate(remotePreview||emptyDoc(),imageCache).then(reconcile);reconcile();}catch(_){/* Ignore invalid preview messages. */}
+        try{const doc=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;remotePreview=doc;remotePreviewMediaRef=doc&&(/^[a-f0-9]{40}$/i.test(data.mediaRef)||data.mediaRef===workspace.ref)?data.mediaRef:undefined;imageTools.hydrate(remotePreview||emptyDoc(),imageCache).then(reconcile);reconcile();}catch(_){/* Ignore invalid preview messages. */}
       }
     };
     if(!isManager)channel.postMessage({type:'editor-ready'});
   }
-  function sendPreview(){connectPreview();if(isManager){channel?.postMessage({type:'editor-preview',doc:previewEnabled?imageTools.withData(mergedDoc(),imageCache,true):null});sendMediaState();}}
+  function sendPreview(){connectPreview();if(isManager){channel?.postMessage({type:'editor-preview',doc:previewEnabled?imageTools.withData(mergedDoc(),imageCache,true):null,mediaRef:workspace.mediaRef||workspace.ref});sendMediaState();}}
   function sendMediaState(){if(!isManager)return;for(const video of stageEl.querySelectorAll('video[data-editor-media-src]')){const state=PresenterMediaPlayback.state(stageEl,currentKey,video);if(state)channel?.postMessage({type:'media-playback',state});}}
   function getKey() {
     const story=stageEl.querySelector('[data-scene]');if(!story)return '';
@@ -287,7 +287,7 @@
         knowledge.hidden=!enabled&&!proof.textContent.trim()&&document.getElementById('cue-sources').hidden;
       }
       for(const target of imageTools.targets(stageEl)){
-        const media=imageTools.apply(target,value.images[target.id],imageCache);if(target.id==='hero')imageEl=media;
+        const media=imageTools.apply(target,value.images[target.id],imageCache,remotePreviewMediaRef||workspace.mediaRef);if(target.id==='hero')imageEl=media;
       }
       PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});}});
       renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();
@@ -501,14 +501,28 @@
     if(frameEl?.hasPointerCapture(event.pointerId))frameEl.releasePointerCapture(event.pointerId);
     if(value){const o=value.objects.find(o=>o.id===selected?.id);if(wasCreate&&o&&((o.kind==='pencil'&&o.points.length<2)||(o.kind!=='pencil'&&Math.abs(o.w)+Math.abs(o.h)<2))){renderObjects();return;}try{commit(value);}catch(error){report(error.message);renderObjects();}}else renderObjects();
   }
-  async function publishGitHub(){
-    if(!Object.keys(drafts.scenes).length&&!Object.keys(drafts.layout).length){report('Нет неопубликованных правок.');return;}
-    let feedback,completed=false;
-    function acknowledge(saved,sentGeneration){
+  function acknowledge(saved,sentGeneration,mediaRef){
+      workspace.mediaRef=/^[a-f0-9]{40}$/i.test(mediaRef)?mediaRef:workspace.ref;
       const current=validateDoc(mergedDoc());published=validateDoc(saved);drafts={scenes:{},layout:{}};
       if(draftGeneration!==sentGeneration)for(const group of ['scenes','layout'])for(const key of new Set([...Object.keys(published[group]),...Object.keys(current[group])])){const before=published[group][key]??null,after=current[group][key]??null;if(!equal(before,after))drafts[group][key]={before:clone(before),after:clone(after)};}
       histories=[];redos=[];persist();reconcile();const message=draftGeneration===sentGeneration?'Текущая версия опубликована. В других окнах она загрузится при обновлении страницы.':'Отправленный снимок опубликован. Более новые правки сохранены в черновике.';report(message);return message;
     }
+  function versionHistory(){
+    PresenterHistoryDialog({modal,element,report,
+      prepareRestore:async()=>{
+        if(!enabled||!PresenterEditorSession.held)throw Error('Сначала войдите в редактор этой копии.');
+        const generation=draftGeneration,current=validateDoc(mergedDoc()),pending=Object.keys(imageTools.referenced(drafts,imageCache,published));
+        await imageTools.hydrate(current,imageCache);await imageTools.storeAll(imageCache);await PresenterRecovery.save(current,pending,true);return generation;
+      },
+      applyRestore:async(result,generation)=>{
+        if(!enabled||!PresenterEditorSession.held)return;
+        acknowledge(result.doc,generation,result.commit);
+      }
+    });
+  }
+  async function publishGitHub(){
+    if(!Object.keys(drafts.scenes).length&&!Object.keys(drafts.layout).length){report('Нет неопубликованных правок.');return;}
+    let feedback,completed=false;
     const dialog=modal('Опубликовать: '+workspace.title,body=>{
       body.append(element('p',{},'Сохраним текущие тексты, медиа, плашки и их расположение в копии «'+workspace.title+'». Ответы клиента и заметки встречи не публикуются.'));
       body.append(element('label',{},'GitHub-токен: Contents → Read and write для sales-presenter-demo'));
@@ -542,7 +556,7 @@
         if(!put.ok)throw Error(put.status===409?'Версия в GitHub изменилась. Повторите публикацию: чужие правки не перезаписаны. Загруженные картинки останутся в репозитории.':put.status===401?'GitHub: 401. Токен не принят. Локальные правки сохранены.':`GitHub: ${put.status}. Публикация не подтверждена. Локальный черновик сохранен.`);
         feedback.stage(3,'Получаем подтверждение сохранения от GitHub…');
         const confirmation=await feedback.json(put);if(!confirmation.commit?.sha)throw Error('GitHub не вернул подтверждение версии. Результат отправки пока не подтвержден. Локальный черновик сохранен.');
-        const message=acknowledge(latest,sentGeneration);completed=true;feedback.complete(message,confirmation.commit.sha);return false;
+        const message=acknowledge(latest,sentGeneration,confirmation.commit.sha);completed=true;feedback.complete(message,confirmation.commit.sha);return false;
       }catch(error){feedback.fail(error);throw error;}finally{input.value='';input.disabled=false;}
     });
     dialog.classList.add('editor-publication-dialog');dialog.addEventListener('close',()=>{feedback.close();const input=dialog.querySelector('input');if(input)input.value='';});
@@ -618,7 +632,7 @@
     const widthLabel=element('label',{},'Линия'),width=element('input',{type:'number',min:1,max:12,value:3,'aria-label':'Толщина линии'});width.onchange=()=>{stroke=bounded(Number(width.value)||3,1,12);width.value=stroke;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.stroke=stroke;commit(value);}}};widthLabel.append(width);toolbar.append(widthLabel);
     const extra=element('details'),summary=element('summary',{},'Файл и сброс'),extraBody=element('div',{class:'editor-extra'});extra.append(summary,extraBody);
     for(const [label,fn]of [['Скачать JSON',exportJSON],['Загрузить JSON',importJSON],['Очистить правки слайда',()=>{selected=undefined;commit(emptyRecord());}],['Отбросить локальный черновик',()=>modal('Отбросить локальные правки?',body=>body.append(element('p',{},'Общая версия в GitHub останется без изменений. Сначала скачайте свой JSON, если правки еще нужны. После сброса можно обновить страницу для получения общей версии.')),()=>{draftGeneration++;histories.push(clone(drafts));redos=[];drafts={scenes:{},layout:{}};selected=undefined;persist();reconcile();report('Локальный черновик отброшен. Обновите страницу, чтобы получить последнюю общую версию.');})],['Показ правок клиенту: вкл.',()=>{previewEnabled=!previewEnabled;toggle.textContent=`Показ правок клиенту: ${previewEnabled?'вкл.':'выкл.'}`;sendPreview();}]]){const b=element('button',{type:'button'},label);b.onclick=fn;extraBody.append(b);if(label.startsWith('Показ'))var toggle=b;}const previous=element('button',{id:'editor-previous',type:'button',hidden:!localStorage.getItem(storageKey+'.previous')},'Скачать предыдущий черновик');previous.onclick=exportPreviousDraft;extraBody.append(previous);const recovery=element('button',{type:'button'},'История восстановления');recovery.onclick=recoveryHistory;extraBody.append(recovery);toolbar.append(extra);
-    const scope=element('span',{class:'workspace-badge'},workspace.title);toolbar.append(scope);const copies=element('a',{href:'workspaces.html',target:'_blank',rel:'noopener noreferrer',class:'workspace-link'},'Рабочие копии ↗');toolbar.append(copies);action('Опубликовать',publishGitHub,{class:'editor-publish'});action('Готово',()=>{inlineEdit?.blur();readToken='';PresenterEditorSession.close();enabled=false;toolbar.hidden=true;document.body.classList.remove('editor-on');selected=undefined;reconcile();});
+    const scope=element('span',{class:'workspace-badge'},workspace.title);toolbar.append(scope);const copies=element('a',{href:'workspaces.html',target:'_blank',rel:'noopener noreferrer',class:'workspace-link'},'Рабочие копии ↗');toolbar.append(copies);action('Ветка и история',versionHistory);action('Опубликовать',publishGitHub,{class:'editor-publish'});action('Готово',()=>{inlineEdit?.blur();readToken='';PresenterEditorSession.close();enabled=false;toolbar.hidden=true;document.body.classList.remove('editor-on');selected=undefined;reconcile();});
     statusEl=element('div',{class:'editor-status',role:'status','aria-live':'polite'});toolbar.append(statusEl);document.body.append(toolbar);
     document.addEventListener('pointerdown',pointerDown,true);document.addEventListener('pointermove',pointerMove);document.addEventListener('pointerup',pointerUp);document.addEventListener('pointercancel',event=>{drawing=undefined;captionDrag=undefined;reconcile();renderObjects();});
     document.addEventListener('dblclick',event=>{if(!enabled||tool!=='select')return;const native=event.target.closest('[data-editor-field],[data-editor-caption]');if(native){event.preventDefault();event.stopPropagation();editNative(native);}else if(event.target.closest('[data-object]'))editSelected();},true);

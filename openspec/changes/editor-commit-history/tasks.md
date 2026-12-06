@@ -1,0 +1,6 @@
+- [x] Add immutable history browsing and explicit snapshot selection.
+- [x] Add non-force content restore with local recovery archive and media preservation.
+- [x] Add new named workspace from a snapshot with safe registration retry.
+- [x] Perform first model review with local Gemma and verify findings.
+- [x] Verify browser flow, pagination, races, media, retry and draft preservation.
+- [ ] Complete regression suite, publish and verify Pages delivery.

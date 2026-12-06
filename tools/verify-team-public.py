@@ -10,7 +10,7 @@ for attempt in range(24):
  time.sleep(5)
 if not run or run['status']!='completed':raise RuntimeError('Deployment remains pending')
 assert run['conclusion']=='success',run['conclusion']
-files=['index.html','client.html','workspaces.html','workspace.css','workspace-registry.json','workspaces.js','workspace-dashboard.js','workspace-github.js','workspace-merge.js','workspace-team.js','workspace-team-dashboard.js','workspace-create.js','editor-session.js','editor-recovery.js','editor-model.js','editor-media-store.js','media-playback.js','editor-images.js','editor.css','editor-publish-feedback.js','editor.js','manager.js','show.js','catalog-share.js','design.css','brand-public.js','brand-manager.js','presentation-edits.json']
+files=['index.html','client.html','workspaces.html','workspace.css','workspace-registry.json','workspaces.js','workspace-dashboard.js','workspace-github.js','workspace-merge.js','workspace-team.js','workspace-team-dashboard.js','workspace-create.js','editor-session.js','editor-recovery.js','editor-model.js','editor-media-store.js','media-playback.js','editor-images.js','editor.css','editor-publish-feedback.js','editor-history.js','editor-history-dialog.js','editor.js','manager.js','show.js','catalog-share.js','design.css','brand-public.js','brand-manager.js','presentation-edits.json']
 def check(file):
  raw=get('https://evgenii42.github.io/sales-presenter-demo/'+file+'?verify='+args.commit).replace(b'\r\n',b'\n');expected=subprocess.check_output(['git','show',args.commit+':'+file],cwd=root).replace(b'\r\n',b'\n')
  return {'file':file,'match':raw==expected,'sha256':hashlib.sha256(raw).hexdigest()}

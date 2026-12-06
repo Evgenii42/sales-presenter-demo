@@ -1,0 +1,7 @@
+{
+  "test": "tests/layout.cjs",
+  "actual": "Pointer resize \"50\"",
+  "diagnosis": "Initial ResizeObserver shifts divider from x=720 to x=716 after coordinates were sampled. Mouse-down at old x=724 hits the client preview.",
+  "fix": "Wait two animation frames before sampling initial drag coordinates; no divider implementation change.",
+  "otherNegativeRun": "New history fixture initially served an out-of-date registry for a just-created fork. Fixture now serves current immutable main registry; runtime behavior unchanged."
+}
