@@ -5,10 +5,10 @@
   const {validateDoc}=PresenterEditsModel(PresenterImages);
   const headers=token=>({Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(token?{Authorization:'Bearer '+token}:{})});
   async function api(path,token,method='GET',body,optional=false){
-    const r=await fetch(W.apiRoot+path,{method,headers:{...headers(token),...(body?{'Content-Type':'application/json'}:{})},cache:'no-store',...(body?{body:JSON.stringify(body)}:{})});
+    let r;try{r=await fetch(W.apiRoot+path,{method,headers:{...headers(token),...(body?{'Content-Type':'application/json'}:{})},cache:'no-store',signal:AbortSignal.timeout(30000),...(body?{body:JSON.stringify(body)}:{})});}catch(error){throw Error(error.name==='TimeoutError'||error.name==='AbortError'?'GitHub не ответил за 30 секунд. Результат отправки пока не подтвержден. Повторите с тем же ID, чтобы проверить или завершить создание.':'Не удалось связаться с GitHub. Проверьте соединение и повторите с тем же ID.');}
     if(optional&&r.status===404)return null;
     if(!r.ok)throw Error(r.status===401?'GitHub не принял токен.':r.status===409||r.status===422?'Версия изменилась во время операции. Загрузите сравнение заново. Ничего не перезаписано.':`GitHub: ${r.status}. Проверьте права и доступность API.`);
-    return r.json();
+    try{return await r.json();}catch{throw Error('GitHub не вернул полный ответ. Результат отправки пока не подтвержден. Повторите с тем же ID, чтобы проверить создание.');}
   }
   const head=(ref,token)=>api('/git/ref/heads/'+ref,token).then(x=>x.object.sha);
   const file=(path,sha,token,optional=false)=>api('/contents/'+path+'?ref='+encodeURIComponent(sha),token,'GET',undefined,optional);
@@ -61,12 +61,20 @@
     }
     const sha=await commit('main',snapshot.head,entries,token,'Release reviewed presentation snapshots');return{doc:final,commit:sha};
   }
-  async function register(id,title,token){
-    if(!token)throw Error('Нужен токен владельца.');id=id.trim();title=title.trim();
+  function authorInput(id,title){
+    id=String(id).trim().toLowerCase();title=String(title).trim();
+    if(!title||title.length>100)throw Error('Введите имя редактора, до 100 символов.');
+    if(!/^[a-z][a-z0-9-]{1,39}$/.test(id)||id==='final')throw Error('ID: от 2 до 40 символов, латинские буквы, цифры и дефис. Начните с буквы.');
+    return{id,title,ref:'codex/edit/'+id,path:`workspaces/${id}/presentation-edits.json`,basePath:`workspaces/${id}/base.json`};
+  }
+  async function register(id,title,token,onProgress=()=>{}){
+    const author=authorInput(id,title);id=author.id;title=author.title;
+    if(!token)throw Error('Нужен токен владельца.');
+    onProgress({step:0,text:'Проверяем доступ и свободен ли ID…'});
     const main=await head('main',token),registry=G.decode(await file('workspace-registry.json',main,token));
-    if(registry.workspaces.some(x=>x.id===id))throw Error('Такой редактор уже есть.');
-    const author={id,title,ref:'codex/edit/'+id,path:`workspaces/${id}/presentation-edits.json`,basePath:`workspaces/${id}/base.json`};
+    const registered=registry.workspaces.find(x=>x.id===id);if(registered){const error=Error('Рабочая копия с этим ID уже существует. Откройте ее или выберите другой ID.');error.author=registered;throw error;}
     W.validate({...registry,workspaces:[...registry.workspaces,author]});
+    onProgress({step:1,text:'Создаем отдельную рабочую копию от итоговой презентации…'});
     // Do not reuse or reset an existing branch: a previous interrupted registration is recoverable by the owner.
     const exists=await api('/git/ref/heads/'+author.ref,token,'GET',undefined,true);
     if(exists){
@@ -80,8 +88,9 @@
       const final=await document('presentation-edits.json',main,token);
       await commit(author.ref,main,[entry(author.path,final),entry(author.basePath,final)],token,'Initialize author workspace '+id);
     }
+    onProgress({step:2,text:'Добавляем редактора в общий список…'});
     const updated={...registry,workspaces:[...registry.workspaces,author]};
-    await commit('main',main,[entry('workspace-registry.json',updated),entry('outputs/eco-bunino-hugo/static/workspace-registry.json',updated)],token,'Register author '+id);return author;
+    await commit('main',main,[entry('workspace-registry.json',updated),entry('outputs/eco-bunino-hugo/static/workspace-registry.json',updated)],token,'Register author '+id);onProgress({step:3,text:'Копия готова.'});return author;
   }
-  window.PresenterTeam={load,merge,release,register};
+  window.PresenterTeam={load,merge,release,register,authorInput};
 })();

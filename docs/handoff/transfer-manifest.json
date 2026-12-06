@@ -17,8 +17,8 @@
     },
     {
       "file": "AGENTS.md",
-      "bytes": 13924,
-      "sha256": "05801548390e6b1469ba6e2db1e75bad1608717c64302d3466481dcb620944d1"
+      "bytes": 14712,
+      "sha256": "4a29c78998190b18a2bcce515fbee752f4c289732611593700bd5babeb9d45ab"
     },
     {
       "file": "EDITOR.md",
@@ -27,13 +27,13 @@
     },
     {
       "file": "README.md",
-      "bytes": 10862,
-      "sha256": "0b0588ca00191c214332c2aa928caf7f4e3b651359af4b42817e8c10cdca79af"
+      "bytes": 11194,
+      "sha256": "8482b60a675768de0eb80bffcb0d82892ee2e9cc2b046748960ba2054f1d06b7"
     },
     {
       "file": "WORKSPACES.md",
-      "bytes": 10451,
-      "sha256": "5cb07a4274d867bf9d79db2e79fdc93885ec72b6ce8c27937065048cef2db924"
+      "bytes": 11058,
+      "sha256": "fa8e799c5f15c2761eb58987a97a2e63016ddb2cfbc9ba9da390d3467db80acb"
     },
     {
       "file": "audience-story.js",
@@ -58,7 +58,7 @@
     {
       "file": "client.html",
       "bytes": 3406,
-      "sha256": "bfe7c052e2624954321dce83264d4e18a70f926074e7218c08d8ea8c827947df"
+      "sha256": "ffd64e4993c45afd5ec5f0aa8dc4e3ab18084d9d5d40ded6c9084da578e2f3b4"
     },
     {
       "file": "content/brand-2026-12-01/COPY.md",
@@ -258,7 +258,7 @@
     {
       "file": "docs/handoff/AGENT_KICKOFF.md",
       "bytes": 20576,
-      "sha256": "eb8df22b545bfc1a953fa92c36d880688d605d5ba2bbeeac038cda1263396126"
+      "sha256": "8bf142863f8f715db4bf8817458e4f5d362dd78f3ff765bbb134d2ebffb67975"
     },
     {
       "file": "docs/handoff/ARTIFACTS.md",
@@ -267,8 +267,8 @@
     },
     {
       "file": "docs/handoff/START_HERE.md",
-      "bytes": 25675,
-      "sha256": "d5a7341f7ebf2e7490d360be4eb6d7877b49a37e8ce94ed6ccb21d249eef922b"
+      "bytes": 26013,
+      "sha256": "f7378a641ab3c483c5851ae50edc232c65feaa86e1a9fbf81c62f3290e30df60"
     },
     {
       "file": "docs/handoff/verification/deployed-assets-v012.json",
@@ -403,7 +403,7 @@
     {
       "file": "index.html",
       "bytes": 41648,
-      "sha256": "c44b1043dc8fac1634cf88b88580f30f1c79d69d2757956b90b8b27d08107b95"
+      "sha256": "74023ab5b755e79395bd51d567c9bb1b7d23b41948b1b1cd2a955f14f5331a1a"
     },
     {
       "file": "kimi-copy.js",
@@ -1586,6 +1586,26 @@
       "sha256": "1691e67f4753c2bbfe0809014cb3c0337e3ac47692d3ef37a1ec8b2b08ab0d73"
     },
     {
+      "file": "openspec/changes/creation-token-feedback/design.md",
+      "bytes": 1991,
+      "sha256": "72f80f01b1579eb2fc7ae2234f43e9d5f15e0feb0d3158dd68586c33841561d4"
+    },
+    {
+      "file": "openspec/changes/creation-token-feedback/proposal.md",
+      "bytes": 668,
+      "sha256": "2fb013a6d2d204448cc289f16187b97f3d4e4fa97aafd692a1f9e425f0f79461"
+    },
+    {
+      "file": "openspec/changes/creation-token-feedback/specs/prototype-editor/spec.md",
+      "bytes": 1314,
+      "sha256": "bffb99ccb23132237ee8012800403efc7ce524744c1da80ad62f7e4c4328a6fb"
+    },
+    {
+      "file": "openspec/changes/creation-token-feedback/tasks.md",
+      "bytes": 313,
+      "sha256": "ac83b7aa27784af9a699ca457cd21135b4b354e36bf419d6a94c9815560b5de4"
+    },
+    {
       "file": "openspec/changes/editor-workspaces-and-video/design.md",
       "bytes": 4682,
       "sha256": "8b870b5a99ea101a2adfde10835f5577118dc485f95ad171f24103ba576bfb0e"
@@ -2721,6 +2741,46 @@
       "sha256": "a309aa84778d214f7a75dfc7321b7ba6f584e93081afcb21de9cb1b3e0bd2cd8"
     },
     {
+      "file": "outputs/creation-feedback-2026-12-07/REPORT.md",
+      "bytes": 4127,
+      "sha256": "95d4c1e7826d685df1ecaee763af3b02188225479ec1a721ebe5b469af755ed5"
+    },
+    {
+      "file": "outputs/creation-feedback-2026-12-07/gemma.json",
+      "bytes": 10009,
+      "sha256": "860f5134c7c80a3fe5245045a4debce160ae9c76ed67262134c90f3160f3e24d"
+    },
+    {
+      "file": "outputs/creation-feedback-2026-12-07/gemma.prompt.txt",
+      "bytes": 33063,
+      "sha256": "cbaa000b03bc4789a08ae3fca4026cc0e6daabb7ae154e550e2ed8eab22e421e"
+    },
+    {
+      "file": "outputs/creation-feedback-2026-12-07/legacy-verification.txt",
+      "bytes": 26,
+      "sha256": "9b93b468b72a448665bf794b714d6035060d1774df0713e24cc05888ccfef316"
+    },
+    {
+      "file": "outputs/creation-feedback-2026-12-07/negative-duplicate-probe.txt",
+      "bytes": 2345,
+      "sha256": "2ee573caeefacc3a487f15b47cc63cf2e023f7bd46b8b9569f6081fa3eff95ea"
+    },
+    {
+      "file": "outputs/creation-feedback-2026-12-07/openspec-validation.txt",
+      "bytes": 2122,
+      "sha256": "77c0a937d9894353b19c62825b4d272c4d926662f27c3ccce5c747b93132a1d6"
+    },
+    {
+      "file": "outputs/creation-feedback-2026-12-07/team-verification.json",
+      "bytes": 4305,
+      "sha256": "cbd640310581d31c38aa000f80b3019287e2d033491d9fc3ed278966d8a5d733"
+    },
+    {
+      "file": "outputs/creation-feedback-2026-12-07/team-verification.txt",
+      "bytes": 2447,
+      "sha256": "5d9e724dade84c7e23a5cb8fc33fb34f024a7698892ffada02b5822283e7acb3"
+    },
+    {
       "file": "outputs/design-refresh-2026-12-01/README.md",
       "bytes": 2207,
       "sha256": "74a0971bcc1262db9c7d1915e28fd2c37c6cf6602480f21a982b206e16fd53c1"
@@ -3193,7 +3253,7 @@
     {
       "file": "outputs/eco-bunino-hugo/static/client.html",
       "bytes": 3406,
-      "sha256": "bfe7c052e2624954321dce83264d4e18a70f926074e7218c08d8ea8c827947df"
+      "sha256": "ffd64e4993c45afd5ec5f0aa8dc4e3ab18084d9d5d40ded6c9084da578e2f3b4"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/deepseek-copy.js",
@@ -3273,7 +3333,7 @@
     {
       "file": "outputs/eco-bunino-hugo/static/index.html",
       "bytes": 41648,
-      "sha256": "c44b1043dc8fac1634cf88b88580f30f1c79d69d2757956b90b8b27d08107b95"
+      "sha256": "74023ab5b755e79395bd51d567c9bb1b7d23b41948b1b1cd2a955f14f5331a1a"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/kimi-copy.js",
@@ -4446,6 +4506,11 @@
       "sha256": "ec8bcc1996331399e7a1a4c3500be745458cbb3b3c57ae594e48198d7131778c"
     },
     {
+      "file": "outputs/eco-bunino-hugo/static/workspace-create.js",
+      "bytes": 5235,
+      "sha256": "5bbb69cbc64fdbb0b32d70d266fe4e56a168092995a40484fe8f9e50df5f05f5"
+    },
+    {
       "file": "outputs/eco-bunino-hugo/static/workspace-dashboard.js",
       "bytes": 7970,
       "sha256": "6a69e060976dd23a4ff6a7fa8af4cbb3a9e8366d58700e90ce1dfa395e2f0173"
@@ -4462,28 +4527,28 @@
     },
     {
       "file": "outputs/eco-bunino-hugo/static/workspace-registry.json",
-      "bytes": 190,
-      "sha256": "a30f0757f543201e7f4b65434bf6989f2df22707622a4bd0041b6a2571240fd2"
+      "bytes": 401,
+      "sha256": "94bac41e485ea9f3f69c2f2027f71bbec8c4b5710dfc8ac5ed6e4350a2cb2664"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/workspace-team-dashboard.js",
-      "bytes": 6147,
-      "sha256": "00eac9b89ede71c8a2bd850d7a2d39275464d62aca17723452eac8711ab73cdd"
+      "bytes": 7279,
+      "sha256": "85163a22faf05b723a0cbf30f4f1607bd7c69d932a62ef1e6e39265081353ff7"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/workspace-team.js",
-      "bytes": 7812,
-      "sha256": "133685e984baece191c38a2418682b2b0552e01a22e504c7f4be0218d3000f30"
+      "bytes": 9578,
+      "sha256": "4f7ed1abec2c842445e7f9eedbf305acf0be2a94d4234846d1d2ad39e05a6b2c"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/workspace.css",
-      "bytes": 2906,
-      "sha256": "8b57498188afcd9316265ba67b85085c5a12c42441fdda7ee0a7ac671770650c"
+      "bytes": 4585,
+      "sha256": "352a9bd1645ce542f0732a280cade99b1d34d68cdf628eedfc0cc010a5ca56da"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/workspaces.html",
-      "bytes": 4393,
-      "sha256": "46e9ea36cd5b997d6ff041fe19a39ab579e46d6246c5ac535d02ede89bf71a4e"
+      "bytes": 4451,
+      "sha256": "5d1beb31bfe6e05cb3e8b12a47031af6bd730b2769e701bcd85115421e1642d5"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/workspaces.js",
@@ -16663,12 +16728,12 @@
     {
       "file": "package-lock.json",
       "bytes": 35265,
-      "sha256": "deadb382fe6a7b456e8dd51b8ff0971c71f84ffb5a6b2bf9a5892cdf17ee1903"
+      "sha256": "426a08420a3e691935d5fdd68b79cefa0ecd1187f5ad95ef15ed63d17729b8d1"
     },
     {
       "file": "package.json",
       "bytes": 1491,
-      "sha256": "3f4f66bc9201630d30223692157634a9cf9d76b7c83a94df097487c5270f6346"
+      "sha256": "f52de4a8c0bf1e44ff80c20b4faba7b552e730aaa8d4e7357b7f6431ee412770"
     },
     {
       "file": "presentation-edits.json",
@@ -16872,13 +16937,13 @@
     },
     {
       "file": "tests/team-editing.cjs",
-      "bytes": 19201,
-      "sha256": "689af57d9c9bc854d5c5116ca1eb9986d00bc634cafb8620bb0c7f615881daa9"
+      "bytes": 27451,
+      "sha256": "33805f051d1d074f01f46c87bd637b6971544b8870314e77af1ce790b054b1a9"
     },
     {
       "file": "tests/team-public.cjs",
-      "bytes": 2147,
-      "sha256": "146a00e17c94328a4ceb3b8e51ab5538b03f94b9c9b378f189a355a33781ff4d"
+      "bytes": 2975,
+      "sha256": "dae5b4bcdaa8a15857a79e5e5972a1c2101719b6304fe44f416236b2382932af"
     },
     {
       "file": "tests/workspace-merge.cjs",
@@ -16941,6 +17006,11 @@
       "sha256": "a142aca0dc216363252c71ae4f5fcf623e8b2b44f080f98c3595cfd70c5fb826"
     },
     {
+      "file": "tools/review-creation-feedback.py",
+      "bytes": 2932,
+      "sha256": "b97727ec3d84c6d89754efaee78e4ebc3e4413e80916419774e20f106f8d5365"
+    },
+    {
       "file": "tools/review-editor-onboarding.py",
       "bytes": 2400,
       "sha256": "8f9cd4f9ac39e1cd89e4a3428c1c8acdd7872ef1da9b187cb27fbb1383a376e7"
@@ -16963,7 +17033,7 @@
     {
       "file": "tools/update-transfer-manifest.py",
       "bytes": 1760,
-      "sha256": "48cd0860197a1ea72b3996786de95c6a505ca47aad33e7f14f0477870f19ae06"
+      "sha256": "1d129f4590d8d9c47b1b139b4dc65db6d5d6389ec2d1944ffa055b8da232264c"
     },
     {
       "file": "tools/verify-brand-content.py",
@@ -16972,8 +17042,8 @@
     },
     {
       "file": "tools/verify-team-public.py",
-      "bytes": 2311,
-      "sha256": "9135e95aecc53395b57cd7646c89db8c5e2046726f90bb02a0644e2360bfe486"
+      "bytes": 2333,
+      "sha256": "f09231a384cf63041b3425c3c4fc4d89fb97aa509bd85a7c453a6ed2272f3501"
     },
     {
       "file": "tools/verify-workspaces-public.py",
@@ -16984,6 +17054,11 @@
       "file": "visual-context.js",
       "bytes": 25644,
       "sha256": "ec8bcc1996331399e7a1a4c3500be745458cbb3b3c57ae594e48198d7131778c"
+    },
+    {
+      "file": "workspace-create.js",
+      "bytes": 5235,
+      "sha256": "5bbb69cbc64fdbb0b32d70d266fe4e56a168092995a40484fe8f9e50df5f05f5"
     },
     {
       "file": "workspace-dashboard.js",
@@ -17002,28 +17077,28 @@
     },
     {
       "file": "workspace-registry.json",
-      "bytes": 190,
-      "sha256": "a30f0757f543201e7f4b65434bf6989f2df22707622a4bd0041b6a2571240fd2"
+      "bytes": 401,
+      "sha256": "94bac41e485ea9f3f69c2f2027f71bbec8c4b5710dfc8ac5ed6e4350a2cb2664"
     },
     {
       "file": "workspace-team-dashboard.js",
-      "bytes": 6147,
-      "sha256": "00eac9b89ede71c8a2bd850d7a2d39275464d62aca17723452eac8711ab73cdd"
+      "bytes": 7279,
+      "sha256": "85163a22faf05b723a0cbf30f4f1607bd7c69d932a62ef1e6e39265081353ff7"
     },
     {
       "file": "workspace-team.js",
-      "bytes": 7812,
-      "sha256": "133685e984baece191c38a2418682b2b0552e01a22e504c7f4be0218d3000f30"
+      "bytes": 9578,
+      "sha256": "4f7ed1abec2c842445e7f9eedbf305acf0be2a94d4234846d1d2ad39e05a6b2c"
     },
     {
       "file": "workspace.css",
-      "bytes": 2906,
-      "sha256": "8b57498188afcd9316265ba67b85085c5a12c42441fdda7ee0a7ac671770650c"
+      "bytes": 4585,
+      "sha256": "352a9bd1645ce542f0732a280cade99b1d34d68cdf628eedfc0cc010a5ca56da"
     },
     {
       "file": "workspaces.html",
-      "bytes": 4393,
-      "sha256": "46e9ea36cd5b997d6ff041fe19a39ab579e46d6246c5ac535d02ede89bf71a4e"
+      "bytes": 4451,
+      "sha256": "5d1beb31bfe6e05cb3e8b12a47031af6bd730b2769e701bcd85115421e1642d5"
     },
     {
       "file": "workspaces.js",
@@ -17083,6 +17158,6 @@
     "public"
   ],
   "note": "No credentials, weights, binaries, caches or installed dependencies copied. Original user Desktop/Downloads source folders are not copied; working media and archived outputs are included.",
-  "checksum_note": "Repository files excluding this manifest; UTF-8 text LF normalized, binaries preserved. Runtime, OpenSpec, local Gemma responses, checks and handoff for reliable team editing are included. Deployment evidence: outputs/editor-onboarding-2026-12-07/deployment.json.",
-  "version": "0.28.2"
+  "checksum_note": "Repository files excluding this manifest; UTF-8 text LF normalized, binaries preserved. Runtime, OpenSpec, local Gemma responses, checks and handoff for reliable team editing are included. Deployment evidence: outputs/creation-feedback-2026-12-07/deployment.json.",
+  "version": "0.28.3"
 }

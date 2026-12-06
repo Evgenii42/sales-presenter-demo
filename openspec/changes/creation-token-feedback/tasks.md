@@ -1,0 +1,5 @@
+- [x] Add dedicated token confirmation and local name/ID validation.
+- [x] Show actual stages, elapsed time and pending controls.
+- [x] Add ready link and immediate card update.
+- [x] Cover cancellation, duplicate submit, bad credentials, timeout and retry.
+- [ ] Complete Gemma review, publish and verify Pages.

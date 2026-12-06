@@ -1,0 +1,45 @@
+Registry enables arbitrary authors true
+Overlapping UI saves update independent refs true
+Second tab cannot become a writer true
+Lock handover reloads the latest published content true
+Cancel is disabled after sending true
+Late response retains newer edits true
+Payload comparison catches unchanged revision labels true
+Team UI blocks release on conflicting text true
+Explicit team UI conflict choices enable release true
+Team UI releases the selected snapshot true
+Ten author snapshots merge independent fields true
+Release leaves all author refs intact true
+Only changes after accepted snapshots reappear true
+Changed final rejects stale release true
+Race at main ref update leaves final and receipts unchanged true
+Owner can create an isolated additional author true
+Registration race preserves the unpublished branch true
+Registration retry does not reset author edits true
+Release promotes the immutable media blob true
+Missing media blocks the entire release true
+Optional in-memory token recovers an API-limited author load true
+Invalid registry fails closed instead of reverting to legacy merge true
+A final-only registry keeps author creation available true
+No-author comparison stays valid and cannot release an empty batch true
+Creation button has room above and below at 1600 true
+Creation button has room above and below at 390 true
+Clicking New requests its own token before any API call true
+Blank token is explained inside the popup without sending true
+Cancel before sending makes no copy true
+In-flight creation disables repeat submission and cancellation true
+Escape cannot imply cancellation after sending true
+Elapsed time and active stage show that the request is running true
+Token popup stays within viewport 1600 true
+Token popup stays within viewport 390 true
+Registration reports its actual three stages true
+First author can be created through the empty-state form true
+Success exposes a link and updates cards without reload true
+Creation token is cleared and absent from browser storage true
+A known duplicate ID offers its existing link without sending true
+Rejected token leaves retry controls usable and the secret cleared true
+Timeout ends progress and explains uncertain result without claiming success true
+Retry completes the same ID while retaining the first created author true
+A remote duplicate absent from local cards offers a link without writes true
+No runtime exceptions true
+{"passed":44,"errors":[]}
