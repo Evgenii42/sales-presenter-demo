@@ -1,0 +1,197 @@
+{
+  "checks": [
+    {
+      "name": "Empty header is hidden in both non-editor windows",
+      "ok": true
+    },
+    {
+      "name": "Every editor slide has an empty fillable header without exposing it to the client",
+      "ok": true
+    },
+    {
+      "name": "Header starts blank, without fabricated project facts",
+      "ok": true
+    },
+    {
+      "name": "Filled title, address, SVG icons and details appear above the heading",
+      "ok": true
+    },
+    {
+      "name": "Client sees the same filled header without editor controls",
+      "ok": true
+    },
+    {
+      "name": "Manager and client retain one scaled composition",
+      "ok": true
+    },
+    {
+      "name": "Rows can be reordered and deleted",
+      "ok": true
+    },
+    {
+      "name": "Undo restores row order and deleted icons",
+      "ok": true
+    },
+    {
+      "name": "Cancel preserves existing header content",
+      "ok": true
+    },
+    {
+      "name": "Blank added row is retained for editing but hidden from clients",
+      "ok": true
+    },
+    {
+      "name": "Blank row survives reopening",
+      "ok": true
+    },
+    {
+      "name": "The 12-row limit is visible and enforced",
+      "ok": true
+    },
+    {
+      "name": "Header persists in the local draft after reload",
+      "ok": true
+    },
+    {
+      "name": "Textarea line breaks survive caption creation and rendering",
+      "ok": true
+    },
+    {
+      "name": "Shift+Enter creates a persisted second caption line",
+      "ok": true
+    },
+    {
+      "name": "Client renders the same explicit two-line caption",
+      "ok": true
+    },
+    {
+      "name": "Publication includes metadata and caption newlines in the existing snapshot",
+      "ok": true
+    },
+    {
+      "name": "A fresh browser opens published metadata and multiline captions",
+      "ok": true
+    },
+    {
+      "name": "Stage 1 exposes the same optional header editor",
+      "ok": true
+    },
+    {
+      "name": "Stage 1 accepts and displays an authored header",
+      "ok": true
+    },
+    {
+      "name": "Stage 2 exposes the same optional header editor",
+      "ok": true
+    },
+    {
+      "name": "Stage 2 accepts and displays an authored header",
+      "ok": true
+    },
+    {
+      "name": "Stage 3 exposes the same optional header editor",
+      "ok": true
+    },
+    {
+      "name": "Stage 3 accepts and displays an authored header",
+      "ok": true
+    },
+    {
+      "name": "Stage 4 exposes the same optional header editor",
+      "ok": true
+    },
+    {
+      "name": "Stage 4 accepts and displays an authored header",
+      "ok": true
+    },
+    {
+      "name": "Stage 5 exposes the same optional header editor",
+      "ok": true
+    },
+    {
+      "name": "Stage 5 accepts and displays an authored header",
+      "ok": true
+    },
+    {
+      "name": "Stage 6 exposes the same optional header editor",
+      "ok": true
+    },
+    {
+      "name": "Stage 6 accepts and displays an authored header",
+      "ok": true
+    },
+    {
+      "name": "Stage 7 exposes the same optional header editor",
+      "ok": true
+    },
+    {
+      "name": "Stage 7 accepts and displays an authored header",
+      "ok": true
+    },
+    {
+      "name": "Stage 8 exposes the same optional header editor",
+      "ok": true
+    },
+    {
+      "name": "Stage 8 accepts and displays an authored header",
+      "ok": true
+    },
+    {
+      "name": "Stage 9 exposes the same optional header editor",
+      "ok": true
+    },
+    {
+      "name": "Stage 9 accepts and displays an authored header",
+      "ok": true
+    },
+    {
+      "name": "Stage 10 exposes the same optional header editor",
+      "ok": true
+    },
+    {
+      "name": "Stage 10 accepts and displays an authored header",
+      "ok": true
+    },
+    {
+      "name": "The on-slide metadata button opens its editor",
+      "ok": true
+    },
+    {
+      "name": "Overflowing header is rejected without replacing the current slide",
+      "ok": true
+    },
+    {
+      "name": "A newly created screen supports its own header",
+      "ok": true
+    },
+    {
+      "name": "Header strings are rendered as text, never HTML",
+      "ok": true
+    },
+    {
+      "name": "Writing metadata preserves sibling text fields and rejects unknown icons",
+      "ok": true
+    },
+    {
+      "name": "Answer-specific visual headers are independent",
+      "ok": true
+    },
+    {
+      "name": "Returning to an answer restores its own header",
+      "ok": true
+    },
+    {
+      "name": "Cleared headers disappear outside edit mode",
+      "ok": true
+    },
+    {
+      "name": "Scaled client composition has no page overflow at 390px",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

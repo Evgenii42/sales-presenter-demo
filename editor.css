@@ -57,3 +57,30 @@
 .editor-history-dialog>p[role]{position:sticky;bottom:0;background:#fff;padding:12px 0;margin-bottom:0;border-top:1px solid #e0e8f3}
 .editor-history-dialog a[aria-disabled=true]{pointer-events:none;color:#8995a8}
 @media(prefers-reduced-motion:reduce){.editor-history-dialog[aria-busy=true] [role=status]::before{animation:none}}
+
+/* Explicit caption line breaks survive both editing and scaled client rendering. */
+.frame-note>span,.company-evidence-visual figcaption{white-space:pre-wrap}
+.slide-meta[hidden]{display:none!important}
+.slide-meta{position:relative;margin:0 0 14px;line-height:1.35;color:#21364c}
+.slide-meta-address{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-size:16px}
+.slide-meta-address>span{font-size:14px;color:#6b7b8f}
+.slide-meta-facts{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:8px 0 0}
+.slide-meta-facts>li{display:flex;align-items:center;gap:5px;font-size:14px;max-width:100%;overflow-wrap:anywhere;white-space:pre-wrap}
+.slide-meta-facts svg{width:18px;height:18px;color:#0085ff;flex:none}
+.slide-meta-facts small{color:#697a90;font-size:13px}
+.slide-meta-edit{display:none}
+.editor-on .slide-meta-edit{display:inline-flex;font-size:12px;padding:7px 12px;border:1px dashed #91c9ff;background:#f3f9ff;color:#0075dc;margin-top:8px}
+.editor-on .slide-meta:not(.is-empty) .slide-meta-edit{position:absolute;right:0;top:-30px;padding:4px 8px}
+.presentation-canvas[data-scene=P01].has-slide-meta .company-evidence-visual{height:max(90px,calc(215px - var(--slide-meta-height,0px)/2))!important}
+.editor-on .slide-meta.is-empty{min-height:36px;border-radius:12px}
+.slide-meta-dialog{max-height:calc(100dvh - 24px);overflow:auto;box-sizing:border-box}
+.slide-meta-dialog>div:first-of-type{display:grid;gap:8px}
+.slide-meta-rows{display:grid;gap:12px;margin:12px 0}
+.slide-meta-rows fieldset{display:grid;gap:8px;min-width:0;padding:12px;border:1px solid #d6e5f7;border-radius:14px}
+.slide-meta-rows input,.slide-meta-rows select{max-width:100%;min-width:0;box-sizing:border-box}
+.slide-meta-row-actions{display:flex;flex-wrap:wrap;gap:6px}
+.slide-meta-row-actions button{font-size:12px;padding:8px 12px}
+.slide-meta-icon-picker{display:flex;align-items:center;gap:10px}
+.slide-meta-icon-picker select{flex:1;min-width:0}
+.slide-meta-icon-preview{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:10px;background:#edf6ff;color:#0085ff}
+.slide-meta-icon-preview svg{width:24px;height:24px}

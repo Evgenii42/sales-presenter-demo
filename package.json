@@ -1,6 +1,6 @@
 {
   "name": "samolet-sales-presenter-prototype",
-  "version": "0.29.0",
+  "version": "0.30.0",
   "private": true,
   "engines": {
     "node": ">=22.20.0"
@@ -9,7 +9,7 @@
     "dev": "node tools/dev.mjs",
     "build": "node tools/build.mjs",
     "build:hugo": "node tools/build.mjs --hugo",
-    "test": "node tests/brand-data.cjs && node tests/prototype.cjs && node tests/layout.cjs && node tests/editor.cjs && node tests/editor-publish.cjs && node tests/editor-edge.cjs && node tests/editor-images.cjs && node tests/brand-content.cjs && node tests/zhanna-story.cjs && node tests/brand-visual-audit.cjs && node tests/zhanna-reference-ui.cjs && node tests/shared-slide.cjs && node tests/caption-placement.cjs && node tests/needs-dialog.cjs && node tests/slide-editor.cjs && node tests/slide-choices.cjs && node tests/moscow-map.cjs && node tests/company-scale.cjs && node tests/project-overview.cjs && node tests/route-graph.cjs && node tests/story-authoring.cjs && node tests/empty-authoring.cjs && node tests/authoring-stages.cjs && node tests/authored-branch-entry.cjs && node tests/infrastructure-stage.cjs && node tests/following-stages.cjs && node tests/workspace-merge.cjs && node tests/workspaces.cjs && node tests/editor-video.cjs && node tests/team-editing.cjs && node tests/recovery-regression.cjs && node tests/publication-feedback.cjs && node tests/editor-history.cjs",
+    "test": "node tests/brand-data.cjs && node tests/prototype.cjs && node tests/layout.cjs && node tests/editor.cjs && node tests/editor-publish.cjs && node tests/editor-edge.cjs && node tests/editor-images.cjs && node tests/brand-content.cjs && node tests/zhanna-story.cjs && node tests/brand-visual-audit.cjs && node tests/zhanna-reference-ui.cjs && node tests/shared-slide.cjs && node tests/caption-placement.cjs && node tests/needs-dialog.cjs && node tests/slide-editor.cjs && node tests/slide-choices.cjs && node tests/moscow-map.cjs && node tests/company-scale.cjs && node tests/project-overview.cjs && node tests/route-graph.cjs && node tests/story-authoring.cjs && node tests/empty-authoring.cjs && node tests/authoring-stages.cjs && node tests/authored-branch-entry.cjs && node tests/infrastructure-stage.cjs && node tests/following-stages.cjs && node tests/workspace-merge.cjs && node tests/workspaces.cjs && node tests/editor-video.cjs && node tests/team-editing.cjs && node tests/recovery-regression.cjs && node tests/publication-feedback.cjs && node tests/editor-history.cjs && node tests/slide-meta.cjs && node tests/slide-meta-icons.cjs",
     "spec:validate": "openspec validate --all --strict",
     "test:content": "node tests/brand-data.cjs"
   },

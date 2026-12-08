@@ -1,0 +1,49 @@
+Empty header is hidden in both non-editor windows true
+Every editor slide has an empty fillable header without exposing it to the client true
+Header starts blank, without fabricated project facts true
+Filled title, address, SVG icons and details appear above the heading true
+Client sees the same filled header without editor controls true
+Manager and client retain one scaled composition true
+Rows can be reordered and deleted true
+Undo restores row order and deleted icons true
+Cancel preserves existing header content true
+Blank added row is retained for editing but hidden from clients true
+Blank row survives reopening true
+The 12-row limit is visible and enforced true
+Header persists in the local draft after reload true
+Textarea line breaks survive caption creation and rendering true
+Shift+Enter creates a persisted second caption line true
+Client renders the same explicit two-line caption true
+Publication includes metadata and caption newlines in the existing snapshot true
+A fresh browser opens published metadata and multiline captions true
+Stage 1 exposes the same optional header editor true
+Stage 1 accepts and displays an authored header true
+Stage 2 exposes the same optional header editor true
+Stage 2 accepts and displays an authored header true
+Stage 3 exposes the same optional header editor true
+Stage 3 accepts and displays an authored header true
+Stage 4 exposes the same optional header editor true
+Stage 4 accepts and displays an authored header true
+Stage 5 exposes the same optional header editor true
+Stage 5 accepts and displays an authored header true
+Stage 6 exposes the same optional header editor true
+Stage 6 accepts and displays an authored header true
+Stage 7 exposes the same optional header editor true
+Stage 7 accepts and displays an authored header true
+Stage 8 exposes the same optional header editor true
+Stage 8 accepts and displays an authored header true
+Stage 9 exposes the same optional header editor true
+Stage 9 accepts and displays an authored header true
+Stage 10 exposes the same optional header editor true
+Stage 10 accepts and displays an authored header true
+The on-slide metadata button opens its editor true
+Overflowing header is rejected without replacing the current slide true
+A newly created screen supports its own header true
+Header strings are rendered as text, never HTML true
+Writing metadata preserves sibling text fields and rejects unknown icons true
+Answer-specific visual headers are independent true
+Returning to an answer restores its own header true
+Cleared headers disappear outside edit mode true
+Scaled client composition has no page overflow at 390px true
+No runtime exceptions true
+{"passed":48,"errors":[]}

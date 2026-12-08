@@ -1,0 +1,504 @@
+{
+  "checks": [
+    {
+      "name": "Common markers are the first meaningful category",
+      "ok": true
+    },
+    {
+      "name": "Library includes both places and important apartment features",
+      "ok": true
+    },
+    {
+      "name": "Common attention symbols are available",
+      "ok": true
+    },
+    {
+      "name": "The library offers at least 50 icons",
+      "ok": true
+    },
+    {
+      "name": "Every local icon has nonempty vector geometry and a working preview",
+      "ok": true
+    },
+    {
+      "name": "A generic importance icon works on the actual slide",
+      "ok": true
+    },
+    {
+      "name": "Icon form fits a narrow editor viewport",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "inventory": {
+    "groups": [
+      "Без иконки",
+      "Общие обозначения",
+      "Места и инфраструктура",
+      "Транспорт и маршруты",
+      "Дом и квартира",
+      "Удобства и важные особенности",
+      "Покупка и заселение"
+    ],
+    "items": [
+      {
+        "id": "none",
+        "label": "Без иконки"
+      },
+      {
+        "id": "important",
+        "label": "Важно / внимание"
+      },
+      {
+        "id": "info",
+        "label": "Информация"
+      },
+      {
+        "id": "question",
+        "label": "Вопрос"
+      },
+      {
+        "id": "check",
+        "label": "Галочка"
+      },
+      {
+        "id": "star",
+        "label": "Звезда"
+      },
+      {
+        "id": "flag",
+        "label": "Флажок / отметить"
+      },
+      {
+        "id": "target",
+        "label": "Цель"
+      },
+      {
+        "id": "plus",
+        "label": "Плюс"
+      },
+      {
+        "id": "minus",
+        "label": "Минус"
+      },
+      {
+        "id": "cross",
+        "label": "Крестик"
+      },
+      {
+        "id": "idea",
+        "label": "Идея"
+      },
+      {
+        "id": "bolt",
+        "label": "Молния / быстро"
+      },
+      {
+        "id": "calendar",
+        "label": "Дата / календарь"
+      },
+      {
+        "id": "percent",
+        "label": "Процент"
+      },
+      {
+        "id": "pin",
+        "label": "Метка на карте"
+      },
+      {
+        "id": "map",
+        "label": "Карта / район"
+      },
+      {
+        "id": "school",
+        "label": "Образование"
+      },
+      {
+        "id": "kindergarten",
+        "label": "Детский сад"
+      },
+      {
+        "id": "clinic",
+        "label": "Поликлиника"
+      },
+      {
+        "id": "pharmacy",
+        "label": "Аптека"
+      },
+      {
+        "id": "shop",
+        "label": "Магазин / торговый центр"
+      },
+      {
+        "id": "cafe",
+        "label": "Кафе / ресторан"
+      },
+      {
+        "id": "sport",
+        "label": "Спорт"
+      },
+      {
+        "id": "park",
+        "label": "Парк"
+      },
+      {
+        "id": "playground",
+        "label": "Детская площадка"
+      },
+      {
+        "id": "office",
+        "label": "Работа / офис"
+      },
+      {
+        "id": "car",
+        "label": "Автомобиль"
+      },
+      {
+        "id": "walk",
+        "label": "Пешком"
+      },
+      {
+        "id": "metro",
+        "label": "Метро"
+      },
+      {
+        "id": "bus",
+        "label": "Автобус"
+      },
+      {
+        "id": "bike",
+        "label": "Велосипед"
+      },
+      {
+        "id": "plane",
+        "label": "Аэропорт"
+      },
+      {
+        "id": "road",
+        "label": "Дорога / выезд"
+      },
+      {
+        "id": "home",
+        "label": "Дом"
+      },
+      {
+        "id": "building",
+        "label": "Корпус / здание"
+      },
+      {
+        "id": "entrance",
+        "label": "Вход / подъезд"
+      },
+      {
+        "id": "lift",
+        "label": "Лифт"
+      },
+      {
+        "id": "parking",
+        "label": "Парковка"
+      },
+      {
+        "id": "stroller",
+        "label": "Коляска / колясочная"
+      },
+      {
+        "id": "storage",
+        "label": "Кладовая / хранение"
+      },
+      {
+        "id": "finish",
+        "label": "Отделка"
+      },
+      {
+        "id": "floor",
+        "label": "Этаж"
+      },
+      {
+        "id": "area",
+        "label": "Площадь / пространство"
+      },
+      {
+        "id": "balcony",
+        "label": "Балкон / лоджия"
+      },
+      {
+        "id": "security",
+        "label": "Безопасность"
+      },
+      {
+        "id": "access",
+        "label": "Доступность / безбарьерная среда"
+      },
+      {
+        "id": "sun",
+        "label": "Свет / солнце"
+      },
+      {
+        "id": "wifi",
+        "label": "Интернет / связь"
+      },
+      {
+        "id": "quiet",
+        "label": "Тишина"
+      },
+      {
+        "id": "clock",
+        "label": "Время"
+      },
+      {
+        "id": "heart",
+        "label": "Комфорт / забота"
+      },
+      {
+        "id": "family",
+        "label": "Семья / близкие"
+      },
+      {
+        "id": "pet",
+        "label": "Домашние животные"
+      },
+      {
+        "id": "key",
+        "label": "Ключи / заселение"
+      },
+      {
+        "id": "document",
+        "label": "Документы / условия"
+      },
+      {
+        "id": "payment",
+        "label": "Оплата"
+      }
+    ]
+  },
+  "icons": [
+    {
+      "id": "important",
+      "visible": true
+    },
+    {
+      "id": "info",
+      "visible": true
+    },
+    {
+      "id": "question",
+      "visible": true
+    },
+    {
+      "id": "check",
+      "visible": true
+    },
+    {
+      "id": "star",
+      "visible": true
+    },
+    {
+      "id": "flag",
+      "visible": true
+    },
+    {
+      "id": "target",
+      "visible": true
+    },
+    {
+      "id": "plus",
+      "visible": true
+    },
+    {
+      "id": "minus",
+      "visible": true
+    },
+    {
+      "id": "cross",
+      "visible": true
+    },
+    {
+      "id": "idea",
+      "visible": true
+    },
+    {
+      "id": "bolt",
+      "visible": true
+    },
+    {
+      "id": "calendar",
+      "visible": true
+    },
+    {
+      "id": "percent",
+      "visible": true
+    },
+    {
+      "id": "pin",
+      "visible": true
+    },
+    {
+      "id": "map",
+      "visible": true
+    },
+    {
+      "id": "school",
+      "visible": true
+    },
+    {
+      "id": "kindergarten",
+      "visible": true
+    },
+    {
+      "id": "clinic",
+      "visible": true
+    },
+    {
+      "id": "pharmacy",
+      "visible": true
+    },
+    {
+      "id": "shop",
+      "visible": true
+    },
+    {
+      "id": "cafe",
+      "visible": true
+    },
+    {
+      "id": "sport",
+      "visible": true
+    },
+    {
+      "id": "park",
+      "visible": true
+    },
+    {
+      "id": "playground",
+      "visible": true
+    },
+    {
+      "id": "office",
+      "visible": true
+    },
+    {
+      "id": "car",
+      "visible": true
+    },
+    {
+      "id": "walk",
+      "visible": true
+    },
+    {
+      "id": "metro",
+      "visible": true
+    },
+    {
+      "id": "bus",
+      "visible": true
+    },
+    {
+      "id": "bike",
+      "visible": true
+    },
+    {
+      "id": "plane",
+      "visible": true
+    },
+    {
+      "id": "road",
+      "visible": true
+    },
+    {
+      "id": "home",
+      "visible": true
+    },
+    {
+      "id": "building",
+      "visible": true
+    },
+    {
+      "id": "entrance",
+      "visible": true
+    },
+    {
+      "id": "lift",
+      "visible": true
+    },
+    {
+      "id": "parking",
+      "visible": true
+    },
+    {
+      "id": "stroller",
+      "visible": true
+    },
+    {
+      "id": "storage",
+      "visible": true
+    },
+    {
+      "id": "finish",
+      "visible": true
+    },
+    {
+      "id": "floor",
+      "visible": true
+    },
+    {
+      "id": "area",
+      "visible": true
+    },
+    {
+      "id": "balcony",
+      "visible": true
+    },
+    {
+      "id": "security",
+      "visible": true
+    },
+    {
+      "id": "access",
+      "visible": true
+    },
+    {
+      "id": "sun",
+      "visible": true
+    },
+    {
+      "id": "wifi",
+      "visible": true
+    },
+    {
+      "id": "quiet",
+      "visible": true
+    },
+    {
+      "id": "clock",
+      "visible": true
+    },
+    {
+      "id": "heart",
+      "visible": true
+    },
+    {
+      "id": "family",
+      "visible": true
+    },
+    {
+      "id": "pet",
+      "visible": true
+    },
+    {
+      "id": "key",
+      "visible": true
+    },
+    {
+      "id": "document",
+      "visible": true
+    },
+    {
+      "id": "payment",
+      "visible": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,41 @@
+{
+  "model": "gemma4-local-review",
+  "seconds": 32.8,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"findings\": [\n    {\n      \"severity\": \"high\",\n      \"trigger\": \"Adding a new row in the edit dialog and saving without filling any fields.\",\n      \"actual\": \"The `write` function creates a new entry in `order` with a random UUID. If the user later tries to edit an existing row, the `read` function might fail to map the new UUID to existing data if the `fields` object isn't perfectly synchronized, potentially leading to duplicate or orphaned fields.\",\n      \"expected\": \"The system should ensure that every ID in the `order` string has a corresponding set of data fields or handles missing fields gracefully without breaking the mapping.\",\n      \"test\": \"1. Open edit dialog. 2. Click '+ Иконка и подпись'. 3. Click 'Сохранить' immediately. 4. Re-open edit dialog and check if the empty row is preserved.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"trigger\": \"Rapidly resizing the window or toggling the editor during a render cycle.\",\n      \"actual\": \"The `render` function performs direct DOM manipulation on `frame.style.height` using `getComputedStyle(frame).height`. This can cause a layout loop or 'flicker' because changing the height triggers a reflow, which might change the `offsetHeight` used in the next calculation.\",\n      \"expected\": \"Height adjustments should be handled via CSS variables or a single `requestAnimationFrame` to prevent layout thrashing and infinite reflow loops.\",\n      \"test\": \"1. Open editor. 2. Rapidly resize the browser window while the 'is-empty' class is toggling.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"trigger\": \"Using very long strings in 'detail' fields (up to 60 chars) combined with small container widths.\",\n      \"actual\": \"While `overflow-wrap: anywhere` is used, the `slide-meta-facts li` uses `white-space: pre-wrap`. If a user enters many short lines or very long words, the height calculation `node.offsetHeight` might change after the text is rendered, making the `fits()` check inaccurate.\",\n      \"expected\": \"The `fits()` check should be performed after the DOM has fully settled and layout is stable.\",\n      \"test\": \"1. Add a row. 2. Enter a 60-char string with no spaces in the 'detail' field. 3. Check if `fits()` correctly detects overflow.\"\n    }\n  ],\n  \"limits\": []\n}\n```",
+          "reasoning_content": "Gemma (Reviewer).\nA new increment for a \"vanilla editor\" involving an optional header for scenes/slides.\n        *   *Features:* Optional top block (title, location, up to 12 icon+text/detail rows), SVG icons from allowlist, CRUD operations (add/remove/clear/reorder), integrated into existing fields (limit 250 fields, 1200 chars), uses existing undo/storage/preview/publication, no new DB.\n        *   *UX:* Hidden if empty (unless editing), `Shift+Enter` for new lines in captions.\n        *   *Constraints:* `record()` is current frame, `commit()` validates/saves.\n        *   *Goal:* Find reproducible defects (UX, XSS, canvas overflow, data loss).\n        *   *Output Format:* JSON with `findings` (max 4) and `limits`. Each finding: `severity`, `trigger`, `actual`, `expected`, `test`. Max 70 words per finding.\n\n    *   `PresenterSlideMeta.read(fields)`:\n        *   Uses `prefix+'order'` to get IDs.\n        *   Filters IDs by UUID regex.\n        *   Slices to `limit` (12).\n        *   Maps IDs to objects.\n        *   *Potential Issue:* If `fields[prefix+id+'-text']` is missing, it defaults to `''`.\n    *   `PresenterSlideMeta.write(fields, value)`:\n        *   Filters out old prefix fields.\n        *   Sets `title` (120 chars), `location` (180 chars), `order` (joined string).\n        *   Iterates `value.items` to set icon, text (120), and detail (60).\n        *   *Potential Issue:* `value.items` comes from `rows.children` in `edit`. If a user adds a row but doesn't fill it, `write` still processes it.\n    *   `PresenterSlideMeta.render(stage, fields, editing, open)`:\n        *   Uses `replaceChildren()` to clear.\n        *   Uses `textContent` for text/detail (Good, prevents XSS).\n        *   Calculates `--slide-meta-height` and adjusts `frame.style.height`.\n        *   *Potential Issue:* `frame.style.removeProperty('height')` followed by `frame.style.setProperty('height', ...)` might cause layout thrashing or flickering.\n        *   *Potential Issue:* `Math.max(180, height-extra)`: If `extra` is large, the frame height could shrink significantly.\n    *   `PresenterSlideMeta.edit(...)`:\n        *   Uses `crypto.randomUUID()` for new items.\n        *   `append` function creates `fieldset` with `data-meta-id`.\n        *   `save` calls `write`.\n        *   *Potential Issue:* `rows.children` is used to map items. If a user adds a row, then deletes it, then clicks save, it's fine. But what if they add a row, change the icon, and then the `id` is used as a key in `fields`? The `write` function uses `item.id` from the DOM.\n        *   *Potential Issue:* `updateLimit` only checks `rows.children.length`.\n    *   `editNative(target)`:\n        *   `contentEditable='true'`.\n        *   `document.execCommand('insertText', ...)` (Deprecated, but used for plain text).\n        *   `target.textContent = original` on blur.\n        *   *Potential Issue:* `target.innerText.replace(/\\r\\n?/g,'\\n').replace(/\\n$/,'').slice(0,1200)` - This is for captions.\n    *   `editSlideMeta()`:\n        *   Calls `PresenterSlideMeta.edit`.\n        *   `fits(stageEl)` check: If it doesn't fit, it rolls back and throws error.\n        *   *Potential Issue:* `PresenterSlideMeta.render(stageEl, record().fields, true, editSlideMeta)` is called inside the error catch/throw. This is good for UI consistency.\n\n    *   *Finding 1: Data Loss / State Mismatch (The \"Order\" problem).*\n        *   In `write`, `next[prefix+'order']` is built from `value.items.map(item => item.id).join(',')`.\n        *   In `read`, `ids` is built from `fields[prefix+'order']`.\n"
+        }
+      }
+    ],
+    "created": 1796769135,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1595,
+      "prompt_tokens": 4875,
+      "total_tokens": 6470,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-ftuRiTVOXUgHOTWf7f88HPczSuZvvXdo",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 4875,
+      "prompt_ms": 1614.909,
+      "prompt_per_token_ms": 0.3312633846153846,
+      "prompt_per_second": 3018.745947914093,
+      "predicted_n": 1595,
+      "predicted_ms": 19490.192,
+      "predicted_per_token_ms": 12.227222082810538,
+      "predicted_per_second": 81.7847253634033
+    }
+  }
+}

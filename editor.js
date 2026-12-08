@@ -282,6 +282,7 @@
         if(desc.node.textContent!==text)desc.node.textContent=text;
         desc.applied=text;
       }
+      PresenterSlideMeta.render(stageEl,value.fields,isManager&&enabled,editSlideMeta);
       if(isManager){
         const knowledge=document.getElementById('knowledge-card'),proof=document.getElementById('cue-proof');
         knowledge.hidden=!enabled&&!proof.textContent.trim()&&document.getElementById('cue-sources').hidden;
@@ -319,7 +320,7 @@
     const paste=e=>{e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain'));};target.addEventListener('paste',paste);
     target.addEventListener('blur',()=>{
       target.removeEventListener('keydown',keydown);target.removeEventListener('paste',paste);target.contentEditable='false';inlineEdit=undefined;
-      const text=target.textContent.slice(0,1200);
+      const text=target.innerText.replace(/\r\n?/g,'\n').replace(/\n$/,'').slice(0,1200);
       if(cancel){target.textContent=original;reconcile();return;}
       target.textContent=original;
       if(target.dataset.editorCaption){const value=record();value.captions=captions().map(c=>c.id===target.dataset.editorCaption?{...c,text:text.slice(0,600)}:c);commit(value);}
@@ -334,7 +335,17 @@
     actions.append(cancel,save);dialog.append(actions);dialog.addEventListener('keydown',event=>{if(event.key==='Enter'&&event.target.tagName==='INPUT'){event.preventDefault();save.click();}});dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();dialog.querySelector('input')?.focus();return dialog;
   }
   function askText(title,initial,accept){
-    const dialog=modal(title,body=>{const label=element('label',{},'Текст');const input=element('textarea',{rows:4,maxlength:600,'aria-label':'Текст объекта'});input.value=initial;body.append(label,input);},body=>accept(body.querySelector('textarea').value));dialog.querySelector('textarea').focus();
+    const dialog=modal(title,body=>{const label=element('label',{},'Текст');const input=element('textarea',{rows:4,maxlength:600,'aria-label':'Текст объекта'});input.value=initial;body.append(label,input,element('p',{},'Enter переносит текст на новую строку. На самом слайде: Shift+Enter — новая строка, Enter — сохранить.'));},body=>accept(body.querySelector('textarea').value));dialog.querySelector('textarea').focus();
+  }
+  function editSlideMeta(){
+    const key=currentKey;
+    PresenterSlideMeta.edit({modal,element,fields:record().fields,save:fields=>{
+      if(!enabled||key!==currentKey)throw Error('Слайд изменился. Откройте настройки верхнего блока заново.');
+      const value=record();value.fields=fields;
+      PresenterSlideMeta.render(stageEl,fields,true,editSlideMeta);
+      if(!PresenterSlideMeta.fits(stageEl)){PresenterSlideMeta.render(stageEl,record().fields,true,editSlideMeta);throw Error('Верхний блок не помещается на слайде. Сократите подписи или перенесите часть информации на другой слайд. Текущие правки не изменены.');}
+      try{commit(value);}catch(error){PresenterSlideMeta.render(stageEl,record().fields,true,editSlideMeta);throw error;}
+    }});
   }
   function addCaption(){
     const targets=imageTools.targets(stageEl),save=(text,target)=>{
@@ -455,6 +466,7 @@
   }
   function pointerDown(event){
     if(!enabled||event.button!==0||inlineEdit)return;
+    if(event.target.closest('.slide-meta-edit'))return;
     if(tool==='select'&&event.target.closest('video'))return;
     const native=event.target.closest('[data-editor-field],[data-editor-caption]');
     if(tool==='select'&&native){
@@ -627,7 +639,7 @@
     for(const [id,label]of [['select','↖ Выбрать'],['move','⠿ Блоки'],['circle','○ Круг'],['rect','□ Квадрат'],['pencil','✎ Карандаш'],['arrow','↗ Стрелка'],['text','Т Текст']]){const b=element('button',{type:'button','data-tool':id,'aria-pressed':false},label);b.onclick=()=>chooseTool(id);tools.append(b);}toolbar.append(tools);
     const objectList=element('select',{id:'editor-object-list','aria-label':'Выбрать рисунок или текст'});objectList.onchange=()=>{const id=objectList.value;chooseTool('select');if(id)selected={id};renderObjects();};toolbar.append(objectList);
     const action=(label,fn,attrs={})=>{const b=element('button',{type:'button',...attrs},label);b.onclick=fn;toolbar.append(b);return b;};
-    action('+ Слайд',createSlide);action('Удалить слайд',deleteSlide,{id:'editor-delete-slide'});action('Тексты',editSlideTexts);action('Тип экрана',configureNeeds);action('Медиа',replaceImage);action('+ Плашка',addCaption);action('Изменить текст',editSelected);action('Удалить',removeSelected);action('↶',()=>undo(),{'aria-label':'Отменить'});action('↷',()=>undo(true),{'aria-label':'Повторить'});action('↑',()=>moveSelected(-1),{'aria-label':'Переместить блок раньше'});action('↓',()=>moveSelected(1),{'aria-label':'Переместить блок позже'});
+    action('+ Слайд',createSlide);action('Удалить слайд',deleteSlide,{id:'editor-delete-slide'});action('Тексты',editSlideTexts);action('Верхний блок',editSlideMeta);action('Тип экрана',configureNeeds);action('Медиа',replaceImage);action('+ Плашка',addCaption);action('Изменить текст',editSelected);action('Удалить',removeSelected);action('↶',()=>undo(),{'aria-label':'Отменить'});action('↷',()=>undo(true),{'aria-label':'Повторить'});action('↑',()=>moveSelected(-1),{'aria-label':'Переместить блок раньше'});action('↓',()=>moveSelected(1),{'aria-label':'Переместить блок позже'});
     const label=element('label',{},'Цвет'),picker=element('input',{type:'color',value:color,'aria-label':'Цвет объекта'});picker.oninput=()=>{color=picker.value;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.color=color;commit(value);}}};label.append(picker);toolbar.append(label);
     const widthLabel=element('label',{},'Линия'),width=element('input',{type:'number',min:1,max:12,value:3,'aria-label':'Толщина линии'});width.onchange=()=>{stroke=bounded(Number(width.value)||3,1,12);width.value=stroke;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.stroke=stroke;commit(value);}}};widthLabel.append(width);toolbar.append(widthLabel);
     const extra=element('details'),summary=element('summary',{},'Файл и сброс'),extraBody=element('div',{class:'editor-extra'});extra.append(summary,extraBody);

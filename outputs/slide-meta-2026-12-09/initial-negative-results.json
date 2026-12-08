@@ -1,0 +1,22 @@
+{
+  "navigationTest": {
+    "actual": "Timeout waiting for U05 after clicking navigation text in editor mode",
+    "cause": "Editable text receives pointer selection. The stage button should be clicked outside its editable label.",
+    "fix": "Click the button at x=6,y=6 in the fixture, preserving runtime navigation."
+  },
+  "iconTest": {
+    "actual": "Nonempty vector check rejected horizontal minus",
+    "cause": "A horizontal line has zero bounding-box height.",
+    "fix": "Require positive width OR positive height."
+  },
+  "overflowExperiment": {
+    "input": "12 long labels and details on P01",
+    "actualBeforeGuard": {
+      "headerHeight": 619,
+      "canvasHeight": 1000,
+      "contentBottom": 1305
+    },
+    "fix": "Reject an overflowing form save before commit, retain form values and previous header.",
+    "verified": "focused-browser.log"
+  }
+}

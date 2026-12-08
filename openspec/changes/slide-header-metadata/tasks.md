@@ -1,0 +1,5 @@
+- [x] Add an empty optional header and editor form for all frames.
+- [x] Add icon library, captions, ordering, deletion and blank-row handling.
+- [x] Preserve caption newlines through inline editing and rendering.
+- [x] Perform the first model review with local Gemma.
+- [ ] Complete browser regression, publish and verify Pages.

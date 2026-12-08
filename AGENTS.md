@@ -54,3 +54,7 @@ editor-publish-feedback.js показывает реальные check/media/PUT
 ## История содержания, v0.29
 
 Кнопка «Ветка и история» в редакторе: список коммитов path своей копии, frozen SHA и постраничная загрузка. Restore архивирует текущий локальный черновик и публикует выбранное содержание новым дочерним коммитом без force/reset; код приложения остается текущим. Создание копии от снимка использует текущий main, doc старого снимка и baseline текущего final, чтобы вечерний merge видел намеренный возврат. history-source.json позволяет завершить регистрацию тем же ID без сброса авторской ветки. Медиа переносятся по blob SHA, коллизии UUID блокируют запись. Не заменять это checkout старого приложения. OpenSpec editor-commit-history; отчет outputs/editor-history-2026-12-07/REPORT.md. Первое ревью Gemma, Together отключен.
+
+## Верхний блок с иконками, v0.30
+
+PresenterSlideMeta вызывается для каждого record() в reconcile; placeholder доступен только в редакторе, пустые строки скрыты клиенту. Не заполнять header автоматически фактами проекта: пользователь запросил только механизм. Данные в fields префикса slide-meta-, стабильные UUID строк и порядок, фиксированная SVG allowlist. Не перезаписывать sibling fields. На кадрах разных ответов свои записи. Плашки сохраняют Shift+Enter через innerText и pre-wrap; диалог поясняет разницу Enter/Shift+Enter. OpenSpec slide-header-metadata, отчет outputs/slide-meta-2026-12-09/REPORT.md.
