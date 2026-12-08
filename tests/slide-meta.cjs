@@ -1,6 +1,6 @@
 /* Header authoring and explicit caption lines in actual manager/client windows. */
 const{chromium}=require('playwright'),fs=require('fs'),path=require('path');
-const target=process.env.PROTOTYPE_URL||'http://127.0.0.1:1345/?demo=1',out=path.resolve('outputs/slide-meta-2026-12-09/browser');fs.mkdirSync(out,{recursive:true});
+const target=process.env.PROTOTYPE_URL||'http://127.0.0.1:1345/?demo=1',out=path.resolve(process.env.SLIDE_META_RESULTS||'test-results/slide-meta');fs.mkdirSync(out,{recursive:true});
 (async()=>{const browser=await chromium.launch(require('./browser-options.cjs')()),checks=[],errors=[];try{
  const c=await browser.newContext({viewport:{width:1600,height:1100}}),p=await c.newPage();c.setDefaultTimeout(15000);p.on('pageerror',e=>errors.push(e.message));await p.goto(target);await p.waitForSelector('#editor-entry:not([disabled])');
  const client=await c.newPage();client.on('pageerror',e=>errors.push(e.message));await client.goto(new URL(await p.locator('#client-link').getAttribute('href'),p.url()).href);await client.waitForSelector('#stage h1');

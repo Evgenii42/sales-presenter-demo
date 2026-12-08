@@ -2,4 +2,4 @@
 - [x] Add icon library, captions, ordering, deletion and blank-row handling.
 - [x] Preserve caption newlines through inline editing and rendering.
 - [x] Perform the first model review with local Gemma.
-- [ ] Complete browser regression, publish and verify Pages.
+- [x] Complete browser regression, publish and verify Pages.

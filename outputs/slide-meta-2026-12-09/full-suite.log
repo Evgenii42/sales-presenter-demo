@@ -1,0 +1,1068 @@
+npm notice run samolet-sales-presenter-prototype@0.30.0 test
+npm notice run node tests/brand-data.cjs && node tests/prototype.cjs && node tests/layout.cjs && node tests/editor.cjs && node tests/editor-publish.cjs && node tests/editor-edge.cjs && node tests/editor-images.cjs && node tests/brand-content.cjs && node tests/zhanna-story.cjs && node tests/brand-visual-audit.cjs && node tests/zhanna-reference-ui.cjs && node tests/shared-slide.cjs && node tests/caption-placement.cjs && node tests/needs-dialog.cjs && node tests/slide-editor.cjs && node tests/slide-choices.cjs && node tests/moscow-map.cjs && node tests/company-scale.cjs && node tests/project-overview.cjs && node tests/route-graph.cjs && node tests/story-authoring.cjs && node tests/empty-authoring.cjs && node tests/authoring-stages.cjs && node tests/authored-branch-entry.cjs && node tests/infrastructure-stage.cjs && node tests/following-stages.cjs && node tests/workspace-merge.cjs && node tests/workspaces.cjs && node tests/editor-video.cjs && node tests/team-editing.cjs && node tests/recovery-regression.cjs && node tests/publication-feedback.cjs && node tests/editor-history.cjs && node tests/slide-meta.cjs
+{
+  "syntax": 21,
+  "passed": 569,
+  "failures": [],
+  "report": "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\test-results\\brand-content\\data-verification.json"
+}
+Hub buttons [ 'Начать показ' ]
+Visual choices [ 'Пока не уточнили', 'Общественный транспорт', 'Личный автомобиль' ]
+{
+  "passed": 21,
+  "checks": [
+    {
+      "name": "Intro loads",
+      "ok": true
+    },
+    {
+      "name": "Two-window initial sync",
+      "ok": true
+    },
+    {
+      "name": "Manager-only privacy",
+      "ok": true
+    },
+    {
+      "name": "Captions remain visible",
+      "ok": true
+    },
+    {
+      "name": "Keyboard pane resize",
+      "ok": true,
+      "details": 48
+    },
+    {
+      "name": "Transport changes narrative",
+      "ok": true,
+      "details": {
+        "lastTitle": "На машине: выбрать дорогу под планы дня",
+        "otherTitle": "В город можно начать путь с прогулки"
+      }
+    },
+    {
+      "name": "Branch opens",
+      "ok": true
+    },
+    {
+      "name": "Layout to life scenario",
+      "ok": true
+    },
+    {
+      "name": "Rehearsal is removed",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1920",
+      "ok": true,
+      "details": {
+        "viewport": 1920,
+        "scroll": 1920,
+        "tools": 936,
+        "preview": 936,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1920",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1366",
+      "ok": true,
+      "details": {
+        "viewport": 1366,
+        "scroll": 1366,
+        "tools": 659,
+        "preview": 659,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1366",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 1024",
+      "ok": true,
+      "details": {
+        "viewport": 1024,
+        "scroll": 1024,
+        "tools": 496,
+        "preview": 496,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 1024",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "scroll": 768,
+        "tools": 368,
+        "preview": 368,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 768",
+      "ok": true
+    },
+    {
+      "name": "No page overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "scroll": 390,
+        "tools": 374,
+        "preview": 374,
+        "nav": 10
+      }
+    },
+    {
+      "name": "Visible navigation labels 390",
+      "ok": true
+    },
+    {
+      "name": "No script errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "No missing local assets",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{
+  "passed": 8,
+  "checks": [
+    {
+      "name": "Pointer resize",
+      "ok": true,
+      "data": "41"
+    },
+    {
+      "name": "Width survives reload",
+      "ok": true
+    },
+    {
+      "name": "Minimum manager width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Minimum client width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Only the working edition is exposed",
+      "ok": true
+    },
+    {
+      "name": "Mobile menu stays in viewport",
+      "ok": true,
+      "data": {
+        "x": 18,
+        "y": 68,
+        "width": 360,
+        "height": 132.296875
+      }
+    },
+    {
+      "name": "Client assets load",
+      "ok": true,
+      "data": [
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 0,
+          "height": 0,
+          "loaded": true
+        },
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 202.4000244140625,
+          "height": 31.680004119873047,
+          "loaded": true
+        },
+        {
+          "src": "media/company-quarter.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/brand/photo-75dae61d400df1bcc659.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/opening-apartment-v2.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/company-keys.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "name": "Desktop header height 84px",
+      "ok": true
+    }
+  ]
+}
+{
+  "passed": 23,
+  "checks": [
+    {
+      "name": "Editor hidden initially",
+      "ok": true
+    },
+    {
+      "name": "Wrong PIN rejected",
+      "ok": true
+    },
+    {
+      "name": "Inline caption edited",
+      "ok": true
+    },
+    {
+      "name": "Client preview receives edit",
+      "ok": true
+    },
+    {
+      "name": "Caption added",
+      "ok": true
+    },
+    {
+      "name": "Caption deleted",
+      "ok": true,
+      "details": [
+        {
+          "text": "Новая подпись для теста",
+          "selected": "",
+          "id": "caption-0"
+        },
+        {
+          "text": "Повседневные дела в своем квартале",
+          "selected": "",
+          "id": "caption-1"
+        },
+        {
+          "text": "Места для прогулок и занятий спортом",
+          "selected": "",
+          "id": "caption-2"
+        }
+      ]
+    },
+    {
+      "name": "Undo caption deletion",
+      "ok": true
+    },
+    {
+      "name": "Manager text edited",
+      "ok": true
+    },
+    {
+      "name": "Manager cue stays private",
+      "ok": true
+    },
+    {
+      "name": "All drawing tools created objects",
+      "ok": true
+    },
+    {
+      "name": "Free text added",
+      "ok": true
+    },
+    {
+      "name": "Navigation block reordered",
+      "ok": true
+    },
+    {
+      "name": "Manager card reordered",
+      "ok": true
+    },
+    {
+      "name": "Client block reordered",
+      "ok": true
+    },
+    {
+      "name": "Undo block order",
+      "ok": true
+    },
+    {
+      "name": "Selection highlight hidden after closing editor",
+      "ok": true
+    },
+    {
+      "name": "Draft survives reload",
+      "ok": true
+    },
+    {
+      "name": "Shapes survive reload",
+      "ok": true
+    },
+    {
+      "name": "Tools locked after reload",
+      "ok": true
+    },
+    {
+      "name": "Publishing requires GitHub credentials",
+      "ok": true
+    },
+    {
+      "name": "Saved file contains no auth tokens",
+      "ok": true
+    },
+    {
+      "name": "Mobile toolbar within viewport",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{"passed":12,"errors":[]}
+{
+  "passed": 11,
+  "checks": [
+    {
+      "name": "Text glyphs have equal screen scale",
+      "ok": true,
+      "details": {
+        "x": 0.7360000133514404,
+        "y": 0.7360000425974533
+      }
+    },
+    {
+      "name": "Resize changes text font size",
+      "ok": true
+    },
+    {
+      "name": "Zero captions removes all pills",
+      "ok": true
+    },
+    {
+      "name": "Can add after zero captions",
+      "ok": true
+    },
+    {
+      "name": "Manager label edit is scoped to slide",
+      "ok": true
+    },
+    {
+      "name": "Scoped manager label restored on return",
+      "ok": true
+    },
+    {
+      "name": "Undo global text after changing slide",
+      "ok": true
+    },
+    {
+      "name": "Missing object ID is rejected without crashing",
+      "ok": true
+    },
+    {
+      "name": "New publication becomes the new draft baseline",
+      "ok": true,
+      "details": {
+        "fields": {
+          "title": "Чужая правка"
+        },
+        "objects": [],
+        "images": {}
+      }
+    },
+    {
+      "name": "Shifted legacy caption remains editable",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{
+  "passed": 27,
+  "checks": [
+    {
+      "name": "Library replaces hero image",
+      "ok": true
+    },
+    {
+      "name": "Original image identity stays stable",
+      "ok": true
+    },
+    {
+      "name": "Caption retained",
+      "ok": true
+    },
+    {
+      "name": "Old drawings cleared by default",
+      "ok": true
+    },
+    {
+      "name": "Undo restores image and drawing",
+      "ok": true
+    },
+    {
+      "name": "Raster file preview appears",
+      "ok": true
+    },
+    {
+      "name": "Binary cached once outside scene history",
+      "ok": true
+    },
+    {
+      "name": "Linked client receives local image",
+      "ok": true
+    },
+    {
+      "name": "Uploaded picture survives reload",
+      "ok": true
+    },
+    {
+      "name": "Caption survives image reload",
+      "ok": true
+    },
+    {
+      "name": "Portable JSON v2 includes deduplicated image asset",
+      "ok": true
+    },
+    {
+      "name": "All four brand company cards can be replaced",
+      "ok": true
+    },
+    {
+      "name": "Chosen company image changed",
+      "ok": true
+    },
+    {
+      "name": "Failed asset upload leaves shared JSON untouched",
+      "ok": true
+    },
+    {
+      "name": "JSON race stops without overwriting shared data",
+      "ok": true
+    },
+    {
+      "name": "Retry reuses already uploaded image",
+      "ok": true
+    },
+    {
+      "name": "Published JSON uses schema 2 and paths only",
+      "ok": true
+    },
+    {
+      "name": "Original file name never published",
+      "ok": true
+    },
+    {
+      "name": "Pending asset data cleared from local storage",
+      "ok": true
+    },
+    {
+      "name": "SVG data upload rejected",
+      "ok": true
+    },
+    {
+      "name": "Version 1 local draft migrates",
+      "ok": true
+    },
+    {
+      "name": "Migrated edits save in version 2 storage",
+      "ok": true
+    },
+    {
+      "name": "JSON import restores unpublished picture on another browser",
+      "ok": true
+    },
+    {
+      "name": "Oversized raster rejected before bitmap decoding",
+      "ok": true
+    },
+    {
+      "name": "PNG JPEG and WebP header parsing accepts real files",
+      "ok": true,
+      "details": {
+        "header": true,
+        "jpg": true,
+        "png": true,
+        "webp": true,
+        "race": true
+      }
+    },
+    {
+      "name": "Concurrent identical asset upload is reused automatically",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+{
+  "passed": 87,
+  "checks": [
+    {
+      "name": "Supplied brand edition opens by default",
+      "ok": true
+    },
+    {
+      "name": "Source brand heading is visible",
+      "ok": true
+    },
+    {
+      "name": "Company stage follows intake",
+      "ok": true
+    },
+    {
+      "name": "One working edition is shown",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U01",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U02",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U03",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U04",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U05",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U06",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U07",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.7",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.8",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.9",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.10",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.11",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U07R",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure stories merge before the environment stage",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B06",
+      "ok": true
+    },
+    {
+      "name": "Real photo has no inherited spatial caption points in B06",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B06R",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B07",
+      "ok": true
+    },
+    {
+      "name": "Real photo has no inherited spatial caption points in B07",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S71.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S71.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U08",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U15",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S81.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S81.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U15R",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B09",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for P03",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U09",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/self-family",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile self-family",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/upgrade",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile upgrade",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/parents",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile parents",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/child-home",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile child-home",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/rent",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile rent",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/resale",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile resale",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/independent",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile independent",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U10",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/self-family",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/upgrade",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/parents",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/child-home",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/rent",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/resale",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/independent",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U11",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U13",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U14",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U17",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U18",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U19",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U20",
+      "ok": true
+    },
+    {
+      "name": "Core source stages and universal purchase value precede the catalog",
+      "ok": true
+    },
+    {
+      "name": "Manager guidance never enters the client interface",
+      "ok": true
+    },
+    {
+      "name": "All supplied WebP photos are available to the editor",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ]
+}
+{"passed":28,"checks":[{"name":"Ten numbered source stages replace six old groups","ok":true},{"name":"Source titles remain intact","ok":true},{"name":"Start belongs to stage 1","ok":true},{"name":"Intake stays private in the first stage","ok":true},{"name":"Company is stage 2 after confirming needs","ok":true},{"name":"Selected project begins stage 3","ok":true},{"name":"School detail stays inside infrastructure","ok":true},{"name":"Infrastructure detail returns to the environment stage","ok":true},{"name":"Leisure detail belongs to environment","ok":true},{"name":"Leisure returns to architecture","ok":true},{"name":"Architecture substeps are selectable","ok":true},{"name":"General purchase value reaches non-investor client","ok":true},{"name":"Masterplan introduces selection","ok":true},{"name":"Plans follow the project and masterplan","ok":true},{"name":"Finish stage 10 is directly accessible","ok":true},{"name":"Finish returns to candidates without restart","ok":true},{"name":"Brief route retains masterplan and general value","ok":true},{"name":"Navigation scrolls within viewport 1920","ok":true},{"name":"Active stage is visible in the scroll strip 1920","ok":true},{"name":"Navigation scrolls within viewport 1366","ok":true},{"name":"Active stage is visible in the scroll strip 1366","ok":true},{"name":"Navigation scrolls within viewport 1024","ok":true},{"name":"Active stage is visible in the scroll strip 1024","ok":true},{"name":"Navigation scrolls within viewport 768","ok":true},{"name":"Active stage is visible in the scroll strip 768","ok":true},{"name":"Navigation scrolls within viewport 390","ok":true},{"name":"Active stage is visible in the scroll strip 390","ok":true},{"name":"No runtime errors","ok":true}]}
+{"checks":[{"name":"Every brand scene rendered","ok":true},{"name":"All life profiles and visual variants rendered","ok":true},{"name":"No horizontal overflow or cropped captions","ok":true},{"name":"No runtime errors","ok":true},{"name":"No missing assets","ok":true}],"rendered":290,"overflow":[]}
+{"passed":29,"errors":[]}
+{"passed":9}
+{"passed":18,"errors":[]}
+{"passed":11,"errors":[]}
+{"passed":19,"errors":[]}
+{"passed":16,"errors":[]}
+{"passed":20,"errors":[]}
+{"passed":13,"errors":[]}
+{"passed":50,"errors":[]}
+{"passed":24,"errors":[]}
+{"passed":27,"errors":[]}
+{"passed":12,"errors":[]}
+{"passed":52,"errors":[]}
+Custom branch is offered beside native travel choices true
+Clicking a conditioned choice node enters its screen true
+Client receives the screen without manager branch controls true
+Selecting a custom travel choice stays on the opening until start true
+Start follows the custom branch and reaches its shared continuation true
+Selected story action resolves a choice node instead of treating it as a slide true
+An arbitrary branch works without inventing a transport mode true
+A native choice clears a previous custom choice true
+Renaming a graph choice refreshes its travel button immediately true
+Graph navigation works while the editor is enabled true
+Reload preserves the authored choice and its new label true
+Reload restores the actual custom route true
+An unconditional choice node starts without requiring a native travel answer true
+Selection shortcut is removed true
+Regular final apartment selection still opens true
+No runtime errors true
+{"passed":16,"errors":[]}
+{"passed":123,"errors":[]}
+{"passed":210,"errors":[]}
+{"passed":17}
+{"passed":21,"errors":[]}
+{"passed":21,"bytes":1963198,"errors":[]}
+Registry enables arbitrary authors true
+Overlapping UI saves update independent refs true
+Second tab cannot become a writer true
+Lock handover reloads the latest published content true
+Cancel is disabled after sending true
+Late response retains newer edits true
+Payload comparison catches unchanged revision labels true
+Team UI blocks release on conflicting text true
+Explicit team UI conflict choices enable release true
+Team UI releases the selected snapshot true
+Ten author snapshots merge independent fields true
+Release leaves all author refs intact true
+Only changes after accepted snapshots reappear true
+Changed final rejects stale release true
+Race at main ref update leaves final and receipts unchanged true
+Owner can create an isolated additional author true
+Registration race preserves the unpublished branch true
+Registration retry does not reset author edits true
+Release promotes the immutable media blob true
+Missing media blocks the entire release true
+Optional in-memory token recovers an API-limited author load true
+Invalid registry fails closed instead of reverting to legacy merge true
+A final-only registry keeps author creation available true
+No-author comparison stays valid and cannot release an empty batch true
+Creation button has room above and below at 1600 true
+Creation button has room above and below at 390 true
+Clicking New requests its own token before any API call true
+Blank token is explained inside the popup without sending true
+Cancel before sending makes no copy true
+In-flight creation disables repeat submission and cancellation true
+Escape cannot imply cancellation after sending true
+Elapsed time and active stage show that the request is running true
+Token popup stays within viewport 1600 true
+Token popup stays within viewport 390 true
+Registration reports its actual three stages true
+First author can be created through the empty-state form true
+Success exposes a link and updates cards without reload true
+Creation token is cleared and absent from browser storage true
+A known duplicate ID offers its existing link without sending true
+Rejected token leaves retry controls usable and the secret cleared true
+Timeout ends progress and explains uncertain result without claiming success true
+Retry completes the same ID while retaining the first created author true
+A remote duplicate absent from local cards offers a link without writes true
+No runtime exceptions true
+{"passed":44,"errors":[]}
+{"name":"Recovery archive after another editor deletes the custom slide through the UI","expected":"import makes the edited slide recoverable or offers a conflict decision","actual":"slide available","ok":true,"details":{"draftTextRetained":true,"oldDefinitionRetained":true,"definitionStillInRemote":true,"remoteHidesSlide":true,"menuHasRecoveredSlide":true}}
+{"name":"Recovery archive of unpublished large WebM","expected":"downloaded previous draft includes the video binary for transfer","actual":"portable archive includes large video","ok":true,"details":{"hasInlineVideo":true,"binaryStillInThisBrowser":true}}
+Cancel before sending makes no API call true
+Slow preflight displays a live timer and active first step true
+Sending blocks duplicate submission and misleading cancellation true
+Escape keeps an in-flight publication visible true
+PUT has its own sending step true
+Progress dialog fits viewport 1600 true
+Progress dialog fits viewport 390 true
+A successful HTTP response is not acknowledged before its commit receipt true
+Success remains visible until explicit acknowledgment true
+Receipt exposes the saved commit and clears credentials true
+Missing receipt retains the unpublished local draft true
+Retry detects the already saved snapshot without a second PUT true
+Timeout stops the spinner and keeps retry usable true
+A retry can publish after a transport failure true
+No runtime exceptions true
+{"passed":15,"errors":[]}
+History lists commits of the current file at a frozen SHA true
+Snapshot preview shows pending state and locks row selection true
+Selecting another commit resets restore confirmation true
+Preview does not change the presentation true
+Restore requires an explicit confirmation true
+PIN is not a write credential true
+Archive failure blocks all remote writes and preserves the local draft true
+Pending restore locks controls and cannot be canceled true
+Pending restore also disables branch switching links true
+History fits viewport 1600 true
+History fits viewport 390 true
+Client preview receives the restored immutable media revision true
+Restore appends a commit whose parent is the former head true
+Visible presentation switches to the selected snapshot true
+Unpublished work is archived before restoration true
+Restore token is cleared and never stored true
+Normal editing and publishing continue from the restored head true
+Stale history refuses to overwrite a newer payload true
+A new named copy is registered without touching the source branch true
+New copy link includes its workspace ID true
+Fork source marker is stored in the new author branch true
+Fork inherits current runtime and selected historical content true
+Fork baseline is current final, so restoration is an explicit author change true
+Retrying the same fork preserves its branch and does not duplicate registration true
+An unrelated commit is refused true
+Older commits are accessible with frozen pagination true
+Restore promotes historical media as an existing Git blob true
+A colliding media UUID blocks restore without writes true
+Lost acknowledgment is recovered without a second restore commit true
+Opening a fork preserves the original workspace draft true
+A one-character ID is rejected consistently with the label true
+Owner merge sees the old snapshot as an intentional change from current final true
+Fork promotes a historical WebM blob without embedding its bytes true
+Registry CAS failure and retry preserve an already initialized author branch true
+Final restore changes both JSON mirrors and retains current application code true
+Final and client images resolve against an explicit restored commit true
+Concurrent forks with one ID cannot overwrite or duplicate each other true
+Concurrent media upload rejects a stale restore and preserves the upload true
+A live client window loads restored historical media from the new commit without reload true
+All ref updates use force:false true
+Restore commits touch presentation data, registry and media only true
+No runtime exceptions true
+{"passed":42,"errors":[]}
+Empty header is hidden in both non-editor windows true
+Every editor slide has an empty fillable header without exposing it to the client true
+Header starts blank, without fabricated project facts true
+Filled title, address, SVG icons and details appear above the heading true
+Client sees the same filled header without editor controls true
+Manager and client retain one scaled composition true
+Rows can be reordered and deleted true
+Undo restores row order and deleted icons true
+Cancel preserves existing header content true
+Blank added row is retained for editing but hidden from clients true
+Blank row survives reopening true
+The 12-row limit is visible and enforced true
+Header persists in the local draft after reload true
+Textarea line breaks survive caption creation and rendering true
+Shift+Enter creates a persisted second caption line true
+Client renders the same explicit two-line caption true
+Publication includes metadata and caption newlines in the existing snapshot true
+A fresh browser opens published metadata and multiline captions true
+Stage 1 exposes the same optional header editor true
+Stage 1 accepts and displays an authored header true
+Stage 2 exposes the same optional header editor true
+Stage 2 accepts and displays an authored header true
+Stage 3 exposes the same optional header editor true
+Stage 3 accepts and displays an authored header true
+Stage 4 exposes the same optional header editor true
+Stage 4 accepts and displays an authored header true
+Stage 5 exposes the same optional header editor true
+Stage 5 accepts and displays an authored header true
+Stage 6 exposes the same optional header editor true
+Stage 6 accepts and displays an authored header true
+Stage 7 exposes the same optional header editor true
+Stage 7 accepts and displays an authored header true
+Stage 8 exposes the same optional header editor true
+Stage 8 accepts and displays an authored header true
+Stage 9 exposes the same optional header editor true
+Stage 9 accepts and displays an authored header true
+Stage 10 exposes the same optional header editor true
+Stage 10 accepts and displays an authored header true
+The on-slide metadata button opens its editor true
+Overflowing header is rejected without replacing the current slide true
+A newly created screen supports its own header true
+Header strings are rendered as text, never HTML true
+Writing metadata preserves sibling text fields and rejects unknown icons true
+Answer-specific visual headers are independent true
+Returning to an answer restores its own header true
+Cleared headers disappear outside edit mode true
+Scaled client composition has no page overflow at 390px true
+No runtime exceptions true
+{"passed":48,"errors":[]}

@@ -1,6 +1,6 @@
 /* Branch-aware GitHub fixture: immutable commits, per-ref CAS, actual editor UI. */
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),crypto=require('crypto');
-const target=process.env.PROTOTYPE_URL||'http://127.0.0.1:1345/?demo=1',out=path.resolve('outputs/editor-history-2026-12-07/browser');fs.mkdirSync(out,{recursive:true});
+const target=process.env.PROTOTYPE_URL||'http://127.0.0.1:1345/?demo=1',out=path.resolve(process.env.EDITOR_HISTORY_RESULTS||'test-results/editor-history');fs.mkdirSync(out,{recursive:true});
 const clone=x=>structuredClone(x),hash=x=>crypto.createHash('sha1').update(JSON.stringify(x)).digest('hex'),seed={schemaVersion:2,revision:'initial',scenes:{},layout:{}};
 const registry={schemaVersion:1,workspaces:[{id:'final',title:'Итог',ref:'main',path:'presentation-edits.json'},...Array.from({length:10},(_,i)=>({id:'author-'+(i+1),title:'Автор '+(i+1),ref:'codex/edit/author-'+(i+1),path:`workspaces/author-${i+1}/presentation-edits.json`,basePath:`workspaces/author-${i+1}/base.json`}))]};
 const refs={},commits=new Map(),trees=new Map(),parents=new Map(),calls=[];let serial=0,putHook,patchHook;

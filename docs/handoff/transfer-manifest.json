@@ -2038,7 +2038,7 @@
     {
       "file": "openspec/changes/slide-header-metadata/tasks.md",
       "bytes": 330,
-      "sha256": "a0ba418eac3c772b900fce26428b3e5468a4bb1296e31a1920c09a1542f83b66"
+      "sha256": "8a15a512cc977df054cfaf0f8213fa09206799b658247fcee7eff2c626185d1b"
     },
     {
       "file": "openspec/changes/snapshot-publication/.openspec.yaml",
@@ -15957,8 +15957,8 @@
     },
     {
       "file": "outputs/slide-meta-2026-12-09/REPORT.md",
-      "bytes": 5813,
-      "sha256": "ad2503ae7cad4901cf34df6b897057f54907aeeff173d50e123a61f5bb5e8702"
+      "bytes": 8803,
+      "sha256": "85f64a019c7dfe091defa9ddc141a02092a9f455c53a604f1bbd5297346f1854"
     },
     {
       "file": "outputs/slide-meta-2026-12-09/browser/header-client.png",
@@ -15991,9 +15991,19 @@
       "sha256": "d5991db858879f46ea34bd3f05ed0e1d240ce2687854761b92825ff948a3c3de"
     },
     {
+      "file": "outputs/slide-meta-2026-12-09/deployment.json",
+      "bytes": 4895,
+      "sha256": "58cb9876cf35eaa0be99e9c6ee78e7f9322d083ad895bccf649740c6ca8e8e1b"
+    },
+    {
       "file": "outputs/slide-meta-2026-12-09/focused-browser.log",
       "bytes": 2690,
       "sha256": "e1e091a3d18ffd06a0020ab566aa8706885102f520defc276fecf9a5bc3c1b0f"
+    },
+    {
+      "file": "outputs/slide-meta-2026-12-09/full-suite.log",
+      "bytes": 32247,
+      "sha256": "48e465dc9087ed7cf48c6480dc377bfa0fbdf1bb647ee22988700d0bc1fe1398"
     },
     {
       "file": "outputs/slide-meta-2026-12-09/gemma-fit.json",
@@ -16026,9 +16036,44 @@
       "sha256": "642f5e587efaf0a93869a7c36543a142c1838960062179e6a5f402200e423a64"
     },
     {
+      "file": "outputs/slide-meta-2026-12-09/history-regression/client-restored-media.png",
+      "bytes": 963383,
+      "sha256": "24aa2d8377f7928f0047ace6967ba52ab5baf85be8a3107bbc9b489f3a610523"
+    },
+    {
+      "file": "outputs/slide-meta-2026-12-09/history-regression/history-fork-success.png",
+      "bytes": 324917,
+      "sha256": "85084ccf09e0d1e8ed35ec490b4a850c1969d301adca552e9995ca6a12a35064"
+    },
+    {
+      "file": "outputs/slide-meta-2026-12-09/history-regression/history-pending-1600.png",
+      "bytes": 329666,
+      "sha256": "5e9a1248342340135348b74ec7027010dc86238eb6ba9e94e5d0e2b2954768c1"
+    },
+    {
+      "file": "outputs/slide-meta-2026-12-09/history-regression/history-pending-390.png",
+      "bytes": 78974,
+      "sha256": "b079ece86e75a8552577efd5dbebde2a9610f5b7e4e02be6e34ec47993593a2b"
+    },
+    {
+      "file": "outputs/slide-meta-2026-12-09/history-regression/verification.json",
+      "bytes": 4368,
+      "sha256": "f067309ebff3b9f4cbf18d0a4f3d38a40d112aabc3a90738b35adcd9efefd745"
+    },
+    {
       "file": "outputs/slide-meta-2026-12-09/initial-negative-results.json",
       "bytes": 869,
       "sha256": "1df662606abc1c71db77340b13d902b997e968099f8c90f32139d4dff6871c53"
+    },
+    {
+      "file": "outputs/slide-meta-2026-12-09/public-browser.json",
+      "bytes": 1578,
+      "sha256": "f9e021fa84d979f005604e3599bd236e0e26b77a44bce3d3ebe9114ffe78d2c5"
+    },
+    {
+      "file": "outputs/slide-meta-2026-12-09/regression-coverage.json",
+      "bytes": 1666,
+      "sha256": "eb57431022a1ef1949fcf030c201c40f95e5895330b2ea054467845b8a2a17e4"
     },
     {
       "file": "outputs/slide-meta-2026-12-09/review-adjudication.md",
@@ -17232,8 +17277,8 @@
     },
     {
       "file": "tests/editor-history.cjs",
-      "bytes": 28449,
-      "sha256": "3281a25d776e75e34acf0fbc09b08526341bafb1c5f6ac01ce54298a7817c641"
+      "bytes": 28471,
+      "sha256": "efe76524297362769f53e974364257f028b056eb69b3ffa8e8d00cd1d3d73927"
     },
     {
       "file": "tests/editor-images.cjs",
@@ -17332,13 +17377,13 @@
     },
     {
       "file": "tests/slide-meta-icons.cjs",
-      "bytes": 4368,
-      "sha256": "f0d01bd82297c9588d1340305f58b440c7d29bb51a787c23045c7e94d471914b"
+      "bytes": 4386,
+      "sha256": "f8bd273238b9a61ebc596e65ecd862e0a8f58b052790762b63d9ee17046c9271"
     },
     {
       "file": "tests/slide-meta.cjs",
-      "bytes": 15153,
-      "sha256": "5287e82dc203a40b766f35958665a8d2d5d3b8aa0e30ffa23605fe3dcd7b7e82"
+      "bytes": 15171,
+      "sha256": "d1ad4d8af52002c45fbe35f378149bb4736aa73c4e48913ad59b919a98e69750"
     },
     {
       "file": "tests/story-authoring.cjs",
