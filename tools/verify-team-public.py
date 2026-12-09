@@ -2,13 +2,13 @@
 import argparse,concurrent.futures,hashlib,json,pathlib,subprocess,time,urllib.request
 p=argparse.ArgumentParser();p.add_argument('--commit',required=True);p.add_argument('--output-dir',default='outputs/reliable-team-editing-2026-12-05');args=p.parse_args();root=pathlib.Path(__file__).resolve().parents[1];out=root/args.output_dir;out.mkdir(parents=True,exist_ok=True)
 def get(url):
- with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'PresenterTeamReadOnlyVerification'}),timeout=30) as r:return r.read()
+ with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'PresenterTeamReadOnlyVerification','Cache-Control':'no-cache'}),timeout=30) as r:return r.read()
 files=['index.html','client.html','workspaces.html','workspace.css','workspace-registry.json','workspaces.js','workspace-dashboard.js','workspace-github.js','workspace-merge.js','workspace-team.js','workspace-team-dashboard.js','workspace-create.js','editor-session.js','editor-recovery.js','editor-model.js','editor-media-store.js','media-playback.js','editor-images.js','editor.css','editor-publish-feedback.js','editor-history.js','editor-history-dialog.js','slide-meta.js','editor-layers.js','editor.js','manager.js','show.js','catalog-share.js','design.css','brand-public.js','brand-manager.js','presentation-edits.json']
 expected_index=subprocess.check_output(['git','show',args.commit+':index.html'],cwd=root).replace(b'\r\n',b'\n')
 run=None;latest=None
 for attempt in range(24):
  runs=json.loads(get('https://api.github.com/repos/Evgenii42/sales-presenter-demo/actions/runs?per_page=5&verify='+args.commit))['workflow_runs'];latest=runs[0] if runs else None;run=next((x for x in runs if x['head_sha']==args.commit),None)
- current=get('https://evgenii42.github.io/sales-presenter-demo/index.html?verify='+args.commit).replace(b'\r\n',b'\n')
+ current=get('https://evgenii42.github.io/sales-presenter-demo/index.html?verify='+args.commit+'&attempt='+str(attempt)).replace(b'\r\n',b'\n')
  if current==expected_index:break
  time.sleep(5)
 else:raise RuntimeError('Published entry point remains stale')

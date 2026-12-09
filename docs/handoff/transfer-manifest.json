@@ -1623,7 +1623,7 @@
     {
       "file": "openspec/changes/approved-client-sync-and-layers/tasks.md",
       "bytes": 458,
-      "sha256": "d62ceed46b12864b58bd79e9dd279a5c30cc8808690839df9884931f79571d99"
+      "sha256": "af343405a1bfd55bc89e5fa4853fdddcea92a6dede5b8bf49f58acbaf6a35678"
     },
     {
       "file": "openspec/changes/authored-branch-entry/design.md",
@@ -2402,13 +2402,13 @@
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/REPORT.md",
-      "bytes": 7118,
-      "sha256": "87737f6731a01ec2d5074978e13741a1b5012d7d07cc66eb981f85094049fbd4"
+      "bytes": 9695,
+      "sha256": "2e04889ad7d4c6c246539555b7e6c891bfe6189b2f66d252fd96d93357b05a22"
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/browser/approved-E01.1-client.png",
       "bytes": 1005963,
-      "sha256": "f9d53341c55aeed13b38037a5589c6a841b1b194bf1c61023f6b66ba94a98401"
+      "sha256": "b7fe6c20de1dc21f4770280f9aeed2f46b2d5f3fba59c062ee269ef10fd12523"
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/browser/approved-E01.1-manager.png",
@@ -2417,8 +2417,8 @@
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/browser/approved-P01-client.png",
-      "bytes": 1040679,
-      "sha256": "c6c14885c2150d4d63e8848cf35323b322786bc7a3d1db4cfaded065ecd5633a"
+      "bytes": 1040707,
+      "sha256": "cadbd32f159c0863b6fea487ebed444d2c7c070d4c8993b1497e9d657a06e357"
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/browser/approved-P01-manager.png",
@@ -2432,8 +2432,8 @@
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/browser/approved-T02.1-manager.png",
-      "bytes": 538490,
-      "sha256": "63a04b8125241c3f3f8aa73e6c2a9681ade0957bd556c17a17a19b81f2d2309f"
+      "bytes": 538494,
+      "sha256": "5ba6448da1390becd0720b070e6ca471d30f6bc2b401c01add92cd1f768a07fb"
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/browser/approved-U01-client.png",
@@ -2489,6 +2489,11 @@
       "file": "outputs/client-sync-layers-2026-12-09/browser/living-overflow-before.png",
       "bytes": 415777,
       "sha256": "d70cf8d75b7c9caddd329b7b5735540583a4fbe12422468b2fa3b32ae663618d"
+    },
+    {
+      "file": "outputs/client-sync-layers-2026-12-09/deployment.json",
+      "bytes": 5295,
+      "sha256": "5374961bcff52cafff0a1fe8208024db37f27555bd5bccc41e5be65ac57fa221"
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/edge-regression.log",
@@ -2556,14 +2561,49 @@
       "sha256": "aafd3204f926d889249383b375213ab7c3e96da369103b4aecff4411c086af80"
     },
     {
+      "file": "outputs/client-sync-layers-2026-12-09/pages-build-request.json",
+      "bytes": 447,
+      "sha256": "d60c4fdc7e68ae193efdd7f3cf783876fd288d76f4563e83c1d5d3f3476db025"
+    },
+    {
+      "file": "outputs/client-sync-layers-2026-12-09/public-browser.json",
+      "bytes": 1676,
+      "sha256": "85f3758dc6d3e2c21b1f9d625d478f9d99caf56345a0a59f4dc2fbb2caec8c97"
+    },
+    {
+      "file": "outputs/client-sync-layers-2026-12-09/public-initial-browser.json",
+      "bytes": 1052,
+      "sha256": "6bb0d17ce992398e0cf6ce89f5b563de8bb9fdaa2bd5771668fe04f3049f028f"
+    },
+    {
+      "file": "outputs/client-sync-layers-2026-12-09/regression-coverage.json",
+      "bytes": 515,
+      "sha256": "5678902ed3d5284d86ff6f3dd3924d76fd6428e67da20c947c48c492f1bb9f83"
+    },
+    {
+      "file": "outputs/client-sync-layers-2026-12-09/regression-group-0.log",
+      "bytes": 12817,
+      "sha256": "bc5b31093b4e89c93598b9453f41a6c8a328aa19edd6d847d3d1b3de61dad91c"
+    },
+    {
+      "file": "outputs/client-sync-layers-2026-12-09/regression-group-1.log",
+      "bytes": 9222,
+      "sha256": "b426d483a7009d3db13cd71ce5a8c18164abd16c1c1028f4175d8c5e9b0d147b"
+    },
+    {
+      "file": "outputs/client-sync-layers-2026-12-09/regression-group-2.log",
+      "bytes": 10264,
+      "sha256": "9aa1da851604e208613b4288b7dc97d96304d28e4cef2d54056ac29c59269ec1"
+    },
+    {
       "file": "outputs/client-sync-layers-2026-12-09/regression-groups.json",
-      "bytes": 3719,
-      "sha256": "2cea34aee7225b7cddabca1944b000c22e49a00ab3bb94b51c229dbdbe2cc4f3"
+      "bytes": 3951,
+      "sha256": "95e20b62a98723ab813483f35b836702e1d2bbdcaf4fd1d4b88f5ae9747f6671"
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/review-adjudication.md",
-      "bytes": 6684,
-      "sha256": "03927f99db2226b57e0027c8bead85fa095214002fd63ca1076dcb95b1a214e4"
+      "bytes": 7602,
+      "sha256": "398a4a1c868a89cc4f25b08c6a45a69c0ca4175252dfd2003f577982475475b2"
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/spec-validation.log",
@@ -17747,8 +17787,8 @@
     },
     {
       "file": "tests/team-public.cjs",
-      "bytes": 5927,
-      "sha256": "dcbc1e1bbad7a7db8f7bcc95dd397f02e7e2afa1cf54e7112b91e011b9e36b15"
+      "bytes": 6507,
+      "sha256": "020673f2ec11bca374f060203738da8414b9f54afb22893a00cf7c77b34890b9"
     },
     {
       "file": "tests/workspace-merge.cjs",
@@ -17851,6 +17891,11 @@
       "sha256": "2400445c0abe9b7e48d3a73fac8f68efe4eef08a249aca4880a696b9984e660e"
     },
     {
+      "file": "tools/run-public-smoke.py",
+      "bytes": 879,
+      "sha256": "3c9c906c8e832f36ff95918e7b013d2de962123323d269862af1615b36fd2f2b"
+    },
+    {
       "file": "tools/run-regression-groups.mjs",
       "bytes": 1617,
       "sha256": "457cb41ef1f54930c31b8fcb370ad3b924b29c92d9d6a5295b2f9bf394ef7536"
@@ -17877,8 +17922,8 @@
     },
     {
       "file": "tools/verify-team-public.py",
-      "bytes": 2902,
-      "sha256": "2770d00c3e0c4e6a2a7768e08d77149d065360a71b3e91639bf70702d8b45401"
+      "bytes": 2954,
+      "sha256": "29704458a699ab03f040a9faac43baa4a8852a5a310aca4d3c2097d5e0a93cab"
     },
     {
       "file": "tools/verify-workspaces-public.py",

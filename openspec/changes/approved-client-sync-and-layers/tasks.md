@@ -3,4 +3,4 @@
 - [x] Add shared front/back actions and preserve explicit description lines.
 - [x] Fix editor-only geometry shifts and verify actual pixels in both windows.
 - [x] Perform local Gemma first reviews and adjudicate findings.
-- [ ] Publish the runtime, finish broad regression and verify Pages.
+- [x] Publish the runtime, finish broad regression and verify Pages.

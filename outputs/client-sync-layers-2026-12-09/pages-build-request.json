@@ -1,0 +1,22 @@
+{
+  "pages": {
+    "status": "built",
+    "build_type": "legacy",
+    "source": {
+      "branch": "main",
+      "path": "/"
+    }
+  },
+  "before": {
+    "status": "built",
+    "commit": "bc6e81ece0171e554d4bd1c13686bc5b953907f5",
+    "updated_at": "2026-12-09T12:24:22Z",
+    "error": {
+      "message": null
+    }
+  },
+  "requested": {
+    "status": "queued",
+    "url": "https://api.github.com/repositories/1448786725/pages/builds/latest"
+  }
+}
