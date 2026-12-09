@@ -58,7 +58,7 @@
     {
       "file": "client.html",
       "bytes": 3712,
-      "sha256": "0e6ef30f291ef71a134d43a4695703f6d4f18f7d7a84f4343cfdfc415400b5a1"
+      "sha256": "64746495e316f7ee903413540762e00145b9becc6d9b9d6eb593512c7b940709"
     },
     {
       "file": "content/brand-2026-12-01/COPY.md",
@@ -268,7 +268,7 @@
     {
       "file": "docs/handoff/START_HERE.md",
       "bytes": 27014,
-      "sha256": "74a61306d73ea4c82499d9e2dcf12025a0233208011dcf18dd0950103eb54e53"
+      "sha256": "337c332d967cd10dfb88348d701f73076781e7bfa51cd4cb63794ef99ed86354"
     },
     {
       "file": "docs/handoff/verification/deployed-assets-v012.json",
@@ -362,8 +362,8 @@
     },
     {
       "file": "editor-layers.js",
-      "bytes": 1989,
-      "sha256": "d161fed55ebd8611352e43c018d36dd383ff3cdd4b008b4609cb4e0b22877408"
+      "bytes": 2110,
+      "sha256": "45a7d63af470b03522fc87a50e3cf772ae60bdc69a857aac79dcccb0f7bf6b85"
     },
     {
       "file": "editor-media-store.js",
@@ -423,7 +423,7 @@
     {
       "file": "index.html",
       "bytes": 41954,
-      "sha256": "2d04bfce62c8deee095f7d6b6a338f7db7808c1a23034fdc16255a07a537fb70"
+      "sha256": "2c26ad191619f85f23615753987b634581b0efb353ba7d068b6d38f8866547fe"
     },
     {
       "file": "kimi-copy.js",
@@ -2402,8 +2402,8 @@
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/REPORT.md",
-      "bytes": 5822,
-      "sha256": "f810bae27e9b893003665f004570aa5ebf1f2fa70e95b26b21a210539946058f"
+      "bytes": 7118,
+      "sha256": "87737f6731a01ec2d5074978e13741a1b5012d7d07cc66eb981f85094049fbd4"
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/browser/approved-E01.1-client.png",
@@ -2486,6 +2486,11 @@
       "sha256": "e4e42003d941a42aca3e141c57603d4f9c30b184926143974c471b8e00ba08d6"
     },
     {
+      "file": "outputs/client-sync-layers-2026-12-09/browser/living-overflow-before.png",
+      "bytes": 415777,
+      "sha256": "d70cf8d75b7c9caddd329b7b5735540583a4fbe12422468b2fa3b32ae663618d"
+    },
+    {
       "file": "outputs/client-sync-layers-2026-12-09/edge-regression.log",
       "bytes": 1210,
       "sha256": "35cde097f989f7342588fa8bdf9a7f5e5c2d2e59d027920475d5f6a939bc31d6"
@@ -2546,14 +2551,19 @@
       "sha256": "aafd3204f926d889249383b375213ab7c3e96da369103b4aecff4411c086af80"
     },
     {
+      "file": "outputs/client-sync-layers-2026-12-09/layers-patch.log",
+      "bytes": 866,
+      "sha256": "aafd3204f926d889249383b375213ab7c3e96da369103b4aecff4411c086af80"
+    },
+    {
       "file": "outputs/client-sync-layers-2026-12-09/regression-groups.json",
-      "bytes": 1760,
-      "sha256": "241e6f7934c2ab887e6275935728a78435547bbe2b07ee92174ba786d362d55e"
+      "bytes": 3719,
+      "sha256": "2cea34aee7225b7cddabca1944b000c22e49a00ab3bb94b51c229dbdbe2cc4f3"
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/review-adjudication.md",
-      "bytes": 5349,
-      "sha256": "6890796b62ce04c4ce849a5753ef575018baa355c0d16cc096958c7f75834284"
+      "bytes": 6684,
+      "sha256": "03927f99db2226b57e0027c8bead85fa095214002fd63ca1076dcb95b1a214e4"
     },
     {
       "file": "outputs/client-sync-layers-2026-12-09/spec-validation.log",
@@ -2579,6 +2589,11 @@
       "file": "outputs/client-sync-layers-2026-12-09/sync-verification.json",
       "bytes": 1531,
       "sha256": "df43e8320011af5dfde75f061f1703643034f1dec2fa32ad488710f6aad8632d"
+    },
+    {
+      "file": "outputs/client-sync-layers-2026-12-09/visual-audit-rerun.log",
+      "bytes": 300,
+      "sha256": "b70b6cdfa04b6e725da476a030d7761cfc392e9babea892ba6942931362d8fc4"
     },
     {
       "file": "outputs/company-scale-2026-12-03/REPORT.md",
@@ -3583,7 +3598,7 @@
     {
       "file": "outputs/eco-bunino-hugo/static/client.html",
       "bytes": 3712,
-      "sha256": "0e6ef30f291ef71a134d43a4695703f6d4f18f7d7a84f4343cfdfc415400b5a1"
+      "sha256": "64746495e316f7ee903413540762e00145b9becc6d9b9d6eb593512c7b940709"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/deepseek-copy.js",
@@ -3627,8 +3642,8 @@
     },
     {
       "file": "outputs/eco-bunino-hugo/static/editor-layers.js",
-      "bytes": 1989,
-      "sha256": "d161fed55ebd8611352e43c018d36dd383ff3cdd4b008b4609cb4e0b22877408"
+      "bytes": 2110,
+      "sha256": "45a7d63af470b03522fc87a50e3cf772ae60bdc69a857aac79dcccb0f7bf6b85"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/editor-media-store.js",
@@ -3683,7 +3698,7 @@
     {
       "file": "outputs/eco-bunino-hugo/static/index.html",
       "bytes": 41954,
-      "sha256": "2d04bfce62c8deee095f7d6b6a338f7db7808c1a23034fdc16255a07a537fb70"
+      "sha256": "2c26ad191619f85f23615753987b634581b0efb353ba7d068b6d38f8866547fe"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/kimi-copy.js",
@@ -4943,7 +4958,7 @@
     {
       "file": "outputs/eco-bunino-hugo/static/workspaces.html",
       "bytes": 4451,
-      "sha256": "8e291b64b4d190f37429321ea2ac9f970d9e0b12b236fd62e6ab724f8faeb77f"
+      "sha256": "59b018a4d54b826802b93bc87b8f28cddbd6d9f19a842bb1b1413decb4fd7b53"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/workspaces.js",
@@ -17473,12 +17488,12 @@
     {
       "file": "package-lock.json",
       "bytes": 35265,
-      "sha256": "96f279872c814a90a467f11f9b91b6ec0ebe628dca9bd847bff1870761100d7a"
+      "sha256": "ca9a08f813f6242a36a3ee5d9854bc38ad6bf9de57dde373738c7e656aaa4526"
     },
     {
       "file": "package.json",
       "bytes": 1703,
-      "sha256": "3d8a85cdd91a3a7c2c4641060d9c4c6316a68d0518241ffb60b5fe83a5041b8b"
+      "sha256": "727d1954c5dbfeeb76c86e0edd5838728f1e4dd58851023db18abacff1f7c569"
     },
     {
       "file": "presentation-edits.json",
@@ -17733,7 +17748,7 @@
     {
       "file": "tests/team-public.cjs",
       "bytes": 5927,
-      "sha256": "236274c1415d4dcdcca864ac46c535597447754c0cc8e7577ba76ccc7bffb055"
+      "sha256": "dcbc1e1bbad7a7db8f7bcc95dd397f02e7e2afa1cf54e7112b91e011b9e36b15"
     },
     {
       "file": "tests/workspace-merge.cjs",
@@ -17853,7 +17868,7 @@
     {
       "file": "tools/update-transfer-manifest.py",
       "bytes": 1761,
-      "sha256": "3241bcdeb0555547738f879c4ecad2e0efcf5b6a8244969c8e21c47a680c047b"
+      "sha256": "f83059cb3ac4b468e94b7a95d3514ee5159a267093a8f9ee623df8b951b8b515"
     },
     {
       "file": "tools/verify-brand-content.py",
@@ -17862,8 +17877,8 @@
     },
     {
       "file": "tools/verify-team-public.py",
-      "bytes": 2457,
-      "sha256": "62f68348f54e445ee8e495298c95f370a911f19b8d61a1d6c7de39b09611db38"
+      "bytes": 2902,
+      "sha256": "2770d00c3e0c4e6a2a7768e08d77149d065360a71b3e91639bf70702d8b45401"
     },
     {
       "file": "tools/verify-workspaces-public.py",
@@ -17918,7 +17933,7 @@
     {
       "file": "workspaces.html",
       "bytes": 4451,
-      "sha256": "8e291b64b4d190f37429321ea2ac9f970d9e0b12b236fd62e6ab724f8faeb77f"
+      "sha256": "59b018a4d54b826802b93bc87b8f28cddbd6d9f19a842bb1b1413decb4fd7b53"
     },
     {
       "file": "workspaces.js",
@@ -18009,5 +18024,5 @@
   ],
   "note": "No credentials, weights, binaries, caches or installed dependencies copied. Original user Desktop/Downloads source folders are not copied; working media and archived outputs are included.",
   "checksum_note": "Repository files excluding this manifest; UTF-8 text LF normalized, binaries preserved. Runtime, OpenSpec, local Gemma responses, checks and handoff for reliable team editing are included. Deployment evidence: outputs/client-sync-layers-2026-12-09/deployment.json.",
-  "version": "0.31.0"
+  "version": "0.31.1"
 }

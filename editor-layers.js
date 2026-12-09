@@ -20,7 +20,7 @@
     }
   }
   function captions(placements,value){
-    for(const[key,{node}]of placements){node.style.zIndex=rank(value,key);if(getComputedStyle(node).position==='static')node.style.position='relative';}
+    for(const[key,{node}]of placements){node.style.zIndex=rank(value,key);if(!value.positions?.[key]&&(node.matches('.frame-note')||getComputedStyle(node).position==='static'))Object.assign(node.style,{position:'relative',left:'0px',top:'0px',right:'auto',bottom:'auto'});}
   }
   window.PresenterLayers={rank,move,split,captions};
 })();
