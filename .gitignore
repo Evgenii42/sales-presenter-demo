@@ -20,3 +20,6 @@ playwright-report/
 *.dll
 *.log
 *.dtmp
+
+# Local frozen inputs for approved partial synchronization; public report contains SHAs only.
+outputs/client-sync-layers-2026-12-09/*.private.json

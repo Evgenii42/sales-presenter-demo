@@ -1,0 +1,81 @@
+{
+  "checks": [
+    {
+      "name": "Only client fields are replaced",
+      "ok": true
+    },
+    {
+      "name": "Approved caption deletion is propagated",
+      "ok": true
+    },
+    {
+      "name": "Later stages and layout are unchanged",
+      "ok": true
+    },
+    {
+      "name": "Input is not mutated",
+      "ok": true
+    },
+    {
+      "name": "A completed sync is idempotent",
+      "ok": true
+    },
+    {
+      "name": "Partial failure retains a pending receipt: before-patch",
+      "ok": true
+    },
+    {
+      "name": "Resume completes four refs: before-patch",
+      "ok": true
+    },
+    {
+      "name": "Resume never applies a completed ref twice: before-patch",
+      "ok": true
+    },
+    {
+      "name": "All commits are descendants of each original head: before-patch",
+      "ok": true
+    },
+    {
+      "name": "Repeated successful apply writes nothing: before-patch",
+      "ok": true
+    },
+    {
+      "name": "Partial failure retains a pending receipt: after-patch",
+      "ok": true
+    },
+    {
+      "name": "Resume completes four refs: after-patch",
+      "ok": true
+    },
+    {
+      "name": "Resume never applies a completed ref twice: after-patch",
+      "ok": true
+    },
+    {
+      "name": "All commits are descendants of each original head: after-patch",
+      "ok": true
+    },
+    {
+      "name": "Repeated successful apply writes nothing: after-patch",
+      "ok": true
+    },
+    {
+      "name": "Resume completes four refs: none",
+      "ok": true
+    },
+    {
+      "name": "Resume never applies a completed ref twice: none",
+      "ok": true
+    },
+    {
+      "name": "All commits are descendants of each original head: none",
+      "ok": true
+    },
+    {
+      "name": "Repeated successful apply writes nothing: none",
+      "ok": true
+    }
+  ],
+  "noLiveWrites": true
+}

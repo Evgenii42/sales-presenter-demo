@@ -1,0 +1,40 @@
+{
+  "seconds": 33.5,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"findings\": [\n    {\n      \"severity\": \"high\",\n      \"trigger\": \"PresenterLayers.split() execution\",\n      \"actual\": \"wrapper.style.zIndex is set on SVG elements, but SVG elements in the same stacking context as the canvas may not respect z-index unless the parent is a flex/grid container or has a transform.\",\n      \"expected\": \"SVG layers must strictly follow the z-index order in the common stacking context to ensure captions appear above drawings.\",\n      \"test\": \"Verify if .annotation-object-layer SVGs overlap correctly when appended to canvas.parentElement.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"trigger\": \"renderObjects() text rendering\",\n      \"actual\": \"The text element uses `transform: translate(...) scale(1 ${g.width/g.height})`. This non-uniform scaling distorts glyph aspect ratios.\",\n      \"expected\": \"Text should maintain proportional aspect ratios; scaling should be applied to the group or via viewBox, not via non-uniform transform on the text element.\",\n      \"test\": \"Check if text glyphs appear stretched when the canvas aspect ratio differs from the SVG viewBox.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"trigger\": \"PresenterSlideMeta.render() height calculation\",\n      \"actual\": \"frame.style.setProperty('height', ... 'important') uses a calculated 'extra' value that might cause layout shifts if the DOM hasn't finished reflowing.\",\n      \"expected\": \"Layout should be stable; absolute positioning or flexbox should be used to prevent height recalculation jumps.\",\n      \"test\": \"Measure layout shift (CLS) when slide-meta content is toggled in editor mode.\"\n    }\n  ],\n  \"limits\": []\n}\n```",
+          "reasoning_content": "First Model Reviewer Gemma.\nA code snippet containing JavaScript (PresenterLayers, PresenterEditsModel, PresenterSlideMeta) and CSS.\nSynchronize Maria client-side (17 frames) to 4 active copies, preserving manager fields/navigation/sections/code. Source: immutable Git SHA. Plan: read-only, GitHub tree commit (parent=frozen head, PATCH force:false). No atomic transaction. Author bases sync with same slice.\nCheck for specific defects, race conditions, data loss, incorrect scope.\n        *   *Editor layers:* Settings in `overlay-layer-*` fields, separate SVG for each drawing, HTML captions in common stacking context (after removing `container-type`), per-role CSS must not change order.\n        *   *Placeholders:* Absolute, no layout shift.\n        *   *Drawing surface:* `pointer-events: none`.\n        *   *Constraint:* Do not demand unvalidated properties outside `schemaVersion2`.\n        *   *Output Format:* Completed JSON, max 4 findings, max 60 words per finding.\n        *   *Output Schema:* `{findings:[{severity,trigger,actual,expected,test}],limits:[]}`.\n\n    *   *PresenterLayers (Client-side rendering logic):*\n        *   `rank` function: Uses `overlay-layer-*` fields.\n        *   `move` function: Manipulates `overlay-layer-*` fields.\n        *   `split` function: Creates SVG wrappers for each group.\n        *   `captions` function: Sets `zIndex` on nodes.\n        *   *Observation:* `split` uses `canvas.parentElement.append(wrapper)`. This places SVGs in the same stacking context as the canvas/frame.\n        *   *Observation:* `canvas.classList.add('annotation-hit-surface')` and `canvas.setAttribute('aria-hidden','true')`.\n        *   *Observation:* `annotation-object-layer` has `pointer-events: none`.\n        *   *Observation:* `annotation-hit-surface` has `pointer-events: none` by default, but `editor-on:not([data-editor-tool=select])` makes it `pointer-events: auto`. Wait, the requirement says \"drawing surface pointer-events:none in select/move\".\n        *   *CSS Check:* `.annotation-hit-surface { pointer-events: none; }`. `.editor-on[data-editor-tool=select] .annotation-hit-surface { pointer-events: none; }`. This matches the requirement.\n\n    *   *PresenterEditsModel (Validation logic):*\n        *   `validateRecord`: Validates `overlay-layer-` keys.\n        *   `validateDoc`: Validates `scenes`, `layout`, `assets`.\n        *   *Observation:* `validateRecord` checks `overlay-layer-` regex: `/^overlay-layer-(?:(?:object|caption):[A-Za-z0-9_.:-]{1,80}|card-[0-9])$/`. This looks correct for the schema.\n        *   *Observation:* `validateDoc` checks `layout` order.\n\n    *   *PresenterSlideMeta (UI/Metadata logic):*\n        *   `render`: Adjusts `--slide-meta-height` and `frame.style.height`.\n        *   *Observation:* `frame.style.setProperty('height', Math.max(180, height-extra)+'px','important')`. This is a potential issue if `height` is not a valid number or if `extra` is calculated incorrectly, but it's standard DOM manipulation.\n\n    *   *Requirement: \"HTML captions in common stacking context after removing container-type\"*\n        *   CSS: `.presentation-canvas .scene-frame { container-type: normal; }`. This \"removes\" the container-type (resets it to normal).\n        *   CSS: `.annotation-object-layer` and `.annotation-hit-surface` are siblings/children in the same context.\n        *   *Potential Defect:* In `renderObjects`, `canvas.replaceChildren(...children)` is called. `children` contains `group` elements which are `<g>` tags inside the SVG. But `split` creates `wrapper` (SVG) elements and appends them to `canvas.parentElement`.\n        *   *Wait:* `split` function: `wrapper.style.zIndex=rank(value,'object:'+group.dataset.object); wrapper.append(group); canvas.parentElement.append(wrapper);`.\n        *   *Issue:* `canvas.parentElement.append(wrapper)` puts the SVG layers *after* the canvas in the DOM"
+        }
+      }
+    ],
+    "created": 1796818624,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1422,
+      "prompt_tokens": 11833,
+      "total_tokens": 13255,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-SNRHTsG8OLlutosSzKU39I0oIkTfwnIM",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 11833,
+      "prompt_ms": 3323.302,
+      "prompt_per_token_ms": 0.2808503338122201,
+      "prompt_per_second": 3560.615315731161,
+      "predicted_n": 1422,
+      "predicted_ms": 23926.122,
+      "predicted_per_token_ms": 16.837524278676987,
+      "predicted_per_second": 59.39115415360668
+    }
+  }
+}

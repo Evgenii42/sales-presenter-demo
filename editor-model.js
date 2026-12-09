@@ -9,6 +9,7 @@
     for (const [key,value] of Object.entries(input.fields||{})) {
       if (!/^[a-zA-Z0-9_.:-]{1,120}$/.test(key)||['__proto__','constructor','prototype'].includes(key)) throw Error('Некорректный идентификатор текста.');
       out.fields[key]=textValue(value);
+      if(key.startsWith('overlay-layer-')&&(!/^overlay-layer-(?:(?:object|caption):[A-Za-z0-9_.:-]{1,80}|card-[0-9])$/.test(key)||!/^\d{1,5}$/.test(value)||Number(value)<1||Number(value)>10000))throw Error('Некорректный слой объекта.');
     }
     if(input.positions!==undefined){
       if(!input.positions||typeof input.positions!=='object'||Array.isArray(input.positions)||Object.keys(input.positions).length>50)throw Error('Некорректные позиции плашек.');

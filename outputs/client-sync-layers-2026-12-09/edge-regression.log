@@ -1,0 +1,61 @@
+{
+  "passed": 11,
+  "checks": [
+    {
+      "name": "Text glyphs have equal screen scale",
+      "ok": true,
+      "details": {
+        "x": 0.7360000133514404,
+        "y": 0.7360000425974533
+      }
+    },
+    {
+      "name": "Resize changes text font size",
+      "ok": true
+    },
+    {
+      "name": "Zero captions removes all pills",
+      "ok": true
+    },
+    {
+      "name": "Can add after zero captions",
+      "ok": true
+    },
+    {
+      "name": "Manager label edit is scoped to slide",
+      "ok": true
+    },
+    {
+      "name": "Scoped manager label restored on return",
+      "ok": true
+    },
+    {
+      "name": "Undo global text after changing slide",
+      "ok": true
+    },
+    {
+      "name": "Missing object ID is rejected without crashing",
+      "ok": true
+    },
+    {
+      "name": "New publication becomes the new draft baseline",
+      "ok": true,
+      "details": {
+        "fields": {
+          "title": "Чужая правка"
+        },
+        "objects": [],
+        "images": {}
+      }
+    },
+    {
+      "name": "Shifted legacy caption remains editable",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}

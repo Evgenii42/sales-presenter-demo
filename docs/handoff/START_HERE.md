@@ -1,5 +1,7 @@
 # Продолжение работы на другой машине
 
+v0.31.0: клиентская часть Марии синхронизирована между 4 refs, описания поддерживают строки, стрелки и плашки имеют общие front/back слои. OpenSpec `approved-client-sync-and-layers`, отчет `outputs/client-sync-layers-2026-12-09/REPORT.md`.
+
 v0.30.0: пустой верхний блок с иконками доступен для всех слайдов через редактор, плашки сохраняют явные переносы строк. OpenSpec `slide-header-metadata`.
 
 v0.29.0: кнопка «Ветка и история» в редакторе показывает коммиты содержания, восстанавливает выбранный снимок новым коммитом и создает отдельную рабочую копию от него. [Проверки](../../outputs/editor-history-2026-12-07/REPORT.md), OpenSpec `editor-commit-history`.
@@ -8,7 +10,7 @@ v0.28.3: создание редактора запрашивает токен �
 
 v0.28.2: шаблонные редакторы убраны из активного списка, создание именных копий работает с одним итогом; добавлен отступ кнопки регистрации. [Проверки](../../outputs/editor-onboarding-2026-12-07/REPORT.md).
 
-Текущая версия **v0.30.0**: отдельные ветки авторов, расширяемый реестр, проверяемый выпуск с квитанциями, защита main и полное восстановление новых черновиков с WebM. [Инструкция](../../WORKSPACES.md), [отчет и проверки](../../outputs/reliable-team-editing-2026-12-05/REPORT.md). OpenSpec: `reliable-team-editing`. Сохранять root JSON, workspaces/, workspace-registry.json, team-state.json, team/ и media/editor/. Первое ревью всегда локальная Gemma; Together AI отключен.
+Текущая версия **v0.31.0**: отдельные ветки авторов, расширяемый реестр, проверяемый выпуск с квитанциями, защита main и полное восстановление новых черновиков с WebM. [Инструкция](../../WORKSPACES.md), [отчет и проверки](../../outputs/reliable-team-editing-2026-12-05/REPORT.md). OpenSpec: `reliable-team-editing`. Сохранять root JSON, workspaces/, workspace-registry.json, team-state.json, team/ и media/editor/. Первое ревью всегда локальная Gemma; Together AI отключен.
 
 
 v0.26: завершены этапы 6–10. Читать content/brand-2026-12-01/STAGES_6_10.md, OpenSpec stages-six-to-ten и outputs/stages-six-to-ten-2026-12-03/REPORT.md. Этап 9 остается линейным подбором, его обычное меню не заменять графом без настройки редактора.
@@ -23,7 +25,7 @@ v0.24.1 исправляет вход в добавленные ветки, вк
 
 Исходный импорт готовился на корпоративном ПК без Node.js и моделей. На подготовленном ПК выполнены build, строгий OpenSpec, полный npm test и локальное ревью Gemma. На новой машине зависимости и доступ к Gemma настраиваются отдельно. Together AI остается отключен.
 
-Прототип: https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.30.0
+Прототип: https://evgenii42.github.io/sales-presenter-demo/?demo=1&v=0.31.0
 
 ## Первые действия
 

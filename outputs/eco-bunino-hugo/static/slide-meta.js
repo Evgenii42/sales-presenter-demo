@@ -87,8 +87,8 @@
     if(editing){const button=document.createElement('button');button.type='button';button.className='slide-meta-edit';button.textContent=hasContent?'Иконки и подписи · изменить':'+ Верхний блок: иконки и подписи';button.onclick=open;node.append(button);}
     // Keep the shared 1200x1000 canvas: added header consumes image height, not slide height.
     const canvas=heading.closest('.presentation-canvas'),frame=stage.querySelector('.scene-frame');
-    if(canvas){canvas.style.setProperty('--slide-meta-height',(hasContent||editing?node.offsetHeight+12:0)+'px');canvas.classList.toggle('has-slide-meta',hasContent||editing);}
-    if(canvas&&frame){frame.style.removeProperty('height');if(hasContent||editing){const height=parseFloat(getComputedStyle(frame).height),extra=node.offsetHeight+12;frame.style.setProperty('height',Math.max(180,height-extra)+'px','important');}}
+    if(canvas){canvas.style.setProperty('--slide-meta-height',(hasContent?node.offsetHeight+12:0)+'px');canvas.classList.toggle('has-slide-meta',hasContent);}
+    if(canvas&&frame){frame.style.removeProperty('height');if(hasContent){const height=parseFloat(getComputedStyle(frame).height),extra=node.offsetHeight+12;frame.style.setProperty('height',Math.max(180,height-extra)+'px','important');}}
   }
   function edit({modal,element,fields,save}){
     const value=read(fields);let rows,title,location;

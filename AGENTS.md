@@ -58,3 +58,7 @@ editor-publish-feedback.js показывает реальные check/media/PUT
 ## Верхний блок с иконками, v0.30
 
 PresenterSlideMeta вызывается для каждого record() в reconcile; placeholder доступен только в редакторе, пустые строки скрыты клиенту. Не заполнять header автоматически фактами проекта: пользователь запросил только механизм. Данные в fields префикса slide-meta-, стабильные UUID строк и порядок, фиксированная SVG allowlist. Не перезаписывать sibling fields. На кадрах разных ответов свои записи. Плашки сохраняют Shift+Enter через innerText и pre-wrap; диалог поясняет разницу Enter/Shift+Enter. OpenSpec slide-header-metadata, отчет outputs/slide-meta-2026-12-09/REPORT.md.
+
+## Согласованный клиентский контент и слои, v0.31
+
+По запросу пользователя source marial 1d2cf7b синхронизирован в 4 активных refs до U07/E01.1, 17 frame records и 8 медиа. Manager/nav/layout/later records сохранены. API-квитанция и проверки в outputs/client-sync-layers-2026-12-09; private план исключен из Git. Не повторять старый план поверх новых правок. Порядок слоев в fields overlay-layer-*, отдельные соседние SVG для объектов, HTML-плашки в общем stacking context. Не хранить настройку только в новом свойстве record: старый валидатор его потеряет. Пустые редакторские placeholders не участвуют в геометрии общей композиции. Служебная SVG-поверхность принимает указатель только при рисовании, не в режиме перестановки блоков. Описания pre-wrap. OpenSpec approved-client-sync-and-layers. Первый ревьюер Gemma, Together отключен.

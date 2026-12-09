@@ -1,0 +1,6 @@
+- [x] Inspect frozen Maria content and plan a client-only synchronization.
+- [x] Run offline sync and lost-acknowledgment regressions, apply and verify all four refs.
+- [x] Add shared front/back actions and preserve explicit description lines.
+- [x] Fix editor-only geometry shifts and verify actual pixels in both windows.
+- [x] Perform local Gemma first reviews and adjudicate findings.
+- [ ] Publish the runtime, finish broad regression and verify Pages.

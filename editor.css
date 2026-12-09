@@ -84,3 +84,20 @@
 .slide-meta-icon-picker select{flex:1;min-width:0}
 .slide-meta-icon-preview{display:grid;place-items:center;flex:none;width:36px;height:36px;border-radius:10px;background:#edf6ff;color:#0085ff}
 .slide-meta-icon-preview svg{width:24px;height:24px}
+
+/* Description paragraphs preserve author-specified lines in the shared composition. */
+.scene-intro,[data-scene-context],.company-intro,.company-evidence-copy p{white-space:pre-wrap}
+/* Captions and per-object SVGs share a stack; editor mode never changes that order. */
+.presentation-canvas .scene-frame{container-type:normal}
+.presentation-canvas .frame-notes,.editor-on .presentation-canvas .frame-notes,.presentation-canvas .company-evidence-visual .frame-notes{z-index:auto!important}
+.annotation-hit-surface{z-index:10001!important;pointer-events:none}
+.annotation-object-layer{pointer-events:none!important}
+.editor-on[data-editor-tool=select] .annotation-hit-surface{pointer-events:none}
+.editor-on:not([data-editor-tool=select]) .annotation-hit-surface{pointer-events:auto}
+.editor-on[data-editor-tool=move] .annotation-hit-surface{pointer-events:none}
+.editor-on:not([data-editor-tool=select]) .annotation-object-layer [data-object]{pointer-events:none}
+.editor-on[data-editor-tool=select] .annotation-object-layer [data-object]{pointer-events:all}
+.editor-on .presentation-canvas .slide-meta.is-empty{position:absolute;top:0;left:0;min-height:0;margin:0}
+.editor-on .presentation-canvas .slide-meta.is-empty .slide-meta-edit{margin:0}
+.editor-on .presentation-canvas :is(.scene-intro,[data-scene-context]):empty{height:0;min-height:0;margin:0;position:relative}
+.editor-on .presentation-canvas :is(.scene-intro,[data-scene-context]):empty::before{position:absolute;top:0;left:0}
