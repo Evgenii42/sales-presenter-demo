@@ -2,4 +2,4 @@
 - [x] Add same-workspace raw and deployed fallback without changing documents or write guards.
 - [x] Verify approved content, headers and arrows in both roles; reject stale writes.
 - [x] Perform local Gemma first review and adjudicate findings.
-- [ ] Publish and verify the actual public author copy.
+- [x] Publish and verify the actual public author copy.

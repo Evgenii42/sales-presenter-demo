@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "name": "final: actual public overlays survive API failure",
+      "ok": true,
+      "state": {
+        "version": "0.31.2",
+        "title": "Эко Бунино – Москва с лесом по соседству",
+        "arrows": 4,
+        "header": "Новомосковская25 минут пешкомМосковская регистрацияЛес – с трех сторонГотовый квартал для жизни",
+        "source": "raw"
+      }
+    },
+    {
+      "name": "final: public client overlays are present",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz: actual public overlays survive API failure",
+      "ok": true,
+      "state": {
+        "version": "0.31.2",
+        "title": "Эко Бунино – Москва с лесом по соседству",
+        "arrows": 4,
+        "header": "Новомосковская25 минут пешкомМосковская регистрацияЛес – с трех сторонГотовый квартал для жизни",
+        "source": "raw"
+      }
+    },
+    {
+      "name": "evgeniiz: public client overlays are present",
+      "ok": true
+    },
+    {
+      "name": "nikitas: actual public overlays survive API failure",
+      "ok": true,
+      "state": {
+        "version": "0.31.2",
+        "title": "Эко Бунино – Москва с лесом по соседству",
+        "arrows": 4,
+        "header": "Новомосковская25 минут пешкомМосковская регистрацияЛес – с трех сторонГотовый квартал для жизни",
+        "source": "raw"
+      }
+    },
+    {
+      "name": "nikitas: public client overlays are present",
+      "ok": true
+    },
+    {
+      "name": "marial: actual public overlays survive API failure",
+      "ok": true,
+      "state": {
+        "version": "0.31.2",
+        "title": "Эко Бунино – Москва с лесом по соседству",
+        "arrows": 4,
+        "header": "Новомосковская25 минут пешкомМосковская регистрацияЛес – с трех сторонГотовый квартал для жизни",
+        "source": "raw"
+      }
+    },
+    {
+      "name": "marial: public client overlays are present",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

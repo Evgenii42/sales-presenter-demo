@@ -1643,7 +1643,7 @@
     {
       "file": "openspec/changes/author-publication-read-fallback/tasks.md",
       "bytes": 366,
-      "sha256": "7db4f2bd61c52045d5f67d58ba06dcad43676ddd874caf38540073a1a37b4f70"
+      "sha256": "33d7fc0fcaf44962eb3f435bf8a352769c943dbe01fe9ebb961582fab09cd725"
     },
     {
       "file": "openspec/changes/authored-branch-entry/design.md",
@@ -16002,8 +16002,8 @@
     },
     {
       "file": "outputs/publication-read-fallback-2026-12-09/REPORT.md",
-      "bytes": 4339,
-      "sha256": "bda6cba2a36f3a1b0432e16100ae197ce40d51ef4adc6d83872bba56504067d3"
+      "bytes": 6194,
+      "sha256": "e8a0d420e0d4b4b9ce2ad2544f698658b0b544267e7a70311b61edbce748f739"
     },
     {
       "file": "outputs/publication-read-fallback-2026-12-09/arrow-back-manager.png",
@@ -16019,6 +16019,11 @@
       "file": "outputs/publication-read-fallback-2026-12-09/checks.json",
       "bytes": 2243,
       "sha256": "27088a8ae92f7818ed864ebc070cef89eb2b51ebb0c517940db1e4ec5daab339"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/deployment.json",
+      "bytes": 5111,
+      "sha256": "ef8d0ed36487d54e245a3bd29df1467c1f2a19d809e45e5d55952f910b3cee11"
     },
     {
       "file": "outputs/publication-read-fallback-2026-12-09/front-debug-manager.png",
@@ -16054,6 +16059,21 @@
       "file": "outputs/publication-read-fallback-2026-12-09/maria-manager.png",
       "bytes": 604100,
       "sha256": "6f82f45ea7fc70cba36c2a5547e6f7dae0298a24a47e271edf365ac7e1d64aed"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/public-checks.json",
+      "bytes": 2445,
+      "sha256": "85e94966fe29dfca2df6283ff34265e8d29244aea5569e26a416ac0dbe48f886"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/public-maria-client.png",
+      "bytes": 581783,
+      "sha256": "07def0a8d2c7a8af35d482ca85f0e84259a1614a278cc02aa38cd9081e09759a"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/public-maria-manager.png",
+      "bytes": 604065,
+      "sha256": "45b8010b235ad5dc022a3c08642a6f31904592cca1b97f1947ca6e937996754b"
     },
     {
       "file": "outputs/publication-read-fallback-2026-12-09/verification-summary.json",
@@ -18017,8 +18037,8 @@
     },
     {
       "file": "tools/verify-team-public.py",
-      "bytes": 2954,
-      "sha256": "29704458a699ab03f040a9faac43baa4a8852a5a310aca4d3c2097d5e0a93cab"
+      "bytes": 3230,
+      "sha256": "b3ad9c4a20e3de6ee0ec37c77fc7fb44f2d1a04beae4a24be2521375b723e391"
     },
     {
       "file": "tools/verify-workspaces-public.py",
