@@ -17,8 +17,8 @@
     },
     {
       "file": "AGENTS.md",
-      "bytes": 18870,
-      "sha256": "ecbedbfcacd18d6c93edf515f761362a93334192d487793264b696eddce1a8de"
+      "bytes": 19549,
+      "sha256": "b3c90de79d246ed079301fc03c541f2d3c07b6e3c9b9cceed9dd311090e92838"
     },
     {
       "file": "EDITOR.md",
@@ -58,7 +58,7 @@
     {
       "file": "client.html",
       "bytes": 3712,
-      "sha256": "64746495e316f7ee903413540762e00145b9becc6d9b9d6eb593512c7b940709"
+      "sha256": "cec17dcf6e3020143cc55a7e6b7212b89a2e83d49d90cac5d7beca22c6d7846b"
     },
     {
       "file": "content/brand-2026-12-01/COPY.md",
@@ -267,8 +267,8 @@
     },
     {
       "file": "docs/handoff/START_HERE.md",
-      "bytes": 27014,
-      "sha256": "337c332d967cd10dfb88348d701f73076781e7bfa51cd4cb63794ef99ed86354"
+      "bytes": 27414,
+      "sha256": "c86c8047ca33eb74869580481f63c88fd428ce9d94bf73a1af8e931c4783a319"
     },
     {
       "file": "docs/handoff/verification/deployed-assets-v012.json",
@@ -397,8 +397,8 @@
     },
     {
       "file": "editor.js",
-      "bytes": 89277,
-      "sha256": "ac33e146f7ebf4f89d4d3cd43a29d6da4ce1efb883b1be31ac13544a74ea256c"
+      "bytes": 90272,
+      "sha256": "b635629a19ff294a6fb0e663b0dc220452aa0be97301c8e5d908cb8656297ffa"
     },
     {
       "file": "favicon.svg",
@@ -423,7 +423,7 @@
     {
       "file": "index.html",
       "bytes": 41954,
-      "sha256": "2c26ad191619f85f23615753987b634581b0efb353ba7d068b6d38f8866547fe"
+      "sha256": "3c1090dcc519e86c6919cdd6404892f732e72d4e307db9fa7477ad8e2e8e4790"
     },
     {
       "file": "kimi-copy.js",
@@ -1624,6 +1624,26 @@
       "file": "openspec/changes/approved-client-sync-and-layers/tasks.md",
       "bytes": 458,
       "sha256": "af343405a1bfd55bc89e5fa4853fdddcea92a6dede5b8bf49f58acbaf6a35678"
+    },
+    {
+      "file": "openspec/changes/author-publication-read-fallback/design.md",
+      "bytes": 867,
+      "sha256": "4968249193e807bbd8508575d4b34f40290bdf8941f071bef87b7e23195cf40a"
+    },
+    {
+      "file": "openspec/changes/author-publication-read-fallback/proposal.md",
+      "bytes": 447,
+      "sha256": "930fa3efac8a4fdd852e0fe7c29b21f30bc131d3b0926feb593ff95e71ce9619"
+    },
+    {
+      "file": "openspec/changes/author-publication-read-fallback/specs/prototype-editor/spec.md",
+      "bytes": 1047,
+      "sha256": "408df98c5d042c6704e3d6f943dc1ce152f97c55b9756981f9698a470f9961f5"
+    },
+    {
+      "file": "openspec/changes/author-publication-read-fallback/tasks.md",
+      "bytes": 366,
+      "sha256": "7db4f2bd61c52045d5f67d58ba06dcad43676ddd874caf38540073a1a37b4f70"
     },
     {
       "file": "openspec/changes/authored-branch-entry/design.md",
@@ -3638,7 +3658,7 @@
     {
       "file": "outputs/eco-bunino-hugo/static/client.html",
       "bytes": 3712,
-      "sha256": "64746495e316f7ee903413540762e00145b9becc6d9b9d6eb593512c7b940709"
+      "sha256": "cec17dcf6e3020143cc55a7e6b7212b89a2e83d49d90cac5d7beca22c6d7846b"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/deepseek-copy.js",
@@ -3717,8 +3737,8 @@
     },
     {
       "file": "outputs/eco-bunino-hugo/static/editor.js",
-      "bytes": 89277,
-      "sha256": "ac33e146f7ebf4f89d4d3cd43a29d6da4ce1efb883b1be31ac13544a74ea256c"
+      "bytes": 90272,
+      "sha256": "b635629a19ff294a6fb0e663b0dc220452aa0be97301c8e5d908cb8656297ffa"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/favicon.svg",
@@ -3738,7 +3758,7 @@
     {
       "file": "outputs/eco-bunino-hugo/static/index.html",
       "bytes": 41954,
-      "sha256": "2c26ad191619f85f23615753987b634581b0efb353ba7d068b6d38f8866547fe"
+      "sha256": "3c1090dcc519e86c6919cdd6404892f732e72d4e307db9fa7477ad8e2e8e4790"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/kimi-copy.js",
@@ -4998,7 +5018,7 @@
     {
       "file": "outputs/eco-bunino-hugo/static/workspaces.html",
       "bytes": 4451,
-      "sha256": "59b018a4d54b826802b93bc87b8f28cddbd6d9f19a842bb1b1413decb4fd7b53"
+      "sha256": "4c67abeffd665b6ca2ce8e425f4c349cfb0c2fb5ccd0f7a1f0946114aaec4811"
     },
     {
       "file": "outputs/eco-bunino-hugo/static/workspaces.js",
@@ -15981,6 +16001,66 @@
       "sha256": "9b93b468b72a448665bf794b714d6035060d1774df0713e24cc05888ccfef316"
     },
     {
+      "file": "outputs/publication-read-fallback-2026-12-09/REPORT.md",
+      "bytes": 4339,
+      "sha256": "bda6cba2a36f3a1b0432e16100ae197ce40d51ef4adc6d83872bba56504067d3"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/arrow-back-manager.png",
+      "bytes": 113165,
+      "sha256": "e71a0f626cc349028264754055cf1f25c88b439dac90c099142c49763debad96"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/arrow-front-manager.png",
+      "bytes": 111170,
+      "sha256": "c49197c4125872082fc19902945bd5229f9128695bbf4babf8a2ca927bf902bb"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/checks.json",
+      "bytes": 2243,
+      "sha256": "27088a8ae92f7818ed864ebc070cef89eb2b51ebb0c517940db1e4ec5daab339"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/front-debug-manager.png",
+      "bytes": 111170,
+      "sha256": "c49197c4125872082fc19902945bd5229f9128695bbf4babf8a2ca927bf902bb"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/gemma-initial-truncated.json",
+      "bytes": 5633,
+      "sha256": "7cbcd464bd3b341519f61c5eeb07e455dfbbb6d6d666cd17d2d82cdd7aedb21c"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/gemma.json",
+      "bytes": 7250,
+      "sha256": "e25b08c2d0e143d21add09b437e9d25b76e40d55576391cd1ea9191e49e8dae2"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/gemma.prompt.txt",
+      "bytes": 6506,
+      "sha256": "6a3306fd1421e85ffeca38bdc1785987ed8d5d0e29dc568606ce03ef755a2a62"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/initial-partial-checks.json",
+      "bytes": 2060,
+      "sha256": "c986a5faada524503310bae7922d43f7a793d24b35060a406232379b9fdf9eb6"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/maria-client.png",
+      "bytes": 1210636,
+      "sha256": "551823c67abbac7a050bbc1f6017b082bdd686e3ce73bef0a3716d2f5338463f"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/maria-manager.png",
+      "bytes": 604100,
+      "sha256": "6f82f45ea7fc70cba36c2a5547e6f7dae0298a24a47e271edf365ac7e1d64aed"
+    },
+    {
+      "file": "outputs/publication-read-fallback-2026-12-09/verification-summary.json",
+      "bytes": 273,
+      "sha256": "b8d400fbc5600aae45dfd0e83a6d1d6f85551dd58509d11a4f6804251afc9dd0"
+    },
+    {
       "file": "outputs/reliable-team-editing-2026-12-05/REPORT.md",
       "bytes": 11334,
       "sha256": "d85f9d92100e5597b81ef0a2e67009abfc5eb0dbddb6e5bf3dd51155da6e13e9"
@@ -17528,12 +17608,12 @@
     {
       "file": "package-lock.json",
       "bytes": 35265,
-      "sha256": "ca9a08f813f6242a36a3ee5d9854bc38ad6bf9de57dde373738c7e656aaa4526"
+      "sha256": "8bb82e830018e2ae9689d9d27dcf25c9e672ab62fd0e177eff19d5916ef57d49"
     },
     {
       "file": "package.json",
-      "bytes": 1703,
-      "sha256": "727d1954c5dbfeeb76c86e0edd5838728f1e4dd58851023db18abacff1f7c569"
+      "bytes": 1747,
+      "sha256": "dde4e3808bc7dd5242f145cfb95cf0e2bda7a51b96c5af90b86f928ec442bd89"
     },
     {
       "file": "presentation-edits.json",
@@ -17726,6 +17806,11 @@
       "sha256": "1b6ec8aac46ded0b3528896c99c99ff6d5f0cb3c18c1bedde73aeff4739c8f37"
     },
     {
+      "file": "tests/public-author-overlays.cjs",
+      "bytes": 2637,
+      "sha256": "fdf9512dd72e70c938f218e3047a4748dc8fa7bc4b9e4bbb9e0e4fdaa4a9d641"
+    },
+    {
       "file": "tests/publication-feedback.cjs",
       "bytes": 7436,
       "sha256": "f586de664ec035ff74f39987b71b53e5ce64f764f9a3737a46c39a641599e700"
@@ -17734,6 +17819,11 @@
       "file": "tests/publication-helpers.cjs",
       "bytes": 289,
       "sha256": "9660ea3919dec6226648d66ab086214d762b38f2eccf2b76a65e6c722c01fb29"
+    },
+    {
+      "file": "tests/publication-read-fallback.cjs",
+      "bytes": 6616,
+      "sha256": "67d278d0e1363e2da70c85c73cc896340da8b32519de9ee597de9912fa0a3088"
     },
     {
       "file": "tests/recovery-regression.cjs",
@@ -17876,6 +17966,11 @@
       "sha256": "1e4dd56a5289fd9bec5190b34dcca3a56aa659dbf79850b88cf549bf097b7b30"
     },
     {
+      "file": "tools/review-publication-read-fallback.py",
+      "bytes": 2427,
+      "sha256": "6de524315f764db62b20fa15eb2dbbce667b94c36cad2db122c606025c60f83a"
+    },
+    {
       "file": "tools/review-reliable-team.py",
       "bytes": 3034,
       "sha256": "2753d18ee227b7c64935dd3d331a5541f0b0c05fd4641c16d05b8b0251da3c95"
@@ -17912,8 +18007,8 @@
     },
     {
       "file": "tools/update-transfer-manifest.py",
-      "bytes": 1761,
-      "sha256": "f83059cb3ac4b468e94b7a95d3514ee5159a267093a8f9ee623df8b951b8b515"
+      "bytes": 1768,
+      "sha256": "15feb722fecdce131ae1137be6a70285eef4d43b6b0959dde6c9b44e7d6f9207"
     },
     {
       "file": "tools/verify-brand-content.py",
@@ -17978,7 +18073,7 @@
     {
       "file": "workspaces.html",
       "bytes": 4451,
-      "sha256": "59b018a4d54b826802b93bc87b8f28cddbd6d9f19a842bb1b1413decb4fd7b53"
+      "sha256": "4c67abeffd665b6ca2ce8e425f4c349cfb0c2fb5ccd0f7a1f0946114aaec4811"
     },
     {
       "file": "workspaces.js",
@@ -18068,6 +18163,6 @@
     "public"
   ],
   "note": "No credentials, weights, binaries, caches or installed dependencies copied. Original user Desktop/Downloads source folders are not copied; working media and archived outputs are included.",
-  "checksum_note": "Repository files excluding this manifest; UTF-8 text LF normalized, binaries preserved. Runtime, OpenSpec, local Gemma responses, checks and handoff for reliable team editing are included. Deployment evidence: outputs/client-sync-layers-2026-12-09/deployment.json.",
-  "version": "0.31.1"
+  "checksum_note": "Repository files excluding this manifest; UTF-8 text LF normalized, binaries preserved. Runtime, OpenSpec, local Gemma responses, checks and handoff for reliable team editing are included. Deployment evidence: outputs/publication-read-fallback-2026-12-09/deployment.json.",
+  "version": "0.31.2"
 }

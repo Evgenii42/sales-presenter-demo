@@ -25,7 +25,7 @@ for file in files:
         pass
     entries.append({'file':file,'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest()})
 data['files']=entries
-data['version']='0.31.1'
-data['checksum_note']='Repository files excluding this manifest; UTF-8 text LF normalized, binaries preserved. Runtime, OpenSpec, local Gemma responses, checks and handoff for reliable team editing are included. Deployment evidence: outputs/client-sync-layers-2026-12-09/deployment.json.'
+data['version']='0.31.2'
+data['checksum_note']='Repository files excluding this manifest; UTF-8 text LF normalized, binaries preserved. Runtime, OpenSpec, local Gemma responses, checks and handoff for reliable team editing are included. Deployment evidence: outputs/publication-read-fallback-2026-12-09/deployment.json.'
 manifest.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(json.dumps({'files':len(entries),'version':data['version']}))

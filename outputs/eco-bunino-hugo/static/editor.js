@@ -694,16 +694,31 @@
       const local=await fetch(`${workspace.path}?v=${showRelease}`,{cache:'no-store'});
       if(!local.ok&&workspace.ref==='main')throw Error('Нет опубликованной презентации.');
       let doc=local.ok?await local.json():emptyDoc();
+      let publicationSource='site';
       if(!local.headers.get('X-Presenter-Test-Fixture')&&!( !isManager&&remotePreview)){
         try{
           const readHeaders={Accept:'application/vnd.github+json',...(readToken?{Authorization:'Bearer '+readToken}:{})};
-          if(workspace.ref!=='main'){const refResponse=await fetch(workspace.apiRoot+'/git/ref/heads/'+workspace.ref,{cache:'no-store',headers:readHeaders});if(!refResponse.ok)throw Error('GitHub не отдал рабочую ветку ('+refResponse.status+'). При входе можно указать токен для загрузки.');workspace.mediaRef=(await refResponse.json()).object.sha;}
-          const response=await fetch(workspace.apiPath+'?ref='+encodeURIComponent(workspace.mediaRef||workspace.ref),{cache:'no-store',headers:readHeaders});
-          if(response.ok){const file=await response.json();const bytes=Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0));doc=JSON.parse(new TextDecoder().decode(bytes));}
-          else {if(workspace.ref!=='main')throw Error('Не удалось загрузить авторскую копию.');report('Показана версия сайта. GitHub временно не отдал более свежую публикацию.');}
-        }catch(error){if(workspace.ref!=='main')throw error;report('Показана сохраненная версия сайта.');}
+          let mediaRef=workspace.ref;
+          if(workspace.ref!=='main'){const refResponse=await fetch(workspace.apiRoot+'/git/ref/heads/'+workspace.ref,{cache:'no-store',headers:readHeaders,signal:AbortSignal.timeout(10000)});if(!refResponse.ok)throw Error('GitHub не отдал рабочую ветку ('+refResponse.status+').');mediaRef=(await refResponse.json()).object.sha;}
+          const response=await fetch(workspace.apiPath+'?ref='+encodeURIComponent(mediaRef),{cache:'no-store',headers:readHeaders,signal:AbortSignal.timeout(10000)});
+          if(!response.ok)throw Error('GitHub не отдал публикацию ('+response.status+').');
+          const file=await response.json(),bytes=Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0));
+          doc=validateDoc(JSON.parse(new TextDecoder().decode(bytes)));workspace.mediaRef=mediaRef;publicationSource='github';
+        }catch(error){
+          // Public raw reads do not share the anonymous Contents API limit. Never send a token here.
+          try{
+            const raw=await fetch('https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+workspace.ref+'/'+workspace.path+'?v='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(10000)});
+            if(!raw.ok)throw Error('Снимок ветки недоступен.');
+            doc=validateDoc(await raw.json());workspace.mediaRef=workspace.ref;publicationSource='raw';
+          }catch{
+            if(!local.ok)throw Error('Не удалось загрузить рабочую копию. Повторите позже или укажите токен при входе.');
+            // This is the deployed snapshot of THIS workspace, never the final or an empty template.
+            workspace.mediaRef='main';report('Показан сохраненный снимок этой рабочей копии с сайта. При публикации проверим актуальную ветку GitHub.');
+          }
+        }
       }
       const next=imageTools.ingest(validateDoc(doc),imageCache);let archived=false;
+      workspace.publicationSource=publicationSource;stageEl.dataset.publicationSource=publicationSource;
       const changedBase=savedBaseSnapshot?!PresenterMerge.equal(PresenterMerge.payload(savedBaseSnapshot),PresenterMerge.payload(next)):savedRevision&&savedRevision!==next.revision;
       if(isManager&&changedBase&&(Object.keys(drafts.scenes).length||Object.keys(drafts.layout).length)&&PresenterEditorSession.held){
         const old=clone(savedBaseSnapshot||emptyDoc());for(const group of ['scenes','layout'])for(const[key,entry]of Object.entries(drafts[group])){if(entry.after===null)delete old[group][key];else old[group][key]=clone(entry.after);}

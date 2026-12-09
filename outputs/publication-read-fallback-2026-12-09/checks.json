@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "name": "final: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "final: all four arrows rendered",
+      "ok": true
+    },
+    {
+      "name": "final: metadata icons and labels rendered",
+      "ok": true
+    },
+    {
+      "name": "final: client uses the same saved arrows and header",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz: all four arrows rendered",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz: metadata icons and labels rendered",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz: client uses the same saved arrows and header",
+      "ok": true
+    },
+    {
+      "name": "nikitas: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "nikitas: all four arrows rendered",
+      "ok": true
+    },
+    {
+      "name": "nikitas: metadata icons and labels rendered",
+      "ok": true
+    },
+    {
+      "name": "nikitas: client uses the same saved arrows and header",
+      "ok": true
+    },
+    {
+      "name": "marial: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "marial: all four arrows rendered",
+      "ok": true
+    },
+    {
+      "name": "marial: metadata icons and labels rendered",
+      "ok": true
+    },
+    {
+      "name": "marial: client uses the same saved arrows and header",
+      "ok": true
+    },
+    {
+      "name": "Site fallback still opens editor with all saved objects",
+      "ok": true
+    },
+    {
+      "name": "raw: correct safe source applied",
+      "ok": true
+    },
+    {
+      "name": "raw: explicit source recorded",
+      "ok": true
+    },
+    {
+      "name": "invalid: correct safe source applied",
+      "ok": true
+    },
+    {
+      "name": "invalid: explicit source recorded",
+      "ok": true
+    },
+    {
+      "name": "Stale deployed snapshot cannot overwrite a newer author publication",
+      "ok": true
+    },
+    {
+      "name": "No snapshot available does not enable editing an empty replacement",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
