@@ -1,0 +1,423 @@
+{
+  "coverage": [
+    {
+      "label": "source:editor-toolbar",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-Тексты",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-answers",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-Тип экрана",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-Медиа",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-+ Слайд",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-+ Плашка",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-toolbar",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-Тексты",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-answers",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-Тип экрана",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-Медиа",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-+ Слайд",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-+ Плашка",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "source:editor-transitions",
+      "width": 1440,
+      "findings": 6
+    },
+    {
+      "label": "source:editor-transitions",
+      "width": 390,
+      "findings": 7
+    },
+    {
+      "label": "nikitas:editor-toolbar",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-Тексты",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-answers",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-Тип экрана",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-Медиа",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-+ Слайд",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-+ Плашка",
+      "width": 1440,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-toolbar",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-Тексты",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-answers",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-Тип экрана",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-Медиа",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-+ Слайд",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-+ Плашка",
+      "width": 390,
+      "findings": 0
+    },
+    {
+      "label": "nikitas:editor-transitions",
+      "width": 1440,
+      "findings": 6
+    },
+    {
+      "label": "nikitas:editor-transitions",
+      "width": 390,
+      "findings": 6
+    }
+  ],
+  "findings": [
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 7",
+      "second": "Новое название узла",
+      "gap": -12.39,
+      "axis": "vertical",
+      "min": 8,
+      "width": 1440,
+      "examples": [
+        "source:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 8",
+      "second": "Новое название узла",
+      "gap": -16.2,
+      "axis": "vertical",
+      "min": 8,
+      "width": 1440,
+      "examples": [
+        "source:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 8",
+      "second": "Удалить добавленный узел",
+      "gap": -15.8,
+      "axis": "vertical",
+      "min": 8,
+      "width": 1440,
+      "examples": [
+        "source:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 9",
+      "second": "Удалить добавленный узел",
+      "gap": -76.39,
+      "axis": "horizontal",
+      "min": 8,
+      "width": 1440,
+      "examples": [
+        "source:editor-transitions",
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 10",
+      "second": "Сохранить схему",
+      "gap": -80.39,
+      "axis": "horizontal",
+      "min": 8,
+      "width": 1440,
+      "examples": [
+        "source:editor-transitions",
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 11",
+      "second": "Сохранить схему",
+      "gap": -1.58,
+      "axis": "vertical",
+      "min": 8,
+      "width": 1440,
+      "examples": [
+        "source:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 6",
+      "second": "Новое название узла",
+      "gap": -76.39,
+      "axis": "horizontal",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "source:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 6",
+      "second": "Удалить добавленный узел",
+      "gap": 6.25,
+      "axis": "vertical",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "source:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 7",
+      "second": "Удалить добавленный узел",
+      "gap": -76.39,
+      "axis": "horizontal",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "source:editor-transitions",
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 8",
+      "second": "Удалить добавленный узел",
+      "gap": -5.84,
+      "axis": "vertical",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "source:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 8",
+      "second": "Сохранить схему",
+      "gap": -4.16,
+      "axis": "vertical",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "source:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 9",
+      "second": "Сохранить схему",
+      "gap": -80.39,
+      "axis": "horizontal",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "source:editor-transitions",
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 10",
+      "second": "Сохранить схему",
+      "gap": 0.56,
+      "axis": "vertical",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "source:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 7",
+      "second": "Новое название узла",
+      "gap": -2,
+      "axis": "vertical",
+      "min": 8,
+      "width": 1440,
+      "examples": [
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 8",
+      "second": "Новое название узла",
+      "gap": -76.39,
+      "axis": "horizontal",
+      "min": 8,
+      "width": 1440,
+      "examples": [
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 8",
+      "second": "Удалить добавленный узел",
+      "gap": -5.41,
+      "axis": "vertical",
+      "min": 8,
+      "width": 1440,
+      "examples": [
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 11",
+      "second": "Сохранить схему",
+      "gap": -11.97,
+      "axis": "vertical",
+      "min": 8,
+      "width": 1440,
+      "examples": [
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 6",
+      "second": "Новое название узла",
+      "gap": -18.94,
+      "axis": "vertical",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 7",
+      "second": "Новое название узла",
+      "gap": 0.73,
+      "axis": "vertical",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 8",
+      "second": "Удалить добавленный узел",
+      "gap": -18.66,
+      "axis": "vertical",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "nikitas:editor-transitions"
+      ]
+    },
+    {
+      "surface": "editor-dialog route-graph-dialog",
+      "first": "Удалить связь 10",
+      "second": "Сохранить схему",
+      "gap": -80.39,
+      "axis": "horizontal",
+      "min": 8,
+      "width": 390,
+      "examples": [
+        "nikitas:editor-transitions"
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,189 @@
+{
+  "runtimeCommit": "55f15917d264e4e768ab87f842c911f04d5e4245",
+  "workflow": null,
+  "workflowWarning": null,
+  "deployment": "verified-content",
+  "workflowCommitMatched": false,
+  "latestObservedWorkflow": {
+    "sha": "0fe14a64b32b3f7cc952793080ab251a3c12bb89",
+    "status": "completed",
+    "url": "https://github.com/Evgenii42/sales-presenter-demo/actions/runs/48670623240"
+  },
+  "assets": [
+    {
+      "file": "index.html",
+      "match": true,
+      "sha256": "ede07f87a356c32843471941e0969190905e8ad996beda10e24131a00f482dde"
+    },
+    {
+      "file": "client.html",
+      "match": true,
+      "sha256": "a0eec3b2a7ece706aa3296603f2ec7b34dd07b20fd6c55e86f03d85b6cc8818a"
+    },
+    {
+      "file": "workspaces.html",
+      "match": true,
+      "sha256": "f6176419259c1efffb185dedcf8ffe52f0e9d29ed8d86d515ab65ce1d75d9429"
+    },
+    {
+      "file": "workspace.css",
+      "match": true,
+      "sha256": "352a9bd1645ce542f0732a280cade99b1d34d68cdf628eedfc0cc010a5ca56da"
+    },
+    {
+      "file": "workspace-registry.json",
+      "match": true,
+      "sha256": "96f138dd1fb8da5c1cc0f864216892202749e9f7170cd47ccfeb2755ec29fd61"
+    },
+    {
+      "file": "workspaces.js",
+      "match": true,
+      "sha256": "c31f0f3d3c7ff6de5fc14954332f8691a39bc5de2fd59224ca63d2be5fa9c924"
+    },
+    {
+      "file": "workspace-dashboard.js",
+      "match": true,
+      "sha256": "6a69e060976dd23a4ff6a7fa8af4cbb3a9e8366d58700e90ce1dfa395e2f0173"
+    },
+    {
+      "file": "workspace-github.js",
+      "match": true,
+      "sha256": "bb11e9e8971c7d30c455167247215cc192911116cda5b8ab33d162c201dc7df1"
+    },
+    {
+      "file": "workspace-merge.js",
+      "match": true,
+      "sha256": "67e7f8433c34d4f6be182c18bbc8260c94311da4946c97aa46ee80157d777eda"
+    },
+    {
+      "file": "workspace-team.js",
+      "match": true,
+      "sha256": "4f7ed1abec2c842445e7f9eedbf305acf0be2a94d4234846d1d2ad39e05a6b2c"
+    },
+    {
+      "file": "workspace-team-dashboard.js",
+      "match": true,
+      "sha256": "85163a22faf05b723a0cbf30f4f1607bd7c69d932a62ef1e6e39265081353ff7"
+    },
+    {
+      "file": "workspace-create.js",
+      "match": true,
+      "sha256": "5bbb69cbc64fdbb0b32d70d266fe4e56a168092995a40484fe8f9e50df5f05f5"
+    },
+    {
+      "file": "editor-session.js",
+      "match": true,
+      "sha256": "bb834e14285744368f3a6ce62d30ac3dab7e315c2e121718f15e61d9bf756089"
+    },
+    {
+      "file": "editor-recovery.js",
+      "match": true,
+      "sha256": "25afd2b2c51da9d24733858eeb247f0d34dd4ffbb77529fabb7c3a9f0bfa1480"
+    },
+    {
+      "file": "editor-model.js",
+      "match": true,
+      "sha256": "a13bc3791391419eee1006c1ee1e415350fb70d8aca5fee3f4ffdc1d31aec92f"
+    },
+    {
+      "file": "editor-media-store.js",
+      "match": true,
+      "sha256": "89f1728bedbe35a76ae25f23e0991d69c4918632c9627cccd0889a836f393dec"
+    },
+    {
+      "file": "media-playback.js",
+      "match": true,
+      "sha256": "d0d970f7d4b8a1e6136613ef775154b5620fb2ae98de5265c7a33757fa0a0db4"
+    },
+    {
+      "file": "editor-images.js",
+      "match": true,
+      "sha256": "6ff4b33c3659433b764deed7608f6d88d8680fcd2c3d3b2ec948c6ec6621d188"
+    },
+    {
+      "file": "editor.css",
+      "match": true,
+      "sha256": "5d4314a6a652788e284b45c24cae77b6ba76f23d9e737eca6b9f8b5dbdcc7dd5"
+    },
+    {
+      "file": "editor-publish-feedback.js",
+      "match": true,
+      "sha256": "fe788a2a0d88cc2bc486521ffef9ad9554cdf0ebe7d0b0c0e57aaf2d730fe618"
+    },
+    {
+      "file": "editor-history.js",
+      "match": true,
+      "sha256": "3e082edaf36621349af9b81e8b1f407ad9c0b76fadd8dcbb40c9b15703a9becd"
+    },
+    {
+      "file": "editor-history-dialog.js",
+      "match": true,
+      "sha256": "153650bf29ec612840a09c985170c1f0d6df20bca122c30f691721af0ca0e2e3"
+    },
+    {
+      "file": "slide-meta.js",
+      "match": true,
+      "sha256": "852cbc27637b8780ede2df036454e5f9c812da2b5ecbaba55cec605a0e3fe662"
+    },
+    {
+      "file": "story-sequence.js",
+      "match": true,
+      "sha256": "557444dce7f6476da0a94e9798e7bc085b275634c2cd897269c53b9afb646239"
+    },
+    {
+      "file": "meeting-choices.js",
+      "match": true,
+      "sha256": "2576e3b86435893fde4688a04d9ec96bdb9c781b24c0891ab8a7262ee8ec1734"
+    },
+    {
+      "file": "route-graph.js",
+      "match": true,
+      "sha256": "7909086fd78e226fef874111b67092efff526c805b9513bc6ac16d08dfd17dc2"
+    },
+    {
+      "file": "editor-layers.js",
+      "match": true,
+      "sha256": "45a7d63af470b03522fc87a50e3cf772ae60bdc69a857aac79dcccb0f7bf6b85"
+    },
+    {
+      "file": "editor.js",
+      "match": true,
+      "sha256": "c36892d85af661b5a5f93ee745dae6d84900a9663dc90e426ec60ae101b9fa6a"
+    },
+    {
+      "file": "manager.js",
+      "match": true,
+      "sha256": "e01342739bb86323f57366534d776d1a16c894e4d7496cc934723a340b0f7923"
+    },
+    {
+      "file": "show.js",
+      "match": true,
+      "sha256": "451c4357705e1f896787721a33e86c71d6ea57dde8ecb202a1e2cdf6d37f60d7"
+    },
+    {
+      "file": "catalog-share.js",
+      "match": true,
+      "sha256": "355b6324df3155d2cb42d40b590570cea0efecd93cfdec01e8eafd0ac9e5d97d"
+    },
+    {
+      "file": "design.css",
+      "match": true,
+      "sha256": "902bf3bc58c9b2d2dcd262c07ced7a76e9e10e982c0011a623c0ea3e1fc75aea"
+    },
+    {
+      "file": "brand-public.js",
+      "match": true,
+      "sha256": "06c87a73308bb23e5fd597c123b41f2ed0eac15b342b637161bebc15ee925b1f"
+    },
+    {
+      "file": "brand-manager.js",
+      "match": true,
+      "sha256": "84dd3f5f206c07c294ecf16573e833c5fbaecd39f311c5474ed3295b15043858"
+    },
+    {
+      "file": "presentation-edits.json",
+      "match": true,
+      "sha256": "5920272dfa4a60321aee68d7a849e31b677022081ed3af96ce8440afe673be36"
+    }
+  ]
+}

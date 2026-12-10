@@ -2,5 +2,5 @@
 - [x] Apply consistent spacing in both story-control sections.
 - [x] Audit all reachable screens, manager dialogs and workspace dashboard for similar spacing defects.
 - [x] Review with local Gemma and inspect desktop/mobile geometry.
-- [ ] Publish and verify the delivered layout.
-- [ ] Complete the functional regression suite.
+- [x] Publish and verify the delivered layout.
+- [x] Complete the functional regression suite.
