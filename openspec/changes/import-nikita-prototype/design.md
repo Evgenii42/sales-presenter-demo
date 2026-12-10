@@ -1,0 +1,5 @@
+# Content-only author commit
+
+Parse the inert window.PROTO_DATA JSON assignment strictly. Convert each raster to a deterministic UUID WebP below the existing media size limit and retain a source/asset manifest. Main screens use their existing IDs; source branch summaries become detached custom screens before the existing detailed branches. All question frame variants receive the supplied copy/image so choosing an answer does not reveal inherited base visuals. Explicit per-stage graphs exclude next-stage outgoing edges at a boundary and retain every supplied branch, including two omitted by the archive's original answer lists.
+
+Only Nikita's presentation JSON, new media and provenance package are appended to his frozen ref. Do not move his base.json, which remains the accepted merge baseline. Non-force CAS, media collision checks and a pending receipt protect concurrent edits and lost acknowledgments. Full source need tags and alternate stage labels are retained as provenance metadata; they are not treated as actual client answers. Current agreed stage names remain unchanged.

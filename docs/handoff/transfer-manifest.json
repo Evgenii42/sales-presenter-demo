@@ -7,8 +7,8 @@
     },
     {
       "file": ".gitignore",
-      "bytes": 441,
-      "sha256": "2f6679ad2d92908441a7a271e9d1f98ac919ad382590237f91baa5665ec0c4ac"
+      "bytes": 484,
+      "sha256": "8727697f6ddb4a9c213d2f28d64ee63a9bb3ab1443e3d7f297570c0131f0844a"
     },
     {
       "file": ".nojekyll",
@@ -267,8 +267,8 @@
     },
     {
       "file": "docs/handoff/START_HERE.md",
-      "bytes": 27864,
-      "sha256": "e20a3813899f0a9b811ffb541ae76def081a569e667332d8e2efa71690e4e86a"
+      "bytes": 28513,
+      "sha256": "43247e5c1cb14fb5a24ad7b4ee23f5f30c2586d8b02206cd048d8503a9a4e019"
     },
     {
       "file": "docs/handoff/verification/deployed-assets-v012.json",
@@ -1824,6 +1824,26 @@
       "file": "openspec/changes/import-brand-content/tasks.md",
       "bytes": 1469,
       "sha256": "53a28fb47d7c57908ec477e04c971737c2c62b881307f517b2b43767560e92e2"
+    },
+    {
+      "file": "openspec/changes/import-nikita-prototype/design.md",
+      "bytes": 1092,
+      "sha256": "2dc38112e0bfe729497a926b317cb6110e6c682fe054bb0ae39d5e558a5fe285"
+    },
+    {
+      "file": "openspec/changes/import-nikita-prototype/proposal.md",
+      "bytes": 388,
+      "sha256": "d8003158ff7af60829d2654248d457a200bf6b5f24484829c37cd496f6724599"
+    },
+    {
+      "file": "openspec/changes/import-nikita-prototype/specs/prototype-editor/spec.md",
+      "bytes": 876,
+      "sha256": "c6e99e238fec5ef6656cd6f2f3f2f503143acea203cb9e7a1cc48911f34ba52b"
+    },
+    {
+      "file": "openspec/changes/import-nikita-prototype/tasks.md",
+      "bytes": 370,
+      "sha256": "f2f677cebe507bdfc6cb78396be1682d13f6a52aa2ed137a7ad60111a23e1d04"
     },
     {
       "file": "openspec/changes/infrastructure-stage-five/design.md",
@@ -15966,6 +15986,131 @@
       "sha256": "131f8d4e7438687a43e2fb394e0af5eb8506c3010390b9c0f0ba3a6a32ad0af9"
     },
     {
+      "file": "outputs/nikita-import-2026-12-11/E01-client.png",
+      "bytes": 751746,
+      "sha256": "f442f7adc918d7b684cd75955efdcbd8d598807be56aaa1ebd4f491a2b8b8df9"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/E01-manager.png",
+      "bytes": 411173,
+      "sha256": "85326901b62150fc7c2d90095020bc02e905208e58786381d8b0037f99f68e95"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/P01-client.png",
+      "bytes": 990277,
+      "sha256": "ccd5a7da3495f4e0ce0dd0707a28528ecb6612bfa0c03c5fc2b307bf0dacce9d"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/P01-manager.png",
+      "bytes": 492937,
+      "sha256": "ed48f560c6990ea88e104fb8e9a1160b1f3a18e8278890b3888859adf3ff0536"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/REPORT.md",
+      "bytes": 8124,
+      "sha256": "5476ba65b06bfbeca060f89e2cca05180ed15f7904a7d50a20c831f19d59b28f"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/S104-client.png",
+      "bytes": 602559,
+      "sha256": "59cfe3360e7d93cc70df4e296149c01f2a8a4ab86fc9cb4eaca59583214fb155"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/S104-manager.png",
+      "bytes": 336462,
+      "sha256": "532e34b6b65d99f98e24c90d3adceb1f6bd740e2b03aa82d99ff2c148018d488"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/U01-client.png",
+      "bytes": 1289251,
+      "sha256": "9e5ca707fc34d13f8f1380d7dc48cdfefe78b859f7c059e313bce31120548227"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/U01-manager.png",
+      "bytes": 632677,
+      "sha256": "df2ba1b87fa2db4386987b6d6372d9e4c59d270368f040afd4f725413740c123"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/browser-checks.json",
+      "bytes": 15553,
+      "sha256": "23222e3e0429c4ac46334d89ac94651f635160024878289416c9422113e04be5"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/gemma.json",
+      "bytes": 7761,
+      "sha256": "43d7e64455943c689babb444e8c35ff63ca1fdb9d7a4ae6207bff33e827dbb98"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/gemma.prompt.txt",
+      "bytes": 16750,
+      "sha256": "6dd2e33fd1dfa8b7ece469424fa0ec1f5cfcdfaabca35df06b71bb29faffbeea"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/mapping.json",
+      "bytes": 19582,
+      "sha256": "8f922d57efa5e1259f7ba784a777b9c9a6fa0fe9ca82757005325a824ac4a57c"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/public/E01-client.png",
+      "bytes": 735870,
+      "sha256": "e7ca2385b8a87ffeca7b8b772bcef6050aa49190db0bfe0fa822afc1f1c0b3dd"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/public/E01-manager.png",
+      "bytes": 411173,
+      "sha256": "85326901b62150fc7c2d90095020bc02e905208e58786381d8b0037f99f68e95"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/public/P01-client.png",
+      "bytes": 990277,
+      "sha256": "ccd5a7da3495f4e0ce0dd0707a28528ecb6612bfa0c03c5fc2b307bf0dacce9d"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/public/P01-manager.png",
+      "bytes": 492939,
+      "sha256": "ca9aaf8095b6b3d21a82d602c4539bf3c9d32f8db2eb975be17e70df66e8ca8c"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/public/S104-client.png",
+      "bytes": 602559,
+      "sha256": "59cfe3360e7d93cc70df4e296149c01f2a8a4ab86fc9cb4eaca59583214fb155"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/public/S104-manager.png",
+      "bytes": 336462,
+      "sha256": "532e34b6b65d99f98e24c90d3adceb1f6bd740e2b03aa82d99ff2c148018d488"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/public/U01-client.png",
+      "bytes": 1289251,
+      "sha256": "9e5ca707fc34d13f8f1380d7dc48cdfefe78b859f7c059e313bce31120548227"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/public/U01-manager.png",
+      "bytes": 632676,
+      "sha256": "e6a4bde1167dc98f77295bd664ced3d9a6174411fcf9a097417d6c05d65b87b8"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/public/browser-checks.json",
+      "bytes": 15553,
+      "sha256": "23222e3e0429c4ac46334d89ac94651f635160024878289416c9422113e04be5"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/receipt.json",
+      "bytes": 4670,
+      "sha256": "f147a513ff78f4cc08fedc29142f0e49973f7358884db3e6184c597b5939bf69"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/spec-validation.log",
+      "bytes": 2271,
+      "sha256": "056f31202cd15720cb9897e70eca39b80e9bd97668f1cfd3d2173c1edfc64a1f"
+    },
+    {
+      "file": "outputs/nikita-import-2026-12-11/verification.json",
+      "bytes": 11620,
+      "sha256": "51787a13d021d07bada64475fa544e880681cf0e8224d022bf1aa6b8502d42cd"
+    },
+    {
       "file": "outputs/presenter-static/README.md",
       "bytes": 5266,
       "sha256": "8b3f09f848cfbe7bb05a7b5d5021aa0e7923f0f098c4039f1f12b23bd5e343d0"
@@ -18041,6 +18186,11 @@
       "sha256": "c32e08e1d3d9173a1bd93853217595a306d5ee7c377f4a0f868a3f6f7aac14e3"
     },
     {
+      "file": "tests/nikita-import.cjs",
+      "bytes": 4771,
+      "sha256": "9f424f5e2471f1b7a3dd15b94f286236a5c4e3932bc872baaf163363b664e9b2"
+    },
+    {
       "file": "tests/project-overview.cjs",
       "bytes": 6864,
       "sha256": "3aa39aacf4d63800742ff303e14b27e54ec2e2da0a15491721ac6390819e73f2"
@@ -18151,6 +18301,16 @@
       "sha256": "1b2a8819ddf683d5c823b289285e8fd423fbe79c5227193eaa41f9c3914f6e35"
     },
     {
+      "file": "tools/apply-nikita-import.py",
+      "bytes": 4657,
+      "sha256": "5e7ea8f4d3cb234d3bbeacb7c4d30fdfe7181e6668495f2b546dadf26dc688b9"
+    },
+    {
+      "file": "tools/build-nikita-plan.cjs",
+      "bytes": 6507,
+      "sha256": "a000508ad86bc9b13f2d6f4863beb85a6651f7abf6c14ce764a32c0e5dbc9bf7"
+    },
+    {
       "file": "tools/build.mjs",
       "bytes": 2186,
       "sha256": "51bc78785636f5dd416151ba7116cec9902a8146b7fe295ea6195b8a308a6188"
@@ -18179,6 +18339,11 @@
       "file": "tools/prepare-infrastructure-stage.py",
       "bytes": 43049,
       "sha256": "eb28d8b2cc41e668968932928fde5bfeea81f55737331091338358596d4cafe7"
+    },
+    {
+      "file": "tools/prepare-nikita-archive.py",
+      "bytes": 4299,
+      "sha256": "40f8d13b95d486b2f5e0af092c6c75e097c28459039be5b6c27dacd8f3fe8b1b"
     },
     {
       "file": "tools/probe-github-concurrency.py",
@@ -18214,6 +18379,11 @@
       "file": "tools/review-meeting-multibranch.py",
       "bytes": 2861,
       "sha256": "81ef5e77a65c38ed649c0fccb9b2b82925c77f8f03323293a93c09fbeea6dc81"
+    },
+    {
+      "file": "tools/review-nikita-import.py",
+      "bytes": 2196,
+      "sha256": "80fd723f597bcdfa31555047cded19389f0465a3870b2e90858ce86394304343"
     },
     {
       "file": "tools/review-publication-feedback.py",

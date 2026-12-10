@@ -1,0 +1,5 @@
+- [x] Inspect archive as untrusted data and freeze Nikita's current branch.
+- [x] Prepare media, question variants and source-to-screen mapping.
+- [x] Verify all supplied screens and branch transitions with current runtime.
+- [x] Run local Gemma first review and adjudicate findings.
+- [x] Append the content-only author commit and verify the actual public author copy.

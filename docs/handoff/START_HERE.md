@@ -1,5 +1,7 @@
 # Продолжение работы на другой машине
 
+11 декабря: архив Никиты перенесен только в `codex/edit/nikitas`, commit `6e0f46e28ee460744e693ca787b99157df19cdbf`: 26 основных экранов, 24 вводные веток, 67 WebP. Подробные цепочки и принятый base.json сохранены. Отчет `outputs/nikita-import-2026-12-11/REPORT.md`, OpenSpec `import-nikita-prototype`. Не повторять frozen import поверх последующих правок; источник и manifest лежат в `content/nikita-prototype-2026-12-11/` авторской ветки. Общий runtime остается 0.32.0.
+
 v0.32.0: убраны audience badges, пустые потребности оставляют кнопку. Запрос встречи в sessionStorage workspace+UUID, мультивыбор веток с единичным слиянием. `story-sequence.js` + OpenSpec `meeting-needs-and-multiple-branches`, отчет `outputs/meeting-multibranch-2026-12-11/REPORT.md`. Не публиковать private request в presentation-edits.json.
 
 v0.31.2: исправлено исчезновение стрелок и верхних блоков в авторских копиях при API 403. Contents -> same-ref public raw -> deployed workspace snapshot; публикация проверяет свежесть ветки. OpenSpec `author-publication-read-fallback`, отчет `outputs/publication-read-fallback-2026-12-09/REPORT.md`.
