@@ -1,5 +1,5 @@
 - [x] Inspect the existing meeting choices and request fields.
 - [x] Implement the collapsed ledger and conservative autofill.
 - [x] Verify semantics, manual-value protection, cancellation, reload and editor previews.
-- [ ] Perform local Gemma first review and functional regression.
-- [ ] Publish and verify the actual UI.
+- [x] Perform local Gemma first review and functional regression.
+- [x] Publish and verify the actual UI.

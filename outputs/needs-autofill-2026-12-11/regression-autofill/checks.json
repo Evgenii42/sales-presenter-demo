@@ -1,0 +1,113 @@
+{
+  "checks": [
+    {
+      "name": "Detailed stories are closed below the main need controls",
+      "ok": true
+    },
+    {
+      "name": "Transport choices use visible pill captions",
+      "ok": true
+    },
+    {
+      "name": "Transport mode pills are separated from transport topics",
+      "ok": true
+    },
+    {
+      "name": "School, kindergarten and sport fill their actual need chips",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure interest does not invent household or purchase purpose",
+      "ok": true
+    },
+    {
+      "name": "Multiple needs do not invent a main priority",
+      "ok": true
+    },
+    {
+      "name": "Existing purpose, children, rooms, budget and finish are preserved",
+      "ok": true
+    },
+    {
+      "name": "An explicitly unchecked topic is not refilled by old answers",
+      "ok": true
+    },
+    {
+      "name": "A manually unchecked topic stays unchecked after selecting its story again",
+      "ok": true
+    },
+    {
+      "name": "An explicitly cleared field stays empty for new answers",
+      "ok": true
+    },
+    {
+      "name": "Cancelled edits do not change saved fields",
+      "ok": true
+    },
+    {
+      "name": "Reload retains manual clearing and saved values",
+      "ok": true
+    },
+    {
+      "name": "Reload does not interpret authored slots through native defaults",
+      "ok": true
+    },
+    {
+      "name": "Detailed answers remain available on demand",
+      "ok": true
+    },
+    {
+      "name": "Reopening the modal closes detailed settings again",
+      "ok": true
+    },
+    {
+      "name": "Main modal fits a narrow viewport",
+      "ok": true
+    },
+    {
+      "name": "Full reset clears needs and autofill bookkeeping",
+      "ok": true
+    },
+    {
+      "name": "A known negative household answer fills the empty field safely",
+      "ok": true
+    },
+    {
+      "name": "Empty scalar fields receive known values including studio zero",
+      "ok": true
+    },
+    {
+      "name": "Autofill controls stay off the client screen",
+      "ok": true
+    },
+    {
+      "name": "Editing an answer visual does not fill meeting purpose",
+      "ok": true
+    },
+    {
+      "name": "A real answer after preview fills an empty purpose",
+      "ok": true
+    },
+    {
+      "name": "Conflicting new scalar answers leave the empty field unset",
+      "ok": true
+    },
+    {
+      "name": "A manual value resolves an ambiguous field",
+      "ok": true
+    },
+    {
+      "name": "One recognized need fills an empty main priority",
+      "ok": true
+    },
+    {
+      "name": "Clearing a sole topic also clears its linked main priority",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
