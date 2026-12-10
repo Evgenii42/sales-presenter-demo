@@ -256,12 +256,44 @@ function startManager(session, send) {
     ...Object.entries(livingProfiles).map(([id, profile]) => new Option(profile.label, id)));
 
   const get = (id) => byId(id).value;
+  const multipleChoices=new Map(),graphChoices=new Map();let travelChoices=[];
+  const selectedChoices=id=>multipleChoices.has(sceneKey(id))?multipleChoices.get(sceneKey(id)):inferredChoices(id);
+  function inferredChoices(id){
+    if(id==='U05'&&travelChoices.length){const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{};return [...new Set(travelChoices.map(mode=>{const key=Object.keys(fields).find(k=>k.startsWith('transport-')&&fields[k]===mode);return key?Number(key.slice(10)):mode==='auto'?2:mode==='mt'?1:0;})).values()].filter(Boolean).sort((a,b)=>a-b);}
+    const config=id==='U07'?brandContent.infrastructure:sourceStoryExperience(id);if(!config||config.entry!==id)return [accents.get(sceneKey(id))||0].filter(Boolean);
+    const topics=new Set([get('lead-topic'),...additionalNeeds]),values=[];
+    if(config.stage===5||id==='U07'){
+      if(get('lead-children')==='yes'||topics.has('school')||topics.has('daycare'))values.push(1);
+      if(topics.has('sport')||topics.has('outdoors'))values.push(2);
+      if(topics.has('work')||get('work')==='yes')values.push(3);
+      if(get('lead-purpose')==='relative'||topics.has('health'))values.push(4);
+    }else if(config.stage===8){
+      if(get('lead-purpose')==='rent'||topics.has('rent'))values.push(2);
+      if(get('lead-purpose')==='resale'||topics.has('sale'))values.push(3);
+      if(!values.length)values.push(1);
+    }else if(config.stage===6){
+      if(get('lead-children')==='yes'||topics.has('school')||topics.has('daycare'))values.push(1);
+      if(topics.has('sport')||topics.has('outdoors'))values.push(2);
+      if(get('lead-purpose')==='relative')values.push(3);
+    }
+    return values.length?values:[accents.get(sceneKey(id))||0].filter(Boolean);
+  }
+  function toggleChoice(id,index){
+    routeGraph.clearChoice(id);const selected=selectedChoices(id);if(index===0)graphChoices.delete(sceneKey(id));const next=index===0?[]:selected.includes(index)?selected.filter(n=>n!==index):[...selected,index].sort((a,b)=>a-b);
+    multipleChoices.set(sceneKey(id),next);accents.set(sceneKey(id),next.includes(index)?index:next[0]||0);
+    if(id==='U05'){
+      const def=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{};
+      travelChoices=next.map(n=>def['transport-'+n]||({1:'mt',2:'auto'})[n]).filter(Boolean);byId('lead-transport').value=travelChoices[0]||'';
+    }
+    show(true);
+  }
   let route;
   const routeGraph = window.PresenterRouteGraph = createRouteGraph({
     scene:()=>currentScene, mode:()=>get('lead-transport'),
     stage:()=>stageForScene(currentScene)?.number||1,
     inStage:id=>stageForScene(id)?.number===stageForScene(currentScene)?.number,
     answer:id=>visualContexts[id]?.[(accents.get(sceneKey(id))||0)-1]?accents.get(sceneKey(id))||0:0,
+    extraTargets:id=>graphChoices.get(sceneKey(id))||[],toggleTarget(id,target){const values=graphChoices.get(sceneKey(id))||[];graphChoices.set(sceneKey(id),values.includes(target)?values.filter(t=>t!==target):[...values,target]);},answers:id=>selectedChoices(id),modes:()=>travelChoices.length?travelChoices:[get('lead-transport')].filter(Boolean),
     active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||Boolean(isFollowingStory(currentScene)&&sourceStoryExperience(currentScene)?.choices.length)||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)&&!isFollowingStory(currentScene)))),
     selectMode(mode){if(!['auto','mt','pd'].includes(mode))return;byId('lead-transport').value=mode;const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{},slot=Object.keys(fields).find(key=>key.startsWith('transport-')&&fields[key]===mode);accents.set('U05',slot?Number(slot.slice(10)):mode==='auto'?2:mode==='mt'?1:0);},
     navigate:id=>{const choice=brandContent.infrastructure?.choices.find(c=>id.startsWith(c.branch+'.'));if(choice&&!hasAuthoredScreenType('U07'))accents.set('U07',choice.index);const config=sourceStoryExperience(id),following=config?.choices.find(choice=>id.startsWith(choice.branch+'.'));if(following&&!hasAuthoredScreenType(config.entry))accents.set(config.entry,following.index);go(id);}, changed(){if(route?.length)show(true);}
@@ -351,6 +383,7 @@ function startManager(session, send) {
   const sceneKey = (id = currentScene, project = currentProject) => project === demoProject ? id : `${project}/${id}`;
 
   const needsDialog=byId("needs-dialog");
+  let resettingNeeds=false;
   const needsBindings={purpose:"lead-purpose",children:"lead-children",topic:"lead-topic",rooms:"lead-rooms",budget:"lead-budget",when:"lead-when",date:"lead-date",transport:"lead-transport",place:"lead-place",detail:"lead-detail"};
   for(const key of ["purpose","topic","rooms","when"])byId("needs-"+key).replaceChildren(...Array.from(byId(needsBindings[key]).options,o=>new Option(o.text,o.value)));
   const needsGroups={"needs-infrastructure":{school:"Школа",daycare:"Детский сад",outdoors:"Парки и прогулки",health:"Поликлиники и аптеки",shops:"Магазины и кафе",sport:"Спорт"},"needs-transport-topics":{commute:"Дорога до важных мест",parking:"Поездки на машине"},"needs-comfort":{access:"Удобный вход",storage:"Места для хранения",work:"Место для работы",finish:"Готовность к въезду"}};
@@ -358,18 +391,24 @@ function startManager(session, send) {
     const item=document.createElement("label"),input=document.createElement("input"),span=document.createElement("span");input.type="checkbox";input.name="topics";input.value=key;span.textContent=label;item.append(input,span);byId(id).append(item);
   }
   const extraFields=["property","region","location","payment","area","floor","finish","plan-feature","view","text"];
+  for(const[value,label]of [['mt','Общественный транспорт'],['auto','На машине'],['pd','Пешком']]){
+    const item=document.createElement('label'),input=document.createElement('input');input.type='checkbox';input.name='travel-modes';input.value=value;item.append(input,document.createTextNode(label));byId('needs-travel-modes').append(item);
+  }
+  byId('needs-transport').hidden=true;byId('needs-transport').previousElementSibling.hidden=true;
   function updateNeedsRanges(){byId("needs-area-value").textContent=`от 14 до ${byId("needs-area").value} м²`;byId("needs-floor-value").textContent=byId("needs-floor").value==="0"?"не важно":`до ${byId("needs-floor").value}`;}
   function openNeedsDialog(){
+    resettingNeeds=false;
     for(const[key,source]of Object.entries(needsBindings))byId("needs-"+key).value=get(source);
     for(const key of extraFields)byId("needs-"+key).value=needsExtra[key]??({property:"flat",region:"Москва и Московская область",area:"150",floor:"0"}[key]||"");
     const topics=new Set([...additionalNeeds,...meetingTopics(),get("lead-topic")]);
     needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>input.checked=topics.has(input.value));
     needsDialog.querySelectorAll('input[name="preferences"]').forEach(input=>input.checked=needsExtra.preferences?.includes(input.value)||false);
+    needsDialog.querySelectorAll('input[name="travel-modes"]').forEach(input=>input.checked=(travelChoices.length?travelChoices:[get('lead-transport')]).includes(input.value));
     byId("needs-distribute-status").textContent="";updateNeedsRanges();needsDialog.showModal();
   }
   byId("needs-close").addEventListener("click",()=>needsDialog.close(),options);
   for(const id of ["needs-area","needs-floor"])byId(id).addEventListener("input",updateNeedsRanges,options);
-  byId("needs-reset").addEventListener("click",()=>{byId("needs-form").reset();updateNeedsRanges();byId("needs-distribute-status").textContent="";},options);
+  byId("needs-reset").addEventListener("click",()=>{resettingNeeds=true;byId("needs-form").reset();updateNeedsRanges();byId("needs-distribute-status").textContent="";},options);
   byId("needs-distribute").addEventListener("click",()=>{
     const text=byId("needs-text").value.toLowerCase();const words={school:/школ/,daycare:/детский сад|детского сада|садик/,outdoors:/парк|лес|прогул/,health:/поликлин|аптек|медицин/,shops:/магазин|кафе/,sport:/спорт|бассейн/,commute:/метро|дорог|ездить|добираться/,parking:/машин|парков|паркинг/,access:/без ступен|коляск|вход/,storage:/хранен|кладов|гардероб/,work:/кабинет|работа дома|работать дома|удален|удалён/,finish:/отделк|въезд|въехать/};let count=0;
     needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>{if(words[input.value]?.test(text)){input.checked=true;count++;}});
@@ -380,10 +419,14 @@ function startManager(session, send) {
   },options);
   byId("needs-form").addEventListener("submit",event=>{
     event.preventDefault();if(!event.currentTarget.reportValidity())return;
+    if(resettingNeeds){multipleChoices.clear();graphChoices.clear();accents.clear();routeGraph.clearChoice();}
     for(const[key,target]of Object.entries(needsBindings))byId(target).value=byId("needs-"+key).value;
+    travelChoices=[...needsDialog.querySelectorAll('input[name="travel-modes"]:checked')].map(input=>input.value);byId('lead-transport').value=travelChoices[0]||'';
+    multipleChoices.delete('U05');accents.delete('U05');routeGraph.clearChoice('U05');
     additionalNeeds=new Set([...needsDialog.querySelectorAll('input[name="topics"]:checked')].map(input=>input.value));
     needsExtra=Object.fromEntries(extraFields.map(key=>[key,byId("needs-"+key).value]));needsExtra.preferences=[...needsDialog.querySelectorAll('input[name="preferences"]:checked')].map(input=>input.value);
     if(needsExtra.finish)additionalNeeds.add("finish");if(needsExtra["plan-feature"]==="Место для работы")additionalNeeds.add("work");
+    for(const id of ['U07',...Object.values(brandContent.experiences||{}).map(c=>c.entry)])if(!hasAuthoredScreenType(id)){multipleChoices.delete(id);accents.delete(id);routeGraph.clearChoice(id);}
     confirmIntake();intakeDraft={...intakeDraft,purpose:get("lead-purpose"),children:get("lead-children"),topic:get("lead-topic"),userSaved:true};needsDialog.close();show(true);
   },options);
 
@@ -436,6 +479,7 @@ function startManager(session, send) {
   }
 
   function publish() {
+    persistMeeting();
     const living = currentLiving;
     const accent = living || isProjectOverview(currentScene) ? 0 : accents.get(sceneKey());
     send({
@@ -550,25 +594,10 @@ function startManager(session, send) {
       const button = document.createElement("button");
       button.type = "button";
       button.textContent = isTransportStory(id) && index ? ['','Общественный транспорт','Личный автомобиль'][index] || title : title;
-      button.setAttribute("aria-pressed", String(index === selected));
+      button.setAttribute("aria-pressed", String(selectedChoices(id).includes(index)||index===0&&!selectedChoices(id).length));
       button.addEventListener("click", () => {
-        routeGraph.clearChoice(id);
-        accents.set(sceneKey(id), index);
-        if (index) recentTopic = "";
-        for (const item of options.children) item.setAttribute("aria-pressed", String(item === button));
-        applyVisualAccent(index);
-        if (id === "U05") {
-          const transport = { T01: get("lead-transport") === "pd" ? "pd" : "mt", T02: "auto" }[choices[index - 1]?.branch] || "";
-          byId("lead-transport").value = transport;
-          routePlanner.selectMode(transport);
-          showTravelCue();
-          showBranches(id);byId('next').hidden=false;byId('next').textContent=transport?'Начать выбранную историю':'Выбрать способ поездки';
-        }
-        if (id === "U06" || id === "X02") showRouteControls(id, currentProject);
-        showHubSuggestions();
-        showMeetingSummary();
-        showKnownNeeds();
-        publish();
+        if(routeGraph.handles(id)){toggleChoice(id,index);return;}
+        accents.set(sceneKey(id),index);applyVisualAccent(index);showKnownNeeds();publish();
       });
       options.append(button);
     }
@@ -577,8 +606,8 @@ function startManager(session, send) {
   function showGraphTravelChoices(id){
     if(id!=='U05'||!isTransportStory(id)||byId('visual-controls').hidden)return;
     const options=byId('visual-options'),selectedBranch=routeGraph.selection(id);options.querySelectorAll('[data-graph-choice]').forEach(node=>node.remove());
-    [...options.children].forEach((button,i)=>button.setAttribute('aria-pressed',String(!selectedBranch&&i===(accents.get(sceneKey(id))||0))));
-    for(const choice of routeGraph.extraChoices(id)){const button=document.createElement('button');button.type='button';button.dataset.graphChoice=choice.id;button.textContent=choice.title;button.setAttribute('aria-pressed',String(choice.id===selectedBranch));button.onclick=()=>routeGraph.select(id,choice.id);options.append(button);}
+    [...options.children].forEach((button,i)=>button.setAttribute('aria-pressed',String(selectedChoices(id).includes(i)||i===0&&!selectedChoices(id).length&&!routeGraph.selections(id).length)));
+    for(const choice of routeGraph.extraChoices(id)){const button=document.createElement('button');button.type='button';button.dataset.graphChoice=choice.id;button.textContent=choice.title;button.setAttribute('aria-pressed',String(routeGraph.selections(id).includes(choice.id)));button.onclick=()=>routeGraph.toggle(id,choice.id);options.append(button);}
   }
 
   function showInfrastructureControls(id){
@@ -586,9 +615,9 @@ function startManager(session, send) {
     const config=brandContent.infrastructure,atChoice=id===config.entry||id===config.merge,authored=hasAuthoredScreenType(id),selected=accents.get('U07')||0;
     byId('infrastructure-heading').textContent=id===config.entry?'Что важно в повседневной жизни':id===config.merge?'Другие важные темы':'Выбранная история';
     const current=config.choices.find(choice=>id.startsWith(choice.branch+'.')||choice.index===selected);
-    byId('infrastructure-guide').textContent=atChoice?'Выберите историю по известной потребности. Уточните только то, чего еще не знаете.':current?.title||'История инфраструктуры';
+    byId('infrastructure-guide').textContent=atChoice?'Можно выбрать несколько историй. Пройдем их по порядку, затем вернемся к общему итогу.':current?.title||'История инфраструктуры';
     const options=byId('infrastructure-options');options.replaceChildren();options.hidden=!atChoice||authored;
-    if(atChoice&&!authored)for(const choice of config.choices){const button=document.createElement('button');button.type='button';button.textContent=choice.title;button.dataset.infrastructureChoice=choice.index;button.setAttribute('aria-pressed',String(selected===choice.index));button.onclick=()=>{routeGraph.clearChoice(config.entry);accents.set(config.entry,choice.index);if(id!==config.entry)go(config.entry);else show(true);};options.append(button);}
+    if(atChoice&&!authored)for(const choice of config.choices){const button=document.createElement('button');button.type='button';button.textContent=choice.title;button.dataset.infrastructureChoice=choice.index;button.setAttribute('aria-pressed',String(selectedChoices(config.entry).includes(choice.index)));button.onclick=()=>{if(id!==config.entry){toggleChoice(config.entry,choice.index);go(config.entry);}else toggleChoice(config.entry,choice.index);};options.append(button);}
     const gallery=byId('infrastructure-gallery'),images=brandContent.scenes[id]?.gallery||[];gallery.replaceChildren();gallery.hidden=authored||images.length<2;
     if(!gallery.hidden)images.forEach((image,i)=>{const button=document.createElement('button');button.type='button';button.textContent=image.control;button.dataset.infrastructurePhoto=i+1;button.setAttribute('aria-pressed',String((accents.get(sceneKey(id))||1)===i+1));button.onclick=()=>{accents.set(sceneKey(id),i+1);show(true);};gallery.append(button);});
     byId('infrastructure-change').hidden=atChoice||authored;
@@ -615,9 +644,9 @@ function startManager(session, send) {
     const atChoice=id===config.entry||id===config.merge,authored=hasAuthoredScreenType(id),selected=accents.get(config.entry)||0;
     const current=config.choices.find(choice=>id.startsWith(choice.branch+'.'))||config.choices.find(choice=>choice.index===selected);
     byId('experience-heading').textContent=config.choices.length?(atChoice?'Что рассмотрим подробнее':'Выбранная история'):'От запроса к конкретной квартире';
-    byId('experience-guide').textContent=config.choices.length?(atChoice?'Используйте известную потребность. Если она неясна, уточните только тему этого этапа.':current?.title||''):'Сохраненные потребности остаются перед вами. Уточняйте только то, что меняет выбор квартиры.';
+    byId('experience-guide').textContent=config.choices.length?(atChoice?'Выберите одну или несколько тем. Каждую покажем целиком, затем перейдем к следующей.':current?.title||''):'Сохраненные потребности остаются перед вами. Уточняйте только то, что меняет выбор квартиры.';
     const options=byId('experience-options');options.replaceChildren();options.hidden=!atChoice||authored||!config.choices.length;
-    if(!options.hidden)for(const choice of config.choices){const button=document.createElement('button');button.type='button';button.dataset.experienceChoice=choice.index;button.textContent=choice.title;button.setAttribute('aria-pressed',String(selected===choice.index));button.onclick=()=>{routeGraph.clearChoice(config.entry);accents.set(config.entry,choice.index);if(id!==config.entry)go(config.entry);else show(true);};options.append(button);}
+    if(!options.hidden)for(const choice of config.choices){const button=document.createElement('button');button.type='button';button.dataset.experienceChoice=choice.index;button.textContent=choice.title;button.setAttribute('aria-pressed',String(selectedChoices(config.entry).includes(choice.index)));button.onclick=()=>{if(id!==config.entry){toggleChoice(config.entry,choice.index);go(config.entry);}else toggleChoice(config.entry,choice.index);};options.append(button);}
     byId('experience-change').hidden=atChoice||authored||!config.choices.length;
     const query=brandManagerContent.scenes[id]?.mapQuery;byId('experience-map').hidden=!query;byId('experience-map').href='https://yandex.ru/maps/?text='+encodeURIComponent(query||'Эко Бунино');
   }
@@ -695,10 +724,8 @@ function startManager(session, send) {
     const rooms = get("lead-rooms");
     if (rooms || get("room-count") === lastLeadRooms) byId("room-count").value = rooms;
     lastLeadRooms = rooms;
-    if (answers.purpose === "self") {
-      answers.children = get("lead-children");
-      byId("children").value = answers.children;
-    }
+    answers.children = get("lead-children");
+    byId("children").value = answers.children;
     confirmedTopic = get("lead-topic");
     const topic = intakeTopics[confirmedTopic];
     if (previous?.field && previous.field !== topic?.field && answers[previous.field] === previous.value) {
@@ -1240,7 +1267,9 @@ function startManager(session, send) {
     go(id, currentProject);
   }
 
-  function restart() {
+  function restart(restore=false) {
+    if(!restore)try{sessionStorage.removeItem(meetingStorageKey);}catch(_){}
+    multipleChoices.clear();graphChoices.clear();travelChoices=[];
     routeGraph.clearChoice();
     const sample = sampleInputs[get("practice")] || sampleInputs.none;
     order = get("route-mode") === "short" ? managerStory.short : managerStory.main;
@@ -1283,6 +1312,7 @@ function startManager(session, send) {
     byId("selection-result").value = "";
     syncSchoolControl();
     stage.scrollTop = 0;
+    if(restore)restoreMeeting();
     show();
   }
 
@@ -1300,7 +1330,7 @@ function startManager(session, send) {
 
   function moveForward(skipEpisodes = false) {
     if(currentScene==='U15R'&&futureReviewReturn()){continueAfterFuture();return;}
-    if(routeGraph.handles(currentScene)&&!routeGraph.next(currentScene)){if(currentScene==='U05'&&!get('lead-transport')&&!hasAuthoredScreenType(currentScene)){byId('visual-controls').scrollIntoView({block:'nearest'});byId('visual-options').querySelector('button:nth-child(2)')?.focus();}else routeGraph.choose();return;}
+    if(routeGraph.handles(currentScene)&&!routeGraph.next(currentScene)){if(currentScene==='U05'&&!get('lead-transport')&&!hasAuthoredScreenType(currentScene)&&!routeGraph.targets(currentScene).length){byId('visual-controls').scrollIntoView({block:'nearest'});byId('visual-options').querySelector('button:nth-child(2)')?.focus();}else routeGraph.choose();return;}
     if (route.at(-1).lifePreview) {
       back();
       return;
@@ -1330,7 +1360,7 @@ function startManager(session, send) {
     }
     if(stageForScene(currentScene)?.number===2){const target=nextFor(currentScene);if(target&&stageForScene(target)?.number===2)go(target);else openProjectHub();return;}
     if(currentScene==='U19'&&!byId('price-limit').reportValidity())return;
-    if(routeGraph.handles(currentScene)){saveCurrentAnswers();routeGraph.open(routeGraph.next(currentScene));return;}
+    if(routeGraph.handles(currentScene)){saveCurrentAnswers();routeGraph.advance(routeGraph.next(currentScene));return;}
     saveCurrentAnswers();
     const branch = branchSteps.get(currentScene);
     if ((currentScene === "U15" && futureReviewReturn())
@@ -1477,19 +1507,49 @@ function startManager(session, send) {
   const originalStages=storyStages.map(stage=>JSON.parse(JSON.stringify(stage))),baseShort=[...managerStory.short];
   function showKnownNeeds(){
     const overview=isProjectOverview(currentScene)||isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene)||hasAuthoredScreenType(currentScene),box=byId('known-needs');
-    box.hidden=!overview;
+    box.hidden=false;
     byId('needs-card').classList.toggle('overview-needs',overview);
     byId('needs-title').textContent=overview?'Потребности клиента':'Потребности по текущему слайду';
     const purpose=get('lead-purpose'),children=get('lead-children');
     const labels=[purpose&&byId('lead-purpose').selectedOptions[0].textContent,
       purpose==='self'&&children&&({yes:'С детьми',no:'Без детей'})[children],
-      ...criteriaFor({...meetingRequest(),topic:get('lead-topic')}),...additionalNeeds].map(value=>intakeTopics[value]?.label||value).filter(Boolean);
+      ...criteriaFor({...meetingRequest(),topic:get('lead-topic')}),...additionalNeeds,...travelChoices.map(v=>({mt:'Общественный транспорт',auto:'На машине',pd:'Пешком'})[v])].map(value=>intakeTopics[value]?.label||value).filter(Boolean);
     if(get('work')==='yes')labels.push('Место для работы дома');
     box.replaceChildren(...[...new Set(labels)].map(text=>{const chip=document.createElement('span');chip.className='known-need';chip.textContent=text;return chip;}));
-    byId('known-needs-empty').hidden=!overview||Boolean(labels.length);
+    byId('known-needs-empty').hidden=true;
     byId('known-needs-empty').textContent=isInfrastructureStory(currentScene)?'Если нужная тема еще неизвестна, уточните ее одним вопросом. Известные потребности подтверждаем в разговоре.':'Потребности пока не уточнены. Можно продолжить общий обзор или уточнить запрос.';
   }
   let activeAuthoringDoc={scenes:{}};
+  const meetingStorageKey=PresenterWorkspace.key('samolet.presenter.meeting.v1')+'.'+session;
+  const meetingFields=[...new Set([...Object.values(needsBindings),'children','school','work','future','priority','room-count','price-limit','lead-route-limit'])];
+  function persistMeeting(){
+    if(!route?.length)return;
+    try{sessionStorage.setItem(meetingStorageKey,JSON.stringify({version:1,fields:Object.fromEntries(meetingFields.map(id=>[id,get(id)])),answers,additionalNeeds:[...additionalNeeds],needsExtra,choices:[...multipleChoices],graphChoices:[...graphChoices],travelChoices,accents:[...accents],route:route.filter(s=>!s.lifePreview).map(s=>({id:s.id,project:s.project})),confirmedTopic,intakeDraft}));}catch{/* The live meeting remains usable when browser storage is unavailable. */}
+  }
+  function restoreMeeting(){
+    try{
+      const saved=JSON.parse(sessionStorage.getItem(meetingStorageKey)||'null');if(saved?.version!==1)return;
+      for(const id of meetingFields){const value=saved.fields?.[id];if(typeof value==='string'&&value.length<=1200)byId(id).value=value;}
+      answers=saved.answers&&typeof saved.answers==='object'?saved.answers:{};
+      additionalNeeds=new Set((saved.additionalNeeds||[]).filter(v=>typeof v==='string'&&v.length<80));needsExtra=saved.needsExtra||{};
+      for(const[key,values]of saved.choices||[])if(typeof key==='string'&&Array.isArray(values))multipleChoices.set(key,values.filter(n=>Number.isInteger(n)&&n>0&&n<=20));
+      for(const[key,values]of saved.graphChoices||[])if(typeof key==='string'&&Array.isArray(values))graphChoices.set(key,values.filter(v=>typeof v==='string'&&v.length<100));
+      travelChoices=(saved.travelChoices||[]).filter(v=>['mt','auto','pd'].includes(v));
+      for(const[key,value]of saved.accents||[])if(typeof key==='string'&&Number.isInteger(value)&&value>=0&&value<=20)accents.set(key,value);
+      // Reload returns to the opening slide; the private request and all branch selections survive.
+      confirmedTopic=typeof saved.confirmedTopic==='string'?saved.confirmedTopic:'';intakeDraft=saved.intakeDraft||{};syncSchoolControl();
+      lastLeadBudget=get('lead-budget');lastLeadRooms=get('lead-rooms');
+    }catch{/* Corrupt private meeting state is never imported as presentation content. */}
+  }
+  function refreshMeetingUI(){
+    const editing=document.body.classList.contains('editor-on'),action=byId('cue-action'),cue=byId('cue');
+    action.hidden=!editing&&!action.textContent.trim();cue.hidden=!editing&&!cue.textContent.trim();cue.closest('.cue-card').hidden=!editing&&action.hidden&&cue.hidden;
+    byId('cue-meta').hidden=true;byId('quick-needs').hidden=true;byId('known-needs-empty').hidden=true;
+    const hasNeeds=byId('known-needs').children.length>0,interactive=['authored-needs','infrastructure-controls','experience-controls','visual-controls'].some(id=>!byId(id).hidden);
+    byId('needs-card').classList.toggle('empty-needs',!hasNeeds&&!interactive&&!editing);
+    byId('all-needs').textContent=hasNeeds?'Изменить потребности':'Потребности';
+  }
+  window.PresenterMeetingUI={refresh:refreshMeetingUI};
   function showAuthoredNeeds(doc){
     activeAuthoringDoc=doc;
     const custom=Boolean(publicStory.scenes[currentScene]?.custom),authored=hasAuthoredScreenType(currentScene),controlled=custom||authored;
@@ -1497,16 +1557,17 @@ function startManager(session, send) {
     byId('needs-card').dataset.needsMode=custom?mode:'common';
     byId('configure-needs').hidden=false;
     showKnownNeeds();
-    byId('quick-needs').hidden=controlled?mode!=='common':isProjectOverview(currentScene)||isTransportStory(currentScene)||isInfrastructureStory(currentScene)||isFollowingStory(currentScene)||currentScene==='P04';
+    byId('quick-needs').hidden=true;
     byId('authored-needs').hidden=!controlled||mode!=='question';
     if(authored)for(const id of ['visual-controls','branch-options','household-fields','future-fields','priority-fields'])byId(id).hidden=true;
     const options=byId('authored-answers');options.replaceChildren();
-    if(!controlled||mode!=='question')return;
+    if(!controlled||mode!=='question'){refreshMeetingUI();return;}
     byId('authored-question').textContent=definition.question||'';
     for(const[index,label]of [[0,'Пока не уточнили'],...Object.entries(definition).filter(([key,text])=>/^choice-([1-9]|1[0-9]|20)$/.test(key)&&text.trim()).map(([key,text])=>[Number(key.slice(7)),text]).sort((a,b)=>a[0]-b[0])]){
-      const button=document.createElement('button');button.type='button';button.textContent=label;button.dataset.answer=String(index);button.setAttribute('aria-pressed',String(index===(accents.get(sceneKey())||0)));
-      button.addEventListener('click',()=>window.PresenterSlideController.selectChoice(index));options.append(button);
+      const button=document.createElement('button');button.type='button';button.textContent=label;button.dataset.answer=String(index);button.setAttribute('aria-pressed',String(selectedChoices(currentScene).includes(index)||index===0&&!selectedChoices(currentScene).length));
+      button.addEventListener('click',()=>window.PresenterSlideController.selectChoice(index,document.body.classList.contains('editor-on')));options.append(button);
     }
+    refreshMeetingUI();
   }
   let firstSlidesSignature=JSON.stringify([[],[]]);
   const slideTitle=(id,doc)=>{
@@ -1543,13 +1604,13 @@ function startManager(session, send) {
       }
     },
     refreshTitles(doc){showAuthoredNeeds(doc);showInfrastructureControls(currentScene);showFollowingControls(currentScene);showGraphTravelChoices(currentScene);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
-    selectChoice(index){routeGraph.clearChoice(currentScene);if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;const def=activeAuthoringDoc.scenes?.[(publicStory.scenes[currentScene]?.custom?'$slide:':'$screen:')+currentScene]?.fields||{},travel=def['transport-'+index];if(['auto','mt','pd'].includes(travel))byId('lead-transport').value=travel;accents.set(sceneKey(),index);show(true);},
+    selectChoice(index,preview=false){routeGraph.clearChoice(currentScene);if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;const def=activeAuthoringDoc.scenes?.[(publicStory.scenes[currentScene]?.custom?'$slide:':'$screen:')+currentScene]?.fields||{},travel=def['transport-'+index];if(['auto','mt','pd'].includes(travel))byId('lead-transport').value=travel;if(preview){multipleChoices.set(sceneKey(),index?[index]:[]);accents.set(sceneKey(),index);show(true);}else toggleChoice(currentScene,index);},
     stage(){return stageForScene(currentScene)?.number||1;},
     after(){const stage=stageForScene(currentScene)||storyStages[0];return stage.scenes.includes(currentScene)?currentScene:stage.scenes.at(-1)||'';},
     open(id){if(publicStory.scenes[id]&&stageForScene(id))go(id,demoProject);},
     canDelete(){return Boolean(publicStory.scenes[currentScene]?.custom)||storyStages[0].scenes.includes(currentScene);}
   };
-  restart();
+  restart(true);
   showStartupReady();
 
   return {

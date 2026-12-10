@@ -216,3 +216,13 @@ button:disabled{opacity:.42;cursor:not-allowed}.secondary{background:#e5f1ff;col
 #experience-controls{border-top:1px solid #e7edf5;margin-top:16px;padding-top:16px}#experience-controls h3{font-size:15px;margin:0 0 8px}#experience-controls .source-link{display:inline-block;margin-top:14px}
 
 .scene-frame>video{display:block;width:100%;height:100%;object-fit:cover;background:#15283a}.scene-frame:has(>video) .frame-notes{padding-bottom:70px}.company-evidence-visual>video{display:block;width:100%;height:100%;object-fit:cover}.company-evidence-visual:has(>video) figcaption{bottom:50px}.editor-video-options{display:flex;gap:20px;margin:12px 0}.editor-video-options[hidden]{display:none}.editor-video-options label{display:flex;align-items:center;gap:7px}.workspace-badge{font-size:12px;font-weight:600;color:#315d91;padding:6px 10px;border-radius:20px;background:#e6f1ff}.workspace-link{font-size:12px;color:#007cff;padding:8px}
+
+/* A blank request stays a single entry point, without unknown-value form fields. */
+.cue-card #cue-meta,.audience-label{display:none!important}
+#needs-card.empty-needs{display:block;padding:0;background:transparent}
+#needs-card.empty-needs .needs-header h2{display:none!important}
+#needs-card.empty-needs .needs-header{justify-content:flex-start;margin:0}
+#needs-card.empty-needs #all-needs{padding:10px 16px;font-size:13px}
+#needs-card[data-needs-mode=none]{display:block}
+.manager-action[hidden],.cue-card[hidden]{display:none!important}
+.authored-answers button[aria-pressed=true]::before,.visual-options button[aria-pressed=true]:not(:first-child)::before{content:'✓ ';}

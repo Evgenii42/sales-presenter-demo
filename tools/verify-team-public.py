@@ -8,7 +8,7 @@ def get(url):
   except urllib.error.HTTPError as error:
    if error.code not in [429,500,502,503,504] or attempt==2:raise
    time.sleep(2)
-files=['index.html','client.html','workspaces.html','workspace.css','workspace-registry.json','workspaces.js','workspace-dashboard.js','workspace-github.js','workspace-merge.js','workspace-team.js','workspace-team-dashboard.js','workspace-create.js','editor-session.js','editor-recovery.js','editor-model.js','editor-media-store.js','media-playback.js','editor-images.js','editor.css','editor-publish-feedback.js','editor-history.js','editor-history-dialog.js','slide-meta.js','editor-layers.js','editor.js','manager.js','show.js','catalog-share.js','design.css','brand-public.js','brand-manager.js','presentation-edits.json']
+files=['index.html','client.html','workspaces.html','workspace.css','workspace-registry.json','workspaces.js','workspace-dashboard.js','workspace-github.js','workspace-merge.js','workspace-team.js','workspace-team-dashboard.js','workspace-create.js','editor-session.js','editor-recovery.js','editor-model.js','editor-media-store.js','media-playback.js','editor-images.js','editor.css','editor-publish-feedback.js','editor-history.js','editor-history-dialog.js','slide-meta.js','story-sequence.js','route-graph.js','editor-layers.js','editor.js','manager.js','show.js','catalog-share.js','design.css','brand-public.js','brand-manager.js','presentation-edits.json']
 expected_index=subprocess.check_output(['git','show',args.commit+':index.html'],cwd=root).replace(b'\r\n',b'\n')
 run=None;latest=None;workflowWarning=None
 for attempt in range(24):

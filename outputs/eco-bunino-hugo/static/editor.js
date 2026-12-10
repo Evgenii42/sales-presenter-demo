@@ -295,7 +295,7 @@
       renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();PresenterLayers.captions(placementNodes,value);
       if(enabled&&selected?.field)fields.get(selected.field)?.node.classList.add('editor-selected');
       if(enabled&&selected?.caption)[...stageEl.querySelectorAll('[data-editor-caption]')].find(n=>n.dataset.editorCaption===selected.caption)?.classList.add('editor-selected');
-      if(isManager){window.PresenterSlideController?.refreshTitles(doc);const remove=toolbar?.querySelector('#editor-delete-slide');if(remove)remove.disabled=!window.PresenterSlideController?.canDelete();}
+      if(isManager){window.PresenterSlideController?.refreshTitles(doc);window.PresenterMeetingUI?.refresh();const remove=toolbar?.querySelector('#editor-delete-slide');if(remove)remove.disabled=!window.PresenterSlideController?.canDelete();}
     }finally{reconciling=false;}
   }
   function schedule(){if(queued||reconciling)return;queued=true;requestAnimationFrame(()=>{queued=false;reconcile();});}
@@ -434,7 +434,7 @@
       const addRow=row=>{
         const wrap=element('div',{class:'editor-choice-row'}),input=element('input',{'data-answer-slot':row.slot,'aria-label':'Ответ '+row.slot,maxlength:120});input.value=row.label;
         const frame=element('button',{type:'button'},'Настроить кадр'),remove=element('button',{type:'button','aria-label':'Удалить ответ '+row.slot},'×');
-        remove.onclick=()=>wrap.remove();frame.onclick=()=>{try{saveConfiguration(body);window.PresenterSlideController.selectChoice(row.slot);dialog.close();report('Выбран ответ «'+input.value.trim()+'». Меняйте картинку, тексты и плашки обычными инструментами.');}catch(error){dialog.querySelector('[role=status]').textContent=error.message;}};
+        remove.onclick=()=>wrap.remove();frame.onclick=()=>{try{saveConfiguration(body);window.PresenterSlideController.selectChoice(row.slot,true);dialog.close();report('Выбран ответ «'+input.value.trim()+'». Меняйте картинку, тексты и плашки обычными инструментами.');}catch(error){dialog.querySelector('[role=status]').textContent=error.message;}};
         const next=element('select',{'data-next-slot':row.slot,'aria-label':'Переход после ответа '+row.slot});next.append(new Option('Продолжить по истории',''));const doc=mergedDoc(),number=window.PresenterSlideController.stage();window.RouteGraphModel.ids(doc,number).filter(target=>target!==id).forEach(target=>next.append(new Option(doc.scenes?.['$node:'+target]?.fields.title||doc.scenes?.['$slide:'+target]?.fields.title||brandContent.scenes[target]?.title||target,target)));next.value=row.next||'';wrap.append(input,next);if(window.PresenterSlideController.stage()===4){const transport=element('select',{'data-transport-slot':row.slot,'aria-label':'Способ поездки для ответа '+row.slot});for(const[v,t]of [['','Не менять способ поездки'],['auto','На машине'],['mt','Общественный транспорт'],['pd','Пешком']])transport.append(new Option(t,v));transport.value=row.transport||'';wrap.append(transport);}wrap.append(frame,remove);list.append(wrap);
       };
       rows.forEach(addRow);

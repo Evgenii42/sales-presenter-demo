@@ -76,13 +76,13 @@
       if(travel)context.selectMode(travel);
       selectedBranches.set(from,{target,mode:mode(),answer:context.answer?.(from)||0});if(notify)context.changed();
     }
-    const targets=id=>{const selected=selectedTarget(id);if(selected)return[selected];const all=edges().filter(e=>e.from===id),answer=context.answer?.(id)||0;const answerEdges=all.filter(e=>e.mode==='answer'+answer),modeEdges=all.filter(e=>e.mode===mode());return(answerEdges.length?answerEdges:modeEdges.length?modeEdges:all.filter(e=>e.mode==='any')).map(e=>e.to);};
+    const targets=id=>{const selected=selectedTarget(id);if(selected)return[selected];const all=edges().filter(e=>e.from===id),answers=context.answers?.(id)||[context.answer?.(id)||0],modes=id==='U05'?(context.modes?.()||[mode()]):[mode()];const answerEdges=answers.flatMap(a=>all.filter(e=>e.mode==='answer'+a)),modeEdges=modes.flatMap(m=>all.filter(e=>e.mode===m));const found=answerEdges.length?answerEdges:modeEdges.length?modeEdges:all.filter(e=>e.mode==='any');const extra=(context.extraTargets?.(id)||[]).filter(to=>all.some(e=>e.to===to)).sort((a,b)=>all.findIndex(e=>e.to===a)-all.findIndex(e=>e.to===b));return [...new Set([...(found.length>1&&!answerEdges.length&&!modeEdges.length?[]:found.map(e=>e.to)),...extra])];};
     const isChoice=id=>model().choiceNodes.some(n=>n.id===id);
-    const next=(id,seen=new Set())=>{if(id==='U05'&&number()===4&&!mode()&&!selectedTarget(id)&&!edges().some(e=>e.from===id&&e.mode==='answer'+(context.answer?.(id)||0)))return;const found=targets(id);if(found.length!==1)return;const target=found[0];if(!isChoice(target))return target;if(seen.has(target))return;seen.add(target);return next(target,seen);};
-    function openNode(id,preserveMode=false){
+    const next=(id,seen=new Set())=>{const sequence=PresenterStorySequence.plan(model().root,model().exit,edges(),targets).filter(n=>!isChoice(n)),index=sequence.indexOf(id);if(index>=0)return sequence[index+1];const found=targets(id);if(found.length!==1)return;const target=found[0];if(!isChoice(target))return target;if(seen.has(target))return;seen.add(target);return next(target,seen);};
+    function openNode(id,preserveMode=false,advancing=false){
       if(typeof id!=="string"||!ids().includes(id)){render();return;}
-      selectBranch(context.scene(),id);
-      if(isChoice(id)){selectedChoice=id;const target=next(id);if(target)return openNode(target,preserveMode);render();return;}selectedChoice='';
+      if(!advancing)selectBranch(context.scene(),id);
+      if(isChoice(id)){selectedChoice=id;const target=next(id);if(target)return openNode(target,preserveMode,advancing);render();return;}selectedChoice='';
       const start=edges().find(e=>e.from==='U05'&&e.to===id&&['auto','mt','pd'].includes(e.mode));
       if(start&&(!preserveMode||!context.mode()))context.selectMode(start.mode);else if((!preserveMode||!context.mode())&&id.startsWith('T02.'))context.selectMode('auto');else if((!preserveMode||!context.mode())&&id.startsWith('T01.'))context.selectMode('mt');
       context.navigate(id);
@@ -94,6 +94,13 @@
       const nav=outline.querySelector('nav');nav.replaceChildren();
       const head=document.createElement('div');head.className='route-graph-heading';
       const hint=document.createElement('p');hint.textContent='Выберите тему на схеме. Стрелки показывают следующий шаг.';head.append(hint);
+      if(selectedChoice&&isChoice(selectedChoice)){
+        const choices=document.createElement('div');choices.className='authored-answers';
+        for(const target of [...new Set(edges().filter(e=>e.from===selectedChoice).map(e=>e.to))]){
+          const button=document.createElement('button');button.type='button';button.className='route-choice-option';button.textContent=title(target);button.setAttribute('aria-pressed',String((context.extraTargets?.(selectedChoice)||[]).includes(target)));button.onclick=()=>api.toggle(selectedChoice,target);choices.append(button);
+        }
+        head.append(choices);
+      }
       if(window.PresenterGraphEditor?.enabled()){
         const edit=document.createElement('button');edit.type='button';edit.className='secondary';edit.textContent='Изменить переходы';edit.id='edit-route-graph';edit.onclick=editGraph;head.append(edit);for(const[label,kind]of [['+ Экран','screen'],['+ Развилка','choice']]){const add=document.createElement('button');add.type='button';add.className='secondary';add.textContent=label;add.onclick=()=>window.PresenterGraphEditor.create(kind,number(),selectedChoice||context.scene());head.append(add);}
       }
@@ -133,7 +140,7 @@
       for(const[label,fn]of [['Сбросить к исходной схеме',()=>{draft=definition(doc,number()).links;draw();}],['Отмена',()=>dialog.close()],['Сохранить схему',()=>{try{window.PresenterGraphEditor.save(validate(draft,doc,number()),number());dialog.close();}catch(e){status.textContent=e.message;}}]]){const button=document.createElement('button');button.type='button';button.textContent=label;button.onclick=fn;actions.append(button);}dialog.append(actions);
       dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();
     }
-    const api={next,targets,render,label:title,selection:id=>selectedTarget(id)||(mode()&&targets(id).length===1&&(/^[CN]-/.test(targets(id)[0])||edges().some(e=>e.from===id&&e.to===targets(id)[0]&&e.mode==='pd'))?targets(id)[0]:undefined),clearChoice(id){if(id)selectedBranches.delete(id);else selectedBranches.clear();},select:(from,target)=>selectBranch(from,target,true),extraChoices:id=>{const found=new Map();for(const edge of edges().filter(e=>e.from===id&&(/^[CN]-/.test(e.to)||e.mode==='pd')))if(!found.has(edge.to))found.set(edge.to,{id:edge.to,title:title(edge.to)});return[...found.values()];},focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||number()===5&&brandContent.infrastructure||brandContent.experiences?.[number()]?.choices.length||doc.layout?.[graphKey(number())]),
+    const api={next,targets,render,label:title,selection:id=>selectedTarget(id)||(mode()&&targets(id).length===1&&(/^[CN]-/.test(targets(id)[0])||edges().some(e=>e.from===id&&e.to===targets(id)[0]&&e.mode==='pd'))?targets(id)[0]:undefined),clearChoice(id){if(id)selectedBranches.delete(id);else selectedBranches.clear();},select:(from,target)=>selectBranch(from,target,true),toggle(from,target){if(!(context.extraTargets?.(from)||[]).includes(target))selectBranch(from,target);selectedBranches.delete(from);context.toggleTarget?.(from,target);context.changed();if(selectedChoice){document.getElementById('scene-menu').open=true;render();}},selections:id=>context.extraTargets?.(id)||[],extraChoices:id=>{const found=new Map();for(const edge of edges().filter(e=>e.from===id&&(/^[CN]-/.test(e.to)||e.mode==='pd')))if(!found.has(edge.to))found.set(edge.to,{id:edge.to,title:title(edge.to)});return[...found.values()];},focus(id){selectedChoice=id;document.getElementById('scene-menu').open=true;render();document.querySelector('[data-stage-scene="'+id+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'});},open:id=>openNode(id,true),advance:id=>openNode(id,true,true),edit:editGraph,visible:()=>context.active(),handles:id=>context.inStage?.(id)&&Boolean(number()===4||number()===5&&brandContent.infrastructure||brandContent.experiences?.[number()]?.choices.length||doc.layout?.[graphKey(number())]||edges().some(e=>e.mode.startsWith('answer'))),
       apply(value){doc=value;let nextLinks;try{nextLinks=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());}catch(_){return;}const nextSignature=JSON.stringify([number(),nextLinks]);if(nextSignature!==signature){links=nextLinks;linkStage=number();signature=nextSignature;context.changed();}else render();},
       choose(){const id=context.scene(),choices=targets(id);selectedChoice=choices.find(isChoice)||'';document.getElementById('scene-menu').open=true;render();document.querySelector('.route-graph-node[aria-current=step]')?.focus();}
     };

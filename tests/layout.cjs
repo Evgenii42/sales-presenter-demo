@@ -6,7 +6,7 @@ const {chromium}=require('playwright');const fs=require('node:fs');const path=re
  // ResizeObserver settles the initial 4px divider shift before taking drag coordinates.
  await p.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
  let bounds=await p.locator('#pane-divider').boundingBox();await p.mouse.move(bounds.x+4,bounds.y+120);await p.mouse.down();await p.mouse.move(bounds.x-130,bounds.y+120,{steps:10});await p.mouse.up();const changed=await p.locator('#pane-divider').getAttribute('aria-valuenow');check('Pointer resize',Number(changed)<50,changed);
- await p.reload();await p.waitForSelector('[data-scene]');check('Width survives reload',await p.locator('#pane-divider').getAttribute('aria-valuenow')===changed);
+ await p.reload();await p.waitForSelector('[data-scene]');await p.waitForFunction(value=>document.querySelector('#pane-divider').getAttribute('aria-valuenow')===value,changed);check('Width survives reload',await p.locator('#pane-divider').getAttribute('aria-valuenow')===changed);
  await p.locator('#pane-divider').focus();await p.keyboard.press('Home');let tools=await p.locator('.tools').boundingBox();check('Minimum manager width',tools.width>=459.5,tools.width);await p.keyboard.press('End');let preview=await p.locator('.client-preview').boundingBox();check('Minimum client width',preview.width>=459.5,preview.width);await p.locator('#pane-divider').dblclick();
  check('Only the working edition is exposed',await p.locator('select#copy-edition').count()===0&&await p.locator('#compare-copy').isHidden());
 

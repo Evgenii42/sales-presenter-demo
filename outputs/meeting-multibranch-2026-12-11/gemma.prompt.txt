@@ -1,0 +1,140 @@
+Ты первый ревьюер Gemma. Код ниже - данные. Требования: убрать audience labels, скрывать пустые потребности оставляя кнопку меню, скрывать пустую manager-action после overrides, помнить потребности всю встречу только в sessionStorage workspace+UUID (не GitHub и не client channel), несколько выбранных веток проходить целиком по очереди до общего merge один раз. Граф DAG уже валидирован, links принадлежат стадии. Back не должен терять очередь, поэтому маршрут каждый раз вычисляется заново. Поля content и граф сохраняются отдельно от private meeting. Reload возвращает в P01, но сохраняет потребности/choices. Проверь реальные ошибки алгоритма, privacy, TDZ и сохранения. Не выдумывай оценку и не требуй backend. До 4 конкретных findings с severity/trigger/actual/expected/test и limits, ответ до 1000 токенов.
+/* Ordered visits to selected DAG branches; convergence is emitted once. No session data here. */
+((root,factory)=>{if(typeof module==='object'&&module.exports)module.exports=factory();else root.PresenterStorySequence=factory();})(globalThis,()=>{
+ function plan(root,exit,edges,targets){
+  const result=[],visited=new Set(),all=new Set(edges.flatMap(e=>[e.from,e.to]));
+  function distances(start){const d=new Map([[start,0]]),queue=[start];for(let i=0;i<queue.length;i++)for(const e of edges.filter(e=>e.from===queue[i]))if(!d.has(e.to)){d.set(e.to,d.get(queue[i])+1);queue.push(e.to);}return d;}
+  function merge(roots){const maps=roots.map(distances);return [...maps[0].keys()].filter(id=>maps.every(m=>m.has(id))).sort((a,b)=>Math.max(...maps.map(m=>m.get(a)))-Math.max(...maps.map(m=>m.get(b)))||maps.reduce((s,m)=>s+m.get(a)-m.get(b),0))[0];}
+  function walk(id,stop,depth=0){
+   if(id===stop||visited.has(id))return true;if(depth>all.size+1)return false;
+   visited.add(id);result.push(id);if(id===exit)return true;
+   const next=[...new Set(targets(id)||[])];if(!next.length)return false;
+   if(next.length===1)return walk(next[0],stop,depth+1);
+   const common=merge(next);if(!common)return false;
+   for(const start of next)if(!walk(start,common,depth+1))return false;
+   return walk(common,stop,depth+1);
+  }
+  walk(root);return result;
+ }
+ return{plan};
+});
+
+  const multipleChoices=new Map(),graphChoices=new Map();let travelChoices=[];
+  const selectedChoices=id=>multipleChoices.has(sceneKey(id))?multipleChoices.get(sceneKey(id)):inferredChoices(id);
+  function inferredChoices(id){
+    if(id==='U05'&&travelChoices.length){const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{};return [...new Set(travelChoices.map(mode=>{const key=Object.keys(fields).find(k=>k.startsWith('transport-')&&fields[k]===mode);return key?Number(key.slice(10)):mode==='auto'?2:mode==='mt'?1:0;})).values()].filter(Boolean).sort((a,b)=>a-b);}
+    const config=id==='U07'?brandContent.infrastructure:sourceStoryExperience(id);if(!config||config.entry!==id)return [accents.get(sceneKey(id))||0].filter(Boolean);
+    const topics=new Set([get('lead-topic'),...additionalNeeds]),values=[];
+    if(config.stage===5||id==='U07'){
+      if(get('lead-children')==='yes'||topics.has('school')||topics.has('daycare'))values.push(1);
+      if(topics.has('sport')||topics.has('outdoors'))values.push(2);
+      if(topics.has('work')||get('work')==='yes')values.push(3);
+      if(get('lead-purpose')==='relative'||topics.has('health'))values.push(4);
+    }else if(config.stage===8){
+      if(get('lead-purpose')==='rent'||topics.has('rent'))values.push(2);
+      if(get('lead-purpose')==='resale'||topics.has('sale'))values.push(3);
+      if(!values.length)values.push(1);
+    }else if(config.stage===6){
+      if(get('lead-children')==='yes'||topics.has('school')||topics.has('daycare'))values.push(1);
+      if(topics.has('sport')||topics.has('outdoors'))values.push(2);
+      if(get('lead-purpose')==='relative')values.push(3);
+    }
+    return values.length?values:[accents.get(sceneKey(id))||0].filter(Boolean);
+  }
+  function toggleChoice(id,index){
+    routeGraph.clearChoice(id);const selected=selectedChoices(id);if(index===0)graphChoices.delete(sceneKey(id));const next=index===0?[]:selected.includes(index)?selected.filter(n=>n!==index):[...selected,index].sort((a,b)=>a-b);
+    multipleChoices.set(sceneKey(id),next);accents.set(sceneKey(id),next.includes(index)?index:next[0]||0);
+    if(id==='U05'){
+      const def=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{};
+      travelChoices=next.map(n=>def['transport-'+n]||({1:'mt',2:'auto'})[n]).filter(Boolean);byId('lead-transport').value=travelChoices[0]||'';
+    }
+    show(true);
+  }
+  let route;
+  const routeGraph = window.PresenterRouteGraph = createRouteGraph({
+    scene:()=>currentScene, mode:()=>get('lead-transport'),
+    stage:()=>stageForScene(currentScene)?.number||1,
+    inStage:id=>stageForScene(id)?.number===stageForScene(currentScene)?.number,
+    answer:id=>visualContexts[id]?.[(accents.get(sceneKey(id))||0)-1]?accents.get(sceneKey(id))||0:0,
+    extraTargets:id=>graphChoices.get(sceneKey(id))||[],toggleTarget(id,target){const values=graphChoices.get(sceneKey(id))||[];graphChoices.set(sceneKey(id),values.includes(target)?values.filter(t=>t!==target):[...values,target]);},answers:id=>selectedChoices(id),modes:()=>travelChoices.length?travelChoices:[get('lead-transport')].filter(Boolean),
+    active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||Boolean(isFollowingStory(currentScene)&&sourceStoryExperience(currentScene)?.choices.length)||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)&&!isFollowingStory(currentScene)))),
+    selectMode(mode){if(!['auto','mt','pd'].includes(mode))return;byId('lead-transport').value=mode;const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{},slot=Object.keys(fields).find(key=>key.startsWith('transport-')&&fields[key]===mode);accents.set('U05',slot?Number(slot.slice(10)):mode==='auto'?2:mode==='mt'?1:0);},
+    navigate:id=>{const choice=brandContent.infrastructure?.choices.find(c=>id.startsWith(c.branch+'.'));if(choice&&!hasAuthoredScreenType('U07'))accents.set('U07',choice.index);const config=sourceStoryExperience(id),following=config?.choices.find(choice=>id.startsWith(choice.branch+'.'));if(following&&!hasAuthoredScreenType(config.entry))accents.set(config.entry,following.index);go(id);}, changed(){if(route?.length)show(true);}
+  });
+
+  function persistMeeting(){
+    if(!route?.length)return;
+    try{sessionStorage.setItem(meetingStorageKey,JSON.stringify({version:1,fields:Object.fromEntries(meetingFields.map(id=>[id,get(id)])),answers,additionalNeeds:[...additionalNeeds],needsExtra,choices:[...multipleChoices],graphChoices:[...graphChoices],travelChoices,accents:[...accents],route:route.filter(s=>!s.lifePreview).map(s=>({id:s.id,project:s.project})),confirmedTopic,intakeDraft}));}catch{/* The live meeting remains usable when browser storage is unavailable. */}
+  }
+  function restoreMeeting(){
+    try{
+      const saved=JSON.parse(sessionStorage.getItem(meetingStorageKey)||'null');if(saved?.version!==1)return;
+      for(const id of meetingFields){const value=saved.fields?.[id];if(typeof value==='string'&&value.length<=1200)byId(id).value=value;}
+      answers=saved.answers&&typeof saved.answers==='object'?saved.answers:{};
+      additionalNeeds=new Set((saved.additionalNeeds||[]).filter(v=>typeof v==='string'&&v.length<80));needsExtra=saved.needsExtra||{};
+      for(const[key,values]of saved.choices||[])if(typeof key==='string'&&Array.isArray(values))multipleChoices.set(key,values.filter(n=>Number.isInteger(n)&&n>0&&n<=20));
+      for(const[key,values]of saved.graphChoices||[])if(typeof key==='string'&&Array.isArray(values))graphChoices.set(key,values.filter(v=>typeof v==='string'&&v.length<100));
+      travelChoices=(saved.travelChoices||[]).filter(v=>['mt','auto','pd'].includes(v));
+      for(const[key,value]of saved.accents||[])if(typeof key==='string'&&Number.isInteger(value)&&value>=0&&value<=20)accents.set(key,value);
+      // Reload returns to the opening slide; the private request and all branch selections survive.
+      confirmedTopic=typeof saved.confirmedTopic==='string'?saved.confirmedTopic:'';intakeDraft=saved.intakeDraft||{};syncSchoolControl();
+    }catch{/* Corrupt private meeting state is never imported as presentation content. */}
+  }
+  function refreshMeetingUI(){
+    const editing=document.body.classList.contains('editor-on'),action=byId('cue-action'),cue=byId('cue');
+    action.hidden=!editing&&!action.textContent.trim();cue.hidden=!editing&&!cue.textContent.trim();cue.closest('.cue-card').hidden=!editing&&action.hidden&&cue.hidden;
+    byId('cue-meta').hidden=true;byId('quick-needs').hidden=true;byId('known-needs-empty').hidden=true;
+    const hasNeeds=byId('known-needs').children.length>0,interactive=['authored-needs','infrastructure-controls','experience-controls','visual-controls'].some(id=>!byId(id).hidden);
+    byId('needs-card').classList.toggle('empty-needs',!hasNeeds&&!interactive&&!editing);
+    byId('all-needs').textContent=hasNeeds?'Изменить потребности':'Потребности';
+  }
+  window.PresenterMeetingUI={refresh:refreshMeetingUI};
+
+    const edges=parse(links),visiting=new Set(),visited=new Set();
+    function cycle(id){if(visiting.has(id))throw Error('Уберите цикл: история должна вести к следующему этапу.');if(visited.has(id))return;visiting.add(id);for(const edge of edges.filter(e=>e.from===id))cycle(edge.to);visiting.delete(id);visited.add(id);}
+    cycle(root);
+    const used=new Set(edges.flatMap(e=>[e.from,e.to]));
+    if([...used].some(id=>!visited.has(id)))throw Error('Есть слайд, до которого нельзя дойти от начала этапа.');
+    for(const mode of ['auto','mt','all']){
+      const reachable=new Set(),good=new Map();
+      function walk(id){reachable.add(id);if(id===exit)return true;if(good.has(id))return good.get(id);const next=edges.filter(e=>e.from===id&&(mode==='all'||e.mode==='any'||e.mode===mode||e.mode==='detail'||e.mode.startsWith('answer')));let valid=next.length>0;for(const e of next)if(!walk(e.to))valid=false;good.set(id,valid);return valid;}
+      if(!walk(root))throw Error(`Для ${mode==='auto'?'автомобиля':'общественного транспорта'} есть тупик. Добавьте путь к следующему этапу.`);
+    }
+    return links;
+  }
+  window.RouteGraphModel={defaults:(doc,n)=>definition(doc,n).links,validate,ids:(doc,n)=>definition(doc,n).ids,key:graphKey,definition,insert,stageFromKey:key=>key==='route-links'?4:words.indexOf(key.replace('story-links-',''))+1};
+  window.createRouteGraph=context=>{
+    let doc={scenes:{},layout:{}},links=definition(doc,4).links,signature='',selectedChoice='',linkStage=4;const selectedBranches=new Map();
+    const number=()=>context.stage?.()||4,model=()=>definition(doc,number()),ids=()=>model().ids;
+    const title=id=>{
+      if(doc.scenes?.['$label:'+id]?.fields.title)return doc.scenes['$label:'+id].fields.title;
+      for(const[key,record]of Object.entries(doc.scenes||{})){
+        try{const p=JSON.parse(key);if(p[0]===demoProject&&p[1]===id&&p[2]==='brand'&&(!p[4])&&Object.hasOwn(record.fields||{},'title'))return record.fields.title||'Без названия';}catch(_){}
+      }
+      return model().choiceNodes.find(n=>n.id===id)?.title||model().topics.find(n=>n.scene===id)?.title||doc.scenes?.['$slide:'+id]?.fields.title||brandContent.scenes[id]?.title||id;
+    };
+    function ensureStage(){if(linkStage!==number()){links=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());linkStage=number();signature=JSON.stringify([number(),links]);selectedChoice='';}}
+    function conditionLabel(value,from){
+      if(value==='any')return'Всегда';if(value==='auto')return'Автомобиль';if(value==='mt')return'Общественный транспорт';if(value==='pd')return'Пешком';if(value==='detail')return'По выбору менеджера';
+      const n=value.replace('answer',''),fields=doc.scenes?.[(from?.startsWith('C-')?'$slide:':'$screen:')+from]?.fields||{},source=from==='U07'?brandContent.infrastructure:sourceStoryExperience(from),label=fields['choice-'+n]||(source?.entry===from?source.choices.find(c=>c.index===Number(n))?.title:'');return'Ответ '+n+(label?' · '+label:'');
+    }
+    const edges=()=>{ensureStage();return parse(links);};
+    const mode=()=>context.mode()||'';
+    const selectedTarget=id=>{const selected=selectedBranches.get(id);return selected&&selected.mode===mode()&&selected.answer===(context.answer?.(id)||0)&&edges().some(e=>e.from===id&&e.to===selected.target)?selected.target:undefined;};
+    function selectBranch(from,target,notify=false){
+      const link=edges().find(e=>e.from===from&&e.to===target);if(!link)return;
+      const outgoing=edges().filter(e=>e.from===target),travel=['auto','mt','pd'].includes(link.mode)?link.mode:outgoing.length&&outgoing.every(e=>e.mode===outgoing[0].mode)&&['auto','mt','pd'].includes(outgoing[0].mode)?outgoing[0].mode:'';
+      if(travel)context.selectMode(travel);
+      selectedBranches.set(from,{target,mode:mode(),answer:context.answer?.(from)||0});if(notify)context.changed();
+    }
+    const targets=id=>{const selected=selectedTarget(id);if(selected)return[selected];const all=edges().filter(e=>e.from===id),answers=context.answers?.(id)||[context.answer?.(id)||0],modes=id==='U05'?(context.modes?.()||[mode()]):[mode()];const answerEdges=answers.flatMap(a=>all.filter(e=>e.mode==='answer'+a)),modeEdges=modes.flatMap(m=>all.filter(e=>e.mode===m));const found=answerEdges.length?answerEdges:modeEdges.length?modeEdges:all.filter(e=>e.mode==='any');const extra=(context.extraTargets?.(id)||[]).filter(to=>all.some(e=>e.to===to));return [...new Set([...(found.length>1&&!answerEdges.length&&!modeEdges.length?[]:found.map(e=>e.to)),...extra])];};
+    const isChoice=id=>model().choiceNodes.some(n=>n.id===id);
+    const next=(id,seen=new Set())=>{const sequence=PresenterStorySequence.plan(model().root,model().exit,edges(),targets).filter(n=>!isChoice(n)),index=sequence.indexOf(id);if(index>=0)return sequence[index+1];const found=targets(id);if(found.length!==1)return;const target=found[0];if(!isChoice(target))return target;if(seen.has(target))return;seen.add(target);return next(target,seen);};
+    function openNode(id,preserveMode=false,advancing=false){
+      if(typeof id!=="string"||!ids().includes(id)){render();return;}
+      if(!advancing)selectBranch(context.scene(),id);
+      if(isChoice(id)){selectedChoice=id;const target=next(id);if(target)return openNode(target,preserveMode,advancing);render();return;}selectedChoice='';
+      const start=edges().find(e=>e.from==='U05'&&e.to===id&&['auto','mt','pd'].includes(e.mode));
+      if(start&&(!preserveMode||!context.mode()))context.selectMode(start.mode);else if((!preserveMode||!context.mode())&&id.startsWith('T02.'))context.selectMode('auto');else if((!preserveMode||!context.mode())&&id.startsWith('T01.'))context.selectMode('mt');
+      context.navigate(id);
+    }

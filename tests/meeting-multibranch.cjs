@@ -1,0 +1,26 @@
+const{chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const target=process.env.PROTOTYPE_URL||'http://127.0.0.1:1345/?demo=1',out=path.resolve(process.env.MEETING_RESULTS||'outputs/meeting-multibranch-2026-12-11');fs.mkdirSync(out,{recursive:true});
+(async()=>{const b=await chromium.launch(require('./browser-options.cjs')()),checks=[],errors=[];const check=(name,ok)=>{checks.push({name,ok});console.log(name,ok);if(!ok)throw Error(name);};try{
+ const c=await b.newContext({viewport:{width:1600,height:1100}}),p=await c.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto(target);await p.waitForSelector('#editor-entry:not([disabled])');
+ check('Audience labels are absent',!await p.locator('#cue-meta').isVisible()&&await p.locator('.audience-label').count()===0);
+ check('Empty needs show just their menu button',await p.locator('#all-needs').isVisible()&&await p.locator('#quick-needs').isHidden()&&await p.locator('#needs-card').evaluate(n=>n.classList.contains('empty-needs')));
+ await p.screenshot({path:path.join(out,'empty-needs.png'),fullPage:true});
+ await p.locator('#all-needs').click();await p.locator('#needs-purpose').selectOption('self');await p.locator('#needs-children').selectOption('yes');await p.locator('#needs-topic').selectOption('school');await p.locator('#needs-budget').fill('17000000');await p.locator('#needs-dialog input[value=sport]').check();await p.locator('#needs-travel-modes input[value=mt]').check();await p.locator('#needs-travel-modes input[value=auto]').check();await p.locator('#needs-text').fill('PRIVATE MEETING REQUEST');await p.locator('#needs-form button[type=submit]').click();
+ const client=await c.newPage();client.on('pageerror',e=>errors.push(e.message));await client.goto(new URL(await p.locator('#client-link').getAttribute('href'),p.url()).href);await client.waitForSelector('[data-scene]');
+ check('The private request is not shown to the client',!await client.locator('body').innerText().then(s=>s.includes('PRIVATE MEETING REQUEST'))&&await client.locator('#needs-dialog').count()===0);
+ async function open(id){await p.evaluate(id=>PresenterSlideController.open(id),id);await p.waitForSelector('[data-scene="'+id+'"]');}
+ async function forward(id){await p.locator('#next').click();await p.waitForSelector('[data-scene="'+id+'"]');}
+ await open('U05');check('Both transport choices remain selected',await p.locator('#visual-options [aria-pressed=true]').count()===2);
+ const transport=['T01.1','T01.2','T01.3','T02.1','T02.2','T02.3','T02.4','T02.5','T02.6','U06','U07'];for(const id of transport)await forward(id);check('Metro then car then one shared summary',true);
+ check('Several infrastructure branches inferred from the same request',await p.locator('[data-infrastructure-choice="1"]').getAttribute('aria-pressed')==='true'&&await p.locator('[data-infrastructure-choice="2"]').getAttribute('aria-pressed')==='true');
+ const branches=await p.evaluate(()=>brandContent.infrastructure.choices.slice(0,2).flatMap(c=>brandManagerContent.branchOutlines[c.branch].map(n=>n.scene)));
+ for(const id of [...branches,'U07R','B06'])await forward(id);check('Children then active lifestyle then one infrastructure merge',true);
+ await p.locator('#all-needs').click();check('Needs survive later stages',await p.locator('#needs-budget').inputValue()==='17000000'&&await p.locator('#needs-travel-modes input[value=auto]').isChecked()&&await p.locator('#needs-dialog input[value=sport]').isChecked());await p.locator('#needs-close').click();
+ await p.locator('#back').click();await p.waitForSelector('[data-scene=U07R]');await forward('B06');check('Back/forward does not repeat completed branches',true);
+ await p.reload();await p.waitForSelector('#editor-entry:not([disabled])');await p.locator('#all-needs').click();check('Reload retains this meeting request',await p.locator('#needs-budget').inputValue()==='17000000'&&await p.locator('#needs-text').inputValue()==='PRIVATE MEETING REQUEST');await p.locator('#needs-close').click();await open('U05');check('Reload retains both branch choices',await p.locator('#visual-options [aria-pressed=true]').count()===2);
+ await p.locator('#visual-options button').nth(1).click();check('One branch can be unchecked without losing the other',await p.locator('#visual-options [aria-pressed=true]').count()===1);await forward('T02.1');
+ await p.screenshot({path:path.join(out,'manager.png'),fullPage:true});
+ const fresh=await b.newContext(),q=await fresh.newPage();await q.goto(target);await q.waitForSelector('#editor-entry:not([disabled])');await q.locator('#all-needs').click();check('A different meeting has no previous client data',await q.locator('#needs-budget').inputValue()===''&&await q.locator('#needs-text').inputValue()==='');await fresh.close();
+ await p.locator('#all-needs').click();await p.locator('#needs-reset').click();await p.locator('#needs-form button[type=submit]').click();await open('P01');check('Clearing the request removes previously derived needs',await p.locator('#known-needs .known-need').count()===0&&await p.locator('#needs-card').evaluate(n=>n.classList.contains('empty-needs')));
+ check('No runtime exceptions',!errors.length);
+ }finally{await b.close();fs.writeFileSync(path.join(out,'checks.json'),JSON.stringify({checks,errors},null,2));}})().catch(e=>{console.error(e);process.exit(1)});
