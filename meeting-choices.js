@@ -11,8 +11,8 @@
     if(fields){if(fields.needsMode==='question'){question=fields.question||question;options=Object.entries(fields).filter(([k,v])=>/^choice-\d+$/.test(k)&&v.trim()).map(([k,label])=>{const n=Number(k.slice(7));return{value:n,label,target:fields['next-'+n],transport:fields['transport-'+n],need:fields['import-need-'+n]};}).sort((a,b)=>a.value-b.value);}}
     else{
      const config=configs.find(c=>c.entry===id);
-     if(config?.choices.length)options=config.choices.map(c=>({value:c.index,label:c.title,target:c.first}));
-     else if(!overview(id)&&!config&&!['P04','U15'].includes(id))options=(visuals[id]||[]).flatMap((c,i)=>c?[{value:i+1,label:c.control,transport:id==='U05'?({1:'mt',2:'auto'})[i+1]:undefined}]:[]);
+     if(config?.choices.length)options=config.choices.map(c=>({value:c.index,label:c.title,target:c.first,topic:c.topic}));
+     else if(!overview(id)&&!config&&!['P04','U15'].includes(id))options=(visuals[id]||[]).flatMap((c,i)=>c?[{value:i+1,label:c.control,topic:c.topic,transport:id==='U05'?({1:'mt',2:'auto'})[i+1]:undefined}]:[]);
     }
     const outgoing=links.filter(e=>e.from===id);options=options.map(o=>({...o,target:o.target||outgoing.find(e=>e.mode==='answer'+o.value||o.transport&&e.mode===o.transport)?.to}));
     if(options.length)groups.push({id:'answer:'+id,kind:'answers',scene:id,stage:stage.number,title:question,options});

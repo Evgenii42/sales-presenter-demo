@@ -24,7 +24,7 @@
   let toolbar, statusEl, dragBlock;
   let savedRevision,savedBaseSnapshot,readToken='';
   let draftGeneration=0;
-  let publicationReady=false;
+  let publicationReady=false,publicationApplied=false;
   const orderDefaults = new WeakMap();
   const textBounds = new Map();
   const element = (tag,attrs={},text) => {
@@ -295,7 +295,7 @@
       renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();PresenterLayers.captions(placementNodes,value);
       if(enabled&&selected?.field)fields.get(selected.field)?.node.classList.add('editor-selected');
       if(enabled&&selected?.caption)[...stageEl.querySelectorAll('[data-editor-caption]')].find(n=>n.dataset.editorCaption===selected.caption)?.classList.add('editor-selected');
-      if(isManager){window.PresenterSlideController?.refreshTitles(doc);window.PresenterMeetingUI?.refresh();const remove=toolbar?.querySelector('#editor-delete-slide');if(remove)remove.disabled=!window.PresenterSlideController?.canDelete();}
+      if(isManager){window.PresenterSlideController?.refreshTitles(doc,publicationApplied);window.PresenterMeetingUI?.refresh();const remove=toolbar?.querySelector('#editor-delete-slide');if(remove)remove.disabled=!window.PresenterSlideController?.canDelete();}
     }finally{reconciling=false;}
   }
   function schedule(){if(queued||reconciling)return;queued=true;requestAnimationFrame(()=>{queued=false;reconcile();});}
@@ -727,7 +727,7 @@
         const archive=await PresenterRecovery.save(old,pending,Boolean(savedBaseSnapshot));old.recovery={kind:'full-snapshot',id:archive.id,pending,completeBase:Boolean(savedBaseSnapshot)};localStorage.setItem(storageKey+'.previous',JSON.stringify(old));
         drafts={scenes:{},layout:{}};histories=[];redos=[];archived=true;
       }
-      if(isManager&&changedBase&&!PresenterEditorSession.held){drafts={scenes:{},layout:{}};report('Локальный черновик сохранен. Для сверки войдите в редактор после закрытия другой редактирующей вкладки.');}published=next;savedBaseSnapshot=clone(next);await imageTools.hydrate(mergedDoc(),imageCache);if(archived){document.getElementById('editor-previous').hidden=false;persist();report('Загружена последняя публикация. Предыдущий черновик можно скачать в меню «Файл и сброс».');}reconcile();sendPreview();return true;
+      if(isManager&&changedBase&&!PresenterEditorSession.held){drafts={scenes:{},layout:{}};report('Локальный черновик сохранен. Для сверки войдите в редактор после закрытия другой редактирующей вкладки.');}published=next;publicationApplied=true;savedBaseSnapshot=clone(next);await imageTools.hydrate(mergedDoc(),imageCache);if(archived){document.getElementById('editor-previous').hidden=false;persist();report('Загружена последняя публикация. Предыдущий черновик можно скачать в меню «Файл и сброс».');}reconcile();sendPreview();return true;
     }catch(error){report('Публикация не загрузилась. '+error.message+' Локальный черновик сохранен.');reconcile();return false;}
     finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=!workspace.valid;}
   }

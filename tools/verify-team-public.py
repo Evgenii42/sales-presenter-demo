@@ -11,7 +11,7 @@ def get(url):
   except (TimeoutError,urllib.error.URLError,http.client.IncompleteRead):
    if attempt==2:raise
    time.sleep(2)
-files=['index.html','client.html','workspaces.html','workspace.css','workspace-registry.json','workspaces.js','workspace-dashboard.js','workspace-github.js','workspace-merge.js','workspace-team.js','workspace-team-dashboard.js','workspace-create.js','editor-session.js','editor-recovery.js','editor-model.js','editor-media-store.js','media-playback.js','editor-images.js','editor.css','editor-publish-feedback.js','editor-history.js','editor-history-dialog.js','slide-meta.js','story-sequence.js','meeting-choices.js','route-graph.js','editor-layers.js','editor.js','manager.js','show.js','catalog-share.js','design.css','brand-public.js','brand-manager.js','presentation-edits.json']
+files=['index.html','client.html','workspaces.html','workspace.css','workspace-registry.json','workspaces.js','workspace-dashboard.js','workspace-github.js','workspace-merge.js','workspace-team.js','workspace-team-dashboard.js','workspace-create.js','editor-session.js','editor-recovery.js','editor-model.js','editor-media-store.js','media-playback.js','editor-images.js','editor.css','editor-publish-feedback.js','editor-history.js','editor-history-dialog.js','slide-meta.js','story-sequence.js','meeting-choices.js','need-autofill.js','route-graph.js','editor-layers.js','editor.js','manager.js','show.js','catalog-share.js','design.css','brand-public.js','brand-manager.js','presentation-edits.json']
 expected_index=subprocess.check_output(['git','show',args.commit+':index.html'],cwd=root).replace(b'\r\n',b'\n')
 run=None;latest=None;workflowWarning=None;runNonce=str(time.time_ns())
 for attempt in range(max(1,min(args.attempts,120))):

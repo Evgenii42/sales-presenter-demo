@@ -253,3 +253,8 @@ button:disabled{opacity:.42;cursor:not-allowed}.secondary{background:#e5f1ff;col
 
 .route-actions{gap:12px;margin-block:12px}
 .route-actions .source-link{margin:0}
+
+.needs-story-settings>summary{font-size:13px;font-weight:600;color:#007bfc;cursor:pointer}
+.needs-story-settings[open]>summary{margin-bottom:14px}
+
+#needs-travel-modes{margin-top:12px}

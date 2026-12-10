@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "name": "Detailed stories are closed below the main need controls",
+      "ok": true
+    },
+    {
+      "name": "Transport choices use visible pill captions",
+      "ok": true
+    },
+    {
+      "name": "School, kindergarten and sport fill their actual need chips",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure interest does not invent household or purchase purpose",
+      "ok": true
+    },
+    {
+      "name": "Multiple needs do not invent a main priority",
+      "ok": true
+    },
+    {
+      "name": "Existing purpose, children, rooms, budget and finish are preserved",
+      "ok": true
+    },
+    {
+      "name": "An explicitly unchecked topic is not refilled by old answers",
+      "ok": true
+    },
+    {
+      "name": "A manually unchecked topic stays unchecked after selecting its story again",
+      "ok": true
+    },
+    {
+      "name": "An explicitly cleared field stays empty for new answers",
+      "ok": true
+    },
+    {
+      "name": "Cancelled edits do not change saved fields",
+      "ok": true
+    },
+    {
+      "name": "Reload retains manual clearing and saved values",
+      "ok": true
+    },
+    {
+      "name": "Reload does not interpret authored slots through native defaults",
+      "ok": false
+    }
+  ],
+  "errors": []
+}
