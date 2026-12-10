@@ -1,5 +1,5 @@
 """Index repository artifacts; never read credentials or ignored local dependencies."""
-import hashlib, json, pathlib, subprocess
+import hashlib, json, pathlib, subprocess, sys
 
 root=pathlib.Path(__file__).resolve().parents[1]
 manifest=root/'docs/handoff/transfer-manifest.json'
@@ -15,7 +15,7 @@ entries=[]
 for file in files:
     if file=='docs/handoff/transfer-manifest.json' or not (root/file).is_file():
         continue
-    if file in old and file not in changed and file not in untracked:
+    if '--full' not in sys.argv and file in old and file not in changed and file not in untracked:
         entries.append(old[file]);continue
     raw=(root/file).read_bytes()
     try:

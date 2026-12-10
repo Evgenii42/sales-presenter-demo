@@ -1,6 +1,6 @@
 """Read-only Pages delivery check for the exact release commit."""
-import argparse,concurrent.futures,hashlib,json,pathlib,subprocess,time,urllib.request
-p=argparse.ArgumentParser();p.add_argument('--commit',required=True);p.add_argument('--output-dir',default='outputs/reliable-team-editing-2026-12-05');args=p.parse_args();root=pathlib.Path(__file__).resolve().parents[1];out=root/args.output_dir;out.mkdir(parents=True,exist_ok=True)
+import argparse,concurrent.futures,hashlib,json,pathlib,subprocess,time,urllib.request,http.client
+p=argparse.ArgumentParser();p.add_argument('--commit',required=True);p.add_argument('--attempts',type=int,default=48);p.add_argument('--output-dir',default='outputs/reliable-team-editing-2026-12-05');args=p.parse_args();root=pathlib.Path(__file__).resolve().parents[1];out=root/args.output_dir;out.mkdir(parents=True,exist_ok=True)
 def get(url):
  for attempt in range(3):
   try:
@@ -8,10 +8,13 @@ def get(url):
   except urllib.error.HTTPError as error:
    if error.code not in [429,500,502,503,504] or attempt==2:raise
    time.sleep(2)
+  except (TimeoutError,urllib.error.URLError,http.client.IncompleteRead):
+   if attempt==2:raise
+   time.sleep(2)
 files=['index.html','client.html','workspaces.html','workspace.css','workspace-registry.json','workspaces.js','workspace-dashboard.js','workspace-github.js','workspace-merge.js','workspace-team.js','workspace-team-dashboard.js','workspace-create.js','editor-session.js','editor-recovery.js','editor-model.js','editor-media-store.js','media-playback.js','editor-images.js','editor.css','editor-publish-feedback.js','editor-history.js','editor-history-dialog.js','slide-meta.js','story-sequence.js','meeting-choices.js','route-graph.js','editor-layers.js','editor.js','manager.js','show.js','catalog-share.js','design.css','brand-public.js','brand-manager.js','presentation-edits.json']
 expected_index=subprocess.check_output(['git','show',args.commit+':index.html'],cwd=root).replace(b'\r\n',b'\n')
 run=None;latest=None;workflowWarning=None;runNonce=str(time.time_ns())
-for attempt in range(24):
+for attempt in range(max(1,min(args.attempts,120))):
  try:
   runs=json.loads(get('https://api.github.com/repos/Evgenii42/sales-presenter-demo/actions/runs?per_page=5&verify='+args.commit))['workflow_runs'];latest=runs[0] if runs else None;run=next((x for x in runs if x['head_sha']==args.commit),None)
  except Exception as error:workflowWarning=str(error)
