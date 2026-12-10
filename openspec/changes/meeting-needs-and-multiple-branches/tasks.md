@@ -2,4 +2,4 @@
 - [x] Implement clean panels, private meeting state and ordered branch traversal.
 - [x] Verify ordinary/authored/nested forks, convergence, Back, reload, privacy and empty copy.
 - [x] Run local Gemma first review and resolve actionable findings.
-- [ ] Complete relevant regressions, strict OpenSpec and public deployment checks.
+- [x] Complete relevant regressions, strict OpenSpec and public deployment checks.

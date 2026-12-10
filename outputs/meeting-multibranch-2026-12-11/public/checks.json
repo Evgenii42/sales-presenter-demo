@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "name": "Audience labels are absent",
+      "ok": true
+    },
+    {
+      "name": "Empty needs show just their menu button",
+      "ok": true
+    },
+    {
+      "name": "The private request is not shown to the client",
+      "ok": true
+    },
+    {
+      "name": "Both transport choices remain selected",
+      "ok": true
+    },
+    {
+      "name": "Metro then car then one shared summary",
+      "ok": true
+    },
+    {
+      "name": "Several infrastructure branches inferred from the same request",
+      "ok": true
+    },
+    {
+      "name": "Children then active lifestyle then one infrastructure merge",
+      "ok": true
+    },
+    {
+      "name": "Needs survive later stages",
+      "ok": true
+    },
+    {
+      "name": "Back/forward does not repeat completed branches",
+      "ok": true
+    },
+    {
+      "name": "Reload retains this meeting request",
+      "ok": true
+    },
+    {
+      "name": "Reload retains both branch choices",
+      "ok": true
+    },
+    {
+      "name": "One branch can be unchecked without losing the other",
+      "ok": true
+    },
+    {
+      "name": "A different meeting has no previous client data",
+      "ok": true
+    },
+    {
+      "name": "Clearing the request removes previously derived needs",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

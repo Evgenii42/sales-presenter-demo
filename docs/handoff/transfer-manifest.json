@@ -1863,7 +1863,7 @@
     {
       "file": "openspec/changes/meeting-needs-and-multiple-branches/tasks.md",
       "bytes": 406,
-      "sha256": "37d093e755754405fbe23c8f091bbf5d7d816f0d2b5640a0c5335f3cdd26ba5a"
+      "sha256": "f61a414f50b820a6088d34b18f898c6db34f418568b66379e26653ad19fdc890"
     },
     {
       "file": "openspec/changes/moscow-company-map/design.md",
@@ -15782,8 +15782,8 @@
     },
     {
       "file": "outputs/meeting-multibranch-2026-12-11/REPORT.md",
-      "bytes": 9293,
-      "sha256": "b100d46f949a2c19af2a82d4c8636848205585556571f4a7e05f46564bbafea0"
+      "bytes": 11122,
+      "sha256": "7d556ea84ea8e55547c9db8eb78168594b05e005d072500c470e516ff501927f"
     },
     {
       "file": "outputs/meeting-multibranch-2026-12-11/authored-checks.json",
@@ -15799,6 +15799,16 @@
       "file": "outputs/meeting-multibranch-2026-12-11/checks.json",
       "bytes": 1380,
       "sha256": "28a571ba8796a505e600911aa0ae459eecaaa7d3a8334d770351856018004db6"
+    },
+    {
+      "file": "outputs/meeting-multibranch-2026-12-11/deployment-initial-wait.json",
+      "bytes": 2009,
+      "sha256": "8ff340715e522b2548390d28188391bb17bc44519ec3d6340008f59ea17b9c34"
+    },
+    {
+      "file": "outputs/meeting-multibranch-2026-12-11/deployment.json",
+      "bytes": 5612,
+      "sha256": "3cdfab29d145526ebe0b47c19f2c4cf2f610c8c4d961b4f3152a0d7707d2d623"
     },
     {
       "file": "outputs/meeting-multibranch-2026-12-11/empty-needs.png",
@@ -15839,6 +15849,21 @@
       "file": "outputs/meeting-multibranch-2026-12-11/meeting-final.log",
       "bytes": 714,
       "sha256": "afaca32272b7e9f2c0f22b42bf57c033aa5393f1ebf9cf1a4545bd33d387c13c"
+    },
+    {
+      "file": "outputs/meeting-multibranch-2026-12-11/public/checks.json",
+      "bytes": 1380,
+      "sha256": "28a571ba8796a505e600911aa0ae459eecaaa7d3a8334d770351856018004db6"
+    },
+    {
+      "file": "outputs/meeting-multibranch-2026-12-11/public/empty-needs.png",
+      "bytes": 484375,
+      "sha256": "a0c01f23036b55da65f35039cdf86c878fce78dd4429a5874dc535130fcc9556"
+    },
+    {
+      "file": "outputs/meeting-multibranch-2026-12-11/public/manager.png",
+      "bytes": 478316,
+      "sha256": "c676a9dc88a1dd3f7e5d39c4961d6b850029586ba90c19a0ee40838a010c6193"
     },
     {
       "file": "outputs/meeting-multibranch-2026-12-11/regression-coverage.json",
@@ -18247,8 +18272,8 @@
     },
     {
       "file": "tools/verify-team-public.py",
-      "bytes": 3267,
-      "sha256": "c4ad61393f72e7469cbcaf4d8b8a199db0ee674065d5573775f430b6a85daec6"
+      "bytes": 3313,
+      "sha256": "5d3b7536f7caa66c33397be825280ddf02ba01115985d9e9e4697b66bd39a740"
     },
     {
       "file": "tools/verify-workspaces-public.py",
