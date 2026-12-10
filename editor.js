@@ -366,7 +366,7 @@
     const controller=window.PresenterSlideController;if(!controller)return report('Дождитесь загрузки презентации.');
     modal('Новый экран',body=>{
       body.append(element('label',{},'Название слайда'),element('input',{maxlength:120,'aria-label':'Название слайда',value:'Новый слайд'}));
-      const select=element('select',{'aria-label':'Этап нового экрана'});brandContent.navigation.forEach(stage=>select.append(new Option(stage.number+'. '+stage.title,String(stage.number))));select.value=String(preset.stage||controller.stage());body.append(select);const label=element('label',{}),check=element('input',{type:'checkbox','aria-label':'Создать без связей'});check.checked=Boolean(preset.detached);label.append(check,document.createTextNode(' Создать без связей'));body.append(label);
+      const select=element('select',{id:'new-slide-stage','aria-label':'Этап нового экрана'});brandContent.navigation.forEach(stage=>select.append(new Option(stage.number+'. '+stage.title,String(stage.number))));select.value=String(preset.stage||controller.stage());body.append(element('label',{for:'new-slide-stage'},'Этап нового экрана'),select);const label=element('label',{}),check=element('input',{type:'checkbox','aria-label':'Создать без связей'});check.checked=Boolean(preset.detached);label.append(check,document.createTextNode(' Создать без связей'));body.append(label);
     },body=>{
       const title=body.querySelector('input').value.trim();if(!title)throw Error('Введите название.');
       const number=Number(body.querySelector('select').value),after=preset.after||controller.after();

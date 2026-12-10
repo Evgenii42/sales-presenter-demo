@@ -243,3 +243,13 @@ button:disabled{opacity:.42;cursor:not-allowed}.secondary{background:#e5f1ff;col
 #needs-choice-groups fieldset>label{display:flex;align-items:flex-start;gap:7px;padding:5px 0;font-size:12px}
 #needs-choice-groups input{flex:0 0 auto;accent-color:#007bfc;margin:2px 0 0}
 #needs-choice-groups .clear-meeting-group{font-size:11px;padding:7px 10px;margin-top:8px}
+
+/* Keep story actions separate from each other and the following map-sharing panel. */
+#infrastructure-controls,#experience-controls{padding-bottom:16px}
+.story-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:12px}
+.story-actions:not(:has(> :not([hidden]))){display:none}
+#infrastructure-controls .story-actions .source-link,#experience-controls .story-actions .source-link{margin:0;line-height:1.4}
+.story-actions>*{max-width:100%;overflow-wrap:anywhere}
+
+.route-actions{gap:12px;margin-block:12px}
+.route-actions .source-link{margin:0}

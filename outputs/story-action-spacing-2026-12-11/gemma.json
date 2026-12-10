@@ -1,0 +1,37 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Проверка завершена.\n\n### Результаты ревью:\n\n**1. Ошибки в HTML (Синтаксис):**\n*   **Критическая ошибка:** В тегах `</div>` для `id=\"infrastructure-options\"` и `id=\"experience-options\"` пропущена закрывающая косая черта (написано `</div>`). Это может привести к некорректному рендерингу DOM-дерева в некоторых браузерах, «схлопывая» последующие элементы в эти контейнеры.\n\n**2. Логика `hidden` и `:has`:**\n*   **Корректно:** Селектор `.story-actions:not(:has(> :not([hidden])))` работает верно. \n    *   В `infrastructure-controls` ссылка `a#infrastructure-map` **не** имеет атрибута `hidden`, поэтому блок `.story-actions` **будет отображен**.\n    *   В `experience-controls` и кнопка, и ссылка имеют атрибут `hidden`. Селектор `:has(> :not([hidden]))` не найдет видимых детей, и `.story-actions` **будет скрыт** (пустой ряд не займет место).\n\n**3. Адаптивность (Узкий экран):**\n*   **Корректно:** Использование `flex-wrap: wrap` и `overflow-wrap: anywhere` для `.story-actions > *` предотвращает выход контента за пределы экрана на мобильных устройствах (особенно для длинных ссылок).\n*   **Замечание:** На сверхмалых экранах (`max-width: 680px`) `.controls` имеет `max-width: calc(100% - 16px)`, что обеспечивает безопасные отступы.\n\n**4. Каскад и специфичность:**\n*   **Корректно:** Специфичность селекторов для `.story-actions` (через ID родителя) достаточна для переопределения базовых стилей.\n*   **Замечание:** Свойство `padding-bottom: 16px` для `#infrastructure-controls` и `#experience-controls` применяется корректно, создавая необходимый визуальный отступ от нижнего края.\n\n**Вердикт:** \nПосле исправления опечатки в закрывающих тегах `</div>` код готов к деплою. Логика скрытия пустых блоков через `:has` реализована без ошибок.",
+        "reasoning_content": "*   Role: First reviewer Gemma.\n    *   Task: Check CSS and HTML for specific errors (hidden, narrow screen, cascade).\n    *   Constraint: Max 400 words.\n    *   Context: Small indentation fix, no content/logic changes.\n    *   Specific changes mentioned:\n        *   `inline button` and `link` now in `.story-actions`.\n        *   `.story-actions` has `flex-wrap`, `gap: 12px`.\n        *   Parent `.controls` (or in this case, the sections `#infrastructure-controls` and `#experience-controls`) have `padding-bottom: 16px`.\n        *   IDs and `hidden` attribute preserved.\n        *   Empty row hidden via `:has`.\n    *   Input Data: CSS and HTML provided.\n\n    *   *HTML Structure:*\n        *   `<section id=\"infrastructure-controls\" hidden>`\n            *   `h3`, `p`, `div#infrastructure-options`, `div#infrastructure-gallery` (hidden).\n            *   `<div class=\"story-actions\">`\n                *   `button#infrastructure-change` (hidden).\n                *   `a#infrastructure-map` (visible).\n            *   `</div>`\n        *   `</section>`\n        *   `<section id=\"experience-controls\" hidden>`\n            *   `h3`, `p`, `div#experience-options`, `div#experience-gallery` (not present, but `div#experience-options` is there).\n            *   `<div class=\"story-actions\">`\n                *   `button#experience-change` (hidden).\n                *   `a#experience-map` (hidden).\n            *   `</div>`\n        *   `</section>`\n\n    *   *CSS Analysis:*\n        *   `.story-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 12px; }` -> Matches requirement.\n        *   `.story-actions:not(:has(> :not([hidden]))) { display: none; }` -> This is the logic to hide the container if all children are `[hidden]`.\n        *   `#infrastructure-controls, #experience-controls { padding-bottom: 16px; }` -> Matches requirement.\n        *   *Cascade/Specificity Check:*\n            *   `.story-actions` is a class.\n            *   `#infrastructure-controls .story-actions .source-link` is very specific.\n            *   `#infrastructure-controls, #experience-controls { padding-bottom: 16px; }` is applied to the sections.\n        *   *Hidden Check:*\n            *   In `infrastructure-controls`: `button#infrastructure-change` is `hidden`. `a#infrastructure-map` is NOT `hidden`. So `.story-actions` will be visible.\n            *   In `experience-controls`: `button#experience-change` is `hidden`. `a#experience-map` is `hidden`. Therefore, `.story-actions` will be hidden via `:has`. This is correct per the \"empty row hidden\" requirement.\n        *   *Narrow Screen Check:*\n            *   `@media(max-width:680px)`: `.controls { max-width: calc(100% - 16px); }`.\n            *   `.story-actions { flex-wrap: wrap; }` -> Good for small screens.\n            *   `.story-actions > * { max-width: 100%; overflow-wrap: anywhere; }` -> Good for long links/text on small screens.\n\n    *   *Potential Issues/Errors:*\n        *   *HTML Syntax:* The `div` tags inside the sections are not closed properly in the provided snippet? Let's look closer.\n            *   `<div id=\"infrastructure-options\" class=\"authored-answers\"></div>` -> `</div>` is a typo (should be `</div>`).\n            *   `<div id=\"experience-options\" class=\"authored-answers\"></div>` -> `</div>` is a typo.\n            *   `<div class=\"story-actions\"> ... </div>` -> Correct.\n            *   Wait, the `div` tags for `infrastructure-options` and `experience-options` are `</div>` (missing the slash in the closing tag or just a typo in the prompt's text). Actually, looking at the text: `</div>` is indeed a typo for `</div>`.\n        *   *CSS Cascade:*\n            *"
+      }
+    }
+  ],
+  "created": 1796943654,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1573,
+    "prompt_tokens": 17511,
+    "total_tokens": 19084,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-yQYWHD53zN87tHd79AV8N7m3kCNrONut",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 17511,
+    "prompt_ms": 4461.456,
+    "prompt_per_token_ms": 0.2547801953058078,
+    "prompt_per_second": 3924.951854282548,
+    "predicted_n": 1573,
+    "predicted_ms": 21423.122,
+    "predicted_per_token_ms": 13.627940203562341,
+    "predicted_per_second": 73.37866068260266
+  }
+}
