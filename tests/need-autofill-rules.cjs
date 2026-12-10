@@ -22,4 +22,7 @@ assert.equal(answer('Верхняя цена самой квартиры?','до
 assert.deepEqual(answer('Что важно?','Спорт не важен').topics,[]);
 assert.deepEqual(answer('Для чего покупаете?','Не для перепродажи').fields,{});
 assert.deepEqual(answer('Что важно?','Без паркинга').topics,[]);
-console.log('22 conservative interpretation checks passed');
+assert.deepEqual(answer('Как добираетесь?','Общественный транспорт',{transport:'mt'}).topics,['commute']);
+assert.deepEqual(answer('Что обязательно?','Паркинг').topics,['parking']);
+assert.deepEqual(answer('Какой класс жилья?','Бизнес-класс').topics,[]);
+console.log('25 conservative interpretation checks passed');

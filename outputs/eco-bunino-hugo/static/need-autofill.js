@@ -10,12 +10,12 @@
   if(topic==='infrastructure-active')add('sport');
   if(topic==='infrastructure-parents')add('health');
   if(['school','daycare','outdoors','health','shops','sport','commute','parking','access','storage','work','finish'].includes(topic))add(topic);
-  if(/школ|класс/.test(a)||/школ|класс/.test(q)&&/^(1-4 класс|5-9|10-11)$/.test(a))add('school');
+  if(/(^|[^а-яa-z])школ/.test(a)||/школ|дети.*класс/.test(q)&&/^(1-4 класс|5-9|10-11)$/.test(a))add('school');
   if(/детск.*сад|^сад$|^сады$|школа и сады/.test(a))add('daycare');
   if(/магазин|супермаркет|торгов.*центр|кафе/.test(a))add('shops');
   if(/поликлин|аптек|медицин/.test(a))add('health');
-  if(/спорт|активн.*(образ|выходн)/.test(a)||/спорт/.test(q)&&/^да(?:,|$)/.test(a))add('sport');
-  if(/прогул|^у леса$|парки/.test(a))add('outdoors');
+  if(/(^|[^а-яa-z])спорт|активн.*(образ|выходн)/.test(a)||/(^|[^а-яa-z])спорт/.test(q)&&/^да(?:,|$)/.test(a))add('sport');
+  if(/прогул|^у леса$|(^|[^а-яa-z])парк(?:и|ах|ов|ам|ом)?($|[^а-яa-z])/.test(a))add('outdoors');
   if(/паркинг|парковк/.test(a))add('parking');
   if(/кладов|хранени|гардероб|колясочн/.test(a))add('storage');
   if(/вход|лифт|^с коляской$|^без ступеней$|^без барьеров$/.test(a))add('access');
