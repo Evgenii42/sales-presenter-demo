@@ -1,0 +1,41 @@
+{
+  "checks": [
+    {
+      "name": "Whitespace-only saved manager action is hidden",
+      "ok": true
+    },
+    {
+      "name": "Empty guidance stays available for editing",
+      "ok": true
+    },
+    {
+      "name": "Entire cue card hides when cue and action are blank",
+      "ok": true
+    },
+    {
+      "name": "Authored answers support several checks",
+      "ok": true
+    },
+    {
+      "name": "Unrelated authored answers preserve the general transport need",
+      "ok": true
+    },
+    {
+      "name": "Authored links visit both screens then common summary once",
+      "ok": true
+    },
+    {
+      "name": "A graph-only choice node visits both selected branches",
+      "ok": true
+    },
+    {
+      "name": "Clear follows an unconditional root to its actual choice node",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

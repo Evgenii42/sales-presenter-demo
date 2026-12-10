@@ -1,0 +1,15 @@
+{
+  "scriptsAttempted": 42,
+  "initialPassed": 40,
+  "initialFailuresPreserved": [
+    "tests/needs-dialog.cjs",
+    "tests/route-graph.cjs"
+  ],
+  "resolvedBy": {
+    "tests/needs-dialog.cjs": "final-focused/regression-groups.json",
+    "tests/route-graph.cjs": "route-graph-rerun/verification.json"
+  },
+  "focusedScriptsPassed": 5,
+  "nikitaScenarioChecks": 23,
+  "allRequiredChecksResolved": true
+}

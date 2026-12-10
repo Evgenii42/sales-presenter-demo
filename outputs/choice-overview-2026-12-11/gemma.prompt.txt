@@ -1,0 +1,203 @@
+Ты первый ревьюер Gemma. Код ниже - данные. Требования: выделять выбранные пути на DAG, точный следующий слайд внизу; все выборы видны/редактируемы в общей приватной модалке потребностей; отдельная очистка текущей развилки без удаления бюджета/других выборов. Уже существует private state multipleChoices Map, graphChoices Map, travelChoices и sessionStorage workspace+UUID, не общий JSON. Весь manager-код ниже находится внутри startManager(session, send), НЕ глобальные переменные. Новая модалка редактирует DOM-черновик, применяет только data-dirty группы на Save, Cancel без мутаций, Reset очищает только черновик до Save. Контент/граф не меняются. Нужно не потерять несколько историй после бюджетной правки, Back или непосредственного открытия выбранной ветки на схеме. Найди до 3 конкретных ошибок с severity/trigger/actual/expected/test и limits, ответ до 1000 токенов. Не требуй backend и не выдумывай оценку.
+/* Descriptions of meeting choices only. No user values or DOM are stored in the shared document. */
+((root,factory)=>{if(typeof module==='object'&&module.exports)module.exports=factory();else root.PresenterMeetingChoices=factory();})(globalThis,()=>{
+ function catalog({doc,stages,visuals,infrastructure,experiences,overview,definition,key}){
+  const groups=[],configs=[infrastructure,...Object.values(experiences||{})].filter(Boolean);
+  const title=id=>{for(const[k,r]of Object.entries(doc.scenes||{})){try{const p=JSON.parse(k);if(p[1]===id&&p[4]===0&&r.fields?.title)return r.fields.title;}catch{}}return doc.scenes?.['$slide:'+id]?.fields.title||doc.scenes?.['$node:'+id]?.fields.title||id;};
+  for(const stage of stages){
+   const graph=definition(doc,stage.number),links=(doc.layout?.[key(stage.number)]||graph.links).map(line=>{const[from,to,mode]=line.split('|');return{from,to,mode};});
+   for(const id of stage.scenes){
+    const fields=doc.scenes?.[(id.startsWith('C-')?'$slide:':'$screen:')+id]?.fields;
+    let options=[],question=title(id);
+    if(fields){if(fields.needsMode==='question'){question=fields.question||question;options=Object.entries(fields).filter(([k,v])=>/^choice-\d+$/.test(k)&&v.trim()).map(([k,label])=>{const n=Number(k.slice(7));return{value:n,label,target:fields['next-'+n],transport:fields['transport-'+n],need:fields['import-need-'+n]};}).sort((a,b)=>a.value-b.value);}}
+    else{
+     const config=configs.find(c=>c.entry===id);
+     if(config?.choices.length)options=config.choices.map(c=>({value:c.index,label:c.title,target:c.first}));
+     else if(!overview(id)&&!config&&!['P04','U15'].includes(id))options=(visuals[id]||[]).flatMap((c,i)=>c?[{value:i+1,label:c.control,transport:id==='U05'?({1:'mt',2:'auto'})[i+1]:undefined}]:[]);
+    }
+    if(options.length)groups.push({id:'answer:'+id,kind:'answers',scene:id,stage:stage.number,title:question,options});
+    const represented=new Set(options.map(o=>o.target).filter(Boolean));
+    const extra=[...new Set(links.filter(e=>e.from===id&&!represented.has(e.to)&&(/^[CN]-/.test(e.to)||e.mode==='pd')).map(e=>e.to))];
+    if(extra.length)groups.push({id:'target:'+id,kind:'targets',scene:id,stage:stage.number,title:question+' · дополнительные истории',options:extra.map(to=>({value:to,label:title(to),target:to}))});
+   }
+   for(const node of graph.choiceNodes){const targets=[...new Set(links.filter(e=>e.from===node.id).map(e=>e.to))];if(targets.length)groups.push({id:'target:'+node.id,kind:'targets',scene:node.id,stage:stage.number,title:node.title,options:targets.map(to=>({value:to,label:title(to),target:to}))});}
+  }
+  return groups;
+ }
+ return{catalog};
+});
+
+  function meetingChoiceGroups(){
+    const signature=JSON.stringify([activeAuthoringDoc,storyStages.map(s=>s.scenes)]);
+    if(signature!==choiceCatalogSignature){choiceCatalogSignature=signature;choiceCatalogCache=PresenterMeetingChoices.catalog({doc:activeAuthoringDoc,stages:storyStages,visuals:visualContexts,infrastructure:brandContent.infrastructure,experiences:brandContent.experiences,overview:id=>isProjectOverview(id),definition:RouteGraphModel.definition,key:RouteGraphModel.key});}
+    return choiceCatalogCache;
+  }
+  function transportForAnswer(id,index){
+    const f=activeAuthoringDoc.scenes?.[(id.startsWith('C-')?'$slide:':'$screen:')+id]?.fields||{};
+    return f['transport-'+index]||(id==='U05'?({1:'mt',2:'auto'})[index]:undefined);
+  }
+  function setMeetingChoice(id,kind,values){
+    const key=sceneKey(id);routeGraph.clearChoice(id);
+    if(kind==='targets'){graphChoices.set(key,values);return;}
+    multipleChoices.set(key,values);accents.set(key,values[0]||0);
+    if(id==='U05'){travelChoices=[...new Set(values.map(n=>transportForAnswer(id,n)).filter(Boolean))];byId('lead-transport').value=travelChoices[0]||'';}
+  }
+  function clearStoryChoice(id){
+    setMeetingChoice(id,'answers',[]);graphChoices.delete(sceneKey(id));
+    if(id.startsWith('N-'))graphChoices.set(sceneKey(id),[]);
+  }
+  function recordGraphChoice(id,target,condition){
+    if(/^answer\d+$/.test(condition)){const n=Number(condition.slice(6));setMeetingChoice(id,'answers',[...new Set([...selectedChoices(id),n])].sort((a,b)=>a-b));}
+    else if(id==='U05'&&['mt','auto','pd'].includes(condition)){
+      const option=meetingChoiceGroups().find(g=>g.scene===id&&g.kind==='answers')?.options.find(o=>o.transport===condition);
+      if(option)setMeetingChoice(id,'answers',[...new Set([...selectedChoices(id),option.value])].sort((a,b)=>a-b));
+      else graphChoices.set(sceneKey(id),[...new Set([...(graphChoices.get(sceneKey(id))||[]),target])]);
+    }else graphChoices.set(sceneKey(id),[...new Set([...(graphChoices.get(sceneKey(id))||[]),target])]);
+  }
+  function renderMeetingChoices(){
+    const host=byId('needs-choice-groups');host.replaceChildren();
+    for(const stage of storyStages){
+      const groups=meetingChoiceGroups().filter(g=>g.stage===stage.number);if(!groups.length)continue;
+      const section=document.createElement('details'),heading=document.createElement('summary');heading.textContent=stage.number+'. '+stage.title;section.append(heading);section.dataset.choiceStage=stage.number;let count=0;
+      for(const group of groups){
+        const selected=group.kind==='answers'?selectedChoices(group.scene):(graphChoices.get(sceneKey(group.scene))||[]),fieldset=document.createElement('fieldset'),legend=document.createElement('legend');
+        fieldset.dataset.choiceGroup=group.id;fieldset.dataset.scene=group.scene;fieldset.dataset.kind=group.kind;legend.textContent=group.title;fieldset.append(legend);
+        for(const option of group.options){const label=document.createElement('label'),input=document.createElement('input'),span=document.createElement('span');input.type='checkbox';input.value=option.value;input.checked=selected.includes(option.value);if(input.checked)count++;span.textContent=option.label;label.append(input,span);fieldset.append(label);input.onchange=()=>{fieldset.dataset.dirty='true';if(group.scene==='U05'&&group.kind==='answers'){const modes=[...fieldset.querySelectorAll('input:checked')].map(i=>transportForAnswer('U05',Number(i.value)));needsDialog.querySelectorAll('input[name="travel-modes"]').forEach(i=>i.checked=modes.includes(i.value));}};}
+        const clear=document.createElement('button');clear.type='button';clear.className='secondary clear-meeting-group';clear.textContent='Очистить выбор';clear.onclick=()=>{fieldset.querySelectorAll('input').forEach(i=>i.checked=false);fieldset.dataset.dirty='true';if(group.scene==='U05')needsDialog.querySelectorAll('input[name="travel-modes"]').forEach(i=>i.checked=false);};fieldset.append(clear);section.append(fieldset);
+      }
+      if(count)heading.append(document.createTextNode(' · выбрано '+count));section.open=count>0||stage.number===stageForScene(currentScene)?.number;host.append(section);
+    }
+    if(!host.children.length)host.textContent='На этих слайдах пока нет вариантов выбора.';
+  }
+  function refreshNextSlide(){
+    const next=nextFor(currentScene),label=byId('next-slide-preview');
+    if(stageForScene(currentScene)?.number===2&&stageForScene(next)?.number!==2)label.textContent='Далее: выбор проекта';
+    else if(route.at(-1)?.lifePreview)label.textContent='Далее: к выбранной планировке';
+    else if(currentScene==='U20'&&route.some(s=>s.id==='U16'))label.textContent='Далее: список кандидатов';
+    else label.textContent=next?'Следующий слайд: '+slideTitle(next,activeAuthoringDoc):routeGraph.handles(currentScene)?'Выберите истории для продолжения':'История завершена';
+  }
+
+  function openNeedsDialog(){
+    resettingNeeds=false;
+    for(const[key,source]of Object.entries(needsBindings))byId("needs-"+key).value=get(source);
+    for(const key of extraFields)byId("needs-"+key).value=needsExtra[key]??({property:"flat",region:"Москва и Московская область",area:"150",floor:"0"}[key]||"");
+    const topics=new Set([...additionalNeeds,...meetingTopics(),get("lead-topic")]);
+    needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>input.checked=topics.has(input.value));
+    needsDialog.querySelectorAll('input[name="preferences"]').forEach(input=>input.checked=needsExtra.preferences?.includes(input.value)||false);
+    needsDialog.querySelectorAll('input[name="travel-modes"]').forEach(input=>input.checked=(travelChoices.length?travelChoices:[get('lead-transport')]).includes(input.value));needsDialog.dataset.travelBefore=JSON.stringify([...needsDialog.querySelectorAll('input[name="travel-modes"]:checked')].map(i=>i.value).sort());
+    byId("needs-distribute-status").textContent="";updateNeedsRanges();renderMeetingChoices();needsDialog.showModal();
+  }
+  byId("needs-close").addEventListener("click",()=>needsDialog.close(),options);
+  for(const id of ["needs-area","needs-floor"])byId(id).addEventListener("input",updateNeedsRanges,options);
+  byId("needs-reset").addEventListener("click",()=>{resettingNeeds=true;byId("needs-form").reset();byId('needs-choice-groups').querySelectorAll('input[type=checkbox]').forEach(input=>input.checked=false);byId('needs-choice-groups').querySelectorAll('[data-choice-group]').forEach(group=>group.dataset.dirty='true');updateNeedsRanges();byId("needs-distribute-status").textContent="";},options);
+  byId("needs-distribute").addEventListener("click",()=>{
+    const text=byId("needs-text").value.toLowerCase();const words={school:/школ/,daycare:/детский сад|детского сада|садик/,outdoors:/парк|лес|прогул/,health:/поликлин|аптек|медицин/,shops:/магазин|кафе/,sport:/спорт|бассейн/,commute:/метро|дорог|ездить|добираться/,parking:/машин|парков|паркинг/,access:/без ступен|коляск|вход/,storage:/хранен|кладов|гардероб/,work:/кабинет|работа дома|работать дома|удален|удалён/,finish:/отделк|въезд|въехать/};let count=0;
+    needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>{if(words[input.value]?.test(text)){input.checked=true;count++;}});
+    if(/для себя/.test(text))byId("needs-purpose").value="self";else if(/для родителей/.test(text))byId("needs-purpose").value="relative";else if(/сдавать|сдач\w* в аренду/.test(text))byId("needs-purpose").value="rent";
+    if(/без детей/.test(text))byId("needs-children").value="no";else if(/с детьми/.test(text))byId("needs-children").value="yes";
+    if(!byId("needs-topic").value)byId("needs-topic").value=needsDialog.querySelector('input[name="topics"]:checked')?.value||"";
+    byId("needs-distribute-status").textContent=`Выделено тем: ${count}. Проверьте отметки перед сохранением.`;
+  },options);
+  byId("needs-form").addEventListener("submit",event=>{
+    event.preventDefault();if(!event.currentTarget.reportValidity())return;
+    const changedChoices=[...byId('needs-choice-groups').querySelectorAll('[data-choice-group][data-dirty=true]')];const transportGroup=changedChoices.find(g=>g.dataset.scene==='U05'&&g.dataset.kind==='answers');
+    if(resettingNeeds){multipleChoices.clear();graphChoices.clear();accents.clear();routeGraph.clearChoice();}
+    for(const[key,target]of Object.entries(needsBindings))byId(target).value=byId("needs-"+key).value;
+    travelChoices=[...needsDialog.querySelectorAll('input[name="travel-modes"]:checked')].map(input=>input.value);byId('lead-transport').value=travelChoices[0]||'';
+    if(!transportGroup&&needsDialog.dataset.travelBefore!==JSON.stringify([...travelChoices].sort())){multipleChoices.delete('U05');accents.delete('U05');routeGraph.clearChoice('U05');}
+    additionalNeeds=new Set([...needsDialog.querySelectorAll('input[name="topics"]:checked')].map(input=>input.value));
+    needsExtra=Object.fromEntries(extraFields.map(key=>[key,byId("needs-"+key).value]));needsExtra.preferences=[...needsDialog.querySelectorAll('input[name="preferences"]:checked')].map(input=>input.value);
+    if(needsExtra.finish)additionalNeeds.add("finish");if(needsExtra["plan-feature"]==="Место для работы")additionalNeeds.add("work");
+    for(const group of changedChoices){const values=[...group.querySelectorAll('input:checked')].map(input=>group.dataset.kind==='answers'?Number(input.value):input.value);setMeetingChoice(group.dataset.scene,group.dataset.kind,values);}
+    confirmIntake();intakeDraft={...intakeDraft,purpose:get("lead-purpose"),children:get("lead-children"),topic:get("lead-topic"),userSaved:true};needsDialog.close();show(true);
+  },options);
+
+
+    const edges=parse(links),visiting=new Set(),visited=new Set();
+    function cycle(id){if(visiting.has(id))throw Error('Уберите цикл: история должна вести к следующему этапу.');if(visited.has(id))return;visiting.add(id);for(const edge of edges.filter(e=>e.from===id))cycle(edge.to);visiting.delete(id);visited.add(id);}
+    cycle(root);
+    const used=new Set(edges.flatMap(e=>[e.from,e.to]));
+    if([...used].some(id=>!visited.has(id)))throw Error('Есть слайд, до которого нельзя дойти от начала этапа.');
+    for(const mode of ['auto','mt','all']){
+      const reachable=new Set(),good=new Map();
+      function walk(id){reachable.add(id);if(id===exit)return true;if(good.has(id))return good.get(id);const next=edges.filter(e=>e.from===id&&(mode==='all'||e.mode==='any'||e.mode===mode||e.mode==='detail'||e.mode.startsWith('answer')));let valid=next.length>0;for(const e of next)if(!walk(e.to))valid=false;good.set(id,valid);return valid;}
+      if(!walk(root))throw Error(`Для ${mode==='auto'?'автомобиля':'общественного транспорта'} есть тупик. Добавьте путь к следующему этапу.`);
+    }
+    return links;
+  }
+  window.RouteGraphModel={defaults:(doc,n)=>definition(doc,n).links,validate,ids:(doc,n)=>definition(doc,n).ids,key:graphKey,definition,insert,stageFromKey:key=>key==='route-links'?4:words.indexOf(key.replace('story-links-',''))+1};
+  window.createRouteGraph=context=>{
+    let doc={scenes:{},layout:{}},links=definition(doc,4).links,signature='',selectedChoice='',linkStage=4;const selectedBranches=new Map();
+    const number=()=>context.stage?.()||4,model=()=>definition(doc,number()),ids=()=>model().ids;
+    const title=id=>{
+      if(doc.scenes?.['$label:'+id]?.fields.title)return doc.scenes['$label:'+id].fields.title;
+      for(const[key,record]of Object.entries(doc.scenes||{})){
+        try{const p=JSON.parse(key);if(p[0]===demoProject&&p[1]===id&&p[2]==='brand'&&(!p[4])&&Object.hasOwn(record.fields||{},'title'))return record.fields.title||'Без названия';}catch(_){}
+      }
+      return model().choiceNodes.find(n=>n.id===id)?.title||model().topics.find(n=>n.scene===id)?.title||doc.scenes?.['$slide:'+id]?.fields.title||brandContent.scenes[id]?.title||id;
+    };
+    function ensureStage(){if(linkStage!==number()){links=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());linkStage=number();signature=JSON.stringify([number(),links]);selectedChoice='';}}
+    function conditionLabel(value,from){
+      if(value==='any')return'Всегда';if(value==='auto')return'Автомобиль';if(value==='mt')return'Общественный транспорт';if(value==='pd')return'Пешком';if(value==='detail')return'По выбору менеджера';
+      const n=value.replace('answer',''),fields=doc.scenes?.[(from?.startsWith('C-')?'$slide:':'$screen:')+from]?.fields||{},source=from==='U07'?brandContent.infrastructure:sourceStoryExperience(from),label=fields['choice-'+n]||(source?.entry===from?source.choices.find(c=>c.index===Number(n))?.title:'');return'Ответ '+n+(label?' · '+label:'');
+    }
+    const edges=()=>{ensureStage();return parse(links);};
+    const mode=()=>context.mode()||'';
+    const selectedTarget=id=>{if(context.hasMultiple?.(id))return;const selected=selectedBranches.get(id);return selected&&selected.mode===mode()&&selected.answer===(context.answer?.(id)||0)&&edges().some(e=>e.from===id&&e.to===selected.target)?selected.target:undefined;};
+    function selectBranch(from,target,notify=false,record=true){
+      const link=edges().find(e=>e.from===from&&e.to===target);if(!link)return;
+      const outgoing=edges().filter(e=>e.from===target),travel=['auto','mt','pd'].includes(link.mode)?link.mode:outgoing.length&&outgoing.every(e=>e.mode===outgoing[0].mode)&&['auto','mt','pd'].includes(outgoing[0].mode)?outgoing[0].mode:'';
+      if(travel)context.selectMode(travel);
+      if(record&&edges().filter(e=>e.from===from).length>1)context.recordTarget?.(from,target,link.mode);
+      selectedBranches.set(from,{target,mode:mode(),answer:context.answer?.(from)||0});if(notify)context.changed();
+    }
+    const targets=id=>{const selected=selectedTarget(id);if(selected)return[selected];const all=edges().filter(e=>e.from===id),answers=context.answers?.(id)||[context.answer?.(id)||0],modes=id==='U05'?(context.modes?.()||[mode()]):[mode()];const answerEdges=answers.flatMap(a=>all.filter(e=>e.mode==='answer'+a)),modeEdges=modes.flatMap(m=>all.filter(e=>e.mode===m));const found=answerEdges.length?answerEdges:modeEdges.length?modeEdges:all.filter(e=>e.mode==='any');const extra=(context.extraTargets?.(id)||[]).filter(to=>all.some(e=>e.to===to)).sort((a,b)=>all.findIndex(e=>e.to===a)-all.findIndex(e=>e.to===b));return [...new Set([...(found.length>1&&!answerEdges.length&&!modeEdges.length?[]:found.map(e=>e.to)),...extra])];};
+    const isChoice=id=>model().choiceNodes.some(n=>n.id===id);
+    const itinerary=()=>PresenterStorySequence.plan(model().root,model().exit,edges(),targets);
+    const next=(id,seen=new Set())=>{const sequence=itinerary().filter(n=>!isChoice(n)),index=sequence.indexOf(id);if(index>=0)return sequence[index+1];const found=targets(id);if(found.length!==1)return;const target=found[0];if(!isChoice(target))return target;if(seen.has(target))return;seen.add(target);return next(target,seen);};
+    function openNode(id,preserveMode=false,advancing=false){
+      if(typeof id!=="string"||!ids().includes(id)){render();return;}
+      if(!advancing)selectBranch(context.scene(),id);
+      if(isChoice(id)){selectedChoice=id;const target=next(id);if(target)return openNode(target,preserveMode,advancing);render();return;}selectedChoice='';
+      const start=edges().find(e=>e.from==='U05'&&e.to===id&&['auto','mt','pd'].includes(e.mode));
+      if(start&&(!preserveMode||!context.mode()))context.selectMode(start.mode);else if((!preserveMode||!context.mode())&&id.startsWith('T02.'))context.selectMode('auto');else if((!preserveMode||!context.mode())&&id.startsWith('T01.'))context.selectMode('mt');
+      context.navigate(id);
+    }
+    function render(){
+      const outline=document.getElementById('stage-outline'),active=context.active();
+      outline.classList.toggle('route-graph-open',active);
+      if(!active)return;
+      const nav=outline.querySelector('nav');nav.replaceChildren();
+      const head=document.createElement('div');head.className='route-graph-heading';
+      const hint=document.createElement('p');hint.textContent='Выберите тему на схеме. Стрелки показывают следующий шаг.';head.append(hint);
+      const clear=document.createElement('button');clear.type='button';clear.className='secondary clear-story-choice';clear.textContent='Очистить выбор';clear.onclick=()=>{context.clearFork?.(selectedChoice||model().root);selectedBranches.clear();context.changed();document.getElementById('scene-menu').open=true;render();};head.append(clear);
+      if(selectedChoice&&isChoice(selectedChoice)){
+        const choices=document.createElement('div');choices.className='authored-answers';
+        for(const target of [...new Set(edges().filter(e=>e.from===selectedChoice).map(e=>e.to))]){
+          const button=document.createElement('button');button.type='button';button.className='route-choice-option';button.textContent=title(target);button.setAttribute('aria-pressed',String((context.extraTargets?.(selectedChoice)||[]).includes(target)));button.onclick=()=>api.toggle(selectedChoice,target);choices.append(button);
+        }
+        head.append(choices);
+      }
+      if(window.PresenterGraphEditor?.enabled()){
+        const edit=document.createElement('button');edit.type='button';edit.className='secondary';edit.textContent='Изменить переходы';edit.id='edit-route-graph';edit.onclick=editGraph;head.append(edit);for(const[label,kind]of [['+ Экран','screen'],['+ Развилка','choice']]){const add=document.createElement('button');add.type='button';add.className='secondary';add.textContent=label;add.onclick=()=>window.PresenterGraphEditor.create(kind,number(),selectedChoice||context.scene());head.append(add);}
+      }
+      nav.append(head);
+      const data=edges(),planned=new Set(itinerary()),upNext=next(context.scene()),used=new Set(data.flatMap(e=>[e.from,e.to]));for(const id of ids())if(/^[CN]-/.test(id))used.add(id);const levels=new Map([[model().root,0]]);
+      for(let i=0;i<ids().length;i++)for(const e of data)if(levels.has(e.from))levels.set(e.to,Math.max(levels.get(e.to)||0,levels.get(e.from)+1));
+      const orphanLevel=Math.max(...levels.values(),0)+1;for(const id of used)if(!levels.has(id))levels.set(id,orphanLevel);
+      const columns=[];for(const id of ids().filter(id=>used.has(id))){const level=levels.get(id)||0;(columns[level]||=[]).push(id);}
+      const height=Math.max(340,...columns.map(col=>(col?.length||0)*94+30)),width=Math.max(860,columns.length*220);
+      const scroll=document.createElement('div');scroll.className='route-graph-scroll';scroll.tabIndex=0;scroll.setAttribute('aria-label','Схема переходов этапа '+number());
+      const canvas=document.createElement('div');canvas.className='route-graph-canvas';canvas.style.width=width+'px';canvas.style.height=height+'px';scroll.append(canvas);nav.append(scroll);
+      const coordinates=new Map();columns.forEach((col,x)=>col.forEach((id,y)=>coordinates.set(id,{x:x*220+12,y:(height-col.length*94)/2+y*94})));
+      const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox',`0 0 ${width} ${height}`);svg.setAttribute('aria-hidden','true');svg.innerHTML='<defs><marker id="route-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#83a8d5"/></marker></defs>';
+      for(const e of data){const a=coordinates.get(e.from),b=coordinates.get(e.to),path=document.createElementNS(ns,'path');if(!a||!b)continue;path.setAttribute('d',`M${a.x+180} ${a.y+34}C${a.x+204} ${a.y+34},${b.x-24} ${b.y+34},${b.x} ${b.y+34}`);path.setAttribute('marker-end','url(#route-arrow)');path.setAttribute('data-route-edge',`${e.from}|${e.to}|${e.mode}`);if(planned.has(e.from)&&planned.has(e.to)&&targets(e.from).includes(e.to))path.classList.add('route-edge-selected');svg.append(path);}canvas.append(svg);
+      for(const[id,point]of coordinates){
+        const button=document.createElement('button');button.type='button';button.className='route-graph-node';button.dataset.stageScene=id;button.style.left=point.x+'px';button.style.top=point.y+'px';button.setAttribute('aria-current',id===(selectedChoice||context.scene())?'step':'false');if(!data.some(e=>e.from===id||e.to===id))button.dataset.unconnected='true';
+        button.classList.toggle('route-node-selected',planned.has(id));if(id===upNext)button.dataset.nextSlide='true';
+        const label=document.createElement('b');label.textContent=id===model().exit?'Далее: '+title(id):title(id);button.append(label);
+        const kinds=[...new Set(data.filter(e=>e.to===id&&e.mode!=='any').map(e=>e.mode))];if(kinds.length){const tag=document.createElement('small');tag.textContent=kinds.map(v=>conditionLabel(v,data.find(e=>e.to===id&&e.mode===v)?.from)).join(' · ');button.append(tag);}
+        if(button.dataset.unconnected){const tag=document.createElement('small');tag.textContent='Пока без связей';button.append(tag);}button.onclick=()=>openNode(id);canvas.append(button);
+      }
+      const preview=document.createElement('p');preview.className='graph-next-slide';preview.textContent=upNext?'Следующий слайд: '+title(upNext):'Выберите истории для продолжения';nav.append(preview);
+    }

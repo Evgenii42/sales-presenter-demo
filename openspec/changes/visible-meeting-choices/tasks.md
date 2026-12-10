@@ -1,0 +1,5 @@
+- [x] Inspect meeting selection state and imported Nikita stories.
+- [x] Implement catalog, modal draft groups, graph highlights, next-slide cues and clear-fork action.
+- [x] Check the requested two-story boundary, Back, modal save/cancel, clear and reload.
+- [x] Perform local Gemma first review and relevant regression checks.
+- [ ] Publish and verify the actual manager/client screens.

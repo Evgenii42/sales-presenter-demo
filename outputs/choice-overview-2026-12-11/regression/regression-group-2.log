@@ -1,0 +1,308 @@
+RUN tests/layout.cjs
+{
+  "passed": 8,
+  "checks": [
+    {
+      "name": "Pointer resize",
+      "ok": true,
+      "data": "41"
+    },
+    {
+      "name": "Width survives reload",
+      "ok": true
+    },
+    {
+      "name": "Minimum manager width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Minimum client width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Only the working edition is exposed",
+      "ok": true
+    },
+    {
+      "name": "Mobile menu stays in viewport",
+      "ok": true,
+      "data": {
+        "x": 18,
+        "y": 68,
+        "width": 360,
+        "height": 132.296875
+      }
+    },
+    {
+      "name": "Client assets load",
+      "ok": true,
+      "data": [
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 0,
+          "height": 0,
+          "loaded": true
+        },
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 202.4000244140625,
+          "height": 31.680004119873047,
+          "loaded": true
+        },
+        {
+          "src": "media/company-quarter.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/brand/photo-75dae61d400df1bcc659.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/opening-apartment-v2.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/company-keys.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "name": "Desktop header height 84px",
+      "ok": true
+    }
+  ]
+}
+RUN tests/editor-edge.cjs
+{
+  "passed": 11,
+  "checks": [
+    {
+      "name": "Text glyphs have equal screen scale",
+      "ok": true,
+      "details": {
+        "x": 0.7360000133514404,
+        "y": 0.7360000425974533
+      }
+    },
+    {
+      "name": "Resize changes text font size",
+      "ok": true
+    },
+    {
+      "name": "Zero captions removes all pills",
+      "ok": true
+    },
+    {
+      "name": "Can add after zero captions",
+      "ok": true
+    },
+    {
+      "name": "Manager label edit is scoped to slide",
+      "ok": true
+    },
+    {
+      "name": "Scoped manager label restored on return",
+      "ok": true
+    },
+    {
+      "name": "Undo global text after changing slide",
+      "ok": true
+    },
+    {
+      "name": "Missing object ID is rejected without crashing",
+      "ok": true
+    },
+    {
+      "name": "New publication becomes the new draft baseline",
+      "ok": true,
+      "details": {
+        "fields": {
+          "title": "Чужая правка"
+        },
+        "objects": [],
+        "images": {}
+      }
+    },
+    {
+      "name": "Shifted legacy caption remains editable",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ]
+}
+RUN tests/zhanna-story.cjs
+{"passed":28,"checks":[{"name":"Ten numbered source stages replace six old groups","ok":true},{"name":"Source titles remain intact","ok":true},{"name":"Start belongs to stage 1","ok":true},{"name":"Intake stays private in the first stage","ok":true},{"name":"Company is stage 2 after confirming needs","ok":true},{"name":"Selected project begins stage 3","ok":true},{"name":"School detail stays inside infrastructure","ok":true},{"name":"Infrastructure detail returns to the environment stage","ok":true},{"name":"Leisure detail belongs to environment","ok":true},{"name":"Leisure returns to architecture","ok":true},{"name":"Architecture substeps are selectable","ok":true},{"name":"General purchase value reaches non-investor client","ok":true},{"name":"Masterplan introduces selection","ok":true},{"name":"Plans follow the project and masterplan","ok":true},{"name":"Finish stage 10 is directly accessible","ok":true},{"name":"Finish returns to candidates without restart","ok":true},{"name":"Brief route retains masterplan and general value","ok":true},{"name":"Navigation scrolls within viewport 1920","ok":true},{"name":"Active stage is visible in the scroll strip 1920","ok":true},{"name":"Navigation scrolls within viewport 1366","ok":true},{"name":"Active stage is visible in the scroll strip 1366","ok":true},{"name":"Navigation scrolls within viewport 1024","ok":true},{"name":"Active stage is visible in the scroll strip 1024","ok":true},{"name":"Navigation scrolls within viewport 768","ok":true},{"name":"Active stage is visible in the scroll strip 768","ok":true},{"name":"Navigation scrolls within viewport 390","ok":true},{"name":"Active stage is visible in the scroll strip 390","ok":true},{"name":"No runtime errors","ok":true}]}
+RUN tests/shared-slide.cjs
+{"passed":9}
+RUN tests/slide-editor.cjs
+{"passed":19,"errors":[]}
+RUN tests/company-scale.cjs
+{"passed":13,"errors":[]}
+RUN tests/story-authoring.cjs
+{"passed":27,"errors":[]}
+RUN tests/authored-branch-entry.cjs
+Custom branch is offered beside native travel choices true
+Clicking a conditioned choice node enters its screen true
+Client receives the screen without manager branch controls true
+Selecting a custom travel choice stays on the opening until start true
+Start follows the custom branch and reaches its shared continuation true
+Selected story action resolves a choice node instead of treating it as a slide true
+An arbitrary branch works without inventing a transport mode true
+A native choice clears a previous custom choice true
+Renaming a graph choice refreshes its travel button immediately true
+Graph navigation works while the editor is enabled true
+Reload preserves the authored choice and its new label true
+Reload restores the actual custom route true
+An unconditional choice node starts without requiring a native travel answer true
+Selection shortcut is removed true
+Regular final apartment selection still opens true
+No runtime errors true
+{"passed":16,"errors":[]}
+RUN tests/workspace-merge.cjs
+{"passed":17}
+RUN tests/team-editing.cjs
+Registry enables arbitrary authors true
+Overlapping UI saves update independent refs true
+Second tab cannot become a writer true
+Lock handover reloads the latest published content true
+Cancel is disabled after sending true
+Late response retains newer edits true
+Payload comparison catches unchanged revision labels true
+Team UI blocks release on conflicting text true
+Explicit team UI conflict choices enable release true
+Team UI releases the selected snapshot true
+Ten author snapshots merge independent fields true
+Release leaves all author refs intact true
+Only changes after accepted snapshots reappear true
+Changed final rejects stale release true
+Race at main ref update leaves final and receipts unchanged true
+Owner can create an isolated additional author true
+Registration race preserves the unpublished branch true
+Registration retry does not reset author edits true
+Release promotes the immutable media blob true
+Missing media blocks the entire release true
+Optional in-memory token recovers an API-limited author load true
+Invalid registry fails closed instead of reverting to legacy merge true
+A final-only registry keeps author creation available true
+No-author comparison stays valid and cannot release an empty batch true
+Creation button has room above and below at 1600 true
+Creation button has room above and below at 390 true
+Clicking New requests its own token before any API call true
+Blank token is explained inside the popup without sending true
+Cancel before sending makes no copy true
+In-flight creation disables repeat submission and cancellation true
+Escape cannot imply cancellation after sending true
+Elapsed time and active stage show that the request is running true
+Token popup stays within viewport 1600 true
+Token popup stays within viewport 390 true
+Registration reports its actual three stages true
+First author can be created through the empty-state form true
+Success exposes a link and updates cards without reload true
+Creation token is cleared and absent from browser storage true
+A known duplicate ID offers its existing link without sending true
+Rejected token leaves retry controls usable and the secret cleared true
+Timeout ends progress and explains uncertain result without claiming success true
+Retry completes the same ID while retaining the first created author true
+A remote duplicate absent from local cards offers a link without writes true
+No runtime exceptions true
+{"passed":44,"errors":[]}
+RUN tests/editor-history.cjs
+History lists commits of the current file at a frozen SHA true
+Snapshot preview shows pending state and locks row selection true
+Selecting another commit resets restore confirmation true
+Preview does not change the presentation true
+Restore requires an explicit confirmation true
+PIN is not a write credential true
+Archive failure blocks all remote writes and preserves the local draft true
+Pending restore locks controls and cannot be canceled true
+Pending restore also disables branch switching links true
+History fits viewport 1600 true
+History fits viewport 390 true
+Client preview receives the restored immutable media revision true
+Restore appends a commit whose parent is the former head true
+Visible presentation switches to the selected snapshot true
+Unpublished work is archived before restoration true
+Restore token is cleared and never stored true
+Normal editing and publishing continue from the restored head true
+Stale history refuses to overwrite a newer payload true
+A new named copy is registered without touching the source branch true
+New copy link includes its workspace ID true
+Fork source marker is stored in the new author branch true
+Fork inherits current runtime and selected historical content true
+Fork baseline is current final, so restoration is an explicit author change true
+Retrying the same fork preserves its branch and does not duplicate registration true
+An unrelated commit is refused true
+Older commits are accessible with frozen pagination true
+Restore promotes historical media as an existing Git blob true
+A colliding media UUID blocks restore without writes true
+Lost acknowledgment is recovered without a second restore commit true
+Opening a fork preserves the original workspace draft true
+A one-character ID is rejected consistently with the label true
+Owner merge sees the old snapshot as an intentional change from current final true
+Fork promotes a historical WebM blob without embedding its bytes true
+Registry CAS failure and retry preserve an already initialized author branch true
+Final restore changes both JSON mirrors and retains current application code true
+Final and client images resolve against an explicit restored commit true
+Concurrent forks with one ID cannot overwrite or duplicate each other true
+Concurrent media upload rejects a stale restore and preserves the upload true
+A live client window loads restored historical media from the new commit without reload true
+All ref updates use force:false true
+Restore commits touch presentation data, registry and media only true
+No runtime exceptions true
+{"passed":42,"errors":[]}
+RUN tests/layers-and-lines.cjs
+Both client description paragraphs preserve explicit line breaks true
+Default arrow is behind the caption in the editor pixels true
+Default arrow is also behind the caption in client pixels true
+Bring forward places the arrow above captions in both windows true
+A caption can be brought above an already foreground arrow true
+Send backward works for the selected caption true
+Undo restores the previous layer order true
+A covered arrow can be selected in the object list and sent backward true
+Leaving editing does not change the visual order true
+Layer map and paragraph breaks persist after reload true
+Layer normalization preserves order and validates bounded keys true
+A pre-layer generic-field reader retains the new settings true
+The normal publication snapshot retains layers and description newlines true
+No runtime exceptions true
+{"passed":14,"errors":[]}
+RUN tests/story-sequence.cjs
+8 ordered branch/merge/blocked/nested sequence checks passed
+RUN tests/choice-overview.cjs
+Two imported source answers are selected true
+Both selected summary nodes are highlighted true
+An unselected branch stays unhighlighted true
+Chosen paths have highlighted arrows true
+Both choices are saved in the full needs window true
+Saving unrelated needs keeps both stories true
+Opening one selected graph path preserves both selections true
+Clearing a modal draft and cancelling preserves both selections true
+After the first story, footer announces the second story true
+Second history starts before the common infrastructure summary true
+Back/Next preserves the boundary between selected histories true
+Only after the second story does footer announce shared summary true
+Both stories complete before one shared continuation true
+Cancel does not change saved story choices true
+Changing the full needs window updates the story buttons true
+Graph updates after a choice is removed in the modal true
+Separate clear button unchecks this fork true
+Clearing a fork preserves unrelated request data true
+Reload retains cleared choices and the remaining request true
+Choice ledger, graph and next-slide cues stay private true
+Full selection modal fits a narrow viewport true
+No runtime exceptions true
