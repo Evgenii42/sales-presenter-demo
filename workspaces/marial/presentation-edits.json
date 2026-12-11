@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "69548ed2-7ec1-4905-8f9e-c25e41a62d9a",
+  "revision": "d070a409-2584-4070-b1ed-a31ab1d08c5e",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -1257,7 +1257,16 @@
     "[\"eko-bunino\",\"E01.10\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]": {
       "fields": {
         "intro": "Запланировать визит к стоматологу или зайти в аптеку на первом этаже дома можно, не покидая «Эко Бунино». По мере развития квартала выбор сервисов для здоровья будет расширяться. ",
-        "title": "Забота о здоровье начинается у дома"
+        "title": "Забота о здоровье начинается у дома",
+        "slide-meta-title": "",
+        "slide-meta-location": "",
+        "slide-meta-order": "30cb4168-19c1-4383-bcac-b8ea67bcdba3,d2a73fbe-4444-4d7c-866b-a831b6e9688e",
+        "slide-meta-30cb4168-19c1-4383-bcac-b8ea67bcdba3-icon": "clinic",
+        "slide-meta-30cb4168-19c1-4383-bcac-b8ea67bcdba3-text": "Стоматология — в своем квартале",
+        "slide-meta-30cb4168-19c1-4383-bcac-b8ea67bcdba3-detail": "",
+        "slide-meta-d2a73fbe-4444-4d7c-866b-a831b6e9688e-icon": "pharmacy",
+        "slide-meta-d2a73fbe-4444-4d7c-866b-a831b6e9688e-text": "Аптеки — на первых этажах",
+        "slide-meta-d2a73fbe-4444-4d7c-866b-a831b6e9688e-detail": ""
       },
       "objects": [],
       "images": {
@@ -1267,10 +1276,6 @@
         }
       },
       "positions": {
-        "caption:7ebd3347-bab6-4e85-8e78-77d7378ffaf5": {
-          "x": 73.64310085370133,
-          "y": 88.79505095974662
-        },
         "caption:caption-1": {
           "x": 46.939139925818644,
           "y": 88.82978278321112
@@ -1284,10 +1289,6 @@
         {
           "id": "caption-1",
           "text": "За лекарством — на первый \nэтаж дома"
-        },
-        {
-          "id": "7ebd3347-bab6-4e85-8e78-77d7378ffaf5",
-          "text": "На обследование — в клиники \nпо соседству"
         }
       ]
     },
@@ -1621,7 +1622,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/83c0dfa3-f19f-4a29-8bc3-0799f27bcff6.webp",
+          "src": "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp",
           "fit": "cover"
         }
       },
@@ -1683,7 +1684,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/c8566e4f-6900-4a34-a469-62365e369a18.webp",
+          "src": "media/editor/2c40c555-c1f7-4f2a-8373-d8489817fd0d.webp",
           "fit": "cover"
         }
       },
@@ -1730,7 +1731,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/17a99392-afcd-47eb-91a4-066630984112.webp",
+          "src": "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
           "fit": "cover"
         }
       },
@@ -1777,7 +1778,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/66a0af34-5bbd-4acc-af96-722127a27b9e.webp",
+          "src": "media/editor/3046bcdc-4b89-4ce8-b4ab-f6768a56ded8.webp",
           "fit": "cover"
         }
       },
@@ -1820,19 +1821,25 @@
     },
     "[\"eko-bunino\",\"E03.6\",\"brand\",\"\",0,\"media/brand/photo-895978c89817e4486ab5.webp\"]": {
       "fields": {
-        "intro": "На льду трудно параллельно отвечать на письма — и в этом его особая привлекательность. Выделите время занятию, в котором важнее движение, чем входящие сообщения.\n\n– 4 000 кв. м — площадь спорткомплекса\n– 1,8 тыс кв. м — площадь ледового поля\n– Массовое катание для жителей с арендой коньков\n– Хоккейные часы — массовое катание, во время которого разрешается использование клюшек, шайб и других спортивно-тренировочных атрибутов",
+        "intro": "На льду трудно параллельно отвечать на письма — и в этом его особая привлекательность. Выделите время занятию, в котором важнее движение, чем входящие сообщения.\n\n– Массовое катание для жителей с арендой коньков\n– Хоккейные часы — массовое катание, во время которого разрешается использование клюшек, шайб и других спортивно-тренировочных атрибутов",
         "title": "Закрыть ноутбук — открыть вечер на льду",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-order": "1239c5c4-8a5e-4f09-9368-cd08091e3828",
+        "slide-meta-order": "1239c5c4-8a5e-4f09-9368-cd08091e3828,46997d7b-0813-401a-a3ca-791e1e780b02,53877e56-eeae-4ae3-bf96-dd448a82fb5d",
         "slide-meta-1239c5c4-8a5e-4f09-9368-cd08091e3828-icon": "sport",
         "slide-meta-1239c5c4-8a5e-4f09-9368-cd08091e3828-text": "Ледовая арена в квартале",
-        "slide-meta-1239c5c4-8a5e-4f09-9368-cd08091e3828-detail": ""
+        "slide-meta-1239c5c4-8a5e-4f09-9368-cd08091e3828-detail": "",
+        "slide-meta-46997d7b-0813-401a-a3ca-791e1e780b02-icon": "area",
+        "slide-meta-46997d7b-0813-401a-a3ca-791e1e780b02-text": "4 000 кв. м — площадь спорткомплекса",
+        "slide-meta-46997d7b-0813-401a-a3ca-791e1e780b02-detail": "",
+        "slide-meta-53877e56-eeae-4ae3-bf96-dd448a82fb5d-icon": "area",
+        "slide-meta-53877e56-eeae-4ae3-bf96-dd448a82fb5d-text": "1,8 тыс кв. м — площадь ледового поля",
+        "slide-meta-53877e56-eeae-4ae3-bf96-dd448a82fb5d-detail": ""
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/a30da412-659c-4443-9ab4-7d6da81e3fa8.webp",
+          "src": "media/editor/8e95bb55-f3d8-4c23-a105-847c6fb6d1a3.webp",
           "fit": "cover"
         }
       },
@@ -1963,7 +1970,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/e567268e-a454-436e-aff7-8c6afff54e60.webp",
+          "src": "media/editor/6eee37b9-da06-4d6d-9a65-d195c1dbbbb3.webp",
           "fit": "cover"
         }
       },
@@ -2240,7 +2247,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/0faba7fa-4f1b-4bad-80c0-c851449e45da.webp",
+          "src": "media/editor/25b3eec2-d9ed-45ab-9f66-667c49cc63e6.webp",
           "fit": "cover"
         }
       },
@@ -2438,7 +2445,22 @@
         "slide-meta-c9177f9d-5036-4ade-a390-243bbb6466ad-detail": ""
       },
       "objects": [],
-      "images": {}
+      "images": {
+        "hero": {
+          "src": "media/editor/1e46dcde-5374-4404-98f6-30b7e6f4aef2.webp",
+          "fit": "cover"
+        }
+      },
+      "captions": [
+        {
+          "id": "caption-0",
+          "text": "Профильные врачи \nи диагностика — в одном комплексе"
+        },
+        {
+          "id": "caption-1",
+          "text": "Знать, куда обратиться. \nЧувствовать себя увереннее"
+        }
+      ]
     }
   },
   "layout": {
@@ -2486,5 +2508,5 @@
       "C-8db79db0-270e-424c-beaf-d1e64ae5c145|E01.7|any"
     ]
   },
-  "updatedAt": "2026-12-11T12:11:02.393Z"
+  "updatedAt": "2026-12-11T12:17:20.838Z"
 }
