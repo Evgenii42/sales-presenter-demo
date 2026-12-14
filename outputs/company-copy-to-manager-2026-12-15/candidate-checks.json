@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "name": "Both approved paragraphs replace the blue manager instruction",
+      "ok": true
+    },
+    {
+      "name": "Duplicate manager speech is hidden",
+      "ok": true
+    },
+    {
+      "name": "Client prose is removed from manager preview",
+      "ok": true
+    },
+    {
+      "name": "Infographic, title, knowledge and map controls stay available",
+      "ok": true
+    },
+    {
+      "name": "Client window omits manager paragraphs and keeps infographic",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
