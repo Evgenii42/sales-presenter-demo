@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "731ebc90-81eb-4ed6-96de-b0cd88924562",
+  "revision": "863a2d82-b43b-46c8-9b8a-7364c880bb66",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -51,37 +51,32 @@
         "manager-cue-title": "От первого впечатления — к своей квартире",
         "manager-archive-cue": "«Здравствуйте! Очень приятно познакомиться. Сегодня четыре шага: компания, район, планировки и покупка. С чего начнем?»",
         "manager-archive-bz-title": "К слайду «От первого впечатления — к своей квартире»",
-        "evidence-title-2": "Место вашим привычкам"
+        "evidence-caption-0": "",
+        "evidence-caption-1": "",
+        "evidence-title-2": "Место вашим привычкам",
+        "evidence-caption-2": "",
+        "evidence-caption-3": ""
       },
       "objects": [],
       "images": {
         "card-0": {
-          "src": "media/editor/c037345c-4a3f-4b14-bb41-44d3a6942735.webp",
+          "src": "media/editor/08f2a58e-38be-5ae1-9ba5-a114da7aea50.webp",
+          "fit": "cover"
+        },
+        "card-1": {
+          "src": "media/editor/1a174820-2802-5fcb-8433-8f2ff25468da.webp",
+          "fit": "cover"
+        },
+        "card-2": {
+          "src": "media/editor/5318db58-ecd0-55bb-a822-095beada1e69.webp",
           "fit": "cover"
         },
         "card-3": {
-          "src": "media/editor/25ac12e9-cf54-46bd-a506-4dc74e94d866.webp",
+          "src": "media/editor/0b1272ad-59ce-5a40-9a84-d5afcf7fdfdc.webp",
           "fit": "cover"
         }
       },
-      "positions": {
-        "card-0": {
-          "x": 22.10321638250307,
-          "y": 18.462175842452524
-        },
-        "card-1": {
-          "x": 26.350318349831447,
-          "y": 15.50799982152413
-        },
-        "card-2": {
-          "x": 27.379947730491363,
-          "y": 15.689151931177776
-        },
-        "card-3": {
-          "x": 24.150529644369307,
-          "y": 16.43659450072724
-        }
-      }
+      "captions": []
     },
     "[\"eko-bunino\",\"P02\",\"brand\",\"\",0,\"media/company-scale-reference.webp\"]": {
       "fields": {
@@ -791,5 +786,5 @@
     }
   },
   "layout": {},
-  "updatedAt": "2026-12-14T21:59:10.691426+00:00"
+  "updatedAt": "2026-12-14T22:06:22.756590+00:00"
 }
