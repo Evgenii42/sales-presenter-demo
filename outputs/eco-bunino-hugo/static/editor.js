@@ -404,7 +404,7 @@
   }
   function deleteSlide(){
     const controller=window.PresenterSlideController;if(!controller?.canDelete())return;
-    removeAuthoredNode(currentScene,controller.stage());report('Экран удален. Его можно вернуть кнопкой отмены.');
+    const doc=mergedDoc(),skipped=[...new Set([...(doc.layout['skipped-slides']||[]),currentScene])];change('layout','skipped-slides',skipped);report('Экран удален. Его можно вернуть кнопкой отмены.');
   }
   function configureNeeds(){
     const id=currentScene,custom=Boolean(publicStory.scenes[id]?.custom),definitionKey=(custom?'$slide:':'$screen:')+id,definition=clone(mergedDoc().scenes[definitionKey]||emptyRecord());

@@ -202,10 +202,12 @@ function startManager(session, send) {
     }
   }
   const storyStages = brandManagerContent.navigation;
+  const stageMembership=storyStages.map(s=>({number:s.number,scenes:[...s.scenes]}));
+  let skippedSlides=new Set();
   const stageForScene = (id) => {
     const gate = publicStory.scenes[id]?.gate || id;
     const comparison = brandContent.comparisonStages[id];
-    return storyStages.find(stage => comparison ? stage.number === comparison : stage.scenes.includes(gate));
+    return storyStages.find(stage => comparison ? stage.number === comparison : (stage.scenes.includes(gate)||stageMembership.find(s=>s.number===stage.number)?.scenes.includes(gate)));
   };
   const chapters = storyStages.map(({title, detail, entry:id, number}) => {
     const item = document.createElement("li");
@@ -220,7 +222,7 @@ function startManager(session, send) {
       const target=storyStages.find(stage=>stage.number===number).entry;
       if(!target)return;
       if (phaseFor(target) >= 0 && currentProject !== demoProject) go(projectSceneOrder[phaseFor(target)], currentProject);
-      else go(target);
+      else{go(target);const root=RouteGraphModel.definition(activeAuthoringDoc,number).root;if(skippedSlides.has(root)){const next=routeGraph.next(root);if(next)go(next);else routeGraph.focus(root);}}
     }, options);
     item.append(button);
     return item;
@@ -295,7 +297,7 @@ function startManager(session, send) {
     answer:id=>visualContexts[id]?.[(accents.get(sceneKey(id))||0)-1]?accents.get(sceneKey(id))||0:0,
     extraTargets:id=>graphChoices.get(sceneKey(id))||[],toggleTarget(id,target){const values=graphChoices.get(sceneKey(id))||[];graphChoices.set(sceneKey(id),values.includes(target)?values.filter(t=>t!==target):[...values,target]);},answers:id=>selectedChoices(id),modes:()=>travelChoices.length?travelChoices:[get('lead-transport')].filter(Boolean),
     hasMultiple:id=>selectedChoices(id).length+(graphChoices.get(sceneKey(id))||[]).length>1,clearFork:id=>clearStoryChoice(id),recordTarget:(id,target,mode)=>recordGraphChoice(id,target,mode),
-    active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||Boolean(isFollowingStory(currentScene)&&sourceStoryExperience(currentScene)?.choices.length)||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)&&!isFollowingStory(currentScene)))),
+    active:()=>Boolean(stageForScene(currentScene)&&(isTransportStory(currentScene)||isInfrastructureStory(currentScene)||Boolean(isFollowingStory(currentScene)&&sourceStoryExperience(currentScene)?.choices.length)||skippedSlides.size||window.PresenterGraphEditor?.enabled()||window.PresenterGraphEditor?.hasGraph(stageForScene(currentScene)?.number)||(Array.isArray(visualContexts[currentScene])&&visualContexts[currentScene].some(Boolean)&&!isProjectOverview(currentScene)&&!isFollowingStory(currentScene)))),
     selectMode(mode){if(!['auto','mt','pd'].includes(mode))return;byId('lead-transport').value=mode;const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{},slot=Object.keys(fields).find(key=>key.startsWith('transport-')&&fields[key]===mode);accents.set('U05',slot?Number(slot.slice(10)):mode==='auto'?2:mode==='mt'?1:0);},
     navigate:id=>{const choice=brandContent.infrastructure?.choices.find(c=>id.startsWith(c.branch+'.'));if(choice&&!hasAuthoredScreenType('U07'))accents.set('U07',choice.index);const config=sourceStoryExperience(id),following=config?.choices.find(choice=>id.startsWith(choice.branch+'.'));if(following&&!hasAuthoredScreenType(config.entry))accents.set(config.entry,following.index);go(id);}, changed(){if(route?.length)show(true);}
   });
@@ -1256,6 +1258,7 @@ function startManager(session, send) {
   }
 
   function go(id, project = demoProject, lifePreview, editingRequest = false, futureReturn) {
+    if(skippedSlides.has(id)){const next=routeGraph.next(id);if(next&&!skippedSlides.has(next))return go(next,project);routeGraph.focus(id);return;}
     if (!id || (id === currentScene && project === currentProject)) return;
     began ??= performance.now();
     route.at(-1).accent = accents.get(sceneKey());
@@ -1662,16 +1665,17 @@ function startManager(session, send) {
   window.PresenterSlideController={
     apply(doc){
       const definitions=Object.entries(doc.scenes||{}).filter(([key])=>key.startsWith('$slide:'));
-      const hidden=new Set(doc.layout?.['hidden-slides']||[]),signature=JSON.stringify([definitions,[...hidden]]);if(signature===firstSlidesSignature)return;
-      firstSlidesSignature=signature;const previousStage=stageForScene(currentScene),previousIndex=previousStage?.scenes.indexOf(currentScene)||0;
+      skippedSlides=new Set(doc.layout?.['skipped-slides']||[]);
+      const hidden=new Set([...(doc.layout?.['hidden-slides']||[]),...skippedSlides]),signature=JSON.stringify([definitions,[...hidden]]);if(signature===firstSlidesSignature)return;
+      firstSlidesSignature=signature;activeAuthoringDoc=doc;const previousStage=stageForScene(currentScene),previousIndex=previousStage?.scenes.indexOf(currentScene)||0;
       const allCustom=[];
       for(const stage of storyStages){
         const base=originalStages.find(item=>item.number===stage.number),slides=base.scenes.filter(id=>!hidden.has(id));
         for(const[key,record]of definitions.filter(([,record])=>Number(record.fields.stage)===stage.number)){
           const id=key.slice(7);if(hidden.has(id))continue;const after=slides.indexOf(record.fields.after);slides.splice(after>=0?after+1:slides.length,0,id);allCustom.push(id);
         }
-        stage.scenes=slides;stage.entry=slides.includes(base.entry)?base.entry:slides[0];
-        chapters[stage.number-1].firstElementChild.disabled=!slides.length;
+        stage.scenes=slides;const fallback=Object.entries(publicStory.scenes).find(([id])=>!hidden.has(id)&&stageForScene(id)?.number===stage.number)?.[0];stage.entry=slides.includes(base.entry)?base.entry:slides[0]||fallback;
+        chapters[stage.number-1].firstElementChild.disabled=!stage.entry;
         if(base.groups){stage.groups=base.groups.map(group=>({...group,scenes:group.scenes.filter(id=>slides.includes(id))}));for(const id of slides.filter(id=>!base.scenes.includes(id))){const prior=slides[slides.indexOf(id)-1],group=stage.groups.find(item=>item.scenes.includes(prior))||stage.groups.at(-1);group.scenes.splice(group.scenes.indexOf(prior)+1,0,id);}}
       }
       openingOrder.splice(0,openingOrder.length,...storyStages.filter(stage=>stage.number<3).flatMap(stage=>stage.scenes));
@@ -1689,8 +1693,8 @@ function startManager(session, send) {
     selectChoice(index,preview=false){routeGraph.clearChoice(currentScene);if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;const def=activeAuthoringDoc.scenes?.[(publicStory.scenes[currentScene]?.custom?'$slide:':'$screen:')+currentScene]?.fields||{},travel=def['transport-'+index];if(['auto','mt','pd'].includes(travel))byId('lead-transport').value=travel;if(preview){multipleChoices.set(sceneKey(),index?[index]:[]);accents.set(sceneKey(),index);show(true);}else toggleChoice(currentScene,index);},
     stage(){return stageForScene(currentScene)?.number||1;},
     after(){const stage=stageForScene(currentScene)||storyStages[0];return stage.scenes.includes(currentScene)?currentScene:stage.scenes.at(-1)||'';},
-    open(id){if(publicStory.scenes[id]&&stageForScene(id))go(id,demoProject);},
-    canDelete(){return Boolean(publicStory.scenes[currentScene]?.custom)||storyStages[0].scenes.includes(currentScene);}
+    open(id){if(publicStory.scenes[id]&&stageForScene(id)&&!skippedSlides.has(id))go(id,demoProject);},
+    canDelete(){return Boolean(publicStory.scenes[currentScene]&&stageForScene(currentScene)&&!skippedSlides.has(currentScene)&&storyStages.flatMap(s=>s.scenes).length>1);}
   };
   restart(true);
   showStartupReady();

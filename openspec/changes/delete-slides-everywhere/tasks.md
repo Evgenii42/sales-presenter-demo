@@ -1,0 +1,5 @@
+- [x] Inspect deletion restrictions.
+- [x] Enable source and branch frame deletion with reversible skipping.
+- [ ] Verify all stages, branch starts/ends, merge, undo and reload.
+- [ ] Gemma first review and regression.
+- [ ] Publish and verify.
