@@ -1,4 +1,4 @@
 - [x] Compare fresh Maria and final snapshots.
 - [x] Move exact paragraphs into final P02 manager action.
 - [x] Local Gemma first review and manager/client visual check.
-- [ ] Publish and verify the live final copy.
+- [x] Publish and verify the live final copy.
