@@ -63,7 +63,7 @@
       if(skipped(id))return 'Переходы после удаленного слайда';
       return model().choiceNodes.find(n=>n.id===id)?.title||model().topics.find(n=>n.scene===id)?.title||doc.scenes?.['$slide:'+id]?.fields.title||brandContent.scenes[id]?.title||id;
     };
-    function ensureStage(){if(linkStage!==number()){links=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());linkStage=number();signature=JSON.stringify([number(),links]);selectedChoice='';}}
+    function ensureStage(){if(linkStage!==number()){links=validate(doc.layout?.[graphKey(number())]||definition(doc,number()).links,doc,number());linkStage=number();signature=JSON.stringify([number(),links,doc.layout?.['skipped-slides']]);selectedChoice='';}}
     function conditionLabel(value,from){
       if(value==='any')return'Всегда';if(value==='auto')return'Автомобиль';if(value==='mt')return'Общественный транспорт';if(value==='pd')return'Пешком';if(value==='detail')return'По выбору менеджера';
       const n=value.replace('answer',''),fields=doc.scenes?.[(from?.startsWith('C-')?'$slide:':'$screen:')+from]?.fields||{},source=from==='U07'?brandContent.infrastructure:sourceStoryExperience(from),label=fields['choice-'+n]||(source?.entry===from?source.choices.find(c=>c.index===Number(n))?.title:'');return'Ответ '+n+(label?' · '+label:'');
