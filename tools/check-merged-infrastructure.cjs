@@ -1,6 +1,6 @@
 const {chromium}=require('playwright'),fs=require('fs');
 const out='outputs/merged-infrastructure-2026-12-16',doc=JSON.parse(fs.readFileSync('presentation-edits.json','utf8')),change=JSON.parse(fs.readFileSync(out+'/change.json','utf8'));
-const live=!!process.env.INFRA_PUBLIC,flowOnly=!!process.env.INFRA_FLOW_ONLY,url=live?'https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=final&v=0.35.3':'http://127.0.0.1:1315/?demo=1&workspace=final';
+const live=!!process.env.INFRA_PUBLIC,flowOnly=!!process.env.INFRA_FLOW_ONLY,url=live?'https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=final&v=0.35.4':'http://127.0.0.1:1315/?demo=1&workspace=final';
 (async()=>{
  const b=await chromium.launch(require('../tests/browser-options.cjs')()),checks=[],errors=[];
  const check=(name,ok)=>{checks.push({name,ok});console.log(name,ok);if(!ok)throw Error(name);};

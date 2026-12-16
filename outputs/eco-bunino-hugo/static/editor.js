@@ -287,6 +287,7 @@
       if(isManager){
         const knowledge=document.getElementById('knowledge-card'),proof=document.getElementById('cue-proof');
         knowledge.hidden=!enabled&&!proof.textContent.trim()&&document.getElementById('cue-sources').hidden;
+        document.getElementById('knowledge-context').textContent=`К слайду «${stageEl.querySelector('h1')?.textContent||''}»`;
       }
       for(const target of imageTools.targets(stageEl)){
         const media=imageTools.apply(target,value.images[target.id],imageCache,remotePreviewMediaRef||workspace.mediaRef);if(target.id==='hero')imageEl=media;

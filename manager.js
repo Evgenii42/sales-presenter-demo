@@ -636,6 +636,7 @@ function startManager(session, send) {
   function showInfrastructureControls(id){
     const box=byId('infrastructure-controls'),active=isInfrastructureStory(id);box.hidden=!active;if(!active)return;
     const config=brandContent.infrastructure,atChoice=id===config.entry||id===config.merge,authored=hasAuthoredScreenType(id),selected=accents.get('U07')||0;
+    byId('infrastructure-heading').hidden=byId('infrastructure-guide').hidden=authored&&id===config.entry;
     byId('infrastructure-heading').textContent=id===config.entry?'Что важно в повседневной жизни':id===config.merge?'Другие важные темы':'Выбранная история';
     const current=config.choices.find(choice=>id.startsWith(choice.branch+'.')||choice.index===selected);
     byId('infrastructure-guide').textContent=atChoice?'Можно выбрать несколько историй. Пройдем их по порядку, затем вернемся к общему итогу.':current?.title||'История инфраструктуры';

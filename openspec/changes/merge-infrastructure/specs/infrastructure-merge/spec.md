@@ -24,3 +24,11 @@ An authored question with infer-known-needs enabled SHALL infer matching options
 #### Scenario: No opted-in question
 - **WHEN** an authored question has no infer-known-needs flag
 - **THEN** its existing selection behavior remains unchanged
+
+### Requirement: Consistent private infrastructure guidance
+The knowledge-card reference SHALL use the rendered slide title, and an authored infrastructure entry SHALL avoid repeating its question in a native heading while retaining its map action.
+
+#### Scenario: Manager edits the client heading
+- **WHEN** the manager saves a new heading through the slide text editor
+- **THEN** the private knowledge reference shows that same heading
+- **AND** the configured question appears once with the infrastructure map still available
