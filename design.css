@@ -258,3 +258,6 @@ button:disabled{opacity:.42;cursor:not-allowed}.secondary{background:#e5f1ff;col
 .needs-story-settings[open]>summary{margin-bottom:14px}
 
 #needs-travel-modes{margin-top:12px}
+
+/* Only the reviewed stage-five manager block preserves multiline copy. */
+body:has(#chapters [data-story-stage="5"][aria-current="step"]) #cue-action{white-space:pre-wrap}

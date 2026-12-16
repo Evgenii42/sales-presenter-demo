@@ -1,0 +1,1246 @@
+{
+  "base": "a6ca61ba9c32d1cffffd7173ed562321e0a1c519",
+  "authorRef": "6e0f46e28ee460744e693ca787b99157df19cdbf",
+  "restored": {
+    "E01.5": "C-4e28ec96-567a-4999-a830-e39d87927cce",
+    "E01.6": "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d",
+    "E01.8": "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb",
+    "E02.2": "C-26802937-401a-4334-ad13-ceb792967849",
+    "E02.5": "C-a36d4532-2166-49eb-ab1d-61593be5818d",
+    "E03.3": "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
+    "E04.4": "C-ab341196-326b-438c-a086-362e16604eb8",
+    "E04.6": "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066"
+  },
+  "primary": {
+    "E01.1": "E01.1",
+    "E01.2": "E01.2",
+    "E01.3": "E01.3",
+    "E01.4": "E01.4",
+    "E01.5": "E01.7",
+    "E01.6": "E01.5",
+    "E01.7": "E01.7",
+    "E01.8": "E01.8",
+    "E01.9": "E01.9",
+    "E01.10": "E01.10",
+    "E01.11": "E01.11",
+    "E02.1": "E02.1",
+    "E02.2": "E02.2",
+    "E02.3": "E02.3",
+    "E02.4": "E02.4",
+    "E02.5": "E02.5",
+    "E02.6": "E02.6",
+    "E02.7": "E02.7",
+    "E02.8": "E02.8",
+    "E03.1": "E03.1",
+    "E03.2": "E03.2",
+    "E03.3": "E03.3",
+    "E03.4": "E03.4",
+    "E03.5": "E03.5",
+    "E03.6": "E03.6",
+    "E03.7": "E03.7",
+    "E04.1": "E04.1",
+    "E04.2": "E04.2",
+    "E04.3": "E04.3",
+    "E04.4": "E04.4",
+    "E04.5": "E04.5",
+    "E04.6": "E04.6",
+    "E04.7": "E04.7",
+    "E04.8": "E04.8",
+    "C-2f02afe5-ab06-495c-b426-e67fdc190aa3": "E01.3",
+    "C-8db79db0-270e-424c-beaf-d1e64ae5c145": "E01.9",
+    "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea": "E01.2",
+    "U07R": "U07R",
+    "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65",
+    "C-f9506daf-e28b-57df-9c15-0d336f3ba34a": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a",
+    "C-714bba27-6e70-51c0-9ee5-5127d06ad08a": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a",
+    "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184",
+    "C-4e28ec96-567a-4999-a830-e39d87927cce": "E01.5",
+    "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d": "E01.6",
+    "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb": "E01.8",
+    "C-26802937-401a-4334-ad13-ceb792967849": "E02.2",
+    "C-a36d4532-2166-49eb-ab1d-61593be5818d": "E02.5",
+    "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53": "E03.3",
+    "C-ab341196-326b-438c-a086-362e16604eb8": "E04.4",
+    "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066": "E04.6"
+  },
+  "coverage": {
+    "E01.1": {
+      "target": "E01.1",
+      "decision": "existing-matching-story"
+    },
+    "E01.2": {
+      "target": "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea",
+      "decision": "existing-matching-story"
+    },
+    "E01.3": {
+      "target": "E01.3",
+      "decision": "existing-matching-story"
+    },
+    "E01.4": {
+      "target": "E01.4",
+      "decision": "existing-matching-story"
+    },
+    "E01.5": {
+      "target": "C-4e28ec96-567a-4999-a830-e39d87927cce",
+      "decision": "separate-source-frame"
+    },
+    "E01.6": {
+      "target": "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d",
+      "decision": "separate-source-frame"
+    },
+    "E01.7": {
+      "target": "E01.5",
+      "decision": "equivalent-existing-story"
+    },
+    "E01.8": {
+      "target": "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb",
+      "decision": "separate-source-frame"
+    },
+    "E01.9": {
+      "target": "C-8db79db0-270e-424c-beaf-d1e64ae5c145",
+      "decision": "equivalent-existing-story"
+    },
+    "E01.10": {
+      "target": "E01.10",
+      "decision": "existing-matching-story"
+    },
+    "E01.11": {
+      "target": "E01.11",
+      "decision": "existing-matching-story"
+    },
+    "E02.1": {
+      "target": "E02.1",
+      "decision": "existing-matching-story"
+    },
+    "E02.2": {
+      "target": "C-26802937-401a-4334-ad13-ceb792967849",
+      "decision": "separate-source-frame"
+    },
+    "E02.3": {
+      "target": "E02.3",
+      "decision": "existing-matching-story"
+    },
+    "E02.4": {
+      "target": "E02.4",
+      "decision": "existing-matching-story"
+    },
+    "E02.5": {
+      "target": "C-a36d4532-2166-49eb-ab1d-61593be5818d",
+      "decision": "separate-source-frame"
+    },
+    "E02.6": {
+      "target": "E02.6",
+      "decision": "existing-matching-story"
+    },
+    "E02.7": {
+      "target": "E02.7",
+      "decision": "existing-matching-story"
+    },
+    "E02.8": {
+      "target": "E02.8",
+      "decision": "existing-matching-story"
+    },
+    "E03.1": {
+      "target": "E03.1",
+      "decision": "existing-matching-story"
+    },
+    "E03.2": {
+      "target": "E03.2",
+      "decision": "existing-matching-story"
+    },
+    "E03.3": {
+      "target": "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
+      "decision": "separate-source-frame"
+    },
+    "E03.4": {
+      "target": "E03.4",
+      "decision": "existing-matching-story"
+    },
+    "E03.5": {
+      "target": "E03.5",
+      "decision": "existing-matching-story"
+    },
+    "E03.6": {
+      "target": "E03.6",
+      "decision": "existing-matching-story"
+    },
+    "E03.7": {
+      "target": "E03.7",
+      "decision": "existing-matching-story"
+    },
+    "E04.1": {
+      "target": "E04.1",
+      "decision": "existing-matching-story"
+    },
+    "E04.2": {
+      "target": "E04.2",
+      "decision": "existing-matching-story"
+    },
+    "E04.3": {
+      "target": "E04.3",
+      "decision": "existing-matching-story"
+    },
+    "E04.4": {
+      "target": "C-ab341196-326b-438c-a086-362e16604eb8",
+      "decision": "separate-source-frame"
+    },
+    "E04.5": {
+      "target": "E04.5",
+      "decision": "existing-matching-story"
+    },
+    "E04.6": {
+      "target": "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066",
+      "decision": "separate-source-frame"
+    },
+    "E04.7": {
+      "target": "E04.7",
+      "decision": "existing-matching-story"
+    },
+    "E04.8": {
+      "target": "E04.8",
+      "decision": "existing-matching-story"
+    }
+  },
+  "visibleIds": [
+    "U07",
+    "E01.1",
+    "E01.2",
+    "E01.3",
+    "C-2f02afe5-ab06-495c-b426-e67fdc190aa3",
+    "E01.4",
+    "E01.5",
+    "E01.6",
+    "C-8db79db0-270e-424c-beaf-d1e64ae5c145",
+    "E01.10",
+    "E02.1",
+    "E02.3",
+    "E02.4",
+    "E02.7",
+    "E02.6",
+    "E02.8",
+    "E03.1",
+    "E03.2",
+    "E03.4",
+    "E03.5",
+    "E03.6",
+    "E03.7",
+    "E04.1",
+    "E04.2",
+    "E04.3",
+    "E04.5",
+    "E04.7",
+    "E04.8",
+    "U07R",
+    "E01.11",
+    "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65",
+    "C-f9506daf-e28b-57df-9c15-0d336f3ba34a",
+    "C-714bba27-6e70-51c0-9ee5-5127d06ad08a",
+    "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184",
+    "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea",
+    "C-4e28ec96-567a-4999-a830-e39d87927cce",
+    "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d",
+    "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb",
+    "C-26802937-401a-4334-ad13-ceb792967849",
+    "C-a36d4532-2166-49eb-ab1d-61593be5818d",
+    "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
+    "C-ab341196-326b-438c-a086-362e16604eb8",
+    "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066"
+  ],
+  "changes": [
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",0,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "context"
+      ],
+      "movedCharacters": 0,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]",
+      "id": "E01.1",
+      "sourceForCue": "E01.1",
+      "changedFields": [
+        "context"
+      ],
+      "movedCharacters": 0,
+      "blueCharacters": 304,
+      "keptManualCue": true,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.2\",\"brand\",\"\",0,\"media/brand/photo-1d55156778eb43020c2f.webp\"]",
+      "id": "E01.2",
+      "sourceForCue": "E01.2",
+      "changedFields": [
+        "manager-cue",
+        "context"
+      ],
+      "movedCharacters": 0,
+      "blueCharacters": 613,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]",
+      "id": "E01.3",
+      "sourceForCue": "E01.3",
+      "changedFields": [
+        "context"
+      ],
+      "movedCharacters": 0,
+      "blueCharacters": 221,
+      "keptManualCue": true,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-2f02afe5-ab06-495c-b426-e67fdc190aa3\",\"brand\",\"\",0,\"media/ui/brand-full.svg\"]",
+      "id": "C-2f02afe5-ab06-495c-b426-e67fdc190aa3",
+      "sourceForCue": "E01.3",
+      "changedFields": [],
+      "movedCharacters": 0,
+      "blueCharacters": 510,
+      "keptManualCue": true,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.4\",\"brand\",\"\",0,\"media/infrastructure-clubs.webp\"]",
+      "id": "E01.4",
+      "sourceForCue": "E01.4",
+      "changedFields": [
+        "context"
+      ],
+      "movedCharacters": 0,
+      "blueCharacters": 230,
+      "keptManualCue": true,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.5\",\"brand\",\"\",0,\"media/brand/photo-f1b11753561f15b9fb0b.webp\"]",
+      "id": "E01.5",
+      "sourceForCue": "E01.7",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 513,
+      "blueCharacters": 513,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.6\",\"brand\",\"\",0,\"media/brand/photo-6afd65bee4b0aac14d4c.webp\"]",
+      "id": "E01.6",
+      "sourceForCue": "E01.5",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 382,
+      "blueCharacters": 382,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-8db79db0-270e-424c-beaf-d1e64ae5c145\",\"brand\",\"\",0,\"media/ui/brand-full.svg\"]",
+      "id": "C-8db79db0-270e-424c-beaf-d1e64ae5c145",
+      "sourceForCue": "E01.9",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 696,
+      "blueCharacters": 696,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.10\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+      "id": "E01.10",
+      "sourceForCue": "E01.10",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 178,
+      "blueCharacters": 178,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "id": "E02.1",
+      "sourceForCue": "E02.1",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 239,
+      "blueCharacters": 239,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+      "id": "E02.3",
+      "sourceForCue": "E02.3",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 553,
+      "blueCharacters": 553,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E02.4\",\"brand\",\"\",0,\"media/brand/photo-895978c89817e4486ab5.webp\"]",
+      "id": "E02.4",
+      "sourceForCue": "E02.4",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 403,
+      "blueCharacters": 403,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E02.7\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "id": "E02.7",
+      "sourceForCue": "E02.7",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 461,
+      "blueCharacters": 461,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E02.6\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "id": "E02.6",
+      "sourceForCue": "E02.6",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 620,
+      "blueCharacters": 620,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E02.8\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+      "id": "E02.8",
+      "sourceForCue": "E02.8",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 382,
+      "blueCharacters": 382,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "id": "E03.1",
+      "sourceForCue": "E03.1",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 586,
+      "blueCharacters": 586,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+      "id": "E03.2",
+      "sourceForCue": "E03.2",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 381,
+      "blueCharacters": 381,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E03.4\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "id": "E03.4",
+      "sourceForCue": "E03.4",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 461,
+      "blueCharacters": 461,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E03.5\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "id": "E03.5",
+      "sourceForCue": "E03.5",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 375,
+      "blueCharacters": 375,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E03.6\",\"brand\",\"\",0,\"media/brand/photo-895978c89817e4486ab5.webp\"]",
+      "id": "E03.6",
+      "sourceForCue": "E03.6",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 348,
+      "blueCharacters": 348,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E03.7\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+      "id": "E03.7",
+      "sourceForCue": "E03.7",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 581,
+      "blueCharacters": 581,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+      "id": "E04.1",
+      "sourceForCue": "E04.1",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 178,
+      "blueCharacters": 178,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+      "id": "E04.2",
+      "sourceForCue": "E04.2",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 421,
+      "blueCharacters": 421,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E04.3\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "id": "E04.3",
+      "sourceForCue": "E04.3",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 620,
+      "blueCharacters": 620,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E04.5\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "id": "E04.5",
+      "sourceForCue": "E04.5",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 481,
+      "blueCharacters": 481,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E04.7\",\"brand\",\"\",0,\"media/infrastructure-social.webp\"]",
+      "id": "E04.7",
+      "sourceForCue": "E04.7",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 302,
+      "blueCharacters": 302,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"E04.8\",\"brand\",\"\",0,\"media/brand/photo-67739d66044e753ae118.webp\"]",
+      "id": "E04.8",
+      "sourceForCue": "E04.8",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 359,
+      "blueCharacters": 359,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07R\",\"brand\",\"\",0,\"media/brand/photo-39a172dcfdb8f624d9ac.webp\"]",
+      "id": "U07R",
+      "sourceForCue": "U07R",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 305,
+      "blueCharacters": 305,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",4,\"media/brand/photo-67739d66044e753ae118.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",1,\"media/brand/photo-51e5ca0430f358daaaa2.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.11\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+      "id": "E01.11",
+      "sourceForCue": "E01.11",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 296,
+      "blueCharacters": 296,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",3,\"media/deck/dining.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",2,\"media/brand/photo-2ceb3a36b74732bf55f8.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65\",\"brand\",\"\",0,\"media/editor/523a7a4c-1175-550c-8299-83f28a1ab017.webp\"]",
+      "id": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65",
+      "sourceForCue": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65",
+      "changedFields": [
+        "intro"
+      ],
+      "movedCharacters": 107,
+      "blueCharacters": 107,
+      "keptManualCue": true,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-f9506daf-e28b-57df-9c15-0d336f3ba34a\",\"brand\",\"\",0,\"media/editor/9288885e-f998-58c4-9c1f-11b7bfd562d4.webp\"]",
+      "id": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a",
+      "sourceForCue": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 101,
+      "blueCharacters": 101,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-714bba27-6e70-51c0-9ee5-5127d06ad08a\",\"brand\",\"\",0,\"media/editor/5de20fd0-34d4-5631-8fe2-0ffec5353bf6.webp\"]",
+      "id": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a",
+      "sourceForCue": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 138,
+      "blueCharacters": 138,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-28478cb9-c68b-5efe-b2ea-617bc1c3b184\",\"brand\",\"\",0,\"media/editor/bda4e3f8-e86a-5831-bec8-756db1ad2d0b.webp\"]",
+      "id": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184",
+      "sourceForCue": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184",
+      "changedFields": [
+        "intro",
+        "manager-cue",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 129,
+      "blueCharacters": 129,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",0,\"media/brand/photo-51e5ca0430f358daaaa2.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",0,\"media/brand/photo-67739d66044e753ae118.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",0,\"media/brand/photo-2ceb3a36b74732bf55f8.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",0,\"media/deck/dining.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",1,\"media/brand/photo-67739d66044e753ae118.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",1,\"media/brand/photo-2ceb3a36b74732bf55f8.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",1,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",1,\"media/deck/dining.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",2,\"media/brand/photo-51e5ca0430f358daaaa2.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",2,\"media/brand/photo-67739d66044e753ae118.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",2,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",2,\"media/deck/dining.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",3,\"media/brand/photo-51e5ca0430f358daaaa2.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",3,\"media/brand/photo-67739d66044e753ae118.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",3,\"media/brand/photo-2ceb3a36b74732bf55f8.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",3,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",4,\"media/brand/photo-51e5ca0430f358daaaa2.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",4,\"media/brand/photo-2ceb3a36b74732bf55f8.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",4,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",4,\"media/deck/dining.webp\"]",
+      "id": "U07",
+      "sourceForCue": "existing-reviewed-entry",
+      "changedFields": [
+        "intro",
+        "manager-cue-action",
+        "context"
+      ],
+      "movedCharacters": 218,
+      "blueCharacters": 218,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-5b13a512-770a-4f41-bf8b-c169ac14d5ea\",\"brand\",\"\",0,\"media/brand/photo-1d55156778eb43020c2f.webp\"]",
+      "id": "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea",
+      "sourceForCue": "E01.2",
+      "changedFields": [],
+      "movedCharacters": 0,
+      "blueCharacters": 203,
+      "keptManualCue": false,
+      "keptManualBlue": true
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-4e28ec96-567a-4999-a830-e39d87927cce\",\"brand\",\"\",0,\"media/brand/photo-f1b11753561f15b9fb0b.webp\"]",
+      "id": "C-4e28ec96-567a-4999-a830-e39d87927cce",
+      "sourceForCue": "E01.5",
+      "changedFields": [
+        "intro",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 167,
+      "blueCharacters": 167,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d\",\"brand\",\"\",0,\"media/brand/photo-6afd65bee4b0aac14d4c.webp\"]",
+      "id": "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d",
+      "sourceForCue": "E01.6",
+      "changedFields": [
+        "intro",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 153,
+      "blueCharacters": 153,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb\",\"brand\",\"\",0,\"media/brand/photo-2ceb3a36b74732bf55f8.webp\"]",
+      "id": "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb",
+      "sourceForCue": "E01.8",
+      "changedFields": [
+        "intro",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 162,
+      "blueCharacters": 162,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-26802937-401a-4334-ad13-ceb792967849\",\"brand\",\"\",0,\"media/brand/photo-d14cbcb0c8ef556a6d8a.webp\"]",
+      "id": "C-26802937-401a-4334-ad13-ceb792967849",
+      "sourceForCue": "E02.2",
+      "changedFields": [
+        "intro",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 137,
+      "blueCharacters": 137,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-a36d4532-2166-49eb-ab1d-61593be5818d\",\"brand\",\"\",0,\"media/brand/photo-2ceb3a36b74732bf55f8.webp\"]",
+      "id": "C-a36d4532-2166-49eb-ab1d-61593be5818d",
+      "sourceForCue": "E02.5",
+      "changedFields": [
+        "intro",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 162,
+      "blueCharacters": 162,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53\",\"brand\",\"\",0,\"media/deck/dining.webp\"]",
+      "id": "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
+      "sourceForCue": "E03.3",
+      "changedFields": [
+        "intro",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 161,
+      "blueCharacters": 161,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-ab341196-326b-438c-a086-362e16604eb8\",\"brand\",\"\",0,\"media/brand/photo-d14cbcb0c8ef556a6d8a.webp\"]",
+      "id": "C-ab341196-326b-438c-a086-362e16604eb8",
+      "sourceForCue": "E04.4",
+      "changedFields": [
+        "intro",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 137,
+      "blueCharacters": 137,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066\",\"brand\",\"\",0,\"media/infrastructure-market.webp\"]",
+      "id": "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066",
+      "sourceForCue": "E04.6",
+      "changedFields": [
+        "intro",
+        "manager-cue-action"
+      ],
+      "movedCharacters": 143,
+      "blueCharacters": 143,
+      "keptManualCue": false,
+      "keptManualBlue": false
+    }
+  ],
+  "preservedManual": [
+    {
+      "key": "[\"eko-bunino\",\"U07\",\"brand\",\"\",0,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]",
+      "field": "manager-cue-action"
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65\",\"brand\",\"\",0,\"media/editor/523a7a4c-1175-550c-8299-83f28a1ab017.webp\"]",
+      "field": "manager-cue"
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65\",\"brand\",\"\",0,\"media/editor/523a7a4c-1175-550c-8299-83f28a1ab017.webp\"]",
+      "field": "manager-cue-action"
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]",
+      "field": "manager-cue"
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]",
+      "field": "manager-cue-action"
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.2\",\"brand\",\"\",0,\"media/brand/photo-1d55156778eb43020c2f.webp\"]",
+      "field": "manager-cue-action"
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]",
+      "field": "manager-cue"
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]",
+      "field": "manager-cue-action"
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-2f02afe5-ab06-495c-b426-e67fdc190aa3\",\"brand\",\"\",0,\"media/ui/brand-full.svg\"]",
+      "field": "manager-cue"
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-2f02afe5-ab06-495c-b426-e67fdc190aa3\",\"brand\",\"\",0,\"media/ui/brand-full.svg\"]",
+      "field": "manager-cue-action"
+    },
+    {
+      "key": "[\"eko-bunino\",\"C-5b13a512-770a-4f41-bf8b-c169ac14d5ea\",\"brand\",\"\",0,\"media/brand/photo-1d55156778eb43020c2f.webp\"]",
+      "field": "manager-cue-action"
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.4\",\"brand\",\"\",0,\"media/infrastructure-clubs.webp\"]",
+      "field": "manager-cue"
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.4\",\"brand\",\"\",0,\"media/infrastructure-clubs.webp\"]",
+      "field": "manager-cue-action"
+    }
+  ],
+  "outsideScenesChanged": [],
+  "otherLayoutsUnchanged": true,
+  "existingVisualsUnchanged": true,
+  "maxBlueCharacters": 696,
+  "runtimeUnchanged": false,
+  "runtimeJavaScriptUnchanged": true,
+  "stylingScope": "Stage-five manager blue block only; preserve existing line breaks."
+}
