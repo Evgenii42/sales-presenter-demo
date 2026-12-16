@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Самолёт · Панель менеджера</title>
+  <title>Самолет · Панель менеджера</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="show.css?v=0.35.4">
   <link rel="stylesheet" href="design.css?v=0.35.4-five-copy">
   <link rel="stylesheet" href="editor.css?v=0.35.4">
-  <script src="startup.js?v=0.35.4" defer></script>
+  <script src="text-policy.js?v=0.35.4-spelling" defer></script>
+<script src="startup.js?v=0.35.4" defer></script>
   <script src="workspaces.js?v=0.35.4" defer></script>
   <script src="network-config.js?v=0.35.4" defer></script>
   <script src="catalog-share.js?v=0.35.4" defer></script>
@@ -50,7 +51,7 @@
   <script src="editor-publish-feedback.js?v=0.35.4" defer></script>
   <script src="slide-meta.js?v=0.35.4" defer></script>
   <script src="editor-layers.js?v=0.35.4" defer></script>
-  <script src="editor.js?v=0.35.4" defer></script>
+  <script src="editor.js?v=0.35.4-spelling" defer></script>
 </head>
 <body data-role="manager">
   <section id="startup-notice" class="startup-notice" aria-label="Загрузка показа">
@@ -61,7 +62,7 @@
     <div class="app-identity">
       <img class="brand-symbol" src="media/ui/brand.svg" alt="Самолет" width="48" height="48">
       <div class="history-identity"><b>История</b><p id="run-progress" class="rail-progress"></p></div>
-      <span id="manager-mode" class="mode sr-only">Самолёт · Общая презентация</span>
+      <span id="manager-mode" class="mode sr-only">Самолет · Общая презентация</span>
     </div>
     <nav class="top-navigation" aria-label="Этапы истории Жанны"><button id="chapter-prev" class="chapter-scroll" type="button" aria-label="Предыдущие этапы">‹</button><ol id="chapters" class="steps"></ol><button id="chapter-next" class="chapter-scroll" type="button" aria-label="Следующие этапы">›</button></nav>
     <div class="connection" id="show-actions" hidden>
@@ -74,9 +75,9 @@
   </header>
   <main id="login" class="login" hidden>
     <div class="login-panel">
-      <span class="login-label">Самолёт · доступ для команды</span>
+      <span class="login-label">Самолет · доступ для команды</span>
       <h1>Вход в аккаунт</h1>
-      <p class="login-intro">Войдите под рабочей учётной записью, чтобы начать показ.</p>
+      <p class="login-intro">Войдите под рабочей учетной записью, чтобы начать показ.</p>
       <form id="login-form" method="post">
         <fieldset id="login-fields" disabled>
           <label for="email">Рабочая почта</label>
@@ -167,7 +168,7 @@
                 <option value="self">Для себя</option>
                 <option value="relative">Для родителей</option>
                 <option value="upgrade">Переехать в квартиру побольше</option>
-                <option value="child-home">Обеспечить ребёнка жильём</option>
+                <option value="child-home">Обеспечить ребенка жильем</option>
                 <option value="rent">Сдавать в аренду</option>
                 <option value="resale">Купить для перепродажи</option>
                 <option value="independent">Съехать от родных</option>
@@ -211,7 +212,7 @@
               <label for="lead-route-limit">Предел времени до школы, сада или места назначения, мин</label>
               <input id="lead-route-limit" type="number" min="1" max="240" step="1" placeholder="Например, 15">
               <label for="lead-place">Куда обычно ездите после школы или напрямую</label>
-              <input id="lead-place" maxlength="160" placeholder="Например, метро «Тёплый Стан»">
+              <input id="lead-place" maxlength="160" placeholder="Например, метро «Теплый Стан»">
               <label for="lead-transport">Как добираетесь</label>
               <select id="lead-transport">
                 <option value="">Пока неизвестно</option><option value="mt">На общественном транспорте</option><option value="auto">На машине</option><option value="pd">Пешком</option>
@@ -292,17 +293,17 @@
             </fieldset>
           </form></details>
           <fieldset id="school-check" class="catalog-filters" hidden>
-            <legend id="school-check-title">Приём в школу</legend>
+            <legend id="school-check-title">Прием в школу</legend>
             <label for="school-institution">Учреждение или площадка</label>
-            <input id="school-institution" maxlength="120" placeholder="Укажите, где проверяете приём">
+            <input id="school-institution" maxlength="120" placeholder="Укажите, где проверяете прием">
             <label for="school-intake">Класс или группа и нужный срок</label>
             <input id="school-intake" maxlength="120" placeholder="Например, 3 класс к сентябрю">
-            <label for="school-admission">Что известно о приёме</label>
+            <label for="school-admission">Что известно о приеме</label>
             <select id="school-admission">
               <option value="">Нужно уточнить</option><option value="yes">Есть подтверждение от учреждения</option>
-              <option value="no">Приём на нужный срок не подтверждён учреждением</option>
+              <option value="no">Прием на нужный срок не подтвержден учреждением</option>
             </select>
-            <p class="footnote">Результат маршрута и подтверждение приёма сохраняются отдельно.</p>
+            <p class="footnote">Результат маршрута и подтверждение приема сохраняются отдельно.</p>
           </fieldset>
           <section id="company-map-controls" class="catalog-filters" hidden>
             <h2>Карта проектов Москвы</h2>
@@ -363,7 +364,7 @@
             <a id="selection-plan" class="source-link" target="_blank" rel="noopener noreferrer" hidden>Источник примера планировки ↗</a>
             <label for="selection-result">Итог подбора</label>
             <select id="selection-result">
-              <option value="">Ещё смотрим</option>
+              <option value="">Еще смотрим</option>
               <option value="found">Есть варианты</option>
               <option value="empty">Пустая выдача</option>
               <option value="price">Цена выше бюджета</option>
@@ -387,9 +388,9 @@
               <button class="secondary" type="submit">Добавить кандидата</button>
             </form>
             <p id="shortlist-status" class="footnote" role="status"></p>
-            <label for="follow-up">О чём договорились</label>
+            <label for="follow-up">О чем договорились</label>
             <select id="follow-up">
-              <option value="">Ещё не согласовали</option><option>Проверить данные и вернуться с ответом</option>
+              <option value="">Еще не согласовали</option><option>Проверить данные и вернуться с ответом</option>
               <option>Согласовать просмотр</option><option>Уточнить условия бронирования</option><option>Продолжить поиск</option>
             </select>
             <label for="follow-up-date">К какой дате</label>
@@ -448,7 +449,7 @@
   <dialog id="project-hub" class="project-hub" aria-labelledby="hub-title">
     <header class="hub-header">
       <div>
-        <p class="scene-label">Самолёт · Москва и Московская область</p>
+        <p class="scene-label">Самолет · Москва и Московская область</p>
         <h2 id="hub-title">Проекты под запрос клиента</h2>
         <p id="hub-priority"></p>
         <p id="hub-resume" class="footnote" hidden></p>
@@ -456,7 +457,7 @@
       <form method="dialog"><button type="submit" class="secondary">Закрыть</button></form>
     </header>
     <div id="hub-projects" class="hub-projects"></div>
-    <footer class="hub-footer">«Эко Бунино» закреплён для демо. По каждому ЖК отдельно сверяем лот, маршрут и срок въезда.</footer>
+    <footer class="hub-footer">«Эко Бунино» закреплен для демо. По каждому ЖК отдельно сверяем лот, маршрут и срок въезда.</footer>
   </dialog>
 </body>
 </html>

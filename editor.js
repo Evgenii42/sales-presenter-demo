@@ -279,7 +279,8 @@
       for(const [id,desc] of fields){
         if(!desc.node.isConnected)continue;
         const source=fieldRecord(desc).fields;
-        const text=Object.hasOwn(source,id)?source[id]:desc.original;
+        const rawText=Object.hasOwn(source,id)?source[id]:desc.original;
+        const text=window.PresenterText?PresenterText.plain(rawText):rawText;
         if(desc.node.textContent!==text)desc.node.textContent=text;
         desc.applied=text;
       }
