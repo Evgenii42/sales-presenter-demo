@@ -1,0 +1,16 @@
+Cancel before sending makes no API call true
+Slow preflight displays a live timer and active first step true
+Sending blocks duplicate submission and misleading cancellation true
+Escape keeps an in-flight publication visible true
+PUT has its own sending step true
+Progress dialog fits viewport 1600 true
+Progress dialog fits viewport 390 true
+A successful HTTP response is not acknowledged before its commit receipt true
+Success remains visible until explicit acknowledgment true
+Receipt exposes the saved commit and clears credentials true
+Missing receipt retains the unpublished local draft true
+Retry detects the already saved snapshot without a second PUT true
+Timeout stops the spinner and keeps retry usable true
+A retry can publish after a transport failure true
+No runtime exceptions true
+{"passed":15,"errors":[]}
