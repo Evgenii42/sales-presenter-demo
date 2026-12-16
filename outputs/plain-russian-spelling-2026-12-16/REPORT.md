@@ -15,4 +15,4 @@ The editor uses the same normalized field comparison to avoid competing observer
 
 The build synchronizes the canonical presentation JSON with the current root publication. The root presentation JSON is unchanged. No story edits or restoration of the second slide are included in this spelling change.
 
-Publication and live acceptance are recorded after deployment.
+Published as e3c91916f4aac3a739165456f5ff63755b224962. GitHub Pages run 49848360991 completed its build and deployment successfully. All 27 checks also passed on the clean public final URL without mocked responses; see live/checks.json. Source content remained unchanged by acceptance. No Together AI requests were made.
