@@ -261,7 +261,16 @@ function startManager(session, send) {
   const multipleChoices=new Map(),graphChoices=new Map();let travelChoices=[];
   const selectedChoices=id=>multipleChoices.has(sceneKey(id))?multipleChoices.get(sceneKey(id)):inferredChoices(id);
   function inferredChoices(id){
-    if(hasAuthoredScreenType(id)){if(id==='U05'&&travelChoices.length){const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{};return Object.keys(fields).filter(k=>k.startsWith('transport-')&&travelChoices.includes(fields[k])).map(k=>Number(k.slice(10))).sort((a,b)=>a-b);}return [accents.get(sceneKey(id))||0].filter(Boolean);}
+    if(hasAuthoredScreenType(id)){
+      const fields=activeAuthoringDoc.scenes?.[(publicStory.scenes[id]?.custom?'$slide:':'$screen:')+id]?.fields||{};
+      if(id==='U05'&&travelChoices.length)return Object.keys(fields).filter(k=>k.startsWith('transport-')&&travelChoices.includes(fields[k])).map(k=>Number(k.slice(10))).sort((a,b)=>a-b);
+      if(fields['infer-known-needs']==='yes'){
+        const known=new Set([get('lead-topic'),...additionalNeeds].filter(topic=>topic&&!autofillBlockedTopics.has(topic)));
+        const inferred=Object.keys(fields).filter(k=>/^choice-\d+$/.test(k)&&fields[k]).map(k=>Number(k.slice(7))).sort((a,b)=>a-b).filter(index=>PresenterNeedAutofill.propose({question:fields.question,label:fields['choice-'+index]}).topics.some(topic=>known.has(topic)));
+        if(inferred.length)return inferred;
+      }
+      return [accents.get(sceneKey(id))||0].filter(Boolean);
+    }
     if(id==='U05'&&travelChoices.length){const fields=activeAuthoringDoc.scenes?.['$screen:U05']?.fields||{};return [...new Set(travelChoices.map(mode=>{const key=Object.keys(fields).find(k=>k.startsWith('transport-')&&fields[k]===mode);return key?Number(key.slice(10)):mode==='auto'?2:mode==='mt'?1:0;})).values()].filter(Boolean).sort((a,b)=>a-b);}
     const config=id==='U07'?brandContent.infrastructure:sourceStoryExperience(id);if(!config||config.entry!==id)return [accents.get(sceneKey(id))||0].filter(Boolean);
     const topics=new Set([get('lead-topic'),...additionalNeeds]),values=[];
