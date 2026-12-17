@@ -1,0 +1,116 @@
+{
+  "provider": "nametro.info",
+  "facts": [
+    {
+      "target": "universitet",
+      "originLine": 1,
+      "minutes": 30,
+      "transfers": 0,
+      "url": "https://nametro.info/moscow/novomoskovskaya-1-to-universitet",
+      "retrievedAt": "2026-12-17T20:27:43.508Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    },
+    {
+      "target": "vorobyovy-gory",
+      "originLine": 1,
+      "minutes": 33,
+      "transfers": 0,
+      "url": "https://nametro.info/moscow/novomoskovskaya-1-to-vorobyovy-gory",
+      "retrievedAt": "2026-12-17T20:27:44.195Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    },
+    {
+      "target": "biblioteka-imeni-lenina",
+      "originLine": 1,
+      "minutes": 45,
+      "transfers": 0,
+      "url": "https://nametro.info/moscow/novomoskovskaya-1-to-biblioteka-imeni-lenina",
+      "retrievedAt": "2026-12-17T20:27:45.001Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    },
+    {
+      "target": "cherkizovskaya",
+      "originLine": 1,
+      "minutes": 66,
+      "transfers": 0,
+      "url": "https://nametro.info/moscow/novomoskovskaya-1-to-cherkizovskaya",
+      "retrievedAt": "2026-12-17T20:27:47.886Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    },
+    {
+      "target": "petrovskiy-park",
+      "originLine": 16,
+      "minutes": 46,
+      "transfers": 1,
+      "url": "https://nametro.info/moscow/novomoskovskaya-16-to-petrovskiy-park",
+      "retrievedAt": "2026-12-17T20:29:53.512Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    },
+    {
+      "target": "cska",
+      "originLine": 16,
+      "minutes": 44,
+      "transfers": 1,
+      "url": "https://nametro.info/moscow/novomoskovskaya-16-to-cska",
+      "retrievedAt": "2026-12-17T20:29:53.512Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    },
+    {
+      "target": "spartak",
+      "originLine": 16,
+      "minutes": 54,
+      "transfers": 2,
+      "url": "https://nametro.info/moscow/novomoskovskaya-16-to-spartak",
+      "retrievedAt": "2026-12-17T20:29:53.512Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    },
+    {
+      "target": "avtozavodskaya-14",
+      "originLine": 16,
+      "minutes": 39,
+      "transfers": 1,
+      "url": "https://nametro.info/moscow/novomoskovskaya-16-to-avtozavodskaya-14",
+      "retrievedAt": "2026-12-17T20:29:53.512Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    },
+    {
+      "target": "universitet-druzhby-narodov",
+      "originLine": 16,
+      "minutes": 14,
+      "transfers": 0,
+      "url": "https://nametro.info/moscow/novomoskovskaya-16-to-universitet-druzhby-narodov",
+      "retrievedAt": "2026-12-17T20:29:53.512Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    },
+    {
+      "target": "aeroport-vnukovo",
+      "originLine": 16,
+      "minutes": 55,
+      "transfers": 2,
+      "url": "https://nametro.info/moscow/novomoskovskaya-16-to-aeroport-vnukovo",
+      "retrievedAt": "2026-12-17T20:29:53.512Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    },
+    {
+      "target": "tretyakovskaya",
+      "originLine": 16,
+      "minutes": 37,
+      "transfers": 1,
+      "url": "https://nametro.info/moscow/novomoskovskaya-16-to-tretyakovskaya",
+      "retrievedAt": "2026-12-17T20:29:53.512Z",
+      "kind": "approximate station-to-station calculator result; no home approach, waiting or venue access"
+    }
+  ],
+  "selection": "For RZD Arena use the 66-minute direct-line option rather than the 63-minute option with three transfers. These are examples, not live routing.",
+  "walkSources": {
+    "spartak": {
+      "minutes": "3–5",
+      "url": "https://spartak.com/stadium/howToGet"
+    },
+    "torpedo": {
+      "minutes": 15,
+      "from": "Avtozavodskaya MCC, exit 2",
+      "url": "https://tickets.torpedo.ru/get-to-stadium/"
+    }
+  }
+}
