@@ -4,3 +4,5 @@
 - [x] Validate document, scope and two-window playback/branching.
 - [x] Prepare source graphics and proposed consolidation for two own films.
 - [x] Publish and verify the deployed stage-five increment.
+- [x] Revise own-film source graphics to connect life scenes, project evidence and apartment choice; obtain local Gemma text review.
+- [ ] Render and separately accept the two own films before applying their consolidation proposal.

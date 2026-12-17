@@ -1,0 +1,439 @@
+{
+  "priorityOrder": [
+    "sport-and-nature",
+    "work-at-home",
+    "children-after-classes"
+  ],
+  "requiredByTranscript": [
+    "sport-and-nature",
+    "work-at-home"
+  ],
+  "optionalExtension": "children-after-classes consolidates the separately discussed development topic; not a new age gate.",
+  "fourthBranch": "Health/everyday branch remains in slides for now: deferred at01:10:25. Do not invent a health film or claim it was required at the meeting.",
+  "films": [
+    {
+      "id": "sport-and-nature",
+      "title": "Прогулка или тренировка: свой темп после работы",
+      "targetScene": "E02.1",
+      "status": "storyboard_prepared_not_rendered",
+      "durationSeconds": 23,
+      "replacesMandatoryStops": [
+        "E02.1",
+        "C-26802937-401a-4334-ad13-ceb792967849",
+        "E02.3",
+        "E02.4",
+        "C-a36d4532-2166-49eb-ab1d-61593be5818d"
+      ],
+      "preserve": "All old records/text/photos remain archived; explicit supplementary access must be built/tested before calling it available to a manager.",
+      "production": "Native Resolve transitions and photo motion; captions fixed during reading; silent WebM, no loop, manager-only control, final hold >=2 seconds.",
+      "facts": "Do not bake unverified walking minutes, provider services/timetables/prices or future statuses into media. Build a route from chosen building live.",
+      "scenes": [
+        {
+          "scene": "E02.1",
+          "seconds": 5,
+          "caption": "После работы - навстречу лесу",
+          "practicalPurpose": "Эмоциональный вход в тему без обещания экономии времени",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "Сегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+          "projectLink": "Лес с экотропами у границы Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+            "sourceScene": "E02.1",
+            "managerCopy": "Сегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+            "managerProof": "• Лес с экотропами - на границе квартала\n• Ландшафтный парк «Южное Бутово»\n• Валуевский, Бутовский лесопарк\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          }
+        },
+        {
+          "scene": "PROJECT-COURTYARD",
+          "seconds": 4,
+          "caption": "Выйти во двор - уже сменить обстановку",
+          "practicalPurpose": "Не называть неизвестный парк по неподтвержденному фото",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-0f55e515222028cfb59e.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "",
+          "projectLink": "Во дворах Эко Бунино есть места для отдыха и активности",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+            "sourceScene": "E02.1",
+            "managerCopy": "Сегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+            "managerProof": "• Лес с экотропами - на границе квартала\n• Ландшафтный парк «Южное Бутово»\n• Валуевский, Бутовский лесопарк\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe.",
+            "sourceManifest": "content/brand-2026-12-01/manifest.json: photo-0f55e515222028cfb59e, courtyard/pergola/sport-area"
+          }
+        },
+        {
+          "scene": "E02.3",
+          "seconds": 5,
+          "caption": "Тренировка вписывается в ваш вечер",
+          "practicalPurpose": "Фитнес в квартале, конкретное занятие и запись уточняем",
+          "assets": {
+            "hero": {
+              "src": "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "Утром — начать день с движения, вечером — переключиться после работы. Фитнес в квартале помогает выбрать занятия под свои цели, настроение и ритм жизни.\n\nНа территории квартала можно:\n– Забронировать Stop For Fit только для себя — тренироваться без посторонних и очередей к тренажерам.\n– Выбирать аэройогу, пилатес, хатха-йогу, растяжку, силовые занятия, МФР и танцы на каблуках в «На Спорте» — развивать силу, гибкость и пластику рядом с домом.\n– Осваивать тренажеры с персональным тренером в XFIT Point — заниматься с поддержкой и вниманием к технике.",
+          "projectLink": "Фитнес-студии на территории Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+            "sourceScene": "E02.3",
+            "managerCopy": "Утром — начать день с движения, вечером — переключиться после работы. Фитнес в квартале помогает выбрать занятия под свои цели, настроение и ритм жизни.\n\nНа территории квартала можно:\n– Забронировать Stop For Fit только для себя — тренироваться без посторонних и очередей к тренажерам.\n– Выбирать аэройогу, пилатес, хатха-йогу, растяжку, силовые занятия, МФР и танцы на каблуках в «На Спорте» — развивать силу, гибкость и пластику рядом с домом.\n– Осваивать тренажеры с персональным тренером в XFIT Point — заниматься с поддержкой и вниманием к технике.",
+            "managerProof": "• Фитнес-клубы и спортзалы на территории\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "illustration_of_activity_not_a_named_studio",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          }
+        },
+        {
+          "scene": "E02.4",
+          "seconds": 5,
+          "caption": "Встретиться с друзьями можно на льду",
+          "practicalPurpose": "Арена как отдельный вечерний сценарий, не весь день клиента",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-895978c89817e4486ab5.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "Собрать друзей не только за ужином, но и на льду — покататься на коньках или сыграть в хоккей. Ледовая арена уже открыта на территории квартала: больше движения, командного азарта и поводов встретиться рядом с домом.\n\n– Массовое катание для жителей с арендой коньков\n– Хоккейные часы — массовое катание, во время которого разрешается использование клюшек, шайб и других спортивно-тренировочных атрибутов",
+          "projectLink": "Ледовая арена на территории Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.4\",\"brand\",\"\",0,\"media/brand/photo-895978c89817e4486ab5.webp\"]",
+            "sourceScene": "E02.4",
+            "managerCopy": "Собрать друзей не только за ужином, но и на льду — покататься на коньках или сыграть в хоккей. Ледовая арена уже открыта на территории квартала: больше движения, командного азарта и поводов встретиться рядом с домом.\n\n– Массовое катание для жителей с арендой коньков\n– Хоккейные часы — массовое катание, во время которого разрешается использование клюшек, шайб и других спортивно-тренировочных атрибутов",
+            "managerProof": "• 4 000 кв. м — площадь спорткомплекса\n• 1,8 тыс кв. м — площадь ледового поля\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          }
+        },
+        {
+          "scene": "SPORT-LIFE-FINAL",
+          "seconds": 4,
+          "caption": "Подберем квартиру под ваш ритм жизни",
+          "practicalPurpose": "Итоговый вид квартала, не притворяется географическим маршрутом",
+          "assets": {},
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "В «Эко Бунино» легко строить день вокруг своих планов, а не долгих поездок. Учеба, спорт, покупки и маленькие радости — все рядом с домом, чтобы оставалось больше времени на семью, любимые занятия и спонтанные встречи.",
+          "projectLink": "Эко Бунино: прогулки, тренировки и встречи на льду",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+            "sourceScene": "E02.1",
+            "managerCopy": "Сегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+            "managerProof": "• Лес с экотропами - на границе квартала\n• Ландшафтный парк «Южное Бутово»\n• Валуевский, Бутовский лесопарк\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe.",
+            "supportingScenes": [
+              "E02.1",
+              "E02.3",
+              "E02.4"
+            ]
+          },
+          "collage": [
+            {
+              "src": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "role": "forest at project boundary"
+            },
+            {
+              "src": "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp",
+              "role": "illustrative fitness activity"
+            },
+            {
+              "src": "media/brand/photo-895978c89817e4486ab5.webp",
+              "role": "project ice arena"
+            }
+          ]
+        }
+      ],
+      "inspectionNote": "Replaced unverified park with source-manifest courtyard. Replaced random school final with three relevant life scenes. Fitness photo remains an illustration, not proof of any named studio."
+    },
+    {
+      "id": "work-at-home",
+      "title": "Рабочий день дома: дела между созвонами",
+      "targetScene": "E03.1",
+      "status": "storyboard_prepared_not_rendered",
+      "durationSeconds": 25,
+      "replacesMandatoryStops": [
+        "E03.1",
+        "E03.2",
+        "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
+        "E03.4",
+        "E03.5",
+        "E03.6",
+        "E03.7"
+      ],
+      "preserve": "All old records/text/photos remain archived; explicit supplementary access must be built/tested before calling it available to a manager.",
+      "production": "Native Resolve transitions and photo motion; captions fixed during reading; silent WebM, no loop, manager-only control, final hold >=2 seconds.",
+      "facts": "Do not bake unverified walking minutes, provider services/timetables/prices or future statuses into media. Build a route from chosen building live.",
+      "scenes": [
+        {
+          "scene": "E03.1",
+          "seconds": 4,
+          "caption": "Кофе перед первым созвоном",
+          "practicalPurpose": "В источнике человек с кофе; не подписывать этот кадр как магазин",
+          "assets": {
+            "hero": {
+              "src": "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "Проверить список продуктов, выйти за нужным и вернуться к своим делам. Магазины и кафе уже работают на первых этажах домов — повседневные покупки легко совместить с небольшим перерывом, оставив вечер свободным от бытовых задач.\n\n– Начинать утро с кофе и завтрака в «Здрасте» \n– Выбирать готовые блюда на обед во «ВкусВилле» \n– Покупать продукты между рабочими задачами в «Магните», «Пятерочке» и «Дикси» \n– Брать роллы для ужина с друзьями в «Суши Wok» \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль»",
+          "projectLink": "Кафе и сервисы работают на первых этажах Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+            "sourceScene": "E03.1",
+            "managerCopy": "Проверить список продуктов, выйти за нужным и вернуться к своим делам. Магазины и кафе уже работают на первых этажах домов — повседневные покупки легко совместить с небольшим перерывом, оставив вечер свободным от бытовых задач.\n\n– Начинать утро с кофе и завтрака в «Здрасте» \n– Выбирать готовые блюда на обед во «ВкусВилле» \n– Покупать продукты между рабочими задачами в «Магните», «Пятерочке» и «Дикси» \n– Брать роллы для ужина с друзьями в «Суши Wok» \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль»",
+            "managerProof": "• За покупками – на первый этаж\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "illustration_of_coffee_break_not_a_named_cafe",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          }
+        },
+        {
+          "scene": "E02.6",
+          "seconds": 3,
+          "caption": "За продуктами - между своими делами",
+          "practicalPurpose": "Используется соответствующая фотография магазинов из соседней тематической ветки",
+          "assets": {
+            "hero": {
+              "src": "media/editor/b8f4f19c-e779-4470-b17a-b277f83640d4.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "Первые этажи домов отведены под магазины, кафе и полезные сервисы — многие из них уже работают. Купить продукты, взять кофе, зайти за нужным для дома — повседневные дела легко объединить в один маршрут. А освободившийся вечер оставить для спорта, встречи с друзьями или прогулки.\n\n– Покупать продукты в супермаркетах «Магнит», «Пятерочка», «Дикси».\n– Выбирать готовые блюда во «ВкусВилле» \n– Начинать утро с кофе и завтрака в «Здрасте» \n– Брать роллы для ужина с друзьями в «Суши Wok»  \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль».",
+          "projectLink": "Магазины на первых этажах Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.6\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+            "sourceScene": "E02.6",
+            "managerCopy": "Первые этажи домов отведены под магазины, кафе и полезные сервисы — многие из них уже работают. Купить продукты, взять кофе, зайти за нужным для дома — повседневные дела легко объединить в один маршрут. А освободившийся вечер оставить для спорта, встречи с друзьями или прогулки.\n\n– Покупать продукты в супермаркетах «Магнит», «Пятерочка», «Дикси».\n– Выбирать готовые блюда во «ВкусВилле» \n– Начинать утро с кофе и завтрака в «Здрасте» \n– Брать роллы для ужина с друзьями в «Суши Wok»  \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль».",
+            "managerProof": "• За покупками — на первый этаж\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "illustration_of_grocery_shopping_not_a_named_store",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          }
+        },
+        {
+          "scene": "PROJECT-BOULEVARD",
+          "seconds": 4,
+          "caption": "На обеде - выйти из-за экрана",
+          "practicalPurpose": "Интерьер кухни иллюстрирует обед дома, не выдается за конкретное кафе",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-186880ad16c9ba94884e.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "",
+          "projectLink": "Бульвар Эко Бунино для короткой прогулки",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E03.5\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+            "sourceScene": "E03.5",
+            "managerCopy": "Когда весь рабочий день проходит дома, особенно важно находить время для настоящей паузы. Между созвонами можно выйти на прогулку в лес у дома и вернуться к задачам с новой энергией. А после работы — переключиться на отдых на свежем воздухе, не уезжая из квартала.\n\n– Экотропы и места для пикников для смены обстановки\n– Медитации и спорт на свежем воздухе для восстановления",
+            "managerProof": "• Лес с трех сторон квартала\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe.",
+            "sourceManifest": "content/brand-2026-12-01/manifest.json: photo-186880ad16c9ba94884e, boulevard/pathways/lawns/playground"
+          }
+        },
+        {
+          "scene": "E03.4",
+          "seconds": 4,
+          "caption": "Забрать заказ - по пути домой",
+          "practicalPurpose": "Реальная торговая линия с ПВЗ",
+          "assets": {
+            "hero": {
+              "src": "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "Кроссовки для тренировки, подарок другу или нужная мелочь для дома — забрать заказ можно по пути домой или просто спустившись на лифте. Пункты выдачи популярных маркетплейсов уже работают.\n\nЯндекс Маркет — сравнивать и выбирать технику рядом с домом.\nOzon — заказывать все для дома в несколько кликов.\nWildberries — обновлять гардероб без поездки в торговый центр.\nСДЭК — отправлять и получать посылки по пути домой.\nAvito — находить нужное и продавать ненужное",
+          "projectLink": "Пункты выдачи на первых этажах Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E03.4\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+            "sourceScene": "E03.4",
+            "managerCopy": "Кроссовки для тренировки, подарок другу или нужная мелочь для дома — забрать заказ можно по пути домой или просто спустившись на лифте. Пункты выдачи популярных маркетплейсов уже работают.\n\nЯндекс Маркет — сравнивать и выбирать технику рядом с домом.\nOzon — заказывать все для дома в несколько кликов.\nWildberries — обновлять гардероб без поездки в торговый центр.\nСДЭК — отправлять и получать посылки по пути домой.\nAvito — находить нужное и продавать ненужное",
+            "managerProof": "• Любимый макретплейс – у дома\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          }
+        },
+        {
+          "scene": "E03.5",
+          "seconds": 5,
+          "caption": "После созвонов - на прогулку в лес",
+          "practicalPurpose": "Лесная прогулка после работы, без обещания медицинского результата",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "Когда весь рабочий день проходит дома, особенно важно находить время для настоящей паузы. Между созвонами можно выйти на прогулку в лес у дома и вернуться к задачам с новой энергией. А после работы — переключиться на отдых на свежем воздухе, не уезжая из квартала.\n\n– Экотропы и места для пикников для смены обстановки\n– Медитации и спорт на свежем воздухе для восстановления",
+          "projectLink": "Лес у границы Эко Бунино - для вечерней прогулки",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E03.5\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+            "sourceScene": "E03.5",
+            "managerCopy": "Когда весь рабочий день проходит дома, особенно важно находить время для настоящей паузы. Между созвонами можно выйти на прогулку в лес у дома и вернуться к задачам с новой энергией. А после работы — переключиться на отдых на свежем воздухе, не уезжая из квартала.\n\n– Экотропы и места для пикников для смены обстановки\n– Медитации и спорт на свежем воздухе для восстановления",
+            "managerProof": "• Лес с трех сторон квартала\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          }
+        },
+        {
+          "scene": "WORK-LIFE-FINAL",
+          "seconds": 5,
+          "caption": "Подберем квартиру под ваш обычный день",
+          "practicalPurpose": "Итоговый вид квартала и вопрос покупателю; спорт смотрится отдельной выбранной историей",
+          "assets": {},
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "В «Эко Бунино» легко строить день вокруг своих планов, а не долгих поездок. Учеба, спорт, покупки и маленькие радости — все рядом с домом, чтобы оставалось больше времени на семью, любимые занятия и спонтанные встречи.",
+          "projectLink": "Кофе, заказы и прогулки - жизнь в Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+            "sourceScene": "E03.1",
+            "managerCopy": "Проверить список продуктов, выйти за нужным и вернуться к своим делам. Магазины и кафе уже работают на первых этажах домов — повседневные покупки легко совместить с небольшим перерывом, оставив вечер свободным от бытовых задач.\n\n– Начинать утро с кофе и завтрака в «Здрасте» \n– Выбирать готовые блюда на обед во «ВкусВилле» \n– Покупать продукты между рабочими задачами в «Магните», «Пятерочке» и «Дикси» \n– Брать роллы для ужина с друзьями в «Суши Wok» \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль»",
+            "managerProof": "• За покупками – на первый этаж\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe.",
+            "supportingScenes": [
+              "E03.1",
+              "E03.4",
+              "E03.5"
+            ]
+          },
+          "collage": [
+            {
+              "src": "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp",
+              "role": "illustrative coffee break"
+            },
+            {
+              "src": "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+              "role": "pickup points from author project materials"
+            },
+            {
+              "src": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "role": "project boundary forest"
+            }
+          ]
+        }
+      ],
+      "inspectionNote": "Kitchen image removed. Boulevard uses original project photograph. Coffee/groceries are life illustrations, not images of named venues. Final combines coffee, pickup points and boundary forest.",
+      "reviewChange": "Local Gemma: shorten groceries and extend final question for breathing room, total25seconds unchanged."
+    },
+    {
+      "id": "children-after-classes",
+      "title": "После уроков: попробовать и найти свое",
+      "targetScene": "E01.4",
+      "status": "storyboard_prepared_not_rendered",
+      "durationSeconds": 24,
+      "replacesMandatoryStops": [
+        "E01.4",
+        "C-4e28ec96-567a-4999-a830-e39d87927cce",
+        "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d",
+        "E01.5",
+        "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb",
+        "E01.6"
+      ],
+      "preserve": "All old records/text/photos remain archived; explicit supplementary access must be built/tested before calling it available to a manager.",
+      "production": "Native Resolve transitions and photo motion; captions fixed during reading; silent WebM, no loop, manager-only control, final hold >=2 seconds.",
+      "facts": "Do not bake unverified walking minutes, provider services/timetables/prices or future statuses into media. Build a route from chosen building live.",
+      "scenes": [
+        {
+          "scene": "E01.4",
+          "seconds": 5,
+          "caption": "Новое увлечение рядом с домом",
+          "practicalPurpose": "В текущем E01.4 нет hero, нужно подобрать реальное фото из источников",
+          "assets": {},
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "В «Эко Бунино» можно учить английский, заниматься творчеством, готовиться к школе и ходить на плавание, не выезжая из квартала. Детям — больше возможностей найти любимое занятие, родителям — меньше поездок и больше времени вместе."
+        },
+        {
+          "scene": "C-4e28ec96-567a-4999-a830-e39d87927cce",
+          "seconds": 5,
+          "caption": "Пробовать новое - без перегруженной недели",
+          "practicalPurpose": "Кружки за пределами школы, не обещать наличие каждого курса",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-f1b11753561f15b9fb0b.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "Когда ребенок увлечется чем-то всерьез, можно выбирать занятия и в соседних кварталах. Сравним не только название секции, но и то, как дорога впишется в школьный день."
+        },
+        {
+          "scene": "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d",
+          "seconds": 4,
+          "caption": "Больше движения после занятий",
+          "practicalPurpose": "Сохранить разделение детских секций и школьного оборудования",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-6afd65bee4b0aac14d4c.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": ""
+        },
+        {
+          "scene": "E01.5",
+          "seconds": 5,
+          "caption": "На лед - всей семьей",
+          "practicalPurpose": "Показать действительную арену, доступ/расписание отдельно",
+          "assets": {
+            "hero": {
+              "src": "media/editor/d526f3d3-ec9d-4596-8ee7-af92821d7750.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "На территории квартала находится ледовая арена со школой фигурного катания, где так просто почувствовать себя чемпионом и оказаться в зимней сказке. Можно просто покататься с друзьями или семьей, а можно посетить занятие у опытного тренера.\n\n– Школа фигурного катания для детей от 3 до 16 лет\n– Массовое катание для жителей с арендой коньков\n– Спортивный зал и зал хореографии\n– Хоккейные часы — массовое катание, во время которого разрешается использование клюшек, шайб и других спортивно-тренировочных атрибутов"
+        },
+        {
+          "scene": "E01.6",
+          "seconds": 5,
+          "caption": "Подберем занятие под интерес ребенка",
+          "practicalPurpose": "Финал, обсуждение возраста/интересов без повторного общего опроса",
+          "assets": {
+            "hero": {
+              "src": "media/editor/ee6aae40-11f5-4911-ae57-85a69bd6d30d.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "Сегодня ребенок мечтает о сцене, завтра — о спортивных победах? Дополните возможности квартала занятиями в соседних районах. Короткая дорога позволит чаще пробовать новое и оставит больше времени на само увлечение\n\n– Лингвистические и развивающие центры\n– Дзюдо, самбо и бокс \n– Плавание и гимнастика \n– Творческие мастерские, арт-студии и школы искусств\n– Конно-спортивный комплекс"
+        }
+      ]
+    }
+  ],
+  "sourceVersion": 2,
+  "clientCopyRule": "Every scene joins life benefit to a concrete project feature. Operational limits stay in manager metadata; no generic client disclaimer."
+}

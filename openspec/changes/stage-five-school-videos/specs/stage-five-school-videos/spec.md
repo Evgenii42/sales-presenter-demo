@@ -20,3 +20,10 @@ The update SHALL preserve other stages, author documents and original media, wit
 #### Scenario: Apply against a stale document
 - **WHEN** the current revision or source record differs from the frozen baseline
 - **THEN** the application refuses to overwrite it and requires reconciliation
+
+### Requirement: Life scenes connected to project evidence
+Own infrastructure film source graphics SHALL connect each emotional scene to a supported project feature and conclude with a relevant apartment-choice question. Illustrations SHALL NOT be labeled as photographs of named venues without source evidence.
+
+#### Scenario: Prepare revised photo layers
+- **WHEN** revision2 source graphics are prepared
+- **THEN** every scene includes projectLink and evidence, generic repeated client disclaimers are absent, distinct relevant final collages replace unrelated buildings, and immutable versioned photo/caption paths are provided for native production
