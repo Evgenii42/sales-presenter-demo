@@ -4,4 +4,4 @@
 - [x] Review the faster storyboard with local Gemma.
 - [x] Produce the illustrated film in Resolve and export WebM.
 - [x] Check decoding, visuals, scope and synchronized playback.
-- [ ] Publish the illustrated film and record live acceptance.
+- [x] Publish the illustrated film and record live acceptance.

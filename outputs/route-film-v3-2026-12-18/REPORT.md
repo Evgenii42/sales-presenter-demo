@@ -39,4 +39,8 @@
 
 Финальный файл: media/editor/8dfcc82a-2c87-5fc8-9ece-c8103f3d9ec3.webm, 4 346 914 байт, SHA-256 f1817c4545aed421b01ca36ec5511707c2d5637db5917753da74f992aadddaff. Ревизия документа c60455bd-aa97-44d5-9bbe-8b861dbb8d2d. Старая версия 60 секунд сохранена по прежнему адресу.
 
-Публикация нового фильма и проверка живого Pages будут зафиксированы после выпуска; локальные проверки не выдаются за проверку развертывания.
+## Публикация и живая приемка
+
+Фильм опубликован коммитом 2efb1909cda47704cf6b0e47accdeeceb7258cf2. GitHub Pages отдал ревизию c60455bd-aa97-44d5-9bbe-8b861dbb8d2d; SHA-256 реально скачанного WebM совпал с полностью декодированным файлом. На опубликованном сайте без подмены запросов прошли 67/67 проверок, ошибок runtime нет. Отдельно четыре проверки подтвердили переходы вперед/назад и отсутствие повторного узла в схеме. Фильм, сценарий, manifest и страница авторства доступны по HTTP 200. Квитанции: live-checks.json, car-merge-final-live-checks.json, live-package-checks.json; снимки обоих окон live-*.
+
+[Прототип](https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=final) · [Финальный WebM](https://evgenii42.github.io/sales-presenter-demo/media/editor/8dfcc82a-2c87-5fc8-9ece-c8103f3d9ec3.webm) · [Авторы и источники](https://evgenii42.github.io/sales-presenter-demo/content/meeting-2026-12-16/route-film-v3/photo-credits.html).
