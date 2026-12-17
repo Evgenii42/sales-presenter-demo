@@ -1,0 +1,22 @@
+## ADDED Requirements
+
+### Requirement: Compact consecutive family stories
+Stage five SHALL show the supplied daycare film before the supplied school film without requiring a new exclusive age choice. Original media bytes and archived details SHALL remain available for restoration.
+
+#### Scenario: Present family infrastructure
+- **WHEN** a manager selects the family story
+- **THEN** E01.3 precedes E01.1 and E01.4 follows, with duplicate detail screens skipped in the regular sequence
+
+### Requirement: Private useful speech and honest facility status
+The introduction and family frames SHALL keep speech in the visible manager cue-action block and distinguish open facilities, future plans and enrollment availability.
+
+#### Scenario: Show a film to a client
+- **WHEN** the manager plays, seeks, pauses or reaches the end
+- **THEN** the client sees the same contained media frame without controls, while private needs and manager notes remain private
+
+### Requirement: Scoped and reversible infrastructure update
+The update SHALL preserve other stages, author documents and original media, with exact archived before records and a guarded application path.
+
+#### Scenario: Apply against a stale document
+- **WHEN** the current revision or source record differs from the frozen baseline
+- **THEN** the application refuses to overwrite it and requires reconciliation

@@ -1,0 +1,5 @@
+Assign unchanged daycare media to E01.3 and school media to E01.1, with contain, muted and no loop. Clear old photo arrows/captions/metadata only from these two frames. Keep exact before records and media hashes. Rewire three stage-five edges: child intro -> E01.3 -> E01.1 -> E01.4; skip three duplicate details while preserving records. This does not claim that skipping implements a separate details button.
+
+U07 retains client images/title, existing question, needs integration and four broad categories. Update only its private speech/knowledge fields across brand aliases. Distinguish future from open facilities and capacity from enrollment availability; the supplied media is not new confirmation of project status.
+
+Local Gemma is the first reviewer; Together remains disabled. Browser tests separately verify actual media, final hold, private controls, Next/Back and multiple selected stories. Further consolidation of sports/everyday branches is a separate proposal until its new films and transition behavior are ready.

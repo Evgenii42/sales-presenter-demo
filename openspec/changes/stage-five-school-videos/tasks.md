@@ -1,0 +1,6 @@
+- [x] Extract transcript requirements and locate unchanged supplied films.
+- [x] Prepare guarded patch and obtain local Gemma text review.
+- [x] Apply media and family ordering; retain source records and private knowledge.
+- [x] Validate document, scope and two-window playback/branching.
+- [x] Prepare source graphics and proposed consolidation for two own films.
+- [ ] Publish and verify the deployed stage-five increment.
