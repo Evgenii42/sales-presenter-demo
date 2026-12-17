@@ -191,7 +191,7 @@
         },
         {
           "scene": "E02.6",
-          "seconds": 4,
+          "seconds": 3,
           "caption": "За продуктами - между делами",
           "practicalPurpose": "Используется соответствующая фотография магазинов из соседней тематической ветки",
           "assets": {
@@ -202,7 +202,7 @@
           },
           "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
           "existingManagerCopy": "Первые этажи домов отведены под магазины, кафе и полезные сервисы — многие из них уже работают. Купить продукты, взять кофе, зайти за нужным для дома — повседневные дела легко объединить в один маршрут. А освободившийся вечер оставить для спорта, встречи с друзьями или прогулки.\n\n– Покупать продукты в супермаркетах «Магнит», «Пятерочка», «Дикси».\n– Выбирать готовые блюда во «ВкусВилле» \n– Начинать утро с кофе и завтрака в «Здрасте» \n– Брать роллы для ужина с друзьями в «Суши Wok»  \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль».",
-          "frames": 100,
+          "frames": 75,
           "sourceSha256": "6ad40e75f59dc318c3988373e17b8d6cedd46a233db546f4b9c1c9a5a88ef91c",
           "originalSize": [
             852,
@@ -287,7 +287,7 @@
         },
         {
           "scene": "U07",
-          "seconds": 4,
+          "seconds": 5,
           "caption": "Что поможет устроить ваш день?",
           "practicalPurpose": "Итоговый вид квартала и вопрос покупателю; спорт смотрится отдельной выбранной историей",
           "assets": {
@@ -298,7 +298,7 @@
           },
           "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
           "existingManagerCopy": "В «Эко Бунино» легко строить день вокруг своих планов, а не долгих поездок. Учеба, спорт, покупки и маленькие радости — все рядом с домом, чтобы оставалось больше времени на семью, любимые занятия и спонтанные встречи.",
-          "frames": 100,
+          "frames": 125,
           "sourceSha256": "c349d11d5abd1096ff28f6af061a87cec34d86b67a74a212d71b79912472470a",
           "originalSize": [
             1280,
@@ -309,7 +309,8 @@
           "preview": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/06-U07-preview.png",
           "photoTreatment": "Fit/crop to1536x746, no building/face generation or retouching; inspect native frame before release."
         }
-      ]
+      ],
+      "reviewChange": "Local Gemma: shorten groceries and extend final question for breathing room, total25seconds unchanged."
     }
   ]
 }
