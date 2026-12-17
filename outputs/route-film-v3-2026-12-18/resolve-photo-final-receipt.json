@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "pm=resolve.GetProjectManager()\np=pm.GetCurrentProject()\nassert p and p.GetName()=='Samolet Route Photos 2026-12-18' and not p.IsRenderingInProgress()\nmp=p.GetMediaPool()\nclips=mp.GetRootFolder().GetClipList()\nfound=[c for c in clips if c.GetClipProperty('File Path').replace('\\\\','/').endswith('/stadiums-source-r2.mp4')]\nassert len(found)==1,'Inspect project media before retrying'\nreplacement='C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-film-v3-2026-12-18/stadiums-source-r3.mp4'\nassert found[0].ReplaceClip(replacement)\nassert found[0].SetClipProperty('Data Level','Video')\nt=p.GetCurrentTimeline()\nassert t.GetStartFrame()==0 and t.GetEndFrame()==1100\nassert p.SetCurrentRenderMode(1)\nassert p.SetCurrentRenderFormatAndCodec('mp4','H264')\nsettings={'TargetDir': 'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-film-v3-2026-12-18', 'CustomName': 'route-photos-v3-native-final', 'SelectAllFrames': True, 'ExportVideo': True, 'ExportAudio': False, 'FormatWidth': 1536, 'FormatHeight': 746, 'FrameRate': 25, 'NetworkOptimization': True}\nbackup='C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-film-v3/Route-photos-v3-final.drp'\nassert p.SetRenderSettings(settings)\njob=p.AddRenderJob()\nassert job\nassert pm.SaveProject()\nassert pm.ExportProject(p.GetName(),backup)\nassert p.StartRendering([job],False)\nresult={'project':p.GetName(),'replacement':replacement,'frames':1100,'job':job,'backup':backup}\n",
+          "timeout": 60
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"project\": \"Samolet Route Photos 2026-12-18\", \"replacement\": \"C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-film-v3-2026-12-18/stadiums-source-r3.mp4\", \"frames\": 1100, \"job\": \"730de306-b2c1-44ee-a780-40e3b7e58f6b\", \"backup\": \"C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-film-v3/Route-photos-v3-final.drp\"}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

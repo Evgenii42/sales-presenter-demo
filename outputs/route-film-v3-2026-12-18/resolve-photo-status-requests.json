@@ -1,0 +1,9 @@
+[
+  {
+    "name": "run_script",
+    "arguments": {
+      "script": "pm=resolve.GetProjectManager()\nname='Samolet Route Photos 2026-12-18'\np=pm.GetCurrentProject()\nassert p and p.GetName()==name\njobs=p.GetRenderJobList()\nresult={'project':name,'rendering':p.IsRenderingInProgress(),'jobs':[{'id':x['JobId'],'status':p.GetRenderJobStatus(x['JobId'])} for x in jobs]}\n",
+      "timeout": 60
+    }
+  }
+]

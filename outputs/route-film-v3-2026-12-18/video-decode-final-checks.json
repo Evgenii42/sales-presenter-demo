@@ -1,0 +1,96 @@
+{
+  "native": {
+    "frames": 1100,
+    "seconds": 44.0,
+    "dimensions": [
+      1536,
+      746
+    ],
+    "fps": 25.0,
+    "audio": false,
+    "sha256": "f6c025f98d13b1c7afa3e65c0d69c3eff8d751e796236f416bd2f459d0c544dd",
+    "bytes": 12081591
+  },
+  "webm": {
+    "frames": 1100,
+    "seconds": 44.0,
+    "dimensions": [
+      1536,
+      746
+    ],
+    "fps": 25.0,
+    "audio": false,
+    "sha256": "f1817c4545aed421b01ca36ec5511707c2d5637db5917753da74f992aadddaff",
+    "bytes": 4346914
+  },
+  "rangeChecks": [
+    {
+      "xy": [
+        2,
+        2
+      ],
+      "source": [
+        244,
+        246,
+        252
+      ],
+      "delivery": [
+        243,
+        244,
+        251
+      ],
+      "maxChannelError": 2
+    },
+    {
+      "xy": [
+        750,
+        145
+      ],
+      "source": [
+        244,
+        246,
+        252
+      ],
+      "delivery": [
+        241,
+        245,
+        251
+      ],
+      "maxChannelError": 3
+    },
+    {
+      "xy": [
+        22,
+        642
+      ],
+      "source": [
+        244,
+        246,
+        252
+      ],
+      "delivery": [
+        241,
+        245,
+        251
+      ],
+      "maxChannelError": 3
+    },
+    {
+      "xy": [
+        1530,
+        740
+      ],
+      "source": [
+        244,
+        246,
+        252
+      ],
+      "delivery": [
+        241,
+        245,
+        251
+      ],
+      "maxChannelError": 3
+    }
+  ]
+}
