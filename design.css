@@ -269,3 +269,12 @@ body:has(#chapters [data-story-stage="5"][aria-current="step"]) #cue-action{whit
 .manager-supplement #cue-action{white-space:pre-wrap;margin-top:0}
 .manager-supplement[hidden]{display:none!important}
 .scene-frame:has(>video) .frame-notes:empty,[data-scene="T02.2"] .frame-notes:empty{display:none}
+.manager-media-controls{background:#fff;border-radius:24px;padding:20px}
+.manager-media-controls[hidden]{display:none}
+.manager-media-controls h3{margin:0 0 12px;font-size:16px}
+.manager-media-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.manager-media-actions select,.manager-media-controls>[data-media-target]{width:auto;min-width:76px;min-height:40px;border:0;border-radius:20px;padding:8px 12px;background:#f0f1f4;color:#202028;font:inherit;font-size:13px}
+.manager-media-controls input[type=range]{width:100%;margin:16px 0 6px;accent-color:#007bfc}
+.manager-media-controls output{font-size:13px;color:#546581}
+.manager-media-controls [role=status]{font-size:12px;color:#546581;margin:6px 0 0}
+.manager-media-controls [role=status]:empty{display:none}

@@ -3,4 +3,5 @@
 - [x] Align the two transport branches and retain private morning needs.
 - [x] Complete local Gemma review and strict specification validation.
 - [x] Check real playback, both selected stories, client synchronization and editor preservation.
+- [x] Move every playback control and progress indicator to the separate manager panel and test target replacement.
 - [ ] Publish and verify the clean final URL.

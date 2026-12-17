@@ -6,7 +6,7 @@
   <title>Самолет · Панель менеджера</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="show.css?v=0.35.4">
-  <link rel="stylesheet" href="design.css?v=0.35.4-route-videos">
+  <link rel="stylesheet" href="design.css?v=0.35.4-private-controls">
   <link rel="stylesheet" href="editor.css?v=0.35.4">
   <script src="text-policy.js?v=0.35.4-spelling" defer></script>
 <script src="startup.js?v=0.35.4" defer></script>
@@ -40,7 +40,8 @@
   <script src="design.js?v=0.35.4" defer></script>
   <script src="editor-media-store.js?v=0.35.4" defer></script>
   <script src="media-playback.js?v=0.35.4" defer></script>
-  <script src="editor-images.js?v=0.35.4" defer></script>
+  <script src="media-controls.js?v=0.35.4-private-controls" defer></script>
+  <script src="editor-images.js?v=0.35.4-private-controls" defer></script>
   <script src="workspace-merge.js?v=0.35.4" defer></script>
   <script src="workspace-github.js?v=0.35.4" defer></script>
   <script src="editor-model.js?v=0.35.4" defer></script>
@@ -121,6 +122,13 @@
             <p id="cue-outcome" class="sr-only"></p>
 
           </div>
+          <section id="media-controls" class="manager-media-controls" aria-label="Управление видео" hidden>
+            <h3>Видео</h3>
+            <select data-media-target aria-label="Выбрать видео" hidden></select>
+            <div class="manager-media-actions"><button type="button" class="primary" data-media-play>Воспроизвести</button><button type="button" class="secondary" data-media-replay>С начала</button><select data-media-rate aria-label="Скорость видео"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option><option value="2">2×</option></select></div>
+            <input data-media-seek type="range" min="0" max="0" step="0.1" value="0" aria-label="Позиция видео">
+            <output data-media-time>0:00 / 0:00</output><p data-media-status role="status"></p>
+          </section>
           <details id="knowledge-card" class="knowledge-card" aria-labelledby="knowledge-title" open hidden><summary><h2 id="knowledge-title">Справка из базы знаний</h2></summary><p id="knowledge-context" class="knowledge-context"></p>            <p id="cue-proof" class="footnote"></p>
             <button id="knowledge-add" type="button" class="secondary knowledge-add">Добавить справку</button><div id="cue-sources" class="cue-sources" hidden></div></details>
           <section id="needs-card" class="needs-card" aria-labelledby="needs-title">

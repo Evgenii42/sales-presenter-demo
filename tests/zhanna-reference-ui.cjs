@@ -14,7 +14,8 @@ const out=path.resolve(process.env.REFERENCE_RESULT_DIR||'test-results/zhanna-re
  check('Opening uses the common author text for every client',await p.locator('.company-intro').innerText()===openingSource.find(c=>c.id==='3U-olvYXrnjAg9Qvoc7M-9').text);
  check('Opening has company first and three meeting steps',await p.locator('.company-evidence article').count()===4&&(await p.locator('.company-evidence h2').allTextContents()).join('|')===copy.companyCards.map(c=>c.title).join('|'));
  check('No extra hero duplicates the opening cards',await p.locator('#stage .scene-frame').count()===0);
- check('Left column has only cue, conditional knowledge and needs cards',await p.locator('.tools-fields').evaluate(el=>Array.from(el.children).map(e=>e.id||e.className).join('|')==='cue-card|knowledge-card|needs-card'));
+ check('Opening retains cue, conditional knowledge and needs cards',await p.locator('.tools-fields').evaluate(el=>Array.from(el.children).filter(e=>e.id!=='media-controls').map(e=>e.id||e.className).join('|')==='cue-card|knowledge-card|needs-card'));
+ check('Video controls remain hidden on the non-video opening',await p.locator('#media-controls').isHidden());
  check('No empty knowledge card at introduction',await p.locator('#knowledge-card').isHidden());
  check('Scene list is collapsed in header',!await p.locator('#scene-menu').evaluate(el=>el.open));
  await p.locator('#editor-entry').click();await p.getByRole('textbox',{name:'Код редактирования'}).fill('8378');await p.keyboard.press('Enter');

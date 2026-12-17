@@ -1,5 +1,14 @@
 ## ADDED Requirements
 
+### Requirement: Private video controls
+Presentation video SHALL have no native controls in either canvas. Play, pause, replay, seek and speed controls SHALL appear only in the manager's separate panel, for existing and edited video slides.
+
+#### Scenario: Control a clip without covering its labels
+- **WHEN** the manager uses the external playback panel
+- **THEN** both windows follow the same clip and time
+- **AND** the client has neither playback controls nor the manager panel
+- **AND** the manager panel disappears on slides without video
+
 ### Requirement: Seekable local video delivery
 The development server SHALL support complete and single byte-range media requests so supplied WebM clips can be sought during local acceptance.
 
