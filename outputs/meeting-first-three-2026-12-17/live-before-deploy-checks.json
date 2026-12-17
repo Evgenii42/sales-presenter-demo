@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "name": "Candidate schema and graphs validate",
+      "ok": true
+    },
+    {
+      "name": "P01 exact Maria client composition",
+      "ok": true
+    },
+    {
+      "name": "P01 identical scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "P01 exact Nikita speech and knowledge",
+      "ok": true
+    },
+    {
+      "name": "P01 extra text is retained but closed",
+      "ok": false
+    }
+  ],
+  "errors": [
+    "P01 extra text is retained but closed"
+  ]
+}

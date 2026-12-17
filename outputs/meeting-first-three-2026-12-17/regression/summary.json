@@ -1,0 +1,21 @@
+{
+  "implementation": "b07dfbec45da432da3b09368318cf06f6dca8785",
+  "initial": {
+    "total": 45,
+    "passed": 44,
+    "failed": [
+      {
+        "file": "tests/publication-read-fallback.cjs",
+        "status": 1
+      }
+    ]
+  },
+  "rerun": {
+    "file": "tests/publication-read-fallback.cjs",
+    "passed": 25,
+    "failed": [],
+    "errors": []
+  },
+  "finalScriptsPassed": 45,
+  "reason": "The original test required Maria objects in all author copies. The corrected test compares each actual author record and retains explicit Maria fixture assertions."
+}

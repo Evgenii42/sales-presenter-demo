@@ -5,4 +5,4 @@
 - [x] Complete local Gemma review and validate the specification.
 - [x] Verify first-three flow, source compositions, family answers and editor recovery.
 - [x] Verify later-stage and author-snapshot preservation.
-- [ ] Publish and verify the clean final URL.
+- [x] Publish and verify the clean final URL.

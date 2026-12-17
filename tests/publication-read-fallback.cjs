@@ -1,7 +1,7 @@
 /* Real saved author content must survive API limits; no live writes. */
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
 const target=process.env.PROTOTYPE_URL||'http://127.0.0.1:1345/?demo=1';
-const out=path.resolve('outputs/publication-read-fallback-2026-12-09');fs.mkdirSync(out,{recursive:true});
+const out=path.resolve(process.env.READ_FALLBACK_RESULTS||'outputs/publication-read-fallback-2026-12-09');fs.mkdirSync(out,{recursive:true});
 (async()=>{const browser=await chromium.launch(require('./browser-options.cjs')()),checks=[],errors=[];const registry=JSON.parse(fs.readFileSync('workspace-registry.json','utf8')),check=(name,ok)=>{checks.push({name,ok});if(!ok)throw Error(name);};try{
  async function setup(w,mode){
   const c=await browser.newContext({viewport:{width:1600,height:1100}});c.setDefaultTimeout(15000);
@@ -26,15 +26,19 @@ const out=path.resolve('outputs/publication-read-fallback-2026-12-09');fs.mkdirS
   return{c,p,doc,key,writes:()=>writes};
  }
  for(const w of registry.workspaces){const {c,p,doc,key}=await setup(w,'site');await p.evaluate(()=>PresenterSlideController.open('U01'));await p.waitForSelector('[data-scene=U01]');
+  const record=doc.scenes[key],objectIds=(record.objects||[]).map(o=>o.id).sort(),labels=(record.fields['slide-meta-order']||'').split(',').map(id=>record.fields['slide-meta-'+id+'-text']).filter(Boolean);
+  const objects=page=>page.locator('[data-object]').evaluateAll(nodes=>nodes.map(n=>n.dataset.object).sort());
+  const header=async page=>{const facts=await page.locator('.slide-meta-facts>li').allTextContents();return facts.length===labels.length&&labels.every(label=>facts.some(text=>text.includes(label.replace(/ё/g,'е').replace(/Ё/g,'Е'))));};
+  if(w.id==='marial')check('Maria fixture retains the approved arrows and filled header',objectIds.length===4&&labels.includes('Московская регистрация'));
   check(w.id+': actual approved title applied after API 403',await p.locator('#stage h1').innerText()===doc.scenes[key].fields.title);
-  check(w.id+': all four arrows rendered',await p.locator('[data-object]').count()===4);
-  check(w.id+': metadata icons and labels rendered',(await p.locator('.slide-meta').innerText()).includes('Московская регистрация'));
-  const client=await c.newPage();client.on('pageerror',e=>errors.push(e.message));await client.goto(new URL(await p.locator('#client-link').getAttribute('href'),p.url()).href);await client.waitForSelector('[data-scene=U01]');await client.waitForFunction(()=>document.querySelectorAll('[data-object]').length===4);
-  check(w.id+': client uses the same saved arrows and header',(await client.locator('.slide-meta').innerText()).includes('Новомосковская'));
+  check(w.id+': every saved object survives fallback',JSON.stringify(await objects(p))===JSON.stringify(objectIds));
+  check(w.id+': saved header labels survive fallback',await header(p));
+  const client=await c.newPage();client.on('pageerror',e=>errors.push(e.message));await client.goto(new URL(await p.locator('#client-link').getAttribute('href'),p.url()).href);await client.waitForSelector('[data-scene=U01]');await client.waitForFunction(count=>document.querySelectorAll('[data-object]').length===count,objectIds.length);
+  check(w.id+': client uses the same saved objects and header',JSON.stringify(await objects(client))===JSON.stringify(objectIds)&&await header(client));
   if(w.id==='marial'){
    await p.screenshot({path:path.join(out,'maria-manager.png'),fullPage:true});await client.screenshot({path:path.join(out,'maria-client.png'),fullPage:true});
    await p.locator('#editor-entry').click();await p.getByRole('textbox',{name:'Код редактирования'}).fill('8378');await p.keyboard.press('Enter');await p.waitForSelector('body.editor-on');
-   check('Site fallback still opens editor with all saved objects',await p.locator('[data-object]').count()===4);
+   check('Site fallback still opens editor with all saved objects',JSON.stringify(await objects(p))===JSON.stringify(objectIds));
   }
   await c.close();
  }
