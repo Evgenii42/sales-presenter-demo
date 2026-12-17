@@ -3,4 +3,4 @@
 - [x] Produce the agreed general film and future schematic in a separate Resolve project through MCP.
 - [x] Replace only the agreed stage-four scenes and address question.
 - [x] Check decoding, visual readability, playback and preservation; validate OpenSpec.
-- [ ] Publish and verify the actual Pages presentation.
+- [x] Publish and verify the actual Pages presentation.
