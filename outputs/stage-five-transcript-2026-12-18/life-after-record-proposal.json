@@ -1,0 +1,173 @@
+{
+  "status": "documentation_template_not_applied_requires_real_media_binding",
+  "records": [
+    {
+      "id": "E02.1",
+      "key": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "beforeSha256": "213f1f437741f529129fb1d5d2d86225a9a6832a6a00b198201c868f91b6770d",
+      "before": {
+        "fields": {
+          "intro": "",
+          "title": "Природа с разным характером",
+          "slide-meta-title": "",
+          "slide-meta-location": "",
+          "slide-meta-order": "a05bfb9b-3b28-451a-90c3-b61b1dcb0466,e16ce632-2580-4142-9354-54a5e8e4cddb,68a396dd-03c9-4912-bc6f-3b7da4a02133",
+          "slide-meta-a05bfb9b-3b28-451a-90c3-b61b1dcb0466-icon": "park",
+          "slide-meta-a05bfb9b-3b28-451a-90c3-b61b1dcb0466-text": "Лес с экотропами - на границе квартала",
+          "slide-meta-a05bfb9b-3b28-451a-90c3-b61b1dcb0466-detail": "",
+          "slide-meta-e16ce632-2580-4142-9354-54a5e8e4cddb-icon": "park",
+          "slide-meta-e16ce632-2580-4142-9354-54a5e8e4cddb-text": "Ландшафтный парк «Южное Бутово»",
+          "slide-meta-e16ce632-2580-4142-9354-54a5e8e4cddb-detail": "10 минут на авто",
+          "slide-meta-68a396dd-03c9-4912-bc6f-3b7da4a02133-icon": "none",
+          "slide-meta-68a396dd-03c9-4912-bc6f-3b7da4a02133-text": "Валуевский, Бутовский лесопарк",
+          "slide-meta-68a396dd-03c9-4912-bc6f-3b7da4a02133-detail": "20 минут на авто",
+          "manager-cue": "«Прогулка или легкая пробежка может начаться у границы квартала. После дня за экраном здесь можно сменить обстановку, пройти свой круг и вернуться домой.»",
+          "manager-cue-action": "Сегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+          "manager-cue-proof": "• Лес с экотропами - на границе квартала\n• Ландшафтный парк «Южное Бутово»\n• Валуевский, Бутовский лесопарк\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+          "context": ""
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/565c2c54-3a24-4054-8fad-95432f00cf7d.webp",
+            "fit": "cover"
+          }
+        },
+        "positions": {
+          "caption:461c7efd-b245-42ce-94c2-4d3f4c986ffd": {
+            "x": 58.80018117311469,
+            "y": 90.0505310774746
+          },
+          "caption:4c63a747-64cf-4c39-a856-3f778afed8ca": {
+            "x": 21.51033059713037,
+            "y": 89.97081715972948
+          }
+        },
+        "captions": [
+          {
+            "id": "461c7efd-b245-42ce-94c2-4d3f4c986ffd",
+            "text": "Больше движения — сразу за порогом\n"
+          },
+          {
+            "id": "4c63a747-64cf-4c39-a856-3f778afed8ca",
+            "text": "Лес для пробежек. Парки — для новых маршрутов"
+          }
+        ]
+      },
+      "afterTemplate": {
+        "fields": {
+          "intro": "",
+          "title": "Природа с разным характером",
+          "manager-cue": "",
+          "manager-cue-action": "Лес у границы квартала, места отдыха во дворах, студии для тренировок и ледовая арена помогают выбрать свой способ переключиться после работы. «Как вам хочется проводить обычный вечер?» Если интерес уже известен, начните с него. Покажите23-секундный ролик и на финале обсудите, как этот ритм связан с выбором квартиры в Эко Бунино. Фото тренировки иллюстрирует занятие, не конкретную студию. Под выбранный корпус проверим выход к прогулке и путь до нужного занятия. Остальные прогулочные направления и подробные условия остались в исходных материалах; не обещайте отдельную кнопку подробностей до ее реализации.",
+          "manager-cue-proof": "• Лес с экотропами - на границе квартала\n• Ландшафтный парк «Южное Бутово»\n• Валуевский, Бутовский лесопарк\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+          "context": "",
+          "manager-archive-infrastructure-life": "Полная исходная запись, включая фото, плашки и тексты, сохранена в outputs/stage-five-transcript-2026-12-18/future-consolidation-patch.json, records[].before."
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "__BIND_APPLIED_LIFE_MEDIA_E02.1__",
+            "kind": "video",
+            "fit": "contain",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "positions": {},
+        "captions": []
+      },
+      "binding": "Replace ONLY afterTemplate.images.hero.src with applied-life.json media[id].src after checking real WebM exists and its recorded SHA matches. Placeholder intentionally is not a valid release URL."
+    },
+    {
+      "id": "E03.1",
+      "key": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "beforeSha256": "1a8d5cc80d3b46360b889204922143999a73ccc76306e12d5853c75aab281a0b",
+      "before": {
+        "fields": {
+          "intro": "",
+          "title": "Между созвоном и обедом",
+          "slide-meta-title": "",
+          "slide-meta-location": "",
+          "slide-meta-order": "ce708036-85a9-4690-9068-9b752c517c30",
+          "slide-meta-ce708036-85a9-4690-9068-9b752c517c30-icon": "bolt",
+          "slide-meta-ce708036-85a9-4690-9068-9b752c517c30-text": "За покупками – на первый этаж",
+          "slide-meta-ce708036-85a9-4690-9068-9b752c517c30-detail": "",
+          "manager-cue": "«Между рабочими задачами иногда нужно купить продукты или бытовые мелочи. Магазины на первых этажах позволяют соединить короткий выход из дома с привычными делами.»",
+          "manager-cue-action": "Проверить список продуктов, выйти за нужным и вернуться к своим делам. Магазины и кафе уже работают на первых этажах домов — повседневные покупки легко совместить с небольшим перерывом, оставив вечер свободным от бытовых задач.\n\n– Начинать утро с кофе и завтрака в «Здрасте» \n– Выбирать готовые блюда на обед во «ВкусВилле» \n– Покупать продукты между рабочими задачами в «Магните», «Пятерочке» и «Дикси» \n– Брать роллы для ужина с друзьями в «Суши Wok» \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль»",
+          "manager-cue-proof": "• За покупками – на первый этаж\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+          "context": ""
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp",
+            "fit": "cover"
+          }
+        },
+        "positions": {
+          "caption:9692c78c-4d7e-48be-9a10-cc62753c1b4e": {
+            "x": 11.284877015282056,
+            "y": 89.18191874162862
+          },
+          "caption:71926d21-b1f9-4a7c-bbf6-801c8ba20d11": {
+            "x": 33.38360701380061,
+            "y": 89.10902523480922
+          },
+          "caption:841f1e69-9a10-4c0c-8140-31af5b477757": {
+            "x": 75.12212934765381,
+            "y": 87.77335969516005
+          },
+          "caption:c5b378b6-2f3a-4a4f-ba1f-3a847bb0600a": {
+            "x": 54.74803517699378,
+            "y": 88.43772716581003
+          }
+        },
+        "captions": [
+          {
+            "id": "9692c78c-4d7e-48be-9a10-cc62753c1b4e",
+            "text": "Покупать продукты \nв перерыве"
+          },
+          {
+            "id": "71926d21-b1f9-4a7c-bbf6-801c8ba20d11",
+            "text": "Решать бытовые вопросы \nв моменте"
+          },
+          {
+            "id": "841f1e69-9a10-4c0c-8140-31af5b477757",
+            "text": "Выбирать готовый обед \nвместо хлопот у плиты"
+          },
+          {
+            "id": "c5b378b6-2f3a-4a4f-ba1f-3a847bb0600a",
+            "text": "Не ломать голову \nнад меню "
+          }
+        ]
+      },
+      "afterTemplate": {
+        "fields": {
+          "intro": "",
+          "title": "Между созвоном и обедом",
+          "manager-cue": "",
+          "manager-cue-action": "Представим обычный рабочий день дома: кофе перед первым созвоном, продукты между делами, прогулка на обеденном перерыве, заказ по пути домой и лес после работы. Кафе, магазины и ПВЗ на первых этажах, бульвар и лес связывают эти сцены с Эко Бунино. Покажите25-секундный ролик, затем спросите: «Что из этого особенно важно в вашем обычном дне?» Перенесите ответ в подбор квартиры, расположения корпуса и окон. Кофе и покупка продуктов показаны как жизненные иллюстрации, не интерьер конкретного заведения. Нужный адрес и условия посещения проверяются под выбранный корпус; детальные исходные тексты сохранены.",
+          "manager-cue-proof": "• За покупками – на первый этаж\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+          "context": "",
+          "manager-archive-infrastructure-life": "Полная исходная запись, включая фото, плашки и тексты, сохранена в outputs/stage-five-transcript-2026-12-18/future-consolidation-patch.json, records[].before."
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "__BIND_APPLIED_LIFE_MEDIA_E03.1__",
+            "kind": "video",
+            "fit": "contain",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "positions": {},
+        "captions": []
+      },
+      "binding": "Replace ONLY afterTemplate.images.hero.src with applied-life.json media[id].src after checking real WebM exists and its recorded SHA matches. Placeholder intentionally is not a valid release URL."
+    }
+  ],
+  "layout": "Add only the13 new skip markers from future-consolidation-patch to current skipped-slides; preserve all graph edges and all other layout fields.",
+  "preservation": "Exact before records archived in future-consolidation-patch.json. Manager proof, client titles/intro/context and unrelated author fields preserved; photo-specific overlays removed only from video display records."
+}
