@@ -261,3 +261,10 @@ button:disabled{opacity:.42;cursor:not-allowed}.secondary{background:#e5f1ff;col
 
 /* Only the reviewed stage-five manager block preserves multiline copy. */
 body:has(#chapters [data-story-stage="5"][aria-current="step"]) #cue-action{white-space:pre-wrap}
+
+/* Authored opt-in: retain source copy without making it part of the spoken cue. */
+.manager-supplement{margin-top:12px}
+.manager-supplement>summary{cursor:pointer;color:#546581;font-size:13px;font-weight:600}
+.manager-supplement[open]>summary{margin-bottom:8px}
+.manager-supplement #cue-action{white-space:pre-wrap;margin-top:0}
+.manager-supplement[hidden]{display:none!important}

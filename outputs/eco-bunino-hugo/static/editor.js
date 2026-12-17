@@ -260,6 +260,21 @@
       }
     });
   }
+  function renderManagerSupplement(value){
+    const action=document.getElementById('cue-action');if(!action)return;
+    let panel=document.getElementById('manager-supplement');
+    if(value.fields['manager-cue-action-display']!=='collapsed'){
+      if(panel){panel.before(action);panel.remove();}return;
+    }
+    if(!panel){
+      panel=element('details',{id:'manager-supplement',class:'manager-supplement'});
+      panel.append(element('summary',{},'Дополнительный текст'));
+      action.before(panel);panel.append(action);
+    }
+    const state=currentKey+'|'+enabled;
+    if(panel.dataset.state!==state){panel.open=enabled;panel.dataset.state=state;}
+    panel.hidden=!enabled&&!action.textContent.trim();
+  }
   function reconcile(){
     if(reconciling||inlineEdit)return;reconciling=true;
     try{
@@ -297,7 +312,7 @@
       renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();PresenterLayers.captions(placementNodes,value);
       if(enabled&&selected?.field)fields.get(selected.field)?.node.classList.add('editor-selected');
       if(enabled&&selected?.caption)[...stageEl.querySelectorAll('[data-editor-caption]')].find(n=>n.dataset.editorCaption===selected.caption)?.classList.add('editor-selected');
-      if(isManager){window.PresenterSlideController?.refreshTitles(doc,publicationApplied);window.PresenterMeetingUI?.refresh();const remove=toolbar?.querySelector('#editor-delete-slide');if(remove)remove.disabled=!window.PresenterSlideController?.canDelete();}
+      if(isManager){window.PresenterSlideController?.refreshTitles(doc,publicationApplied);window.PresenterMeetingUI?.refresh();renderManagerSupplement(value);const remove=toolbar?.querySelector('#editor-delete-slide');if(remove)remove.disabled=!window.PresenterSlideController?.canDelete();}
     }finally{reconciling=false;}
   }
   function schedule(){if(queued||reconciling)return;queued=true;requestAnimationFrame(()=>{queued=false;reconcile();});}
