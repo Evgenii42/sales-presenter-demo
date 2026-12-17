@@ -1,5 +1,5 @@
 """Bounded calls to the installed native Resolve MCP, with atomic request receipts."""
-import argparse, json, pathlib, queue, subprocess, threading, time
+import argparse, json, os, pathlib, queue, subprocess, threading, time, tempfile, zipfile
 
 parser=argparse.ArgumentParser()
 parser.add_argument('requests',type=pathlib.Path)
@@ -8,8 +8,15 @@ args=parser.parse_args()
 requests=json.loads(args.requests.read_text(encoding='utf-8'))
 args.output.parent.mkdir(exist_ok=True,parents=True)
 assert not args.output.exists(), 'Inspect previous receipt instead of repeating mutations'
-proc=subprocess.Popen(['C:/Program Files/Blackmagic Design/DaVinci Resolve/ResolveMCP.exe'],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,encoding='utf-8',creationflags=subprocess.CREATE_NO_WINDOW)
-messages=queue.Queue();sequence=0;rows=[]
+native=pathlib.Path('C:/Program Files/Blackmagic Design/DaVinci Resolve')
+# Use Blackmagic's shipped transport: it initializes the binary with its native
+# handshake and bounds initialization to 30 seconds. No downloaded dependency.
+bridge=pathlib.Path(tempfile.gettempdir())/'samolet-resolve-native-transport'
+bridge.mkdir(exist_ok=True)
+with zipfile.ZipFile(native/'DaVinciResolve.mcpb') as package:
+    (bridge/'server.mjs').write_bytes(package.read('server/index.js'))
+proc=subprocess.Popen(['node',str(bridge/'server.mjs')],env={**os.environ,'RESOLVE_MCP_PATH':str(native/'ResolveMCP.exe')},stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,text=True,encoding='utf-8',creationflags=subprocess.CREATE_NO_WINDOW)
+messages=queue.Queue();sequence=0;rows=[];diagnostics=[]
 
 def reader():
     for line in proc.stdout:
@@ -17,6 +24,10 @@ def reader():
         except ValueError:pass
 
 threading.Thread(target=reader,daemon=True).start()
+def read_errors():
+    for line in proc.stderr:
+        diagnostics.append(line.rstrip())
+threading.Thread(target=read_errors,daemon=True).start()
 
 def rpc(method,params):
     global sequence
@@ -43,5 +54,8 @@ try:
                 except ValueError:continue
                 assert not (isinstance(payload,dict) and payload.get('error')),payload
         print(json.dumps({'tool':request['name'],'isError':bool(result.get('isError')),'receipt':str(args.output)},ensure_ascii=False),flush=True)
+except Exception:
+    args.output.with_suffix('.diagnostic.txt').write_text('\n'.join(diagnostics[-80:]),encoding='utf-8')
+    raise
 finally:
     proc.terminate()

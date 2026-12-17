@@ -1,0 +1,2396 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 749 },
+	GlobalRange = { 0, 749 },
+	CurrentID = 315,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 21.2.0.0006",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	Tools = {
+		Photo_stations_a_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-leningradsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Base_airports = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/airports-life-base.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_city_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/city-life-kremlin.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stations_a_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-kazansky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Base_stations_a = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-base.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_airports_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/airports-life-domodedovo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_city_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/city-life-project-home.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_airports_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/airports-life-zhukovsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stations_a_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-kievsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stadiums_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-dynamo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_city_5 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/city-life-city.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Base_stations_b = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-base.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stations_a_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-yaroslavsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stadiums_5 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-torpedo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_city_6 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/city-life-gallery.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stadiums_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-cska.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stations_b_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-kursky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_city_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/city-life-rudn.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Base_city = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/city-life-base.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stations_b_4 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-vostochny.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Base_stadiums = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-base.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stadiums_4 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-lokomotiv.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_city_4 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/city-life-vdnh.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stations_a_4 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-belorussky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stations_b_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-rizhsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_city_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/city-life-mgu.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_personal_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/personal-life-project-life.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stadiums_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-luzhniki.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stadiums_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-spartak.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stations_b_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-savyolovsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Base_personal = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/personal-life-base.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_stations_b_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-paveletsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_airports_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/airports-life-sheremetyevo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Photo_airports_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/layers/airports-life-vnukovo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+		},
+		Zoom_stations_a_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 150, 1 }, Flags = { Linear = true } },
+				[450] = { 1, LH = { 300, 1 }, RH = { 483, 1.01666666666667 }, Flags = { Linear = true } },
+				[549] = { 1.05, LH = { 516, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stations_b_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.1201171875, 0.611260053619303 }, },
+				Size = Input {
+					SourceOp = "Zoom_stations_b_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_b_0",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_stadiums_5Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 44.3333333333333, 0 }, Flags = { Linear = true } },
+				[133] = { 0, LH = { 88.6666666666667, 0 }, RH = { 135.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[141] = { 1, LH = { 138.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_city_6 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.688151041666667, 0.264075067024129 }, },
+				Size = Input {
+					SourceOp = "Zoom_city_6Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_6",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_stations_a_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 152, 0 }, Flags = { Linear = true } },
+				[456] = { 0, LH = { 304, 0 }, RH = { 458.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[464] = { 1, LH = { 461.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_city_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.688151041666667, 0.687667560321716 }, },
+				Size = Input {
+					SourceOp = "Zoom_city_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_2",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_stations_b_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_b_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_b_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stations_b_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_stations_a_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_a_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_a_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stations_a_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_stations_a_4 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.8779296875, 0.611260053619303 }, },
+				Size = Input {
+					SourceOp = "Zoom_stations_a_4Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_a_4",
+					Source = "Output",
+				}
+			},
+		},
+		Zoom_city_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.3333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[124] = { 1.05, LH = { 82.6666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterSlide_stadiums = Transform {
+			Inputs = {
+				Center = Input { Expression = "Point(0.5 + 0.022 * (1-min(max((time-121)/8,0),1))^3, 0.5)", },
+				Input = Input {
+					SourceOp = "Reveal_stadiums_5",
+					Source = "Output",
+				}
+			},
+		},
+		ChapterTransition_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 40.3333333333333, 0 }, Flags = { Linear = true } },
+				[121] = { 0, LH = { 80.6666666666667, 0 }, RH = { 123.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[129] = { 1, LH = { 126.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_personal_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.748697916666667, 0.46916890080429 }, },
+				Size = Input {
+					SourceOp = "Zoom_personal_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_personal_0",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_stadiums_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stadiums_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stadiums_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_airports_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 83.3333333333333, 1 }, Flags = { Linear = true } },
+				[250] = { 1, LH = { 166.666666666667, 1 }, RH = { 316.333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[449] = { 1.05, LH = { 382.666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterTransition_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 148.666666666667, 0 }, Flags = { Linear = true } },
+				[446] = { 0, LH = { 297.333333333333, 0 }, RH = { 448.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[454] = { 1, LH = { 451.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_airports_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_airports_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_airports_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_airports_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_city_5 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.3671875, 0.264075067024129 }, },
+				Size = Input {
+					SourceOp = "Zoom_city_5Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_5",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_airports_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_airports_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_airports_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_airports_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_stations_a_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 150, 1 }, Flags = { Linear = true } },
+				[450] = { 1, LH = { 300, 1 }, RH = { 483, 1.01666666666667 }, Flags = { Linear = true } },
+				[549] = { 1.05, LH = { 516, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stadiums_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.408203125, 0.631367292225201 }, },
+				Size = Input {
+					SourceOp = "Zoom_stadiums_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_1",
+					Source = "Output",
+				}
+			},
+		},
+		Zoom_stations_b_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 183.333333333333, 1 }, Flags = { Linear = true } },
+				[550] = { 1, LH = { 366.666666666667, 1 }, RH = { 583, 1.01666666666667 }, Flags = { Linear = true } },
+				[649] = { 1.05, LH = { 616, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterTransition_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "ChapterTransition_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "ChapterTransition_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "ChapterSlide_airports",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_airports_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.578450520833333, 0.298927613941019 }, },
+				Size = Input {
+					SourceOp = "Zoom_airports_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_airports_3",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_airports_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_airports_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_airports_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_airports_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_city_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.1728515625, 0.475871313672922 }, },
+				Size = Input {
+					SourceOp = "Zoom_city_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_0",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_airports_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_airports_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Base_airports",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_airports_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		ChapterTransition_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "ChapterTransition_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_city_6",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "ChapterSlide_stadiums",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_stations_a_4 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_a_4Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_a_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stations_a_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_stations_b_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 183.333333333333, 1 }, Flags = { Linear = true } },
+				[550] = { 1, LH = { 366.666666666667, 1 }, RH = { 583, 1.01666666666667 }, Flags = { Linear = true } },
+				[649] = { 1.05, LH = { 616, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_city_6Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.3333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[124] = { 1.05, LH = { 82.6666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_b_4 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_b_4Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_b_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stations_b_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_stations_b_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.6884765625, 0.611260053619303 }, },
+				Size = Input {
+					SourceOp = "Zoom_stations_b_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_b_3",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_stadiums_4Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 44.3333333333333, 0 }, Flags = { Linear = true } },
+				[133] = { 0, LH = { 88.6666666666667, 0 }, RH = { 135.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[141] = { 1, LH = { 138.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_airports_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.1025390625, 0.631367292225201 }, },
+				Size = Input {
+					SourceOp = "Zoom_airports_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_airports_0",
+					Source = "Output",
+				}
+			},
+		},
+		Zoom_city_4Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.3333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[124] = { 1.05, LH = { 82.6666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		TimelineMediaBridge = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "MediaIn1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "ChapterTransition_5",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_stadiums_4 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_4Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stadiums_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stadiums_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_airports_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 83.3333333333333, 1 }, Flags = { Linear = true } },
+				[250] = { 1, LH = { 166.666666666667, 1 }, RH = { 316.333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[449] = { 1.05, LH = { 382.666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_b_4Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 186, 0 }, Flags = { Linear = true } },
+				[558] = { 0, LH = { 372, 0 }, RH = { 560.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[566] = { 1, LH = { 563.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 42.3333333333333, 0 }, Flags = { Linear = true } },
+				[127] = { 0, LH = { 84.6666666666667, 0 }, RH = { 129.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[135] = { 1, LH = { 132.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stations_a_4Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 150, 1 }, Flags = { Linear = true } },
+				[450] = { 1, LH = { 300, 1 }, RH = { 483, 1.01666666666667 }, Flags = { Linear = true } },
+				[549] = { 1.05, LH = { 516, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_city_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.3671875, 0.687667560321716 }, },
+				Size = Input {
+					SourceOp = "Zoom_city_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_1",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_airports_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 84.6666666666667, 0 }, Flags = { Linear = true } },
+				[254] = { 0, LH = { 169.333333333333, 0 }, RH = { 256.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[262] = { 1, LH = { 259.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stadiums_4Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.6666666666667, 1 }, Flags = { Linear = true } },
+				[125] = { 1, LH = { 83.3333333333333, 1 }, RH = { 166.333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[249] = { 1.05, LH = { 207.666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stations_b_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 183.333333333333, 1 }, Flags = { Linear = true } },
+				[550] = { 1, LH = { 366.666666666667, 1 }, RH = { 583, 1.01666666666667 }, Flags = { Linear = true } },
+				[649] = { 1.05, LH = { 616, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_b_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 184, 0 }, Flags = { Linear = true } },
+				[552] = { 0, LH = { 368, 0 }, RH = { 554.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[560] = { 1, LH = { 557.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_5 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_5Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stadiums_4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stadiums_5",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_stations_a_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_a_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_a_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stations_a_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_airports_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 83.3333333333333, 1 }, Flags = { Linear = true } },
+				[250] = { 1, LH = { 166.666666666667, 1 }, RH = { 316.333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[449] = { 1.05, LH = { 382.666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_city_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.3671875, 0.475871313672922 }, },
+				Size = Input {
+					SourceOp = "Zoom_city_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_3",
+					Source = "Output",
+				}
+			},
+		},
+		ChapterSlide_stations_a = Transform {
+			Inputs = {
+				Center = Input { Expression = "Point(0.5 + 0.022 * (1-min(max((time-446)/8,0),1))^3, 0.5)", },
+				Input = Input {
+					SourceOp = "Reveal_stations_a_4",
+					Source = "Output",
+				}
+			},
+		},
+		ChapterTransition_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "ChapterTransition_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "ChapterTransition_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "ChapterSlide_stations_a",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_stations_a_4Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 152.666666666667, 0 }, Flags = { Linear = true } },
+				[458] = { 0, LH = { 305.333333333333, 0 }, RH = { 460.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[466] = { 1, LH = { 463.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stadiums_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.0911458333333333, 0.631367292225201 }, },
+				Size = Input {
+					SourceOp = "Zoom_stadiums_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_0",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_airports_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 83.3333333333333, 0 }, Flags = { Linear = true } },
+				[250] = { 0, LH = { 166.666666666667, 0 }, RH = { 252.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[258] = { 1, LH = { 255.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stadiums_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stadiums_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_stadiums_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 43.6666666666667, 0 }, Flags = { Linear = true } },
+				[131] = { 0, LH = { 87.3333333333333, 0 }, RH = { 133.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[139] = { 1, LH = { 136.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stadiums_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.0911458333333333, 0.298927613941019 }, },
+				Size = Input {
+					SourceOp = "Zoom_stadiums_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_3",
+					Source = "Output",
+				}
+			},
+		},
+		ChapterSlide_personal = Transform {
+			Inputs = {
+				Center = Input { Expression = "Point(0.5 + 0.022 * (1-min(max((time-646)/8,0),1))^3, 0.5)", },
+				Input = Input {
+					SourceOp = "Reveal_personal_0",
+					Source = "Output",
+				}
+			},
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "TimelineMediaBridge",
+					Source = "Output",
+				}
+			},
+		},
+		ChapterTransition_5Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 215.333333333333, 0 }, Flags = { Linear = true } },
+				[646] = { 0, LH = { 430.666666666667, 0 }, RH = { 648.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[654] = { 1, LH = { 651.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_city_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.3333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[124] = { 1.05, LH = { 82.6666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterTransition_5 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "ChapterTransition_5Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "ChapterTransition_4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "ChapterSlide_personal",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		ChapterTransition_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 82, 0 }, Flags = { Linear = true } },
+				[246] = { 0, LH = { 164, 0 }, RH = { 248.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[254] = { 1, LH = { 251.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_airports_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 83.3333333333333, 1 }, Flags = { Linear = true } },
+				[250] = { 1, LH = { 166.666666666667, 1 }, RH = { 316.333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[449] = { 1.05, LH = { 382.666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterSlide_airports = Transform {
+			Inputs = {
+				Center = Input { Expression = "Point(0.5 + 0.022 * (1-min(max((time-246)/8,0),1))^3, 0.5)", },
+				Input = Input {
+					SourceOp = "Reveal_airports_3",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_personal_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_personal_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Base_personal",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_personal_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_personal_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 216.666666666667, 1 }, Flags = { Linear = true } },
+				[650] = { 1, LH = { 433.333333333333, 1 }, RH = { 683, 1.01666666666667 }, Flags = { Linear = true } },
+				[749] = { 1.05, LH = { 716, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterTransition_4Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 182, 0 }, Flags = { Linear = true } },
+				[546] = { 0, LH = { 364, 0 }, RH = { 548.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[554] = { 1, LH = { 551.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterTransition_4 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "ChapterTransition_4Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "ChapterTransition_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "ChapterSlide_stations_b",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_stadiums_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stadiums_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stadiums_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		ChapterSlide_stations_b = Transform {
+			Inputs = {
+				Center = Input { Expression = "Point(0.5 + 0.022 * (1-min(max((time-546)/8,0),1))^3, 0.5)", },
+				Input = Input {
+					SourceOp = "Reveal_stations_b_4",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_city_0 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Base_city",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_city_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_stadiums_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.6666666666667, 1 }, Flags = { Linear = true } },
+				[125] = { 1, LH = { 83.3333333333333, 1 }, RH = { 166.333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[249] = { 1.05, LH = { 207.666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stations_b_4Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 183.333333333333, 1 }, Flags = { Linear = true } },
+				[550] = { 1, LH = { 366.666666666667, 1 }, RH = { 583, 1.01666666666667 }, Flags = { Linear = true } },
+				[649] = { 1.05, LH = { 616, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stations_b_4 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.8779296875, 0.611260053619303 }, },
+				Size = Input {
+					SourceOp = "Zoom_stations_b_4Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_b_4",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_stations_b_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 185.333333333333, 0 }, Flags = { Linear = true } },
+				[556] = { 0, LH = { 370.666666666667, 0 }, RH = { 558.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[564] = { 1, LH = { 561.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_city_3 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_city_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_stations_b_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_b_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_b_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stations_b_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_stations_b_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 184.666666666667, 0 }, Flags = { Linear = true } },
+				[554] = { 0, LH = { 369.333333333333, 0 }, RH = { 556.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[562] = { 1, LH = { 559.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_b_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_b_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_b_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stations_b_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_city_4 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.688151041666667, 0.475871313672922 }, },
+				Size = Input {
+					SourceOp = "Zoom_city_4Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_4",
+					Source = "Output",
+				}
+			},
+		},
+		Zoom_stations_b_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 183.333333333333, 1 }, Flags = { Linear = true } },
+				[550] = { 1, LH = { 366.666666666667, 1 }, RH = { 583, 1.01666666666667 }, Flags = { Linear = true } },
+				[649] = { 1.05, LH = { 616, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stations_b_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.3095703125, 0.611260053619303 }, },
+				Size = Input {
+					SourceOp = "Zoom_stations_b_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_b_1",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_stations_b_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_b_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Base_stations_b",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stations_b_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_stations_a_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 150, 1 }, Flags = { Linear = true } },
+				[450] = { 1, LH = { 300, 1 }, RH = { 483, 1.01666666666667 }, Flags = { Linear = true } },
+				[549] = { 1.05, LH = { 516, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stations_a_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.4990234375, 0.611260053619303 }, },
+				Size = Input {
+					SourceOp = "Zoom_stations_a_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_a_2",
+					Source = "Output",
+				}
+			},
+		},
+		Zoom_stadiums_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.6666666666667, 1 }, Flags = { Linear = true } },
+				[125] = { 1, LH = { 83.3333333333333, 1 }, RH = { 166.333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[249] = { 1.05, LH = { 207.666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_a_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 150.666666666667, 0 }, Flags = { Linear = true } },
+				[452] = { 0, LH = { 301.333333333333, 0 }, RH = { 454.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[460] = { 1, LH = { 457.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_a_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_a_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_a_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stations_a_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_stations_a_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.1201171875, 0.611260053619303 }, },
+				Size = Input {
+					SourceOp = "Zoom_stations_a_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_a_0",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_city_2 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_city_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_stadiums_5 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.725260416666667, 0.298927613941019 }, },
+				Size = Input {
+					SourceOp = "Zoom_stadiums_5Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_5",
+					Source = "Output",
+				}
+			},
+		},
+		Zoom_stations_a_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 150, 1 }, Flags = { Linear = true } },
+				[450] = { 1, LH = { 300, 1 }, RH = { 483, 1.01666666666667 }, Flags = { Linear = true } },
+				[549] = { 1.05, LH = { 516, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stations_a_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.6884765625, 0.611260053619303 }, },
+				Size = Input {
+					SourceOp = "Zoom_stations_a_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_a_3",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_stations_a_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 151.333333333333, 0 }, Flags = { Linear = true } },
+				[454] = { 0, LH = { 302.666666666667, 0 }, RH = { 456.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[462] = { 1, LH = { 459.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_a_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 150, 0 }, Flags = { Linear = true } },
+				[450] = { 0, LH = { 300, 0 }, RH = { 452.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[458] = { 1, LH = { 455.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		MediaIn1 = Loader {
+			ExtentSet = true,
+			CustomData = { MediaProps = {
+					MEDIA_AUDIO_TRACKS_DESC = {
+						{
+							MEDIA_AUDIO_BIT_DEPTH = 32,
+							MEDIA_AUDIO_FRAME_RATE = 25,
+							MEDIA_AUDIO_NUM_CHANNELS = 2,
+							MEDIA_AUDIO_SAMPLE_RATE = 48000,
+							MEDIA_AUDIO_START_TIME = 0,
+							MEDIA_AUDIO_TRACK_ID = "Timeline Audio",
+							MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [04 Life linked routes 30s]"
+						}
+					},
+					MEDIA_AUDIO_TRACKS_NUM = 1,
+					MEDIA_FORMAT_TYPE = "QuickTime",
+					MEDIA_HAS_AUDIO = true,
+					MEDIA_HEIGHT = 746,
+					MEDIA_ID = "003fb198-e620-4792-bc91-359f4ce327eb",
+					MEDIA_IS_SOURCE_RES = true,
+					MEDIA_MARK_IN = 0,
+					MEDIA_MARK_OUT = 749,
+					MEDIA_NAME = "neutral-30s.mp4",
+					MEDIA_NUM_FRAMES = 750,
+					MEDIA_NUM_LAYERS = 1,
+					MEDIA_PAR = 1,
+					MEDIA_PATH = "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\outputs\\route-motion-2026-12-18\\neutral-30s.mp4",
+					MEDIA_SRC_FRAME_RATE = 25,
+					MEDIA_START_FRAME = 0,
+					MEDIA_WIDTH = 1536
+				}, },
+			Inputs = {
+				GlobalOut = Input { Value = 749, },
+				AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+				Layer = Input { Value = "0", },
+				ClipTimeEnd = Input { Value = 749, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				DeepOutputMode = Input {
+					Value = 0,
+					Disabled = true,
+				},
+			},
+			Version = 1,
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Multiframe = true,
+					Filename = "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\outputs\\route-motion-2026-12-18\\neutral-30s.mp4",
+					Length = 750,
+					LengthSetManually = true,
+					GlobalEnd = 749,
+					TrimOut = 749,
+				}
+			}
+		},
+		Reveal_stations_a_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_a_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Base_stations_a",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stations_a_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_personal_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 216.666666666667, 0 }, Flags = { Linear = true } },
+				[650] = { 0, LH = { 433.333333333333, 0 }, RH = { 652.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[658] = { 1, LH = { 655.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_b_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 183.333333333333, 0 }, Flags = { Linear = true } },
+				[550] = { 0, LH = { 366.666666666667, 0 }, RH = { 552.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[558] = { 1, LH = { 555.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_airports_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 84, 0 }, Flags = { Linear = true } },
+				[252] = { 0, LH = { 168, 0 }, RH = { 254.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[260] = { 1, LH = { 257.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_airports_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.578450520833333, 0.631367292225201 }, },
+				Size = Input {
+					SourceOp = "Zoom_airports_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_airports_1",
+					Source = "Output",
+				}
+			},
+		},
+		Zoom_stadiums_5Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.6666666666667, 1 }, Flags = { Linear = true } },
+				[125] = { 1, LH = { 83.3333333333333, 1 }, RH = { 166.333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[249] = { 1.05, LH = { 207.666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stadiums_4 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.408203125, 0.298927613941019 }, },
+				Size = Input {
+					SourceOp = "Zoom_stadiums_4Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_4",
+					Source = "Output",
+				}
+			},
+		},
+		Zoom_stadiums_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.6666666666667, 1 }, Flags = { Linear = true } },
+				[125] = { 1, LH = { 83.3333333333333, 1 }, RH = { 166.333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[249] = { 1.05, LH = { 207.666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 43, 0 }, Flags = { Linear = true } },
+				[129] = { 0, LH = { 86, 0 }, RH = { 131.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[137] = { 1, LH = { 134.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stadiums_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.6666666666667, 1 }, Flags = { Linear = true } },
+				[125] = { 1, LH = { 83.3333333333333, 1 }, RH = { 166.333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[249] = { 1.05, LH = { 207.666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_stadiums_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.725260416666667, 0.631367292225201 }, },
+				Size = Input {
+					SourceOp = "Zoom_stadiums_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_2",
+					Source = "Output",
+				}
+			},
+		},
+		Zoom_stations_a_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.3095703125, 0.611260053619303 }, },
+				Size = Input {
+					SourceOp = "Zoom_stations_a_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_a_1",
+					Source = "Output",
+				}
+			},
+		},
+		Zoom_city_5Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.3333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[124] = { 1.05, LH = { 82.6666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 41.6666666666667, 0 }, Flags = { Linear = true } },
+				[125] = { 0, LH = { 83.3333333333333, 0 }, RH = { 127.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[133] = { 1, LH = { 130.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Base_stadiums",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_stadiums_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_city_6 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_5",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_city_6",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_city_5 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_city_5",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Reveal_city_4 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_city_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_stations_b_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.4990234375, 0.611260053619303 }, },
+				Size = Input {
+					SourceOp = "Zoom_stations_b_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_b_2",
+					Source = "Output",
+				}
+			},
+		},
+		Reveal_city_1 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Zoom_city_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+		},
+		Zoom_city_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.3333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[124] = { 1.05, LH = { 82.6666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_city_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 41.3333333333333, 1.01666666666667 }, Flags = { Linear = true } },
+				[124] = { 1.05, LH = { 82.6666666666667, 1.03333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_airports_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 85.3333333333333, 0 }, Flags = { Linear = true } },
+				[256] = { 0, LH = { 170.666666666667, 0 }, RH = { 258.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[264] = { 1, LH = { 261.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Zoom_airports_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.1025390625, 0.298927613941019 }, },
+				Size = Input {
+					SourceOp = "Zoom_airports_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_airports_2",
+					Source = "Output",
+				}
+			},
+		}
+	},
+	Frames = {
+	},
+	Prefs = {
+		Comp = {
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "C:\\Users\\ZEA\\Videos\\CacheClip\\2e4cab4b-90e0-4da1-9228-4ba95c0c951f\\a5e56507-9115-462d-98a4-0b236cd24cea\\7dfed35d-2aee-470f-9655-743399dc5dba\\Fusion",
+				},
+			},
+			FrameFormat = {
+				Width = 1536,
+				Height = 746,
+				Rate = 25,
+				GuideRatio = 1.77777777777778,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			Unsorted = {
+				GlobalEnd = 749
+			},
+		}
+	},
+}
