@@ -17,6 +17,14 @@
       "ok": true
     },
     {
+      "name": "U05 controls exist only in the manager panel",
+      "ok": true
+    },
+    {
+      "name": "U05 main clips use same-origin Pages delivery",
+      "ok": true
+    },
+    {
       "name": "U05 has no old photographic overlays on the map",
       "ok": true
     },
@@ -29,7 +37,7 @@
       "ok": true
     },
     {
-      "name": "U05 native manager play starts synchronized client playback",
+      "name": "U05 private manager play starts synchronized client playback",
       "ok": true
     },
     {
@@ -53,6 +61,14 @@
       "ok": true
     },
     {
+      "name": "T01.1 controls exist only in the manager panel",
+      "ok": true
+    },
+    {
+      "name": "T01.1 main clips use same-origin Pages delivery",
+      "ok": true
+    },
+    {
       "name": "T01.1 has no old photographic overlays on the map",
       "ok": true
     },
@@ -65,7 +81,7 @@
       "ok": true
     },
     {
-      "name": "T01.1 native manager play starts synchronized client playback",
+      "name": "T01.1 private manager play starts synchronized client playback",
       "ok": true
     },
     {
@@ -89,6 +105,14 @@
       "ok": true
     },
     {
+      "name": "T02.1 controls exist only in the manager panel",
+      "ok": true
+    },
+    {
+      "name": "T02.1 main clips use same-origin Pages delivery",
+      "ok": true
+    },
+    {
       "name": "T02.1 has no old photographic overlays on the map",
       "ok": true
     },
@@ -101,15 +125,101 @@
       "ok": true
     },
     {
-      "name": "T02.1 native manager play starts synchronized client playback",
+      "name": "T02.1 private manager play starts synchronized client playback",
       "ok": true
     },
     {
       "name": "T02.1 client follows pause and seek",
       "ok": true
+    },
+    {
+      "name": "T02.1 ends on the final map in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.1 manager can replay after the end",
+      "ok": true
+    },
+    {
+      "name": "Road-development screen uses the supplied final map and retains planned-road explanation",
+      "ok": true
+    },
+    {
+      "name": "The video panel disappears on a still-image slide",
+      "ok": true
+    },
+    {
+      "name": "Entry offers only the two agreed transport stories",
+      "ok": true
+    },
+    {
+      "name": "Both choices keep the overview video",
+      "ok": true
+    },
+    {
+      "name": "Both choices, family and personal address are stored in the main needs window",
+      "ok": true
+    },
+    {
+      "name": "Selected transport stories survive reload",
+      "ok": true
+    },
+    {
+      "name": "Retired intros and the separate map screen are absent from the stage menu",
+      "ok": true
+    },
+    {
+      "name": "Back and Next preserve the boundary between selected stories",
+      "ok": true
+    },
+    {
+      "name": "The useful morning question is retained on the shared morning slide",
+      "ok": true
+    },
+    {
+      "name": "Both complete stories run before one shared continuation into infrastructure",
+      "ok": true
+    },
+    {
+      "name": "The moved morning answer persists into infrastructure",
+      "ok": true
+    },
+    {
+      "name": "Personal route controls are available without a mandatory map slide",
+      "ok": true
+    },
+    {
+      "name": "Route supplement opens for normal editing",
+      "ok": true
+    },
+    {
+      "name": "Video can be replaced using the existing media editor",
+      "ok": true
+    },
+    {
+      "name": "Closing editing preserves the clip and collapses extra copy",
+      "ok": true
+    },
+    {
+      "name": "Private manager and meeting controls are absent on the client",
+      "ok": true
+    },
+    {
+      "name": "Client layout has no horizontal page overflow at 390px",
+      "ok": true
+    },
+    {
+      "name": "Out-of-scope scene records are unchanged",
+      "ok": true
+    },
+    {
+      "name": "Other stage graphs are unchanged",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
     }
   ],
-  "errors": [
-    "locator.evaluate: AbortError: The play() request was interrupted by a call to pause(). https://goo.gl/LdLk22"
-  ]
+  "errors": []
 }

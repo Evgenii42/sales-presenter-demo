@@ -1,0 +1,882 @@
+[
+  {
+    "url": "https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=final",
+    "trace": [
+      {
+        "kind": "loadedmetadata",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05"
+      },
+      {
+        "kind": "play",
+        "time": 0.11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0.3112,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "U05",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:7)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      },
+      {
+        "kind": "pause",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "seeking",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "seeking",
+        "time": 10.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "play",
+        "time": 10.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "seeked",
+        "time": 10.4024,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 4,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause",
+        "time": 11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05"
+      },
+      {
+        "kind": "ended",
+        "time": 11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05"
+      },
+      {
+        "kind": "seeking",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "play",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "seeked",
+        "time": 0.0002,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 4,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0.0242,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 4,
+        "scene": "U05",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:6)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      },
+      {
+        "kind": "pause",
+        "time": 0.0243,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0.0243,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:259:56\n    at NodeList.forEach (<anonymous>)\n    at renderScene (https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:259:35)\n    at show (https://evgenii42.github.io/sales-presenter-demo/manager.js?v=0.35.4:1071:5)\n    at go (https://evgenii42.github.io/sales-presenter-demo/manager.js?v=0.35.4:1276:5)\n    at Object.open (https://evgenii42.github.io/sales-presenter-demo/manager.js?v=0.35.4:1706:83)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:32)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      },
+      {
+        "kind": "loadedmetadata",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "play",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0.1856,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "T01.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:7)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      },
+      {
+        "kind": "pause",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "seeking",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "seeking",
+        "time": 13.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "play",
+        "time": 13.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "seeked",
+        "time": 13.4016,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 4,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause",
+        "time": 14,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "ended",
+        "time": 14,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "seeking",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "play",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "seeked",
+        "time": 0.0011,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0.0175,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "T01.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:6)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      },
+      {
+        "kind": "pause",
+        "time": 0.0175,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0.0175,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T01.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:259:56\n    at NodeList.forEach (<anonymous>)\n    at renderScene (https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:259:35)\n    at show (https://evgenii42.github.io/sales-presenter-demo/manager.js?v=0.35.4:1071:5)\n    at go (https://evgenii42.github.io/sales-presenter-demo/manager.js?v=0.35.4:1276:5)\n    at Object.open (https://evgenii42.github.io/sales-presenter-demo/manager.js?v=0.35.4:1706:83)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:32)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      },
+      {
+        "kind": "loadedmetadata",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "play",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "T02.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:7)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+      },
+      {
+        "kind": "pause",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "seeking",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "seeking",
+        "time": 12.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "play",
+        "time": 12.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "error",
+        "time": 12.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "emptied",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 0,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "loadedmetadata",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "T02.1"
+      }
+    ],
+    "media": [
+      {
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "time": 0,
+        "ready": 4,
+        "duration": 13,
+        "paused": true,
+        "seekable": [
+          [
+            0,
+            13
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://evgenii42.github.io/sales-presenter-demo/client.html?v=0.35.4&workspace=final#2f3bcd94-88d8-49e9-afaf-b49d4f69043c",
+    "trace": [
+      {
+        "kind": "loadedmetadata",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at HTMLVideoElement.update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "play",
+        "time": 0.0065,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause-call",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "seeking",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "seeking",
+        "time": 10.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "play",
+        "time": 10.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause-call",
+        "time": 11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "pause-call",
+        "time": 11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "U05",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "seeking",
+        "time": 11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause",
+        "time": 11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "play",
+        "time": 11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "seeked",
+        "time": 11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause",
+        "time": 11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05"
+      },
+      {
+        "kind": "ended",
+        "time": 11,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "U05"
+      },
+      {
+        "kind": "seeking",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "play",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "U05"
+      },
+      {
+        "kind": "seeked",
+        "time": 0.0003,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0.0215,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "U05",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "pause",
+        "time": 0.0216,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "U05"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0.0216,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "U05",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:259:56\n    at NodeList.forEach (<anonymous>)\n    at renderScene (https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:259:35)\n    at applyPublicState (https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:362:5)\n    at https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:401:15\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:411:35)"
+      },
+      {
+        "kind": "loadedmetadata",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T01.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "play",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "seeking",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "seeking",
+        "time": 13.404,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "play",
+        "time": 13.404,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 14,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "pause-call",
+        "time": 14,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T01.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "seeking",
+        "time": 14,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause",
+        "time": 14,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "play",
+        "time": 14,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "seeked",
+        "time": 14,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause",
+        "time": 14,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "ended",
+        "time": 14,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "seeking",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "play",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "seeked",
+        "time": 0.0005,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0.0104,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "T01.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "pause",
+        "time": 0.0105,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T01.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0.0105,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T01.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:259:56\n    at NodeList.forEach (<anonymous>)\n    at renderScene (https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:259:35)\n    at applyPublicState (https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:362:5)\n    at https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:401:15\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/show.js?v=0.35.4:411:35)"
+      },
+      {
+        "kind": "loadedmetadata",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T02.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "play",
+        "time": 0.0012,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": false,
+        "ready": 3,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T02.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "seeking",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "pause",
+        "time": 2,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "seeking",
+        "time": 12.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "play",
+        "time": 12.4,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": false,
+        "ready": 1,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "seeked",
+        "time": 12.4016,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": false,
+        "ready": 4,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "pause",
+        "time": 13,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "ended",
+        "time": 13,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 4,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T02.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "pause-call",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T02.1",
+        "stack": "Error\n    at HTMLMediaElement.pause (<anonymous>:6:72)\n    at update (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:11:494)\n    at Object.apply (https://evgenii42.github.io/sales-presenter-demo/media-playback.js?v=0.35.4:12:25)\n    at channel.onmessage (https://evgenii42.github.io/sales-presenter-demo/editor.js?v=0.35.4-meeting-three:95:64)"
+      },
+      {
+        "kind": "seeking",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 1,
+        "scene": "T02.1"
+      },
+      {
+        "kind": "seeked",
+        "time": 0,
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "paused": true,
+        "ready": 3,
+        "scene": "T02.1"
+      }
+    ],
+    "media": [
+      {
+        "src": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+        "time": 0,
+        "ready": 3,
+        "duration": 13,
+        "paused": true,
+        "seekable": [
+          [
+            0,
+            13
+          ]
+        ]
+      }
+    ]
+  }
+]
