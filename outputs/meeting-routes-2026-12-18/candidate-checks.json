@@ -1,0 +1,205 @@
+{
+  "checks": [
+    {
+      "name": "New route clips are not eagerly loaded by the opening",
+      "ok": true
+    },
+    {
+      "name": "Candidate document validates",
+      "ok": true
+    },
+    {
+      "name": "Local media server supports exact byte-range delivery",
+      "ok": true
+    },
+    {
+      "name": "Out-of-range media requests return 416",
+      "ok": true
+    },
+    {
+      "name": "U05 loads the exact complete supplied clip",
+      "ok": true
+    },
+    {
+      "name": "U05 is paused, contained, muted and has no automatic loop",
+      "ok": true
+    },
+    {
+      "name": "U05 has no old photographic overlays on the map",
+      "ok": true
+    },
+    {
+      "name": "U05 empty caption layer does not darken the map",
+      "ok": true
+    },
+    {
+      "name": "U05 supplement is closed outside editing",
+      "ok": true
+    },
+    {
+      "name": "U05 native manager play starts synchronized client playback",
+      "ok": true
+    },
+    {
+      "name": "U05 client follows pause and seek",
+      "ok": true
+    },
+    {
+      "name": "U05 ends on the final map in both windows",
+      "ok": true
+    },
+    {
+      "name": "U05 manager can replay after the end",
+      "ok": true
+    },
+    {
+      "name": "T01.1 loads the exact complete supplied clip",
+      "ok": true
+    },
+    {
+      "name": "T01.1 is paused, contained, muted and has no automatic loop",
+      "ok": true
+    },
+    {
+      "name": "T01.1 has no old photographic overlays on the map",
+      "ok": true
+    },
+    {
+      "name": "T01.1 empty caption layer does not darken the map",
+      "ok": true
+    },
+    {
+      "name": "T01.1 supplement is closed outside editing",
+      "ok": true
+    },
+    {
+      "name": "T01.1 native manager play starts synchronized client playback",
+      "ok": true
+    },
+    {
+      "name": "T01.1 client follows pause and seek",
+      "ok": true
+    },
+    {
+      "name": "T01.1 ends on the final map in both windows",
+      "ok": true
+    },
+    {
+      "name": "T01.1 manager can replay after the end",
+      "ok": true
+    },
+    {
+      "name": "T02.1 loads the exact complete supplied clip",
+      "ok": true
+    },
+    {
+      "name": "T02.1 is paused, contained, muted and has no automatic loop",
+      "ok": true
+    },
+    {
+      "name": "T02.1 has no old photographic overlays on the map",
+      "ok": true
+    },
+    {
+      "name": "T02.1 empty caption layer does not darken the map",
+      "ok": true
+    },
+    {
+      "name": "T02.1 supplement is closed outside editing",
+      "ok": true
+    },
+    {
+      "name": "T02.1 native manager play starts synchronized client playback",
+      "ok": true
+    },
+    {
+      "name": "T02.1 client follows pause and seek",
+      "ok": true
+    },
+    {
+      "name": "T02.1 ends on the final map in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.1 manager can replay after the end",
+      "ok": true
+    },
+    {
+      "name": "Road-development screen uses the supplied final map and retains planned-road explanation",
+      "ok": true
+    },
+    {
+      "name": "Entry offers only the two agreed transport stories",
+      "ok": true
+    },
+    {
+      "name": "Both choices keep the overview video",
+      "ok": true
+    },
+    {
+      "name": "Both choices, family and personal address are stored in the main needs window",
+      "ok": true
+    },
+    {
+      "name": "Selected transport stories survive reload",
+      "ok": true
+    },
+    {
+      "name": "Retired intros and the separate map screen are absent from the stage menu",
+      "ok": true
+    },
+    {
+      "name": "Back and Next preserve the boundary between selected stories",
+      "ok": true
+    },
+    {
+      "name": "The useful morning question is retained on the shared morning slide",
+      "ok": true
+    },
+    {
+      "name": "Both complete stories run before one shared continuation into infrastructure",
+      "ok": true
+    },
+    {
+      "name": "The moved morning answer persists into infrastructure",
+      "ok": true
+    },
+    {
+      "name": "Personal route controls are available without a mandatory map slide",
+      "ok": true
+    },
+    {
+      "name": "Route supplement opens for normal editing",
+      "ok": true
+    },
+    {
+      "name": "Video can be replaced using the existing media editor",
+      "ok": true
+    },
+    {
+      "name": "Closing editing preserves the clip and collapses extra copy",
+      "ok": true
+    },
+    {
+      "name": "Private manager and meeting controls are absent on the client",
+      "ok": true
+    },
+    {
+      "name": "Client layout has no horizontal page overflow at 390px",
+      "ok": true
+    },
+    {
+      "name": "Out-of-scope scene records are unchanged",
+      "ok": true
+    },
+    {
+      "name": "Other stage graphs are unchanged",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

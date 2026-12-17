@@ -1,0 +1,43 @@
+{
+  "checks": [
+    {
+      "name": "New route clips are not eagerly loaded by the opening",
+      "ok": true
+    },
+    {
+      "name": "Candidate document validates",
+      "ok": true
+    },
+    {
+      "name": "Local media server supports exact byte-range delivery",
+      "ok": true
+    },
+    {
+      "name": "Out-of-range media requests return 416",
+      "ok": true
+    },
+    {
+      "name": "U05 loads the exact complete supplied clip",
+      "ok": true
+    },
+    {
+      "name": "U05 is paused, contained, muted and has no automatic loop",
+      "ok": true
+    },
+    {
+      "name": "U05 has no old photographic overlays on the map",
+      "ok": true
+    },
+    {
+      "name": "U05 supplement is closed outside editing",
+      "ok": true
+    },
+    {
+      "name": "U05 native manager play starts synchronized client playback",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 20000ms exceeded."
+  ]
+}

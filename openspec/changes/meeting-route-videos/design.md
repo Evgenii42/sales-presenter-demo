@@ -1,0 +1,7 @@
+Use existing image override records, WebM validation and manager/client playback synchronization. Immutable media/editor paths contain exact original files. The overview, public-transport opening and car opening use contain, muted playback and no loop. Remove photograph-specific HTML overlays on those maps. The road-development still is the original car clip's frame at 12 seconds, retaining the distinction between existing and projected roads.
+
+U05 offers public transport and car, including both. Remove the two duplicated introductory frames and the compulsory personal-map frame from the active flow while retaining their records. Both chains merge at the existing morning slide, then the existing way-home slide and infrastructure. Move the private morning question from U06 onto the morning slide; keep its values and downstream needs. Maps remain available in context.
+
+The latest user request continues the meeting-based correction started in the first three stages. This supersedes older decisions to retain duplicated route intros and a separate walking branch. No source video timing or map geometry is redrawn. Travel-time discrepancies are explained in manager knowledge, not silently harmonized or represented as a live route calculation.
+
+Real clip testing exposed a local development-server issue: chunked responses without byte ranges reset WebM seeking to zero. The local server now supplies Content-Length and single byte ranges with 206/416 responses. Production remains GitHub Pages; no backend or runtime player change is introduced.

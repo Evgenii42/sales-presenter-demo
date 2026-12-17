@@ -268,3 +268,4 @@ body:has(#chapters [data-story-stage="5"][aria-current="step"]) #cue-action{whit
 .manager-supplement[open]>summary{margin-bottom:8px}
 .manager-supplement #cue-action{white-space:pre-wrap;margin-top:0}
 .manager-supplement[hidden]{display:none!important}
+.scene-frame:has(>video) .frame-notes:empty,[data-scene="T02.2"] .frame-notes:empty{display:none}
