@@ -20,4 +20,8 @@ First local Gemma request found the service stopped. It was started using the ex
 
 Main advanced independently during preparation with meeting-source documentation. Thus receipt.mainUnchanged is false when compared with the initial main SHA; author-audit.json confirms that final presentation content did not change and that the author transfer wrote only Nikita's ref. No Together AI requests were made.
 
-The exact resulting document and media are also published to Nikita's existing Pages fallback path. Other author snapshots, team acceptance files and merge bases are not synchronized by this task. Public acceptance is recorded separately after publication.
+The exact resulting document and media are also published to Nikita's existing Pages fallback path. Other author snapshots, team acceptance files and merge bases are not synchronized by this task.
+
+## Public acceptance
+
+Pages publication 2f4ec923b14b62e232d7175f66511494fa7273ec deployed successfully in run 50065443162. All 50 live browser checks passed without fixtures on the existing workspace=nikitas URL: 13 visible frames, four choices and all entry variants, manager/client composition including icon metadata and arrows, combined route then stage seven. The deployed fallback JSON matches candidate exactly, and all 16 Pages media blobs match Maria's Git blobs. Both author heads remained at the reviewed source/target commits after acceptance. See live-checks.json, deployed-fallback.json and deployment.json.
