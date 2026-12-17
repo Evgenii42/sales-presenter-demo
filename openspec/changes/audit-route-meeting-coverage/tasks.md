@@ -1,0 +1,5 @@
+- [x] Verify and read both primary meeting sources.
+- [x] Capture all published route screens and freeze the reviewed revision.
+- [x] Classify explicit decisions, gaps, ambiguous passages and later user requests.
+- [x] Complete Gemma review and validate the specification.
+- [x] Publish the audit with concrete remaining work.
