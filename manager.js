@@ -644,12 +644,12 @@ function startManager(session, send) {
     return brandManagerContent.scenes[id]?.mapQuery||'инфраструктура Эко Бунино';
   }
   function showInfrastructureControls(id){
-    const box=byId('infrastructure-controls'),active=isInfrastructureStory(id);box.hidden=!active;if(!active)return;
-    const config=brandContent.infrastructure,atChoice=id===config.entry||id===config.merge,authored=hasAuthoredScreenType(id),selected=accents.get('U07')||0;
+    const active=isInfrastructureStory(id)||(edition()==='brand'&&demoProject===currentProject&&stageForScene(id)?.number===5);
+    const box=byId('infrastructure-controls');box.hidden=!active;if(!active)return;
+    const config=brandContent.infrastructure,atChoice=id===config.entry||id===config.merge,authored=hasAuthoredScreenType(id);
     byId('infrastructure-heading').hidden=byId('infrastructure-guide').hidden=authored&&id===config.entry;
     byId('infrastructure-heading').textContent=id===config.entry?'Что важно в повседневной жизни':id===config.merge?'Другие важные темы':'Выбранная история';
-    const current=config.choices.find(choice=>id.startsWith(choice.branch+'.')||choice.index===selected);
-    byId('infrastructure-guide').textContent=atChoice?'Можно выбрать несколько историй. Пройдем их по порядку, затем вернемся к общему итогу.':current?.title||'История инфраструктуры';
+    byId('infrastructure-guide').textContent=atChoice?'Можно выбрать несколько историй. Пройдем их по порядку, затем вернемся к общему итогу.':slideTitle(id,activeAuthoringDoc)||'История инфраструктуры';
     const options=byId('infrastructure-options');options.replaceChildren();options.hidden=!atChoice||authored;
     if(atChoice&&!authored)for(const choice of config.choices){const button=document.createElement('button');button.type='button';button.textContent=choice.title;button.dataset.infrastructureChoice=choice.index;button.setAttribute('aria-pressed',String(selectedChoices(config.entry).includes(choice.index)));button.onclick=()=>{if(id!==config.entry){toggleChoice(config.entry,choice.index);go(config.entry);}else toggleChoice(config.entry,choice.index);};options.append(button);}
     const gallery=byId('infrastructure-gallery'),images=brandContent.scenes[id]?.gallery||[];gallery.replaceChildren();gallery.hidden=authored||images.length<2;

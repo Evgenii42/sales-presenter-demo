@@ -9,7 +9,7 @@ The live eight-film checker repeated its failure after70successful checks at E04
 The proposed control-refresh race was rejected by the captured evidence: correct current source, rangevalue0/max20, enabled controls, readyState4 and seekingfalse before the action; time19 immediately after it. Increasing waits would hide the real defect.
 
 - `../stories-live-initial-failure-checks.json`: original failed result.
-- `../stories-live-failure-media.json`: repeated failure, both windows, buffered/seekable ranges, events and network responses.
+- `../stories-live-decode-failure-media.json`: permanent archive of the repeated decoder failure, both windows, buffered/seekable ranges, events and network responses. The generic failure filename may be replaced by later test failures.
 - `../live-seek-isolation.json`: bare video without presenter reproduces code3 via Pages, rawGitHub and local1342.
 - `../six-baseline-coldseek.json`: five other released films pass a fresh metadata-only near-end seek; E04.2 alone fails.
 

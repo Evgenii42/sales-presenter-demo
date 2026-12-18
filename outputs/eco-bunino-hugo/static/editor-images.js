@@ -149,7 +149,7 @@
   function apply(target,image,cache,sourceRef){
     const video=image?.kind==='video'||/\.webm$/i.test(image?.src||''),tag=video?'VIDEO':target.node.dataset.editorOriginalTag||'IMG';let media=target.node;
     if(media.tagName!==tag){const next=document.createElement(tag.toLowerCase());for(const attribute of media.attributes)if(!['src','controls','playsinline','preload','muted','loop','data-editor-fallback-bound'].includes(attribute.name))next.setAttribute(attribute.name,attribute.value);if(media.tagName==='VIDEO')media.pause();media.replaceWith(next);media=next;}
-    const mediaRef=sourceRef||PresenterWorkspace.mediaRef||PresenterWorkspace.ref,key=image?.src||media.dataset.editorOriginalSrc,branchSrc=image&&/^media\/editor\//.test(key)&&(video?mediaRef!=='main':sourceRef||PresenterWorkspace.ref!=='main')?'https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+mediaRef+'/'+key:null,src=image?(cache.get(key)||branchSrc||remoteSources.get(key)||key):key;
+    const mediaRef=sourceRef||PresenterWorkspace.mediaRef||PresenterWorkspace.ref,key=image?.src||media.dataset.editorOriginalSrc,branchSrc=image&&/^media\/editor\//.test(key)&&mediaRef!=='main'?'https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+mediaRef+'/'+key:null,src=image?(cache.get(key)||branchSrc||remoteSources.get(key)||key):key;
     media.dataset.editorImageTarget=target.id;if(image)media.dataset.editorMediaSrc=key;else delete media.dataset.editorMediaSrc;
     if(video){media.controls=false;media.disablePictureInPicture=true;media.playsInline=true;media.preload='metadata';media.muted=image.muted!==false;media.loop=image.loop===true;media.setAttribute('aria-label','Видео презентации');}
     media.dataset.editorMediaRef=mediaRef;

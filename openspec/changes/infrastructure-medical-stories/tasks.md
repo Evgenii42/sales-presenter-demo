@@ -8,4 +8,4 @@
 - [x] Prepare eight-film, four-branch candidate/live acceptance checker.
 - [x] Render, completely decode and inspect the two native WebM films through the parent production workflow.
 - [x] Apply approved release with before snapshot and scope receipt.
-- [ ] Execute candidate and live two-window/media/needs acceptance after actual release.
+- [x] Execute candidate and actual pre-completion live two-window/media/needs acceptance (98 live checks); complete-stage acceptance is recorded separately.
