@@ -15,7 +15,7 @@ Consolidation SHALL keep original detail records and a connected graph while ski
 - **THEN** each selected story plays in order, meets the common ending once, and the needs remain saved
 
 ### Requirement: Coherent complete stage-five baseline
-The full active stage-five history SHALL use consistent manager speech, supported place claims and matching images. Each active screen SHALL keep its main speech visible in the blue manager action block. Authored stage-five screens SHALL expose their matching infrastructure map controls. The baseline SHALL exclude deferred Wan derivatives and preserve the eight accepted video records.
+Stage-five screens SHALL use matching images, supported claims and visible primary manager speech. Former client descriptions SHALL remain in separate collapsed editable blue supplements. Authored screens SHALL expose matching map controls. The baseline SHALL preserve the eight accepted videos and exclude deferred Wan derivatives.
 
 #### Scenario: View all selected directions and continue the meeting
 - **WHEN** the manager selects all four infrastructure directions

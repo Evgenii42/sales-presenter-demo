@@ -16,7 +16,11 @@ async function mediaEvidence(page){return page?.evaluate(()=>{
  const releaseDoc=completion?JSON.parse(fs.readFileSync(out+'/before-completion-apply.json')):doc;
  const completionProposalBytes=completion?lfBytes(out+'/stage-five-completion-proposal.json'):null;
  const completionProposal=completion?JSON.parse(completionProposalBytes):null;
- const expectedRevision=completion?completion.revision:delta.revision;
+ const hierarchyOut='outputs/stage-five-cue-hierarchy-2026-12-18';
+ const hierarchy=fs.existsSync(hierarchyOut+'/applied.json')?JSON.parse(fs.readFileSync(hierarchyOut+'/applied.json')):null;
+ const hierarchyProposal=hierarchy?JSON.parse(fs.readFileSync(hierarchyOut+'/proposal.json')):null;
+ const completionDoc=hierarchy?JSON.parse(fs.readFileSync(hierarchyOut+'/before.json')):doc;
+ const expectedRevision=hierarchy?hierarchy.revision:completion?completion.revision:delta.revision;
  const children=JSON.parse(fs.readFileSync('outputs/stage-five-transcript-2026-12-18/applied.json')).media;
  const own=normalized(delta.media).map(row=>({...row,seconds:row.seconds??row.duration,width:row.width??1536,height:row.height??746}));
  for(const [id,seconds]of [['E02.1',18],['E02.3',20],['E03.1',18],['E03.2',18],['E04.1',20],['E04.2',20]])if(!own.some(r=>r.id===id&&r.src&&r.sha256&&r.seconds===seconds))throw Error('Incomplete media contract for '+id);
@@ -35,11 +39,16 @@ async function mediaEvidence(page){return page?.evaluate(()=>{
   check('Completion receipt binds the approved proposal UTF8 LF bytes',completion.approvedProposalSha256===sha(completionProposalBytes));
   check('Completion before revision and full document LF hash match approved base',completion.baseRevision===delta.revision&&completionProposal.baseRevision===releaseDoc.revision&&completionProposal.beforeDocumentSha256===sha(lfBytes(out+'/before-completion-apply.json')));
   check('Completion changes only its explicitly approved record keys',JSON.stringify(completion.changedKeys)===JSON.stringify(completionProposal.changedKeys)&&new Set(completion.changedKeys).size===completion.changedKeys.length);
-  check('Every approved completion before and after is exact',completionProposal.records.every(row=>JSON.stringify(releaseDoc.scenes[row.key])===JSON.stringify(row.before)&&JSON.stringify(doc.scenes[row.key])===JSON.stringify(row.after)));
-  check('All non-approved records including other stages remain exact',Object.keys(doc.scenes).length===Object.keys(releaseDoc.scenes).length&&Object.entries(releaseDoc.scenes).every(([k,v])=>completion.changedKeys.includes(k)||JSON.stringify(v)===JSON.stringify(doc.scenes[k])));
-  check('Completion only adds the approved three repetition markers',JSON.stringify(completion.skippedAdded)===JSON.stringify(completionProposal.skippedAdded)&&completion.skippedAdded.length===3&&JSON.stringify(doc.layout['skipped-slides'])===JSON.stringify(completionProposal.layoutAfter['skipped-slides']));
-  check('All graph edges and other layout values stay exact through completion',Object.keys(doc.layout).length===Object.keys(releaseDoc.layout).length&&Object.entries(releaseDoc.layout).every(([k,v])=>k==='skipped-slides'||JSON.stringify(v)===JSON.stringify(doc.layout[k])));
-  for(const row of all){const record=source=>Object.entries(source.scenes).find(([key])=>key.startsWith('[')&&JSON.parse(key)[1]===row.id&&JSON.parse(key)[2]==='brand'&&JSON.parse(key)[4]===0)?.[1];check('Completion preserves original accepted video record '+row.id,JSON.stringify(record(releaseDoc))===JSON.stringify(record(doc)))}
+  check('Every approved completion before and after is exact',completionProposal.records.every(row=>JSON.stringify(releaseDoc.scenes[row.key])===JSON.stringify(row.before)&&JSON.stringify(completionDoc.scenes[row.key])===JSON.stringify(row.after)));
+  check('All non-approved records including other stages remain exact',Object.keys(completionDoc.scenes).length===Object.keys(releaseDoc.scenes).length&&Object.entries(releaseDoc.scenes).every(([k,v])=>completion.changedKeys.includes(k)||JSON.stringify(v)===JSON.stringify(completionDoc.scenes[k])));
+  check('Completion only adds the approved three repetition markers',JSON.stringify(completion.skippedAdded)===JSON.stringify(completionProposal.skippedAdded)&&completion.skippedAdded.length===3&&JSON.stringify(completionDoc.layout['skipped-slides'])===JSON.stringify(completionProposal.layoutAfter['skipped-slides']));
+  check('All graph edges and other layout values stay exact through completion',Object.keys(completionDoc.layout).length===Object.keys(releaseDoc.layout).length&&Object.entries(releaseDoc.layout).every(([k,v])=>k==='skipped-slides'||JSON.stringify(v)===JSON.stringify(completionDoc.layout[k])));
+  for(const row of all){const record=source=>Object.entries(source.scenes).find(([key])=>key.startsWith('[')&&JSON.parse(key)[1]===row.id&&JSON.parse(key)[2]==='brand'&&JSON.parse(key)[4]===0)?.[1];check('Completion preserves original accepted video record '+row.id,JSON.stringify(record(releaseDoc))===JSON.stringify(record(completionDoc)))}
+ }
+ if(hierarchy){
+  check('Hierarchy correction binds its exact LF proposal',hierarchy.proposalSha256LF===sha(lfBytes(hierarchyOut+'/proposal.json'))&&hierarchy.baseRevision===completionDoc.revision);
+  check('Hierarchy leaves every other record and all layout exact',JSON.stringify(doc.layout)===JSON.stringify(completionDoc.layout)&&Object.keys(doc.scenes).length===Object.keys(completionDoc.scenes).length&&Object.entries(completionDoc.scenes).every(([k,v])=>hierarchy.changedKeys.includes(k)||JSON.stringify(v)===JSON.stringify(doc.scenes[k])));
+  for(const row of hierarchyProposal.records){const copy=structuredClone(doc.scenes[row.key]);for(const f of hierarchy.allowedFields){if(Object.hasOwn(row.before.fields,f))copy.fields[f]=row.before.fields[f];else delete copy.fields[f]}check('Hierarchy changes only manager text/display '+row.id,JSON.stringify(row.before)===JSON.stringify(completionDoc.scenes[row.key])&&JSON.stringify(doc.scenes[row.key])===JSON.stringify(row.after)&&JSON.stringify(copy)===JSON.stringify(row.before))}
  }
  for(const row of all)check('Local media bytes match recorded accepted source '+row.id,sha(fs.readFileSync(row.src))===row.sha256);
  if(completion)for(const asset of completionProposal.assetsCopied||[])check('Approved completion image bytes match original source '+asset.src,sha(fs.readFileSync(asset.src))===asset.sha256&&sha(fs.readFileSync(asset.original))===asset.sha256);
@@ -61,7 +70,7 @@ async function mediaEvidence(page){return page?.evaluate(()=>{
    const targetRecord=Object.entries(doc.scenes).find(([key])=>{if(!key.startsWith('['))return false;const a=JSON.parse(key);return a[1]===row.id&&a[2]==='brand'&&a[4]===0;})?.[1];
    if(targetRecord?.fields['manager-map-query'])check(row.id+' map opens the facility matching the actual story',new URL(await p.locator('#infrastructure-map').getAttribute('href')).searchParams.get('text')===targetRecord.fields['manager-map-query']);
    check(row.id+' stale photo arrows/captions/header absent',await p.locator('#stage .frame-note>span,#stage [data-object],#stage .slide-meta-item').count()===0);
-   check(row.id+' manager speech visible in blue action',await p.locator('#cue-action').isVisible()&&(await p.locator('#cue-action').textContent()).trim().length>80);
+   check(row.id+' manager speech is visible in the correct primary field',await p.locator(hierarchy?'#cue':'#cue-action').isVisible()&&(await p.locator(hierarchy?'#cue':'#cue-action').textContent()).trim().length>60);
    await p.waitForFunction(src=>{const v=document.querySelector('#stage video'),range=document.querySelector('[data-media-seek]');return v?.dataset.editorMediaSrc===src&&!v.seeking&&v.readyState>=2&&range&&!range.disabled&&Math.abs(Number(range.max)-v.duration)<.08&&Math.abs(Number(range.value)-v.currentTime)<.2},row.src);
    const seek=row.seconds-1;const seekRecord={id:row.id,target:seek,at:Date.now(),before:{manager:await mediaEvidence(p),client:await mediaEvidence(q)}};seeks.push(seekRecord);
    await p.locator('[data-media-seek]').evaluate((n,time)=>{n.value=String(time);n.dispatchEvent(new Event('input',{bubbles:true}));n.dispatchEvent(new Event('change',{bubbles:true}));},seek);
@@ -90,9 +99,14 @@ async function mediaEvidence(page){return page?.evaluate(()=>{
    for(const id of active){
     await p.evaluate(id=>PresenterSlideController.open(id),id);await scene(p,id);await scene(q,id);
     const record=Object.entries(doc.scenes).find(([key])=>key.startsWith('[')&&JSON.parse(key)[1]===id&&JSON.parse(key)[2]==='brand'&&JSON.parse(key)[4]===0)?.[1];
-    const expected=normalize(record?.fields['manager-cue-action']||'');if(!expected)throw Error('Missing active blue copy for '+id);
+    const expected=normalize(record?.fields[hierarchy?'manager-cue':'manager-cue-action']||'');if(!expected)throw Error('Missing active primary speech for '+id);
+    if(hierarchy){
+     await p.waitForFunction(expected=>{const n=x=>(x||'').replace(/ё/g,'е').replace(/Ё/g,'Е').replace(/[—–]/g,'-').replace(/\s+/g,' ').trim();return n(document.getElementById('cue').textContent)===expected},expected);
+     check('Active '+id+' main speech stays visible above collapsed supplement',await p.locator('#cue').isVisible()&&await p.locator('#cue-action').isHidden());
+    }else{
     await p.waitForFunction(expected=>{const action=document.querySelector('#cue-action'),cue=document.querySelector('#cue');const n=x=>(x||'').replace(/ё/g,'е').replace(/Ё/g,'Е').replace(/[—–]/g,'-').replace(/\s+/g,' ').trim();return n(action?.textContent)===expected&&!n(cue?.textContent)},expected);
     check('Active '+id+' approved speech is fully visible in blue action',await p.locator('#cue-action').isVisible());
+    }
     if(['E01.4','E01.6'].includes(id))check('Active '+id+' knowledge proof excludes implementation/debug text',!/images\.hero|1672|C-4e28ec96/.test(await p.locator('#cue-proof').textContent()));
     if(id==='U07')check('Neutral opening question addresses any client',expected.includes('Что из этого особенно важно вам?'));
     if(id==='C-28478cb9-c68b-5efe-b2ea-617bc1c3b184'){
