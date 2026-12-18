@@ -6,7 +6,7 @@
 - [x] Verify complete candidate playback, branching, preserved needs and exact approved scope (133 checks).
 - [x] Verify all20 active map panels and current slide labels, including exit to stages six and one (41 checks).
 - [x] Verify legacy infrastructure (124 checks), image editing/publication (27 checks), and main/author/pinned media source selection.
-- [ ] Publish and record live acceptance.
+- [x] Publish and record actual Pages acceptance:143 full-story/media checks and42 current-guide/map-control checks, no errors; revision218e3cda-96eb-4aa9-90ae-c085d7348d04.
 
 ## Deferred experiment
 
