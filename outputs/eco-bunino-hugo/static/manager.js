@@ -417,7 +417,7 @@ function startManager(session, send) {
   byId('needs-transport').hidden=true;byId('needs-transport').previousElementSibling.hidden=true;
   function updateNeedsRanges(){byId("needs-area-value").textContent=`от 14 до ${byId("needs-area").value} м²`;byId("needs-floor-value").textContent=byId("needs-floor").value==="0"?"не важно":`до ${byId("needs-floor").value}`;}
   function openNeedsDialog(){
-    resettingNeeds=false;syncChoiceNeeds();byId('needs-story-selections').open=false;
+    resettingNeeds=false;cleanReviewedTransportNeeds();syncChoiceNeeds();byId('needs-story-selections').open=false;
     for(const[key,source]of Object.entries(needsBindings))byId("needs-"+key).value=get(source);
     for(const key of extraFields)byId("needs-"+key).value=needsExtra[key]??({property:"flat",region:"Москва и Московская область",area:"150",floor:"0"}[key]||"");
     const topics=new Set([...additionalNeeds,...meetingTopics(),get("lead-topic")].filter(topic=>!autofillBlockedTopics.has(topic)));
@@ -1552,11 +1552,27 @@ function startManager(session, send) {
       purpose==='self'&&children&&({yes:'С детьми',no:'Без детей'})[children],
       ...criteriaFor({...meetingRequest(),topic:get('lead-topic')}),...additionalNeeds,...explicitChoiceLabels(),...travelChoices.map(v=>({mt:'Общественный транспорт',auto:'На машине',pd:'Пешком'})[v])].map(value=>intakeTopics[value]?.label||value).filter(Boolean);
     if(get('work')==='yes')labels.push('Место для работы дома');
-    box.replaceChildren(...[...new Set(labels)].map(text=>{const chip=document.createElement('span');chip.className='known-need';chip.textContent=text;return chip;}));
+    const displayed=reviewedTransportNeeds()?labels.filter(label=>!['Дорога до важных мест','Поездки на машине','Время ежедневной дороги','Пешком'].includes(label)).map(label=>label==='На машине'?'Личный автомобиль':label==='На метро'?'Общественный транспорт':label):labels;
+    box.replaceChildren(...[...new Set(displayed)].map(text=>{const chip=document.createElement('span');chip.className='known-need';chip.textContent=text;return chip;}));
     byId('known-needs-empty').hidden=true;
     byId('known-needs-empty').textContent=isInfrastructureStory(currentScene)?'Если нужная тема еще неизвестна, уточните ее одним вопросом. Известные потребности подтверждаем в разговоре.':'Потребности пока не уточнены. Можно продолжить общий обзор или уточнить запрос.';
   }
   let activeAuthoringDoc={scenes:{}};
+  function reviewedTransportNeeds(){return activeAuthoringDoc.scenes?.['$screen:U05']?.fields['route-review']==='v1';}
+  function cleanReviewedTransportNeeds(){
+    const reviewed=reviewedTransportNeeds();
+    for(const input of needsDialog.querySelectorAll('input[name="topics"],input[name="travel-modes"]')){
+      const obsolete=input.name==='topics'?['commute','parking'].includes(input.value):input.value==='pd';
+      if(obsolete){input.closest('label').hidden=reviewed;if(reviewed)input.checked=false;}
+    }
+    for(const option of byId('needs-topic').options)if(['commute','parking'].includes(option.value))option.hidden=reviewed;
+    if(!reviewed)return;
+    travelChoices=travelChoices.filter(mode=>['mt','auto'].includes(mode));
+    if(get('lead-transport')==='pd')byId('lead-transport').value='';
+    for(const topic of ['commute','parking'])additionalNeeds.delete(topic);
+    if(['commute','parking'].includes(get('lead-topic')))byId('lead-topic').value='';
+    const key=sceneKey('U05'),chosen=multipleChoices.get(key);if(chosen)multipleChoices.set(key,chosen.filter(n=>[1,2].includes(n)));
+  }
   let choiceCatalogSignature='',choiceCatalogCache=[],choiceNeedsReady=false;
   function meetingChoiceGroups(){
     const signature=JSON.stringify([activeAuthoringDoc,storyStages.map(s=>s.scenes)]);
@@ -1656,7 +1672,7 @@ function startManager(session, send) {
   }
   window.PresenterMeetingUI={refresh:refreshMeetingUI};
   function showAuthoredNeeds(doc){
-    activeAuthoringDoc=doc;syncChoiceNeeds();
+    activeAuthoringDoc=doc;cleanReviewedTransportNeeds();syncChoiceNeeds();
     const custom=Boolean(publicStory.scenes[currentScene]?.custom),authored=hasAuthoredScreenType(currentScene),controlled=custom||authored;
     const definition=doc.scenes?.[(custom?'$slide:':'$screen:')+currentScene]?.fields||{},mode=definition.needsMode||'common';
     byId('needs-card').dataset.needsMode=custom?mode:'common';

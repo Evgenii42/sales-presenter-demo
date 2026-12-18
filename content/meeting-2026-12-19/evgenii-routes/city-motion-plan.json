@@ -1,0 +1,448 @@
+{
+  "width": 1536,
+  "height": 746,
+  "fps": 25,
+  "frames": 750,
+  "seconds": 30,
+  "transitionFrames": 8,
+  "scenes": [
+    {
+      "id": "city",
+      "title": "На учебу, работу и встречи",
+      "start": 0,
+      "frames": 100,
+      "base": "content/meeting-2026-12-19/evgenii-routes/layers/city-clean-base-verified.png",
+      "photos": [
+        {
+          "id": "mgu",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/city-mgu.png",
+          "pivot": [
+            0.08658854166666667,
+            0.6407506702412868
+          ],
+          "start": 0,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "rudn",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/city-rudn.png",
+          "pivot": [
+            0.404296875,
+            0.6407506702412868
+          ],
+          "start": 2,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "kremlin",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/city-kremlin.png",
+          "pivot": [
+            0.7220052083333334,
+            0.6407506702412868
+          ],
+          "start": 4,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "vdnh",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/city-vdnh.png",
+          "pivot": [
+            0.08658854166666667,
+            0.28686327077747986
+          ],
+          "start": 6,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "city",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/city-city.png",
+          "pivot": [
+            0.404296875,
+            0.28686327077747986
+          ],
+          "start": 8,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "gallery",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/city-gallery.png",
+          "pivot": [
+            0.7220052083333334,
+            0.28686327077747986
+          ],
+          "start": 8,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        }
+      ]
+    },
+    {
+      "id": "stadiums",
+      "title": "Вечер, который хочется провести на матче",
+      "start": 100,
+      "frames": 125,
+      "base": "content/meeting-2026-12-19/evgenii-routes/layers/stadiums-clean-base-verified.png",
+      "photos": [
+        {
+          "id": "luzhniki",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stadiums-luzhniki.png",
+          "pivot": [
+            0.08658854166666667,
+            0.6407506702412868
+          ],
+          "start": 100,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "spartak",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stadiums-spartak.png",
+          "pivot": [
+            0.404296875,
+            0.6407506702412868
+          ],
+          "start": 102,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "dynamo",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stadiums-dynamo.png",
+          "pivot": [
+            0.7220052083333334,
+            0.6407506702412868
+          ],
+          "start": 104,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "cska",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stadiums-cska.png",
+          "pivot": [
+            0.08658854166666667,
+            0.28686327077747986
+          ],
+          "start": 106,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "lokomotiv",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stadiums-lokomotiv.png",
+          "pivot": [
+            0.404296875,
+            0.28686327077747986
+          ],
+          "start": 108,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "torpedo",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stadiums-torpedo.png",
+          "pivot": [
+            0.7220052083333334,
+            0.28686327077747986
+          ],
+          "start": 108,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        }
+      ]
+    },
+    {
+      "id": "airports",
+      "title": "В отпуск или навстречу близким",
+      "start": 225,
+      "frames": 150,
+      "base": "content/meeting-2026-12-19/evgenii-routes/layers/airports-clean-base-verified.png",
+      "photos": [
+        {
+          "id": "vnukovo",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/airports-vnukovo.png",
+          "pivot": [
+            0.08658854166666667,
+            0.6407506702412868
+          ],
+          "start": 225,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "sheremetyevo",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/airports-sheremetyevo.png",
+          "pivot": [
+            0.5638020833333334,
+            0.6407506702412868
+          ],
+          "start": 227,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "domodedovo",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/airports-domodedovo.png",
+          "pivot": [
+            0.08658854166666667,
+            0.28686327077747986
+          ],
+          "start": 229,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "zhukovsky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/airports-zhukovsky.png",
+          "pivot": [
+            0.5638020833333334,
+            0.28686327077747986
+          ],
+          "start": 231,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        }
+      ]
+    },
+    {
+      "id": "stations-a",
+      "title": "К родным или в другой город",
+      "start": 375,
+      "frames": 100,
+      "base": "content/meeting-2026-12-19/evgenii-routes/layers/stations-a-clean-base-verified.png",
+      "photos": [
+        {
+          "id": "leningradsky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stations-a-leningradsky.png",
+          "pivot": [
+            0.1181640625,
+            0.6045576407506703
+          ],
+          "start": 375,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "yaroslavsky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stations-a-yaroslavsky.png",
+          "pivot": [
+            0.3089192708333333,
+            0.6045576407506703
+          ],
+          "start": 377,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "kazansky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stations-a-kazansky.png",
+          "pivot": [
+            0.4996744791666667,
+            0.6045576407506703
+          ],
+          "start": 379,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "kievsky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stations-a-kievsky.png",
+          "pivot": [
+            0.6904296875,
+            0.6045576407506703
+          ],
+          "start": 381,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "belorussky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stations-a-belorussky.png",
+          "pivot": [
+            0.8811848958333334,
+            0.6045576407506703
+          ],
+          "start": 383,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        }
+      ]
+    },
+    {
+      "id": "stations-b",
+      "title": "Когда у поездки свой повод",
+      "start": 475,
+      "frames": 100,
+      "base": "content/meeting-2026-12-19/evgenii-routes/layers/stations-b-clean-base-verified.png",
+      "photos": [
+        {
+          "id": "paveletsky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stations-b-paveletsky.png",
+          "pivot": [
+            0.1181640625,
+            0.6045576407506703
+          ],
+          "start": 475,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "kursky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stations-b-kursky.png",
+          "pivot": [
+            0.3089192708333333,
+            0.6045576407506703
+          ],
+          "start": 477,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "rizhsky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stations-b-rizhsky.png",
+          "pivot": [
+            0.4996744791666667,
+            0.6045576407506703
+          ],
+          "start": 479,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "savyolovsky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stations-b-savyolovsky.png",
+          "pivot": [
+            0.6904296875,
+            0.6045576407506703
+          ],
+          "start": 481,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "vostochny",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/stations-b-vostochny.png",
+          "pivot": [
+            0.8811848958333334,
+            0.6045576407506703
+          ],
+          "start": 483,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        }
+      ]
+    },
+    {
+      "id": "personal",
+      "title": "А куда ездите вы?",
+      "start": 575,
+      "frames": 175,
+      "base": "content/meeting-2026-12-19/evgenii-routes/layers/personal-clean-base-verified.png",
+      "photos": [
+        {
+          "id": "kremlin",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/personal-kremlin.png",
+          "pivot": [
+            0.08658854166666667,
+            0.6407506702412868
+          ],
+          "start": 575,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "vdnh",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/personal-vdnh.png",
+          "pivot": [
+            0.404296875,
+            0.6407506702412868
+          ],
+          "start": 577,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "luzhniki",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/personal-luzhniki.png",
+          "pivot": [
+            0.7220052083333334,
+            0.6407506702412868
+          ],
+          "start": 579,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "rudn",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/personal-rudn.png",
+          "pivot": [
+            0.08658854166666667,
+            0.28686327077747986
+          ],
+          "start": 581,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "vnukovo",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/personal-vnukovo.png",
+          "pivot": [
+            0.404296875,
+            0.28686327077747986
+          ],
+          "start": 583,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        },
+        {
+          "id": "kazansky",
+          "path": "content/meeting-2026-12-19/evgenii-routes/layers/personal-kazansky.png",
+          "pivot": [
+            0.7220052083333334,
+            0.28686327077747986
+          ],
+          "start": 583,
+          "fadeFrames": 6,
+          "zoomFrom": 1,
+          "zoomTo": 1.035
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "points": {
+    "project": [
+      55.544995,
+      37.456218
+    ],
+    "sosenki": [
+      55.551944,
+      37.431389
+    ],
+    "novomoskovskaya": [
+      55.560094,
+      37.469807
+    ],
+    "novatorskaya": [
+      55.671667,
+      37.521667
+    ],
+    "zil": [
+      55.696944,
+      37.645
+    ],
+    "troitsk": [
+      55.483889,
+      37.305278
+    ]
+  },
+  "lineChecks": [
+    {
+      "sourceId": "8",
+      "name": "Калининская",
+      "stations": 8,
+      "closed": false
+    },
+    {
+      "sourceId": "2",
+      "name": "Замоскворецкая",
+      "stations": 24,
+      "closed": false
+    },
+    {
+      "sourceId": "6",
+      "name": "Калужско-Рижская",
+      "stations": 24,
+      "closed": false
+    },
+    {
+      "sourceId": "1",
+      "name": "Сокольническая",
+      "stations": 27,
+      "closed": false
+    },
+    {
+      "sourceId": "3",
+      "name": "Арбатско-Покровская",
+      "stations": 22,
+      "closed": false
+    },
+    {
+      "sourceId": "4",
+      "name": "Филевская",
+      "stations": 13,
+      "closed": false
+    },
+    {
+      "sourceId": "9",
+      "name": "Серпуховско-Тимирязевская",
+      "stations": 25,
+      "closed": false
+    },
+    {
+      "sourceId": "7",
+      "name": "Таганско-Краснопресненская",
+      "stations": 23,
+      "closed": false
+    },
+    {
+      "sourceId": "5",
+      "name": "Кольцевая",
+      "stations": 12,
+      "closed": true
+    },
+    {
+      "sourceId": "10",
+      "name": "Люблинско-Дмитровская",
+      "stations": 26,
+      "closed": false
+    },
+    {
+      "sourceId": "12",
+      "name": "Бутовская",
+      "stations": 7,
+      "closed": false
+    },
+    {
+      "sourceId": "133",
+      "name": "Солнцевская",
+      "stations": 14,
+      "closed": false
+    },
+    {
+      "sourceId": "95",
+      "name": "МЦК",
+      "stations": 29,
+      "closed": true
+    },
+    {
+      "sourceId": "97",
+      "name": "Большая кольцевая линия",
+      "stations": 29,
+      "closed": true
+    },
+    {
+      "sourceId": "98",
+      "name": "Некрасовская",
+      "stations": 8,
+      "closed": false
+    },
+    {
+      "sourceId": "137",
+      "name": "Троицкая",
+      "stations": 11,
+      "closed": false
+    },
+    {
+      "sourceId": "171",
+      "name": " Рублёво-Архангельская",
+      "stations": 5,
+      "closed": false
+    }
+  ],
+  "basemap": "https://www.openstreetmap.org/copyright",
+  "sources": [
+    "https://api.hh.ru/metro/1",
+    "https://transport.mos.ru/mostrans/all_news/132122",
+    "https://transport.mos.ru/mostrans/all_news/129069",
+    "https://ru.wikipedia.org/wiki/Сосенки_(станция_метро)",
+    "https://urbanplaces.su/ru_moskva/moskva/card-70000001069185168-eko-bunino"
+  ],
+  "scope": "Geographic orientation only, not tunnel geometry, walking itinerary or guaranteed entrance. HH legacy Kakhovskaya and MCD excluded; Nekrasovskaya topology and Filyovskaya branch normalized. Future segment is dashed."
+}
