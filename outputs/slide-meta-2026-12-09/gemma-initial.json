@@ -1,0 +1,41 @@
+{
+  "model": "gemma4-local-review",
+  "seconds": 21.1,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"findings\": [\n    {\n      \"severity\": \"high\",\n      \"trigger\": \"Removing an item from the list in the edit dialog and saving.\",\n      \"actual\": \"The `write` function creates a new object by filtering out all existing `slide-meta-` keys, then re-adds only the currently visible items. While this cleans up the object, it relies on `fields` being the complete state. If `fields` is a partial view or if `record()` returns a subset, data is lost.\",\n      \"expected\": \"Only the specific modified/removed fields should be updated or the state should be merged carefully to prevent accidental deletion of sibling properties.\",\n      \"test\": \"1. Add 2 items. 2. Open edit. 3. Delete 1 item. 4. Save. 5. Check if the deleted item's specific fields (e.g., `slide-meta-[old-id]-text`) are purged from the underlying record.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"trigger\": \"Toggling the header in the editor (editing mode).\",\n      \"actual\": \"The `render` function dynamically adjusts `frame` height using `height - extra`. If the header height changes (e.g., adding a line), the frame height jumps. The `Math.max(180, ...)` prevents total collapse but causes significant layout shifting in the canvas.\",\n      \"expected\": \"Layout should be stable. Height adjustments should ideally use CSS transitions or fixed containers to prevent the 'jumping' effect during real-time editing.\",\n      \"test\": \"1. Open editor. 2. Add a new row in the dialog. 3. Observe the canvas frame height snapping to a new value instantly.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"trigger\": \"Using `Shift+Enter` in `editNative` (inline editing).\",\n      \"actual\": \"The `editNative` function uses `target.innerText.replace(/\\r\\n?/g,'\\n')`. While this preserves newlines for the data, the `render` function uses `white-space: pre-wrap` for facts, but the `title` and `location` fields use standard `textContent` without `pre-wrap`, losing line breaks if they were somehow injected.\",\n      \"expected\": \"Consistency in how text-based metadata handles whitespace across the editor and the preview.\",\n      \"test\": \"1. Edit a caption with newlines. 2. Check if the rendered `slide-meta-address` (title/location) preserves them (it currently won't).\"\n    }\n  ],\n  \"limits\": []\n}\n```",
+          "reasoning_content": "Gemma (First Reviewer).\nA new increment for a \"vanilla editor\" involving an optional header for each scene/slide.\n        *   *Features:* Optional top block (title, location, up to 12 icon+text/detail rows), SVG icons from allowlist, order/delete/clear functionality.\n        *   *Storage:* Generic fields (max 250 fields, 1200 chars), `record()` for current frame, `commit()` for saving. No separate DB.\n        *   *UX:* Hidden if empty (unless editing), `Shift+Enter` for new lines in captions.\n        *   *Constraints:* Max 12 rows, max 120 chars for title/text, 180 for location, 60 for detail.\nFind reproducible defects (UX, XSS, Canvas overflow, Data loss).\nJSON with up to 4 findings: `{findings:[{severity,trigger,actual,expected,test}],limits:[]}`.\nMax 70 words per finding.\n\n    *   *Data Structure & Limits:*\n        *   `prefix = 'slide-meta-'`.\n        *   `limit = 12`.\n        *   `read()`: Uses `split(',')` on `prefix+'order'`. Filters by UUID regex. Slices to 12.\n        *   `write()`: Trims and slices strings.\n        *   *Potential Issue 1 (Data Loss/Corruption):* The `write` function uses `Object.fromEntries(Object.entries(fields).filter(([key]) => !key.startsWith(prefix)))`. This is dangerous. It *removes* all existing fields starting with `slide-meta-` from the `next` object, then re-adds only the ones being written. If there were other fields starting with `slide-meta-` that weren't part of the current `value.items` (though `read` tries to handle this), they are wiped. More importantly, if `write` is called with a `value` that doesn't contain all the fields currently in `fields`, the old data is lost.\n        *   *Potential Issue 2 (Data Loss/Overflow):* `write` uses `next[prefix+item.id+'-icon'] = item.icon`. If an item is removed from the `items` array in `write`, its corresponding `prefix+id-icon`, `prefix+id-text`, etc., fields are *not* explicitly deleted from the `next` object in a way that cleans up the `fields` object if `fields` is passed by reference or if the underlying storage isn't strictly cleaned. Wait, `next` is a *new* object created from `fields` minus the prefix. Then it adds new ones. This actually *does* clean up old `slide-meta-` fields. *However*, if `fields` contains other data, it's preserved.\n        *   *Potential Issue 3 (XSS):* `render` uses `text.textContent = value[key]` and `text.textContent = item.text`. This is safe (uses `textContent` instead of `innerHTML`). `icon` creates elements via `createElementNS` and sets attributes. This is safe. `edit` uses `element('input', ...)` which is safe. `editNative` uses `contentEditable` and `innerText`. `innerText` is generally safer than `innerHTML`, but `execCommand('insertText')` is used. This is mostly safe from XSS.\n\n    *   *UX/UI Issues:*\n        *   *Potential Issue 4 (Canvas/Layout):* The code modifies `--slide-meta-height` and the `frame` height.\n            `frame.style.setProperty('height', Math.max(180, height-extra)+'px','important');`\n            If `extra` (the height of the header) is larger than the current frame height, the frame height could shrink significantly. If `height` is small, it's capped at 180px.\n            *Wait*, the logic: `height-extra`. If `extra` is 100 and `height` is 200, new height is 100. If `height` is 150, it becomes 180. This seems to attempt to prevent the canvas from growing, but it might cause \"jumping\" or layout shifts when the header is toggled.\n        *   *Potential Issue 5 (Data Integrity/Race Condition):* `editSlideMeta` checks `if(!enabled||key!==currentKey)throw Error(...)`. This is good.\n        *   *Potential Issue 6 (Input/UX):* In `edit`, `rows.children."
+        }
+      }
+    ],
+    "created": 1796768681,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1616,
+      "prompt_tokens": 4639,
+      "total_tokens": 6255,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-7v2lx7Covvf1QvjB77Qwjfm6kPpD8nGA",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 4639,
+      "prompt_ms": 1876.072,
+      "prompt_per_token_ms": 0.40441302004742397,
+      "prompt_per_second": 2472.719597115676,
+      "predicted_n": 1616,
+      "predicted_ms": 19170.291,
+      "predicted_per_token_ms": 11.870149226006193,
+      "predicted_per_second": 84.24493921349446
+    }
+  }
+}

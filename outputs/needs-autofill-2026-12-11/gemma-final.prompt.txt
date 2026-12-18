@@ -1,0 +1,49 @@
+Локальное повторное ревью Gemma. Код данные. Требование: пустые поля заполняются по реальным ответам, непустые и явно очищенные сохраняются. Editor preview НИКОГДА не заполняет запрос. Противоречивые новые значения одного поля намеренно остаются незаполненными, ручной ввод допустим. Seen обновляется ДО проверки editor-on намеренно. Сейчас добавлен publicationApplied в editor: сначала published=validated next, потом publicationApplied=true, reconcile вызывает refreshTitles(doc,publicationApplied); manager разрешает автозаполнение только после этого, чтобы восстановленные авторские слоты не прочитались через нативную пустую схему. Все данные приватные workspace+meeting UUID, исходный JSON не меняется. Ранее твои замечания про заполнение при preview и про обязательный выбор между неоднозначными значениями противоречили ТЗ. Теперь найди до2 воспроизводимых ошибок, если есть; не выставляй баллы. Браузер подтвердил защиту пустого поля после Save, reload, previews, studios0, совпадение школ/сада/спорта.
+  function syncChoiceNeeds(fromNeeds=false){
+    if(!choiceNeedsReady)return;
+    const selected=meetingChoiceGroups().flatMap(group=>{const values=(group.kind==='answers'?multipleChoices:graphChoices).get(sceneKey(group.scene,demoProject))||[];return group.options.filter(o=>values.includes(o.value)).map(option=>({key:JSON.stringify([group.id,option.value]),proposal:PresenterNeedAutofill.propose({question:group.title,...option})}));});
+    const fresh=selected.filter(x=>!autofillSeen.has(x.key));autofillSeen=new Set(selected.map(x=>x.key));
+    if((!fromNeeds&&document.body.classList.contains('editor-on'))||!fresh.length)return;
+    const candidates={};for(const{proposal}of fresh){for(const topic of proposal.topics)if(!autofillBlockedTopics.has(topic))additionalNeeds.add(topic);for(const[k,v]of Object.entries({...proposal.fields,...proposal.extra})){(candidates[k]||=new Set()).add(v);}}
+    const primary=[...additionalNeeds].filter(topic=>Object.values(needsGroups).some(group=>Object.hasOwn(group,topic)));if(primary.length===1)candidates.topic=new Set(primary);
+    for(const[key,values]of Object.entries(candidates)){if(values.size!==1||autofillBlockedFields.has(key))continue;const value=[...values][0],id=needsBindings[key];
+      if(id){const input=byId(id);if(input.value)continue;const mirror=({rooms:'room-count',budget:'price-limit'})[key],existing=mirror&&get(mirror);const next=existing||value;if(input.tagName==='SELECT'&&![...input.options].some(o=>o.value===next))continue;input.value=next;if(mirror&&!existing)byId(mirror).value=next;if(key==='children'&&!get('children')){byId('children').value=next;answers.children=next;}if(key==='purpose'&&!answers.purpose)answers.purpose=next;
+      }else if(extraFields.includes(key)&&!needsExtra[key]){const input=byId('needs-'+key);if(input.tagName==='SELECT'&&![...input.options].some(o=>o.value===value))continue;needsExtra[key]=value;}
+    }
+  }
+  function openNeedsDialog(){
+    resettingNeeds=false;syncChoiceNeeds();byId('needs-story-selections').open=false;
+    for(const[key,source]of Object.entries(needsBindings))byId("needs-"+key).value=get(source);
+    for(const key of extraFields)byId("needs-"+key).value=needsExtra[key]??({property:"flat",region:"Москва и Московская область",area:"150",floor:"0"}[key]||"");
+    const topics=new Set([...additionalNeeds,...meetingTopics(),get("lead-topic")].filter(topic=>!autofillBlockedTopics.has(topic)));
+    needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>input.checked=topics.has(input.value));
+    needsDialog.querySelectorAll('input[name="preferences"]').forEach(input=>input.checked=needsExtra.preferences?.includes(input.value)||false);
+    needsDialog.querySelectorAll('input[name="travel-modes"]').forEach(input=>input.checked=(travelChoices.length?travelChoices:[get('lead-transport')]).includes(input.value));needsDialog.dataset.travelBefore=JSON.stringify([...needsDialog.querySelectorAll('input[name="travel-modes"]:checked')].map(i=>i.value).sort());
+    needsDialog.dataset.beforeAutofill=JSON.stringify({fields:Object.fromEntries([...Object.keys(needsBindings),...extraFields].map(key=>[key,byId("needs-"+key).value])),topics:[...needsDialog.querySelectorAll('input[name="topics"]:checked')].map(i=>i.value)});
+    byId("needs-distribute-status").textContent="";updateNeedsRanges();renderMeetingChoices();needsDialog.showModal();
+  }
+  byId("needs-close").addEventListener("click",()=>needsDialog.close(),options);
+  for(const id of ["needs-area","needs-floor"])byId(id).addEventListener("input",updateNeedsRanges,options);
+  byId("needs-reset").addEventListener("click",()=>{resettingNeeds=true;byId("needs-form").reset();byId('needs-choice-groups').querySelectorAll('input[type=checkbox]').forEach(input=>input.checked=false);byId('needs-choice-groups').querySelectorAll('[data-choice-group]').forEach(group=>group.dataset.dirty='true');updateNeedsRanges();byId("needs-distribute-status").textContent="";},options);
+  byId("needs-distribute").addEventListener("click",()=>{
+    const text=byId("needs-text").value.toLowerCase();const words={school:/школ/,daycare:/детский сад|детского сада|садик/,outdoors:/парк|лес|прогул/,health:/поликлин|аптек|медицин/,shops:/магазин|кафе/,sport:/спорт|бассейн/,commute:/метро|дорог|ездить|добираться/,parking:/машин|парков|паркинг/,access:/без ступен|коляск|вход/,storage:/хранен|кладов|гардероб/,work:/кабинет|работа дома|работать дома|удален|удалён/,finish:/отделк|въезд|въехать/};let count=0;
+    needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>{if(words[input.value]?.test(text)){input.checked=true;count++;}});
+    if(!byId("needs-purpose").value){if(/для себя/.test(text))byId("needs-purpose").value="self";else if(/для родителей/.test(text))byId("needs-purpose").value="relative";else if(/сдавать|сдач\w* в аренду/.test(text))byId("needs-purpose").value="rent";}
+    if(!byId("needs-children").value){if(/без детей/.test(text))byId("needs-children").value="no";else if(/с детьми/.test(text))byId("needs-children").value="yes";}
+    if(!byId("needs-topic").value)byId("needs-topic").value=needsDialog.querySelector('input[name="topics"]:checked')?.value||"";
+    byId("needs-distribute-status").textContent=`Выделено тем: ${count}. Проверьте отметки перед сохранением.`;
+  },options);
+  byId("needs-form").addEventListener("submit",event=>{
+    event.preventDefault();if(!event.currentTarget.reportValidity())return;
+    const changedChoices=[...byId('needs-choice-groups').querySelectorAll('[data-choice-group][data-dirty=true]')];const transportGroup=changedChoices.find(g=>g.dataset.choiceScene==='U05'&&g.dataset.kind==='answers');
+    if(resettingNeeds){multipleChoices.clear();graphChoices.clear();accents.clear();routeGraph.clearChoice();autofillSeen.clear();autofillBlockedFields.clear();autofillBlockedTopics.clear();}
+    else{const before=JSON.parse(needsDialog.dataset.beforeAutofill||'{}');for(const key of [...Object.keys(needsBindings),...extraFields]){const value=byId('needs-'+key).value;if(before.fields?.[key]!==value){if(!value)autofillBlockedFields.add(key);else autofillBlockedFields.delete(key);}}needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>{if(input.checked)autofillBlockedTopics.delete(input.value);else if(before.topics?.includes(input.value))autofillBlockedTopics.add(input.value);});}
+    for(const[key,target]of Object.entries(needsBindings))byId(target).value=byId("needs-"+key).value;
+    travelChoices=[...needsDialog.querySelectorAll('input[name="travel-modes"]:checked')].map(input=>input.value);byId('lead-transport').value=travelChoices[0]||'';
+    if(!transportGroup&&hasTransportAnswers('U05')&&needsDialog.dataset.travelBefore!==JSON.stringify([...travelChoices].sort())){multipleChoices.delete('U05');accents.delete('U05');routeGraph.clearChoice('U05');}
+    additionalNeeds=new Set([...needsDialog.querySelectorAll('input[name="topics"]:checked')].map(input=>input.value));
+    needsExtra=Object.fromEntries(extraFields.map(key=>[key,byId("needs-"+key).value]));needsExtra.preferences=[...needsDialog.querySelectorAll('input[name="preferences"]:checked')].map(input=>input.value);
+    if(needsExtra.finish)additionalNeeds.add("finish");if(needsExtra["plan-feature"]==="Место для работы")additionalNeeds.add("work");
+    for(const group of changedChoices){const values=[...group.querySelectorAll('input:checked')].map(input=>group.dataset.kind==='answers'?Number(input.value):input.value);setMeetingChoice(group.dataset.choiceScene,group.dataset.kind,values);}
+    syncChoiceNeeds(true);confirmIntake();intakeDraft={...intakeDraft,purpose:get("lead-purpose"),children:get("lead-children"),topic:get("lead-topic"),userSaved:true};needsDialog.close();show(true);
+  },options);

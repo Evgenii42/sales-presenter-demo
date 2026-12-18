@@ -1,0 +1,6 @@
+- [x] Freeze completed clips, current document and scope boundaries.
+- [x] Verify factual sources and review the storyboard with Gemma.
+- [x] Produce the agreed general film and future schematic in a separate Resolve project through MCP.
+- [x] Replace only the agreed stage-four scenes and address question.
+- [x] Check decoding, visual readability, playback and preservation; validate OpenSpec.
+- [x] Publish and verify the actual Pages presentation.

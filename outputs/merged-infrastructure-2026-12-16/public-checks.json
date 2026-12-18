@@ -1,0 +1,679 @@
+{
+  "live": true,
+  "flowOnly": false,
+  "checks": [
+    {
+      "name": "Four authored priorities",
+      "ok": true
+    },
+    {
+      "name": "Selected subset 15",
+      "ok": true
+    },
+    {
+      "name": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E01.1 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E01.1 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E01.1 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E01.1 keeps arrows",
+      "ok": true
+    },
+    {
+      "name": "E01.1 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E01.1 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E01.2 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E01.2 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E01.2 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E01.2 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E01.2 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E01.3 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E01.3 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E01.3 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E01.3 keeps arrows",
+      "ok": true
+    },
+    {
+      "name": "E01.3 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E01.3 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "C-2f02afe5-ab06-495c-b426-e67fdc190aa3 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "C-2f02afe5-ab06-495c-b426-e67fdc190aa3 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "C-2f02afe5-ab06-495c-b426-e67fdc190aa3 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "C-2f02afe5-ab06-495c-b426-e67fdc190aa3 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "C-2f02afe5-ab06-495c-b426-e67fdc190aa3 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E01.4 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E01.4 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E01.4 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E01.4 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E01.5 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E01.5 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E01.5 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E01.5 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E01.5 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E01.6 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E01.6 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E01.6 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E01.6 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E01.6 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "C-8db79db0-270e-424c-beaf-d1e64ae5c145 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "C-8db79db0-270e-424c-beaf-d1e64ae5c145 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "C-8db79db0-270e-424c-beaf-d1e64ae5c145 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "C-8db79db0-270e-424c-beaf-d1e64ae5c145 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "C-8db79db0-270e-424c-beaf-d1e64ae5c145 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E01.10 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E01.10 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E01.10 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E01.10 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E01.10 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E01.11 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E01.11 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E01.11 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E01.11 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E01.11 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a keeps source image",
+      "ok": true
+    },
+    {
+      "name": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E02.1 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E02.1 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E02.1 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E02.1 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E02.1 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E02.3 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E02.3 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E02.3 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E02.3 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E02.3 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E02.4 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E02.4 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E02.4 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E02.4 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E02.4 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E02.6 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E02.6 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E02.6 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E02.6 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E02.6 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E02.7 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E02.7 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E02.7 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E02.7 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E02.7 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E02.8 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E02.8 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E02.8 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E02.8 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E02.8 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a keeps source image",
+      "ok": true
+    },
+    {
+      "name": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E03.1 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E03.1 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E03.1 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E03.1 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E03.1 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E03.2 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E03.2 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E03.2 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E03.2 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E03.2 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E03.4 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E03.4 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E03.4 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E03.4 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E03.4 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E03.5 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E03.5 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E03.5 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E03.5 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E03.5 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E03.6 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E03.6 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E03.6 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E03.6 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E03.6 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E03.7 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E03.7 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E03.7 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E03.7 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E03.7 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E04.1 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E04.1 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E04.1 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E04.1 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E04.2 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E04.2 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E04.2 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E04.2 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E04.2 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E04.3 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E04.3 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E04.3 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E04.3 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E04.3 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E04.5 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E04.5 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E04.5 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E04.5 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E04.5 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E04.7 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E04.7 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E04.7 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E04.7 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "E04.8 keeps authored title",
+      "ok": true
+    },
+    {
+      "name": "E04.8 keeps source image",
+      "ok": true
+    },
+    {
+      "name": "E04.8 keeps all source labels",
+      "ok": true
+    },
+    {
+      "name": "E04.8 matches scaled client canvas",
+      "ok": true
+    },
+    {
+      "name": "E04.8 does not expose working markers",
+      "ok": true
+    },
+    {
+      "name": "Subset 15 runs all selected paths then one summary",
+      "ok": true
+    },
+    {
+      "name": "Prior confirmed topics select all four correct priorities",
+      "ok": true
+    },
+    {
+      "name": "Topics remain in the main needs form",
+      "ok": true
+    },
+    {
+      "name": "Inferred priorities persist across reload",
+      "ok": true
+    },
+    {
+      "name": "Explicit clear suppresses inference",
+      "ok": true
+    },
+    {
+      "name": "Explicit clear survives reload",
+      "ok": true
+    },
+    {
+      "name": "Selected stories are recorded in the main needs dialog",
+      "ok": true
+    },
+    {
+      "name": "Manual multiple selection survives reload",
+      "ok": true
+    },
+    {
+      "name": "Graph contains all introductions and completed custom slides",
+      "ok": true
+    },
+    {
+      "name": "Client has no private sales controls",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

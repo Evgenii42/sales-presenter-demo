@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "pm=resolve.GetProjectManager()\nname='Samolet Route Photos 2026-12-18'\np=pm.GetCurrentProject()\nassert p and p.GetName()==name and not p.IsRenderingInProgress()\nt=p.GetCurrentTimeline()\nassert t.GetEndFrame()==1100\nassert p.SetCurrentRenderMode(1)\nassert p.SetCurrentRenderFormatAndCodec('mp4','H264')\nsettings={'TargetDir': 'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-film-v3-2026-12-18', 'CustomName': 'route-photos-v3-native', 'SelectAllFrames': True, 'ExportVideo': True, 'ExportAudio': False, 'FormatWidth': 1536, 'FormatHeight': 746, 'FrameRate': 25, 'NetworkOptimization': True}\nbackup='C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-film-v3/Route-photos-v3.drp'\nassert p.SetRenderSettings(settings)\njob=p.AddRenderJob()\nassert job\nassert pm.SaveProject()\nassert pm.ExportProject(name,backup)\nassert p.StartRendering([job],False)\nresult={'project':name,'job':job,'rendering':p.IsRenderingInProgress(),'backup':backup}\n",
+          "timeout": 60
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"project\": \"Samolet Route Photos 2026-12-18\", \"job\": \"70a3b9b3-1dbf-49ad-bb23-ac1fc90779af\", \"rendering\": true, \"backup\": \"C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-film-v3/Route-photos-v3.drp\"}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

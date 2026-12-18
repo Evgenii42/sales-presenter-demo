@@ -1,0 +1,9 @@
+# Design
+
+Content and graph changes only. Preserve all eleven route-frame photos, captions, positions, drawings and icon metadata from final/Maria. Add concise private speech, actions and useful proof per scene. Nikita's two extra introductory scenes duplicate the opening of the existing stories; incorporate their intent into T02.1/T01.1 without inserting them. His U06 school-only narrative becomes a general personal-route check supporting school, daycare, work and sport.
+
+Authored U05 modes retain existing native slot meanings: 1 public transport, 2 automobile, 3 walking. Multiple modes replace the ambiguous source mixed option that led only to transit. Answer links enter T01.1/T02.1; walking enters personal-route U06 directly. Both long stories merge at U06, then U07. Reuse existing queue and request synchronization. U06 slots 1 work, 2 school, 3 daycare preserve legacy planner semantics; sport uses slot 5 because slot 4 is historically treated as car. Initialize matching copies of active content for each answer slot so currentAccent never loses authored settings.
+
+Retain the existing map planner, destinations, private custom address and screen-sharing controls. Test car/transit independently and together, walking, mode restoration, morning task persistence, Yandex URL generation and tab-sharing stop/return behavior. No live factual update of authored project claims is included; guidance distinguishes existing routes from future plans. First review local Gemma; Together remains disabled.
+
+Legacy visual options also change the original image component of the U05 editor key for transit and car. Initialize matching alias records at those original image paths, pointing to the same authored Maria slide. This prevents mode selection from showing old default media/copy even when currentAccent records exist at the base image path. Preserve the failed browser check that revealed this.

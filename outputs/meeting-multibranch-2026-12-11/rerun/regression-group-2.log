@@ -1,0 +1,6 @@
+RUN tests/zhanna-reference-ui.cjs
+{"passed":29,"errors":[]}
+RUN tests/company-scale.cjs
+{"passed":13,"errors":[]}
+RUN tests/infrastructure-stage.cjs
+{"passed":123,"errors":[]}

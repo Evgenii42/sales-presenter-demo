@@ -1,0 +1,14 @@
+{
+  "stage": "U07",
+  "applyTo": "All active brand aliases of U07, preserving each image/caption/positions and all unrelated fields",
+  "source": "00:47:19-00:48:54; DOCX stage5; workspaces/nikitas/presentation-edits.json revision da9b36b7-a746-4e06-a0e8-96d85a9b17b8",
+  "fields": {
+    "manager-cue": "",
+    "manager-cue-action": "Самолет объединил в квартале учебу, занятия, спорт и повседневные дела: школы и сады, магазины, аптеки, кофейни и пункты выдачи. «Что из этого особенно важно вашей семье?» Если приоритеты уже известны, подтвердите их и начните с нужной темы. Рядом не всегда значит удобнее: для выбранной квартиры посмотрим и маршрут, и расположение окон относительно школы, сада и площадок. Можно выбрать несколько историй; они пройдут последовательно.",
+    "manager-cue-proof": "По материалам Никиты: на первых этажах есть магазины, аптеки, кофейни и ПВЗ; в квартале - ледовая арена, образовательные площадки и занятия. Конкретную точку, часы работы и маршрут проверяем под выбранный корпус. Время из старой БЗ (XFit10минут, ТРЦ10минут, поликлиника4.1км) не является проверкой пути клиента и не должно автоматически становиться обещанием. В готовых роликах открытые и будущие школы/сады подписаны раздельно; вместимость не означает свободные места."
+  },
+  "removeFields": [
+    "manager-cue-action-display"
+  ],
+  "preserve": "No image/title/choice/gate alterations required. Existing question and four broad need categories already match the meeting; do not restore age-persona labels or force a single answer."
+}

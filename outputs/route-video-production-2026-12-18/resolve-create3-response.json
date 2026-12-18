@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "pm=resolve.GetProjectManager()\np=pm.GetCurrentProject()\nassert p.GetName()=='Untitled Project' and p.GetTimelineCount()==0 and not p.IsRenderingInProgress()\np=pm.CreateProject('Samolet Routes additions 2026-12-18')\nassert p is not None, 'Project creation failed'\nsettings=p.SetSetting('timelineResolutionWidth','1536') and p.SetSetting('timelineResolutionHeight','746') and p.SetSetting('timelineFrameRate','25') and p.SetSetting('timelinePlaybackFrameRate','25')\nassert settings\nassert pm.SaveProject()\nresult={'created':True,'name':p.GetName(),'width':p.GetSetting('timelineResolutionWidth'),'height':p.GetSetting('timelineResolutionHeight'),'fps':p.GetSetting('timelineFrameRate')}",
+          "timeout": 15
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"created\": true, \"name\": \"Samolet Routes additions 2026-12-18\", \"width\": \"1536\", \"height\": \"746\", \"fps\": 25.0}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

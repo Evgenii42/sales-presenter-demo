@@ -1,0 +1,15 @@
+{
+  "baseRevision": "291ee7fb-b19d-4dbf-9597-c80abbf92cb2",
+  "revision": "67297d10-0060-44c5-8b54-9e004eca8d63",
+  "changes": [
+    {
+      "id": "E04.2",
+      "key": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+      "before": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "after": "media/editor/3515be76-19aa-5bd5-8a8d-968b305d8d1a.webm",
+      "sha256": "1d63f58d2a5db7b7a63e7b24ae8727b93b235389f051d6d17a56e20ce4325e02",
+      "reason": "Re-encode the unchanged native baseline with browser-tested short-GOP flags. No Wan or additional animation."
+    }
+  ],
+  "storyCopyAndGraphUnchanged": true
+}

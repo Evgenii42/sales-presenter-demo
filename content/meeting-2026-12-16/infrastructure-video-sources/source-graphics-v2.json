@@ -1,0 +1,736 @@
+{
+  "sourceVersion": 2,
+  "status": "static_source_layers_only_not_finished_films",
+  "width": 1536,
+  "height": 746,
+  "fps": 25,
+  "motion": "Native Resolve/Fusion, not baked here. Fixed caption while read; native transitions and photo motion.",
+  "clientCopyRule": "Every scene joins life benefit to a concrete project feature. Operational limits stay in manager metadata; no generic client disclaimer.",
+  "films": [
+    {
+      "id": "sport-and-nature",
+      "title": "Прогулка или тренировка: свой темп после работы",
+      "targetScene": "E02.1",
+      "status": "storyboard_prepared_not_rendered",
+      "durationSeconds": 23,
+      "replacesMandatoryStops": [
+        "E02.1",
+        "C-26802937-401a-4334-ad13-ceb792967849",
+        "E02.3",
+        "E02.4",
+        "C-a36d4532-2166-49eb-ab1d-61593be5818d"
+      ],
+      "preserve": "All old records/text/photos remain archived; explicit supplementary access must be built/tested before calling it available to a manager.",
+      "production": "Native Resolve transitions and photo motion; captions fixed during reading; silent WebM, no loop, manager-only control, final hold >=2 seconds.",
+      "facts": "Do not bake unverified walking minutes, provider services/timetables/prices or future statuses into media. Build a route from chosen building live.",
+      "inspectionNote": "Replaced unverified park with source-manifest courtyard. Replaced random school final with three relevant life scenes. Fitness photo remains an illustration, not proof of any named studio.",
+      "scenes": [
+        {
+          "scene": "E02.1",
+          "seconds": 5,
+          "caption": "После работы - навстречу лесу",
+          "practicalPurpose": "Эмоциональный вход в тему без обещания экономии времени",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "Сегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+          "projectLink": "Лес с экотропами у границы Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+            "sourceScene": "E02.1",
+            "managerCopy": "Сегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+            "managerProof": "• Лес с экотропами - на границе квартала\n• Ландшафтный парк «Южное Бутово»\n• Валуевский, Бутовский лесопарк\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          },
+          "frames": 125,
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "sha256": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19",
+              "dimensions": [
+                1920,
+                1440
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background"
+              ],
+              "projectSourceManifest": [
+                {
+                  "path": "03 Главное о проекте/03 Главное о проекте/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "03 Главное о проекте"
+                },
+                {
+                  "path": "04 Маршруты/04 Маршруты/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "04 Маршруты"
+                }
+              ],
+              "identityStatus": "Original project source metadata"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/01-E02.1-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/01-E02.1-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/01-E02.1-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        },
+        {
+          "scene": "PROJECT-COURTYARD",
+          "seconds": 4,
+          "caption": "Выйти во двор - уже сменить обстановку",
+          "practicalPurpose": "Не называть неизвестный парк по неподтвержденному фото",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-0f55e515222028cfb59e.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "",
+          "projectLink": "Во дворах Эко Бунино есть места для отдыха и активности",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+            "sourceScene": "E02.1",
+            "managerCopy": "Сегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+            "managerProof": "• Лес с экотропами - на границе квартала\n• Ландшафтный парк «Южное Бутово»\n• Валуевский, Бутовский лесопарк\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe.",
+            "sourceManifest": "content/brand-2026-12-01/manifest.json: photo-0f55e515222028cfb59e, courtyard/pergola/sport-area"
+          },
+          "frames": 100,
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-0f55e515222028cfb59e.webp",
+              "sha256": "481caf029129932503511660ebc8ded5cd80de65590d822035f6b5893ed9faca",
+              "dimensions": [
+                1920,
+                1280
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background"
+              ],
+              "projectSourceManifest": [
+                {
+                  "path": "05 Инфраструктура/05 Инфраструктура/Двор_ пергола, спортзона и дети — для спорта и активности.jpg",
+                  "description": "Двор_ пергола, спортзона и дети — для спорта и активности",
+                  "section": "05 Инфраструктура"
+                },
+                {
+                  "path": "06 Окружение и благоустройство/06 Окружение и благоустройство/Двор_ пергола, спортзона и дети — для спорта и активности.jpg",
+                  "description": "Двор_ пергола, спортзона и дети — для спорта и активности",
+                  "section": "06 Окружение и благоустройство"
+                }
+              ],
+              "identityStatus": "Original project source metadata"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/02-PROJECT-COURTYARD-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/02-PROJECT-COURTYARD-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/02-PROJECT-COURTYARD-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        },
+        {
+          "scene": "E02.3",
+          "seconds": 5,
+          "caption": "Тренировка вписывается в ваш вечер",
+          "practicalPurpose": "Фитнес в квартале, конкретное занятие и запись уточняем",
+          "assets": {
+            "hero": {
+              "src": "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "Утром — начать день с движения, вечером — переключиться после работы. Фитнес в квартале помогает выбрать занятия под свои цели, настроение и ритм жизни.\n\nНа территории квартала можно:\n– Забронировать Stop For Fit только для себя — тренироваться без посторонних и очередей к тренажерам.\n– Выбирать аэройогу, пилатес, хатха-йогу, растяжку, силовые занятия, МФР и танцы на каблуках в «На Спорте» — развивать силу, гибкость и пластику рядом с домом.\n– Осваивать тренажеры с персональным тренером в XFIT Point — заниматься с поддержкой и вниманием к технике.",
+          "projectLink": "Фитнес-студии на территории Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+            "sourceScene": "E02.3",
+            "managerCopy": "Утром — начать день с движения, вечером — переключиться после работы. Фитнес в квартале помогает выбрать занятия под свои цели, настроение и ритм жизни.\n\nНа территории квартала можно:\n– Забронировать Stop For Fit только для себя — тренироваться без посторонних и очередей к тренажерам.\n– Выбирать аэройогу, пилатес, хатха-йогу, растяжку, силовые занятия, МФР и танцы на каблуках в «На Спорте» — развивать силу, гибкость и пластику рядом с домом.\n– Осваивать тренажеры с персональным тренером в XFIT Point — заниматься с поддержкой и вниманием к технике.",
+            "managerProof": "• Фитнес-клубы и спортзалы на территории\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "illustration_of_activity_not_a_named_studio",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          },
+          "frames": 125,
+          "sourceMetadata": [
+            {
+              "path": "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp",
+              "sha256": "16a39a0cd21079fd67752deb4107d6203dba28f9dc07ada892e022f99c6f0088",
+              "dimensions": [
+                852,
+                414
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background",
+                "icc_profile"
+              ],
+              "projectSourceManifest": [],
+              "identityStatus": "Author-selected image; no independent named-venue identity asserted"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/03-E02.3-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/03-E02.3-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/03-E02.3-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        },
+        {
+          "scene": "E02.4",
+          "seconds": 5,
+          "caption": "Встретиться с друзьями можно на льду",
+          "practicalPurpose": "Арена как отдельный вечерний сценарий, не весь день клиента",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-895978c89817e4486ab5.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Existing author asset; inspect crop and real location before labeling a named venue",
+          "existingManagerCopy": "Собрать друзей не только за ужином, но и на льду — покататься на коньках или сыграть в хоккей. Ледовая арена уже открыта на территории квартала: больше движения, командного азарта и поводов встретиться рядом с домом.\n\n– Массовое катание для жителей с арендой коньков\n– Хоккейные часы — массовое катание, во время которого разрешается использование клюшек, шайб и других спортивно-тренировочных атрибутов",
+          "projectLink": "Ледовая арена на территории Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.4\",\"brand\",\"\",0,\"media/brand/photo-895978c89817e4486ab5.webp\"]",
+            "sourceScene": "E02.4",
+            "managerCopy": "Собрать друзей не только за ужином, но и на льду — покататься на коньках или сыграть в хоккей. Ледовая арена уже открыта на территории квартала: больше движения, командного азарта и поводов встретиться рядом с домом.\n\n– Массовое катание для жителей с арендой коньков\n– Хоккейные часы — массовое катание, во время которого разрешается использование клюшек, шайб и других спортивно-тренировочных атрибутов",
+            "managerProof": "• 4 000 кв. м — площадь спорткомплекса\n• 1,8 тыс кв. м — площадь ледового поля\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          },
+          "frames": 125,
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-895978c89817e4486ab5.webp",
+              "sha256": "b2afc17dd097f8b21322fb380712c060e11143af659578b29aa55dce199a967e",
+              "dimensions": [
+                1620,
+                1080
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background"
+              ],
+              "projectSourceManifest": [
+                {
+                  "path": "06 Окружение и благоустройство/06 Окружение и благоустройство/Самолет Арена_ ледовый каток с вывеской — для спорта и активности.jpg",
+                  "description": "Самолет Арена_ ледовый каток с вывеской — для спорта и активности",
+                  "section": "06 Окружение и благоустройство"
+                },
+                {
+                  "path": "Фото отобранные/Фото отобранные/Самолет Арена_ ледовый каток с вывеской — для спорта и активности.jpg",
+                  "description": "Самолет Арена_ ледовый каток с вывеской — для спорта и активности",
+                  "section": "Фото отобранные"
+                }
+              ],
+              "identityStatus": "Original project source metadata"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/04-E02.4-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/04-E02.4-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/04-E02.4-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        },
+        {
+          "scene": "SPORT-LIFE-FINAL",
+          "seconds": 4,
+          "caption": "Подберем квартиру под ваш ритм жизни",
+          "practicalPurpose": "Итоговый вид квартала, не притворяется географическим маршрутом",
+          "assets": {},
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "В «Эко Бунино» легко строить день вокруг своих планов, а не долгих поездок. Учеба, спорт, покупки и маленькие радости — все рядом с домом, чтобы оставалось больше времени на семью, любимые занятия и спонтанные встречи.",
+          "projectLink": "Эко Бунино: прогулки, тренировки и встречи на льду",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+            "sourceScene": "E02.1",
+            "managerCopy": "Сегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+            "managerProof": "• Лес с экотропами - на границе квартала\n• Ландшафтный парк «Южное Бутово»\n• Валуевский, Бутовский лесопарк\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe.",
+            "supportingScenes": [
+              "E02.1",
+              "E02.3",
+              "E02.4"
+            ]
+          },
+          "collage": [
+            {
+              "src": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "role": "forest at project boundary"
+            },
+            {
+              "src": "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp",
+              "role": "illustrative fitness activity"
+            },
+            {
+              "src": "media/brand/photo-895978c89817e4486ab5.webp",
+              "role": "project ice arena"
+            }
+          ],
+          "frames": 100,
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "sha256": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19",
+              "dimensions": [
+                1920,
+                1440
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background"
+              ],
+              "projectSourceManifest": [
+                {
+                  "path": "03 Главное о проекте/03 Главное о проекте/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "03 Главное о проекте"
+                },
+                {
+                  "path": "04 Маршруты/04 Маршруты/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "04 Маршруты"
+                }
+              ],
+              "identityStatus": "Original project source metadata",
+              "role": "forest at project boundary"
+            },
+            {
+              "path": "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp",
+              "sha256": "16a39a0cd21079fd67752deb4107d6203dba28f9dc07ada892e022f99c6f0088",
+              "dimensions": [
+                852,
+                414
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background",
+                "icc_profile"
+              ],
+              "projectSourceManifest": [],
+              "identityStatus": "Author-selected image; no independent named-venue identity asserted",
+              "role": "illustrative fitness activity"
+            },
+            {
+              "path": "media/brand/photo-895978c89817e4486ab5.webp",
+              "sha256": "b2afc17dd097f8b21322fb380712c060e11143af659578b29aa55dce199a967e",
+              "dimensions": [
+                1620,
+                1080
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background"
+              ],
+              "projectSourceManifest": [
+                {
+                  "path": "06 Окружение и благоустройство/06 Окружение и благоустройство/Самолет Арена_ ледовый каток с вывеской — для спорта и активности.jpg",
+                  "description": "Самолет Арена_ ледовый каток с вывеской — для спорта и активности",
+                  "section": "06 Окружение и благоустройство"
+                },
+                {
+                  "path": "Фото отобранные/Фото отобранные/Самолет Арена_ ледовый каток с вывеской — для спорта и активности.jpg",
+                  "description": "Самолет Арена_ ледовый каток с вывеской — для спорта и активности",
+                  "section": "Фото отобранные"
+                }
+              ],
+              "identityStatus": "Original project source metadata",
+              "role": "project ice arena"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/05-SPORT-LIFE-FINAL-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/05-SPORT-LIFE-FINAL-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/sport-and-nature/05-SPORT-LIFE-FINAL-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        }
+      ]
+    },
+    {
+      "id": "work-at-home",
+      "title": "Рабочий день дома: дела между созвонами",
+      "targetScene": "E03.1",
+      "status": "storyboard_prepared_not_rendered",
+      "durationSeconds": 25,
+      "replacesMandatoryStops": [
+        "E03.1",
+        "E03.2",
+        "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
+        "E03.4",
+        "E03.5",
+        "E03.6",
+        "E03.7"
+      ],
+      "preserve": "All old records/text/photos remain archived; explicit supplementary access must be built/tested before calling it available to a manager.",
+      "production": "Native Resolve transitions and photo motion; captions fixed during reading; silent WebM, no loop, manager-only control, final hold >=2 seconds.",
+      "facts": "Do not bake unverified walking minutes, provider services/timetables/prices or future statuses into media. Build a route from chosen building live.",
+      "inspectionNote": "Kitchen image removed. Boulevard uses original project photograph. Coffee/groceries are life illustrations, not images of named venues. Final combines coffee, pickup points and boundary forest.",
+      "reviewChange": "Local Gemma: shorten groceries and extend final question for breathing room, total25seconds unchanged.",
+      "scenes": [
+        {
+          "scene": "E03.1",
+          "seconds": 4,
+          "caption": "Кофе перед первым созвоном",
+          "practicalPurpose": "В источнике человек с кофе; не подписывать этот кадр как магазин",
+          "assets": {
+            "hero": {
+              "src": "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "Проверить список продуктов, выйти за нужным и вернуться к своим делам. Магазины и кафе уже работают на первых этажах домов — повседневные покупки легко совместить с небольшим перерывом, оставив вечер свободным от бытовых задач.\n\n– Начинать утро с кофе и завтрака в «Здрасте» \n– Выбирать готовые блюда на обед во «ВкусВилле» \n– Покупать продукты между рабочими задачами в «Магните», «Пятерочке» и «Дикси» \n– Брать роллы для ужина с друзьями в «Суши Wok» \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль»",
+          "projectLink": "Кафе и сервисы работают на первых этажах Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+            "sourceScene": "E03.1",
+            "managerCopy": "Проверить список продуктов, выйти за нужным и вернуться к своим делам. Магазины и кафе уже работают на первых этажах домов — повседневные покупки легко совместить с небольшим перерывом, оставив вечер свободным от бытовых задач.\n\n– Начинать утро с кофе и завтрака в «Здрасте» \n– Выбирать готовые блюда на обед во «ВкусВилле» \n– Покупать продукты между рабочими задачами в «Магните», «Пятерочке» и «Дикси» \n– Брать роллы для ужина с друзьями в «Суши Wok» \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль»",
+            "managerProof": "• За покупками – на первый этаж\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "illustration_of_coffee_break_not_a_named_cafe",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          },
+          "frames": 100,
+          "sourceMetadata": [
+            {
+              "path": "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp",
+              "sha256": "7d40cfd1f07108591b7851a630016304942475089d2bad4ec5fcf663b622a402",
+              "dimensions": [
+                852,
+                414
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background",
+                "icc_profile"
+              ],
+              "projectSourceManifest": [],
+              "identityStatus": "Author-selected image; no independent named-venue identity asserted"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/01-E03.1-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/01-E03.1-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/01-E03.1-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        },
+        {
+          "scene": "E02.6",
+          "seconds": 3,
+          "caption": "За продуктами - между своими делами",
+          "practicalPurpose": "Используется соответствующая фотография магазинов из соседней тематической ветки",
+          "assets": {
+            "hero": {
+              "src": "media/editor/b8f4f19c-e779-4470-b17a-b277f83640d4.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "Первые этажи домов отведены под магазины, кафе и полезные сервисы — многие из них уже работают. Купить продукты, взять кофе, зайти за нужным для дома — повседневные дела легко объединить в один маршрут. А освободившийся вечер оставить для спорта, встречи с друзьями или прогулки.\n\n– Покупать продукты в супермаркетах «Магнит», «Пятерочка», «Дикси».\n– Выбирать готовые блюда во «ВкусВилле» \n– Начинать утро с кофе и завтрака в «Здрасте» \n– Брать роллы для ужина с друзьями в «Суши Wok»  \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль».",
+          "projectLink": "Магазины на первых этажах Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E02.6\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+            "sourceScene": "E02.6",
+            "managerCopy": "Первые этажи домов отведены под магазины, кафе и полезные сервисы — многие из них уже работают. Купить продукты, взять кофе, зайти за нужным для дома — повседневные дела легко объединить в один маршрут. А освободившийся вечер оставить для спорта, встречи с друзьями или прогулки.\n\n– Покупать продукты в супермаркетах «Магнит», «Пятерочка», «Дикси».\n– Выбирать готовые блюда во «ВкусВилле» \n– Начинать утро с кофе и завтрака в «Здрасте» \n– Брать роллы для ужина с друзьями в «Суши Wok»  \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль».",
+            "managerProof": "• За покупками — на первый этаж\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "illustration_of_grocery_shopping_not_a_named_store",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          },
+          "frames": 75,
+          "sourceMetadata": [
+            {
+              "path": "media/editor/b8f4f19c-e779-4470-b17a-b277f83640d4.webp",
+              "sha256": "6ad40e75f59dc318c3988373e17b8d6cedd46a233db546f4b9c1c9a5a88ef91c",
+              "dimensions": [
+                852,
+                414
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background",
+                "icc_profile"
+              ],
+              "projectSourceManifest": [],
+              "identityStatus": "Author-selected image; no independent named-venue identity asserted"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/02-E02.6-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/02-E02.6-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/02-E02.6-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        },
+        {
+          "scene": "PROJECT-BOULEVARD",
+          "seconds": 4,
+          "caption": "На обеде - выйти из-за экрана",
+          "practicalPurpose": "Интерьер кухни иллюстрирует обед дома, не выдается за конкретное кафе",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-186880ad16c9ba94884e.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "",
+          "projectLink": "Бульвар Эко Бунино для короткой прогулки",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E03.5\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+            "sourceScene": "E03.5",
+            "managerCopy": "Когда весь рабочий день проходит дома, особенно важно находить время для настоящей паузы. Между созвонами можно выйти на прогулку в лес у дома и вернуться к задачам с новой энергией. А после работы — переключиться на отдых на свежем воздухе, не уезжая из квартала.\n\n– Экотропы и места для пикников для смены обстановки\n– Медитации и спорт на свежем воздухе для восстановления",
+            "managerProof": "• Лес с трех сторон квартала\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe.",
+            "sourceManifest": "content/brand-2026-12-01/manifest.json: photo-186880ad16c9ba94884e, boulevard/pathways/lawns/playground"
+          },
+          "frames": 100,
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-186880ad16c9ba94884e.webp",
+              "sha256": "4c6840aaa2bffb1fc236ed15c10746f06057d4998fca001b5fb56d6679386937",
+              "dimensions": [
+                1920,
+                1280
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background"
+              ],
+              "projectSourceManifest": [
+                {
+                  "path": "04 Маршруты/04 Маршруты/Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок.jpg",
+                  "description": "Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок",
+                  "section": "04 Маршруты"
+                },
+                {
+                  "path": "06 Окружение и благоустройство/06 Окружение и благоустройство/Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок.jpg",
+                  "description": "Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок",
+                  "section": "06 Окружение и благоустройство"
+                }
+              ],
+              "identityStatus": "Original project source metadata"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/03-PROJECT-BOULEVARD-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/03-PROJECT-BOULEVARD-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/03-PROJECT-BOULEVARD-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        },
+        {
+          "scene": "E03.4",
+          "seconds": 4,
+          "caption": "Забрать заказ - по пути домой",
+          "practicalPurpose": "Реальная торговая линия с ПВЗ",
+          "assets": {
+            "hero": {
+              "src": "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "Кроссовки для тренировки, подарок другу или нужная мелочь для дома — забрать заказ можно по пути домой или просто спустившись на лифте. Пункты выдачи популярных маркетплейсов уже работают.\n\nЯндекс Маркет — сравнивать и выбирать технику рядом с домом.\nOzon — заказывать все для дома в несколько кликов.\nWildberries — обновлять гардероб без поездки в торговый центр.\nСДЭК — отправлять и получать посылки по пути домой.\nAvito — находить нужное и продавать ненужное",
+          "projectLink": "Пункты выдачи на первых этажах Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E03.4\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+            "sourceScene": "E03.4",
+            "managerCopy": "Кроссовки для тренировки, подарок другу или нужная мелочь для дома — забрать заказ можно по пути домой или просто спустившись на лифте. Пункты выдачи популярных маркетплейсов уже работают.\n\nЯндекс Маркет — сравнивать и выбирать технику рядом с домом.\nOzon — заказывать все для дома в несколько кликов.\nWildberries — обновлять гардероб без поездки в торговый центр.\nСДЭК — отправлять и получать посылки по пути домой.\nAvito — находить нужное и продавать ненужное",
+            "managerProof": "• Любимый макретплейс – у дома\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          },
+          "frames": 100,
+          "sourceMetadata": [
+            {
+              "path": "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+              "sha256": "77a29f92fb3d1c8df87324b813da776ff28dd8ef026344950d9a9d1e9e1d5b80",
+              "dimensions": [
+                852,
+                414
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background",
+                "icc_profile"
+              ],
+              "projectSourceManifest": [],
+              "identityStatus": "Author-selected image; no independent named-venue identity asserted"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/04-E03.4-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/04-E03.4-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/04-E03.4-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        },
+        {
+          "scene": "E03.5",
+          "seconds": 5,
+          "caption": "После созвонов - на прогулку в лес",
+          "practicalPurpose": "Лесная прогулка после работы, без обещания медицинского результата",
+          "assets": {
+            "hero": {
+              "src": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "fit": "cover"
+            }
+          },
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "Когда весь рабочий день проходит дома, особенно важно находить время для настоящей паузы. Между созвонами можно выйти на прогулку в лес у дома и вернуться к задачам с новой энергией. А после работы — переключиться на отдых на свежем воздухе, не уезжая из квартала.\n\n– Экотропы и места для пикников для смены обстановки\n– Медитации и спорт на свежем воздухе для восстановления",
+          "projectLink": "Лес у границы Эко Бунино - для вечерней прогулки",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E03.5\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+            "sourceScene": "E03.5",
+            "managerCopy": "Когда весь рабочий день проходит дома, особенно важно находить время для настоящей паузы. Между созвонами можно выйти на прогулку в лес у дома и вернуться к задачам с новой энергией. А после работы — переключиться на отдых на свежем воздухе, не уезжая из квартала.\n\n– Экотропы и места для пикников для смены обстановки\n– Медитации и спорт на свежем воздухе для восстановления",
+            "managerProof": "• Лес с трех сторон квартала\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe."
+          },
+          "frames": 125,
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "sha256": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19",
+              "dimensions": [
+                1920,
+                1440
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background"
+              ],
+              "projectSourceManifest": [
+                {
+                  "path": "03 Главное о проекте/03 Главное о проекте/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "03 Главное о проекте"
+                },
+                {
+                  "path": "04 Маршруты/04 Маршруты/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "04 Маршруты"
+                }
+              ],
+              "identityStatus": "Original project source metadata"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/05-E03.5-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/05-E03.5-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/05-E03.5-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        },
+        {
+          "scene": "WORK-LIFE-FINAL",
+          "seconds": 5,
+          "caption": "Подберем квартиру под ваш обычный день",
+          "practicalPurpose": "Итоговый вид квартала и вопрос покупателю; спорт смотрится отдельной выбранной историей",
+          "assets": {},
+          "assetStatus": "Inspected source subject/crop; general labels only, no guessed named venue",
+          "existingManagerCopy": "В «Эко Бунино» легко строить день вокруг своих планов, а не долгих поездок. Учеба, спорт, покупки и маленькие радости — все рядом с домом, чтобы оставалось больше времени на семью, любимые занятия и спонтанные встречи.",
+          "projectLink": "Кофе, заказы и прогулки - жизнь в Эко Бунино",
+          "evidence": {
+            "sourceRecordKey": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+            "sourceScene": "E03.1",
+            "managerCopy": "Проверить список продуктов, выйти за нужным и вернуться к своим делам. Магазины и кафе уже работают на первых этажах домов — повседневные покупки легко совместить с небольшим перерывом, оставив вечер свободным от бытовых задач.\n\n– Начинать утро с кофе и завтрака в «Здрасте» \n– Выбирать готовые блюда на обед во «ВкусВилле» \n– Покупать продукты между рабочими задачами в «Магните», «Пятерочке» и «Дикси» \n– Брать роллы для ужина с друзьями в «Суши Wok» \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль»",
+            "managerProof": "• За покупками – на первый этаж\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+            "imageRole": "author_project_photo",
+            "namedVenueIdentityClaim": false,
+            "managerOnlyLimitations": "Provider hours, availability and route from selected building must be verified; illustration is not a photograph of any named studio/cafe.",
+            "supportingScenes": [
+              "E03.1",
+              "E03.4",
+              "E03.5"
+            ]
+          },
+          "collage": [
+            {
+              "src": "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp",
+              "role": "illustrative coffee break"
+            },
+            {
+              "src": "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+              "role": "pickup points from author project materials"
+            },
+            {
+              "src": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "role": "project boundary forest"
+            }
+          ],
+          "frames": 125,
+          "sourceMetadata": [
+            {
+              "path": "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp",
+              "sha256": "7d40cfd1f07108591b7851a630016304942475089d2bad4ec5fcf663b622a402",
+              "dimensions": [
+                852,
+                414
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background",
+                "icc_profile"
+              ],
+              "projectSourceManifest": [],
+              "identityStatus": "Author-selected image; no independent named-venue identity asserted",
+              "role": "illustrative coffee break"
+            },
+            {
+              "path": "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+              "sha256": "77a29f92fb3d1c8df87324b813da776ff28dd8ef026344950d9a9d1e9e1d5b80",
+              "dimensions": [
+                852,
+                414
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background",
+                "icc_profile"
+              ],
+              "projectSourceManifest": [],
+              "identityStatus": "Author-selected image; no independent named-venue identity asserted",
+              "role": "pickup points from author project materials"
+            },
+            {
+              "path": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "sha256": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19",
+              "dimensions": [
+                1920,
+                1440
+              ],
+              "embeddedMetadataKeys": [
+                "loop",
+                "background"
+              ],
+              "projectSourceManifest": [
+                {
+                  "path": "03 Главное о проекте/03 Главное о проекте/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "03 Главное о проекте"
+                },
+                {
+                  "path": "04 Маршруты/04 Маршруты/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "04 Маршруты"
+                }
+              ],
+              "identityStatus": "Original project source metadata",
+              "role": "project boundary forest"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/06-WORK-LIFE-FINAL-photo-v2.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/06-WORK-LIFE-FINAL-caption-v2.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-video-sources/work-at-home/06-WORK-LIFE-FINAL-preview-v2.png",
+          "photoTreatment": "Fit/crop or explicit three-part collage to1536x746; no building/face generation or named-venue attribution for illustrative stock."
+        }
+      ]
+    }
+  ]
+}

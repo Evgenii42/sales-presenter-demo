@@ -1,0 +1,70 @@
+{
+  "live": true,
+  "checks": [
+    {
+      "name": "All pre-existing final records remain byte-equivalent",
+      "ok": true
+    },
+    {
+      "name": "Other layouts and all existing edges are preserved",
+      "ok": true
+    },
+    {
+      "name": "Maria school frame remains before the addition",
+      "ok": true
+    },
+    {
+      "name": "Next preview identifies the added school slide",
+      "ok": true
+    },
+    {
+      "name": "Added school title is discoverable",
+      "ok": true
+    },
+    {
+      "name": "Exact source photo",
+      "ok": true
+    },
+    {
+      "name": "Exact source body text",
+      "ok": true
+    },
+    {
+      "name": "Both original school labels",
+      "ok": true
+    },
+    {
+      "name": "Nikita private speech and useful reference preserved",
+      "ok": true
+    },
+    {
+      "name": "Client uses the same photo and labels",
+      "ok": true
+    },
+    {
+      "name": "Manager-only controls remain private",
+      "ok": true
+    },
+    {
+      "name": "Next continues to existing daycare frame",
+      "ok": true
+    },
+    {
+      "name": "Back traverses both separate school frames",
+      "ok": true
+    },
+    {
+      "name": "Children then sport pass the school addition exactly once",
+      "ok": true
+    },
+    {
+      "name": "Combined story retains a single conclusion and stage-six exit",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

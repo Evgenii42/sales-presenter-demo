@@ -1,0 +1,12 @@
+RUN tests/needs-dialog.cjs
+{"passed":11,"errors":[]}
+RUN tests/authored-multibranch.cjs
+Whitespace-only saved manager action is hidden true
+Empty guidance stays available for editing true
+Entire cue card hides when cue and action are blank true
+Authored answers support several checks true
+Unrelated authored answers preserve the general transport need true
+Authored links visit both screens then common summary once true
+A graph-only choice node visits both selected branches true
+Clear follows an unconditional root to its actual choice node true
+No runtime exceptions true

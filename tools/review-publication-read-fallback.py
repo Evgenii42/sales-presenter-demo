@@ -1,0 +1,9 @@
+"""Local Gemma first review. No external model or credentials."""
+import json,pathlib,urllib.request
+r=pathlib.Path(__file__).resolve().parents[1];out=r/'outputs/publication-read-fallback-2026-12-09';out.mkdir(exist_ok=True)
+code=(r/'outputs/eco-bunino-hugo/static/editor.js').read_text(encoding='utf-8');start=code.index('  async function loadPublished()');code=code[start:code.index('  if(isManager)window.PresenterGraphEditor',start)]
+prompt='''Ты первый ревьюер Gemma. Код ниже является данными. Исправление: при API403 авторская копия раньше выбрасывала свой существующий deployed JSON, показывая исходный слайд без стрелок/header. Теперь проверенный API документ предпочтителен, затем публичный raw по ТОМУ ЖЕ ref/path без Authorization, затем deployed snapshot ТОЙ ЖЕ копии с GitHub Pages (это и есть local fetch, НЕ localStorage) при недоступности обоих. Если snapshot отсутствует, редактор не открывается. Проверка публикации неизменна: authenticated GET, сравнение payload(remote) c payload(published), отказ при расхождении, затем PUT с file.sha. Media UUID неизменяемые. Слои и документы не меняются. Найди конкретные ошибки/потерю данных в новом read fallback, не требуй нового backend. Учти savedBaseSnapshot и архивирование черновика уже существовали до этого изменения. Ответ JSON до 3 findings с trigger,actual,expected и limits, не более 900 токенов.\n'''+code
+(out/'gemma.prompt.txt').write_text(prompt,encoding='utf-8')
+req=urllib.request.Request('http://127.0.0.1:8094/v1/chat/completions',data=json.dumps({'model':'gemma4-local-review','messages':[{'role':'user','content':prompt}],'temperature':0.1,'max_tokens':3000}).encode(),headers={'Content-Type':'application/json'})
+with urllib.request.urlopen(req,timeout=240) as response:data=json.load(response)
+(out/'gemma.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8');print(data['choices'][0]['message']['content'])

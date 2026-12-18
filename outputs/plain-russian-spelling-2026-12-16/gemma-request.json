@@ -1,0 +1,11 @@
+{
+  "model": "gemma4-local-review",
+  "temperature": 0.1,
+  "max_tokens": 1800,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Первое ревью небольшой правки прототипа. Пользователь: везде должно быть без русской буквы yo, включая названия вкладок. Три HTML страницы имеют статически замененные буквы в тексте и подключают нижеуказанный JS defer. Он нормализует отображение старых и новых авторских снимков без изменения хранилища и веток. Проверь код на блокеры: циклы наблюдателя, потеря событий/узлов, вмешательство в активное редактирование, изменение ссылок/ID. Не требуй изменения картинок или полной переписи приложения. Если блокеров нет, скажи явно. Ограничение: растровые надписи не редактируем. Код:\n/* Display policy only: keep authored snapshots, URLs and object IDs intact. */\n(() => {\n  'use strict';\n  const plain = text => text.replace(/\\u0451/g, '\\u0435').replace(/\\u0401/g, '\\u0415');\n  const attrs = ['title', 'alt', 'placeholder', 'aria-label'];\n  const excluded = element => element?.closest('script,style,noscript,code,pre') ||\n    (element?.isContentEditable && element.contains(document.activeElement));\n  function normalize(node) {\n    if (node.nodeType === Node.TEXT_NODE) {\n      if (!excluded(node.parentElement)) {\n        const next = plain(node.data);\n        if (next !== node.data) node.data = next;\n      }\n      return;\n    }\n    if (node.nodeType !== Node.ELEMENT_NODE || excluded(node)) return;\n    for (const attr of attrs) {\n      const current = node.getAttribute(attr);\n      if (current !== null && plain(current) !== current) node.setAttribute(attr, plain(current));\n    }\n    for (const child of node.childNodes) normalize(child);\n  }\n  normalize(document.documentElement);\n  new MutationObserver(records => {\n    for (const record of records) {\n      if (record.type === 'childList') for (const node of record.addedNodes) normalize(node);\n      else normalize(record.target);\n    }\n  }).observe(document.documentElement, {subtree:true, childList:true, characterData:true, attributes:true, attributeFilter:attrs});\n  document.addEventListener('focusout', event => normalize(event.target));\n})();\n"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+RUN tests/zhanna-story.cjs
+{"passed":28,"checks":[{"name":"Ten numbered source stages replace six old groups","ok":true},{"name":"Source titles remain intact","ok":true},{"name":"Start belongs to stage 1","ok":true},{"name":"Intake stays private in the first stage","ok":true},{"name":"Company is stage 2 after confirming needs","ok":true},{"name":"Selected project begins stage 3","ok":true},{"name":"School detail stays inside infrastructure","ok":true},{"name":"Infrastructure detail returns to the environment stage","ok":true},{"name":"Leisure detail belongs to environment","ok":true},{"name":"Leisure returns to architecture","ok":true},{"name":"Architecture substeps are selectable","ok":true},{"name":"General purchase value reaches non-investor client","ok":true},{"name":"Masterplan introduces selection","ok":true},{"name":"Plans follow the project and masterplan","ok":true},{"name":"Finish stage 10 is directly accessible","ok":true},{"name":"Finish returns to candidates without restart","ok":true},{"name":"Brief route retains masterplan and general value","ok":true},{"name":"Navigation scrolls within viewport 1920","ok":true},{"name":"Active stage is visible in the scroll strip 1920","ok":true},{"name":"Navigation scrolls within viewport 1366","ok":true},{"name":"Active stage is visible in the scroll strip 1366","ok":true},{"name":"Navigation scrolls within viewport 1024","ok":true},{"name":"Active stage is visible in the scroll strip 1024","ok":true},{"name":"Navigation scrolls within viewport 768","ok":true},{"name":"Active stage is visible in the scroll strip 768","ok":true},{"name":"Navigation scrolls within viewport 390","ok":true},{"name":"Active stage is visible in the scroll strip 390","ok":true},{"name":"No runtime errors","ok":true}]}
+RUN tests/moscow-map.cjs
+{"passed":20,"errors":[]}
+RUN tests/authored-branch-entry.cjs
+Custom branch is offered beside native travel choices true
+Clicking a conditioned choice node enters its screen true
+Client receives the screen without manager branch controls true
+Selecting a custom travel choice stays on the opening until start true
+Start follows the custom branch and reaches its shared continuation true
+Selected story action resolves a choice node instead of treating it as a slide true
+An arbitrary branch works without inventing a transport mode true
+A native choice clears a previous custom choice true
+Renaming a graph choice refreshes its travel button immediately true
+Graph navigation works while the editor is enabled true
+Reload preserves the authored choice and its new label true
+Reload restores the actual custom route true
+An unconditional choice node starts without requiring a native travel answer true
+Selection shortcut is removed true
+Regular final apartment selection still opens true
+No runtime errors true
+{"passed":16,"errors":[]}

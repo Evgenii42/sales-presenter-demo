@@ -1,0 +1,5 @@
+The 750-frame, 25-fps native Fusion film contains city5s, stadiums5s, airports8s, railway pages4s+4s and personal route4s. Eight-frame chapter crossfades with a small incoming translation are included in those 30seconds. Photos have native BezierSpline zoom, later chapters have staggered photo reveals; text is static between chapter transitions. The first frame is fully composed for a paused start.
+
+Static PNG layers are produced from the existing accepted copy and licensed photographs. Animation and compositing are computed in real Resolve Fusion. A MediaIn-backed final Merge is required: Loader-only graphs can appear in the Fusion viewer while Edit/Deliver silently uses the source movie. The final bridge is connected and dirtied outside comp.Lock. An early source-only/blank export was rejected, retained locally and never published. Actual decoded output, not node readback, is the acceptance gate.
+
+Final delivery is WebM VP9. The source project and native comp are preserved. Private playback controls remain unchanged. Two-window checks and a scope comparison use the newest stage-five baseline, so the parallel infrastructure increment is preserved.

@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "name": "Whitespace-only saved manager action is hidden",
+      "ok": true
+    },
+    {
+      "name": "Empty guidance stays available for editing",
+      "ok": true
+    },
+    {
+      "name": "Entire cue card hides when cue and action are blank",
+      "ok": true
+    },
+    {
+      "name": "Authored answers support several checks",
+      "ok": true
+    },
+    {
+      "name": "Authored links visit both screens then common summary once",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
