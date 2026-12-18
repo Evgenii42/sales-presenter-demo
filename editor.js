@@ -91,7 +91,7 @@
     const id=sessionId();if(!id||channelSession===id||!window.BroadcastChannel)return;
     channel?.close();channelSession=id;channel=new BroadcastChannel(`samolet-editor:${workspace.id}:${id}`);
     channel.onmessage=({data})=>{
-      if(isManager){if(data?.type==='editor-ready')sendPreview();return;}
+      if(isManager){if(data?.type==='editor-ready'||data?.type==='media-ready'&&data.key===currentKey)sendPreview();return;}
       if(data?.type==='media-playback'){PresenterMediaPlayback.apply(stageEl,currentKey,data.state);return;}
       if(data?.type==='editor-preview'){
         try{const doc=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;remotePreview=doc;remotePreviewMediaRef=doc&&(/^[a-f0-9]{40}$/i.test(data.mediaRef)||data.mediaRef===workspace.ref)?data.mediaRef:undefined;imageTools.hydrate(remotePreview||emptyDoc(),imageCache).then(reconcile);reconcile();}catch(_){/* Ignore invalid preview messages. */}
@@ -308,7 +308,10 @@
       for(const target of imageTools.targets(stageEl)){
         const media=imageTools.apply(target,value.images[target.id],imageCache,remotePreviewMediaRef||workspace.mediaRef);if(target.id==='hero')imageEl=media;
       }
-      PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});}});
+      const routeReview=value.fields['route-review']==='v1';
+      if(routeReview)for(const video of stageEl.querySelectorAll('video[data-editor-media-src]'))video.preload='auto';
+      PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,review:routeReview,request:()=>{connectPreview();channel?.postMessage({type:'media-ready',key:currentKey});},send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});}});
+      document.dispatchEvent(new CustomEvent('presenter:media-policy',{detail:{key:currentKey,review:routeReview,delay:Number(value.fields['video-autostart-delay-ms'])||0,once:value.fields['video-autostart-once']==='meeting',editing:enabled}}));
       renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();PresenterLayers.captions(placementNodes,value);
       if(enabled&&selected?.field)fields.get(selected.field)?.node.classList.add('editor-selected');
       if(enabled&&selected?.caption)[...stageEl.querySelectorAll('[data-editor-caption]')].find(n=>n.dataset.editorCaption===selected.caption)?.classList.add('editor-selected');
