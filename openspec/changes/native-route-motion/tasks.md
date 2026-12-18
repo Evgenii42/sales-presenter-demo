@@ -4,4 +4,4 @@
 - [x] Respect the final requested30-second duration.
 - [x] Decode and inspect the final WebM and preview.
 - [x] Assign only the two route-film records and verify both windows.
-- [ ] Publish and verify the actual Pages bytes.
+- [x] Publish and verify the actual Pages bytes (58 live checks; outputs/route-motion-2026-12-18/live-checks.json).

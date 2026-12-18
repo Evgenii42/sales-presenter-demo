@@ -3,6 +3,11 @@ const fs=require('fs'),crypto=require('crypto'),{chromium}=require('playwright')
 const out='outputs/infrastructure-films-2026-12-18',sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
 const live=!!process.env.INFRA_STORIES_LIVE,base=process.env.INFRA_STORIES_URL||(live?'https://evgenii42.github.io/sales-presenter-demo/':'http://127.0.0.1:1342/'),prefix=live?'stories-live':'stories-candidate';
 function normalized(value){return Array.isArray(value)?value:Object.entries(value||{}).map(([id,row])=>({id,...row}))}
+async function mediaEvidence(page){return page?.evaluate(()=>{
+ const v=document.querySelector('#stage video'),range=document.querySelector('[data-media-seek]');
+ const spans=x=>x?Array.from({length:x.length},(_,i)=>[x.start(i),x.end(i)]):[];
+ return {scene:document.querySelector('#stage [data-scene]')?.dataset.scene,visibility:document.visibilityState,focused:document.hasFocus(),video:v?{src:v.dataset.editorMediaSrc,currentSrc:v.currentSrc,time:v.currentTime,duration:v.duration,paused:v.paused,ended:v.ended,seeking:v.seeking,readyState:v.readyState,networkState:v.networkState,rate:v.playbackRate,error:v.error?{code:v.error.code,message:v.error.message}:null,buffered:spans(v.buffered),seekable:spans(v.seekable)}:null,controls:range?{value:range.value,max:range.max,disabled:range.disabled,time:document.querySelector('[data-media-time]')?.textContent,status:document.querySelector('[data-media-status]')?.textContent,play:document.querySelector('[data-media-play]')?.textContent}:null,events:(window.__infraMediaEvents||[]).slice(-35)};
+ }).catch(e=>({evidenceError:e.message}));}
 (async()=>{
  if(!fs.existsSync(out+'/applied-stories.json'))throw Error('Release not ready: root must create applied-stories.json with revision,media and changedKeys');
  fs.mkdirSync(out,{recursive:true});const doc=JSON.parse(fs.readFileSync('presentation-edits.json')),delta=JSON.parse(fs.readFileSync(out+'/applied-stories.json')),before=JSON.parse(fs.readFileSync(out+'/before-story-apply.json'));
@@ -11,7 +16,7 @@ function normalized(value){return Array.isArray(value)?value:Object.entries(valu
  for(const [id,seconds]of [['E02.1',18],['E02.3',20],['E03.1',18],['E03.2',18],['E04.1',20],['E04.2',20]])if(!own.some(r=>r.id===id&&r.src&&r.sha256&&r.seconds===seconds))throw Error('Incomplete media contract for '+id);
  const targetIds=['E02.1','E02.3','E03.1','E03.2','E04.1','E04.2'];
  const all=[...own.filter(r=>targetIds.includes(r.id)),...children.map(r=>({...r,width:1280,height:720}))];
- const checks=[],errors=[],check=(name,ok)=>{checks.push({name,ok});if(!ok)throw Error(name)};
+ const checks=[],errors=[],network=[],seeks=[],check=(name,ok)=>{checks.push({name,ok});if(!ok)throw Error(name)};
  check('Document revision equals the applied release',doc.revision===delta.revision);
  check('Six film before snapshot is exact a19 route baseline',before.revision==='a19a39b9-53d5-43bb-97de-4e1e6d22c40e');
  check('Changed scene keys limited to six new film targets',Array.isArray(delta.changedKeys)&&delta.changedKeys.length===6&&delta.changedKeys.every(k=>k.startsWith('[')&&targetIds.includes(JSON.parse(k)[1]))&&new Set(delta.changedKeys.map(k=>JSON.parse(k)[1])).size===6);
@@ -21,6 +26,9 @@ function normalized(value){return Array.isArray(value)?value:Object.entries(valu
  check('Only the declared17skip markers added',Array.isArray(delta.skippedAdded)&&delta.skippedAdded.length===17&&JSON.stringify(doc.layout['skipped-slides'])===JSON.stringify(expectedSkipped));
  for(const row of all)check('Local media bytes match recorded accepted source '+row.id,sha(fs.readFileSync(row.src))===row.sha256);
  const b=await chromium.launch(require('../tests/browser-options.cjs')()),c=await b.newContext({viewport:{width:1600,height:1100}});c.setDefaultTimeout(30000);let p,q;
+ await c.addInitScript(()=>{window.__infraMediaEvents=[];for(const event of ['loadedmetadata','loadeddata','emptied','seeking','seeked','play','pause','ratechange','ended','error'])document.addEventListener(event,e=>{const v=e.target;if(!(v instanceof HTMLVideoElement)||!v.closest('#stage'))return;window.__infraMediaEvents.push({at:Date.now(),type:e.type,src:v.dataset.editorMediaSrc,currentSrc:v.currentSrc,time:v.currentTime,duration:v.duration,seeking:v.seeking,readyState:v.readyState,error:v.error?{code:v.error.code,message:v.error.message}:null,connected:v.isConnected});if(window.__infraMediaEvents.length>160)window.__infraMediaEvents.shift();},true)});
+ c.on('requestfailed',r=>{if(/\.webm/.test(r.url()))network.push({type:'requestfailed',url:r.url(),error:r.failure()?.errorText,at:Date.now()})});
+ c.on('response',r=>{if(/\.webm/.test(r.url()))network.push({type:'response',url:r.url(),status:r.status(),range:r.headers()['content-range'],at:Date.now()})});
  if(!live)await c.route('**/presentation-edits.json*',r=>r.fulfill({json:doc,headers:{'X-Presenter-Test-Fixture':'1'}}));
  const scene=(target,id)=>target.waitForSelector('#stage [data-scene="'+id+'"]');
  try{
@@ -36,8 +44,12 @@ function normalized(value){return Array.isArray(value)?value:Object.entries(valu
    if(targetRecord?.fields['manager-map-query'])check(row.id+' map opens the facility matching the actual story',new URL(await p.locator('#infrastructure-map').getAttribute('href')).searchParams.get('text')===targetRecord.fields['manager-map-query']);
    check(row.id+' stale photo arrows/captions/header absent',await p.locator('#stage .frame-note>span,#stage [data-object],#stage .slide-meta-item').count()===0);
    check(row.id+' manager speech visible in blue action',await p.locator('#cue-action').isVisible()&&(await p.locator('#cue-action').textContent()).trim().length>80);
-   const seek=row.seconds-1;await p.locator('[data-media-seek]').evaluate((n,time)=>{n.value=String(time);n.dispatchEvent(new Event('input',{bubbles:true}));n.dispatchEvent(new Event('change',{bubbles:true}));},seek);
-   await q.waitForFunction(time=>Math.abs(document.querySelector('#stage video').currentTime-time)<.35,seek);check(row.id+' manager seek synchronizes client frame',true);
+   await p.waitForFunction(src=>{const v=document.querySelector('#stage video'),range=document.querySelector('[data-media-seek]');return v?.dataset.editorMediaSrc===src&&!v.seeking&&v.readyState>=2&&range&&!range.disabled&&Math.abs(Number(range.max)-v.duration)<.08&&Math.abs(Number(range.value)-v.currentTime)<.2},row.src);
+   const seek=row.seconds-1;const seekRecord={id:row.id,target:seek,at:Date.now(),before:{manager:await mediaEvidence(p),client:await mediaEvidence(q)}};seeks.push(seekRecord);
+   await p.locator('[data-media-seek]').evaluate((n,time)=>{n.value=String(time);n.dispatchEvent(new Event('input',{bubbles:true}));n.dispatchEvent(new Event('change',{bubbles:true}));},seek);
+   seekRecord.afterDispatch={manager:await mediaEvidence(p),client:await mediaEvidence(q)};
+   await p.waitForFunction(x=>{const error=(window.__infraMediaEvents||[]).find(e=>e.type==='error'&&e.src===x.src&&e.at>=x.after);if(error)throw Error('Manager video failed during seek: '+JSON.stringify(error.error));const v=document.querySelector('#stage video');return v?.dataset.editorMediaSrc===x.src&&!v.seeking&&v.readyState>=2&&Math.abs(v.currentTime-x.time)<.35},{src:row.src,time:seek,after:seekRecord.at});
+   await q.waitForFunction(x=>{const error=(window.__infraMediaEvents||[]).find(e=>e.type==='error'&&e.src===x.src&&e.at>=x.after);if(error)throw Error('Client video failed during seek: '+JSON.stringify(error.error));const v=document.querySelector('#stage video');return v?.dataset.editorMediaSrc===x.src&&!v.seeking&&v.readyState>=2&&Math.abs(v.currentTime-x.time)<.35},{src:row.src,time:seek,after:seekRecord.at});check(row.id+' manager seek synchronizes client frame',true);
    await p.locator('[data-media-rate]').selectOption('1.5');await p.locator('[data-media-play]').click();await q.waitForFunction(()=>document.querySelector('#stage video').playbackRate===1.5);await p.waitForFunction(()=>document.querySelector('#stage video')?.ended);await q.waitForFunction(()=>{const v=document.querySelector('#stage video');return v?.paused&&v.currentTime>v.duration-.3});
    check(row.id+' final frame held in both windows after end',true);
    await p.screenshot({path:out+'/'+prefix+'-'+row.id+'-manager.png',fullPage:true});await q.screenshot({path:out+'/'+prefix+'-'+row.id+'-client.png',fullPage:true});
@@ -55,6 +67,6 @@ function normalized(value){return Array.isArray(value)?value:Object.entries(valu
   await p.locator('#all-needs').click();check('All four choices retained in private needs',await p.locator('[data-choice-group="answer:U07"] input:checked').count()===4);check('Budget retained end to end',await p.locator('#needs-budget').inputValue()==='17000000');check('Route address retained end to end',await p.locator('#needs-place').inputValue()==='Тестовый адрес для проверки маршрута');check('Free-text need retained end to end',(await p.locator('#needs-text').inputValue()).startsWith('Проверка сохранения:'));await p.locator('#needs-close').click();
   await p.screenshot({path:out+'/'+prefix+'-merged-manager.png',fullPage:true});await q.screenshot({path:out+'/'+prefix+'-merged-client.png',fullPage:true});
   check('Private cue/needs/editor never appear on client',await q.locator('#cue,#needs-dialog,.editor-toolbar,#route-planner').count()===0);check('No runtime exceptions',errors.length===0);
- }catch(e){errors.push(e.message);if(p)await p.screenshot({path:out+'/'+prefix+'-failed.png',fullPage:true});throw e}
- finally{fs.writeFileSync(out+'/'+prefix+'-checks.json',JSON.stringify({checks,errors},null,2));await b.close();console.log(JSON.stringify({passed:checks.filter(v=>v.ok).length,errors}))}
+ }catch(e){errors.push(e.message);fs.writeFileSync(out+'/'+prefix+'-failure-media.json',JSON.stringify({message:e.message,lastSeek:seeks.at(-1),manager:await mediaEvidence(p),client:await mediaEvidence(q),network},null,2));if(p)await p.screenshot({path:out+'/'+prefix+'-failed.png',fullPage:true});if(q)await q.screenshot({path:out+'/'+prefix+'-failed-client.png',fullPage:true});throw e}
+ finally{fs.writeFileSync(out+'/'+prefix+'-checks.json',JSON.stringify({checks,errors,seeks,network},null,2));await b.close();console.log(JSON.stringify({passed:checks.filter(v=>v.ok).length,errors}))}
 })().catch(e=>{console.error(e);process.exit(1)});

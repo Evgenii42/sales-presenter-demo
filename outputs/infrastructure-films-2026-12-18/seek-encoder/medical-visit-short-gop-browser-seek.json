@@ -1,0 +1,781 @@
+{
+  "src": "outputs/infrastructure-films-2026-12-18/seek-encoder/medical-visit-short-gop.webm",
+  "expectedDuration": 20,
+  "boundaries": [
+    4,
+    10,
+    16
+  ],
+  "realByteRangeServer": true,
+  "network": [
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=2228224-",
+      "start": 2228224,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=884736-",
+      "start": 884736,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=4849664-",
+      "start": 4849664,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=8683520-",
+      "start": 8683520,
+      "end": 8700680
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 8700680
+    }
+  ],
+  "fullChapterProbe": true,
+  "passed": 12,
+  "failed": 0,
+  "exitCode": 0,
+  "results": [
+    {
+      "target": 0,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 4,
+        "events": [
+          {
+            "at": 1797554906208,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554906208,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554906222,
+            "type": "seeking",
+            "time": 0,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554906450,
+            "type": "seeked",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 3.96,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 3.96,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 24,
+        "events": [
+          {
+            "at": 1797554906769,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554906769,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554906778,
+            "type": "seeking",
+            "time": 3.96,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554906814,
+            "type": "seeked",
+            "time": 3.96,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 4,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 4,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 4,
+        "events": [
+          {
+            "at": 1797554906999,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554906999,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554907009,
+            "type": "seeking",
+            "time": 4,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554907062,
+            "type": "seeked",
+            "time": 4,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 4.04,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 4.04,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 5,
+        "events": [
+          {
+            "at": 1797554907226,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554907226,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554907243,
+            "type": "seeking",
+            "time": 4.04,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554907290,
+            "type": "seeked",
+            "time": 4.04,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 9.96,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 9.96,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 23,
+        "events": [
+          {
+            "at": 1797554907447,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554907447,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554907453,
+            "type": "seeking",
+            "time": 9.96,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554907512,
+            "type": "seeked",
+            "time": 9.96,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 10,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 10,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 4,
+        "events": [
+          {
+            "at": 1797554907658,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554907658,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554907681,
+            "type": "seeking",
+            "time": 10,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554907693,
+            "type": "seeked",
+            "time": 10,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 10.04,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 10.04,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 5,
+        "events": [
+          {
+            "at": 1797554907834,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554907834,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554907844,
+            "type": "seeking",
+            "time": 10.04,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554907861,
+            "type": "seeked",
+            "time": 10.04,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 15.96,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 15.96,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 24,
+        "events": [
+          {
+            "at": 1797554907991,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554907991,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554908010,
+            "type": "seeking",
+            "time": 15.96,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554908035,
+            "type": "seeked",
+            "time": 15.96,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 16,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 16,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 4,
+        "events": [
+          {
+            "at": 1797554908160,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554908160,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554908178,
+            "type": "seeking",
+            "time": 16,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554908200,
+            "type": "seeked",
+            "time": 16,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 16.04,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 16.04,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 5,
+        "events": [
+          {
+            "at": 1797554908314,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554908314,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554908326,
+            "type": "seeking",
+            "time": 16.04,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554908342,
+            "type": "seeked",
+            "time": 16.04,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 19,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 20,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": true,
+        "error": null,
+        "quality": 25,
+        "events": [
+          {
+            "at": 1797554908465,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554908465,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554908474,
+            "type": "seeking",
+            "time": 19,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554908499,
+            "type": "seeked",
+            "time": 19,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554909503,
+            "type": "ended",
+            "time": 20,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 19.96,
+      "metadata": {
+        "duration": 20,
+        "width": 1536,
+        "height": 746
+      },
+      "final": {
+        "time": 19.96,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": true,
+        "error": null,
+        "quality": 21,
+        "events": [
+          {
+            "at": 1797554909600,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554909600,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554909609,
+            "type": "seeking",
+            "time": 19.96,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554909642,
+            "type": "seeked",
+            "time": 19.96,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    }
+  ]
+}

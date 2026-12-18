@@ -6,6 +6,6 @@
 - [x] Reject the model suggestion that implies unverified medical proximity/access.
 - [x] Validate six-target17skip proposal on a clone with actual document validator.
 - [x] Prepare eight-film, four-branch candidate/live acceptance checker.
-- [ ] Render and inspect native WebM films through the parent production workflow.
-- [ ] Apply approved release with before snapshot and scope receipt.
+- [x] Render, completely decode and inspect the two native WebM films through the parent production workflow.
+- [x] Apply approved release with before snapshot and scope receipt.
 - [ ] Execute candidate and live two-window/media/needs acceptance after actual release.
