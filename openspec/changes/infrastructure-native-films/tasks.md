@@ -1,0 +1,7 @@
+- [x] Extract the meeting requirements and preserve source provenance.
+- [x] Prepare inspected photo/caption layers and first local Gemma review.
+- [x] Assemble two native Fusion films.
+- [ ] Export and inspect WebM deliveries.
+- [ ] Condense the two matching branches without orphaning stored screens.
+- [ ] Verify playback, branching, preserved needs and scope.
+- [ ] Publish and record live acceptance.

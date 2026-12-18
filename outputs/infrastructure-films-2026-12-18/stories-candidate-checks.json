@@ -1,0 +1,357 @@
+{
+  "checks": [
+    {
+      "name": "Document revision equals the applied release",
+      "ok": true
+    },
+    {
+      "name": "Six film before snapshot is exact a19 route baseline",
+      "ok": true
+    },
+    {
+      "name": "Changed scene keys limited to six new film targets",
+      "ok": true
+    },
+    {
+      "name": "All other presentation records remain exact",
+      "ok": true
+    },
+    {
+      "name": "All graph edges and other layout values preserved",
+      "ok": true
+    },
+    {
+      "name": "Only the declared17skip markers added",
+      "ok": true
+    },
+    {
+      "name": "Local media bytes match recorded accepted source E02.1",
+      "ok": true
+    },
+    {
+      "name": "Local media bytes match recorded accepted source E02.3",
+      "ok": true
+    },
+    {
+      "name": "Local media bytes match recorded accepted source E03.1",
+      "ok": true
+    },
+    {
+      "name": "Local media bytes match recorded accepted source E03.2",
+      "ok": true
+    },
+    {
+      "name": "Local media bytes match recorded accepted source E04.1",
+      "ok": true
+    },
+    {
+      "name": "Local media bytes match recorded accepted source E04.2",
+      "ok": true
+    },
+    {
+      "name": "Local media bytes match recorded accepted source E01.3",
+      "ok": true
+    },
+    {
+      "name": "Local media bytes match recorded accepted source E01.1",
+      "ok": true
+    },
+    {
+      "name": "Actual document validator accepts final connected graph",
+      "ok": true
+    },
+    {
+      "name": "E02.1 actual video and flags manager",
+      "ok": true
+    },
+    {
+      "name": "E02.1 actual video and flags client",
+      "ok": true
+    },
+    {
+      "name": "E02.1 controls remain private",
+      "ok": true
+    },
+    {
+      "name": "E02.1 map opens the facility matching the actual story",
+      "ok": true
+    },
+    {
+      "name": "E02.1 stale photo arrows/captions/header absent",
+      "ok": true
+    },
+    {
+      "name": "E02.1 manager speech visible in blue action",
+      "ok": true
+    },
+    {
+      "name": "E02.1 manager seek synchronizes client frame",
+      "ok": true
+    },
+    {
+      "name": "E02.1 final frame held in both windows after end",
+      "ok": true
+    },
+    {
+      "name": "E02.3 actual video and flags manager",
+      "ok": true
+    },
+    {
+      "name": "E02.3 actual video and flags client",
+      "ok": true
+    },
+    {
+      "name": "E02.3 controls remain private",
+      "ok": true
+    },
+    {
+      "name": "E02.3 map opens the facility matching the actual story",
+      "ok": true
+    },
+    {
+      "name": "E02.3 stale photo arrows/captions/header absent",
+      "ok": true
+    },
+    {
+      "name": "E02.3 manager speech visible in blue action",
+      "ok": true
+    },
+    {
+      "name": "E02.3 manager seek synchronizes client frame",
+      "ok": true
+    },
+    {
+      "name": "E02.3 final frame held in both windows after end",
+      "ok": true
+    },
+    {
+      "name": "E03.1 actual video and flags manager",
+      "ok": true
+    },
+    {
+      "name": "E03.1 actual video and flags client",
+      "ok": true
+    },
+    {
+      "name": "E03.1 controls remain private",
+      "ok": true
+    },
+    {
+      "name": "E03.1 map opens the facility matching the actual story",
+      "ok": true
+    },
+    {
+      "name": "E03.1 stale photo arrows/captions/header absent",
+      "ok": true
+    },
+    {
+      "name": "E03.1 manager speech visible in blue action",
+      "ok": true
+    },
+    {
+      "name": "E03.1 manager seek synchronizes client frame",
+      "ok": true
+    },
+    {
+      "name": "E03.1 final frame held in both windows after end",
+      "ok": true
+    },
+    {
+      "name": "E03.2 actual video and flags manager",
+      "ok": true
+    },
+    {
+      "name": "E03.2 actual video and flags client",
+      "ok": true
+    },
+    {
+      "name": "E03.2 controls remain private",
+      "ok": true
+    },
+    {
+      "name": "E03.2 map opens the facility matching the actual story",
+      "ok": true
+    },
+    {
+      "name": "E03.2 stale photo arrows/captions/header absent",
+      "ok": true
+    },
+    {
+      "name": "E03.2 manager speech visible in blue action",
+      "ok": true
+    },
+    {
+      "name": "E03.2 manager seek synchronizes client frame",
+      "ok": true
+    },
+    {
+      "name": "E03.2 final frame held in both windows after end",
+      "ok": true
+    },
+    {
+      "name": "E04.1 actual video and flags manager",
+      "ok": true
+    },
+    {
+      "name": "E04.1 actual video and flags client",
+      "ok": true
+    },
+    {
+      "name": "E04.1 controls remain private",
+      "ok": true
+    },
+    {
+      "name": "E04.1 map opens the facility matching the actual story",
+      "ok": true
+    },
+    {
+      "name": "E04.1 stale photo arrows/captions/header absent",
+      "ok": true
+    },
+    {
+      "name": "E04.1 manager speech visible in blue action",
+      "ok": true
+    },
+    {
+      "name": "E04.1 manager seek synchronizes client frame",
+      "ok": true
+    },
+    {
+      "name": "E04.1 final frame held in both windows after end",
+      "ok": true
+    },
+    {
+      "name": "E04.2 actual video and flags manager",
+      "ok": true
+    },
+    {
+      "name": "E04.2 actual video and flags client",
+      "ok": true
+    },
+    {
+      "name": "E04.2 controls remain private",
+      "ok": true
+    },
+    {
+      "name": "E04.2 map opens the facility matching the actual story",
+      "ok": true
+    },
+    {
+      "name": "E04.2 stale photo arrows/captions/header absent",
+      "ok": true
+    },
+    {
+      "name": "E04.2 manager speech visible in blue action",
+      "ok": true
+    },
+    {
+      "name": "E04.2 manager seek synchronizes client frame",
+      "ok": true
+    },
+    {
+      "name": "E04.2 final frame held in both windows after end",
+      "ok": true
+    },
+    {
+      "name": "E01.3 actual video and flags manager",
+      "ok": true
+    },
+    {
+      "name": "E01.3 actual video and flags client",
+      "ok": true
+    },
+    {
+      "name": "E01.3 controls remain private",
+      "ok": true
+    },
+    {
+      "name": "E01.3 stale photo arrows/captions/header absent",
+      "ok": true
+    },
+    {
+      "name": "E01.3 manager speech visible in blue action",
+      "ok": true
+    },
+    {
+      "name": "E01.3 manager seek synchronizes client frame",
+      "ok": true
+    },
+    {
+      "name": "E01.3 final frame held in both windows after end",
+      "ok": true
+    },
+    {
+      "name": "E01.1 actual video and flags manager",
+      "ok": true
+    },
+    {
+      "name": "E01.1 actual video and flags client",
+      "ok": true
+    },
+    {
+      "name": "E01.1 controls remain private",
+      "ok": true
+    },
+    {
+      "name": "E01.1 stale photo arrows/captions/header absent",
+      "ok": true
+    },
+    {
+      "name": "E01.1 manager speech visible in blue action",
+      "ok": true
+    },
+    {
+      "name": "E01.1 manager seek synchronizes client frame",
+      "ok": true
+    },
+    {
+      "name": "E01.1 final frame held in both windows after end",
+      "ok": true
+    },
+    {
+      "name": "Expected selected order contains all six films once",
+      "ok": true
+    },
+    {
+      "name": "Child originals remain daycare then school",
+      "ok": true
+    },
+    {
+      "name": "All four selected histories run in order and merge once",
+      "ok": true
+    },
+    {
+      "name": "Back crosses medical and shopping boundary without losing selection",
+      "ok": true
+    },
+    {
+      "name": "Next follows the same chosen order and can skip playback",
+      "ok": true
+    },
+    {
+      "name": "All four choices retained in private needs",
+      "ok": true
+    },
+    {
+      "name": "Budget retained end to end",
+      "ok": true
+    },
+    {
+      "name": "Route address retained end to end",
+      "ok": true
+    },
+    {
+      "name": "Free-text need retained end to end",
+      "ok": true
+    },
+    {
+      "name": "Private cue/needs/editor never appear on client",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

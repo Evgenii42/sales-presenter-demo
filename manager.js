@@ -633,6 +633,16 @@ function startManager(session, send) {
     for(const choice of routeGraph.extraChoices(id)){const button=document.createElement('button');button.type='button';button.dataset.graphChoice=choice.id;button.textContent=choice.title;button.setAttribute('aria-pressed',String(routeGraph.selections(id).includes(choice.id)));button.onclick=()=>routeGraph.toggle(id,choice.id);options.append(button);}
   }
 
+  function infrastructureMapQuery(id){
+    for(const[key,record]of Object.entries(activeAuthoringDoc.scenes||{})){
+      if(!key.startsWith('['))continue;
+      try{
+        const parts=JSON.parse(key),query=record.fields?.['manager-map-query'];
+        if(parts[0]===demoProject&&parts[1]===id&&parts[2]==='brand'&&parts[4]===0&&typeof query==='string'&&query.trim())return query.trim();
+      }catch(_){}
+    }
+    return brandManagerContent.scenes[id]?.mapQuery||'инфраструктура Эко Бунино';
+  }
   function showInfrastructureControls(id){
     const box=byId('infrastructure-controls'),active=isInfrastructureStory(id);box.hidden=!active;if(!active)return;
     const config=brandContent.infrastructure,atChoice=id===config.entry||id===config.merge,authored=hasAuthoredScreenType(id),selected=accents.get('U07')||0;
@@ -645,7 +655,7 @@ function startManager(session, send) {
     const gallery=byId('infrastructure-gallery'),images=brandContent.scenes[id]?.gallery||[];gallery.replaceChildren();gallery.hidden=authored||images.length<2;
     if(!gallery.hidden)images.forEach((image,i)=>{const button=document.createElement('button');button.type='button';button.textContent=image.control;button.dataset.infrastructurePhoto=i+1;button.setAttribute('aria-pressed',String((accents.get(sceneKey(id))||1)===i+1));button.onclick=()=>{accents.set(sceneKey(id),i+1);show(true);};gallery.append(button);});
     byId('infrastructure-change').hidden=atChoice||authored;
-    byId('infrastructure-map').href='https://yandex.ru/maps/?text='+encodeURIComponent(brandManagerContent.scenes[id]?.mapQuery||'инфраструктура Эко Бунино');
+    byId('infrastructure-map').href='https://yandex.ru/maps/?text='+encodeURIComponent(infrastructureMapQuery(id));
   }
   byId('infrastructure-change').addEventListener('click',()=>go('U07'),options);
   function inferInfrastructureChoice(){
