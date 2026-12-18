@@ -1,0 +1,727 @@
+{
+  "src": "outputs/infrastructure-films-2026-12-18/seek-encoder/medical-visit-remux.webm",
+  "realByteRangeServer": true,
+  "network": [
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=0-",
+      "start": 0,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=6094848-",
+      "start": 6094848,
+      "end": 6121075
+    },
+    {
+      "range": "bytes=1048576-",
+      "start": 1048576,
+      "end": 6121075
+    }
+  ],
+  "fullChapterProbe": true,
+  "passed": 7,
+  "failed": 5,
+  "results": [
+    {
+      "target": 0,
+      "final": {
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 4,
+        "events": [
+          {
+            "at": 1797554685756,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554685756,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554685765,
+            "type": "seeking",
+            "time": 0,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554685965,
+            "type": "seeked",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 3.96,
+      "final": {
+        "time": 3.96,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 98,
+        "events": [
+          {
+            "at": 1797554686184,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554686184,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554686216,
+            "type": "seeking",
+            "time": 3.96,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554686385,
+            "type": "seeked",
+            "time": 3.96,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 4,
+      "final": {
+        "time": 4,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 100,
+        "events": [
+          {
+            "at": 1797554686487,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554686487,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554686493,
+            "type": "seeking",
+            "time": 4,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554686556,
+            "type": "seeked",
+            "time": 4,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 4.04,
+      "final": {
+        "time": 4.04,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 101,
+        "events": [
+          {
+            "at": 1797554686659,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554686659,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554686676,
+            "type": "seeking",
+            "time": 4.04,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554686741,
+            "type": "seeked",
+            "time": 4.04,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 9.96,
+      "final": {
+        "time": 9.96,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 121,
+        "events": [
+          {
+            "at": 1797554686832,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554686832,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554686841,
+            "type": "seeking",
+            "time": 9.96,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554686903,
+            "type": "seeked",
+            "time": 9.96,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 10,
+      "final": {
+        "time": 10,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 122,
+        "events": [
+          {
+            "at": 1797554687008,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687008,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687026,
+            "type": "seeking",
+            "time": 10,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554687086,
+            "type": "seeked",
+            "time": 10,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 10.04,
+      "final": {
+        "time": 10.04,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "ended": false,
+        "error": null,
+        "quality": 123,
+        "events": [
+          {
+            "at": 1797554687197,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687197,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687209,
+            "type": "seeking",
+            "time": 10.04,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554687271,
+            "type": "seeked",
+            "time": 10.04,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "target": 15.96,
+      "final": {
+        "time": 15.96,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "ended": false,
+        "error": {
+          "code": 3,
+          "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+        },
+        "quality": 0,
+        "events": [
+          {
+            "at": 1797554687366,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687366,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687376,
+            "type": "seeking",
+            "time": 15.96,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554687390,
+            "type": "error",
+            "time": 15.96,
+            "readyState": 1,
+            "error": {
+              "code": 3,
+              "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+            }
+          }
+        ]
+      },
+      "passed": false
+    },
+    {
+      "target": 16,
+      "final": {
+        "time": 16,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "ended": false,
+        "error": {
+          "code": 3,
+          "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+        },
+        "quality": 0,
+        "events": [
+          {
+            "at": 1797554687531,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687531,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687543,
+            "type": "seeking",
+            "time": 16,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554687554,
+            "type": "error",
+            "time": 16,
+            "readyState": 1,
+            "error": {
+              "code": 3,
+              "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+            }
+          }
+        ]
+      },
+      "passed": false
+    },
+    {
+      "target": 16.04,
+      "final": {
+        "time": 16.04,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "ended": false,
+        "error": {
+          "code": 3,
+          "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+        },
+        "quality": 0,
+        "events": [
+          {
+            "at": 1797554687714,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687714,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687726,
+            "type": "seeking",
+            "time": 16.04,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554687741,
+            "type": "error",
+            "time": 16.04,
+            "readyState": 1,
+            "error": {
+              "code": 3,
+              "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+            }
+          }
+        ]
+      },
+      "passed": false
+    },
+    {
+      "target": 19,
+      "final": {
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "ended": false,
+        "error": {
+          "code": 3,
+          "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+        },
+        "quality": 0,
+        "events": [
+          {
+            "at": 1797554687884,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687884,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554687893,
+            "type": "seeking",
+            "time": 19,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554687908,
+            "type": "error",
+            "time": 19,
+            "readyState": 1,
+            "error": {
+              "code": 3,
+              "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+            }
+          }
+        ]
+      },
+      "passed": false
+    },
+    {
+      "target": 19.96,
+      "final": {
+        "time": 19.96,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "ended": false,
+        "error": {
+          "code": 3,
+          "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+        },
+        "quality": 0,
+        "events": [
+          {
+            "at": 1797554688041,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554688041,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554688045,
+            "type": "seeking",
+            "time": 19.96,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554688058,
+            "type": "error",
+            "time": 19.96,
+            "readyState": 1,
+            "error": {
+              "code": 3,
+              "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+            }
+          }
+        ]
+      },
+      "passed": false
+    }
+  ]
+}

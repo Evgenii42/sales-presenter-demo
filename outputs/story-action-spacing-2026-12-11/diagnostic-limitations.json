@@ -1,0 +1,26 @@
+{
+  "initialGeometry": {
+    "result": "invalid sample",
+    "reason": "The first stage-6 branch screen had no map link or sharing panel; hidden rectangles cannot be measured.",
+    "correctedSample": "S61.3",
+    "evidence": "geometry.json"
+  },
+  "fullAuditWorkspaceStep": {
+    "result": "timeout",
+    "reason": "The empty-content dev server serves a legacy registry without the current create-editor form.",
+    "evidence": "workspace-audit-fixed/findings.json"
+  },
+  "workspaceDiagnosticSelectors": {
+    "result": "timeout",
+    "reason": "Initial selectors assumed IDs that the actual form does not use; replaced with accessible roles/names.",
+    "evidence": "workspace-audit-fixed/findings.json"
+  },
+  "clippedCandidates": {
+    "reason": "Scrollable navigation and link-list items outside their painted region must not be compared against controls outside that scroll surface.",
+    "evidence": "editor-audit-final/findings.json"
+  },
+  "stickyFooter": {
+    "reason": "Underlying form content scrolls beneath the footer; controls remain reachable above it.",
+    "evidence": "extra-geometry.json"
+  }
+}

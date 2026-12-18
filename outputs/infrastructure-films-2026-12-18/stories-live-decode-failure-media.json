@@ -1,0 +1,2910 @@
+{
+  "message": "page.waitForFunction: Timeout 30000ms exceeded.",
+  "lastSeek": {
+    "id": "E04.2",
+    "target": 19,
+    "before": {
+      "manager": {
+        "scene": "E04.2",
+        "visibility": "visible",
+        "focused": true,
+        "video": {
+          "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+          "currentSrc": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+          "time": 0,
+          "duration": 20,
+          "paused": true,
+          "ended": false,
+          "seeking": false,
+          "readyState": 4,
+          "networkState": 2,
+          "rate": 1,
+          "error": null,
+          "buffered": [
+            [
+              0,
+              1.391
+            ]
+          ],
+          "seekable": [
+            [
+              0,
+              20
+            ]
+          ]
+        },
+        "controls": {
+          "value": "0",
+          "max": "20",
+          "disabled": false,
+          "time": "0:00 / 0:20",
+          "status": "",
+          "play": "Воспроизвести"
+        },
+        "events": [
+          {
+            "at": 1797554287509,
+            "type": "ended",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 18,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554289153,
+            "type": "loadedmetadata",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554289153,
+            "type": "loadeddata",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554289198,
+            "type": "seeking",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554290054,
+            "type": "seeked",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554290069,
+            "type": "ratechange",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554290816,
+            "type": "play",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19.0957,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554291419,
+            "type": "pause",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 20,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554291419,
+            "type": "ended",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 20,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554292905,
+            "type": "loadedmetadata",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554292905,
+            "type": "loadeddata",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554292947,
+            "type": "seeking",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554294019,
+            "type": "seeked",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554294041,
+            "type": "ratechange",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554294421,
+            "type": "play",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17.076,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554295042,
+            "type": "pause",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 18,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554295042,
+            "type": "ended",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 18,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554296567,
+            "type": "loadedmetadata",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554296567,
+            "type": "loadeddata",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554296605,
+            "type": "seeking",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554297153,
+            "type": "seeked",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554297173,
+            "type": "ratechange",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554298177,
+            "type": "play",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17.0841,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554298802,
+            "type": "pause",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 18,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554298802,
+            "type": "ended",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 18,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554300164,
+            "type": "loadedmetadata",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554300164,
+            "type": "loadeddata",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554300583,
+            "type": "seeking",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554302226,
+            "type": "seeked",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554302242,
+            "type": "ratechange",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554303742,
+            "type": "play",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19.0761,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554304368,
+            "type": "pause",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 20,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554304368,
+            "type": "ended",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 20,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554305971,
+            "type": "loadedmetadata",
+            "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554305971,
+            "type": "loadeddata",
+            "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          }
+        ]
+      },
+      "client": {
+        "scene": "E04.2",
+        "visibility": "visible",
+        "focused": true,
+        "video": {
+          "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+          "currentSrc": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+          "time": 0,
+          "duration": 20,
+          "paused": true,
+          "ended": false,
+          "seeking": false,
+          "readyState": 4,
+          "networkState": 2,
+          "rate": 1,
+          "error": null,
+          "buffered": [
+            [
+              0,
+              1.527
+            ]
+          ],
+          "seekable": [
+            [
+              0,
+              20
+            ]
+          ]
+        },
+        "controls": null,
+        "events": [
+          {
+            "at": 1797554286615,
+            "type": "seeking",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554286636,
+            "type": "ratechange",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554286803,
+            "type": "seeked",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554286901,
+            "type": "play",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 17.0001,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554287509,
+            "type": "pause",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 17.9127,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554288767,
+            "type": "loadedmetadata",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554288767,
+            "type": "loadeddata",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554290054,
+            "type": "seeking",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554290070,
+            "type": "ratechange",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554290717,
+            "type": "seeked",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554290816,
+            "type": "play",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554291419,
+            "type": "pause",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19.9048,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554292704,
+            "type": "loadedmetadata",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554292704,
+            "type": "loadeddata",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554294019,
+            "type": "seeking",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554294041,
+            "type": "ratechange",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554294339,
+            "type": "seeked",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554294422,
+            "type": "play",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17.0001,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554295043,
+            "type": "pause",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17.931,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554296350,
+            "type": "loadedmetadata",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554296350,
+            "type": "loadeddata",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554297153,
+            "type": "seeking",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554297174,
+            "type": "ratechange",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554298086,
+            "type": "seeked",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554298178,
+            "type": "play",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17.0001,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554298802,
+            "type": "pause",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17.9361,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554300549,
+            "type": "loadedmetadata",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554300550,
+            "type": "loadeddata",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554302226,
+            "type": "seeking",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554302243,
+            "type": "ratechange",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554302363,
+            "type": "seeked",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554303743,
+            "type": "play",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554304368,
+            "type": "pause",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19.9375,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554305750,
+            "type": "loadedmetadata",
+            "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554305750,
+            "type": "loadeddata",
+            "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          }
+        ]
+      }
+    },
+    "afterDispatch": {
+      "manager": {
+        "scene": "E04.2",
+        "visibility": "visible",
+        "focused": true,
+        "video": {
+          "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+          "currentSrc": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+          "time": 19,
+          "duration": 20,
+          "paused": true,
+          "ended": false,
+          "seeking": true,
+          "readyState": 1,
+          "networkState": 2,
+          "rate": 1,
+          "error": null,
+          "buffered": [
+            [
+              0,
+              1.391
+            ]
+          ],
+          "seekable": [
+            [
+              0,
+              20
+            ]
+          ]
+        },
+        "controls": {
+          "value": "19",
+          "max": "20",
+          "disabled": true,
+          "time": "0:19 / 0:20",
+          "status": "Переходим к выбранному моменту…",
+          "play": "Воспроизвести"
+        },
+        "events": [
+          {
+            "at": 1797554289153,
+            "type": "loadedmetadata",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554289153,
+            "type": "loadeddata",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554289198,
+            "type": "seeking",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554290054,
+            "type": "seeked",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554290069,
+            "type": "ratechange",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554290816,
+            "type": "play",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19.0957,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554291419,
+            "type": "pause",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 20,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554291419,
+            "type": "ended",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 20,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554292905,
+            "type": "loadedmetadata",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554292905,
+            "type": "loadeddata",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554292947,
+            "type": "seeking",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554294019,
+            "type": "seeked",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554294041,
+            "type": "ratechange",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554294421,
+            "type": "play",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17.076,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554295042,
+            "type": "pause",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 18,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554295042,
+            "type": "ended",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 18,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554296567,
+            "type": "loadedmetadata",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554296567,
+            "type": "loadeddata",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554296605,
+            "type": "seeking",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554297153,
+            "type": "seeked",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554297173,
+            "type": "ratechange",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554298177,
+            "type": "play",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17.0841,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554298802,
+            "type": "pause",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 18,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554298802,
+            "type": "ended",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 18,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554300164,
+            "type": "loadedmetadata",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554300164,
+            "type": "loadeddata",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554300583,
+            "type": "seeking",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554302226,
+            "type": "seeked",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554302242,
+            "type": "ratechange",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554303742,
+            "type": "play",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19.0761,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554304368,
+            "type": "pause",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 20,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554304368,
+            "type": "ended",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 20,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554305971,
+            "type": "loadedmetadata",
+            "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554305971,
+            "type": "loadeddata",
+            "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554306011,
+            "type": "seeking",
+            "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          }
+        ]
+      },
+      "client": {
+        "scene": "E04.2",
+        "visibility": "visible",
+        "focused": true,
+        "video": {
+          "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+          "currentSrc": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+          "time": 0,
+          "duration": 20,
+          "paused": true,
+          "ended": false,
+          "seeking": false,
+          "readyState": 4,
+          "networkState": 2,
+          "rate": 1,
+          "error": null,
+          "buffered": [
+            [
+              0,
+              1.527
+            ]
+          ],
+          "seekable": [
+            [
+              0,
+              20
+            ]
+          ]
+        },
+        "controls": null,
+        "events": [
+          {
+            "at": 1797554286615,
+            "type": "seeking",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554286636,
+            "type": "ratechange",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554286803,
+            "type": "seeked",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554286901,
+            "type": "play",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 17.0001,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554287509,
+            "type": "pause",
+            "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+            "time": 17.9127,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554288767,
+            "type": "loadedmetadata",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554288767,
+            "type": "loadeddata",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554290054,
+            "type": "seeking",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554290070,
+            "type": "ratechange",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554290717,
+            "type": "seeked",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554290816,
+            "type": "play",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554291419,
+            "type": "pause",
+            "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+            "time": 19.9048,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554292704,
+            "type": "loadedmetadata",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554292704,
+            "type": "loadeddata",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554294019,
+            "type": "seeking",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554294041,
+            "type": "ratechange",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554294339,
+            "type": "seeked",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554294422,
+            "type": "play",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17.0001,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554295043,
+            "type": "pause",
+            "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+            "time": 17.931,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554296350,
+            "type": "loadedmetadata",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554296350,
+            "type": "loadeddata",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 0,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554297153,
+            "type": "seeking",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554297174,
+            "type": "ratechange",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554298086,
+            "type": "seeked",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554298178,
+            "type": "play",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17.0001,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554298802,
+            "type": "pause",
+            "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+            "time": 17.9361,
+            "duration": 18,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554300549,
+            "type": "loadedmetadata",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554300550,
+            "type": "loadeddata",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554302226,
+            "type": "seeking",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554302243,
+            "type": "ratechange",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": true,
+            "readyState": 1,
+            "connected": true
+          },
+          {
+            "at": 1797554302363,
+            "type": "seeked",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554303743,
+            "type": "play",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554304368,
+            "type": "pause",
+            "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+            "time": 19.9375,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554305750,
+            "type": "loadedmetadata",
+            "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          },
+          {
+            "at": 1797554305750,
+            "type": "loadeddata",
+            "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+            "time": 0,
+            "duration": 20,
+            "seeking": false,
+            "readyState": 4,
+            "connected": true
+          }
+        ]
+      }
+    }
+  },
+  "manager": {
+    "scene": "E04.2",
+    "visibility": "visible",
+    "focused": true,
+    "video": {
+      "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "currentSrc": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "time": 0,
+      "duration": 20,
+      "paused": true,
+      "ended": false,
+      "seeking": false,
+      "readyState": 4,
+      "networkState": 1,
+      "rate": 1,
+      "error": null,
+      "buffered": [
+        [
+          0,
+          4.817
+        ]
+      ],
+      "seekable": [
+        [
+          0,
+          20
+        ]
+      ]
+    },
+    "controls": {
+      "value": "0",
+      "max": "20",
+      "disabled": false,
+      "time": "0:00 / 0:20",
+      "status": "",
+      "play": "Воспроизвести"
+    },
+    "events": [
+      {
+        "at": 1797554290069,
+        "type": "ratechange",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554290816,
+        "type": "play",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 19.0957,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554291419,
+        "type": "pause",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 20,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554291419,
+        "type": "ended",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 20,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554292905,
+        "type": "loadedmetadata",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 0,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554292905,
+        "type": "loadeddata",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 0,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554292947,
+        "type": "seeking",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554294019,
+        "type": "seeked",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554294041,
+        "type": "ratechange",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554294421,
+        "type": "play",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 17.076,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554295042,
+        "type": "pause",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 18,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554295042,
+        "type": "ended",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 18,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554296567,
+        "type": "loadedmetadata",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 0,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554296567,
+        "type": "loadeddata",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 0,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554296605,
+        "type": "seeking",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554297153,
+        "type": "seeked",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554297173,
+        "type": "ratechange",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554298177,
+        "type": "play",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 17.0841,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554298802,
+        "type": "pause",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 18,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554298802,
+        "type": "ended",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 18,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554300164,
+        "type": "loadedmetadata",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554300164,
+        "type": "loadeddata",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554300583,
+        "type": "seeking",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554302226,
+        "type": "seeked",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554302242,
+        "type": "ratechange",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554303742,
+        "type": "play",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 19.0761,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554304368,
+        "type": "pause",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 20,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554304368,
+        "type": "ended",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 20,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554305971,
+        "type": "loadedmetadata",
+        "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554305971,
+        "type": "loadeddata",
+        "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554306011,
+        "type": "seeking",
+        "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554306582,
+        "type": "error",
+        "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554306583,
+        "type": "emptied",
+        "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+        "time": 0,
+        "duration": null,
+        "seeking": false,
+        "readyState": 0,
+        "connected": true
+      },
+      {
+        "at": 1797554306897,
+        "type": "loadedmetadata",
+        "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554306897,
+        "type": "loadeddata",
+        "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      }
+    ]
+  },
+  "client": {
+    "scene": "E04.2",
+    "visibility": "visible",
+    "focused": true,
+    "video": {
+      "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "currentSrc": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "time": 0,
+      "duration": 20,
+      "paused": true,
+      "ended": false,
+      "seeking": false,
+      "readyState": 4,
+      "networkState": 1,
+      "rate": 1,
+      "error": null,
+      "buffered": [
+        [
+          0,
+          4.896
+        ]
+      ],
+      "seekable": [
+        [
+          0,
+          20
+        ]
+      ]
+    },
+    "controls": null,
+    "events": [
+      {
+        "at": 1797554286615,
+        "type": "seeking",
+        "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554286636,
+        "type": "ratechange",
+        "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554286803,
+        "type": "seeked",
+        "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554286901,
+        "type": "play",
+        "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+        "time": 17.0001,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554287509,
+        "type": "pause",
+        "src": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+        "time": 17.9127,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554288767,
+        "type": "loadedmetadata",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554288767,
+        "type": "loadeddata",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554290054,
+        "type": "seeking",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554290070,
+        "type": "ratechange",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554290717,
+        "type": "seeked",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554290816,
+        "type": "play",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554291419,
+        "type": "pause",
+        "src": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+        "time": 19.9048,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554292704,
+        "type": "loadedmetadata",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 0,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554292704,
+        "type": "loadeddata",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 0,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554294019,
+        "type": "seeking",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554294041,
+        "type": "ratechange",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554294339,
+        "type": "seeked",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554294422,
+        "type": "play",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 17.0001,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554295043,
+        "type": "pause",
+        "src": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+        "time": 17.931,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554296350,
+        "type": "loadedmetadata",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 0,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554296350,
+        "type": "loadeddata",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 0,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554297153,
+        "type": "seeking",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554297174,
+        "type": "ratechange",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554298086,
+        "type": "seeked",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 17,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554298178,
+        "type": "play",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 17.0001,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554298802,
+        "type": "pause",
+        "src": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+        "time": 17.9361,
+        "duration": 18,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554300549,
+        "type": "loadedmetadata",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554300550,
+        "type": "loadeddata",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554302226,
+        "type": "seeking",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554302243,
+        "type": "ratechange",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "connected": true
+      },
+      {
+        "at": 1797554302363,
+        "type": "seeked",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554303743,
+        "type": "play",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 19,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554304368,
+        "type": "pause",
+        "src": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+        "time": 19.9375,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554305750,
+        "type": "loadedmetadata",
+        "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      },
+      {
+        "at": 1797554305750,
+        "type": "loadeddata",
+        "src": "media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "connected": true
+      }
+    ]
+  },
+  "network": [
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "status": 206,
+      "range": "bytes 0-7702858/7702859",
+      "at": 1797554285423
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554285438
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "status": 206,
+      "range": "bytes 0-7702858/7702859",
+      "at": 1797554285579
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554285614
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554285655
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "status": 206,
+      "range": "bytes 7700480-7702858/7702859",
+      "at": 1797554285783
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "status": 206,
+      "range": "bytes 360448-7702858/7702859",
+      "at": 1797554285860
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "status": 206,
+      "range": "bytes 360448-7702858/7702859",
+      "at": 1797554286065
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554286168
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "status": 206,
+      "range": "bytes 6291456-7702858/7702859",
+      "at": 1797554286695
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "status": 206,
+      "range": "bytes 0-7356033/7356034",
+      "at": 1797554288747
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554288767
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "status": 206,
+      "range": "bytes 0-7356033/7356034",
+      "at": 1797554289129
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554289165
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554289200
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "status": 206,
+      "range": "bytes 7340032-7356033/7356034",
+      "at": 1797554289386
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "status": 206,
+      "range": "bytes 262144-7356033/7356034",
+      "at": 1797554289472
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "status": 206,
+      "range": "bytes 262144-7356033/7356034",
+      "at": 1797554289714
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554289816
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "status": 206,
+      "range": "bytes 6520832-7356033/7356034",
+      "at": 1797554290130
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554290140
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "status": 206,
+      "range": "bytes 6750208-7356033/7356034",
+      "at": 1797554290260
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554290378
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "status": 206,
+      "range": "bytes 6914048-7356033/7356034",
+      "at": 1797554290475
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "status": 206,
+      "range": "bytes 0-6385268/6385269",
+      "at": 1797554292694
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554292704
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "status": 206,
+      "range": "bytes 0-6385268/6385269",
+      "at": 1797554292886
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554292917
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554292949
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "status": 206,
+      "range": "bytes 6356992-6385268/6385269",
+      "at": 1797554293112
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "status": 206,
+      "range": "bytes 327680-6385268/6385269",
+      "at": 1797554293188
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "status": 206,
+      "range": "bytes 229376-6385268/6385269",
+      "at": 1797554293554
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554293645
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "status": 206,
+      "range": "bytes 5406720-6385268/6385269",
+      "at": 1797554294099
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554294138
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "status": 206,
+      "range": "bytes 6029312-6385268/6385269",
+      "at": 1797554294222
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "status": 206,
+      "range": "bytes 0-5919997/5919998",
+      "at": 1797554296330
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554296350
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "status": 206,
+      "range": "bytes 0-5919997/5919998",
+      "at": 1797554296542
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554296571
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554296607
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "status": 206,
+      "range": "bytes 5898240-5919997/5919998",
+      "at": 1797554296754
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "status": 206,
+      "range": "bytes 327680-5919997/5919998",
+      "at": 1797554296830
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "status": 206,
+      "range": "bytes 360448-5919997/5919998",
+      "at": 1797554297022
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554297117
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "status": 206,
+      "range": "bytes 4882432-5919997/5919998",
+      "at": 1797554297321
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554297324
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "status": 206,
+      "range": "bytes 5046272-5919997/5919998",
+      "at": 1797554297422
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554297518
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "status": 206,
+      "range": "bytes 5177344-5919997/5919998",
+      "at": 1797554297637
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554297770
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "status": 206,
+      "range": "bytes 5701632-5919997/5919998",
+      "at": 1797554297854
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554298069
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 0-9226878/9226879",
+      "at": 1797554300020
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 0-9226878/9226879",
+      "at": 1797554300105
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554300170
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 9207808-9226878/9226879",
+      "at": 1797554300549
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554300554
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 360448-9226878/9226879",
+      "at": 1797554300850
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554301118
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 9207808-9226878/9226879",
+      "at": 1797554301163
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 6422528-9226878/9226879",
+      "at": 1797554301470
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554301473
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554301473
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 425984-9226878/9226879",
+      "at": 1797554301688
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554301743
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 6488064-9226878/9226879",
+      "at": 1797554301965
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 6422528-9226878/9226879",
+      "at": 1797554302300
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554302305
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 7471104-9226878/9226879",
+      "at": 1797554302308
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554302308
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "status": 206,
+      "range": "bytes 8519680-9226878/9226879",
+      "at": 1797554302311
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "status": 206,
+      "range": "bytes 0-6121075/6121076",
+      "at": 1797554305730
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554305750
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "status": 206,
+      "range": "bytes 0-6121075/6121076",
+      "at": 1797554305945
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554305974
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554306013
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "status": 206,
+      "range": "bytes 6094848-6121075/6121076",
+      "at": 1797554306158
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "status": 206,
+      "range": "bytes 393216-6121075/6121076",
+      "at": 1797554306236
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "status": 206,
+      "range": "bytes 458752-6121075/6121076",
+      "at": 1797554306450
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554306574
+    },
+    {
+      "type": "response",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "status": 206,
+      "range": "bytes 1245184-6121075/6121076",
+      "at": 1797554306772
+    },
+    {
+      "type": "response",
+      "url": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "status": 206,
+      "range": "bytes 0-6121075/6121076",
+      "at": 1797554306876
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554306931
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554307089
+    },
+    {
+      "type": "response",
+      "url": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "status": 206,
+      "range": "bytes 6094848-6121075/6121076",
+      "at": 1797554307208
+    },
+    {
+      "type": "response",
+      "url": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "status": 206,
+      "range": "bytes 425984-6121075/6121076",
+      "at": 1797554307283
+    },
+    {
+      "type": "requestfailed",
+      "url": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "error": "net::ERR_ABORTED",
+      "at": 1797554307283
+    }
+  ]
+}

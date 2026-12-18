@@ -1,0 +1,488 @@
+{
+  "width": 1536,
+  "height": 746,
+  "fps": 25,
+  "fontDirectory": "content/meeting-2026-12-16/video-kit/kit/fonts",
+  "sourceDate": "2026-12-18",
+  "sources": {
+    "metro": "https://www.mosmetro.ru/metro-map",
+    "university": "https://mosmetro.ru/passengers/information/stations/23",
+    "luzhniki": "https://www.mosmetro.ru/passengers/information/stations/22",
+    "centre": "https://www.mosmetro.ru/passengers/information/stations/17",
+    "interchange": "https://www.mosmetro.ru/news/details/6231",
+    "bkl": "https://mosmetro.ru/passengers/information/stations/428",
+    "future": "https://transport.mos.ru/mostrans/all_news/132122"
+  },
+  "clips": [
+    {
+      "id": "01-city",
+      "scene": "T01.2",
+      "seconds": 14,
+      "question": "Куда можно поехать от метро по одной линии?",
+      "credit": "Схема связей. Промежуточные станции не показаны. Источник: Московский метрополитен",
+      "routes": [
+        {
+          "points": [
+            [
+              180,
+              356
+            ],
+            [
+              630,
+              356
+            ],
+            [
+              980,
+              356
+            ],
+            [
+              1330,
+              356
+            ]
+          ],
+          "color": "#DA2437",
+          "start": 0.6,
+          "duration": 7.7
+        }
+      ],
+      "labels": [
+        {
+          "at": [
+            62,
+            407
+          ],
+          "text": [
+            "Новомосковская"
+          ],
+          "anchor": [
+            180,
+            356
+          ],
+          "start": 0.0,
+          "color": "#007BFC",
+          "source": "interchange"
+        },
+        {
+          "at": [
+            510,
+            407
+          ],
+          "text": [
+            "Университет"
+          ],
+          "anchor": [
+            630,
+            356
+          ],
+          "start": 3.8,
+          "source": "university"
+        },
+        {
+          "at": [
+            834,
+            407
+          ],
+          "text": [
+            "Воробьевы горы"
+          ],
+          "anchor": [
+            980,
+            356
+          ],
+          "start": 6.1,
+          "source": "luzhniki"
+        },
+        {
+          "at": [
+            1174,
+            407
+          ],
+          "text": [
+            "Библиотека",
+            "им. Ленина"
+          ],
+          "anchor": [
+            1330,
+            356
+          ],
+          "start": 8.3,
+          "source": "centre"
+        },
+        {
+          "at": [
+            527,
+            194
+          ],
+          "text": [
+            "В МГУ",
+            "Выход 1 к университету"
+          ],
+          "anchor": [
+            630,
+            356
+          ],
+          "start": 3.8,
+          "leader": true,
+          "source": "university"
+        },
+        {
+          "at": [
+            836,
+            194
+          ],
+          "text": [
+            "В «Лужники»",
+            "Выход 3 к аренам"
+          ],
+          "anchor": [
+            980,
+            356
+          ],
+          "start": 6.1,
+          "leader": true,
+          "source": "luzhniki"
+        },
+        {
+          "at": [
+            1174,
+            194
+          ],
+          "text": [
+            "В центр",
+            "Моховая, Воздвиженка"
+          ],
+          "anchor": [
+            1330,
+            356
+          ],
+          "start": 8.3,
+          "leader": true,
+          "source": "centre"
+        },
+        {
+          "at": [
+            62,
+            66
+          ],
+          "text": [
+            "1  Сокольническая линия"
+          ],
+          "start": 0.0,
+          "color": "#DA2437",
+          "source": "metro"
+        },
+        {
+          "at": [
+            62,
+            574
+          ],
+          "text": [
+            "Выберите знакомую точку",
+            "Остальной путь уточним на карте"
+          ],
+          "start": 9.5,
+          "color": "#172E58",
+          "source": "meeting 00:44:34"
+        }
+      ]
+    },
+    {
+      "id": "02-future",
+      "scene": "T01.3",
+      "seconds": 16,
+      "question": "Как строящаяся станция связана с действующей линией?",
+      "credit": "Московский транспорт • Схема связей, не трасса тоннелей. Часть станций не показана",
+      "routes": [
+        {
+          "points": [
+            [
+              180,
+              190
+            ],
+            [
+              850,
+              190
+            ],
+            [
+              1340,
+              190
+            ]
+          ],
+          "color": "#008E66",
+          "start": 0.6,
+          "duration": 2.9
+        },
+        {
+          "points": [
+            [
+              180,
+              190
+            ],
+            [
+              180,
+              444
+            ],
+            [
+              450,
+              444
+            ],
+            [
+              1340,
+              444
+            ]
+          ],
+          "color": "#008E66",
+          "start": 5.2,
+          "duration": 5.0,
+          "planned": true
+        }
+      ],
+      "labels": [
+        {
+          "at": [
+            62,
+            55
+          ],
+          "text": [
+            "Действующая часть Троицкой линии"
+          ],
+          "start": 0,
+          "color": "#008E66",
+          "source": "future"
+        },
+        {
+          "at": [
+            62,
+            225
+          ],
+          "text": [
+            "Новомосковская",
+            "Пересадка на линию 1"
+          ],
+          "anchor": [
+            180,
+            190
+          ],
+          "start": 0,
+          "source": "interchange"
+        },
+        {
+          "at": [
+            716,
+            225
+          ],
+          "text": [
+            "Новаторская",
+            "Пересадка на БКЛ"
+          ],
+          "anchor": [
+            850,
+            190
+          ],
+          "start": 2.3,
+          "source": "bkl"
+        },
+        {
+          "at": [
+            1277,
+            225
+          ],
+          "text": [
+            "ЗИЛ"
+          ],
+          "anchor": [
+            1340,
+            190
+          ],
+          "start": 3.5,
+          "source": "future"
+        },
+        {
+          "at": [
+            320,
+            340
+          ],
+          "text": [
+            "Строящийся участок в сторону Троицка"
+          ],
+          "start": 5.2,
+          "color": "#172E58",
+          "source": "future"
+        },
+        {
+          "at": [
+            358,
+            484
+          ],
+          "text": [
+            "Сосенки",
+            "Строится"
+          ],
+          "anchor": [
+            450,
+            444
+          ],
+          "start": 7.0,
+          "source": "future"
+        },
+        {
+          "at": [
+            1255,
+            484
+          ],
+          "text": [
+            "Троицк"
+          ],
+          "anchor": [
+            1340,
+            444
+          ],
+          "start": 10.2,
+          "source": "future"
+        },
+        {
+          "at": [
+            320,
+            600
+          ],
+          "text": [
+            "Для поездок сегодня выбираем действующие станции"
+          ],
+          "start": 11.0,
+          "color": "#172E58",
+          "source": "meeting 00:36:14"
+        }
+      ]
+    },
+    {
+      "id": "03-metro-alternative",
+      "scene": "T02.6",
+      "seconds": 10,
+      "question": "Как поехать на матч, оставив автомобиль дома?",
+      "credit": "Схема поездки. Подход к метро и время проверяем от выбранного корпуса",
+      "routes": [
+        {
+          "points": [
+            [
+              170,
+              390
+            ],
+            [
+              650,
+              390
+            ]
+          ],
+          "color": "#7545D4",
+          "start": 0.8,
+          "duration": 2.9,
+          "planned": true
+        },
+        {
+          "points": [
+            [
+              650,
+              390
+            ],
+            [
+              1270,
+              390
+            ]
+          ],
+          "color": "#DA2437",
+          "start": 3.7,
+          "duration": 2.6
+        }
+      ],
+      "labels": [
+        {
+          "at": [
+            62,
+            442
+          ],
+          "text": [
+            "Эко Бунино"
+          ],
+          "anchor": [
+            170,
+            390
+          ],
+          "start": 0,
+          "color": "#007BFC",
+          "source": "meeting material"
+        },
+        {
+          "at": [
+            262,
+            263
+          ],
+          "text": [
+            "Подход к метро",
+            "Проверим перед поездкой"
+          ],
+          "start": 0.8,
+          "color": "#7545D4",
+          "source": "meeting material"
+        },
+        {
+          "at": [
+            521,
+            442
+          ],
+          "text": [
+            "Новомосковская"
+          ],
+          "anchor": [
+            650,
+            390
+          ],
+          "start": 3.7,
+          "source": "interchange"
+        },
+        {
+          "at": [
+            1125,
+            442
+          ],
+          "text": [
+            "Воробьевы горы"
+          ],
+          "anchor": [
+            1270,
+            390
+          ],
+          "start": 6.3,
+          "source": "luzhniki"
+        },
+        {
+          "at": [
+            1046,
+            235
+          ],
+          "text": [
+            "На матч в «Лужники»",
+            "Выход 3 к аренам"
+          ],
+          "anchor": [
+            1270,
+            390
+          ],
+          "leader": true,
+          "start": 6.3,
+          "source": "luzhniki"
+        },
+        {
+          "at": [
+            62,
+            66
+          ],
+          "text": [
+            "Для этой поездки можно выбрать метро"
+          ],
+          "start": 0,
+          "color": "#172E58",
+          "source": "meeting 00:42:09"
+        }
+      ]
+    }
+  ]
+}

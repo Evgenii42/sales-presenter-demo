@@ -1,0 +1,105 @@
+RUN tests/layout.cjs
+{
+  "passed": 8,
+  "checks": [
+    {
+      "name": "Pointer resize",
+      "ok": true,
+      "data": "41"
+    },
+    {
+      "name": "Width survives reload",
+      "ok": true
+    },
+    {
+      "name": "Minimum manager width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Minimum client width",
+      "ok": true,
+      "data": 460
+    },
+    {
+      "name": "Only the working edition is exposed",
+      "ok": true
+    },
+    {
+      "name": "Mobile menu stays in viewport",
+      "ok": true,
+      "data": {
+        "x": 18,
+        "y": 68,
+        "width": 360,
+        "height": 132.296875
+      }
+    },
+    {
+      "name": "Client assets load",
+      "ok": true,
+      "data": [
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 0,
+          "height": 0,
+          "loaded": true
+        },
+        {
+          "src": "media/ui/brand-full.svg",
+          "width": 202.4000244140625,
+          "height": 31.680004119873047,
+          "loaded": true
+        },
+        {
+          "src": "media/company-quarter.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/brand/photo-75dae61d400df1bcc659.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/opening-apartment-v2.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        },
+        {
+          "src": "media/company-keys.webp",
+          "width": 498.96002197265625,
+          "height": 189.20001220703125,
+          "loaded": true
+        }
+      ]
+    },
+    {
+      "name": "Desktop header height 84px",
+      "ok": true
+    }
+  ]
+}
+RUN tests/slide-choices.cjs
+{"passed":16,"errors":[]}
+RUN tests/story-authoring.cjs
+{"passed":27,"errors":[]}
+RUN tests/meeting-multibranch.cjs
+Audience labels are absent true
+Empty needs show just their menu button true
+The private request is not shown to the client true
+Both transport choices remain selected true
+Metro then car then one shared summary true
+Several infrastructure branches inferred from the same request true
+Children then active lifestyle then one infrastructure merge true
+Needs survive later stages true
+Back/forward does not repeat completed branches true
+Reload retains this meeting request true
+Reload retains both branch choices true
+One branch can be unchecked without losing the other true
+A different meeting has no previous client data true
+Clearing the request removes previously derived needs true
+No runtime exceptions true

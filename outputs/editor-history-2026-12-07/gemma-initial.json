@@ -1,0 +1,41 @@
+{
+  "model": "gemma4-local-review",
+  "seconds": 26.7,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"findings\": [\n    {\n      \"severity\": \"medium\",\n      \"trigger\": \"fork() при наличии локального черновика\",\n      \"actual\": \"При создании копии (fork) текущий локальный черновик не сохраняется в `PresenterRecovery`. Пользователь переходит в новый workspace, теряя несохраненные правки текущей сессии.\",\n      \"expected\": \"Перед созданием новой ветки (fork) необходимо вызвать `prepareRestore` или аналогичный механизм сохранения черновика, чтобы правки не пропали при смене контекста.\",\n      \"test\": \"Открыть редактор, внести изменения (не сохраняя), выбрать версию в истории и нажать 'Создать копию'. Проверить наличие черновика в новой копии.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"trigger\": \"mediaEntries() при конфликте имен\",\n      \"actual\": \"Если при восстановлении старой версии обнаружен медиа-файл с тем же именем, но другим SHA, операция прерывается ошибкой. Это защищает от перезаписи, но блокирует восстановление.\",\n      \"expected\": \"Система должна либо позволить принудительное обновление медиа (с подтверждением), либо четко информировать, что конфликт имен медиа препятствует восстановлению.\",\n      \"test\": \"Загрузить медиа-файл с именем 'img.png' в текущую ветку, затем попытаться восстановить версию, где 'img.png' имеет другой контент.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"trigger\": \"fork() валидация ID\",\n      \"actual\": \"Регулярное выражение `/^[a-z][a-z0-9-]{1,39}$/` допускает ID длиной 1-40 символов, но в тексте ошибки указано '2–40'.\",\n      \"expected\": \"Соответствие регулярного выражения и текста ошибки для предотвращения путаницы в UX (ожидание 2 символов, когда разрешен 1).\",\n      \"test\": \"Ввести ID из одного символа (например, 'a') в поле создания копии.\"\n    }\n  ],\n  \"limits\": []\n}\n```",
+          "reasoning_content": "First Reviewer of Gemma.\nReview a new increment of the presentation content history (viewing commits, restoring with a new commit, forking a workspace).\n\n        *   View commits of the current branch.\n        *   Restore via a *new* commit (no `force/reset`, no overwriting old code).\n        *   Forking a separate workspace.\n        *   API uses `base_tree=current main/branch`.\n        *   SHA validation via `compare` and JSON validator.\n        *   All `PATCH` operations are `force: false`.\n        *   Fast-forward CAS (Content Addressable Storage) on GitHub.\n        *   Forking: `base.json` = current final, `doc` = old snapshot (to allow merging later).\n        *   Retry branch marker protects against overwriting others' work.\n        *   Token is in-memory, cleared after use.\n        *   History is content history, not application checkout.\n        *   Check for: specific defects, race conditions, draft loss, media data, UX.\nJSON, max 4 findings, max 80 words per finding.\n`{findings:[{severity,trigger,actual,expected,test}],limits:[]}`.\n\n    *   *Function `api`*: Handles GitHub API calls. Uses `AbortSignal.timeout(45000)`. Error handling for 409/422 (conflict) is present.\n    *   *Function `list`*: Fetches commits. Uses `frozenHead` to prevent reading a moving target.\n    *   *Function `snapshot`*: Uses `compare` to ensure the selected SHA is actually in the history of the current tip.\n    *   *Function `mediaEntries`*: Crucial part. It checks if media files exist and if their SHA matches. If a file exists but has a different SHA, it stops. This prevents accidental media replacement.\n    *   *Function `makeCommit`*: Creates a new tree based on `base_tree` and appends new entries. This is the \"no reset\" approach.\n    *   *Function `restore`*:\n        *   Checks if `current !== selected.tip` (prevents race condition where someone pushed while you were looking at history).\n        *   Creates a *new* commit with `parent=current`.\n        *   Includes media entries.\n        *   Appends `outputs/eco-bunino-hugo/static/presentation-edits.json` if in `final` workspace.\n    *   *Function `fork`*:\n        *   Validates ID.\n        *   Checks if the workspace ID is already taken.\n        *   If it exists, it checks a `marker` (`history-source.json`) to see if it's a retry or a new fork.\n        *   If it's a retry, it doesn't overwrite.\n        *   If new, it creates a new branch and a `base.json` (current state) and `presentation-edits.json` (the snapshot).\n    *   *Function `PresenterHistoryDialog`*:\n        *   `prepareRestore` saves the current draft to `PresenterRecovery` before restoring.\n        *   `applyRestore` updates the workspace with the new doc.\n\n    *   *Defect 1: Media Data / Race Condition in `mediaEntries`.*\n        The `mediaEntries` function checks `existing.sha !== original.sha`. If a user is restoring an old version, but someone else uploaded a *new* image with the same name in the meantime, the restore fails. This is actually a safety feature, but is it a \"defect\"? The prompt asks to check for \"loss of media data\". If the restore *stops*, no data is lost, but the user might be frustrated. However, there's a potential issue: `mediaPaths` uses `doc.scenes`. If the `doc` being restored has different media paths than what's currently in the branch, but the *filenames* collide, it throws. This is good.\n\n    *   *Defect 2: Race Condition in `restore`.*\n        `if(current!==selected.tip)throw Error(...)`. This is good. It prevents restoring an old version if the branch has moved forward.\n\n    *   *Defect 3: Draft Loss (UX/Logic).*\n        In `restore`, `prepareRestore` is called. It saves the current draft to `PresenterRecovery`. This is good.\n        In `fork`, the current draft is *not* saved. If a user forks a version while having an unsaved local draft, the draft is lost (it stays in the current workspace, but the user is redirected to a new workspace). However"
+        }
+      }
+    ],
+    "created": 1796597335,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1528,
+      "prompt_tokens": 5315,
+      "total_tokens": 6843,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-n7TmC7QFsGMmJBhlmtHaXU6wWtsRm6ng",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 5315,
+      "prompt_ms": 1504.744,
+      "prompt_per_token_ms": 0.2831126999059266,
+      "prompt_per_second": 3532.1622814246143,
+      "predicted_n": 1528,
+      "predicted_ms": 17969.392,
+      "predicted_per_token_ms": 11.76777472167649,
+      "predicted_per_second": 84.97783341807002
+    }
+  }
+}

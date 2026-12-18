@@ -1,0 +1,1 @@
+[{"name": "run_script", "arguments": {"script": "p=resolve.GetProjectManager().GetCurrentProject()\nresult={'name':p.GetName(),'timelines':[{'name':p.GetTimelineByIndex(i).GetName(),'end':p.GetTimelineByIndex(i).GetEndFrame(),'tracks':p.GetTimelineByIndex(i).GetTrackCount('video')} for i in range(1,p.GetTimelineCount()+1)]}", "timeout": 15}}]

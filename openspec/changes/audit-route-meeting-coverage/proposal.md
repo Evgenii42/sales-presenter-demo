@@ -1,0 +1,1 @@
+Recheck stage four against the original meeting transcript and DOCX notes, distinguishing implementation coverage from technical playback acceptance. Publish an evidence-based gap report without changing runtime or author content.

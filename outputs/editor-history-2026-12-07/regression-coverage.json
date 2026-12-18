@@ -1,0 +1,173 @@
+{
+  "scripts": 33,
+  "allPassed": true,
+  "tests": [
+    {
+      "file": "tests/brand-data.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/prototype.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/layout.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/editor.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/editor-publish.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/editor-edge.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/editor-images.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/brand-content.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/zhanna-story.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/brand-visual-audit.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/zhanna-reference-ui.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/shared-slide.cjs",
+      "passed": true,
+      "evidence": "full-suite.log: npm && chain reached caption-placement (old auto-close expectation)"
+    },
+    {
+      "file": "tests/caption-placement.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/needs-dialog.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/slide-editor.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/slide-choices.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/moscow-map.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/company-scale.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/project-overview.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/route-graph.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/story-authoring.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/empty-authoring.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/authoring-stages.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/authored-branch-entry.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/infrastructure-stage.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/following-stages.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/workspace-merge.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/workspaces.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/editor-video.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/team-editing.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/recovery-regression.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/publication-feedback.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    },
+    {
+      "file": "tests/editor-history.cjs",
+      "passed": true,
+      "evidence": "regression-remaining.json"
+    }
+  ],
+  "mediaRerun": "media-regression.log",
+  "initialFailures": "regression-initial-failure.json"
+}

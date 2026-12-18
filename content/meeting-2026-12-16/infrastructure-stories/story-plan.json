@@ -1,0 +1,1010 @@
+{
+  "status": "prepared_not_rendered",
+  "width": 1536,
+  "height": 746,
+  "fps": 25,
+  "scope": "Six stage-five films: two sport, two shopping/services, two health-access stories. Supplied children films unchanged.",
+  "sources": {
+    "knowledge": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+    "brand-context": "content/brand-2026-12-01/public.json: S62.1, S63.1, S65.1",
+    "xfit": "https://www.xfit.ru/club/moskva/xfit-point-eko-bunino/",
+    "arena": "https://micarena.ru/about/",
+    "skating": "https://matterhornfs.ru/mass-skating/",
+    "shopping": "https://stockmann.ru/shops/moskva/mega-tyeplyy-stan/"
+  },
+  "films": [
+    {
+      "id": "sport-walks",
+      "targetScene": "E02.1",
+      "title": "Прогулка, которая начинается у дома",
+      "need": "Прогулки, пробежки и спокойный отдых",
+      "scenes": [
+        {
+          "id": "forest",
+          "seconds": 5,
+          "frames": 125,
+          "caption": "Закончить работу - выйти навстречу лесу",
+          "projectLink": "Лес у границы Эко Бунино",
+          "photos": [
+            "media/brand/photo-36380eb4e973ec004fe9.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/forest-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/forest-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/forest-preview.png",
+          "sourceHashes": {
+            "media/brand/photo-36380eb4e973ec004fe9.webp": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "courtyard",
+          "seconds": 4,
+          "frames": 100,
+          "caption": "Прогулки в своем темпе",
+          "projectLink": "Дворы и прогулочные пространства квартала",
+          "photos": [
+            "media/brand/photo-c560fa0d8451f8f213c7.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/public.json: S62.1, S63.1, S65.1",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/courtyard-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/courtyard-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/courtyard-preview.png",
+          "sourceHashes": {
+            "media/brand/photo-c560fa0d8451f8f213c7.webp": "ad0654b4408aa29c85ed5c98f4032ebe8dc2bf49a9aad82f662673c733a99acb"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "together",
+          "seconds": 5,
+          "frames": 125,
+          "caption": "Время на прогулку и разговор",
+          "projectLink": "Места для отдыха во дворах Эко Бунино",
+          "photos": [
+            "media/brand/photo-67739d66044e753ae118.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/together-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/together-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/together-preview.png",
+          "sourceHashes": {
+            "media/brand/photo-67739d66044e753ae118.webp": "22203325b52f87eb132c5d699be8c13e756c9cabc9fd4484f0949eda049d7d2a"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "choose",
+          "seconds": 4,
+          "frames": 100,
+          "caption": "Где вам хотелось бы начинать прогулку?",
+          "projectLink": "Сравним расположение корпусов под вашу привычку",
+          "photos": [
+            "media/brand/photo-36380eb4e973ec004fe9.webp",
+            "media/brand/photo-67739d66044e753ae118.webp",
+            "media/brand/photo-39a172dcfdb8f624d9ac.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/choose-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/choose-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/choose-preview.png",
+          "sourceHashes": {
+            "media/brand/photo-36380eb4e973ec004fe9.webp": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19",
+            "media/brand/photo-67739d66044e753ae118.webp": "22203325b52f87eb132c5d699be8c13e756c9cabc9fd4484f0949eda049d7d2a",
+            "media/brand/photo-39a172dcfdb8f624d9ac.webp": "f0df38c5328e88963ffde843a090c0db9b07f030ced1e57435325c4fdea07832"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        }
+      ],
+      "durationSeconds": 18,
+      "frames": 450
+    },
+    {
+      "id": "sport-training",
+      "targetScene": "E02.3",
+      "title": "Тренировка и встречи после работы",
+      "need": "Фитнес и активный досуг",
+      "scenes": [
+        {
+          "id": "training",
+          "seconds": 5,
+          "frames": 125,
+          "caption": "Тренировка - часть вашего обычного вечера",
+          "projectLink": "XFIT Point Эко Бунино: проспект Куприна, 38к1",
+          "photos": [
+            "media/brand/photo-186880ad16c9ba94884e.webp",
+            "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp"
+          ],
+          "tag": "Справа - пример занятия",
+          "evidence": "https://www.xfit.ru/club/moskva/xfit-point-eko-bunino/",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/sport-training/training-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/sport-training/training-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/sport-training/training-preview.png",
+          "sourceHashes": {
+            "media/brand/photo-186880ad16c9ba94884e.webp": "4c6840aaa2bffb1fc236ed15c10746f06057d4998fca001b5fb56d6679386937",
+            "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp": "16a39a0cd21079fd67752deb4107d6203dba28f9dc07ada892e022f99c6f0088"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "courtyard-sport",
+          "seconds": 5,
+          "frames": 125,
+          "caption": "Сделать короткую тренировку во дворе",
+          "projectLink": "Спортивные площадки Эко Бунино",
+          "photos": [
+            "media/brand/photo-af02854b67ebb783991f.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/public.json: S62.1, S63.1, S65.1",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/sport-training/courtyard-sport-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/sport-training/courtyard-sport-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/sport-training/courtyard-sport-preview.png",
+          "sourceHashes": {
+            "media/brand/photo-af02854b67ebb783991f.webp": "95fdad07a73b35582718f67d71ff3556c83c87e0b8c589485ce6b87564088da1"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "skating",
+          "seconds": 5,
+          "frames": 125,
+          "caption": "В выходной - на коньки с друзьями",
+          "projectLink": "На Самолет Арене есть массовое катание и прокат коньков",
+          "photos": [
+            "media/editor/efc13f38-57cb-4a78-9bf9-3f08ff2785d4.webp"
+          ],
+          "tag": "",
+          "evidence": "https://matterhornfs.ru/mass-skating/",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/sport-training/skating-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/sport-training/skating-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/sport-training/skating-preview.png",
+          "sourceHashes": {
+            "media/editor/efc13f38-57cb-4a78-9bf9-3f08ff2785d4.webp": "69648de76ec924de1be3db83a74c7aa7909932af5a0253dbd1bc92f6f0aac834"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "choose",
+          "seconds": 5,
+          "frames": 125,
+          "caption": "Какой вечер вы выбираете?",
+          "projectLink": "Учтем любимые занятия при выборе корпуса",
+          "photos": [
+            "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp",
+            "media/editor/efc13f38-57cb-4a78-9bf9-3f08ff2785d4.webp",
+            "media/brand/photo-67739d66044e753ae118.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/sport-training/choose-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/sport-training/choose-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/sport-training/choose-preview.png",
+          "sourceHashes": {
+            "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp": "16a39a0cd21079fd67752deb4107d6203dba28f9dc07ada892e022f99c6f0088",
+            "media/editor/efc13f38-57cb-4a78-9bf9-3f08ff2785d4.webp": "69648de76ec924de1be3db83a74c7aa7909932af5a0253dbd1bc92f6f0aac834",
+            "media/brand/photo-67739d66044e753ae118.webp": "22203325b52f87eb132c5d699be8c13e756c9cabc9fd4484f0949eda049d7d2a"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        }
+      ],
+      "durationSeconds": 20,
+      "frames": 500
+    },
+    {
+      "id": "shops-daily",
+      "targetScene": "E03.1",
+      "title": "Кофе и покупки между делами",
+      "need": "Повседневные дела рядом с домом",
+      "scenes": [
+        {
+          "id": "coffee",
+          "seconds": 5,
+          "frames": 125,
+          "caption": "Кофе перед первым созвоном",
+          "projectLink": "Кафе и пекарни - на первых этажах Эко Бунино",
+          "photos": [
+            "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+            "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp"
+          ],
+          "tag": "Слева - первые этажи; справа - сценарий утра",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/coffee-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/coffee-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/coffee-preview.png",
+          "sourceHashes": {
+            "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp": "77a29f92fb3d1c8df87324b813da776ff28dd8ef026344950d9a9d1e9e1d5b80",
+            "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp": "7d40cfd1f07108591b7851a630016304942475089d2bad4ec5fcf663b622a402"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "groceries",
+          "seconds": 4,
+          "frames": 100,
+          "caption": "Купить нужное - между своими делами",
+          "projectLink": "Супермаркеты на первых этажах Эко Бунино",
+          "photos": [
+            "media/editor/b8f4f19c-e779-4470-b17a-b277f83640d4.webp"
+          ],
+          "tag": "Иллюстрация покупок",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/groceries-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/groceries-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/groceries-preview.png",
+          "sourceHashes": {
+            "media/editor/b8f4f19c-e779-4470-b17a-b277f83640d4.webp": "6ad40e75f59dc318c3988373e17b8d6cedd46a233db546f4b9c1c9a5a88ef91c"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "pause",
+          "seconds": 5,
+          "frames": 125,
+          "caption": "На обеде - выйти из-за экрана",
+          "projectLink": "Бульвар квартала для короткой прогулки",
+          "photos": [
+            "media/brand/photo-186880ad16c9ba94884e.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/pause-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/pause-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/pause-preview.png",
+          "sourceHashes": {
+            "media/brand/photo-186880ad16c9ba94884e.webp": "4c6840aaa2bffb1fc236ed15c10746f06057d4998fca001b5fb56d6679386937"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "choose",
+          "seconds": 4,
+          "frames": 100,
+          "caption": "Какая квартира подойдет вашему обычному дню?",
+          "projectLink": "Сравним корпуса с учетом важных для вас сервисов",
+          "photos": [
+            "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp",
+            "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+            "media/brand/photo-186880ad16c9ba94884e.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/choose-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/choose-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/choose-preview.png",
+          "sourceHashes": {
+            "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp": "7d40cfd1f07108591b7851a630016304942475089d2bad4ec5fcf663b622a402",
+            "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp": "77a29f92fb3d1c8df87324b813da776ff28dd8ef026344950d9a9d1e9e1d5b80",
+            "media/brand/photo-186880ad16c9ba94884e.webp": "4c6840aaa2bffb1fc236ed15c10746f06057d4998fca001b5fb56d6679386937"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        }
+      ],
+      "durationSeconds": 18,
+      "frames": 450
+    },
+    {
+      "id": "shops-weekend",
+      "targetScene": "E03.2",
+      "title": "Покупки в своем ритме",
+      "need": "Шопинг, заказы и встречи",
+      "scenes": [
+        {
+          "id": "morning",
+          "seconds": 4,
+          "frames": 100,
+          "caption": "Выходной, в котором есть ваши планы",
+          "projectLink": "Начинаем день в Эко Бунино",
+          "photos": [
+            "media/brand/photo-67739d66044e753ae118.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/morning-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/morning-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/morning-preview.png",
+          "sourceHashes": {
+            "media/brand/photo-67739d66044e753ae118.webp": "22203325b52f87eb132c5d699be8c13e756c9cabc9fd4484f0949eda049d7d2a"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "shopping",
+          "seconds": 5,
+          "frames": 125,
+          "caption": "Шопинг в своем ритме",
+          "projectLink": "МЕГА Теплый Стан: магазины одежды и товаров для дома",
+          "photos": [
+            "media/editor/2c40c555-c1f7-4f2a-8373-d8489817fd0d.webp"
+          ],
+          "tag": "Иллюстрация шопинга",
+          "evidence": "https://stockmann.ru/shops/moskva/mega-tyeplyy-stan/",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/shopping-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/shopping-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/shopping-preview.png",
+          "sourceHashes": {
+            "media/editor/2c40c555-c1f7-4f2a-8373-d8489817fd0d.webp": "551d7a72cfa493aae8d5bddb4c9c7a67312789589361d0e05174b5d05bd18b97"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "pickup",
+          "seconds": 5,
+          "frames": 125,
+          "caption": "А небольшой заказ - забрать по пути домой",
+          "projectLink": "Пункты выдачи уже работают на первых этажах",
+          "photos": [
+            "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/pickup-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/pickup-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/pickup-preview.png",
+          "sourceHashes": {
+            "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp": "77a29f92fb3d1c8df87324b813da776ff28dd8ef026344950d9a9d1e9e1d5b80"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        },
+        {
+          "id": "home",
+          "seconds": 4,
+          "frames": 100,
+          "caption": "Какой маршрут подходит именно вам?",
+          "projectLink": "Сравним путь от разных корпусов до выбранных магазинов",
+          "photos": [
+            "media/brand/photo-67739d66044e753ae118.webp",
+            "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+            "media/brand/photo-36380eb4e973ec004fe9.webp"
+          ],
+          "tag": "",
+          "evidence": "content/brand-2026-12-01/sources/knowledge-base.md:363-393",
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/home-preparedPhoto.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/home-captionLayer.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/home-preview.png",
+          "sourceHashes": {
+            "media/brand/photo-67739d66044e753ae118.webp": "22203325b52f87eb132c5d699be8c13e756c9cabc9fd4484f0949eda049d7d2a",
+            "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp": "77a29f92fb3d1c8df87324b813da776ff28dd8ef026344950d9a9d1e9e1d5b80",
+            "media/brand/photo-36380eb4e973ec004fe9.webp": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19"
+          },
+          "identityBoundary": "Project sources and author-selected life illustrations are distinguished; no unknown mall or gym interior is attributed to the named provider."
+        }
+      ],
+      "durationSeconds": 18,
+      "frames": 450
+    },
+    {
+      "id": "medical-everyday",
+      "targetScene": "E04.1",
+      "title": "Аптечные дела рядом с домом",
+      "need": "Повседневные аптечные покупки",
+      "managerCopy": "В Эко Бунино работают аптеки на первых этажах. Например, официальный сайт Горздрава указывает аптеку №2473 на проспекте Куприна, 34/2. Насколько для вас важны такие дела по пути домой? Покажите короткий ролик, затем выберите нужный адрес на карте и посмотрите путь от рассматриваемого корпуса. Изображение внутри аптеки иллюстрирует ситуацию, а не конкретный филиал. Наличие товара и актуальные часы клиент проверяет у аптеки; менеджер не рекомендует лекарства.",
+      "scenes": [
+        {
+          "id": "evening",
+          "seconds": 4,
+          "frames": 100,
+          "caption": "Зайти по делу. Вернуться к своему вечеру.",
+          "projectLink": "Аптеки уже работают на первых этажах Эко Бунино",
+          "photos": [
+            "media/brand/photo-186880ad16c9ba94884e.webp"
+          ],
+          "tag": "",
+          "evidence": [
+            "content/brand-2026-12-01/sources/knowledge-base.md:377"
+          ],
+          "treatment": "cover",
+          "practicalPurpose": "Connect actual first-floor services to the everyday evening.",
+          "sourceEvidence": [
+            {
+              "assertion": "Аптеки уже работают на первых этажах Эко Бунино",
+              "source": "content/brand-2026-12-01/sources/knowledge-base.md:377",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/evening-preparedPhoto-medical-product.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/evening-captionLayer-medical-product.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/evening-preview-medical-product.png",
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-186880ad16c9ba94884e.webp",
+              "sha256": "4c6840aaa2bffb1fc236ed15c10746f06057d4998fca001b5fb56d6679386937",
+              "dimensions": [
+                1920,
+                1280
+              ],
+              "role": "Real project source photo, identified by brand manifest. Not a route map.",
+              "projectSourceManifest": [
+                {
+                  "path": "04 Маршруты/04 Маршруты/Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок.jpg",
+                  "description": "Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок",
+                  "section": "04 Маршруты"
+                },
+                {
+                  "path": "06 Окружение и благоустройство/06 Окружение и благоустройство/Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок.jpg",
+                  "description": "Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок",
+                  "section": "06 Окружение и благоустройство"
+                }
+              ],
+              "sourceUrl": null
+            }
+          ]
+        },
+        {
+          "id": "pharmacy",
+          "seconds": 6,
+          "frames": 150,
+          "caption": "Аптека на проспекте Куприна",
+          "projectLink": "Горздрав №2473: проспект Куприна, 34/2",
+          "photos": [
+            "media/brand/photo-36380eb4e973ec004fe9.webp",
+            "media/infrastructure-pharmacy.webp"
+          ],
+          "tag": "Слева - Эко Бунино; справа - иллюстрация посещения",
+          "evidence": [
+            "https://gorzdrav.org/apteki/5699/"
+          ],
+          "treatment": "pharmacy-card",
+          "practicalPurpose": "Identify a real official pharmacy address; distinguish life illustration.",
+          "sourceEvidence": [
+            {
+              "assertion": "Горздрав №2473: проспект Куприна, 34/2",
+              "source": "https://gorzdrav.org/apteki/5699/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/pharmacy-preparedPhoto-medical-product.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/pharmacy-captionLayer-medical-product.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/pharmacy-preview-medical-product.png",
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "sha256": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19",
+              "dimensions": [
+                1920,
+                1440
+              ],
+              "role": "Real project source photo, identified by brand manifest. Not a medical facility.",
+              "projectSourceManifest": [
+                {
+                  "path": "03 Главное о проекте/03 Главное о проекте/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "03 Главное о проекте"
+                },
+                {
+                  "path": "04 Маршруты/04 Маршруты/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "04 Маршруты"
+                }
+              ],
+              "sourceUrl": null
+            },
+            {
+              "path": "media/infrastructure-pharmacy.webp",
+              "sha256": "7bb91477aa24005ed7f5364349602554ff33909588ece31bb4faaaf2d383fb9f",
+              "dimensions": [
+                1672,
+                941
+              ],
+              "role": "Existing general pharmacy life illustration. NOT a photograph of Gor zdrav 2473 or any named provider.",
+              "projectSourceManifest": [],
+              "sourceUrl": null
+            }
+          ]
+        },
+        {
+          "id": "route",
+          "seconds": 6,
+          "frames": 150,
+          "caption": "Удобно ли зайти по пути домой?",
+          "projectLink": "Проверим путь от выбранного корпуса Эко Бунино",
+          "photos": [
+            "media/brand/photo-c560fa0d8451f8f213c7.webp",
+            "media/brand/photo-186880ad16c9ba94884e.webp"
+          ],
+          "tag": "",
+          "evidence": [
+            "https://gorzdrav.org/apteki/5699/",
+            "content/brand-2026-12-01/sources/knowledge-base.md:377"
+          ],
+          "treatment": "cover",
+          "practicalPurpose": "Ask for the actual building and journey instead of invented minutes.",
+          "sourceEvidence": [
+            {
+              "assertion": "Проверим путь от выбранного корпуса Эко Бунино",
+              "source": "https://gorzdrav.org/apteki/5699/",
+              "checkedOn": "2026-12-18"
+            },
+            {
+              "assertion": "Проверим путь от выбранного корпуса Эко Бунино",
+              "source": "content/brand-2026-12-01/sources/knowledge-base.md:377",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/route-preparedPhoto-medical-product.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/route-captionLayer-medical-product.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/route-preview-medical-product.png",
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-c560fa0d8451f8f213c7.webp",
+              "sha256": "ad0654b4408aa29c85ed5c98f4032ebe8dc2bf49a9aad82f662673c733a99acb",
+              "dimensions": [
+                1920,
+                1280
+              ],
+              "role": "Real project courtyard path/benches/giraffe sculpture per source manifest. Not an asserted route to the named pharmacy.",
+              "projectSourceManifest": [
+                {
+                  "path": "05 Инфраструктура/05 Инфраструктура/Двор_ дорожка, скамейки и скульптура жирафа — для двора и детей.jpg",
+                  "description": "Двор_ дорожка, скамейки и скульптура жирафа — для двора и детей",
+                  "section": "05 Инфраструктура"
+                },
+                {
+                  "path": "06 Окружение и благоустройство/06 Окружение и благоустройство/Двор_ дорожка, скамейки и скульптура жирафа — для двора и детей.jpg",
+                  "description": "Двор_ дорожка, скамейки и скульптура жирафа — для двора и детей",
+                  "section": "06 Окружение и благоустройство"
+                }
+              ],
+              "sourceUrl": null
+            },
+            {
+              "path": "media/brand/photo-186880ad16c9ba94884e.webp",
+              "sha256": "4c6840aaa2bffb1fc236ed15c10746f06057d4998fca001b5fb56d6679386937",
+              "dimensions": [
+                1920,
+                1280
+              ],
+              "role": "Real project source photo, identified by brand manifest. Not a route map.",
+              "projectSourceManifest": [
+                {
+                  "path": "04 Маршруты/04 Маршруты/Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок.jpg",
+                  "description": "Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок",
+                  "section": "04 Маршруты"
+                },
+                {
+                  "path": "06 Окружение и благоустройство/06 Окружение и благоустройство/Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок.jpg",
+                  "description": "Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок",
+                  "section": "06 Окружение и благоустройство"
+                }
+              ],
+              "sourceUrl": null
+            }
+          ]
+        },
+        {
+          "id": "choose",
+          "seconds": 4,
+          "frames": 100,
+          "caption": "Какие дела вы хотите решать рядом?",
+          "projectLink": "Учтем важные сервисы при выборе квартиры",
+          "photos": [
+            "media/brand/photo-186880ad16c9ba94884e.webp",
+            "media/brand/photo-c560fa0d8451f8f213c7.webp",
+            "media/brand/photo-36380eb4e973ec004fe9.webp"
+          ],
+          "tag": "",
+          "evidence": [
+            "content/brand-2026-12-01/sources/knowledge-base.md:377"
+          ],
+          "treatment": "cover",
+          "practicalPurpose": "Move from life criterion to choosing a suitable building/apartment.",
+          "sourceEvidence": [
+            {
+              "assertion": "Учтем важные сервисы при выборе квартиры",
+              "source": "content/brand-2026-12-01/sources/knowledge-base.md:377",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/choose-preparedPhoto-medical-product.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/choose-captionLayer-medical-product.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/choose-preview-medical-product.png",
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-186880ad16c9ba94884e.webp",
+              "sha256": "4c6840aaa2bffb1fc236ed15c10746f06057d4998fca001b5fb56d6679386937",
+              "dimensions": [
+                1920,
+                1280
+              ],
+              "role": "Real project source photo, identified by brand manifest. Not a route map.",
+              "projectSourceManifest": [
+                {
+                  "path": "04 Маршруты/04 Маршруты/Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок.jpg",
+                  "description": "Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок",
+                  "section": "04 Маршруты"
+                },
+                {
+                  "path": "06 Окружение и благоустройство/06 Окружение и благоустройство/Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок.jpg",
+                  "description": "Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок",
+                  "section": "06 Окружение и благоустройство"
+                }
+              ],
+              "sourceUrl": null
+            },
+            {
+              "path": "media/brand/photo-c560fa0d8451f8f213c7.webp",
+              "sha256": "ad0654b4408aa29c85ed5c98f4032ebe8dc2bf49a9aad82f662673c733a99acb",
+              "dimensions": [
+                1920,
+                1280
+              ],
+              "role": "Real project courtyard path/benches/giraffe sculpture per source manifest. Not an asserted route to the named pharmacy.",
+              "projectSourceManifest": [
+                {
+                  "path": "05 Инфраструктура/05 Инфраструктура/Двор_ дорожка, скамейки и скульптура жирафа — для двора и детей.jpg",
+                  "description": "Двор_ дорожка, скамейки и скульптура жирафа — для двора и детей",
+                  "section": "05 Инфраструктура"
+                },
+                {
+                  "path": "06 Окружение и благоустройство/06 Окружение и благоустройство/Двор_ дорожка, скамейки и скульптура жирафа — для двора и детей.jpg",
+                  "description": "Двор_ дорожка, скамейки и скульптура жирафа — для двора и детей",
+                  "section": "06 Окружение и благоустройство"
+                }
+              ],
+              "sourceUrl": null
+            },
+            {
+              "path": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "sha256": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19",
+              "dimensions": [
+                1920,
+                1440
+              ],
+              "role": "Real project source photo, identified by brand manifest. Not a medical facility.",
+              "projectSourceManifest": [
+                {
+                  "path": "03 Главное о проекте/03 Главное о проекте/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "03 Главное о проекте"
+                },
+                {
+                  "path": "04 Маршруты/04 Маршруты/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "04 Маршруты"
+                }
+              ],
+              "sourceUrl": null
+            }
+          ]
+        }
+      ],
+      "durationSeconds": 20,
+      "frames": 500,
+      "sourceRecordKey": "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+      "originalRecord": {
+        "fields": {
+          "intro": "",
+          "title": "Забота о здоровье начинается у дома",
+          "slide-meta-title": "",
+          "slide-meta-location": "",
+          "slide-meta-order": "729bc8d1-ad82-4185-9ba4-6b9a2ce7c349,76f3d4cb-007e-4418-82bb-4b593610810f",
+          "slide-meta-729bc8d1-ad82-4185-9ba4-6b9a2ce7c349-icon": "clinic",
+          "slide-meta-729bc8d1-ad82-4185-9ba4-6b9a2ce7c349-text": "Стоматология — в своем квартале",
+          "slide-meta-729bc8d1-ad82-4185-9ba4-6b9a2ce7c349-detail": "",
+          "slide-meta-76f3d4cb-007e-4418-82bb-4b593610810f-icon": "pharmacy",
+          "slide-meta-76f3d4cb-007e-4418-82bb-4b593610810f-text": "Аптеки — на первых этажах",
+          "slide-meta-76f3d4cb-007e-4418-82bb-4b593610810f-detail": "",
+          "manager-cue": "«Зайти в аптеку по пути домой или подобрать место для привычной услуги. Важно знать, куда обратиться рядом, и какие вопросы лучше заранее решить с нужной организацией.»",
+          "manager-cue-action": "Запланировать визит к стоматологу или зайти в аптеку на первом этаже дома можно, не покидая «Эко Бунино». По мере развития квартала выбор сервисов для здоровья будет расширяться.",
+          "manager-cue-proof": "• Стоматология — в своем квартале\n• Аптеки — на первых этажах\n\nСостав специалистов, порядок обращения, прикрепление и расписание проверяются в выбранном учреждении.",
+          "context": ""
+        },
+        "objects": [],
+        "images": {},
+        "positions": {
+          "caption:1b0c6207-783d-4775-bee4-677b58e24f08": {
+            "x": 18.032829808960752,
+            "y": 91.22947407760117
+          },
+          "caption:71a84654-4b89-4261-89bd-161400c45980": {
+            "x": 48.217191567107406,
+            "y": 90.9879242944185
+          }
+        },
+        "captions": [
+          {
+            "id": "1b0c6207-783d-4775-bee4-677b58e24f08",
+            "text": "К стоматологу — без выезда из квартала\n"
+          },
+          {
+            "id": "71a84654-4b89-4261-89bd-161400c45980",
+            "text": "За лекарством — в тапочках\n"
+          }
+        ]
+      },
+      "originalRecordSha256": "97dc77b3fdd4c5b2a8d8865ccd54ad8c05dd99cbb9abd14f0564f865e9a7e943",
+      "evidenceCheckedOn": "2026-12-18",
+      "managerOnlyLimits": "No medical advice. Confirm provider, appointment/attachment, unit, entry, service availability, timetable and actual route separately. No universal minutes, automatically granted attachment or guaranteed free access. Static frames are sources, not rendered film acceptance."
+    },
+    {
+      "id": "medical-visit",
+      "targetScene": "E04.2",
+      "title": "Плановый прием: знать адрес и путь",
+      "need": "Поликлиника и медицинские учреждения",
+      "managerCopy": "Если важен путь на плановый прием, рассмотрим конкретное учреждение. В Коммунарке работает филиал №2 Поликлиники Троицкая на Фитаревской, 27с1: на официальной странице описаны взрослое и детское отделения. ММКЦ Коммунарка - другая организация: его амбулаторный корпус расположен на Сосенском Стане, 8с1, корпус 5. Уточните, какое учреждение и услуга нужны клиенту, затем проверьте запись, документы и вход на официальном сайте и постройте маршрут от выбранного корпуса. Покупка квартиры не означает автоматическое прикрепление или прием без записи; не обещайте доступность услуги, бесплатность или отсутствие очередей.",
+      "scenes": [
+        {
+          "id": "plans",
+          "seconds": 4,
+          "frames": 100,
+          "caption": "Визит к врачу - в своем расписании",
+          "projectLink": "Из Эко Бунино - к нужному вам учреждению",
+          "photos": [
+            "media/brand/photo-186880ad16c9ba94884e.webp"
+          ],
+          "tag": "",
+          "evidence": [
+            "https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/"
+          ],
+          "treatment": "cover",
+          "practicalPurpose": "Present the healthcare journey as part of life, without outcome promises.",
+          "sourceEvidence": [
+            {
+              "assertion": "Из Эко Бунино - к нужному вам учреждению",
+              "source": "https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/plans-preparedPhoto-medical-product.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/plans-captionLayer-medical-product.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/plans-preview-medical-product.png",
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-186880ad16c9ba94884e.webp",
+              "sha256": "4c6840aaa2bffb1fc236ed15c10746f06057d4998fca001b5fb56d6679386937",
+              "dimensions": [
+                1920,
+                1280
+              ],
+              "role": "Real project source photo, identified by brand manifest. Not a route map.",
+              "projectSourceManifest": [
+                {
+                  "path": "04 Маршруты/04 Маршруты/Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок.jpg",
+                  "description": "Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок",
+                  "section": "04 Маршруты"
+                },
+                {
+                  "path": "06 Окружение и благоустройство/06 Окружение и благоустройство/Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок.jpg",
+                  "description": "Бульвар_ дорожки, газоны и игровая зона — для пеших маршрутов и прогулок",
+                  "section": "06 Окружение и благоустройство"
+                }
+              ],
+              "sourceUrl": null
+            }
+          ]
+        },
+        {
+          "id": "clinic",
+          "seconds": 6,
+          "frames": 150,
+          "caption": "Поликлиника в Коммунарке",
+          "projectLink": "Филиал №2: Фитаревская, 27с1",
+          "photos": [
+            "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-hall-source.jpg",
+            "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-reception-source.jpg"
+          ],
+          "tag": "Поликлиника Троицкая · филиал 2",
+          "evidence": [
+            "https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/"
+          ],
+          "treatment": "clinic-cards",
+          "practicalPurpose": "Locate an existing municipal provider using actual official photos.",
+          "sourceEvidence": [
+            {
+              "assertion": "Филиал №2: Фитаревская, 27с1",
+              "source": "https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/clinic-preparedPhoto-medical-product.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/clinic-captionLayer-medical-product.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/clinic-preview-medical-product.png",
+          "sourceMetadata": [
+            {
+              "path": "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-hall-source.jpg",
+              "sha256": "ae6158a134e529df76ee35c109cedc588179ecd02df6f1620efd09cacea849d8",
+              "dimensions": [
+                500,
+                333
+              ],
+              "role": "Actual exterior photo linked by official current clinic branch-2 page, original filename 1k.jpg, 500x333. No new building generation.",
+              "projectSourceManifest": [],
+              "sourceUrl": "https://pt.mos.ru/upload/img/1k.jpg"
+            },
+            {
+              "path": "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-reception-source.jpg",
+              "sha256": "b1a53e44a6f9bab35a078408b50637d523e6af9c3af3330805cab6e1f861e7f1",
+              "dimensions": [
+                500,
+                333
+              ],
+              "role": "Actual reception photo linked by official current clinic branch-2 page, original filename 2k.jpg, 500x333.",
+              "projectSourceManifest": [],
+              "sourceUrl": "https://pt.mos.ru/upload/img/2k.jpg"
+            }
+          ]
+        },
+        {
+          "id": "before",
+          "seconds": 6,
+          "frames": 150,
+          "caption": "Запись, адрес и вход - до выхода из дома",
+          "projectLink": "Маршрут на Фитаревскую, 27с1 проверим от вашего корпуса",
+          "photos": [
+            "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-reception-source.jpg"
+          ],
+          "tag": "Филиал №2 Поликлиники Троицкая",
+          "evidence": [
+            "https://pt.mos.ru/lechenie/pravila-zapisi-na-priem/",
+            "https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/"
+          ],
+          "treatment": "single-card",
+          "practicalPurpose": "Prevent confusion between municipal polyclinic and clinical center.",
+          "sourceEvidence": [
+            {
+              "assertion": "Маршрут на Фитаревскую, 27с1 проверим от вашего корпуса",
+              "source": "https://pt.mos.ru/lechenie/pravila-zapisi-na-priem/",
+              "checkedOn": "2026-12-18"
+            },
+            {
+              "assertion": "Маршрут на Фитаревскую, 27с1 проверим от вашего корпуса",
+              "source": "https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/before-preparedPhoto-medical-product.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/before-captionLayer-medical-product.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/before-preview-medical-product.png",
+          "sourceMetadata": [
+            {
+              "path": "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-reception-source.jpg",
+              "sha256": "b1a53e44a6f9bab35a078408b50637d523e6af9c3af3330805cab6e1f861e7f1",
+              "dimensions": [
+                500,
+                333
+              ],
+              "role": "Actual reception photo linked by official current clinic branch-2 page, original filename 2k.jpg, 500x333.",
+              "projectSourceManifest": [],
+              "sourceUrl": "https://pt.mos.ru/upload/img/2k.jpg"
+            }
+          ]
+        },
+        {
+          "id": "choose",
+          "seconds": 4,
+          "frames": 100,
+          "caption": "Важен удобный путь на прием?",
+          "projectLink": "Сравним маршрут от выбранного корпуса Эко Бунино",
+          "photos": [
+            "media/brand/photo-36380eb4e973ec004fe9.webp",
+            "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-hall-source.jpg",
+            "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-reception-source.jpg"
+          ],
+          "tag": "",
+          "evidence": [
+            "https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/"
+          ],
+          "treatment": "final-cards",
+          "practicalPurpose": "Move from life criterion to choosing a suitable building/apartment.",
+          "sourceEvidence": [
+            {
+              "assertion": "Сравним маршрут от выбранного корпуса Эко Бунино",
+              "source": "https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/",
+              "checkedOn": "2026-12-18"
+            }
+          ],
+          "preparedPhoto": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/choose-preparedPhoto-medical-product.png",
+          "captionLayer": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/choose-captionLayer-medical-product.png",
+          "preview": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/choose-preview-medical-product.png",
+          "sourceMetadata": [
+            {
+              "path": "media/brand/photo-36380eb4e973ec004fe9.webp",
+              "sha256": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19",
+              "dimensions": [
+                1920,
+                1440
+              ],
+              "role": "Real project source photo, identified by brand manifest. Not a medical facility.",
+              "projectSourceManifest": [
+                {
+                  "path": "03 Главное о проекте/03 Главное о проекте/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "03 Главное о проекте"
+                },
+                {
+                  "path": "04 Маршруты/04 Маршруты/Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов.jpg",
+                  "description": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+                  "section": "04 Маршруты"
+                }
+              ],
+              "sourceUrl": null
+            },
+            {
+              "path": "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-hall-source.jpg",
+              "sha256": "ae6158a134e529df76ee35c109cedc588179ecd02df6f1620efd09cacea849d8",
+              "dimensions": [
+                500,
+                333
+              ],
+              "role": "Actual exterior photo linked by official current clinic branch-2 page, original filename 1k.jpg, 500x333. No new building generation.",
+              "projectSourceManifest": [],
+              "sourceUrl": "https://pt.mos.ru/upload/img/1k.jpg"
+            },
+            {
+              "path": "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-reception-source.jpg",
+              "sha256": "b1a53e44a6f9bab35a078408b50637d523e6af9c3af3330805cab6e1f861e7f1",
+              "dimensions": [
+                500,
+                333
+              ],
+              "role": "Actual reception photo linked by official current clinic branch-2 page, original filename 2k.jpg, 500x333.",
+              "projectSourceManifest": [],
+              "sourceUrl": "https://pt.mos.ru/upload/img/2k.jpg"
+            }
+          ]
+        }
+      ],
+      "durationSeconds": 20,
+      "frames": 500,
+      "sourceRecordKey": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+      "originalRecord": {
+        "fields": {
+          "intro": "",
+          "title": "За профильной помощью — в «Коммунарку»",
+          "slide-meta-title": "",
+          "slide-meta-location": "",
+          "slide-meta-order": "314f5444-2433-42e0-ad0f-7a2edaaba7e7",
+          "slide-meta-314f5444-2433-42e0-ad0f-7a2edaaba7e7-icon": "clinic",
+          "slide-meta-314f5444-2433-42e0-ad0f-7a2edaaba7e7-text": "Клинический центр с профильными специалистами — в соседнем районе",
+          "slide-meta-314f5444-2433-42e0-ad0f-7a2edaaba7e7-detail": "",
+          "manager-cue": "«В окружении проекта находится ММКЦ «Коммунарка». Если понадобится определенная медицинская услуга, можно заранее узнать, где ее оказывают и как организовать поездку.»",
+          "manager-cue-action": "Из «Эко Бунино» можно приехать на консультацию в многопрофильный клинический центр «Коммунарка». Здесь принимают кардиолог, сосудистый хирург, травматолог-ортопед, уролог и другие специалисты. Современная диагностическая база помогает уточнить причину недомогания и определить дальнейшее лечение. А возможность получить помощь по ОМС по направлению особенно важна, когда хочется заботиться о здоровье без лишних расходов.",
+          "manager-cue-proof": "• Клинический центр с профильными специалистами — в соседнем районе\n\nСостав специалистов, порядок обращения, прикрепление и расписание проверяются в выбранном учреждении.",
+          "context": ""
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/6eee37b9-da06-4d6d-9a65-d195c1dbbbb3.webp",
+            "fit": "cover"
+          }
+        },
+        "positions": {
+          "caption:939817f0-613c-46dc-9348-51fa220bf4b0": {
+            "x": 16.975259037145257,
+            "y": 89.62258370848686
+          },
+          "caption:b8183728-6390-4745-ac25-df3f5d048531": {
+            "x": 45.270082807162744,
+            "y": 89.27822563728456
+          },
+          "caption:5d54db81-9d93-4c67-a210-36176411e4be": {
+            "x": 71.01562507206661,
+            "y": 88.73288031613879
+          }
+        },
+        "captions": [
+          {
+            "id": "939817f0-613c-46dc-9348-51fa220bf4b0",
+            "text": "Профильные врачи \nи диагностика — в одном комплексе"
+          },
+          {
+            "id": "b8183728-6390-4745-ac25-df3f5d048531",
+            "text": "Сердце, сосуды, суставы — \nвнимание к важному"
+          },
+          {
+            "id": "5d54db81-9d93-4c67-a210-36176411e4be",
+            "text": "Знать, куда обратиться. \nЧувствовать себя увереннее"
+          }
+        ]
+      },
+      "originalRecordSha256": "4fdc52699b9eead7391e26980206d5c1bc00fa086dd1a3079a2fc7c0f6db262e",
+      "evidenceCheckedOn": "2026-12-18",
+      "managerOnlyLimits": "No medical advice. Confirm provider, appointment/attachment, unit, entry, service availability, timetable and actual route separately. No universal minutes, automatically granted attachment or guaranteed free access. Static frames are sources, not rendered film acceptance."
+    }
+  ]
+}

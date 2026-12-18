@@ -1,0 +1,115 @@
+{
+  "checks": [
+    {
+      "name": "Editor hidden initially",
+      "ok": true
+    },
+    {
+      "name": "Wrong PIN rejected",
+      "ok": true
+    },
+    {
+      "name": "Inline caption edited",
+      "ok": true
+    },
+    {
+      "name": "Client preview receives edit",
+      "ok": true
+    },
+    {
+      "name": "Caption added",
+      "ok": true
+    },
+    {
+      "name": "Caption deleted",
+      "ok": true,
+      "details": [
+        {
+          "text": "Новая подпись для теста",
+          "selected": "",
+          "id": "caption-0"
+        },
+        {
+          "text": "Повседневные дела в своем квартале",
+          "selected": "",
+          "id": "caption-1"
+        },
+        {
+          "text": "Места для прогулок и занятий спортом",
+          "selected": "",
+          "id": "caption-2"
+        }
+      ]
+    },
+    {
+      "name": "Undo caption deletion",
+      "ok": true
+    },
+    {
+      "name": "Manager text edited",
+      "ok": true
+    },
+    {
+      "name": "Manager cue stays private",
+      "ok": true
+    },
+    {
+      "name": "All drawing tools created objects",
+      "ok": true
+    },
+    {
+      "name": "Free text added",
+      "ok": true
+    },
+    {
+      "name": "Navigation block reordered",
+      "ok": true
+    },
+    {
+      "name": "Manager card reordered",
+      "ok": true
+    },
+    {
+      "name": "Client block reordered",
+      "ok": true
+    },
+    {
+      "name": "Undo block order",
+      "ok": true
+    },
+    {
+      "name": "Selection highlight hidden after closing editor",
+      "ok": true
+    },
+    {
+      "name": "Draft survives reload",
+      "ok": true
+    },
+    {
+      "name": "Shapes survive reload",
+      "ok": true
+    },
+    {
+      "name": "Tools locked after reload",
+      "ok": true
+    },
+    {
+      "name": "Publishing requires GitHub credentials",
+      "ok": true
+    },
+    {
+      "name": "Saved file contains no auth tokens",
+      "ok": true
+    },
+    {
+      "name": "Mobile toolbar within viewport",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true,
+      "details": []
+    }
+  ],
+  "errors": []
+}

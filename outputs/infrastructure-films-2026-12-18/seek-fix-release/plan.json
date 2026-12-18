@@ -1,0 +1,15 @@
+{
+  "baseRevision": "291ee7fb-b19d-4dbf-9597-c80abbf92cb2",
+  "baseDocumentSha256": "11bd9df23885aaff126ac759faf7470fe104497bf4ac096f521327463432d405",
+  "receiptDirectory": "outputs/infrastructure-films-2026-12-18/seek-fix-release",
+  "replacements": [
+    {
+      "id": "E04.2",
+      "source": "outputs/infrastructure-films-2026-12-18/seek-encoder/medical-visit-short-gop.webm",
+      "sha256": "1d63f58d2a5db7b7a63e7b24ae8727b93b235389f051d6d17a56e20ce4325e02",
+      "seconds": 20,
+      "frames": 500,
+      "reason": "Re-encode the unchanged native baseline with browser-tested short-GOP flags. No Wan or additional animation."
+    }
+  ]
+}

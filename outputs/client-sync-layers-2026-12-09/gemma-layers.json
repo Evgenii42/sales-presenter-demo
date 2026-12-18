@@ -1,0 +1,40 @@
+{
+  "seconds": 21.0,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"findings\": [\n    {\n      \"severity\": \"high\",\n      \"trigger\": \"validateRecord execution\",\n      \"actual\": \"The function constructs a new 'out' object, stripping all properties from 'input' except 'fields', 'layers', 'positions', 'objects', 'captions', and 'images'.\",\n      \"expected\": \"Preservation of all non-validated metadata (managerial fields, navigation, and section data) as required by the sync protocol.\",\n      \"test\": \"Pass an object with {fields: {}, navigation: {id: 1}} to validateRecord; check if 'navigation' exists in output.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"trigger\": \"PresenterLayers.split() execution\",\n      \"actual\": \"Creates a new SVG wrapper for every object, placing them in separate stacking contexts via individual SVG elements.\",\n      \"expected\": \"Captions and SVG drawings must share a single stacking context to ensure correct Z-index interleaving.\",\n      \"test\": \"Verify if 'caption' nodes and 'object' nodes reside in the same SVG/DOM tree hierarchy.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"trigger\": \"move() function logic\",\n      \"actual\": \"The re-ranking logic (10+index*10) triggers if min <= 1 or max >= 9999, potentially causing massive Z-index shifts.\",\n      \"expected\": \"Stable layer numbering that maintains relative order without global re-calculation during incremental updates.\",\n      \"test\": \"Call move() on a record with layer 1; check if all other layers are recalculated.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"trigger\": \"validateDoc() graph validation\",\n      \"actual\": \"Graph roots are validated via 'getRouteModel().validate' which depends on external state and 'deferGraph' option.\",\n      \"expected\": \"Deterministic validation that does not rely on side-effects of the current DOM/Route state during a read-only sync.\",\n      \"test\": \"Run validateDoc with 'deferGraph: false' and check if validation results change based on DOM state.\"\n    }\n  ],\n  \"limits\": []\n}\n```",
+          "reasoning_content": "First Model Reviewer Gemma.\nA code snippet containing two main parts: `PresenterLayers` (client-side rendering/logic) and `PresenterEditsModel` (validation logic).\nSynchronize Maria client-side (17 frames) to 4 active copies, preserving manager fields/navigation/sections/code. Source: immutable Git SHA. Plan: read-only, apply via GitHub tree commit (parent=frozen head, PATCH force:false). No atomic transaction. Author bases sync with same slice.\nCheck for specific defects, race conditions, data loss, and incorrect scope.\nEditor layers: shared numeric layer map, SVG per object, captions same stacking context, per-role CSS must not change order.\nCompleted JSON, max 4 findings, max 60 words per finding.\n`{findings:[{severity,trigger,actual,expected,test}],limits:[]}`.\nDo not fantasize about non-destructive checkout; updates are non-force.\n\n    *   *Part 1: `PresenterLayers` (Client-side)*\n        *   `rank`: Assigns layers. `object:` gets 20, others 30.\n        *   `move`: Moves layers. Uses `structuredClone`. If min $\\le 1$ or max $\\ge 9999$, it re-ranks everything using $10 + index \\times 10$.\n        *   `split`: Clears `.annotation-object-layer` elements, creates new SVG wrappers for each group, sets `zIndex` based on `rank`.\n        *   `captions`: Sets `zIndex` for caption nodes.\n        *   *Potential Issue 1 (Race/Data Loss):* `move` uses `structuredClone` but the `rank` function relies on `record.layers`. If `record.layers` is missing, it defaults. If `move` is called on a record where layers are already being manipulated or if the `active` array is modified during iteration, there might be issues.\n        *   *Potential Issue 2 (Z-Index/Stacking):* `split` sets `wrapper.style.zIndex = rank(...)`. `captions` sets `node.style.zIndex`. The requirement says \"captions same stacking context\". In `split`, the SVG wrappers are appended to `canvas.parentElement`. In `captions`, the nodes are likely inside the canvas or related. If `captions` are inside the SVG and `objects` are in separate SVGs (as `split` creates a new SVG per object), they are in different stacking contexts.\n\n    *   *Part 2: `PresenterEditsModel` (Validation)*\n        *   `validateRecord`: Validates fields, layers, positions, objects, captions, images.\n        *   `validateDoc`: Validates scenes, layout, graph roots, assets.\n        *   *Potential Issue 3 (Data Integrity/Scope):* `validateRecord` uses `out.layers = {}` and then populates it. If `input.layers` is provided, it validates.\n        *   *Potential Issue 4 (Layer Logic):* `rank` in `PresenterLayers` uses `key.startsWith('object:')?20:30`. In `validateRecord`, layer keys must match `/^(?:(?:object|caption):...|card-[0-9])$/`.\n        *   *Potential Issue 5 (The \"Maria\" Sync Context):* The user mentions \"17 frame records\". The code handles `scenes` (slides). If the sync is \"PATCH force:false\", and we are dealing with \"17 frame records\", we need to ensure the `validateRecord` doesn't strip data that isn't explicitly in the `out` object.\n        *   *Crucial Observation:* `validateRecord` creates a *new* `out` object (`const out=emptyRecord()`). It only copies `fields`, `layers`, `positions`, `objects`, `captions`, and `images`. It **does not** copy `managerial fields` or `navigation` or `subsequent sections` unless they are part of `fields`. The user explicitly said: \"сохранив менеджерские поля/навигацию/последующие разделы/код\" (preserving manager fields/navigation/subsequent sections/code).\n        *   *The Defect:* `validateRecord` is destructive to any properties in `input` that are not explicitly mapped to `out`. If the \"Maria\" client contains metadata (manager fields, navigation) in the root of the record (not inside `fields`), `validateRecord` will strip them.\n\n    *   *Finding 1: Data Loss in `validateRecord` (Destructive Mapping).*\n        *   *Trigger:* Calling `validateRecord(input)` where `"
+        }
+      }
+    ],
+    "created": 1796817534,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1521,
+      "prompt_tokens": 4827,
+      "total_tokens": 6348,
+      "prompt_tokens_details": {
+        "cached_tokens": 7
+      }
+    },
+    "id": "chatcmpl-q5CN32G7EWWxUVpiQ1oTh1agyS4VwJyC",
+    "timings": {
+      "cache_n": 7,
+      "prompt_n": 4820,
+      "prompt_ms": 1397.553,
+      "prompt_per_token_ms": 0.28994875518672203,
+      "prompt_per_second": 3448.8853016665553,
+      "predicted_n": 1521,
+      "predicted_ms": 19499.695,
+      "predicted_per_token_ms": 12.828746710526316,
+      "predicted_per_second": 77.94993716568388
+    }
+  }
+}

@@ -1,0 +1,12 @@
+const fs=require('fs'),cp=require('child_process'),crypto=require('crypto'),assert=require('assert/strict');
+const out='outputs/nikita-school-slide-2026-12-16',source=JSON.parse(fs.readFileSync(out+'/source.json','utf8')),doc=JSON.parse(fs.readFileSync('presentation-edits.json','utf8'));
+fs.writeFileSync(out+'/final-before.json',JSON.stringify(doc,null,2));
+const id='C-5b13a512-770a-4f41-bf8b-c169ac14d5ea',definitionKey='$slide:'+id,activeKey=JSON.stringify(['eko-bunino',id,'brand','',0,source.images.hero.src]);
+assert.ok(!doc.scenes[definitionKey],'Do not overwrite an existing custom slide');
+const definition={fields:{title:source.sourceMenuTitle,stage:'5',after:'E01.2',detached:'no',needsMode:'none'},objects:[],images:source.images};
+const active=structuredClone(source);delete active.sourceScene;delete active.sourceMenuTitle;delete active.authorRef;delete active.finalBase;active.fields.title=source.sourceMenuTitle;
+doc.scenes[definitionKey]=definition;doc.scenes[activeKey]=active;
+const previous='E01.2|E01.3|any',next=['E01.2|'+id+'|any',id+'|E01.3|any'];assert.ok(doc.layout['story-links-five'].includes(previous));doc.layout['story-links-five']=doc.layout['story-links-five'].flatMap(link=>link===previous?next:[link]);
+doc.revision=crypto.randomUUID();doc.updatedAt=new Date().toISOString();
+const localImage=fs.readFileSync(source.images.hero.src),authorImage=cp.execFileSync('git',['show',source.authorRef+':'+source.images.hero.src]);assert.ok(localImage.equals(authorImage));
+fs.writeFileSync('presentation-edits.json',JSON.stringify(doc,null,2)+'\n');fs.writeFileSync(out+'/change.json',JSON.stringify({id,definitionKey,activeKey,records:{[definitionKey]:definition,[activeKey]:active},replacedLink:previous,addedLinks:next,sourceAuthor:source.authorRef,finalBase:source.finalBase,image:{path:source.images.hero.src,sha256:crypto.createHash('sha256').update(localImage).digest('hex')},titleDecision:'Use the source menu label requested by the user; preserve the source body, image, captions and manager guidance.'},null,2));console.log(JSON.stringify({id,after:'E01.2',before:'E01.3',image:source.images.hero.src,newMedia:0}));

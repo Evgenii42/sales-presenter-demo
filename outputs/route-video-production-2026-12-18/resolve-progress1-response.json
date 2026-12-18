@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject()\nassert p.GetName()=='Samolet Routes additions 2026-12-18'\njobs=[{'id': '0d12af48-fa2b-4e02-aa7d-c8bbf30483d5', 'timeline': '06 General practical routes', 'filename': '04-general-routes', 'frames': 1500}, {'id': '904035e8-aad5-4365-9464-343ec2313d09', 'timeline': '02 Future extension', 'filename': '02-future', 'frames': 400}]\nresult={'rendering':p.IsRenderingInProgress(),'jobs':[dict(job,status=p.GetRenderJobStatus(job['id'])) for job in jobs]}",
+          "timeout": 10
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"rendering\": false, \"jobs\": [{\"id\": \"0d12af48-fa2b-4e02-aa7d-c8bbf30483d5\", \"timeline\": \"06 General practical routes\", \"filename\": \"04-general-routes\", \"frames\": 1500, \"status\": {\"JobStatus\": \"Complete\", \"CompletionPercentage\": 100, \"TimeTakenToRenderInMs\": 15335}}, {\"id\": \"904035e8-aad5-4365-9464-343ec2313d09\", \"timeline\": \"02 Future extension\", \"filename\": \"02-future\", \"frames\": 400, \"status\": {\"JobStatus\": \"Complete\", \"CompletionPercentage\": 100, \"TimeTakenToRenderInMs\": 3310}}]}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

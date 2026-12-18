@@ -1,0 +1,544 @@
+{
+  "width": 1536,
+  "height": 746,
+  "fps": 25,
+  "clips": [
+    {
+      "id": "01-city",
+      "scene": "general-part",
+      "frames": 350,
+      "background": "content/meeting-2026-12-16/route-additions/layers/01-city/background.png",
+      "animation": "content/meeting-2026-12-16/route-additions/layers/01-city/routes.mov",
+      "labels": [
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/01-city/label-00.png",
+          "start": 0,
+          "end": 349,
+          "bounds": [
+            62,
+            407,
+            234,
+            82
+          ],
+          "text": [
+            "Новомосковская",
+            "Линия 1 • старт"
+          ],
+          "source": "interchange"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/01-city/label-01.png",
+          "start": 95,
+          "end": 349,
+          "bounds": [
+            510,
+            407,
+            204,
+            113
+          ],
+          "text": [
+            "Университет",
+            "≈ 30 мин в метро",
+            "Без пересадок"
+          ],
+          "source": "university"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/01-city/label-02.png",
+          "start": 152,
+          "end": 349,
+          "bounds": [
+            834,
+            407,
+            228,
+            113
+          ],
+          "text": [
+            "Воробьевы горы",
+            "≈ 33 мин в метро",
+            "Без пересадок"
+          ],
+          "source": "luzhniki"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/01-city/label-03.png",
+          "start": 208,
+          "end": 349,
+          "bounds": [
+            1130,
+            407,
+            311,
+            113
+          ],
+          "text": [
+            "Библиотека им. Ленина",
+            "≈ 45 мин в метро",
+            "Без пересадок"
+          ],
+          "source": "centre"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/01-city/label-04.png",
+          "start": 95,
+          "end": 349,
+          "bounds": [
+            527,
+            194,
+            263,
+            82
+          ],
+          "text": [
+            "В МГУ",
+            "Выход 1 к университету"
+          ],
+          "source": "university"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/01-city/label-05.png",
+          "start": 152,
+          "end": 349,
+          "bounds": [
+            840,
+            194,
+            286,
+            82
+          ],
+          "text": [
+            "Прогулка или матч",
+            "Выход к парку или аренам"
+          ],
+          "source": "luzhniki"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/01-city/label-06.png",
+          "start": 208,
+          "end": 349,
+          "bounds": [
+            1174,
+            194,
+            257,
+            82
+          ],
+          "text": [
+            "В центр",
+            "Моховая, Воздвиженка"
+          ],
+          "source": "centre"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/01-city/label-07.png",
+          "start": 0,
+          "end": 349,
+          "bounds": [
+            62,
+            66,
+            329,
+            48
+          ],
+          "text": [
+            "1  Сокольническая линия"
+          ],
+          "source": "metro"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/01-city/label-08.png",
+          "start": 238,
+          "end": 349,
+          "bounds": [
+            62,
+            574,
+            410,
+            82
+          ],
+          "text": [
+            "Для работы, учебы и встреч",
+            "Выберите направление под свои планы"
+          ],
+          "source": "meeting 00:44:34"
+        }
+      ]
+    },
+    {
+      "id": "02-future",
+      "scene": "T01.3",
+      "frames": 400,
+      "background": "content/meeting-2026-12-16/route-additions/layers/02-future/background.png",
+      "animation": "content/meeting-2026-12-16/route-additions/layers/02-future/routes.mov",
+      "labels": [
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/02-future/label-00.png",
+          "start": 0,
+          "end": 399,
+          "bounds": [
+            62,
+            55,
+            466,
+            48
+          ],
+          "text": [
+            "Действующая часть Троицкой линии"
+          ],
+          "source": "future"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/02-future/label-01.png",
+          "start": 0,
+          "end": 399,
+          "bounds": [
+            62,
+            225,
+            247,
+            82
+          ],
+          "text": [
+            "Новомосковская",
+            "Пересадка на линию 1"
+          ],
+          "source": "interchange"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/02-future/label-02.png",
+          "start": 57,
+          "end": 399,
+          "bounds": [
+            716,
+            225,
+            212,
+            82
+          ],
+          "text": [
+            "Новаторская",
+            "Пересадка на БКЛ"
+          ],
+          "source": "bkl"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/02-future/label-03.png",
+          "start": 88,
+          "end": 399,
+          "bounds": [
+            1277,
+            225,
+            90,
+            48
+          ],
+          "text": [
+            "ЗИЛ"
+          ],
+          "source": "future"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/02-future/label-04.png",
+          "start": 130,
+          "end": 399,
+          "bounds": [
+            320,
+            340,
+            503,
+            48
+          ],
+          "text": [
+            "Строящийся участок в сторону Троицка"
+          ],
+          "source": "future"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/02-future/label-05.png",
+          "start": 175,
+          "end": 399,
+          "bounds": [
+            358,
+            484,
+            136,
+            82
+          ],
+          "text": [
+            "Сосенки",
+            "Строится"
+          ],
+          "source": "future"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/02-future/label-06.png",
+          "start": 255,
+          "end": 399,
+          "bounds": [
+            1255,
+            484,
+            123,
+            48
+          ],
+          "text": [
+            "Троицк"
+          ],
+          "source": "future"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/02-future/label-07.png",
+          "start": 275,
+          "end": 399,
+          "bounds": [
+            320,
+            600,
+            671,
+            48
+          ],
+          "text": [
+            "Для поездок сегодня выбираем действующие станции"
+          ],
+          "source": "meeting 00:36:14"
+        }
+      ]
+    },
+    {
+      "id": "04-stadiums",
+      "scene": "general-part",
+      "frames": 650,
+      "background": "content/meeting-2026-12-16/route-additions/layers/04-stadiums/background.png",
+      "animation": "content/meeting-2026-12-16/route-additions/layers/04-stadiums/routes.mov",
+      "labels": [
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/04-stadiums/label-00.png",
+          "start": 0,
+          "end": 649,
+          "bounds": [
+            62,
+            55,
+            679,
+            48
+          ],
+          "text": [
+            "От «Новомосковской» • футбольные стадионы Москвы"
+          ],
+          "source": "route-calculator"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/04-stadiums/label-01.png",
+          "start": 12,
+          "end": 649,
+          "bounds": [
+            62,
+            155,
+            311,
+            175
+          ],
+          "text": [
+            "Лужники",
+            "≈ 33 мин • без пересадок",
+            "Воробьевы горы",
+            "Старт: линия 1",
+            "Далее пешком к своей арене"
+          ],
+          "source": "luzhniki-site"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/04-stadiums/label-02.png",
+          "start": 62,
+          "end": 649,
+          "bounds": [
+            548,
+            155,
+            336,
+            175
+          ],
+          "text": [
+            "Лукойл Арена",
+            "≈ 54 мин • 2 пересадки",
+            "Спартак",
+            "Старт: линия 16",
+            "Еще 3–5 мин пешком до арены"
+          ],
+          "source": "spartak"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/04-stadiums/label-03.png",
+          "start": 112,
+          "end": 649,
+          "bounds": [
+            1034,
+            155,
+            281,
+            175
+          ],
+          "text": [
+            "ВТБ Арена",
+            "≈ 46 мин • 1 пересадка",
+            "Петровский парк",
+            "Старт: линия 16",
+            "Вход выбираем по билету"
+          ],
+          "source": "dynamo"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/04-stadiums/label-04.png",
+          "start": 162,
+          "end": 649,
+          "bounds": [
+            62,
+            400,
+            294,
+            175
+          ],
+          "text": [
+            "ВЭБ Арена",
+            "≈ 44 мин • 1 пересадка",
+            "ЦСКА",
+            "Старт: линия 16",
+            "Далее по пешеходной зоне"
+          ],
+          "source": "cska"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/04-stadiums/label-05.png",
+          "start": 212,
+          "end": 649,
+          "bounds": [
+            548,
+            400,
+            314,
+            175
+          ],
+          "text": [
+            "РЖД Арена",
+            "≈ 66 мин • без пересадок",
+            "Черкизовская",
+            "Старт: линия 1",
+            "Можно ехать по одной линии"
+          ],
+          "source": "rzd"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/04-stadiums/label-06.png",
+          "start": 262,
+          "end": 649,
+          "bounds": [
+            1034,
+            400,
+            321,
+            175
+          ],
+          "text": [
+            "Торпедо",
+            "≈ 39 мин • 1 пересадка",
+            "Автозаводская • МЦК",
+            "Старт: линия 16",
+            "Еще 15 мин пешком • выход 2"
+          ],
+          "source": "torpedo"
+        }
+      ]
+    },
+    {
+      "id": "05-interests",
+      "scene": "general-part",
+      "frames": 500,
+      "background": "content/meeting-2026-12-16/route-additions/layers/05-interests/background.png",
+      "animation": "content/meeting-2026-12-16/route-additions/layers/05-interests/routes.mov",
+      "labels": [
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/05-interests/label-00.png",
+          "start": 0,
+          "end": 499,
+          "bounds": [
+            62,
+            55,
+            495,
+            48
+          ],
+          "text": [
+            "Другие интересы - другие направления"
+          ],
+          "source": "meeting"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/05-interests/label-01.png",
+          "start": 12,
+          "end": 499,
+          "bounds": [
+            62,
+            220,
+            385,
+            175
+          ],
+          "text": [
+            "На учебу в РУДН",
+            "≈ 14 мин • без пересадок",
+            "От «Новомосковской», линия 16",
+            "До «Университета дружбы народов»",
+            "Подход к корпусу считаем отдельно"
+          ],
+          "source": "route-calculator"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/05-interests/label-02.png",
+          "start": 88,
+          "end": 499,
+          "bounds": [
+            548,
+            220,
+            345,
+            175
+          ],
+          "text": [
+            "В музей или на встречу",
+            "≈ 37 мин • 1 пересадка",
+            "От «Новомосковской», линия 16",
+            "До «Третьяковской»",
+            "Далее к нужному адресу"
+          ],
+          "source": "route-calculator"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/05-interests/label-03.png",
+          "start": 162,
+          "end": 499,
+          "bounds": [
+            1034,
+            220,
+            345,
+            175
+          ],
+          "text": [
+            "К рейсу во Внуково",
+            "≈ 55 мин • 2 пересадки",
+            "От «Новомосковской», линия 16",
+            "До «Аэропорта Внуково»",
+            "Запас до рейса не включен"
+          ],
+          "source": "route-calculator"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/05-interests/label-04.png",
+          "start": 250,
+          "end": 499,
+          "bounds": [
+            62,
+            521,
+            583,
+            82
+          ],
+          "text": [
+            "На работу или к близким",
+            "Ваш адрес, удобное время и подходящий способ поездки"
+          ],
+          "source": "meeting"
+        },
+        {
+          "file": "content/meeting-2026-12-16/route-additions/layers/05-interests/label-05.png",
+          "start": 275,
+          "end": 499,
+          "bounds": [
+            62,
+            634,
+            1023,
+            48
+          ],
+          "text": [
+            "Сравним не только минуты, но и пересадки, подходы, поездку с детьми или багажом"
+          ],
+          "source": "meeting"
+        }
+      ]
+    }
+  ]
+}

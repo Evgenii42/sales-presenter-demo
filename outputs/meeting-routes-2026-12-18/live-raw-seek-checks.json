@@ -1,0 +1,115 @@
+{
+  "checks": [
+    {
+      "name": "New route clips are not eagerly loaded by the opening",
+      "ok": true
+    },
+    {
+      "name": "Candidate document validates",
+      "ok": true
+    },
+    {
+      "name": "U05 loads the exact complete supplied clip",
+      "ok": true
+    },
+    {
+      "name": "U05 is paused, contained, muted and has no automatic loop",
+      "ok": true
+    },
+    {
+      "name": "U05 has no old photographic overlays on the map",
+      "ok": true
+    },
+    {
+      "name": "U05 empty caption layer does not darken the map",
+      "ok": true
+    },
+    {
+      "name": "U05 supplement is closed outside editing",
+      "ok": true
+    },
+    {
+      "name": "U05 native manager play starts synchronized client playback",
+      "ok": true
+    },
+    {
+      "name": "U05 client follows pause and seek",
+      "ok": true
+    },
+    {
+      "name": "U05 ends on the final map in both windows",
+      "ok": true
+    },
+    {
+      "name": "U05 manager can replay after the end",
+      "ok": true
+    },
+    {
+      "name": "T01.1 loads the exact complete supplied clip",
+      "ok": true
+    },
+    {
+      "name": "T01.1 is paused, contained, muted and has no automatic loop",
+      "ok": true
+    },
+    {
+      "name": "T01.1 has no old photographic overlays on the map",
+      "ok": true
+    },
+    {
+      "name": "T01.1 empty caption layer does not darken the map",
+      "ok": true
+    },
+    {
+      "name": "T01.1 supplement is closed outside editing",
+      "ok": true
+    },
+    {
+      "name": "T01.1 native manager play starts synchronized client playback",
+      "ok": true
+    },
+    {
+      "name": "T01.1 client follows pause and seek",
+      "ok": true
+    },
+    {
+      "name": "T01.1 ends on the final map in both windows",
+      "ok": true
+    },
+    {
+      "name": "T01.1 manager can replay after the end",
+      "ok": true
+    },
+    {
+      "name": "T02.1 loads the exact complete supplied clip",
+      "ok": true
+    },
+    {
+      "name": "T02.1 is paused, contained, muted and has no automatic loop",
+      "ok": true
+    },
+    {
+      "name": "T02.1 has no old photographic overlays on the map",
+      "ok": true
+    },
+    {
+      "name": "T02.1 empty caption layer does not darken the map",
+      "ok": true
+    },
+    {
+      "name": "T02.1 supplement is closed outside editing",
+      "ok": true
+    },
+    {
+      "name": "T02.1 native manager play starts synchronized client playback",
+      "ok": true
+    },
+    {
+      "name": "T02.1 client follows pause and seek",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "locator.evaluate: AbortError: The play() request was interrupted by a call to pause(). https://goo.gl/LdLk22"
+  ]
+}

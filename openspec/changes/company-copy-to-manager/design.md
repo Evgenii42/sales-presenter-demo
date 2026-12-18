@@ -1,0 +1,2 @@
+# Scoped final content override
+Override only the brand P02 frame in the final published document. Empty intro/context/manager-cue intentionally suppress the duplicated prose. manager-cue-action contains the two exact paragraphs, separated by a blank line. No source statistics verification or wording changes are included. Author refs and acceptance receipts stay untouched because this is a partial editorial decision.

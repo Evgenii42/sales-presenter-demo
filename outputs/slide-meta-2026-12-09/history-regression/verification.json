@@ -1,0 +1,173 @@
+{
+  "checks": [
+    {
+      "name": "History lists commits of the current file at a frozen SHA",
+      "ok": true
+    },
+    {
+      "name": "Snapshot preview shows pending state and locks row selection",
+      "ok": true
+    },
+    {
+      "name": "Selecting another commit resets restore confirmation",
+      "ok": true
+    },
+    {
+      "name": "Preview does not change the presentation",
+      "ok": true
+    },
+    {
+      "name": "Restore requires an explicit confirmation",
+      "ok": true
+    },
+    {
+      "name": "PIN is not a write credential",
+      "ok": true
+    },
+    {
+      "name": "Archive failure blocks all remote writes and preserves the local draft",
+      "ok": true
+    },
+    {
+      "name": "Pending restore locks controls and cannot be canceled",
+      "ok": true
+    },
+    {
+      "name": "Pending restore also disables branch switching links",
+      "ok": true
+    },
+    {
+      "name": "History fits viewport 1600",
+      "ok": true
+    },
+    {
+      "name": "History fits viewport 390",
+      "ok": true
+    },
+    {
+      "name": "Client preview receives the restored immutable media revision",
+      "ok": true
+    },
+    {
+      "name": "Restore appends a commit whose parent is the former head",
+      "ok": true
+    },
+    {
+      "name": "Visible presentation switches to the selected snapshot",
+      "ok": true
+    },
+    {
+      "name": "Unpublished work is archived before restoration",
+      "ok": true
+    },
+    {
+      "name": "Restore token is cleared and never stored",
+      "ok": true
+    },
+    {
+      "name": "Normal editing and publishing continue from the restored head",
+      "ok": true
+    },
+    {
+      "name": "Stale history refuses to overwrite a newer payload",
+      "ok": true
+    },
+    {
+      "name": "A new named copy is registered without touching the source branch",
+      "ok": true
+    },
+    {
+      "name": "New copy link includes its workspace ID",
+      "ok": true
+    },
+    {
+      "name": "Fork source marker is stored in the new author branch",
+      "ok": true
+    },
+    {
+      "name": "Fork inherits current runtime and selected historical content",
+      "ok": true
+    },
+    {
+      "name": "Fork baseline is current final, so restoration is an explicit author change",
+      "ok": true
+    },
+    {
+      "name": "Retrying the same fork preserves its branch and does not duplicate registration",
+      "ok": true
+    },
+    {
+      "name": "An unrelated commit is refused",
+      "ok": true
+    },
+    {
+      "name": "Older commits are accessible with frozen pagination",
+      "ok": true
+    },
+    {
+      "name": "Restore promotes historical media as an existing Git blob",
+      "ok": true
+    },
+    {
+      "name": "A colliding media UUID blocks restore without writes",
+      "ok": true
+    },
+    {
+      "name": "Lost acknowledgment is recovered without a second restore commit",
+      "ok": true
+    },
+    {
+      "name": "Opening a fork preserves the original workspace draft",
+      "ok": true
+    },
+    {
+      "name": "A one-character ID is rejected consistently with the label",
+      "ok": true
+    },
+    {
+      "name": "Owner merge sees the old snapshot as an intentional change from current final",
+      "ok": true
+    },
+    {
+      "name": "Fork promotes a historical WebM blob without embedding its bytes",
+      "ok": true
+    },
+    {
+      "name": "Registry CAS failure and retry preserve an already initialized author branch",
+      "ok": true
+    },
+    {
+      "name": "Final restore changes both JSON mirrors and retains current application code",
+      "ok": true
+    },
+    {
+      "name": "Final and client images resolve against an explicit restored commit",
+      "ok": true
+    },
+    {
+      "name": "Concurrent forks with one ID cannot overwrite or duplicate each other",
+      "ok": true
+    },
+    {
+      "name": "Concurrent media upload rejects a stale restore and preserves the upload",
+      "ok": true
+    },
+    {
+      "name": "A live client window loads restored historical media from the new commit without reload",
+      "ok": true
+    },
+    {
+      "name": "All ref updates use force:false",
+      "ok": true
+    },
+    {
+      "name": "Restore commits touch presentation data, registry and media only",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

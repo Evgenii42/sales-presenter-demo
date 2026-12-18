@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "pm=resolve.GetProjectManager()\np=pm.GetCurrentProject()\nassert p.GetName()=='Samolet Routes additions 2026-12-18' and not p.IsRenderingInProgress()\nassert p.GetTimelineCount()==5\nassert p.SetCurrentRenderMode(1)\nassert p.SetCurrentRenderFormatAndCodec('mp4','H264')\nplan=[('06 General practical routes', '04-general-routes-v2', 1500), ('02 Future extension', '02-future-v2', 400)]\noutput='C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-video-production-2026-12-18/resolve-renders'\nbackup='C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-additions/Route-additions-v2.drp'\njobs=[]\nfor name,filename,frames in plan:\n    line=next(p.GetTimelineByIndex(i) for i in range(1,6) if p.GetTimelineByIndex(i).GetName()==name)\n    assert line.GetStartFrame()==0 and line.GetEndFrame()==frames\n    assert p.SetCurrentTimeline(line)\n    settings={'TargetDir':output,'CustomName':filename,'SelectAllFrames':True,'ExportVideo':True,'ExportAudio':False,'FormatWidth':1536,'FormatHeight':746,'FrameRate':25,'NetworkOptimization':True}\n    assert p.SetRenderSettings(settings)\n    job=p.AddRenderJob()\n    assert job\n    jobs.append({'id':job,'timeline':name,'filename':filename,'frames':frames})\nassert pm.SaveProject()\nassert pm.ExportProject(p.GetName(),backup)\nassert p.StartRendering([j['id'] for j in jobs],False)\nresult={'jobs':jobs,'backup':backup,'rendering':p.IsRenderingInProgress()}\n",
+          "timeout": 30
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"jobs\": [{\"id\": \"fb0cd015-9294-4045-8635-4243053c27ff\", \"timeline\": \"06 General practical routes\", \"filename\": \"04-general-routes-v2\", \"frames\": 1500}, {\"id\": \"22ef82fc-ff39-46ae-a5c5-49689576eed8\", \"timeline\": \"02 Future extension\", \"filename\": \"02-future-v2\", \"frames\": 400}], \"backup\": \"C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-additions/Route-additions-v2.drp\", \"rendering\": true}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

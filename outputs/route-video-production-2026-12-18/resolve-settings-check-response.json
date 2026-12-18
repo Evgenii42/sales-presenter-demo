@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject()\nassert p.GetName()=='Samolet Routes additions 2026-12-18' and not p.IsRenderingInProgress()\nbase=p.SetRenderSettings({'TargetDir':'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-video-production-2026-12-18/resolve-renders','CustomName':'probe','SelectAllFrames':True,'ExportVideo':True,'ExportAudio':False})\nchecks=[]\nfor key,value in [('FormatWidth',1536),('FormatHeight',746),('FrameRate',25),('VideoQuality',16000),('NetworkOptimization',True),('ReplaceExistingFilesInPlace',False)]:\n    checks.append({'key':key,'accepted':p.SetRenderSettings({key:value})})\nresult={'base':base,'checks':checks,'timeline':p.GetCurrentTimeline().GetName()}",
+          "timeout": 15
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"base\": true, \"checks\": [{\"key\": \"FormatWidth\", \"accepted\": true}, {\"key\": \"FormatHeight\", \"accepted\": true}, {\"key\": \"FrameRate\", \"accepted\": true}, {\"key\": \"VideoQuality\", \"accepted\": false}, {\"key\": \"NetworkOptimization\", \"accepted\": true}, {\"key\": \"ReplaceExistingFilesInPlace\", \"accepted\": false}], \"timeline\": \"01 City destinations\"}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

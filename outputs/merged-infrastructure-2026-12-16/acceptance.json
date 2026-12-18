@@ -1,0 +1,49 @@
+{
+  "version": "0.35.4",
+  "runtimeCommit": "6d3aaa4ce14d4a822fdf0c1650996675cedc5001",
+  "sourceContentCommit": "9a17d7624846de0bab1d48f20341977b0d1d0038",
+  "sourceRefsUnchanged": true,
+  "structural": {
+    "unrelatedScenesPreserved": true,
+    "unrelatedLayoutsPreserved": true,
+    "canonicalJSONMatches": true,
+    "canonicalManagerMatches": true,
+    "canonicalEditorMatches": true
+  },
+  "regression": {
+    "passed": 45,
+    "failed": 0,
+    "note": "Started on v0.35.3, continued on v0.35.4; both UI corrections separately tested against final published code."
+  },
+  "publicStory": {
+    "version": "0.35.3",
+    "passed": 168,
+    "failed": 0,
+    "mediaAndContentUnchangedIn0354": true
+  },
+  "publicNeedsAndUI": {
+    "version": "0.35.4",
+    "passed": 12,
+    "failed": 0
+  },
+  "candidateMeeting": {
+    "passed": 11,
+    "failed": 0
+  },
+  "all15CombinationsPassed": true,
+  "fixtureFailureDisposition": "Explicit clear is not a fresh meeting; corrected test creates new tabs. Original negative evidence retained.",
+  "firstModelReview": "local Gemma; initial truncated response retained, complete follow-up and UI review retained; no Together calls",
+  "openSpec": {
+    "passed": 53,
+    "failed": 0
+  },
+  "deployment": {
+    "id": 49691108466,
+    "name": "pages build and deployment",
+    "status": "completed",
+    "conclusion": "success",
+    "head_sha": "6d3aaa4ce14d4a822fdf0c1650996675cedc5001",
+    "html_url": "https://github.com/Evgenii42/sales-presenter-demo/actions/runs/49691108466",
+    "updated_at": "2026-12-16T01:16:28Z"
+  }
+}

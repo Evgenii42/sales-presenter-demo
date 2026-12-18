@@ -1,0 +1,7 @@
+- [x] Preserve source clips and prepare separate static layers.
+- [x] Perform first local Gemma plan review; no Together.
+- [x] Author native Fusion motion and diagnose the source-only export failure.
+- [x] Respect the final requested30-second duration.
+- [x] Decode and inspect the final WebM and preview.
+- [x] Assign only the two route-film records and verify both windows.
+- [x] Publish and verify the actual Pages bytes (58 live checks; outputs/route-motion-2026-12-18/live-checks.json).

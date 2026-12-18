@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "name": "Both client description paragraphs preserve explicit line breaks",
+      "ok": true
+    },
+    {
+      "name": "Default arrow is behind the caption in the editor pixels",
+      "ok": true
+    },
+    {
+      "name": "Default arrow is also behind the caption in client pixels",
+      "ok": true
+    },
+    {
+      "name": "Bring forward places the arrow above captions in both windows",
+      "ok": true
+    },
+    {
+      "name": "A caption can be brought above an already foreground arrow",
+      "ok": true
+    },
+    {
+      "name": "Send backward works for the selected caption",
+      "ok": true
+    },
+    {
+      "name": "Undo restores the previous layer order",
+      "ok": true
+    },
+    {
+      "name": "A covered arrow can be selected in the object list and sent backward",
+      "ok": true
+    },
+    {
+      "name": "Leaving editing does not change the visual order",
+      "ok": true
+    },
+    {
+      "name": "Layer map and paragraph breaks persist after reload",
+      "ok": true
+    },
+    {
+      "name": "Layer normalization preserves order and validates bounded keys",
+      "ok": true
+    },
+    {
+      "name": "A pre-layer generic-field reader retains the new settings",
+      "ok": true
+    },
+    {
+      "name": "The normal publication snapshot retains layers and description newlines",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
