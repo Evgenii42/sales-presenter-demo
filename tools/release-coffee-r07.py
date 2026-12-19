@@ -39,7 +39,7 @@ def prepare():
  for n in ['curves.png','filmstrip.jpg','story.html','manifest.json','README.md']:
   if(PKG/n).exists():shutil.copyfile(PKG/n,target/n)
  # The standalone story page uses the immutable deployed film and remains a viewing artifact.
- p=target/'story.html';p.write_text(clean(p.read_text(encoding='utf-8')).replace('src="coffee-for-two.webm"','src="../../../../'+SRC+'"'),encoding='utf-8')
+ p=PKG/'story.html';html=clean(p.read_text(encoding='utf-8')).replace('src="coffee-for-two.webm"','src="../../../'+SRC+'"').replace('src="../../../../media/','src="../../../media/');p.write_text(html,encoding='utf-8');(target/'story.html').write_text(html,encoding='utf-8')
  print(json.dumps({'scene':'E03.1','chapterCount':len(chapters),'src':SRC,'revision':doc['revision']}))
 def media_check():
  sys.path.insert(0,str(pathlib.Path(os.environ['TEMP'])/'samolet-video-audit-deps'));import imageio_ffmpeg
@@ -78,5 +78,17 @@ def publish():
  assert m.refs()==refs;m.git('push','--atomic','origin',main+':refs/heads/main',author+':'+AUTHOR);after=m.refs();assert after['refs/heads/main']==main and after[AUTHOR]==author and all(s==after.get(r)for r,s in refs.items()if r not in['refs/heads/main',AUTHOR])
  write(OUT/'publication.json',{'main':main,'author':author,'atomic':True,'force':False,'onlyScene':'E03.1','otherAuthorsUnchanged':True,'refsBefore':refs,'refsAfter':after})
  branch=m.git('symbolic-ref','-q','HEAD').decode().strip();m.git('update-ref',branch,main,refs['refs/heads/main']);m.git('reset','--mixed',main);print(json.dumps({'main':main,'author':author}))
+def record_public_acceptance():
+ release=read(OUT/'publication.json');refs=m.refs();assert refs['refs/heads/main']==release['main']and refs[AUTHOR]==release['author'],'Fresh refs; do not overwrite'
+ qa=read(OUT/'public-checks.json');assert not qa['errors']and all(c['ok']for c in qa['checks']);assert read(OUT/'public-media-check.json')['sha256']==SHA
+ owned=['tools/release-coffee-r07.py','openspec/changes/publish-coffee-for-two-r07/tasks.md','content/meeting-2026-12-19/coffee-for-two-r07/PUBLISHED_R07.md']+[(OUT/n).relative_to(ROOT).as_posix()for n in['REPORT.md','publication.json','public-checks.json','public-media-check.json']]
+ owned.extend(p.relative_to(ROOT).as_posix()for p in OUT.glob('public-*.jpg'))
+ main=m.create(refs['refs/heads/main'],owned,'Record public verification of Two Coffees r07');author=m.create(refs[AUTHOR],owned,'Record verified r07 URLs for Evgenii',main)
+ for old,new in[(refs['refs/heads/main'],main),(refs[AUTHOR],author)]:
+  assert set(m.git('diff-tree','--no-commit-id','--name-only','-r',old,new).decode().splitlines())<=set(owned)
+  for path in['media','workspaces','team','presentation-edits.json','index.html','video-chapters-data.js','video-review-data.json']:assert not m.git('diff',old,new,'--',path)
+ assert m.refs()==refs;m.git('push','--atomic','origin',main+':refs/heads/main',author+':'+AUTHOR);after=m.refs();assert after['refs/heads/main']==main and after[AUTHOR]==author and all(s==after.get(r)for r,s in refs.items()if r not in['refs/heads/main',AUTHOR])
+ write(OUT/'acceptance-publication.json',{'main':main,'author':author,'metadataOnly':True,'runtimeAndAuthorDocExact':True,'publicChecks':len(qa['checks']),'sha256':SHA})
+ branch=m.git('symbolic-ref','-q','HEAD').decode().strip();m.git('update-ref',branch,main,refs['refs/heads/main']);m.git('reset','--mixed',main);print(json.dumps({'main':main,'author':author,'metadataOnly':True}))
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare','media_check','verify','publish']);globals()[p.parse_args().mode]()
+ p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare','media_check','verify','publish','record_public_acceptance']);globals()[p.parse_args().mode]()
