@@ -7,6 +7,7 @@
   const bound=new WeakSet(),shown=new Set();let active,dragging=false,queued=false,policy={},automatic;
   const speeds=document.createElement('span');speeds.className='manager-media-speeds';speeds.hidden=true;speeds.setAttribute('aria-label','Скорость видео');rate.after(speeds);
   for(const value of [0.5,0.75,1,1.5]){const button=document.createElement('button');button.type='button';button.className='secondary';button.dataset.mediaSpeed=String(value);button.textContent=String(value).replace('.',',')+'×';button.onclick=()=>{if(active)active.playbackRate=value;update();};speeds.append(button);}
+  const chapters=window.PresenterVideoChapters?.bind({panel,seek,jump:time=>{if(!active||!Number.isFinite(active.duration)||active.seeking)return;cancelAutomatic(true);active.currentTime=Math.min(time,active.duration);update();}});
   function cancelAutomatic(manual=false){if(!automatic)return;clearTimeout(automatic.timer);automatic.timer=undefined;automatic.download?.abort();if(manual)automatic.manual=true;}
   function downloadCompleteFile(job){
     if(job.loading||job.complete||job.downloadError)return;
@@ -41,6 +42,7 @@
     play.disabled=active.seeking;replay.disabled=!duration||active.seeking;seek.disabled=!duration||active.seeking;
     seek.max=String(duration);if(!dragging)seek.value=String(active.currentTime||0);
     time.textContent=clock(dragging?Number(seek.value):active.currentTime)+' / '+clock(duration);
+    chapters?.render(active,policy.chapterOverrides?.[active.dataset.editorImageTarget],policy);
     rate.value=String(active.playbackRate);
     rate.hidden=Boolean(policy.review);speeds.hidden=!policy.review;
     for(const button of speeds.children)button.setAttribute('aria-pressed',String(Number(button.dataset.mediaSpeed)===active.playbackRate));
@@ -50,7 +52,7 @@
   }
   function refresh(){
     const videos=[...stage.querySelectorAll('video[data-editor-media-src]')];panel.hidden=!videos.length;
-    if(!videos.length){active=undefined;cancelAutomatic();automatic=undefined;return;}
+    if(!videos.length){active=undefined;cancelAutomatic();automatic=undefined;chapters?.clear();return;}
     if(!videos.includes(active))active=videos.find(v=>v.dataset.editorImageTarget===active?.dataset.editorImageTarget)||videos[0];
     const signature=JSON.stringify(videos.map(v=>v.dataset.editorImageTarget));
     if(select.dataset.items!==signature){select.replaceChildren(...videos.map((v,i)=>new Option('Видео '+(i+1),v.dataset.editorImageTarget)));select.dataset.items=signature;}

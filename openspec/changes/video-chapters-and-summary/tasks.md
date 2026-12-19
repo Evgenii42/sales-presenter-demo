@@ -1,0 +1,7 @@
+- [x] Read the transcript and inspect all active video sources.
+- [x] Obtain visible local Gemma review; retain the first empty response.
+- [x] Build chapter controls, source-linked catalog and normal editor persistence.
+- [x] Restore only the Evgenii stage-six conclusion.
+- [x] Verify chapters, privacy, all15selected paths and document preservation.
+- [ ] Atomically publish compatible code to all active refs without content replacement.
+- [ ] Verify Pages and record exact receipts.

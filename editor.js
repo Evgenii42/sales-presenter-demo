@@ -311,7 +311,7 @@
       const routeReview=value.fields['route-review']==='v1';
       if(routeReview)for(const video of stageEl.querySelectorAll('video[data-editor-media-src]'))video.preload='auto';
       PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,review:routeReview,request:()=>{connectPreview();channel?.postMessage({type:'media-ready',key:currentKey});},send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});}});
-      document.dispatchEvent(new CustomEvent('presenter:media-policy',{detail:{key:currentKey,review:routeReview,delay:Number(value.fields['video-autostart-delay-ms'])||0,once:value.fields['video-autostart-once']==='meeting',editing:enabled}}));
+      document.dispatchEvent(new CustomEvent('presenter:media-policy',{detail:{key:currentKey,review:routeReview,delay:Number(value.fields['video-autostart-delay-ms'])||0,once:value.fields['video-autostart-once']==='meeting',editing:enabled,chapterOverrides:Object.fromEntries(Object.entries(value.fields).filter(([k])=>k.startsWith('media-chapters-')).map(([k,v])=>[k.slice(15),v]))}}));
       renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();PresenterLayers.captions(placementNodes,value);
       if(enabled&&selected?.field)fields.get(selected.field)?.node.classList.add('editor-selected');
       if(enabled&&selected?.caption)[...stageEl.querySelectorAll('[data-editor-caption]')].find(n=>n.dataset.editorCaption===selected.caption)?.classList.add('editor-selected');
@@ -751,6 +751,7 @@
     }catch(error){report('Публикация не загрузилась. '+error.message+' Локальный черновик сохранен.');reconcile();return false;}
     finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=!workspace.valid;}
   }
+  if(isManager)window.PresenterMediaChapterEditor={enabled:()=>enabled,save:(target,text)=>{if(!enabled)throw Error('Войдите в редактор.');const media=imageTools.targets(stageEl).find(t=>t.id===target)?.node;if(media?.tagName!=='VIDEO')throw Error('Видео больше нет на слайде.');PresenterVideoChapters.parse(text,Number.isFinite(media.duration)?media.duration:Infinity);const value=record();value.fields['media-chapters-'+target]=text;change('scenes',currentKey,value);}};
   if(isManager)window.PresenterGraphEditor={
     enabled:()=>enabled,
     hasGraph:number=>Boolean(mergedDoc().layout[window.RouteGraphModel.key(number)]),
