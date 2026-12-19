@@ -11,3 +11,6 @@ The user requested two supplied children films in Evgenii's working copy for rev
 
 ## Impact
 GitHub Pages assets, video chapter catalogue, two workspace records and release evidence. No backend or shared player logic changes.
+
+
+Latest user correction after initial push: this entire prototype is already a work in progress. Remove added visible draft labels from the two titles, manager reference prefix and gallery. Gallery records hide status badges; internal release provenance and file URLs remain unchanged. Preserve all media, chapters, factual reference text and transitions. This overrides earlier visible-label design in this change.
