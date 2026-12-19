@@ -8,7 +8,7 @@ Only the flagged fourth-stage records in Evgenii's workspace SHALL use delayed a
 - **THEN** its manager video starts approximately two seconds after the complete media file has downloaded, ends without looping and keeps its final frame
 - **AND** manual play remains available before that download completes and cancels that pending automatic start
 - **AND** the client follows play, pause, seek and speed without visible controls
-- **AND** navigation, editing or manual control cancels a pending automatic start
+- **AND** navigation, editing, manual play/pause or seeking cancels a pending automatic start
 
 #### Scenario: The client is opened late or loads slowly
 - **WHEN** a flagged client video becomes ready after the manager has started or paused
