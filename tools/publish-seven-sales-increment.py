@@ -70,5 +70,25 @@ def publish():
  after=m.refs();assert after['refs/heads/main']==head and after[m.AUTHOR]==author
  assert all(sha==after.get(ref)for ref,sha in fresh.items()if ref not in ['refs/heads/main',m.AUTHOR])
  m.write(OUT/'publication.json',{'main':head,'author':author,'atomic':True,'force':False,'otherAuthorsUnchanged':True,'refsAfter':after});print(json.dumps({'main':head,'author':author,'atomic':True}))
+def publish_catalog():
+ """A follow-up for defaults only; the four reviewed author records remain exact."""
+ release=m.read(OUT/'publication.json');fresh=m.refs();head=m.git('rev-parse','HEAD').decode().strip()
+ assert fresh['refs/heads/main']==release['main']and fresh[m.AUTHOR]==release['author']
+ assert m.git('show','-s','--format=%P',head).decode().split()==[release['main']]
+ assert m.git('rev-parse',head+':'+m.PATH)==m.git('rev-parse',release['author']+':'+m.PATH)
+ qa=m.read(OUT/'local-default-checks.json');assert not qa['errors']and all(c['ok']for c in qa['checks'])
+ paths=['content/video-chapters.json','index.html',m.PREFIX+'index.html','architecture-preview.html',m.PREFIX+'architecture-preview.html','video-chapters-data.js',m.PREFIX+'video-chapters-data.js','tools/prepare-video-chapters.py','tools/check-new-film-defaults.cjs','tools/publish-seven-sales-increment.py']
+ old=json.loads(m.git('show',release['main']+':content/video-chapters.json'))['chapters'];new=m.read(ROOT/'content/video-chapters.json')['chapters']
+ assert all(new.get(p)==rows for p,rows in old.items())
+ assert set(new)-set(old)=={f['path']for f in m.read(SRC/'media.json')}
+ with tempfile.TemporaryDirectory(prefix='samolet-defaults-index-')as tmp:
+  env=dict(os.environ,GIT_INDEX_FILE=str(pathlib.Path(tmp)/'index'),GIT_AUTHOR_NAME='Codex',GIT_AUTHOR_EMAIL='codex@users.noreply.github.com',GIT_COMMITTER_NAME='Codex',GIT_COMMITTER_EMAIL='codex@users.noreply.github.com')
+  m.git('read-tree',release['author'],env=env);entries=[m.git('ls-tree',head,'--',p).replace(b'blob ',b'')for p in paths];assert all(entries)
+  m.git('update-index','--index-info',data=b''.join(entries),env=env);tree=m.git('write-tree',env=env).decode().strip()
+  author=m.git('commit-tree',tree,'-p',release['author'],'-p',head,'-m','Restore source chapters for new sales-story films',env=env).decode().strip()
+  changed=m.git('diff-tree','--no-commit-id','--name-only','-r',release['author'],author).decode().splitlines();assert set(changed)<=set(paths)
+  m.git('push','--atomic','origin','HEAD:refs/heads/main',author+':'+m.AUTHOR)
+ after=m.refs();assert after['refs/heads/main']==head and after[m.AUTHOR]==author and all(sha==after.get(ref)for ref,sha in fresh.items()if ref not in ['refs/heads/main',m.AUTHOR])
+ m.write(OUT/'catalog-publication.json',{'main':head,'author':author,'atomic':True,'force':False,'authorRecordsUnchanged':True,'oldChaptersUnchanged':True,'otherAuthorsUnchanged':True,'refsAfter':after});print(json.dumps({'main':head,'author':author,'catalogOnly':True}))
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('mode',choices=['verify','stage','publish']);globals()[p.parse_args().mode]()
+ p=argparse.ArgumentParser();p.add_argument('mode',choices=['verify','stage','publish','publish_catalog']);globals()[p.parse_args().mode]()
