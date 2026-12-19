@@ -1,9 +1,13 @@
 {
-  "checkedAt": "2026-12-19T01:36:03.168Z",
+  "checkedAt": "2026-12-19T01:48:15.309Z",
   "revision": "fdcfa9e6-6406-4290-aeeb-0de841de2b89",
   "live": true,
   "navigationMediaFixture": false,
   "checks": [
+    {
+      "name": "Live playback lifecycle module matches reviewed build",
+      "ok": true
+    },
     {
       "name": "Live author revision",
       "ok": true
@@ -26,6 +30,10 @@
     },
     {
       "name": "Live delivery SHA256 pet",
+      "ok": true
+    },
+    {
+      "name": "Browser actually loaded the corrected lifecycle implementation",
       "ok": true
     },
     {
@@ -59,9 +67,107 @@
     {
       "name": "No courtyard selection invites a choice without inserting an interest",
       "ok": true
+    },
+    {
+      "name": "weekend native delivery and auto play after complete file plus 2s",
+      "ok": true
+    },
+    {
+      "name": "weekend ordinary speech retained and supplement collapsed",
+      "ok": true
+    },
+    {
+      "name": "weekend old static arrows and captions removed from changing video",
+      "ok": true
+    },
+    {
+      "name": "weekend client holds ending with private seek/rate",
+      "ok": true
+    },
+    {
+      "name": "family native delivery and auto play after complete file plus 2s",
+      "ok": true
+    },
+    {
+      "name": "family ordinary speech retained and supplement collapsed",
+      "ok": true
+    },
+    {
+      "name": "family old static arrows and captions removed from changing video",
+      "ok": true
+    },
+    {
+      "name": "family client holds ending with private seek/rate",
+      "ok": true
+    },
+    {
+      "name": "active native delivery and auto play after complete file plus 2s",
+      "ok": true
+    },
+    {
+      "name": "active ordinary speech retained and supplement collapsed",
+      "ok": true
+    },
+    {
+      "name": "active old static arrows and captions removed from changing video",
+      "ok": true
+    },
+    {
+      "name": "active client holds ending with private seek/rate",
+      "ok": true
+    },
+    {
+      "name": "calm native delivery and auto play after complete file plus 2s",
+      "ok": true
+    },
+    {
+      "name": "calm ordinary speech retained and supplement collapsed",
+      "ok": true
+    },
+    {
+      "name": "calm old static arrows and captions removed from changing video",
+      "ok": true
+    },
+    {
+      "name": "calm client holds ending with private seek/rate",
+      "ok": true
+    },
+    {
+      "name": "pet native delivery and auto play after complete file plus 2s",
+      "ok": true
+    },
+    {
+      "name": "pet ordinary speech retained and supplement collapsed",
+      "ok": true
+    },
+    {
+      "name": "pet old static arrows and captions removed from changing video",
+      "ok": true
+    },
+    {
+      "name": "pet client holds ending with private seek/rate",
+      "ok": true
+    },
+    {
+      "name": "No private tools, proof, needs or native video controls in client",
+      "ok": true
+    },
+    {
+      "name": "Chosen courtyard interests survive reload",
+      "ok": true
+    },
+    {
+      "name": "Budget and important address survive",
+      "ok": true
+    },
+    {
+      "name": "Calm rest does not set purchase-for-parents or age",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
     }
   ],
-  "errors": [
-    "page.waitForFunction: Timeout 60000ms exceeded."
-  ]
+  "errors": []
 }
