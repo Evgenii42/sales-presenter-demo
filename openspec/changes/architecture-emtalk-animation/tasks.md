@@ -1,7 +1,7 @@
 - [x] Discover the requested model and factory project.
 - [x] Write source-linked production brief and claim ledger.
 - [x] Start the separate gpt-6.2-astra chat and verify that preparation has begun.
-- [ ] Review the animation plan with local Gemma.
-- [ ] Produce and inspect the three animated films.
-- [ ] Accept DELIVERY.json and integrate only into Evgenii.
+- [x] Review the animation plan with local Gemma.
+- [x] Produce and inspect the three animated films.
+- [x] Accept DELIVERY.json and integrate only into Evgenii.
 - [ ] Verify the published customer/player experience and preserve other workspaces.
