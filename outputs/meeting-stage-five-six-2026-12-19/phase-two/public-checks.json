@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-12-19T01:36:03.168Z",
+  "revision": "fdcfa9e6-6406-4290-aeeb-0de841de2b89",
+  "live": true,
+  "navigationMediaFixture": false,
+  "checks": [
+    {
+      "name": "Live author revision",
+      "ok": true
+    },
+    {
+      "name": "Live delivery SHA256 weekend",
+      "ok": true
+    },
+    {
+      "name": "Live delivery SHA256 family",
+      "ok": true
+    },
+    {
+      "name": "Live delivery SHA256 active",
+      "ok": true
+    },
+    {
+      "name": "Live delivery SHA256 calm",
+      "ok": true
+    },
+    {
+      "name": "Live delivery SHA256 pet",
+      "ok": true
+    },
+    {
+      "name": "Full authored document and graphs accepted",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure selected stories and shared transition once 1+2+3+4",
+      "ok": true
+    },
+    {
+      "name": "Back returns to shared transition 1+2+3+4",
+      "ok": true
+    },
+    {
+      "name": "No infrastructure selection invites a choice without inserting an interest",
+      "ok": true
+    },
+    {
+      "name": "Courtyard opening stays neutral 15",
+      "ok": true
+    },
+    {
+      "name": "Courtyard selection 1+2+3+4 then architecture once",
+      "ok": true
+    },
+    {
+      "name": "Courtyard Back 15",
+      "ok": true
+    },
+    {
+      "name": "No courtyard selection invites a choice without inserting an interest",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 60000ms exceeded."
+  ]
+}

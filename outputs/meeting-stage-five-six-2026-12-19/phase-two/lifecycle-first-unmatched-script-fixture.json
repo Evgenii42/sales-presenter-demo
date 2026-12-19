@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-19T01:39:45.610Z",
+  "old": true,
+  "checks": [
+    {
+      "name": "Detached manager video pauses and releases its source",
+      "ok": true
+    },
+    {
+      "name": "Detached client video pauses and releases its source",
+      "ok": true
+    },
+    {
+      "name": "Discarded video events cannot label the next frame",
+      "ok": true
+    },
+    {
+      "name": "All 24 prior video streams are released after a long path",
+      "ok": true
+    },
+    {
+      "name": "New native movie plays in both windows after long navigation",
+      "ok": true
+    },
+    {
+      "name": "A connected current video is preserved across binding",
+      "ok": true
+    },
+    {
+      "name": "Private controls and final hold still work",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
