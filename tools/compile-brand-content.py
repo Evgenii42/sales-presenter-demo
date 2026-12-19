@@ -139,7 +139,11 @@ if (brandContent.infrastructure) visualContexts.U07 = brandContent.infrastructur
 function sourceStoryExperience(id) {return Object.values(brandContent.experiences||{}).find(config=>config.scenes.includes(id));}
 for (const config of Object.values(brandContent.experiences||{})) if(config.choices.length) visualContexts[config.entry]=config.choices.map(choice=>({control:choice.title,topic:choice.topic,branch:choice.branch,step:1,points:null}));
 for (const [branch, gate] of Object.entries(brandContent.branchGates)) {
-  for (let step = 1; step <= brandContent.branchLengths[branch]; step++) publicStory.scenes[`${branch}.${step}`].gate = gate;
+  for (let step = 1; step <= brandContent.branchLengths[branch]; step++) {
+    const id=`${branch}.${step}`;
+    if(brandContent.main.includes(id)) delete publicStory.scenes[id].gate;
+    else publicStory.scenes[id].gate = gate;
+  }
 }
 for (const [id,frame] of Object.entries(brandContent.scenes)) if(frame.gallery) visualContexts[id]=frame.gallery.map(item=>({title:frame.title,context:frame.context,...item,step:1,points:null,gallery:true}));
 function brandFrameFor(id, original, profile = "") {
