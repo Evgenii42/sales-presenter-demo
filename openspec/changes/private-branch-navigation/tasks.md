@@ -1,0 +1,4 @@
+- [x] Read exact meeting discussion and obtain first Gemma review.
+- [x] Add private navigation from the actual itinerary.
+- [x] Verify multi-selection, jumps, editing, privacy and map mode.
+- [ ] Publish shared runtime and verify Pages and author content preservation.

@@ -3,4 +3,4 @@
 - [x] Export reviewed coverage and registered layers.
 - [x] Assemble, render and inspect four native Resolve films.
 - [x] Encode WebM and update only evgeniiz four film records.
-- [ ] Verify scope, sequence, two-window playback and publish with live checks.
+- [x] Verify scope, sequence, two-window playback and publish with live checks.

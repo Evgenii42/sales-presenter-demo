@@ -6,7 +6,7 @@
   <title>Самолет · Панель менеджера</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="show.css?v=0.35.4">
-  <link rel="stylesheet" href="design.css?v=0.35.4-route-review1">
+  <link rel="stylesheet" href="design.css?v=0.35.4-block-navigation1">
   <link rel="stylesheet" href="editor.css?v=0.35.4">
   <script src="text-policy.js?v=0.35.4-spelling" defer></script>
 <script src="startup.js?v=0.35.4" defer></script>
@@ -35,8 +35,9 @@
   <script src="story-sequence.js?v=0.35.4" defer></script>
   <script src="need-autofill.js?v=0.35.4" defer></script>
   <script src="meeting-choices.js?v=0.35.4" defer></script>
-  <script src="route-graph.js?v=0.35.4" defer></script>
-  <script src="manager.js?v=0.35.4-route-review1" defer></script>
+  <script src="route-graph.js?v=0.35.4-block-navigation1" defer></script>
+  <script src="manager.js?v=0.35.4-block-navigation1" defer></script>
+  <script src="block-navigation.js?v=0.35.4-block-navigation1" defer></script>
   <script src="design.js?v=0.35.4" defer></script>
   <script src="editor-media-store.js?v=0.35.4" defer></script>
   <script src="media-playback.js?v=0.35.4-media-lifecycle1" defer></script>
@@ -111,7 +112,7 @@
       <div class="rehearsal" hidden><input id="practice" type="hidden" value="none"><input id="route-mode" type="hidden" value="full"><button id="restart-story" type="button" hidden>Начать заново</button><p id="practice-guide" hidden></p></div>
     </aside>
     <main class="panel">
-      <section class="client-preview" aria-label="Предпросмотр клиентского экрана"><section id="stage" class="stage" aria-label="Общий кадр"></section><section id="catalog-live" class="catalog-live" aria-label="Прямой показ карты" hidden><header class="catalog-live-header"><h1>Карта квартир Москвы</h1><button id="stop-catalog-preview" type="button" class="secondary">Вернуться к презентации</button></header><canvas id="catalog-frame"></canvas><p class="catalog-wait" hidden>Открываем карту…</p></section><p id="catalog-view-status" class="footnote" role="status" hidden></p></section>
+      <section class="client-preview" aria-label="Предпросмотр клиентского экрана"><section id="block-navigation" class="block-navigation" aria-label="Навигация менеджера внутри блока" hidden></section><section id="stage" class="stage" aria-label="Общий кадр"></section><section id="catalog-live" class="catalog-live" aria-label="Прямой показ карты" hidden><header class="catalog-live-header"><h1>Карта квартир Москвы</h1><button id="stop-catalog-preview" type="button" class="secondary">Вернуться к презентации</button></header><canvas id="catalog-frame"></canvas><p class="catalog-wait" hidden>Открываем карту…</p></section><p id="catalog-view-status" class="footnote" role="status" hidden></p></section>
       <aside class="tools" aria-label="Рабочая панель">
         <div class="tools-fields">
           <div class="cue-card">
