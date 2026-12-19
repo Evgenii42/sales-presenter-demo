@@ -70,5 +70,25 @@ def publish():
   git('update-ref',branch,main,before['refs/heads/main'])
   git('reset','--mixed',main)
  print(json.dumps({'main':main,'author':author,'paths':len(owned),'otherAuthorsUnchanged':True}))
+def record_acceptance():
+ release=read(OUT/'publication.json');before=refs()
+ assert before['refs/heads/main']==release['main']and before[AUTHOR]==release['author']
+ public=read(OUT/'public-checks.json');assert not public['errors']and all(c['ok']for c in public['checks'])
+ assert all(c['ok']for c in read(OUT/'public-media-checks.json'))
+ owned=['openspec/changes/latest-video-review/tasks.md','tools/publish-video-review-increment.py']+[(OUT/n).relative_to(ROOT).as_posix()for n in ['REPORT.md','publication.json','public-checks.json','public-media-checks.json','public-initial-deploy-wait.json']]
+ main=create(before['refs/heads/main'],owned,'Record public video-review acceptance')
+ author=create(before[AUTHOR],owned,'Record public checks for Evgenii video review',main)
+ for old,new in[(before['refs/heads/main'],main),(before[AUTHOR],author)]:
+  changed=git('diff-tree','--no-commit-id','--name-only','-r',old,new).decode().splitlines();assert set(changed)<=set(owned)
+  for path in ['video-review-data.json','video-review.html','video-review.js','video-review.css','media','workspaces','team','presentation-edits.json']:
+   assert git('diff',old,new,'--',path)==b'',path
+ assert refs()==before
+ git('push','--atomic','origin',main+':refs/heads/main',author+':'+AUTHOR)
+ after=refs();assert after['refs/heads/main']==main and after[AUTHOR]==author and all(s==after.get(r)for r,s in before.items()if r not in ['refs/heads/main',AUTHOR])
+ write(OUT/'acceptance-publication.json',{'main':main,'author':author,'runtimeAndAuthorContentUnchanged':True,'atomic':True,'force':False,'publicChecks':len(public['checks']),'exactPublicMedia':8})
+ branch=git('symbolic-ref','-q','HEAD').decode().strip()
+ if branch.startswith('refs/heads/codex/'):
+  git('update-ref',branch,main,before['refs/heads/main']);git('reset','--mixed',main)
+ print(json.dumps({'main':main,'author':author,'metadataOnly':True}))
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('mode',choices=['verify','publish']);globals()[p.parse_args().mode]()
+ p=argparse.ArgumentParser();p.add_argument('mode',choices=['verify','publish','record_acceptance']);globals()[p.parse_args().mode]()
