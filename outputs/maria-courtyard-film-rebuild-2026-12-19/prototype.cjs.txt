@@ -1,0 +1,19 @@
+Hub buttons [ 'Начать показ' ]
+Visual choices []
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#visual-options button').last()[22m
+
+    at C:\Users\ZEA\Documents\ChatGPT\sales-presenter-demo\tests\prototype.cjs:31:32 {
+  log: [ "  - waiting for locator('#visual-options button').last()" ],
+  name: 'TimeoutError'
+}
+Error: Command failed: C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1216-1161-0_26.1216.1161.0_x64__3k8sg7r9htsxt\dependencies\node\bin\node.exe tests/prototype.cjs
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#visual-options button').last()[22m
+
+    at C:\Users\ZEA\Documents\ChatGPT\sales-presenter-demo\tests\prototype.cjs:31:32 {
+  log: [ "  - waiting for locator('#visual-options button').last()" ],
+  name: 'TimeoutError'
+}
