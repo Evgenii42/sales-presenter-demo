@@ -91,7 +91,7 @@
     const id=sessionId();if(!id||channelSession===id||!window.BroadcastChannel)return;
     channel?.close();channelSession=id;channel=new BroadcastChannel(`samolet-editor:${workspace.id}:${id}`);
     channel.onmessage=({data})=>{
-      if(isManager){if(data?.type==='editor-ready')sendPreview();return;}
+      if(isManager){if(data?.type==='editor-ready'||data?.type==='media-ready'&&data.key===currentKey)sendPreview();return;}
       if(data?.type==='media-playback'){PresenterMediaPlayback.apply(stageEl,currentKey,data.state);return;}
       if(data?.type==='editor-preview'){
         try{const doc=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;remotePreview=doc;remotePreviewMediaRef=doc&&(/^[a-f0-9]{40}$/i.test(data.mediaRef)||data.mediaRef===workspace.ref)?data.mediaRef:undefined;imageTools.hydrate(remotePreview||emptyDoc(),imageCache).then(reconcile);reconcile();}catch(_){/* Ignore invalid preview messages. */}
@@ -308,7 +308,10 @@
       for(const target of imageTools.targets(stageEl)){
         const media=imageTools.apply(target,value.images[target.id],imageCache,remotePreviewMediaRef||workspace.mediaRef);if(target.id==='hero')imageEl=media;
       }
-      PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});}});
+      const routeReview=value.fields['route-review']==='v1';
+      if(routeReview)for(const video of stageEl.querySelectorAll('video[data-editor-media-src]'))video.preload='auto';
+      PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,review:routeReview,request:()=>{connectPreview();channel?.postMessage({type:'media-ready',key:currentKey});},send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});}});
+      document.dispatchEvent(new CustomEvent('presenter:media-policy',{detail:{key:currentKey,review:routeReview,delay:Number(value.fields['video-autostart-delay-ms'])||0,once:value.fields['video-autostart-once']==='meeting',editing:enabled,chapterOverrides:Object.fromEntries(Object.entries(value.fields).filter(([k])=>k.startsWith('media-chapters-')).map(([k,v])=>[k.slice(15),v]))}}));
       renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();PresenterLayers.captions(placementNodes,value);
       if(enabled&&selected?.field)fields.get(selected.field)?.node.classList.add('editor-selected');
       if(enabled&&selected?.caption)[...stageEl.querySelectorAll('[data-editor-caption]')].find(n=>n.dataset.editorCaption===selected.caption)?.classList.add('editor-selected');
@@ -748,6 +751,7 @@
     }catch(error){report('Публикация не загрузилась. '+error.message+' Локальный черновик сохранен.');reconcile();return false;}
     finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=!workspace.valid;}
   }
+  if(isManager)window.PresenterMediaChapterEditor={enabled:()=>enabled,save:(target,text)=>{if(!enabled)throw Error('Войдите в редактор.');const media=imageTools.targets(stageEl).find(t=>t.id===target)?.node;if(media?.tagName!=='VIDEO')throw Error('Видео больше нет на слайде.');PresenterVideoChapters.parse(text,Number.isFinite(media.duration)?media.duration:Infinity);const value=record();value.fields['media-chapters-'+target]=text;change('scenes',currentKey,value);}};
   if(isManager)window.PresenterGraphEditor={
     enabled:()=>enabled,
     hasGraph:number=>Boolean(mergedDoc().layout[window.RouteGraphModel.key(number)]),
