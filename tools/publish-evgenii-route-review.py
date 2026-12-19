@@ -62,14 +62,14 @@ def verify():
  paths={i['src'] for r in before['scenes'].values() for i in r.get('images',{}).values()}
  check('All existing media remains byte-identical',all(git('hash-object',str(ROOT/p)).decode().strip()==git('rev-parse',plan['refsBefore'][AUTHOR]+':'+p).decode().strip() for p in paths))
  write(OUT/'scope-checks.json',{'checks':checks,'errors':[]});print(json.dumps({'passed':len(checks),'errors':[]}))
-def publish():
+def publish(message='Review stage-four routes from meeting feedback in Evgenii workspace'):
  before=guard();verify();head=git('rev-parse','HEAD').decode().strip();assert git('show','-s','--format=%P',head).decode().split()==[before['refs/heads/main']]
  assert json.loads(git('show',head+':'+PATH))==read(OUT/'candidate.json')
  assert git('rev-parse',head+':presentation-edits.json')==git('rev-parse',before['refs/heads/main']+':presentation-edits.json')
  # Same released tree carries the author fallback, new media and compatible runtime.
  tree=git('rev-parse',head+'^{tree}').decode().strip()
  env=dict(os.environ,GIT_AUTHOR_NAME='Codex',GIT_AUTHOR_EMAIL='codex@users.noreply.github.com',GIT_COMMITTER_NAME='Codex',GIT_COMMITTER_EMAIL='codex@users.noreply.github.com')
- author=git('commit-tree',tree,'-p',before[AUTHOR],'-p',head,'-m','Review stage-four routes from meeting feedback in Evgenii workspace',env=env).decode().strip()
+ author=git('commit-tree',tree,'-p',before[AUTHOR],'-p',head,'-m',message,env=env).decode().strip()
  write(OUT/'prepared-author.json',{'before':before[AUTHOR],'after':author,'main':head,'tree':tree})
  git('push','--atomic','origin','HEAD:refs/heads/main',author+':'+AUTHOR)
  after=refs();assert after['refs/heads/main']==head and after[AUTHOR]==author
