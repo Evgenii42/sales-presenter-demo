@@ -1638,6 +1638,7 @@ function startManager(session, send) {
     else if(route.at(-1)?.lifePreview)label.textContent='Далее: к выбранной планировке';
     else if(currentScene==='U20'&&route.some(s=>s.id==='U16'))label.textContent='Далее: список кандидатов';
     else label.textContent=next?'Следующий слайд: '+slideTitle(next,activeAuthoringDoc):routeGraph.handles(currentScene)?'Выберите истории для продолжения':'История завершена';
+    window.PresenterBlockNavigation?.refresh();
   }
   const meetingStorageKey=PresenterWorkspace.key('samolet.presenter.meeting.v1')+'.'+session;
   const meetingFields=[...new Set([...Object.values(needsBindings),'children','school','work','future','priority','room-count','price-limit','lead-route-limit'])];
@@ -1699,6 +1700,15 @@ function startManager(session, send) {
     return brandContent.scenes[id]?.title||'Новый слайд';
   };
   window.PresenterSlideController={
+    navigation(){
+      const stage=stageForScene(currentScene);if(!stage||!publicStory.scenes[currentScene])return null;
+      const graph=routeGraph.handles(currentScene),hidden=new Set(activeAuthoringDoc.layout?.['hidden-slides']||[]);
+      let ids=(graph?routeGraph.sequence():stage.scenes).filter(id=>publicStory.scenes[id]&&stageForScene(id)?.number===stage.number&&!hidden.has(id)&&!skippedSlides.has(id));
+      ids=[...new Set(ids)];if(!ids.includes(currentScene))ids=[currentScene];
+      const next=nextFor(currentScene);
+      return{current:currentScene,index:ids.indexOf(currentScene),stage:stage.number,slides:ids.map(id=>({id,title:id===currentScene?byId('stage').querySelector('h1')?.textContent||slideTitle(id,activeAuthoringDoc):slideTitle(id,activeAuthoringDoc)})),next:next?{id:next,title:slideTitle(next,activeAuthoringDoc)}:null,needsChoice:!next&&graph};
+    },
+    chooseBranch(){routeGraph.choose();},
     apply(doc){
       const definitions=Object.entries(doc.scenes||{}).filter(([key])=>key.startsWith('$slide:'));
       skippedSlides=new Set(doc.layout?.['skipped-slides']||[]);

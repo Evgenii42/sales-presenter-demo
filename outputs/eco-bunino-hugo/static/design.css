@@ -135,6 +135,13 @@ button:disabled{opacity:.42;cursor:not-allowed}.secondary{background:#e5f1ff;col
 
 /* A single shared composition, scaled as a whole in both windows. */
 .stage.shared-slide-viewport{display:flex;align-items:flex-start;justify-content:center;overflow:hidden!important}
+.block-navigation{position:relative;flex:0 0 auto;display:flex;align-items:center;gap:6px;margin:0 0 6px;padding:0 0 6px;border-bottom:1px solid #edf1f6;min-width:0}
+.block-navigation[hidden]{display:none}.block-navigation nav{position:relative;display:flex;flex:1;min-width:0;gap:4px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none}.block-navigation nav::-webkit-scrollbar{display:none}
+.block-navigation .block-slide{display:block;flex:0 0 auto;min-height:28px;height:28px;max-width:132px;margin:0;padding:4px 8px;border:1px solid #e3eaf3;background:#f6f8fb;color:#63738a;border-radius:7px;text-align:left;font-size:11px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.block-navigation .block-slide[aria-current=step]{max-width:156px;background:#eaf4ff;border-color:#9bcaff;color:#006fe8}.block-navigation .block-slide[data-next-slide=true]{border-style:dashed;border-color:#b2c9e6}
+.block-navigation-progress{flex:0 0 auto;font-size:10px;line-height:1;color:#8896a8;font-variant-numeric:tabular-nums}.block-navigation .block-navigation-scroll{flex:0 0 24px;width:24px;height:28px;min-height:28px;padding:0;border:0;border-radius:6px;background:#f1f6fc;color:#6282a8;font-size:20px;line-height:1}.block-navigation-scroll[hidden]{display:none}.block-navigation .block-navigation-choose{flex:0 0 auto;min-height:28px;height:28px;padding:4px 8px;border-radius:7px;font-size:11px;white-space:nowrap}
+.block-navigation .block-slide:focus-visible{outline-offset:-2px}
+.block-navigation-next{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.client-preview:has(>#catalog-live:not([hidden]))>.block-navigation{display:none}
 .presentation-surface{position:relative;flex-shrink:0}
 .eco-story.presentation-canvas{position:absolute;left:0;top:0;width:1200px!important;height:1000px!important;max-width:none!important;margin:0!important;padding:24px!important;transform-origin:top left;overflow:hidden;display:block;background:#fff}
 .presentation-canvas .scene-heading{position:relative;padding-top:58px!important}

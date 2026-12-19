@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject();result={'name':p.GetName(),'rendering':p.IsRenderingInProgress(),'jobs':[p.GetRenderJobStatus(j['JobId'])for j in p.GetRenderJobList()]}",
+          "timeout": 15
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"name\": \"Samolet Metro Label Spacing 2026-12-19\", \"rendering\": false, \"jobs\": [{\"JobStatus\": \"Complete\", \"CompletionPercentage\": 100, \"TimeTakenToRenderInMs\": 25799}]}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

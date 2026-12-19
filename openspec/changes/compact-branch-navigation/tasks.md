@@ -1,0 +1,4 @@
+- [x] Obtain first Gemma review.
+- [x] Reduce navigation to one row and preserve accessible titles.
+- [x] Compare height with the previous release; verify overflow, clicks and client privacy.
+- [ ] Publish and verify Pages.

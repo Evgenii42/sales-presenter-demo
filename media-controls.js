@@ -6,7 +6,7 @@
   const play=panel.querySelector('[data-media-play]'),replay=panel.querySelector('[data-media-replay]'),seek=panel.querySelector('[data-media-seek]'),time=panel.querySelector('[data-media-time]'),rate=panel.querySelector('[data-media-rate]'),select=panel.querySelector('[data-media-target]'),status=panel.querySelector('[data-media-status]');
   const bound=new WeakSet(),shown=new Set();let active,dragging=false,queued=false,policy={},automatic;
   const speeds=document.createElement('span');speeds.className='manager-media-speeds';speeds.hidden=true;speeds.setAttribute('aria-label','Скорость видео');rate.after(speeds);
-  for(const value of [1,1.5,2]){const button=document.createElement('button');button.type='button';button.className='secondary';button.dataset.mediaSpeed=String(value);button.textContent=String(value).replace('.',',')+'×';button.onclick=()=>{if(active)active.playbackRate=value;update();};speeds.append(button);}
+  for(const value of [0.5,0.75,1,1.5]){const button=document.createElement('button');button.type='button';button.className='secondary';button.dataset.mediaSpeed=String(value);button.textContent=String(value).replace('.',',')+'×';button.onclick=()=>{if(active)active.playbackRate=value;update();};speeds.append(button);}
   function cancelAutomatic(manual=false){if(!automatic)return;clearTimeout(automatic.timer);automatic.timer=undefined;automatic.download?.abort();if(manual)automatic.manual=true;}
   function downloadCompleteFile(job){
     if(job.loading||job.complete||job.downloadError)return;
