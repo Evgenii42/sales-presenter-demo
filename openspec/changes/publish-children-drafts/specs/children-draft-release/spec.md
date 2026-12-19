@@ -1,11 +1,11 @@
 ## ADDED Requirements
 
 ### Requirement: Scoped draft binding
-The release SHALL bind school v5 to E01.1 and garden v4 to E01.3 only in evgeniiz, SHALL mark both as drafts in both previews and gallery, and SHALL preserve other records and author refs.
+The release SHALL bind school v5 to E01.1 and garden v4 to E01.3 only in evgeniiz, SHALL use the existing ordinary titles without additional visible draft or status labels in either preview or gallery, and SHALL preserve other records and author refs.
 
 #### Scenario: Two drafts replace previous media
 - **WHEN** a reviewer opens E01.1 or E01.3 in Evgenii's published copy
-- **THEN** the supplied film plays with a visible draft title and its original precise chapters
+- **THEN** the supplied film plays with its ordinary title and original precise chapters
 - **AND** school v4 is excluded and all other scenes remain exact
 
 ### Requirement: Exact media and honest limitations
