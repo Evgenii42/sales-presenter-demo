@@ -32,10 +32,19 @@ daily=read('content/meeting-2026-12-19/infrastructure-courtyard/story-plan.json'
 for f,prefix,names in zip(read('content/meeting-2026-12-19/maria-courtyard-rebuild/story-plan.json')['films'],['9c7bda52','20428718','358e63ab','334b4924'],[
  ['Вместе во дворе','Детские открытия','Игра с мячом','Аллея','Зоополис','Вечерний путь'],['Разминка','Спокойная практика','Игра с близкими'],['Прогулка','Спокойная пауза','Беседка'],['С собакой','Площадка','Привычные дела']]):add(prefix,timed(f['shots'],names),'content/meeting-2026-12-19/maria-courtyard-rebuild/story-plan.json#'+f['id'])
 for f,names in zip(read('content/meeting-2026-12-19/architecture-films/story-plan.json')['films'],[['Детали фасада','Вечерний облик','Вид из окна'],['Облик снаружи','Устройство','Ваша квартира'],['Вход','Общие зоны','Лифт']]):add('content/meeting-2026-12-19/architecture-films/'+f['id']+'-draft.webm',timed(f['shots'],names),'content/meeting-2026-12-19/architecture-films/story-plan.json#'+f['id'])
+new_delivery=ROOT/'content/meeting-2026-12-19/sales-story-review/media.json'
+if new_delivery.exists():
+ for film in json.loads(new_delivery.read_bytes()):
+  rows=film['chapters'];assert rows[0][0]==0 and all(0<=t<film['seconds']and len(title)<=50 for t,title in rows)
+  assert all(a[0]<b[0]for a,b in zip(rows,rows[1:]));add(film['path'],rows,'content/meeting-2026-12-19/sales-story-review/media.json#'+film['id'])
 for item in inventory:
  rows=catalog[item['path']];assert len(rows)>=2 and rows[0][0]==0 and all(0<=r[0]<item['seconds'] and len(r[1])<=50 for r in rows)
  assert all(a[0]<b[0]for a,b in zip(rows,rows[1:])),item
 evgenii={i['src']for r in read('workspaces/evgeniiz/presentation-edits.json')['scenes'].values()for i in r.get('images',{}).values()if i['src'].endswith('.webm')}
-SRC.write_text(json.dumps({'chapters':catalog,'sources':proof,'currentEvgeniiPaths':sorted(evgenii),'legacyOtherWorkspacesOnly':sorted({r['path']for r in inventory}-evgenii)},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+other=set()
+for workspace in read('workspace-registry.json')['workspaces']:
+ if workspace['id']=='evgeniiz':continue
+ other.update(i['src']for record in read(workspace['path'])['scenes'].values()for i in record.get('images',{}).values()if i['src'].endswith('.webm'))
+SRC.write_text(json.dumps({'chapters':catalog,'sources':proof,'currentEvgeniiPaths':sorted(evgenii),'legacyOtherWorkspacesOnly':sorted(other-evgenii),'archivedPublishedPaths':sorted(p for p in catalog if p.startswith('media/editor/')and p not in evgenii|other)},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 (ROOT/'outputs/eco-bunino-hugo/static/video-chapters-data.js').write_text('// Compiled from content/video-chapters.json. Manager-only chapter labels.\nwindow.PresenterVideoChapterData='+json.dumps(catalog,ensure_ascii=False,indent=2)+';\n',encoding='utf-8')
-print('Chapter coverage:',len(inventory),'published media + 3 architecture drafts')
+print('Chapter coverage:',len(catalog),'catalogued sources;',len(evgenii),'current Evgenii films')

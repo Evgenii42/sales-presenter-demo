@@ -31,3 +31,8 @@ New movies SHALL use the established manager-only controls, delayed autostart an
 - **WHEN** the manager seeks to an exact chapter in a new movie
 - **THEN** the customer window follows the same media time
 - **AND** the customer sees no control bar or private chapter labels
+
+#### Scenario: An editor restores the source chapters of a new movie
+- **WHEN** the editor uses the default-chapters action for one of the new deliveries
+- **THEN** all chapters of its montage plan are restored
+- **AND** older movie defaults remain unchanged

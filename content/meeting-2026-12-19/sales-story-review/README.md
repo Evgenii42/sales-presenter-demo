@@ -8,6 +8,8 @@
 
 Сравнение по блокам и готовые реплики находятся в [review.json](review.json). Покадровые сценарии: [SCENARIOS.md](SCENARIOS.md). Решения о видео и проверке: [VIDEO_DECISIONS.md](VIDEO_DECISIONS.md). Публичная сравнительная страница: [исследование истории](https://evgenii42.github.io/sales-presenter-demo/story-review.html).
 
+Решения встречи с точными отметками и SHA исходной транскрипции: [meeting-source.json](meeting-source.json).
+
 ## Что уже хорошо
 
 - Начало общее для разных целей покупки, без предположения, что всем нужно быстрее доехать домой.

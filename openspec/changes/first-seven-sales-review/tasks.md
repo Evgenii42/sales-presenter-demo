@@ -11,4 +11,6 @@
 - [x] Inspect final corrected deliveries and preserve portable editable sources.
 - [x] Integrate four films and exact chapters only into Evgenii.
 - [x] Verify scope, actual browser behavior, linear paths, comparison page and media.
-- [ ] Publish an atomic guarded increment and verify GitHub Pages.
+- [x] Publish an atomic guarded increment and verify GitHub Pages.
+
+- [x] Restore default montage chapters for the four new files and verify the actual editor locally.
