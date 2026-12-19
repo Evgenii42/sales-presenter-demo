@@ -674,7 +674,7 @@ function startManager(session, send) {
     return 0;
   }
   function showFollowingControls(id){
-    const box=byId('experience-controls'),config=isFollowingStory(id)&&sourceStoryExperience(id);box.hidden=!config;if(!config)return;
+    const box=byId('experience-controls'),config=isFollowingStory(id)&&sourceStoryExperience(id);box.hidden=!config||(config.stage===6&&id===config.merge);if(box.hidden)return;
     const atChoice=id===config.entry||id===config.merge,authored=hasAuthoredScreenType(id),selected=accents.get(config.entry)||0;
     const current=config.choices.find(choice=>id.startsWith(choice.branch+'.'))||config.choices.find(choice=>choice.index===selected);
     byId('experience-heading').textContent=config.choices.length?(atChoice?'Что рассмотрим подробнее':'Выбранная история'):'От запроса к конкретной квартире';
