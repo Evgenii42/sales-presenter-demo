@@ -6,6 +6,6 @@
 - [x] Complete first Gemma text review and address actionable findings.
 - [x] Decode all eight new files and inspect actual frame samples.
 - [x] Verify playback, chapters, local notes, export and narrow viewport.
-- [ ] Publish to current Evgenii ref and main without changing authored content.
-- [ ] Verify deployed gallery and media, report links and remaining gaps.
+- [x] Publish to current Evgenii ref and main without changing authored content.
+- [x] Verify deployed gallery and media, report links and remaining gaps.
 
