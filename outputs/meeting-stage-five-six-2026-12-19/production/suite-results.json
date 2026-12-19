@@ -1,0 +1,47 @@
+{
+  "runs": [
+    {
+      "test": "tests/brand-data.cjs",
+      "status": 0,
+      "seconds": 0.2
+    },
+    {
+      "test": "tests/prototype.cjs",
+      "status": 0,
+      "seconds": 23.9
+    },
+    {
+      "test": "tests/layout.cjs",
+      "status": 0,
+      "seconds": 2.9
+    },
+    {
+      "test": "tests/editor.cjs",
+      "status": 0,
+      "seconds": 76.6
+    },
+    {
+      "test": "tests/editor-publish.cjs",
+      "status": 0,
+      "seconds": 3.2
+    },
+    {
+      "test": "tests/editor-edge.cjs",
+      "status": 0,
+      "seconds": 3.5
+    },
+    {
+      "test": "tests/editor-images.cjs",
+      "status": 0,
+      "seconds": 38.7
+    },
+    {
+      "test": "tests/brand-content.cjs",
+      "status": null,
+      "error": "spawnSync node ETIMEDOUT",
+      "seconds": 120
+    }
+  ],
+  "passed": 7,
+  "total": 46
+}
