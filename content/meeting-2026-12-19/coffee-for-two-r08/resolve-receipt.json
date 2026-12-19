@@ -1,0 +1,21 @@
+[
+  {
+    "tool": "run_script",
+    "arguments": {
+      "script": "manager=resolve.GetProjectManager()\nold=manager.GetCurrentProject()\nassert not old or not old.IsRenderingInProgress()\nif old:manager.SaveProject()\np=manager.CreateProject('Samolet_E03_CoffeeForTwo_08')\nassert p\np.SetSetting('timelineFrameRate','25')\np.SetSetting('timelineResolutionWidth','1920');p.SetSetting('timelineResolutionHeight','1080')\npool=p.GetMediaPool()\ntimeline=pool.CreateEmptyTimeline('Coffee for two','00:00:00:00')\ncursor=0\nfor path,count in [('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/opening.mov', 40), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/invite.mov', 77), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/coffee.mov', 48), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/delay.mov', 51), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/alley.mov', 49), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/memory.mov', 42), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/rabbit.mov', 38), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/swing.mov', 63), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/talk.mov', 60), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/pickup.mov', 74), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/shop.mov', 63), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/dinner.mov', 80), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8/closing.mov', 62)]:\n item=pool.ImportMedia([path])[0]\n clip=pool.AppendToTimeline([{'mediaPoolItem':item,'startFrame':0,'endFrame':count,'recordFrame':cursor,'mediaType':1,'trackIndex':1}])\n assert clip and clip[0].GetDuration()==count\n cursor+=count\nassert timeline.GetEndFrame()-timeline.GetStartFrame()==cursor\nmanager.SaveProject()\nassert manager.ExportProject(p.GetName(),'C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/outputs/coffee-r08/coffee-for-two.drp')\nassert p.SetCurrentRenderFormatAndCodec('mp4','H264')\np.SetCurrentRenderMode(1)\nassert p.SetRenderSettings({'SelectAllFrames':True,'TargetDir':'C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/r8','CustomName':'resolved','ExportVideo':True,'ExportAudio':False,'FormatWidth':1920,'FormatHeight':1080,'FrameRate':25})\njob=p.AddRenderJob();assert job and p.StartRendering([job],False)\nresult={'job':job,'duration':cursor}\n",
+      "timeout": 90
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"result\": {\"job\": \"43c18559-f054-4a0d-9bdb-01db4ba4cccb\", \"duration\": 747}}"
+          }
+        ]
+      }
+    }
+  }
+]
