@@ -81,7 +81,7 @@ def publish():
 def record_public_acceptance():
  release=read(OUT/'publication.json');refs=m.refs();assert refs['refs/heads/main']==release['main']and refs[AUTHOR]==release['author'],'Fresh refs; do not overwrite'
  qa=read(OUT/'public-checks.json');assert not qa['errors']and all(c['ok']for c in qa['checks']);assert read(OUT/'public-media-check.json')['sha256']==SHA
- owned=['tools/release-coffee-r07.py','openspec/changes/publish-coffee-for-two-r07/tasks.md','content/meeting-2026-12-19/coffee-for-two-r07/PUBLISHED_R07.md']+[(OUT/n).relative_to(ROOT).as_posix()for n in['REPORT.md','publication.json','public-checks.json','public-media-check.json']]
+ owned=['tools/release-coffee-r07.py','tools/check-coffee-r07.cjs','openspec/changes/publish-coffee-for-two-r07/tasks.md','content/meeting-2026-12-19/coffee-for-two-r07/PUBLISHED_R07.md']+[(OUT/n).relative_to(ROOT).as_posix()for n in['REPORT.md','publication.json','public-checks.json','public-media-check.json','public-author-document-check.json','public-initial-preview-link.json','public-secondary-seek-timing.json','local-initial-unpublished-raw.json']]
  owned.extend(p.relative_to(ROOT).as_posix()for p in OUT.glob('public-*.jpg'))
  main=m.create(refs['refs/heads/main'],owned,'Record public verification of Two Coffees r07');author=m.create(refs[AUTHOR],owned,'Record verified r07 URLs for Evgenii',main)
  for old,new in[(refs['refs/heads/main'],main),(refs[AUTHOR],author)]:

@@ -1,0 +1,86 @@
+{
+  "base": "https://evgenii42.github.io/sales-presenter-demo/",
+  "checks": [
+    {
+      "name": "Correct r07 source in manager",
+      "ok": true
+    },
+    {
+      "name": "Correct r07 source in client",
+      "ok": true
+    },
+    {
+      "name": "Both windows show exact 28.32-second duration",
+      "ok": true
+    },
+    {
+      "name": "Normal automatic playback works",
+      "ok": true
+    },
+    {
+      "name": "Ten new chapters shown to manager",
+      "ok": true
+    },
+    {
+      "name": "Source defaults contain all exact timestamps",
+      "ok": true
+    },
+    {
+      "name": "Client has no controls or chapter navigation",
+      "ok": true
+    },
+    {
+      "name": "Exact chapter 2 reaches paused client",
+      "ok": true
+    },
+    {
+      "name": "Exact chapter 21.56 reaches paused client",
+      "ok": true
+    },
+    {
+      "name": "Exact chapter 24.88 reaches paused client",
+      "ok": true
+    },
+    {
+      "name": "Speed remains manager-controlled",
+      "ok": true
+    },
+    {
+      "name": "Preview URL preserves repository subpath",
+      "ok": true
+    },
+    {
+      "name": "Standalone story plays supplied source",
+      "ok": true
+    },
+    {
+      "name": "Standalone story reaches end",
+      "ok": true
+    },
+    {
+      "name": "Story has ten authored scene links",
+      "ok": true
+    },
+    {
+      "name": "Story scene link works",
+      "ok": true
+    },
+    {
+      "name": "Gallery supports notes for r07",
+      "ok": true
+    },
+    {
+      "name": "Original eight latest deliveries remain",
+      "ok": true
+    },
+    {
+      "name": "Old inventory remains",
+      "ok": true
+    },
+    {
+      "name": "No browser errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
