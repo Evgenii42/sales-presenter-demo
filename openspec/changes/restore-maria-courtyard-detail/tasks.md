@@ -1,0 +1,6 @@
+- [x] Freeze Maria source and capture all original compositions.
+- [x] Obtain first Gemma plan review; preserve the timed out attempt.
+- [x] Export reviewed coverage and registered layers.
+- [x] Assemble, render and inspect four native Resolve films.
+- [x] Encode WebM and update only evgeniiz four film records.
+- [ ] Verify scope, sequence, two-window playback and publish with live checks.

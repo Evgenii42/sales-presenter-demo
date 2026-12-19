@@ -4,4 +4,4 @@
 - [x] Shorten infrastructure while preserving original videos and useful source copy (phase one; shared transition follows).
 - [x] Prepare native courtyard/weekend montage from provided photos.
 - [x] Verify factual wording, full decode, chosen/unselected paths and exact scope.
-- [ ] Publish and verify real Pages manager/client increments.
+- [x] Publish and verify real Pages manager/client increments.

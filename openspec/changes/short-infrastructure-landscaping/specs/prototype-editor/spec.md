@@ -26,3 +26,12 @@ Only stages5 and6 and their stage-local navigation SHALL change in Evgenii works
 - **WHEN** a reviewed increment is released
 - **THEN** stage4 and other stages, main final, other authors and baselines remain exact
 - **AND** reusable prior content is retained rather than overwritten
+
+### Requirement: Release discarded video streams
+The shared player SHALL pause and unload detached slide videos in both roles without disturbing connected current media.
+
+#### Scenario: Continue after a long movie path
+- **WHEN** a video slide leaves the document
+- **THEN** its playback and source resources are released on the next binding
+- **AND** discarded-node playback and error events do not affect the current slide
+- **AND** a later movie still starts and remains controllable in both windows
