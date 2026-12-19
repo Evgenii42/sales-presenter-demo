@@ -1,0 +1,8 @@
+# E01.1 · Черновик v5
+Монтаж Resolve. После репетиции камера приближается к роботу. Светящийся фонарь совмещается с его карандашным рисунком, а отъезд открывает блокнот в руках Тима. После карты возвращаемся к матери и сыну. Финальная реплика остаётся на экране 3,44 секунды. Длина фильма 34,12 секунды.
+ 
+Карта исходного E01.1 занимает 5,52 секунды. Присутствуют статус открытой школы на 825 мест, кабинет 3D-моделирования, медицинская лаборатория, ИТ-полигон и робокласс, концертный зал, карта трёх школ на 1 850 мест со сроками сдачи в 2027 и 2029 годах. Все сведения приведены по исходной версии презентации.
+ 
+Новый авторский кадр создан встроенным ImageGen по референсу Тима и его матери. Запрос ниже.
+ 
+A single final wide 2:1 cinematic gouache illustration, same character identity and original artist look as reference top-left panel. Return to exactly the family sales meeting at a sunlit wooden table. Tim, curly haired teen black round glasses green overshirt striped white tee, happily shows mom a cream sketchbook with a very clear pencil drawing of his imagined lantern robot with blue wheels. Mother same face chestnut hair bun beige sweater terracotta scarf leans close and smiles with recognition. Gaze and hands direct us to the sketch, paper at center lower third, clearly readable robot silhouette. A blurred small architecture model remains on the table, closed-screen edge right, no writing. Stage fantasy has become a personal sketch, their genuine shared interest visible. Generous safe room above heads and around hands, subjects centrally framed. NO panels, lettering, text, margin or border. Full bleed landscape illustration.
