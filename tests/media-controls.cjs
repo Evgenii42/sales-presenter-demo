@@ -23,6 +23,10 @@ const fs=require('fs'),{chromium}=require('playwright');
   await page.locator('[data-media-play]').click();
   await page.locator('[data-media-rate]').selectOption('1.5');
   check('Speed is applied only to the selected video',await page.locator('#stage video').evaluateAll(nodes=>nodes[0].playbackRate===1&&nodes[1].playbackRate===1&&nodes[2].playbackRate===1.5));
+  for(const speed of ['0.5','0.75']){
+    await page.locator('[data-media-rate]').selectOption(speed);
+    check('Slow speed '+speed+' applies only to the selected video',await page.locator('#stage video').evaluateAll((nodes,s)=>nodes[0].playbackRate===1&&nodes[1].playbackRate===1&&nodes[2].playbackRate===Number(s),speed));
+  }
   await page.evaluate(()=>{const old=document.querySelector('[data-editor-image-target=right]'),next=old.cloneNode();next.muted=true;old.replaceWith(next);});
   await page.waitForFunction(()=>document.querySelector('[data-editor-image-target=right]').readyState>0);
   check('Replacing the active media node preserves the selected target',await page.locator('[data-media-target]').inputValue()==='right');
