@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject();assert p.GetName()=='Samolet Daily Life 2026-12-19' and not p.IsRenderingInProgress()\nline=next(p.GetTimelineByIndex(i)for i in range(1,p.GetTimelineCount()+1)if p.GetTimelineByIndex(i).GetName()=='05 pet');assert p.SetCurrentTimeline(line)\nitem=line.GetItemListInTrack('video',1)[0];assert item.LoadFusionCompByName(item.GetFusionCompNameList()[0]);resolve.OpenPage('fusion');comp=item.GetFusionCompByIndex(1)\ncomp.StartUndo('Identify illustrations honestly');comp.Lock()\ntry:\n    assert comp.FindTool('Caption2x_walk').SetInput('Clip','C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-walk-caption-identified.png',1)\n    assert comp.FindTool('Caption2x_train').SetInput('Clip','C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-train-caption-identified.png',1)\nfinally:comp.Unlock()\nbridge=comp.FindTool('TimelineMediaBridge');bridge.SetInput('Blend',.999);bridge.SetInput('Blend',1);comp.EndUndo(True);resolve.OpenPage('edit')\nassert item.ExportFusionComp('C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/pet.comp',1)\nassert resolve.GetProjectManager().SaveProject()\nassert resolve.GetProjectManager().ExportProject(p.GetName(),'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/Daily-life-identified.drp')\nassert p.SetRenderSettings({'TargetDir':'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/meeting-stage-five-six-2026-12-19/production','CustomName':'pet-native-identified','SelectAllFrames':True,'ExportVideo':True,'ExportAudio':False,'FormatWidth':1920,'FormatHeight':932,'FrameRate':25,'NetworkOptimization':True})\njob=p.AddRenderJob();assert job and p.StartRendering([job],False)\nresult={'job':job,'project':p.GetName(),'identifiedIllustrationPhases':2}",
+          "timeout": 30
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"job\": \"fb1d26ff-0664-4cdd-a9fa-fcc0d435acb2\", \"project\": \"Samolet Daily Life 2026-12-19\", \"identifiedIllustrationPhases\": 2}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

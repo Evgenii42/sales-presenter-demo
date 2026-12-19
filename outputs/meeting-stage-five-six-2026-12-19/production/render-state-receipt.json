@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject();result={'project':p.GetName(),'rendering':p.IsRenderingInProgress(),'jobs':p.GetRenderJobList()}",
+          "timeout": 10
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"project\": \"Samolet Daily Life 2026-12-19\", \"rendering\": false, \"jobs\": [{\"JobId\": \"0ecf78a8-8d6d-4a7c-a79c-0bc01e7e772d\", \"RenderJobName\": \"Job 1\", \"TargetDir\": \"C:\\\\Users\\\\ZEA\\\\Documents\\\\ChatGPT\\\\sales-presenter-demo\\\\outputs\\\\meeting-stage-five-six-2026-12-19\\\\production\", \"ExportAlpha\": false, \"OutputFilename\": \"weekend-native.mp4\", \"PresetName\": \"Custom\", \"TimelineName\": \"01 weekend\", \"MarkIn\": 0, \"MarkOut\": 299, \"FormatWidth\": 1920, \"FormatHeight\": 932, \"FrameRate\": \"25\", \"PixelAspectRatio\": 1.0, \"AudioBitDepth\": 16, \"AudioSampleRate\": 48000, \"IsExportVideo\": true, \"IsExportAudio\": false, \"RenderMode\": \"Single clip\", \"VideoFormat\": \"MP4\", \"VideoCodec\": \"H.264\", \"AudioCodec\": \"aac\", \"EncodingProfile\": \"Auto\", \"MultiPassEncode\": false, \"NetworkOptimization\": true, \"ClipStartFrame\": 1, \"TimelineStartTimecode\": \"00:00:00:00\"}, {\"JobId\": \"32ebe2eb-a05b-486c-811d-e63ae22d4c5e\", \"RenderJobName\": \"Job 2\", \"TargetDir\": \"C:\\\\Users\\\\ZEA\\\\Documents\\\\ChatGPT\\\\sales-presenter-demo\\\\outputs\\\\meeting-stage-five-six-2026-12-19\\\\production\", \"ExportAlpha\": false, \"OutputFilename\": \"family-native.mp4\", \"PresetName\": \"Custom\", \"TimelineName\": \"02 family\", \"MarkIn\": 0, \"MarkOut\": 349, \"FormatWidth\": 1920, \"FormatHeight\": 932, \"FrameRate\": \"25\", \"PixelAspectRatio\": 1.0, \"AudioBitDepth\": 16, \"AudioSampleRate\": 48000, \"IsExportVideo\": true, \"IsExportAudio\": false, \"RenderMode\": \"Single clip\", \"VideoFormat\": \"MP4\", \"VideoCodec\": \"H.264\", \"AudioCodec\": \"aac\", \"EncodingProfile\": \"Auto\", \"MultiPassEncode\": false, \"NetworkOptimization\": true, \"ClipStartFrame\": 1, \"TimelineStartTimecode\": \"00:00:00:00\"}, {\"JobId\": \"348f4537-d665-4f71-b60a-1ed62c6708d6\", \"RenderJobName\": \"Job 3\", \"TargetDir\": \"C:\\\\Users\\\\ZEA\\\\Documents\\\\ChatGPT\\\\sales-presenter-demo\\\\outputs\\\\meeting-stage-five-six-2026-12-19\\\\production\", \"ExportAlpha\": false, \"OutputFilename\": \"active-native.mp4\", \"PresetName\": \"Custom\", \"TimelineName\": \"03 active\", \"MarkIn\": 0, \"MarkOut\": 299, \"FormatWidth\": 1920, \"FormatHeight\": 932, \"FrameRate\": \"25\", \"PixelAspectRatio\": 1.0, \"AudioBitDepth\": 16, \"AudioSampleRate\": 48000, \"IsExportVideo\": true, \"IsExportAudio\": false, \"RenderMode\": \"Single clip\", \"VideoFormat\": \"MP4\", \"VideoCodec\": \"H.264\", \"AudioCodec\": \"aac\", \"EncodingProfile\": \"Auto\", \"MultiPassEncode\": false, \"NetworkOptimization\": true, \"ClipStartFrame\": 1, \"TimelineStartTimecode\": \"00:00:00:00\"}, {\"JobId\": \"cae740a5-be19-4c52-ba43-7800691eaffa\", \"RenderJobName\": \"Job 4\", \"TargetDir\": \"C:\\\\Users\\\\ZEA\\\\Documents\\\\ChatGPT\\\\sales-presenter-demo\\\\outputs\\\\meeting-stage-five-six-2026-12-19\\\\production\", \"ExportAlpha\": false, \"OutputFilename\": \"calm-native.mp4\", \"PresetName\": \"Custom\", \"TimelineName\": \"04 calm\", \"MarkIn\": 0, \"MarkOut\": 299, \"FormatWidth\": 1920, \"FormatHeight\": 932, \"FrameRate\": \"25\", \"PixelAspectRatio\": 1.0, \"AudioBitDepth\": 16, \"AudioSampleRate\": 48000, \"IsExportVideo\": true, \"IsExportAudio\": false, \"RenderMode\": \"Single clip\", \"VideoFormat\": \"MP4\", \"VideoCodec\": \"H.264\", \"AudioCodec\": \"aac\", \"EncodingProfile\": \"Auto\", \"MultiPassEncode\": false, \"NetworkOptimization\": true, \"ClipStartFrame\": 1, \"TimelineStartTimecode\": \"00:00:00:00\"}, {\"JobId\": \"188ed696-0ad1-49ee-bce4-b2ef75dccb89\", \"RenderJobName\": \"Job 5\", \"TargetDir\": \"C:\\\\Users\\\\ZEA\\\\Documents\\\\ChatGPT\\\\sales-presenter-demo\\\\outputs\\\\meeting-stage-five-six-2026-12-19\\\\production\", \"ExportAlpha\": false, \"OutputFilename\": \"pet-native.mp4\", \"PresetName\": \"Custom\", \"TimelineName\": \"05 pet\", \"MarkIn\": 0, \"MarkOut\": 299, \"FormatWidth\": 1920, \"FormatHeight\": 932, \"FrameRate\": \"25\", \"PixelAspectRatio\": 1.0, \"AudioBitDepth\": 16, \"AudioSampleRate\": 48000, \"IsExportVideo\": true, \"IsExportAudio\": false, \"RenderMode\": \"Single clip\", \"VideoFormat\": \"MP4\", \"VideoCodec\": \"H.264\", \"AudioCodec\": \"aac\", \"EncodingProfile\": \"Auto\", \"MultiPassEncode\": false, \"NetworkOptimization\": true, \"ClipStartFrame\": 1, \"TimelineStartTimecode\": \"00:00:00:00\"}]}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

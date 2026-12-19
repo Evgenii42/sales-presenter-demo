@@ -17,6 +17,7 @@ Stage6 in Evgenii workspace SHALL use a neutral common opening and coherent shor
 - **THEN** the relevant authored material is presented as a concise visual sequence
 - **AND** manager narration matches the sequence while private proof remains separate
 - **AND** the client sees no playback controls
+- **AND** reused pet illustrations are visibly identified as illustrative scenarios, without implying photographic proof of built equipment
 
 ### Requirement: Scoped author release
 Only stages5 and6 and their stage-local navigation SHALL change in Evgenii workspace.
