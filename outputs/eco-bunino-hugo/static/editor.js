@@ -133,6 +133,8 @@
   function fieldRecord(desc){return desc.scope==='global'?clone(mergedDoc().scenes['$global']||emptyRecord()):record();}
   function saveField(key,text){const desc=fields.get(key);if(!desc)return;const value=fieldRecord(desc);value.fields[key]=text.slice(0,1200);change('scenes',desc.scope==='global'?'$global':currentKey,value);}
   function renderCaptions(value){
+    const videoFrame=stageEl.querySelector('.scene-frame');
+    videoFrame?.classList.toggle('video-captions-below',value.fields['video-caption-placement']==='below'&&value.images?.hero?.kind==='video');
     const groups=[];
     const hero=stageEl.querySelector('.scene-frame .frame-notes');if(hero)groups.push({list:hero,target:undefined});
     stageEl.querySelectorAll('.company-evidence article').forEach((card,i)=>{
@@ -535,7 +537,7 @@
   function pointerUp(event){
     if(captionDrag){
       const d=captionDrag;captionDrag=undefined;if(d.capture.hasPointerCapture(event.pointerId))d.capture.releasePointerCapture(event.pointerId);
-      if(d.moved){const value=record();value.positions={...value.positions,[d.key]:d.latest};commit(value);}return;
+      if(d.moved){const value=record();value.positions={...value.positions,[d.key]:d.latest};if(d.key.startsWith('caption:')&&value.fields['video-caption-placement']==='below')delete value.fields['video-caption-placement'];commit(value);}return;
     }
     if(!drawing)return;const value=drawing.latest||drawing.value;const wasCreate=Boolean(drawing.value);drawing=undefined;
     if(frameEl?.hasPointerCapture(event.pointerId))frameEl.releasePointerCapture(event.pointerId);
