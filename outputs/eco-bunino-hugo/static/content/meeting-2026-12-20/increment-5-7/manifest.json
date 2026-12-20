@@ -609,19 +609,19 @@
       "block": 6
     },
     {
-      "id": "block6-environment-r02-s62-1",
+      "id": "block6-sport-r03-s62-1",
       "scene": "S62.1",
-      "title": "Выйду размяться",
-      "src": "media/editor/block6-environment-r02-s62-1-42652bed.webm",
-      "sha256": "42652bed5026c83ac765dcbc6be1b9b2a8850cd50a2ec5d7eb714f0ba1449b7e",
-      "bytes": 6437592,
-      "frames": 750,
-      "seconds": 30.0,
+      "title": "Движение в своем ритме",
+      "src": "media/editor/block6-sport-r03-s62-1-47d9b76c.webm",
+      "sha256": "47d9b76cf7f3ad14a2a58c630bfc0d93b8e91db4c219a4c866b204e495fc09e2",
+      "bytes": 9144713,
+      "frames": 1000,
+      "seconds": 40.0,
       "fps": 25,
       "width": 1920,
       "height": 1080,
-      "previousSrc": "media/editor/20428718-a3aa-5ec7-a9c8-95ca179fc652.webm",
-      "goal": "Увидеть, где прервать сидячий день короткой разминкой и присоединиться к игре.",
+      "previousSrc": "media/editor/block6-environment-r02-s62-1-42652bed.webm",
+      "goal": "Выбрать формат движения и проверить маршрут от своего подъезда до двора, клуба или арены.",
       "chapters": [
         {
           "time": 0.0,
@@ -637,14 +637,21 @@
         },
         {
           "time": 19.0,
-          "title": "Я уже переобулась. Давай к ребятам на площадку!"
+          "title": "Мы во дворе. Сыграем?"
         },
         {
           "time": 22.0,
           "title": "Собраться на игру с друзьями или семьей"
+        },
+        {
+          "time": 30.0,
+          "title": "Будний вечер в XFIT Point"
+        },
+        {
+          "time": 35.0,
+          "title": "Выходной на льду"
         }
-      ],
-      "block": 6
+      ]
     },
     {
       "id": "block6-environment-r02-s63-1",
@@ -913,9 +920,9 @@
     }
   ],
   "movieCount": 18,
-  "frames": 13925,
-  "chapters": 145,
-  "roomTours": "paused",
+  "frames": 14175,
+  "chapters": 147,
+  "roomTours": "one-room-preproduction",
   "ar": "paused",
   "otherAuthorContent": "preserved"
 }
