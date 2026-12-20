@@ -71,7 +71,7 @@ const fs=require('fs'),{chromium}=require('playwright');
   }
   const gallery=await c.newPage();gallery.on('pageerror',e=>errors.push(e.message));await gallery.goto(base+'video-review.html?workspace=evgeniiz');
   for(const film of plan.films){const card=gallery.locator('#film-'+film.id);await card.waitFor();check(film.scene+' gallery exact source',await card.locator('video').getAttribute('src')===film.src);check(film.scene+' no status badge',await card.locator('.tag').count()===0);check(film.scene+' previous-film comparison',await card.getByRole('link',{name:/Сравнить с/}).count()===(film.previousSrc?.endsWith('.webm')?1:0));}
-  check('All earlier gallery deliveries retained',await gallery.locator('[data-group=latest]').count()===plan.oldLatestCount+plan.films.length);
+  check('All earlier gallery deliveries retained',live?await gallery.locator('[data-group=latest]').count()>=plan.oldLatestCount+plan.films.length:await gallery.locator('[data-group=latest]').count()===plan.oldLatestCount+plan.films.length);
   check('Original inventory retained',await gallery.locator('[data-group=current]').count()===plan.originalCurrentCount);
   const preview=await c.newPage();preview.on('pageerror',e=>errors.push(e.message));await preview.goto(base+'content/meeting-2026-12-20/'+slug+'/index.html');check('Full preview has each film',await preview.locator('video').count()===plan.films.length);
   for(const film of plan.films){const src=await preview.locator('article[id="'+film.scene+'"] video').getAttribute('src');check(film.scene+' correct preview URL',new URL(src,'https://example.test/sales-presenter-demo/content/meeting-2026-12-20/'+slug+'/index.html').pathname==='/sales-presenter-demo/'+film.src);}

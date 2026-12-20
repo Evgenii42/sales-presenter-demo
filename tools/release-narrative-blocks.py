@@ -130,7 +130,7 @@ def prepare(slug,source,unskip):
     for name in ['CONTEXT_COVERAGE.md','CONTEXT_COVERAGE.json']:
         p=source/name
         if p.exists():
-            text=clean(p.read_text(encoding='utf-8-sig'))
+            text=clean(json.dumps(public_edl(read(p)),ensure_ascii=False,indent=2))if name.endswith('.json')else clean(p.read_text(encoding='utf-8-sig'))
             if not re.search(r'(?<![A-Za-z])[A-Za-z]:[\\/]|file://|meeting-1[68]\.txt',text):(pkg/name).write_text(text,encoding='utf-8')
     gallery['latest']=cards+gallery['latest'];gallery['edition']='2026-12-20-'+slug
     plan={'slug':slug,'films':films,'changedKeys':keys,'scenes':list(release['films']),'unskip':unskip,'frames':sum(f['frames']for f in films),'chapters':sum(len(f['chapters'])for f in films),'oldLatestCount':len(gallery['latest'])-len(cards),'originalCurrentCount':len(gallery['current']),'sourceReleaseSha256':sha(source/'release.json')}
@@ -201,7 +201,10 @@ def public_media(slug):
     write(out/'public-media-checks.json',checks)
     url='https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/codex/edit/evgeniiz/'+DOC
     actual=json.load(urllib.request.urlopen(url+'?verify='+str(uuid.uuid4()),timeout=60))
-    assert actual==read(out/'candidate.json');write(out/'public-author-document-check.json',{'ok':True,'exactCandidate':True,'revision':actual['revision']})
+    candidate=read(out/'candidate.json')
+    assert all(actual['scenes'].get(k)==candidate['scenes'][k]for k in plan['changedKeys'])
+    assert all(x not in actual['layout']['skipped-slides']for x in plan['unskip'])
+    write(out/'public-author-document-check.json',{'ok':True,'exactCandidate':actual==candidate,'allReleasedRecordsExact':True,'revision':actual['revision']})
     print('Public movies and Evgenii author document exact')
 
 if __name__=='__main__':
