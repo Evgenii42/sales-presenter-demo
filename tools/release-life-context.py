@@ -7,6 +7,16 @@ SOURCE=ROOT.parent/'Самолет - видеостудия/11-block6-environmen
 REVIEW=ROOT/'outputs/life-context-2026-12-20'
 PORTAL=ROOT/'content/meeting-2026-12-20/increment-5-7'
 
+def overview():
+    film=r.read(OUT/'plan.json')['films'][0]
+    text=(ROOT/'content/meeting-2026-12-20/block6-environment-r02/index.html').read_text(encoding='utf-8').replace(film['previousSrc'],film['src'])
+    standalone=(PKG/'index.html').read_text(encoding='utf-8')
+    article=re.search(r'<article id="S62\.1">.*?</article>',standalone,re.S).group(0)
+    text,n=re.subn(r'<article id="S62\.1">.*?</article>',lambda _:article,text,flags=re.S);assert n==1
+    handler='''<script>for(const button of document.querySelectorAll('[data-t]'))button.addEventListener('click',()=>{const video=button.closest('article').querySelector('video');video.currentTime=Number(button.dataset.t);video.play().catch(()=>{});});</script>'''
+    text=text.replace('</body>',handler+'</body>')
+    for p in [PKG/'all.html',r.STATIC/(PKG/'all.html').relative_to(ROOT)]:p.write_text(text,encoding='utf-8')
+
 def prepare_extra():
     plan=r.read(OUT/'plan.json');before=r.read(OUT/'before.json');film=plan['films'][0]
     assert plan['scenes']==['S62.1']and not plan['unskip']and len(plan['changedKeys'])==1
@@ -21,11 +31,7 @@ def prepare_extra():
     shutil.copyfile(SOURCE/'FRAME-CHECK.json',OUT/'author-frame-checks.json')
     shutil.copyfile(REVIEW/'sport-r03-media-checks.json',OUT/'native-media-checks.json')
     (PKG/'README.md').write_text('# Движение в своем ритме\n\n40 секунд, 1000 кадров, 7 глав. Три исходные сцены Марии со стрелками сохранены полностью. Исправлено приглашение на дворовую игру; добавлены отдельный вечер в XFIT Point и выходной на Самолет Арене. Новые сценки - удерживаемые иллюстрации, не полная актерская анимация.\n\n[Четыре истории окружения](all.html) · [Источники](SOURCES.md). Старые фильмы и остальные авторские записи сохранены.\n',encoding='utf-8')
-    prior=ROOT/'content/meeting-2026-12-20/block6-environment-r02/index.html'
-    text=prior.read_text(encoding='utf-8');assert film['previousSrc']in text
-    text=text.replace(film['previousSrc'],film['src'])
-    text=text.replace('<body>','<body><p style="padding:1rem">Спортивная история обновлена: двор, XFIT Point и ледовая арена. <a href="index.html">Главы нового фильма</a></p>',1)
-    (PKG/'all.html').write_text(text,encoding='utf-8')
+    overview()
     manifest=r.read(PORTAL/'manifest.json');old=next(f for f in manifest['films']if f['scene']=='S62.1')
     assert old['src']==film['previousSrc']
     for i,f in enumerate(manifest['films']):
@@ -82,7 +88,7 @@ def record():
     tasks.write_text(text,encoding='utf-8')
     tasks=ROOT/'openspec/changes/one-room-life-tour/tasks.md';text=tasks.read_text(encoding='utf-8').replace('- [ ] Проверить меблировку в масштабе и соответствие всех комнат исходному плану.','- [x] Проверить меблировку в масштабе и соответствие всех комнат исходному плану.').replace('- [ ] Подготовить постановочный пакет и первое Gemma ревью.','- [x] Подготовить постановочный пакет и первое Gemma ревью.');tasks.write_text(text,encoding='utf-8')
     p=OUT/'REPORT.md';p.write_text(p.read_text(encoding='utf-8').replace('Публичная приемка еще не выполнена.','Публичная приемка завершена:21проверка без ошибок. Публичный WebM совпадает по SHA и размеру с мастером. Другие авторские refs, граф и потребности сохранены.'),encoding='utf-8')
-    paths=['tools/release-life-context.py','AGENTS.md','docs/handoff/START_HERE.md','docs/handoff/ONE_ROOM_LIFE_AND_SPORT_2026_12_20.md']
+    paths=['tools/release-life-context.py','AGENTS.md','docs/handoff/START_HERE.md','docs/handoff/ONE_ROOM_LIFE_AND_SPORT_2026_12_20.md',(PKG/'all.html').relative_to(ROOT).as_posix(),(r.STATIC/(PKG/'all.html').relative_to(ROOT)).relative_to(ROOT).as_posix()]
     for folder in [ROOT/'content/meeting-2026-12-20/one-room-life',r.STATIC/'content/meeting-2026-12-20/one-room-life',ROOT/'openspec/changes/extend-life-context',ROOT/'openspec/changes/one-room-life-tour']:
         paths.extend(p.relative_to(ROOT).as_posix()for p in folder.rglob('*')if p.is_file())
     for name in ['REPORT.md','publication.json','public-checks.json','public-media-checks.json','public-author-document-check.json']:
@@ -98,4 +104,4 @@ def record():
     assert r.m.refs()==refs;r.m.git('push','--atomic','origin',a+':refs/heads/main',b+':'+r.AUTHOR);after=r.m.refs();assert all(v==after.get(k)for k,v in refs.items()if k not in ['refs/heads/main',r.AUTHOR]);r.old.advance(a,refs['refs/heads/main']);r.write(OUT/'acceptance-publication.json',{'main':a,'author':b,'metadataAndPlanOnly':True,'runtimeAndAuthorDocExact':True,'sportsPublicChecks':len(qa['checks']),'roomFilmFinished':False});print(json.dumps({'main':a,'author':b}))
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare_extra','publish','preview','record']);globals()[p.parse_args().mode]()
+    p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare_extra','publish','preview','record','overview']);globals()[p.parse_args().mode]()
