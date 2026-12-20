@@ -29,7 +29,7 @@ def expected(record,film):
     fields['video-autostart-delay-ms']='2000'
     fields['route-review']='v1'
     if film.get('contextUrl'):fields['manager-context-url']=film['contextUrl']
-    if result.get('captions'):fields['video-caption-placement']='below'
+    if result.get('captions')or film.get('hasBaseCaptions'):fields['video-caption-placement']='below'
     return result
 
 def with_updates(record,updates):
@@ -96,6 +96,9 @@ def prepare(slug,source,unskip):
         affected=[k for k,v in before['scenes'].items() if sid(k)==scene and (k==primary or previous is not None and v.get('images',{}).get('hero',{}).get('src')==previous)]
         if primary not in affected:affected.insert(0,primary)
         film={'id':slug+'-'+scene.lower().replace('.','-'),'scene':scene,'title':clean(delivered['title']),'src':src,'sha256':digest,'bytes':delivered['bytes'],'frames':count,'seconds':count/25,'fps':25,'width':1920,'height':1080,'previousSrc':previous,'keys':affected,'goal':clean(delivered.get('goal','')),'chapters':[{'time':s['frame']/25,'title':clean(s['chapter'])}for s in shots]}
+        if primary not in before['scenes']:
+            text=m.git('show',refs['refs/heads/main']+':brand-public.js').decode('utf-8-sig');base=json.JSONDecoder().raw_decode(text[text.index('{'):])[0]
+            film['hasBaseCaptions']=bool(base['scenes'][scene].get('captions'))
         if (source/'manager-context.html').exists():film['contextUrl']=(pkg/'manager-context.html').relative_to(ROOT).as_posix()+'#'+scene
         for key in affected:candidate['scenes'][key]=expected(before['scenes'].get(key,{'fields':{},'objects':[],'images':{}}),film);keys.append(key)
         target=STATIC/src;target.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(video,target)
@@ -168,10 +171,15 @@ def scope(slug):
 
 def paths(slug):
     out,pkg=locations(slug);plan=read(out/'plan.json')
-    owned=[DOC,PREFIX+DOC,'content/video-chapters.json','tools/release-narrative-blocks.py','tools/audit-narrative-package.py','tools/check-narrative-blocks.cjs','tools/check-context-access.cjs']
+    owned=[DOC,PREFIX+DOC,'content/video-chapters.json','tools/release-narrative-blocks.py','tools/audit-narrative-package.py','tools/check-narrative-blocks.cjs','tools/check-context-access.cjs','tools/check-final-narrative-route.cjs']
     for f in plan['films']:owned.extend([f['src'],PREFIX+f['src']])
     for n in ['index.html','editor.js','video-chapters-data.js','video-review-data.json']:owned.extend([n,PREFIX+n])
     for folder in [pkg,STATIC/pkg.relative_to(ROOT),CHANGE]:owned.extend(p.relative_to(ROOT).as_posix()for p in folder.rglob('*')if p.is_file())
+    if slug.startswith('block7-'):
+        portal=ROOT/'content/meeting-2026-12-20/increment-5-7'
+        for folder in [portal,STATIC/portal.relative_to(ROOT)]:owned.extend(p.relative_to(ROOT).as_posix()for p in folder.rglob('*')if p.is_file())
+        for n in ['local-final-route-checks.json','local-final-route-paths.json','blocks6-7-gemma-request.json','blocks6-7-gemma-response.json']:
+            if(out.parent/n).exists():owned.append((out.parent/n).relative_to(ROOT).as_posix())
     for n in ['refs-before.json','plan.json','scope-checks.json','local-checks.json','REPORT.md']:owned.append((out/n).relative_to(ROOT).as_posix())
     owned.extend(p.relative_to(ROOT).as_posix()for p in out.glob('*media-checks.json'))
     owned.extend(p.relative_to(ROOT).as_posix()for p in out.glob('*context-checks.json'))

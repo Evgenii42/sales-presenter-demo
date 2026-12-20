@@ -1,10 +1,194 @@
 {
-  "edition": "2026-12-20-block6-environment-r02",
+  "edition": "2026-12-20-block7-evening-r02",
   "workspace": "evgeniiz",
   "createdAt": "2026-12-19T15:13:18.193152+00:00",
   "authorRef": "a91e0d7ef4fe3aa4f48aead1834aa37851b0591c",
   "authorRevision": "4423956f-2845-41a4-828f-ab2b6a1c1636",
   "latest": [
+    {
+      "id": "block7-evening-r02-b07",
+      "scene": "B07",
+      "title": "Характер дома",
+      "src": "media/editor/block7-evening-r02-b07-15cb3b0c.webm",
+      "seconds": 25.0,
+      "bytes": 16145675,
+      "sha256": "15cb3b0c12117c87f1ce7238839029230f9f555fae8bb08f8f779f18b96fef0f",
+      "chapters": [
+        {
+          "time": 0.0,
+          "title": "От двора к дому"
+        },
+        {
+          "time": 3.0,
+          "title": "Возвращение"
+        },
+        {
+          "time": 5.0,
+          "title": "Ритм окон"
+        },
+        {
+          "time": 8.0,
+          "title": "Когда в окнах загорается свет"
+        },
+        {
+          "time": 12.0,
+          "title": "Взгляд из окна"
+        },
+        {
+          "time": 14.52,
+          "title": "Фактура и цвет"
+        },
+        {
+          "time": 18.0,
+          "title": "Встреча дома"
+        },
+        {
+          "time": 21.0,
+          "title": "От окна к устройству дома"
+        }
+      ],
+      "version": "block7-evening-r02",
+      "status": "working",
+      "hideStatus": true,
+      "description": "Узнать фасад дома и обсудить корпус и вид из окна.",
+      "currentSrc": "media/editor/d81fcc87-a727-52ad-8683-543817b8cb41.webm",
+      "poster": "content/meeting-2026-12-20/block7-evening-r02/B07.jpg"
+    },
+    {
+      "id": "block7-evening-r02-b07c",
+      "scene": "B07C",
+      "title": "Теплый вечер",
+      "src": "media/editor/block7-evening-r02-b07c-b25f0143.webm",
+      "seconds": 25.0,
+      "bytes": 6473805,
+      "sha256": "b25f0143fa0d58de4000ca825dcfb15c39e94e07cb045e223f54907c9466bbc7",
+      "chapters": [
+        {
+          "time": 0.0,
+          "title": "Вечер за столом"
+        },
+        {
+          "time": 2.64,
+          "title": "Окно у стола"
+        },
+        {
+          "time": 5.64,
+          "title": "Каркас"
+        },
+        {
+          "time": 9.44,
+          "title": "Наружная стена"
+        },
+        {
+          "time": 13.04,
+          "title": "Утепление"
+        },
+        {
+          "time": 16.64,
+          "title": "Фасад и окно"
+        },
+        {
+          "time": 20.44,
+          "title": "От тепла к тишине"
+        }
+      ],
+      "version": "block7-evening-r02",
+      "status": "working",
+      "hideStatus": true,
+      "description": "Связать комфорт у окна с ограждением, утеплением и оконным узлом конкретного корпуса.",
+      "currentSrc": "media/editor/e386e80f-72d4-50e3-af8d-9714e37b489b.webm",
+      "poster": "content/meeting-2026-12-20/block7-evening-r02/B07C.jpg"
+    },
+    {
+      "id": "block7-evening-r02-s71-1",
+      "scene": "S71.1",
+      "title": "У каждого свой вечер",
+      "src": "media/editor/block7-evening-r02-s71-1-8af16b20.webm",
+      "seconds": 30.0,
+      "bytes": 7182749,
+      "sha256": "8af16b20cccf2af696cc649ea832716c081bcea14787fdbe636c117dcbe6a086",
+      "chapters": [
+        {
+          "time": 0.0,
+          "title": "Звонок и сказка"
+        },
+        {
+          "time": 3.8,
+          "title": "Работа и отдых"
+        },
+        {
+          "time": 6.4,
+          "title": "Как голос передается через стену"
+        },
+        {
+          "time": 11.4,
+          "title": "Снижение передачи звука"
+        },
+        {
+          "time": 15.8,
+          "title": "Шаг и перекрытие"
+        },
+        {
+          "time": 19.0,
+          "title": "Передача через стык"
+        },
+        {
+          "time": 22.2,
+          "title": "Решения в комплексе"
+        },
+        {
+          "time": 25.88,
+          "title": "Последняя страница"
+        }
+      ],
+      "version": "block7-evening-r02",
+      "status": "working",
+      "hideStatus": true,
+      "description": "Различить голос и шаг и обсудить требования к стенам, полу и примыканиям.",
+      "currentSrc": "media/editor/2fd1a856-bd70-5d8c-965d-1ffe49263b33.webm",
+      "poster": "content/meeting-2026-12-20/block7-evening-r02/S71.1.jpg"
+    },
+    {
+      "id": "block7-evening-r02-s73-1",
+      "scene": "S73.1",
+      "title": "Выбор квартиры под свой вечер",
+      "src": "media/editor/block7-evening-r02-s73-1-1773629b.webm",
+      "seconds": 30.0,
+      "bytes": 7534894,
+      "sha256": "1773629b327e7869eb8d61f51d8d121f3aa6541e60b7f06ce00a62624dba0ee1",
+      "chapters": [
+        {
+          "time": 0.0,
+          "title": "Вечер на плане"
+        },
+        {
+          "time": 3.0,
+          "title": "Спальня и маршрут"
+        },
+        {
+          "time": 9.0,
+          "title": "Рабочее место"
+        },
+        {
+          "time": 15.0,
+          "title": "Соседство зон"
+        },
+        {
+          "time": 21.0,
+          "title": "План из материалов проекта"
+        },
+        {
+          "time": 26.0,
+          "title": "Проверим на вашем плане"
+        }
+      ],
+      "version": "block7-evening-r02",
+      "status": "working",
+      "hideStatus": true,
+      "description": "Сопоставить спальню, рабочее место, мебель и проходы с планом выбранной квартиры.",
+      "currentSrc": null,
+      "poster": "content/meeting-2026-12-20/block7-evening-r02/S73.1.jpg"
+    },
     {
       "id": "block6-environment-r02-s61-1",
       "scene": "S61.1",

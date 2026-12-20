@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "cba40258-0f05-4aee-b68e-752e7ce5b127",
+  "revision": "3f380ad6-c9d6-471b-8e31-f9d9c0bb957c",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -6761,7 +6761,6 @@
       "fields": {
         "route-review": "v1",
         "video-autostart-delay-ms": "2000",
-        "media-chapters-hero": "00:00 От двора - к своей двери\n00:05 Одно окно. Потом еще одно.\n00:09 Когда в окнах загорается свет\n00:16 Детали, которые узнаешь каждый день",
         "intro": "",
         "context": "",
         "manager-cue": "Мы посмотрели, как можно проводить время у дома. Теперь приблизимся к самому дому: рассмотрим ритм окон, оттенки и детали фасада. Затем перейдем к тому, что скрывается внутри.",
@@ -6771,7 +6770,7 @@
       },
       "images": {
         "hero": {
-          "src": "media/editor/d81fcc87-a727-52ad-8683-543817b8cb41.webm",
+          "src": "media/editor/block7-evening-r02-b07-15cb3b0c.webm",
           "kind": "video",
           "fit": "contain",
           "muted": true,
@@ -6786,7 +6785,6 @@
       "fields": {
         "route-review": "v1",
         "video-autostart-delay-ms": "2000",
-        "media-chapters-hero": "00:00 За окном вечереет\n00:03 Чай уже на столе\n00:07 Что держит этаж?\n00:11 Что закрывает дом снаружи?\n00:15 Как сохранить тепло?\n00:20 А у окна?\n00:24 Можно допить чай",
         "intro": "",
         "context": "",
         "manager-cue": "Уютный вечер начинается с понятных вещей: стены, окна и того, как они соединены. На условной схеме разберем роли каркаса, заполнения и утепления. Состав и характеристики проверим по выбранному корпусу.",
@@ -6796,7 +6794,7 @@
       },
       "images": {
         "hero": {
-          "src": "media/editor/e386e80f-72d4-50e3-af8d-9714e37b489b.webm",
+          "src": "media/editor/block7-evening-r02-b07c-b25f0143.webm",
           "kind": "video",
           "fit": "contain",
           "muted": true,
@@ -6811,7 +6809,6 @@
       "fields": {
         "route-review": "v1",
         "video-autostart-delay-ms": "2000",
-        "media-chapters-hero": "00:00 За этим фасадом - свой вечер\n00:03 Еще один звонок\n00:08 Голос за стеной\n00:13 Почему слышен шаг?\n00:18 А через стык?\n00:24 Где устроить спальню?",
         "intro": "",
         "context": "",
         "manager-cue": "Кто-то заканчивает рабочий разговор, а кто-то уже отдыхает. Посмотрим, как звук передается через стены, перекрытия и их соединения. Затем сравним расположение спальни и конструкцию в выбранной квартире.",
@@ -6821,7 +6818,7 @@
       },
       "images": {
         "hero": {
-          "src": "media/editor/2fd1a856-bd70-5d8c-965d-1ffe49263b33.webm",
+          "src": "media/editor/block7-evening-r02-s71-1-8af16b20.webm",
           "kind": "video",
           "fit": "contain",
           "muted": true,
@@ -6831,6 +6828,23 @@
       },
       "objects": [],
       "captions": []
+    },
+    "[\"eko-bunino\",\"S73.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]": {
+      "fields": {
+        "video-autostart-delay-ms": "2000",
+        "route-review": "v1",
+        "video-caption-placement": "below"
+      },
+      "objects": [],
+      "images": {
+        "hero": {
+          "src": "media/editor/block7-evening-r02-s73-1-1773629b.webm",
+          "kind": "video",
+          "fit": "contain",
+          "muted": true,
+          "loop": false
+        }
+      }
     }
   },
   "layout": {
@@ -6982,5 +6996,5 @@
       "B06R|B07|any"
     ]
   },
-  "updatedAt": "2026-12-20T01:33:17.063451+00:00"
+  "updatedAt": "2026-12-20T01:36:35.560885+00:00"
 }
