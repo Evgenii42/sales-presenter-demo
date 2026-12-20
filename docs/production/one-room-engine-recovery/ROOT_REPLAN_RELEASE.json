@@ -1,0 +1,55 @@
+{
+  "id": "root-editor-slate-replan-2026-12-21",
+  "decision": "technical_replan_authorized",
+  "createdAt": "2026-12-20T23:10:43.413820+00:00",
+  "userInstruction": "опубликуй в основную ветку, подготовь сообщение и начинай готовить румтур",
+  "packet_sha256": "3ded2448978374fb07619dc791197860f293a6a252e3e0a4cad2ee2a88424c00",
+  "replan_sha256": "a842f8428f2db2ff7e91595fbb2f505fcf3cb34f112b6ddece0d22960648391d",
+  "inputs_sha256": "3300a521cd30845716934260b497e2e5ab8b73e7ed1d87f661f7e2ceaafce99c",
+  "launch_sha256": "135e6476ceb36d9130a551e3d18abb88298a4a0c9e1f3f915e4e75f2467cd0a3",
+  "gemma_review_sha256": "0cd81a2bdcdcf4a43135b8d2db92f9e134372d0b3d811612b29d651fcc70b3bd",
+  "previous_attempts": [
+    {
+      "attempt_id": "coat-hook-primary-001",
+      "risk_id": "coat-hook",
+      "packet_sha256": "3ded2448978374fb07619dc791197860f293a6a252e3e0a4cad2ee2a88424c00",
+      "ordinal": 1,
+      "required_mode": "primary",
+      "state": "failed_counted",
+      "status": "failed_counted",
+      "output_sha256": null,
+      "exit_code": 1
+    },
+    {
+      "attempt_id": "coat-hook-fallback-002",
+      "risk_id": "coat-hook",
+      "packet_sha256": "3ded2448978374fb07619dc791197860f293a6a252e3e0a4cad2ee2a88424c00",
+      "ordinal": 2,
+      "required_mode": "fallback",
+      "state": "failed_counted",
+      "status": "failed_counted",
+      "output_sha256": null,
+      "exit_code": 1
+    }
+  ],
+  "previous_ledger_sha256": "b2307234947e17e771eb232bbdcf6d939fb5b334c3165f6ce74388432a0e84ae",
+  "scope": "One bounded technical recovery of ordinary-Editor import, disk reload and one 61-frame MRQ S3 proof. Same coat-hook risk, same r02 script/art. Historical attempts remain counted; not an artistic budget reset.",
+  "budget": {
+    "importAndReload": 1,
+    "mrqCheckpoint": 1,
+    "newArtCalls": 0,
+    "otherRooms": 0
+  },
+  "gpuGrant": {
+    "conditional": true,
+    "minimumFreeMiB": 6000,
+    "requireUtilizationBelowPercent": 10,
+    "checkBeforeEachLaunch": true,
+    "doNotKillOrStopOtherProcesses": true,
+    "ifUnavailable": "wait_and_report_without_launch"
+  },
+  "onImportError": "stop_with_log_no_retry",
+  "onVisualFailure": "stop_for_root_disposition_no_repeated_variants",
+  "fullFilmProductionRequiresContactAcceptance": true,
+  "publicationAuthorized": false
+}
