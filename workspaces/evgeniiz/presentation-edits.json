@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "210b2618-da6e-49de-9115-4d04c952cacb",
+  "revision": "2ac5b377-9ed4-440e-a33f-2ee5a10af8f2",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -229,7 +229,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-r02-e2dbf2f7.webm",
+          "src": "media/editor/route-u05-current-64d6b92d.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -279,13 +279,18 @@
         "manager-cue-title": "Больше маршрутов для привычных направлений",
         "manager-archive-route-proof": "В брендовых материалах рассматриваются связи с Южным Бутовом, Калужским шоссе и трассой Солнцево — Бутово — Варшавское шоссе.\nЭтот кадр объясняет развитие района. Для решения о сегодняшней дороге используем действующий маршрут; сроки и открытие конкретного участка сверяются отдельно.",
         "context": "",
-        "manager-cue-action-display": "collapsed"
+        "manager-cue-action-display": "collapsed",
+        "video-autostart-delay-ms": "2000",
+        "route-review": "v1"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/af1befc8-3570-5fcd-9582-55c12e5c98d7.webp",
-          "fit": "contain"
+          "src": "media/editor/route-t02-2-current-1537d33d.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
         }
       },
       "positions": {},
@@ -314,10 +319,21 @@
         "manager-cue-proof": "• До Красной площади на машине без пробок — от 50 минут, до аэропорта Внуково — от 15 минут.\n• Главное здание МГУ — Ленинские горы, 1.\n• Большая спортивная арена «Лужники» — улица Лужники, 24, строение 1.",
         "title": "Жить у леса, встречаться в центре",
         "manager-cue-title": "Жить у леса, встречаться в центре",
-        "manager-cue-action-display": "collapsed"
+        "manager-cue-action-display": "collapsed",
+        "video-autostart-delay-ms": "2000",
+        "route-review": "v1",
+        "video-caption-placement": "below"
       },
       "objects": [],
-      "images": {},
+      "images": {
+        "hero": {
+          "src": "media/editor/route-t02-3-current-133f2d21.webm",
+          "kind": "video",
+          "fit": "contain",
+          "muted": true,
+          "loop": false
+        }
+      },
       "positions": {
         "caption:102e72ed-7a8f-4f2d-a6d3-b954b6caa767": {
           "x": 29.131265495941836,
@@ -374,10 +390,21 @@
         "manager-cue-action": "",
         "manager-cue-proof": "• Музей-усадьба «Остафьево» объединяет усадебный дом и парк с прудом.\n• Аквапарк «Мореон» — Ясенево, Голубинская улица, 16. В комплексе также работают термы.\n• В Южном Бутове есть прогулочные маршруты вдоль Черневских прудов.\n• Еще одно направление для прогулок на юго-западе Москвы — Битцевский лес.",
         "manager-cue-title": "Выходные — повод выбрать новое направление",
-        "manager-cue-action-display": "collapsed"
+        "manager-cue-action-display": "collapsed",
+        "video-autostart-delay-ms": "2000",
+        "route-review": "v1",
+        "video-caption-placement": "below"
       },
       "objects": [],
-      "images": {},
+      "images": {
+        "hero": {
+          "src": "media/editor/route-t02-4-current-c80aca59.webm",
+          "kind": "video",
+          "fit": "contain",
+          "muted": true,
+          "loop": false
+        }
+      },
       "positions": {
         "caption:4eca1c0a-b01f-41f9-b534-9af31ecae019": {
           "x": 36.86838299204469,
@@ -420,10 +447,21 @@
         "manager-cue-action": "",
         "manager-cue-proof": "• У жилых домов есть наземные парковки.\n• Отдельный многоуровневый паркинг рассчитан по проекту на 499 машиномест. ",
         "manager-cue-title": "Парковка без лишних кругов",
-        "manager-cue-action-display": "collapsed"
+        "manager-cue-action-display": "collapsed",
+        "video-autostart-delay-ms": "2000",
+        "route-review": "v1",
+        "video-caption-placement": "below"
       },
       "objects": [],
-      "images": {},
+      "images": {
+        "hero": {
+          "src": "media/editor/route-t02-5-current-b588bbce.webm",
+          "kind": "video",
+          "fit": "contain",
+          "muted": true,
+          "loop": false
+        }
+      },
       "positions": {
         "caption:39fdc357-60fe-42e5-ac25-1c13caf7081b": {
           "x": 38.16797432504597,
@@ -474,7 +512,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-t02-6-r02-5e283e70.webm",
+          "src": "media/editor/route-t02-6-current-1fd577f7.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -574,7 +612,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-t01-2-r02-1b658544.webm",
+          "src": "media/editor/route-t01-2-current-1ce5b142.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -601,7 +639,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-t01-3-r02-b8cc4892.webm",
+          "src": "media/editor/route-t01-3-current-ab24aff1.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -1506,7 +1544,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-r02-e2dbf2f7.webm",
+          "src": "media/editor/route-u05-current-64d6b92d.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -1533,7 +1571,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-r02-e2dbf2f7.webm",
+          "src": "media/editor/route-u05-current-64d6b92d.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -1560,7 +1598,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-r02-e2dbf2f7.webm",
+          "src": "media/editor/route-u05-current-64d6b92d.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -1755,7 +1793,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-r02-e2dbf2f7.webm",
+          "src": "media/editor/route-u05-current-64d6b92d.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -1782,7 +1820,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-r02-e2dbf2f7.webm",
+          "src": "media/editor/route-u05-current-64d6b92d.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -6925,5 +6963,5 @@
       "B06R|B07|any"
     ]
   },
-  "updatedAt": "2026-12-19T23:41:44.810171+00:00"
+  "updatedAt": "2026-12-20T00:24:10.298904+00:00"
 }
