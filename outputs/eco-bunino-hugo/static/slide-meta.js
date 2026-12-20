@@ -75,7 +75,8 @@
   function render(stage,fields,editing,open){
     const heading=stage.querySelector('.scene-heading');if(!heading)return;
     let node=heading.querySelector('.slide-meta');if(!node){node=document.createElement('section');node.className='slide-meta';node.setAttribute('aria-label','Информация над заголовком');heading.insertBefore(node,heading.querySelector('h1'));}
-    const value=read(fields),signature=JSON.stringify([value,editing,heading.querySelector('h1')?.textContent,heading.querySelector('[data-scene-intro]')?.textContent]);
+    const videoNotes=fields['video-caption-placement']==='below'&&Boolean(stage.querySelector('.scene-frame>video'))&&!editing;
+    const value=read(fields),signature=JSON.stringify([value,editing,videoNotes,heading.querySelector('h1')?.textContent,heading.querySelector('[data-scene-intro]')?.textContent]);
     if(node.dataset.signature===signature)return;node.dataset.signature=signature;node.replaceChildren();
     const line=document.createElement('div');line.className='slide-meta-address';
     for(const[key,tag]of [['title','strong'],['location','span']])if(value[key].trim()){const text=document.createElement(tag);text.textContent=value[key];line.append(text);}
@@ -88,7 +89,7 @@
     // Keep the shared 1200x1000 canvas: added header consumes image height, not slide height.
     const canvas=heading.closest('.presentation-canvas'),frame=stage.querySelector('.scene-frame');
     if(canvas){canvas.style.setProperty('--slide-meta-height',(hasContent?node.offsetHeight+12:0)+'px');canvas.classList.toggle('has-slide-meta',hasContent);}
-    if(canvas&&frame){frame.style.removeProperty('height');if(hasContent){const height=parseFloat(getComputedStyle(frame).height),extra=node.offsetHeight+12;frame.style.setProperty('height',Math.max(180,height-extra)+'px','important');}}
+    if(canvas&&frame){frame.style.removeProperty('height');if(hasContent&&!videoNotes){const height=parseFloat(getComputedStyle(frame).height),extra=node.offsetHeight+12;frame.style.setProperty('height',Math.max(180,height-extra)+'px','important');}}
   }
   function edit({modal,element,fields,save}){
     const value=read(fields);let rows,title,location;
