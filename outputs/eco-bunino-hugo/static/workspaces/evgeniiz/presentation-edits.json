@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "420931d4-f9eb-485a-9b83-efe54a6341ff",
+  "revision": "a4cdecd9-fa45-4e25-8cd3-ab5ff8c5e4fa",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -29,7 +29,9 @@
       "fields": {
         "nav-title-U01": "Первый вариант",
         "nav-detail-U01": "От запроса к проверке",
-        "nav-title-B06": "Окружение и благоустройство"
+        "nav-title-B06": "Окружение и благоустройство",
+        "stage-10-visibility": "hidden",
+        "apartment-stories-enabled": "yes"
       },
       "objects": [],
       "images": {}
@@ -6996,5 +6998,5 @@
       "B06R|B07|any"
     ]
   },
-  "updatedAt": "2026-12-20T10:05:31.624311+00:00"
+  "updatedAt": "2026-12-20T23:18:50.947661+00:00"
 }

@@ -6,7 +6,7 @@
   <title>Самолет · Панель менеджера</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="show.css?v=0.35.4">
-  <link rel="stylesheet" href="design.css?v=0.35.6-chapters1">
+  <link rel="stylesheet" href="design.css?v=0.38-apartment-selection1">
   <link rel="stylesheet" href="editor.css?v=0.38-whole-video1">
   <script src="text-policy.js?v=0.35.4-spelling" defer></script>
 <script src="startup.js?v=0.35.4" defer></script>
@@ -36,7 +36,7 @@
   <script src="need-autofill.js?v=0.35.4" defer></script>
   <script src="meeting-choices.js?v=0.35.4" defer></script>
   <script src="route-graph.js?v=0.37-needs-stay1" defer></script>
-  <script src="manager.js?v=0.37-needs-stay1" defer></script>
+  <script src="manager.js?v=0.38-apartment-selection1" defer></script>
   <script src="block-navigation.js?v=0.35.6-block-navigation4" defer></script>
   <script src="design.js?v=0.35.4" defer></script>
   <script src="editor-media-store.js?v=0.35.4" defer></script>
@@ -351,6 +351,14 @@
           <div id="branch-options" class="branch-options" hidden></div>
           <details id="more-projects" class="needs-disclosure" hidden><summary>Другие подходящие проекты</summary><section id="hub-suggestions" class="hub-suggestions" aria-label="Проекты для сравнения" hidden></section></details>
           <p id="first-lot-check" class="manager-outcome" hidden></p>
+          <fieldset id="apartment-story-fields" class="catalog-filters apartment-story-fields" hidden>
+            <legend>Какая квартира интересует клиента</legend>
+            <div><label for="apartment-story-rooms">Количество комнат</label>
+              <select id="apartment-story-rooms"><option value="">Пока не выбрали</option><option value="0">Студия</option><option value="1">1 комната</option><option value="2">2 комнаты</option><option value="3">3 комнаты</option></select></div>
+            <div><label for="apartment-story-children">В квартире будут жить дети?</label>
+              <select id="apartment-story-children"><option value="">Пока не уточнили</option><option value="yes">Да</option><option value="no">Нет</option></select></div>
+            <p id="apartment-story-summary" class="footnote" aria-live="polite"></p>
+          </fieldset>
           <fieldset id="catalog-filters" class="catalog-filters" hidden>
             <legend>Согласованные параметры</legend>
             <label for="room-count">Количество комнат</label>
