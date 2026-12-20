@@ -71,6 +71,29 @@ def publish():
         'otherAuthorsUnchanged': True, 'force': False, 'before': refs, 'after': after, 'paths': sorted(changed)})
     print(json.dumps({'main': main, 'source': refs[m.AUTHOR], 'otherAuthorsUnchanged': True}))
 
+def record():
+    release=m.read(OUT/'publication.json'); refs=m.refs()
+    assert refs==release['after'], 'New edits after release; reconcile first'
+    qa=m.read(OUT/'public-checks.json'); assert not qa['errors'] and all(x['ok'] for x in qa['checks'])
+    assert all(x['ok'] for x in m.read(OUT/'public-media-checks.json'))
+    paths=['tools/promote-evgenii-main.py', 'openspec/changes/promote-evgenii-main/tasks.md'] + [
+        (OUT/n).relative_to(ROOT).as_posix() for n in ['REPORT.md','publication.json','public-checks.json',
+        'public-media-checks.json','public-final-route-paths.json','public-infrastructure-two-paths.json',
+        'public-environment-four-paths.json']]
+    paths += [p.relative_to(ROOT).as_posix() for p in OUT.glob('public-initial-*.json')]
+    main=m.create(refs['refs/heads/main'], paths, 'Record public acceptance of the promoted main presentation')
+    for p in ['presentation-edits.json','workspaces','media','team','workspace-registry.json','index.html']:
+        assert not m.git('diff', refs['refs/heads/main'],main,'--',p)
+    assert m.refs()==refs
+    m.git('push','origin',main+':refs/heads/main')
+    after=m.refs(); assert after['refs/heads/main']==main
+    assert all(v==after.get(k) for k,v in refs.items() if k!='refs/heads/main')
+    branch=m.git('symbolic-ref','-q','HEAD').decode().strip()
+    m.git('update-ref',branch,main,refs['refs/heads/main']);m.git('reset','--mixed',main)
+    m.write(OUT/'acceptance-publication.json', {'main':main,'contentUnchanged':True,'publicChecks':len(qa['checks']),
+        'exactPublicFiles':len(m.read(OUT/'public-media-checks.json')),'otherAuthorsUnchanged':True})
+    print(json.dumps({'main':main,'metadataOnly':True}))
+
 if __name__ == '__main__':
-    p = argparse.ArgumentParser(); p.add_argument('mode', choices=['prepare','verify','publish'])
+    p = argparse.ArgumentParser(); p.add_argument('mode', choices=['prepare','verify','publish','record'])
     globals()[p.parse_args().mode]()
