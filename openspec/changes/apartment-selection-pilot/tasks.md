@@ -1,0 +1,6 @@
+- [x] Add an opt-in private selection panel using existing meeting fields.
+- [x] Hide finishing reversibly only for main and Evgenii.
+- [x] Complete first Gemma code review and disposition.
+- [x] Verify unknowns, all seven classifications, persistence and both windows.
+- [x] Verify other authors and original records remain unchanged.
+- [ ] Publish and verify the actual public version.
