@@ -62,5 +62,40 @@ def publish():
     refs=r.m.refs();a,b,after=r.old.push(refs,paths,'Extend sports life story with fitness and skating')
     r.write(OUT/'publication.json',{'main':a,'author':b,'atomic':True,'force':False,'refsBefore':refs,'refsAfter':after,'otherAuthorsUnchanged':True});print(json.dumps({'main':a,'author':b}))
 
+def preview():
+    source=ROOT.parent/'Самолет - видеостудия/12-one-room-life'
+    folder=ROOT/'content/meeting-2026-12-20/one-room-life';folder.mkdir(exist_ok=True)
+    shutil.copyfile(source/'furnished-plan.webp',folder/'furnished-plan.webp')
+    shutil.copyfile(source/'source/S3-coat-hook/S3-key-r01.png',folder/'coat-key.png')
+    html='''<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Мой вечер дома - однокомнатная</title><style>*{box-sizing:border-box}body{margin:0;background:#f8f6f0;color:#243f40;font:17px/1.5 system-ui}main{max-width:1120px;padding:32px 22px 64px;margin:auto}h1{font-size:clamp(34px,6vw,58px);line-height:1.08}img{width:100%;height:auto;display:block;border-radius:16px}.beats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:0;list-style:none}.beats li{padding:18px;border-radius:16px;background:white}small{color:#5d7172}a{color:#086bc1}figure{margin:24px 0}figcaption{margin-top:10px;font-size:15px}@media(max-width:680px){.beats{grid-template-columns:1fr}}</style></head><body><main><p>Эко Бунино · однокомнатная</p><h1>Мой вечер дома</h1><p>От меблированного плана - к одному знакомому вечеру. Та же героиня: вернуться домой, оставить дела у двери, почитать и пригласить подругу на чай.</p><figure><img src="furnished-plan.webp" width="1920" height="1080" alt="Меблированный план: прихожая и гардеробная сверху, отдельная кухня слева, одна жилая комната справа"><figcaption>Вариант обустройства по архивному плану квартиры №283. Отделка и мебель не входят в показанное состояние лота без отделки. Размеры мебели расчетные; расстановку проверяем по выбранной квартире.</figcaption></figure><h2>История на 36 секунд</h2><ol class="beats"><li><small>0:00-0:04</small><br><b>Сначала понять квартиру</b><br>Три точки одного вечера: прихожая, комната и отдельная кухня.</li><li><small>0:04-0:10,6</small><br><b>Оставить день у двери</b><br>Героиня ставит сумку, снимает пальто и вешает его на крючок.</li><li><small>0:10,6-0:16</small><br><b>Время для себя</b><br>Садится на кушетку, открывает книгу и расслабляется.</li><li><small>0:16-0:22,72</small><br><b>Хочется позвать подругу</b><br>Отправляет приглашение. Следующая сцена - встреча у той же двери.</li><li><small>0:22,72-0:32,16</small><br><b>Чай и разговор</b><br>Две чашки на столе отдельной кухни. Девушки садятся напротив друг друга.</li><li><small>0:32,16-0:36</small><br><b>Узнать свою жизнь на плане</b><br>Тот же план и пройденный путь. Место для себя. И для тех, кого хочется позвать.</li></ol><h2>Первый художественный кадр</h2><figure><img src="coat-key.png" alt="Знакомая героиня в бордовом свитере подносит петлю темно-бирюзового пальто к крючку в прихожей"><figcaption>Ключевой постановочный кадр сцены с пальто. Следующая проверка - движение: зацеп петли, отпускание пальцев и опора ткани. Это изображение не является готовым рум-туром или приемкой анимации.</figcaption></figure><p>Исходник геометрии: <a href="https://samolet.ru/project/eko-bunino/flats/322558/">официальная карточка квартиры</a>, сохраненный снимок от19декабря2026. Текущие наличие, стоимость и сроки в этом материале не подтверждаются.</p><p><a href="../../../?demo=1&workspace=evgeniiz">Открыть презентацию Евгения</a> · <a href="../block6-sport-r03/index.html">Новая спортивная история</a></p></main></body></html>'''
+    (folder/'index.html').write_text(html,encoding='utf-8')
+    r.write(folder/'manifest.json',{'status':'plan-and-keyframe','finishedVideo':False,'planSha256':r.sha(folder/'furnished-plan.webp'),'keyframeSha256':r.sha(folder/'coat-key.png'),'secondsPlanned':36,'framesPlanned':900,'packetSha256':'3ded2448978374fb07619dc791197860f293a6a252e3e0a4cad2ee2a88424c00','roomCount':1,'kitchen':'separate','furniture':'illustrative arrangement','sourceLot':322558})
+    for p in folder.iterdir():
+        dest=r.STATIC/p.relative_to(ROOT);dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,dest)
+
+def record():
+    qa=r.read(OUT/'public-checks.json');assert not qa['errors']and all(c['ok']for c in qa['checks'])
+    assert r.read(OUT/'public-author-document-check.json')['ok']and all(c['ok']for c in r.read(OUT/'public-media-checks.json'))
+    doc=r.read(ROOT/r.DOC);refs=r.m.refs();assert json.loads(r.m.git('show',refs[r.AUTHOR]+':'+r.DOC))==doc
+    tasks=ROOT/'openspec/changes/extend-life-context/tasks.md';text=tasks.read_text(encoding='utf-8')
+    for line in ['Выбрать краткую постановку спорта и провести первое Gemma ревью.','Собрать новую версию с сохраненными исходными сценами.','Проверить визуально, технически и опубликовать только evgeniiz.','Объединить адресные предложения по другим фильмам в приоритетный список.']:text=text.replace('- [ ] '+line,'- [x] '+line)
+    tasks.write_text(text,encoding='utf-8')
+    tasks=ROOT/'openspec/changes/one-room-life-tour/tasks.md';text=tasks.read_text(encoding='utf-8').replace('- [ ] Проверить меблировку в масштабе и соответствие всех комнат исходному плану.','- [x] Проверить меблировку в масштабе и соответствие всех комнат исходному плану.').replace('- [ ] Подготовить постановочный пакет и первое Gemma ревью.','- [x] Подготовить постановочный пакет и первое Gemma ревью.');tasks.write_text(text,encoding='utf-8')
+    p=OUT/'REPORT.md';p.write_text(p.read_text(encoding='utf-8').replace('Публичная приемка еще не выполнена.','Публичная приемка завершена:21проверка без ошибок. Публичный WebM совпадает по SHA и размеру с мастером. Другие авторские refs, граф и потребности сохранены.'),encoding='utf-8')
+    paths=['tools/release-life-context.py','AGENTS.md','docs/handoff/START_HERE.md','docs/handoff/ONE_ROOM_LIFE_AND_SPORT_2026_12_20.md']
+    for folder in [ROOT/'content/meeting-2026-12-20/one-room-life',r.STATIC/'content/meeting-2026-12-20/one-room-life',ROOT/'openspec/changes/extend-life-context',ROOT/'openspec/changes/one-room-life-tour']:
+        paths.extend(p.relative_to(ROOT).as_posix()for p in folder.rglob('*')if p.is_file())
+    for name in ['REPORT.md','publication.json','public-checks.json','public-media-checks.json','public-author-document-check.json']:
+        paths.append((OUT/name).relative_to(ROOT).as_posix())
+    for p in (ROOT/'outputs/one-room-life-2026-12-20').glob('*.json'):
+        if 'request'not in p.name:paths.append(p.relative_to(ROOT).as_posix())
+    for name in paths:
+        p=ROOT/name;assert p.is_file()and p.stat().st_size<100*1024**2
+    a=r.m.create(refs['refs/heads/main'],sorted(set(paths)),'Record verified sports release and one-room plan');b=r.m.create(refs[r.AUTHOR],sorted(set(paths)),'Record one-room life story planning for Evgenii',a)
+    for old,new in [(refs['refs/heads/main'],a),(refs[r.AUTHOR],b)]:
+        assert set(r.m.git('diff-tree','--no-commit-id','--name-only','-r',old,new).decode().splitlines())<=set(paths)
+        for protected in ['workspaces','media','presentation-edits.json','index.html','video-review-data.json','video-chapters-data.js','content/video-chapters.json']:assert not r.m.git('diff',old,new,'--',protected)
+    assert r.m.refs()==refs;r.m.git('push','--atomic','origin',a+':refs/heads/main',b+':'+r.AUTHOR);after=r.m.refs();assert all(v==after.get(k)for k,v in refs.items()if k not in ['refs/heads/main',r.AUTHOR]);r.old.advance(a,refs['refs/heads/main']);r.write(OUT/'acceptance-publication.json',{'main':a,'author':b,'metadataAndPlanOnly':True,'runtimeAndAuthorDocExact':True,'sportsPublicChecks':len(qa['checks']),'roomFilmFinished':False});print(json.dumps({'main':a,'author':b}))
+
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare_extra','publish']);globals()[p.parse_args().mode]()
+    p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare_extra','publish','preview','record']);globals()[p.parse_args().mode]()
