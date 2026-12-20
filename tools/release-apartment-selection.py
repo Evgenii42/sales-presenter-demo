@@ -58,5 +58,24 @@ def publish():
     m.git('update-ref',branch,main,refs['refs/heads/main']);m.git('reset','--mixed',main)
     m.write(OUT/'publication.json',{'main':main,'author':author,'before':refs,'after':after,'otherAuthorsUnchanged':True,'atomic':True,'force':False})
     print(json.dumps({'main':main,'author':author,'otherAuthorsUnchanged':True}))
+def record():
+    release=m.read(OUT/'publication.json');refs=m.refs();assert refs==release['after']
+    qa=m.read(OUT/'public-checks.json');assert not qa['errors']and all(x['ok']for x in qa['checks'])
+    assert all(x['ok']for x in m.read(OUT/'public-files.json'))
+    paths=['tools/release-apartment-selection.py','AGENTS.md','docs/handoff/START_HERE.md','docs/handoff/MAIN_AND_ROOM_SELECTION_2026_12_21.md','openspec/changes/apartment-selection-pilot/tasks.md']
+    paths.extend(p.relative_to(ROOT).as_posix() for p in (ROOT/'docs/production/one-room-engine-recovery').rglob('*')if p.is_file())
+    paths.extend((OUT/n).relative_to(ROOT).as_posix()for n in ['REPORT.md','publication.json','public-checks.json','public-files.json','public-deploy-attempts.json','public-selection.jpg'])
+    main=m.create(refs['refs/heads/main'],paths,'Record apartment selection acceptance and one-room production handoff')
+    author=m.create(refs[m.AUTHOR],paths,'Record verified room selection and pilot handoff',main)
+    for old,new in[(refs['refs/heads/main'],main),(refs[m.AUTHOR],author)]:
+        assert set(m.git('diff-tree','--no-commit-id','--name-only','-r',old,new).decode().splitlines())<=set(paths)
+        for p in ['presentation-edits.json','workspaces','media','team',*RUNTIME]:assert not m.git('diff',old,new,'--',p)
+    assert m.refs()==refs
+    m.git('push','--atomic','origin',main+':refs/heads/main',author+':'+m.AUTHOR)
+    after=m.refs();assert after['refs/heads/main']==main and after[m.AUTHOR]==author
+    assert all(v==after.get(k)for k,v in refs.items()if k not in['refs/heads/main',m.AUTHOR])
+    branch=m.git('symbolic-ref','-q','HEAD').decode().strip();m.git('update-ref',branch,main,refs['refs/heads/main']);m.git('reset','--mixed',main)
+    m.write(OUT/'publication-acceptance.json',{'main':main,'author':author,'runtimeAndContentUnchanged':True,'publicChecks':len(qa['checks']),'publicFiles':5,'otherAuthorsUnchanged':True})
+    print(json.dumps({'main':main,'author':author,'metadataOnly':True}))
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare','review','verify','publish']);globals()[p.parse_args().mode]()
+    p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare','review','verify','publish','record']);globals()[p.parse_args().mode]()
