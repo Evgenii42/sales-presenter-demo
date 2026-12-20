@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "name": "Confirmed technology caption",
+      "ok": true
+    },
+    {
+      "name": "No unsupported pool promise",
+      "ok": true
+    },
+    {
+      "name": "Additional context opens at E01.4",
+      "ok": true
+    },
+    {
+      "name": "Personal language or swimming interest retained in source details",
+      "ok": true
+    },
+    {
+      "name": "Reject unsafe or external context URL javascript:alert(1)",
+      "ok": true
+    },
+    {
+      "name": "Reject unsafe or external context URL content/../index.html",
+      "ok": true
+    },
+    {
+      "name": "Reject unsafe or external context URL https://example.test/",
+      "ok": true
+    }
+  ]
+}
