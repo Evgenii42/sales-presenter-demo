@@ -64,6 +64,9 @@
 /* Opt-in viewing layout: keep saved annotations readable without covering film subtitles.
    Editor mode keeps their original coordinate-based placement. */
 body:not(.editor-on) .scene-frame.video-captions-below{display:grid;grid-template:"media" auto "notes" auto / minmax(0,1fr);aspect-ratio:auto!important;height:auto!important;max-height:none!important}
+/* Fixed-height infrastructure templates also host inherited architecture images.
+   Their more specific important rule must not clip a newly inserted movie. */
+body:not(.editor-on) .eco-story.presentation-canvas .scene-frame.video-captions-below{height:auto!important;min-height:0!important;max-height:none!important}
 body:not(.editor-on) .scene-frame.video-captions-below::before{content:"";display:block;grid-area:media;width:100%;aspect-ratio:16/9}
 body:not(.editor-on) .scene-frame.video-captions-below>:not(.frame-notes){grid-area:media}
 body:not(.editor-on) .scene-frame.video-captions-below>video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}

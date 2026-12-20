@@ -36,6 +36,11 @@ Every released film SHALL have exact hashes, source records, frame-based chapter
 - **THEN** the release verifies the previous record and preserves unrelated fields, objects, captions and positions
 - **AND** modifications to overlays or screen visibility are explicitly listed in the integration plan
 
+#### Scenario: A fixed-height source image becomes a film
+- **WHEN** a source screen inherits a fixed-height image frame and is replaced by a 16:9 movie
+- **THEN** the complete movie and retained captions fit inside the frame in both windows
+- **AND** the inherited image height does not clip the movie subtitles or captions
+
 ### Requirement: Preserve useful context across the block
 The increment SHALL preserve the useful context of current films and other screens of each edited block, with explicit before-to-after coverage.
 
