@@ -2,5 +2,5 @@
 - [x] Complete first local text-only Gemma review.
 - [x] Separate fork selection/focus from navigation and remove summary selection jumps.
 - [x] Pass native, authored, node, multi-path, private form and five-workspace checks.
-- [ ] Validate specification and atomically sync compatible runtime without changing content.
-- [ ] Verify public behavior in all five workspaces and record evidence.
+- [x] Validate specification and atomically sync compatible runtime without changing content.
+- [x] Verify public behavior in all five workspaces and record evidence.
