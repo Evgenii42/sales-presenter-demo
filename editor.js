@@ -304,7 +304,16 @@
       PresenterSlideMeta.render(stageEl,value.fields,isManager&&enabled,editSlideMeta);
       if(isManager){
         const knowledge=document.getElementById('knowledge-card'),proof=document.getElementById('cue-proof');
-        knowledge.hidden=!enabled&&!proof.textContent.trim()&&document.getElementById('cue-sources').hidden;
+        // Optional source details stay at the relevant point of the working story.
+        // The link is manager-only and accepts repository content pages, never executable URLs.
+        let contextLink=document.getElementById('manager-context-link');
+        const contextUrl=value.fields['manager-context-url']||'';
+        const validContext=/^content\/[A-Za-z0-9_./-]+\.html(?:#[A-Za-z0-9_.:-]+)?$/.test(contextUrl)&&!contextUrl.split('/').includes('..');
+        if(validContext){
+          if(!contextLink){contextLink=document.createElement('a');contextLink.id='manager-context-link';contextLink.className='footnote';contextLink.style.display='block';contextLink.style.marginTop='12px';contextLink.target='_blank';contextLink.rel='noopener';proof.after(contextLink);}
+          contextLink.textContent='Материалы к разговору ↗';contextLink.href=contextUrl;
+        }else contextLink?.remove();
+        knowledge.hidden=!enabled&&!proof.textContent.trim()&&document.getElementById('cue-sources').hidden&&!validContext;
         document.getElementById('knowledge-context').textContent=`К слайду «${stageEl.querySelector('h1')?.textContent||''}»`;
       }
       for(const target of imageTools.targets(stageEl)){
