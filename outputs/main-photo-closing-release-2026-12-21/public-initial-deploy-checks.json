@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "name": "Choosing needs during routes stays on source slide",
+      "ok": true
+    },
+    {
+      "name": "Stage eight continues directly into new closing",
+      "ok": true
+    },
+    {
+      "name": "Main stage nine enters closing in both windows",
+      "ok": true
+    },
+    {
+      "name": "Main stage nine shows only closing",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 45000ms exceeded.\n    at C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\tools\\check-main-photo-closing.cjs:17:31"
+  ]
+}

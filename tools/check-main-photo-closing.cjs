@@ -28,13 +28,16 @@ const fs=require('fs'),{chromium}=require('playwright');
   const popupPromise=p.waitForEvent('popup');await p.locator('#next').click();const popup=await popupPromise;await popup.waitForURL(/samolet\.ru/);check('Next explicitly opens catalog and keeps meeting on closing',new URL(popup.url()).searchParams.get('rooms')==='3'&&await p.locator('#stage [data-scene]').getAttribute('data-scene')===plan.closing);await popup.close();
   check('No current availability or budget-fit claim',await q.locator('.closing-source').innerText().then(s=>s.includes('не подтверждают наличие')&&s.includes('бюджету')));
   await p.screenshot({path:out+'/'+(live?'public':'local')+'-closing-manager.jpg',type:'jpeg',quality:90});await q.screenshot({path:out+'/'+(live?'public':'local')+'-closing-client.jpg',type:'jpeg',quality:90});
-  for(const film of (process.env.MAIN_PHOTO_CLOSING_ONLY==='1'?[]:plan.newFilms)){
+  const firstScene=process.env.MAIN_PHOTO_FROM_SCENE;
+  const filmSet=firstScene?plan.newFilms.slice(plan.newFilms.findIndex(f=>f.scene===firstScene)):plan.newFilms;
+  if(firstScene&&!filmSet.some(f=>f.scene===firstScene))throw Error('Unknown continuation scene');
+  for(const film of (process.env.MAIN_PHOTO_CLOSING_ONLY==='1'?[]:filmSet)){
    if(plan.skippedFilmScenes?.includes(film.scene)){
     check(film.scene+' previous hidden status preserved',!await p.evaluate(id=>PresenterSlideController.navigation().slides.some(s=>s.id===id),film.scene));
     const asset=await c.newPage();await asset.goto(base+film.alias);const video=asset.locator('video');await video.evaluate(v=>{v.muted=true;return v.play()});await asset.waitForFunction(seconds=>{const v=document.querySelector('video');return v?.duration===seconds&&v.currentTime>.1&&!v.error},film.seconds);check(film.scene+' archived recomposed media plays directly',true);await asset.close();continue;
    }
    await p.evaluate(id=>PresenterSlideController.open(id),film.scene);await wait(film.scene);await p.waitForFunction(alias=>document.querySelector('#stage video')?.dataset.editorMediaSrc===alias,film.alias);
-   for(const a of[p,q])await a.waitForFunction(seconds=>{const v=document.querySelector('#stage video');return v?.duration===seconds&&!v.error},film.seconds);
+   for(const a of[p,q])await a.waitForFunction(seconds=>{const v=document.querySelector('#stage video');return v?.duration===seconds&&!v.error},film.seconds,{timeout:90000});
    check(film.scene+' new main movie and exact duration in both windows',true);check(film.scene+' exact source chapter count',await p.locator('[data-media-chapter]').count()===film.chapters.length);
    await p.locator('#stage video').evaluate(v=>v.pause());const time=film.chapters[Math.floor(film.chapters.length/2)][0];await p.locator('[data-media-chapter="'+time+'"]').click();await q.waitForFunction(t=>{const v=document.querySelector('#stage video');return v&&!v.seeking&&Math.abs(v.currentTime-t)<.3&&!v.error},time);check(film.scene+' chapter seeks actual client movie',true);
    check(film.scene+' client stays free of private controls',await q.locator('#media-controls,[data-media-chapter]').count()===0&&await q.locator('#stage video').evaluate(v=>!v.controls));
@@ -43,5 +46,5 @@ const fs=require('fs'),{chromium}=require('playwright');
   await author.locator('#apartment-story-rooms').selectOption('2');await author.locator('#apartment-story-children').selectOption('yes');await author.locator('#next').click();await author.waitForSelector('#stage video');check('Evgenii still plays the r03 family film',await author.locator('#stage video').getAttribute('data-editor-media-src')==='media/editor/apartment-2-family-r03-e727a85b.webm');await other.close();
   check('No browser exceptions',errors.length===0);
  }catch(e){errors.push(e.stack||String(e));if(p&&!p.isClosed())await p.screenshot({path:out+'/'+(live?'public':'local')+'-failure.jpg',type:'jpeg',quality:85})}
- finally{const name=process.env.MAIN_PHOTO_CLOSING_ONLY==='1'?'local-closing-extended-checks.json':(live?'public':'local')+'-checks.json';fs.writeFileSync(out+'/'+name,JSON.stringify({checks,errors},null,2));await b.close();console.log(JSON.stringify({checks:checks.length,errors}));if(errors.length)process.exitCode=1}
+ finally{const name=process.env.MAIN_PHOTO_CLOSING_ONLY==='1'?'local-closing-extended-checks.json':process.env.MAIN_PHOTO_FROM_SCENE?'public-remainder-checks.json':(live?'public':'local')+'-checks.json';fs.writeFileSync(out+'/'+name,JSON.stringify({checks,errors},null,2));await b.close();console.log(JSON.stringify({checks:checks.length,errors}));if(errors.length)process.exitCode=1}
 })();

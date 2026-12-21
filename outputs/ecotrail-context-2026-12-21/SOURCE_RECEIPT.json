@@ -1,0 +1,84 @@
+{
+  "checkedAt": "2026-12-21T14:26:58.705533+06:00",
+  "status": "research_complete_no_new_photo_retrieved",
+  "retrievedNewPhotos": 0,
+  "runtimeWrites": false,
+  "videoWrites": false,
+  "gitWrites": false,
+  "frozenPreviousPackUnchanged": true,
+  "candidates": [
+    {
+      "key": "winter-sign",
+      "sourcePage": "https://kvadroom.ru/complex/zk-eko-bunino",
+      "imageUrl": "https://static.kvadroom.ru/images/buildings/59b37e8550cb1592221a06bf0dc32728.webp",
+      "locationEvidence": "Specific EkoBunino project page and image-search description showing white/orange building and sign ЭКОТРОПА К МЕТРО in winter.",
+      "visualStatus": "Image-search description only; full-resolution original not obtained, not independently pixel-reviewed.",
+      "retrievalStatus": "urllib SSL handshake timeout; ordinaryChrome20s navigationtimeout; curl18s connectiontimeout, HTTP000,0bytes",
+      "file": null,
+      "sha256": null,
+      "credit": "Источник: Квадрум, страница ЖК Эко Бунино. Автор фото не указан; не заявлять CCлицензию.",
+      "potentialUse": "If actually retrieved and visually accepted, real directional sign context, not proof of entire trail surface or duration."
+    },
+    {
+      "key": "independent-portal",
+      "sourcePage": "https://eco-bunino.ru/%D1%8D%D0%BA%D0%BE-%D1%82%D1%80%D0%BE%D0%BF%D0%B0/",
+      "imageUrl": "https://eco-bunino.ru/wp-content/uploads/2026/07/SYketSiveYo9I_PefurQC04VAxhsdX2wl4VGK3kftkTqqpuDxHXYBEb3KdEqJFNmHN2I2j8tqA3PYdbYIe71F2MJ5xZVjA883WSg8vqlmnv-NZKUib0dQ-1024x512.jpg",
+      "locationEvidence": "Independent community portal article titled Эко-тропа; text names ЖК Эко Бунино and Новомосковская. Footer explicitly denies official УК/developerstatus.",
+      "visualStatus": "Not obtained or pixel-reviewed; cannot certify pictured place.",
+      "retrievalStatus": "urllib SSL handshake timeout; ordinaryChrome20s navigationtimeout",
+      "file": null,
+      "sha256": null,
+      "credit": "Источник: независимый портал Эко-Бунино, eco-bunino.ru; автор фотографии не указан.",
+      "doNotRepeat": [
+        "Any-weather guarantee",
+        "Wooden surface for whole route",
+        "20–25 minutes for every building",
+        "Scooter timings"
+      ]
+    },
+    {
+      "key": "broker-map-caption",
+      "sourcePage": "https://www.dvaugla.ru/samolet/eko-bunino?map=1",
+      "imageUrl": "https://m.samolet.ru/infra_gp/image/Vector_2_fdGpARK.svg",
+      "locationEvidence": "Text caption Экотропа до м.Новомосковская under project infrastructure.",
+      "status": "Rejected as photo: linked item is Vector_2.svg map/icon, not a photograph. Do not fetch/render as realtrailpicture."
+    }
+  ],
+  "existingRepoAudit": {
+    "manifest": "content/brand-2026-12-01/manifest.json",
+    "manifestSha256": "38cd7d42c600391278a9e764254fdaf1a5f54010b537e20e0e745ef4d7735c42",
+    "count": 50,
+    "contactSheets": [
+      "repo-board-0.jpg",
+      "repo-board-1.jpg",
+      "repo-board-2.jpg"
+    ],
+    "visuallyInspected": true,
+    "conclusion": "50 candidates show real facades, forest canopies, courtyards, road and neighborhood. None establishes a close real footpath/boardwalk through forest to metro.",
+    "misleadingFilename": {
+      "path": "media/brand/photo-36380eb4e973ec004fe9.webp",
+      "sha256": "d1000fedb5441ff468cd78a46c5410ce99ed96537a18dc7f63492b204b640f19",
+      "sourceDescription": "Фасад дома, березовый лес и дорога-экотропа — для презентации проекта и маршрутов",
+      "actualPixels": "Aerial/upperfloor facade, birch forest and asphalt MOTOR ROAD with cars and sidewalk. No wooden boardwalk, no visible metro footpath throughforest.",
+      "disposition": "Can establish houses beside forest only. Do not use as proof/photo of ecotrail surface."
+    }
+  },
+  "rejectedSearchMatches": [
+    "Letova Trail eco-park",
+    "Malinovaya Gora/Toksovo",
+    "Burnakovskaya lowland/NizhnyNovgorod",
+    "SimbirskieRodniki/Ulyanovsk",
+    "generic timber decking stock",
+    "RigaHills"
+  ],
+  "releaseRecommendation": "No new montage now. Keep current accepted package frozen. A future focused addition can use the exact winter sign only after actual retrieval and visualinspection, or a separately confirmed real trail photo. Do not substitute generic park photo or inferredwoodenboardwalk. Anytravel time must be measured from chosen building, not asserted from these photos.",
+  "boundedFinalAttempt": {
+    "source": "https://yandex.com/maps/org/eko_bunino/192758301973/photos/",
+    "method": "Single ordinary Chrome page navigation, no modified fingerprint/auth/challenge action",
+    "httpStatus": 429,
+    "body": "limited",
+    "images": 0,
+    "disposition": "Stopped without retry or rate-limit bypass. No photograph obtained.",
+    "note": "Review wording about asphalt is a UGC hint only, not a basis for a universal surface claim."
+  }
+}

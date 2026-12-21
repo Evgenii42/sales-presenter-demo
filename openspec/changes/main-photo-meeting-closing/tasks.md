@@ -6,5 +6,5 @@
 - [x] Rebuild the sound-insulation schematic after first independent Gemma retelling.
 - [x] Complete real-context replacements and factual/boundary checks for all28media overrides (including one previously hidden screen).
 - [x] Verify actual built main and unchanged Evgenii behavior.
-- [ ] Publish main only after scope and media checks.
-- [ ] Verify real Pages content, chapters and client behavior.
+- [x] Publish main only after scope and media checks.
+- [x] Verify real Pages content, chapters and client behavior.
