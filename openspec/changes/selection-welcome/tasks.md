@@ -5,4 +5,4 @@
 - [x] Verify hidden welcome fallback and other workspaces.
 - [x] Publish main and verify actual public rendering and files.
 
-- [ ] Connect the approved movie in Evgenii without replacing previous author records.
+- [x] Connect the approved movie in Evgenii without replacing previous author records.
