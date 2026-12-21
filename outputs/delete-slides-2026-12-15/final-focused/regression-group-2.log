@@ -1,0 +1,60 @@
+RUN tests/route-graph.cjs
+{"passed":24,"errors":[]}
+RUN tests/delete-everywhere.cjs
+Can delete P01 true
+Frame removed P01 true
+Undo restores P01 true
+Can delete P02 true
+Frame removed P02 true
+Undo restores P02 true
+Can delete U01 true
+Frame removed U01 true
+Undo restores U01 true
+Can delete U05 true
+Frame removed U05 true
+Undo restores U05 true
+Can delete U07 true
+Frame removed U07 true
+Undo restores U07 true
+Can delete B06 true
+Frame removed B06 true
+Undo restores B06 true
+Can delete B07 true
+Frame removed B07 true
+Undo restores B07 true
+Can delete U15 true
+Frame removed U15 true
+Undo restores U15 true
+Can delete B09 true
+Frame removed B09 true
+Undo restores B09 true
+Can delete U12 true
+Frame removed U12 true
+Undo restores U12 true
+Can delete T02.1 true
+Frame removed T02.1 true
+Undo restores T02.1 true
+Can delete T02.6 true
+Frame removed T02.6 true
+Undo restores T02.6 true
+Can delete E01.1 true
+Frame removed E01.1 true
+Undo restores E01.1 true
+Can delete E01.11 true
+Frame removed E01.11 true
+Undo restores E01.11 true
+Can delete U07R true
+Frame removed U07R true
+Undo restores U07R true
+Can delete S61.1 true
+Frame removed S61.1 true
+Undo restores S61.1 true
+Can delete S104.1 true
+Frame removed S104.1 true
+Undo restores S104.1 true
+Next bypasses deleted branch detail true
+Deletion survives reload true
+Deleted merge keeps stage continuation true
+Deleted gate preserves a selected branch on stage entry true
+Deleted unselected gate still offers logical branch choices true
+No runtime errors true

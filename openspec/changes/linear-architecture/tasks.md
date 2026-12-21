@@ -1,0 +1,6 @@
+- [x] Inspect all five documents and preserve authored records.
+- [x] Obtain first local Gemma review and document source limitations.
+- [x] Build the sequential story and slow presets.
+- [x] Verify actual navigation and media playback.
+- [x] Publish the first increment and verify Pages.
+- [x] Start three separate video sequences with source-linked storyboards.

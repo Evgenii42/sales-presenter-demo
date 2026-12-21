@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "complete-file request held",
+      "ok": true
+    },
+    {
+      "name": "no full-load confirmation yet",
+      "ok": true
+    },
+    {
+      "name": "manual play streams before complete download",
+      "ok": true
+    },
+    {
+      "name": "pause prevents later automatic restart",
+      "ok": true
+    },
+    {
+      "name": "detached 1.39 client footer absent",
+      "ok": true
+    },
+    {
+      "name": "manager proof retained",
+      "ok": true
+    },
+    {
+      "name": "leaving before timer prevents stale playback",
+      "ok": true
+    }
+  ]
+}

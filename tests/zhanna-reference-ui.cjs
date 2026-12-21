@@ -14,7 +14,8 @@ const out=path.resolve(process.env.REFERENCE_RESULT_DIR||'test-results/zhanna-re
  check('Opening uses the common author text for every client',await p.locator('.company-intro').innerText()===openingSource.find(c=>c.id==='3U-olvYXrnjAg9Qvoc7M-9').text);
  check('Opening has company first and three meeting steps',await p.locator('.company-evidence article').count()===4&&(await p.locator('.company-evidence h2').allTextContents()).join('|')===copy.companyCards.map(c=>c.title).join('|'));
  check('No extra hero duplicates the opening cards',await p.locator('#stage .scene-frame').count()===0);
- check('Left column has only cue, conditional knowledge and needs cards',await p.locator('.tools-fields').evaluate(el=>Array.from(el.children).map(e=>e.id||e.className).join('|')==='cue-card|knowledge-card|needs-card'));
+ check('Opening retains cue, conditional knowledge and needs cards',await p.locator('.tools-fields').evaluate(el=>Array.from(el.children).filter(e=>e.id!=='media-controls').map(e=>e.id||e.className).join('|')==='cue-card|knowledge-card|needs-card'));
+ check('Video controls remain hidden on the non-video opening',await p.locator('#media-controls').isHidden());
  check('No empty knowledge card at introduction',await p.locator('#knowledge-card').isHidden());
  check('Scene list is collapsed in header',!await p.locator('#scene-menu').evaluate(el=>el.open));
  await p.locator('#editor-entry').click();await p.getByRole('textbox',{name:'Код редактирования'}).fill('8378');await p.keyboard.press('Enter');
@@ -32,8 +33,8 @@ const out=path.resolve(process.env.REFERENCE_RESULT_DIR||'test-results/zhanna-re
  await p.locator('#knowledge-card>summary').focus();await p.keyboard.press('Enter');check('Knowledge reopens by keyboard',await p.locator('#knowledge-card').evaluate(el=>el.open));
  await p.locator('#chapters [data-story-stage="4"]').click();await p.waitForSelector('[data-scene=U05]');
  await p.locator('#chapters [data-story-stage="2"]').click();await p.waitForSelector('[data-scene=P02]');
- await p.locator('#quick-purpose').selectOption('self');await p.locator('#quick-children-row .segmented button[data-value="yes"]').click();await p.locator('#quick-topic').selectOption('school');
- check('Compact needs outside the overview update authoritative fields without changing scene',await p.locator('#lead-purpose').inputValue()==='self'&&await p.locator('#lead-children').inputValue()==='yes'&&await p.locator('#lead-topic').inputValue()==='school'&&await p.locator('#stage [data-scene]').getAttribute('data-scene')==='P02');
+ await p.locator('#all-needs').click();await p.locator('#needs-purpose').selectOption('self');await p.locator('#needs-children').selectOption('yes');await p.locator('#needs-topic').selectOption('school');await p.locator('#needs-form button[type=submit]').click();
+ check('The private Needs menu updates authoritative fields without changing scene',await p.locator('#lead-purpose').inputValue()==='self'&&await p.locator('#lead-children').inputValue()==='yes'&&await p.locator('#lead-topic').inputValue()==='school'&&await p.locator('#stage [data-scene]').getAttribute('data-scene')==='P02');
  await p.locator('#all-needs').click();await p.locator('#needs-dialog[open]').waitFor();await p.locator('#needs-form button[type=submit]').click();await p.locator('#needs-dialog').waitFor({state:'hidden'});check('Complete needs keep the previous scene',await p.locator('[data-scene=P02]').isVisible());
  await p.locator('#chapters [data-story-stage="7"]').click();await p.waitForSelector('[data-scene=B07]');const privateProof=await p.locator('#cue-proof').innerText();
  const client=await ctx.newPage();await client.goto(new URL(await p.locator('#client-link').getAttribute('href'),p.url()).href);await client.waitForSelector('[data-scene=B07]');

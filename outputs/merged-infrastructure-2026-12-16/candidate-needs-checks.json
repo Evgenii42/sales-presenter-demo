@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Shop need infers only the services story",
+    "ok": true
+  },
+  {
+    "name": "Inferred story is reflected in the main needs form",
+    "ok": true
+  },
+  {
+    "name": "Shopping does not invent remote-work need",
+    "ok": true
+  },
+  {
+    "name": "Saving unrelated needs preserves the inferred story",
+    "ok": true
+  },
+  {
+    "name": "Explicit override wins over shop inference",
+    "ok": true
+  },
+  {
+    "name": "Explicit override survives reload",
+    "ok": true
+  },
+  {
+    "name": "Explicit empty overrides known topics after reload",
+    "ok": true
+  },
+  {
+    "name": "Entry still has authored copy",
+    "ok": true
+  },
+  {
+    "name": "Knowledge reference uses the visible slide title",
+    "ok": true
+  },
+  {
+    "name": "Authored question does not repeat the native heading",
+    "ok": true
+  },
+  {
+    "name": "Infrastructure map remains available",
+    "ok": true
+  },
+  {
+    "name": "Knowledge heading follows an actual editor text change",
+    "ok": true
+  }
+]

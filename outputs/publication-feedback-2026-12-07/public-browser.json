@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "name": "Public workspace final",
+      "ok": true,
+      "data": {
+        "version": "0.28.4",
+        "valid": true,
+        "ref": "main",
+        "id": "final"
+      }
+    },
+    {
+      "name": "Public workspace evgeniiz",
+      "ok": true,
+      "data": {
+        "version": "0.28.4",
+        "valid": true,
+        "ref": "codex/edit/evgeniiz",
+        "id": "evgeniiz"
+      }
+    },
+    {
+      "name": "Public workspace nikitas",
+      "ok": true,
+      "data": {
+        "version": "0.28.4",
+        "valid": true,
+        "ref": "codex/edit/nikitas",
+        "id": "nikitas"
+      }
+    },
+    {
+      "name": "Public workspace marial",
+      "ok": true,
+      "data": {
+        "version": "0.28.4",
+        "valid": true,
+        "ref": "codex/edit/marial",
+        "id": "marial"
+      }
+    },
+    {
+      "name": "Public management and registration form",
+      "ok": true
+    },
+    {
+      "name": "Public token popup opens before sending and can be canceled",
+      "ok": true
+    },
+    {
+      "name": "Public publication progress module loads without sending until confirmation",
+      "ok": true
+    },
+    {
+      "name": "Public read-only comparison loads immutable author snapshots",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

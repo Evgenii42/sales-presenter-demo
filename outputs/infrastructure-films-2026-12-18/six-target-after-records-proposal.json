@@ -1,0 +1,719 @@
+{
+  "status": "PROPOSAL_ONLY_NOT_APPLIED",
+  "baseRevision": "a19a39b9-53d5-43bb-97de-4e1e6d22c40e",
+  "beforeDocumentSha256": "02b97aef4873c66897339d308f045e1c97ea0b11c5dde670631b8967bcff091c",
+  "changedKeys": [
+    "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+    "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+    "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+    "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+    "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+    "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]"
+  ],
+  "records": [
+    {
+      "id": "E02.1",
+      "key": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "before": {
+        "fields": {
+          "intro": "",
+          "title": "Природа с разным характером",
+          "slide-meta-title": "",
+          "slide-meta-location": "",
+          "slide-meta-order": "a05bfb9b-3b28-451a-90c3-b61b1dcb0466,e16ce632-2580-4142-9354-54a5e8e4cddb,68a396dd-03c9-4912-bc6f-3b7da4a02133",
+          "slide-meta-a05bfb9b-3b28-451a-90c3-b61b1dcb0466-icon": "park",
+          "slide-meta-a05bfb9b-3b28-451a-90c3-b61b1dcb0466-text": "Лес с экотропами - на границе квартала",
+          "slide-meta-a05bfb9b-3b28-451a-90c3-b61b1dcb0466-detail": "",
+          "slide-meta-e16ce632-2580-4142-9354-54a5e8e4cddb-icon": "park",
+          "slide-meta-e16ce632-2580-4142-9354-54a5e8e4cddb-text": "Ландшафтный парк «Южное Бутово»",
+          "slide-meta-e16ce632-2580-4142-9354-54a5e8e4cddb-detail": "10 минут на авто",
+          "slide-meta-68a396dd-03c9-4912-bc6f-3b7da4a02133-icon": "none",
+          "slide-meta-68a396dd-03c9-4912-bc6f-3b7da4a02133-text": "Валуевский, Бутовский лесопарк",
+          "slide-meta-68a396dd-03c9-4912-bc6f-3b7da4a02133-detail": "20 минут на авто",
+          "manager-cue": "«Прогулка или легкая пробежка может начаться у границы квартала. После дня за экраном здесь можно сменить обстановку, пройти свой круг и вернуться домой.»",
+          "manager-cue-action": "Сегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+          "manager-cue-proof": "• Лес с экотропами - на границе квартала\n• Ландшафтный парк «Южное Бутово»\n• Валуевский, Бутовский лесопарк\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+          "context": ""
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/565c2c54-3a24-4054-8fad-95432f00cf7d.webp",
+            "fit": "cover"
+          }
+        },
+        "positions": {
+          "caption:461c7efd-b245-42ce-94c2-4d3f4c986ffd": {
+            "x": 58.80018117311469,
+            "y": 90.0505310774746
+          },
+          "caption:4c63a747-64cf-4c39-a856-3f778afed8ca": {
+            "x": 21.51033059713037,
+            "y": 89.97081715972948
+          }
+        },
+        "captions": [
+          {
+            "id": "461c7efd-b245-42ce-94c2-4d3f4c986ffd",
+            "text": "Больше движения — сразу за порогом\n"
+          },
+          {
+            "id": "4c63a747-64cf-4c39-a856-3f778afed8ca",
+            "text": "Лес для пробежек. Парки — для новых маршрутов"
+          }
+        ]
+      },
+      "beforeSha256": "a5498386375117d7f1333ef210316b83b05f3a0bcca40f8395bba467e3301722",
+      "after": {
+        "fields": {
+          "intro": "",
+          "title": "Прогулка, которая начинается у дома",
+          "manager-cue": "",
+          "manager-cue-action": "«Прогулка или легкая пробежка может начаться у границы квартала. После дня за экраном здесь можно сменить обстановку, пройти свой круг и вернуться домой.»\n\nСегодня — пробежка в лесу у дома, завтра — прогулка по ландшафтному парку «Южное Бутово», а в следующий раз — лесные маршруты Валуевского, Ульяновского или Бутовского лесопарка. Меняйте декорации, сохраняя любимую привычку быть в движении.",
+          "manager-cue-proof": "Сценарий sport-walks, 18 с. Источники и роли фотографий: content/meeting-2026-12-16/infrastructure-stories/story-plan.json. Подтвержденные источники: content/brand-2026-12-01/sources/knowledge-base.md:363-393; content/brand-2026-12-01/public.json: S62.1, S63.1, S65.1. Не закреплять минуты от всех корпусов, расписание, доступность или цены без проверки. Иллюстрация занятия не подтверждает интерьер названного учреждения.",
+          "context": "",
+          "manager-cue-title": "Прогулка, которая начинается у дома",
+          "manager-archive-infrastructure-stories": "Полная исходная запись, тексты и позиции сохранены: outputs/infrastructure-films-2026-12-18/six-target-after-records-proposal.json; перед применением существует отдельный before-story-apply.json."
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/3186987a-5924-5fed-924d-ce4890cc752a.webm",
+            "kind": "video",
+            "fit": "contain",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "positions": {},
+        "captions": []
+      },
+      "managerCopyStatus": "PARENT_REPLACE_WITH_FINAL_MANAGER_COPY_BEFORE_APPLY",
+      "preservation": "Full original record retained here and in before-story-apply snapshot, never discarded."
+    },
+    {
+      "id": "E02.3",
+      "key": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+      "before": {
+        "fields": {
+          "intro": "",
+          "title": "Спорт в личном расписании",
+          "slide-meta-title": "",
+          "slide-meta-location": "",
+          "slide-meta-order": "cbca64b0-5a1f-4390-a0af-5b84b2ba72db",
+          "slide-meta-cbca64b0-5a1f-4390-a0af-5b84b2ba72db-icon": "sport",
+          "slide-meta-cbca64b0-5a1f-4390-a0af-5b84b2ba72db-text": "Фитнес-клубы и спортзалы на территории",
+          "slide-meta-cbca64b0-5a1f-4390-a0af-5b84b2ba72db-detail": "",
+          "manager-cue": "«Силовая тренировка, занятие с тренером или короткая активность рядом с домом. Подберем формат, который помещается в вашу неделю и не требует каждый раз менять весь день.»",
+          "manager-cue-action": "Утром — начать день с движения, вечером — переключиться после работы. Фитнес в квартале помогает выбрать занятия под свои цели, настроение и ритм жизни.\n\nНа территории квартала можно:\n– Забронировать Stop For Fit только для себя — тренироваться без посторонних и очередей к тренажерам.\n– Выбирать аэройогу, пилатес, хатха-йогу, растяжку, силовые занятия, МФР и танцы на каблуках в «На Спорте» — развивать силу, гибкость и пластику рядом с домом.\n– Осваивать тренажеры с персональным тренером в XFIT Point — заниматься с поддержкой и вниманием к технике.",
+          "manager-cue-proof": "• Фитнес-клубы и спортзалы на территории\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+          "context": ""
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/9d2b9363-d970-438a-8ff0-51e710756f5f.webp",
+            "fit": "cover"
+          }
+        },
+        "positions": {
+          "caption:b24a1acf-58e2-4c88-a2a2-7c825d29305e": {
+            "x": 15.029246667268978,
+            "y": 90.58926430980264
+          },
+          "caption:4078fb38-f2f6-4e84-aacc-0456bd608c02": {
+            "x": 43.99756876348173,
+            "y": 90.5881049927232
+          },
+          "caption:058755cf-8b68-4fd3-b231-53e273573afc": {
+            "x": 75.05766096931876,
+            "y": 90.37007057342721
+          }
+        },
+        "captions": [
+          {
+            "id": "b24a1acf-58e2-4c88-a2a2-7c825d29305e",
+            "text": "Под настроение — свое занятие\n"
+          },
+          {
+            "id": "4078fb38-f2f6-4e84-aacc-0456bd608c02",
+            "text": "От аэройоги до танцев на каблуках\n"
+          },
+          {
+            "id": "058755cf-8b68-4fd3-b231-53e273573afc",
+            "text": "На тренажеры — с личным тренером"
+          }
+        ]
+      },
+      "beforeSha256": "7fedfc198db07efce26716162fad8ad9b35e42f87b4a266d26fed1b51f1b7b8c",
+      "after": {
+        "fields": {
+          "intro": "",
+          "title": "Тренировка и встречи после работы",
+          "manager-cue": "",
+          "manager-cue-action": "«Силовая тренировка, занятие с тренером или короткая активность рядом с домом. Подберем формат, который помещается в вашу неделю и не требует каждый раз менять весь день.»\n\nУтром — начать день с движения, вечером — переключиться после работы. Фитнес в квартале помогает выбрать занятия под свои цели, настроение и ритм жизни.\n\nНа территории квартала можно:\n– Забронировать Stop For Fit только для себя — тренироваться без посторонних и очередей к тренажерам.\n– Выбирать аэройогу, пилатес, хатха-йогу, растяжку, силовые занятия, МФР и танцы на каблуках в «На Спорте» — развивать силу, гибкость и пластику рядом с домом.\n– Осваивать тренажеры с персональным тренером в XFIT Point — заниматься с поддержкой и вниманием к технике.",
+          "manager-cue-proof": "Сценарий sport-training, 20 с. Источники и роли фотографий: content/meeting-2026-12-16/infrastructure-stories/story-plan.json. Подтвержденные источники: https://www.xfit.ru/club/moskva/xfit-point-eko-bunino/; content/brand-2026-12-01/public.json: S62.1, S63.1, S65.1; https://matterhornfs.ru/mass-skating/; content/brand-2026-12-01/sources/knowledge-base.md:363-393. Не закреплять минуты от всех корпусов, расписание, доступность или цены без проверки. Иллюстрация занятия не подтверждает интерьер названного учреждения.",
+          "context": "",
+          "manager-cue-title": "Тренировка и встречи после работы",
+          "manager-archive-infrastructure-stories": "Полная исходная запись, тексты и позиции сохранены: outputs/infrastructure-films-2026-12-18/six-target-after-records-proposal.json; перед применением существует отдельный before-story-apply.json."
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/d2bf5936-845c-5c6d-83d0-2b7eb8e6b33e.webm",
+            "kind": "video",
+            "fit": "contain",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "positions": {},
+        "captions": []
+      },
+      "managerCopyStatus": "PARENT_REPLACE_WITH_FINAL_MANAGER_COPY_BEFORE_APPLY",
+      "preservation": "Full original record retained here and in before-story-apply snapshot, never discarded."
+    },
+    {
+      "id": "E03.1",
+      "key": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "before": {
+        "fields": {
+          "intro": "",
+          "title": "Между созвоном и обедом",
+          "slide-meta-title": "",
+          "slide-meta-location": "",
+          "slide-meta-order": "ce708036-85a9-4690-9068-9b752c517c30",
+          "slide-meta-ce708036-85a9-4690-9068-9b752c517c30-icon": "bolt",
+          "slide-meta-ce708036-85a9-4690-9068-9b752c517c30-text": "За покупками – на первый этаж",
+          "slide-meta-ce708036-85a9-4690-9068-9b752c517c30-detail": "",
+          "manager-cue": "«Между рабочими задачами иногда нужно купить продукты или бытовые мелочи. Магазины на первых этажах позволяют соединить короткий выход из дома с привычными делами.»",
+          "manager-cue-action": "Проверить список продуктов, выйти за нужным и вернуться к своим делам. Магазины и кафе уже работают на первых этажах домов — повседневные покупки легко совместить с небольшим перерывом, оставив вечер свободным от бытовых задач.\n\n– Начинать утро с кофе и завтрака в «Здрасте» \n– Выбирать готовые блюда на обед во «ВкусВилле» \n– Покупать продукты между рабочими задачами в «Магните», «Пятерочке» и «Дикси» \n– Брать роллы для ужина с друзьями в «Суши Wok» \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль»",
+          "manager-cue-proof": "• За покупками – на первый этаж\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+          "context": ""
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/46b280e8-c3d5-4a53-b0d4-8e92e7f80623.webp",
+            "fit": "cover"
+          }
+        },
+        "positions": {
+          "caption:9692c78c-4d7e-48be-9a10-cc62753c1b4e": {
+            "x": 11.284877015282056,
+            "y": 89.18191874162862
+          },
+          "caption:71926d21-b1f9-4a7c-bbf6-801c8ba20d11": {
+            "x": 33.38360701380061,
+            "y": 89.10902523480922
+          },
+          "caption:841f1e69-9a10-4c0c-8140-31af5b477757": {
+            "x": 75.12212934765381,
+            "y": 87.77335969516005
+          },
+          "caption:c5b378b6-2f3a-4a4f-ba1f-3a847bb0600a": {
+            "x": 54.74803517699378,
+            "y": 88.43772716581003
+          }
+        },
+        "captions": [
+          {
+            "id": "9692c78c-4d7e-48be-9a10-cc62753c1b4e",
+            "text": "Покупать продукты \nв перерыве"
+          },
+          {
+            "id": "71926d21-b1f9-4a7c-bbf6-801c8ba20d11",
+            "text": "Решать бытовые вопросы \nв моменте"
+          },
+          {
+            "id": "841f1e69-9a10-4c0c-8140-31af5b477757",
+            "text": "Выбирать готовый обед \nвместо хлопот у плиты"
+          },
+          {
+            "id": "c5b378b6-2f3a-4a4f-ba1f-3a847bb0600a",
+            "text": "Не ломать голову \nнад меню "
+          }
+        ]
+      },
+      "beforeSha256": "0e1ccb7ad147a53c081e6c57833893dbbbb65a2bdeca82ab9b54b7d3b9914036",
+      "after": {
+        "fields": {
+          "intro": "",
+          "title": "Кофе и покупки между делами",
+          "manager-cue": "",
+          "manager-cue-action": "«Между рабочими задачами иногда нужно купить продукты или бытовые мелочи. Магазины на первых этажах позволяют соединить короткий выход из дома с привычными делами.»\n\nПроверить список продуктов, выйти за нужным и вернуться к своим делам. Магазины и кафе уже работают на первых этажах домов — повседневные покупки легко совместить с небольшим перерывом, оставив вечер свободным от бытовых задач.\n\n– Начинать утро с кофе и завтрака в «Здрасте» \n– Выбирать готовые блюда на обед во «ВкусВилле» \n– Покупать продукты между рабочими задачами в «Магните», «Пятерочке» и «Дикси» \n– Брать роллы для ужина с друзьями в «Суши Wok» \n– Находить все для ухода и чистоты в «Улыбке радуги» \n– Подбирать напитки к домашнему ужину в «ВинЛаб», «Красное&Белое» и «Бристоль»",
+          "manager-cue-proof": "Сценарий shops-daily, 18 с. Источники и роли фотографий: content/meeting-2026-12-16/infrastructure-stories/story-plan.json. Подтвержденные источники: content/brand-2026-12-01/sources/knowledge-base.md:363-393. Не закреплять минуты от всех корпусов, расписание, доступность или цены без проверки. Иллюстрация занятия не подтверждает интерьер названного учреждения.",
+          "context": "",
+          "manager-cue-title": "Кофе и покупки между делами",
+          "manager-archive-infrastructure-stories": "Полная исходная запись, тексты и позиции сохранены: outputs/infrastructure-films-2026-12-18/six-target-after-records-proposal.json; перед применением существует отдельный before-story-apply.json."
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/294f4e3a-d52b-5e9b-ab49-fded7d0383fa.webm",
+            "kind": "video",
+            "fit": "contain",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "positions": {},
+        "captions": []
+      },
+      "managerCopyStatus": "PARENT_REPLACE_WITH_FINAL_MANAGER_COPY_BEFORE_APPLY",
+      "preservation": "Full original record retained here and in before-story-apply snapshot, never discarded."
+    },
+    {
+      "id": "E03.2",
+      "key": "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+      "before": {
+        "fields": {
+          "intro": "",
+          "title": "Шопинг в своем ритме",
+          "slide-meta-title": "",
+          "slide-meta-location": "",
+          "slide-meta-order": "312c4df7-1ff3-48d5-958b-c0502ee64a13",
+          "slide-meta-312c4df7-1ff3-48d5-958b-c0502ee64a13-icon": "star",
+          "slide-meta-312c4df7-1ff3-48d5-958b-c0502ee64a13-text": "Шопинг, кино и ужин — рядом с домом",
+          "slide-meta-312c4df7-1ff3-48d5-958b-c0502ee64a13-detail": "",
+          "manager-cue": "«Повседневное можно покупать у дома, а для крупного выбора выделить отдельный выезд. Посмотрим торговые центры в окружении и путь к тому, который вам подходит.»",
+          "manager-cue-action": "Поехать за обновлением гардероба, выбрать товары для дома и сделать паузу на обед. Торговые центры в соседних районах позволяют совместить полезные покупки с приятным досугом, не тратя много времени на дорогу.\n– Обедать в «Восточной чайхане» после покупок в ТЦ «Подсолнух».\n– Смотреть кино после шопинга в МЕГЕ «Теплый Стан».\n– Делать паузу на кофе в «Шоколаднице» между покупками.",
+          "manager-cue-proof": "• Шопинг, кино и ужин — рядом с домом\n\nВремя пути, режим работы, стоимость и условия посещения уточняйте для выбранного объекта.",
+          "context": ""
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/2c40c555-c1f7-4f2a-8373-d8489817fd0d.webp",
+            "fit": "cover"
+          }
+        },
+        "positions": {
+          "caption:4f764b96-dff0-4a96-8670-f68369faa650": {
+            "x": 14.495228672666084,
+            "y": 89.05923993853634
+          },
+          "caption:98ef2a32-2cd1-4a91-ae11-5bd41f2175e0": {
+            "x": 39.2809972959728,
+            "y": 88.744236952467
+          },
+          "caption:ac6432f6-a6b0-4c25-b675-a151554cf5c7": {
+            "x": 61.01091421307151,
+            "y": 88.65439609687782
+          }
+        },
+        "captions": [
+          {
+            "id": "4f764b96-dff0-4a96-8670-f68369faa650",
+            "text": "За покупками — с приятным \nпродолжением"
+          },
+          {
+            "id": "98ef2a32-2cd1-4a91-ae11-5bd41f2175e0",
+            "text": "Пройтись по магазинам \nи сделать паузу на кофе"
+          },
+          {
+            "id": "ac6432f6-a6b0-4c25-b675-a151554cf5c7",
+            "text": "Обновить гардероб \nи сменить обстановку"
+          }
+        ]
+      },
+      "beforeSha256": "280d35de53ea7c54c0f163c1cb69fbd57e5843ada4db36db6234aeb946856f3f",
+      "after": {
+        "fields": {
+          "intro": "",
+          "title": "Покупки в своем ритме",
+          "manager-cue": "",
+          "manager-cue-action": "«Повседневное можно покупать у дома, а для крупного выбора выделить отдельный выезд. Посмотрим торговые центры в окружении и путь к тому, который вам подходит.»\n\nПоехать за обновлением гардероба, выбрать товары для дома и сделать паузу на обед. Торговые центры в соседних районах позволяют совместить полезные покупки с приятным досугом, не тратя много времени на дорогу.\n– Обедать в «Восточной чайхане» после покупок в ТЦ «Подсолнух».\n– Смотреть кино после шопинга в МЕГЕ «Теплый Стан».\n– Делать паузу на кофе в «Шоколаднице» между покупками.",
+          "manager-cue-proof": "Сценарий shops-weekend, 18 с. Источники и роли фотографий: content/meeting-2026-12-16/infrastructure-stories/story-plan.json. Подтвержденные источники: content/brand-2026-12-01/sources/knowledge-base.md:363-393; https://stockmann.ru/shops/moskva/mega-tyeplyy-stan/. Не закреплять минуты от всех корпусов, расписание, доступность или цены без проверки. Иллюстрация занятия не подтверждает интерьер названного учреждения.",
+          "context": "",
+          "manager-cue-title": "Покупки в своем ритме",
+          "manager-archive-infrastructure-stories": "Полная исходная запись, тексты и позиции сохранены: outputs/infrastructure-films-2026-12-18/six-target-after-records-proposal.json; перед применением существует отдельный before-story-apply.json."
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/4e36e944-6913-559c-9a56-ee990d1dee71.webm",
+            "kind": "video",
+            "fit": "contain",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "positions": {},
+        "captions": []
+      },
+      "managerCopyStatus": "PARENT_REPLACE_WITH_FINAL_MANAGER_COPY_BEFORE_APPLY",
+      "preservation": "Full original record retained here and in before-story-apply snapshot, never discarded."
+    },
+    {
+      "id": "E04.1",
+      "key": "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+      "before": {
+        "fields": {
+          "intro": "",
+          "title": "Забота о здоровье начинается у дома",
+          "slide-meta-title": "",
+          "slide-meta-location": "",
+          "slide-meta-order": "729bc8d1-ad82-4185-9ba4-6b9a2ce7c349,76f3d4cb-007e-4418-82bb-4b593610810f",
+          "slide-meta-729bc8d1-ad82-4185-9ba4-6b9a2ce7c349-icon": "clinic",
+          "slide-meta-729bc8d1-ad82-4185-9ba4-6b9a2ce7c349-text": "Стоматология — в своем квартале",
+          "slide-meta-729bc8d1-ad82-4185-9ba4-6b9a2ce7c349-detail": "",
+          "slide-meta-76f3d4cb-007e-4418-82bb-4b593610810f-icon": "pharmacy",
+          "slide-meta-76f3d4cb-007e-4418-82bb-4b593610810f-text": "Аптеки — на первых этажах",
+          "slide-meta-76f3d4cb-007e-4418-82bb-4b593610810f-detail": "",
+          "manager-cue": "«Зайти в аптеку по пути домой или подобрать место для привычной услуги. Важно знать, куда обратиться рядом, и какие вопросы лучше заранее решить с нужной организацией.»",
+          "manager-cue-action": "Запланировать визит к стоматологу или зайти в аптеку на первом этаже дома можно, не покидая «Эко Бунино». По мере развития квартала выбор сервисов для здоровья будет расширяться.",
+          "manager-cue-proof": "• Стоматология — в своем квартале\n• Аптеки — на первых этажах\n\nСостав специалистов, порядок обращения, прикрепление и расписание проверяются в выбранном учреждении.",
+          "context": ""
+        },
+        "objects": [],
+        "images": {},
+        "positions": {
+          "caption:1b0c6207-783d-4775-bee4-677b58e24f08": {
+            "x": 18.032829808960752,
+            "y": 91.22947407760117
+          },
+          "caption:71a84654-4b89-4261-89bd-161400c45980": {
+            "x": 48.217191567107406,
+            "y": 90.9879242944185
+          }
+        },
+        "captions": [
+          {
+            "id": "1b0c6207-783d-4775-bee4-677b58e24f08",
+            "text": "К стоматологу — без выезда из квартала\n"
+          },
+          {
+            "id": "71a84654-4b89-4261-89bd-161400c45980",
+            "text": "За лекарством — в тапочках\n"
+          }
+        ]
+      },
+      "beforeSha256": "97dc77b3fdd4c5b2a8d8865ccd54ad8c05dd99cbb9abd14f0564f865e9a7e943",
+      "after": {
+        "fields": {
+          "intro": "",
+          "title": "Аптечные дела рядом с домом",
+          "manager-cue": "",
+          "manager-cue-action": "В Эко Бунино работают аптеки на первых этажах. Например, официальный сайт Горздрава указывает аптеку №2473 на проспекте Куприна, 34/2. Насколько для вас важны такие дела по пути домой? Покажите короткий ролик, затем выберите нужный адрес на карте и посмотрите путь от рассматриваемого корпуса. Изображение внутри аптеки иллюстрирует ситуацию, а не конкретный филиал. Наличие товара и актуальные часы клиент проверяет у аптеки; менеджер не рекомендует лекарства.",
+          "manager-cue-proof": "Источники проверены 18.12.2026: content/brand-2026-12-01/sources/knowledge-base.md:377; https://gorzdrav.org/apteki/5699/. Поликлиника и ММКЦ - разные организации. Учреждение, нужный корпус, вход, запись, прикрепление, расписание и путь проверяются отдельно. Не обещать прием без очередей, бесплатность, доступ к любой услуге или универсальное время пути. В аптечном сюжете посещение показано иллюстрацией; это не фото Горздрава №2473. Менеджер не рекомендует лекарства или лечение.",
+          "context": "",
+          "manager-cue-title": "Аптечные дела рядом с домом",
+          "manager-archive-infrastructure-stories": "Полная исходная запись, тексты и позиции сохранены: outputs/infrastructure-films-2026-12-18/six-target-after-records-proposal.json; перед применением существует отдельный before-story-apply.json."
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/5bda71b9-9c33-51a7-8a1e-e5d2e6f525a5.webm",
+            "kind": "video",
+            "fit": "contain",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "positions": {},
+        "captions": []
+      },
+      "managerCopyStatus": "READY_FROM_MEDICAL_PLAN",
+      "preservation": "Full original record retained here and in before-story-apply snapshot, never discarded."
+    },
+    {
+      "id": "E04.2",
+      "key": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+      "before": {
+        "fields": {
+          "intro": "",
+          "title": "За профильной помощью — в «Коммунарку»",
+          "slide-meta-title": "",
+          "slide-meta-location": "",
+          "slide-meta-order": "314f5444-2433-42e0-ad0f-7a2edaaba7e7",
+          "slide-meta-314f5444-2433-42e0-ad0f-7a2edaaba7e7-icon": "clinic",
+          "slide-meta-314f5444-2433-42e0-ad0f-7a2edaaba7e7-text": "Клинический центр с профильными специалистами — в соседнем районе",
+          "slide-meta-314f5444-2433-42e0-ad0f-7a2edaaba7e7-detail": "",
+          "manager-cue": "«В окружении проекта находится ММКЦ «Коммунарка». Если понадобится определенная медицинская услуга, можно заранее узнать, где ее оказывают и как организовать поездку.»",
+          "manager-cue-action": "Из «Эко Бунино» можно приехать на консультацию в многопрофильный клинический центр «Коммунарка». Здесь принимают кардиолог, сосудистый хирург, травматолог-ортопед, уролог и другие специалисты. Современная диагностическая база помогает уточнить причину недомогания и определить дальнейшее лечение. А возможность получить помощь по ОМС по направлению особенно важна, когда хочется заботиться о здоровье без лишних расходов.",
+          "manager-cue-proof": "• Клинический центр с профильными специалистами — в соседнем районе\n\nСостав специалистов, порядок обращения, прикрепление и расписание проверяются в выбранном учреждении.",
+          "context": ""
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/6eee37b9-da06-4d6d-9a65-d195c1dbbbb3.webp",
+            "fit": "cover"
+          }
+        },
+        "positions": {
+          "caption:939817f0-613c-46dc-9348-51fa220bf4b0": {
+            "x": 16.975259037145257,
+            "y": 89.62258370848686
+          },
+          "caption:b8183728-6390-4745-ac25-df3f5d048531": {
+            "x": 45.270082807162744,
+            "y": 89.27822563728456
+          },
+          "caption:5d54db81-9d93-4c67-a210-36176411e4be": {
+            "x": 71.01562507206661,
+            "y": 88.73288031613879
+          }
+        },
+        "captions": [
+          {
+            "id": "939817f0-613c-46dc-9348-51fa220bf4b0",
+            "text": "Профильные врачи \nи диагностика — в одном комплексе"
+          },
+          {
+            "id": "b8183728-6390-4745-ac25-df3f5d048531",
+            "text": "Сердце, сосуды, суставы — \nвнимание к важному"
+          },
+          {
+            "id": "5d54db81-9d93-4c67-a210-36176411e4be",
+            "text": "Знать, куда обратиться. \nЧувствовать себя увереннее"
+          }
+        ]
+      },
+      "beforeSha256": "4fdc52699b9eead7391e26980206d5c1bc00fa086dd1a3079a2fc7c0f6db262e",
+      "after": {
+        "fields": {
+          "intro": "",
+          "title": "Плановый прием: знать адрес и путь",
+          "manager-cue": "",
+          "manager-cue-action": "Если важен путь на плановый прием, рассмотрим конкретное учреждение. В Коммунарке работает филиал №2 Поликлиники Троицкая на Фитаревской, 27с1: на официальной странице описаны взрослое и детское отделения. ММКЦ Коммунарка - другая организация: его амбулаторный корпус расположен на Сосенском Стане, 8с1, корпус 5. Уточните, какое учреждение и услуга нужны клиенту, затем проверьте запись, документы и вход на официальном сайте и постройте маршрут от выбранного корпуса. Покупка квартиры не означает автоматическое прикрепление или прием без записи; не обещайте доступность услуги, бесплатность или отсутствие очередей.",
+          "manager-cue-proof": "Источники проверены 18.12.2026: https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/; https://pt.mos.ru/lechenie/pravila-zapisi-na-priem/. Поликлиника и ММКЦ - разные организации. Учреждение, нужный корпус, вход, запись, прикрепление, расписание и путь проверяются отдельно. Не обещать прием без очередей, бесплатность, доступ к любой услуге или универсальное время пути. В аптечном сюжете посещение показано иллюстрацией; это не фото Горздрава №2473. Менеджер не рекомендует лекарства или лечение.",
+          "context": "",
+          "manager-cue-title": "Плановый прием: знать адрес и путь",
+          "manager-archive-infrastructure-stories": "Полная исходная запись, тексты и позиции сохранены: outputs/infrastructure-films-2026-12-18/six-target-after-records-proposal.json; перед применением существует отдельный before-story-apply.json."
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/editor/3f903b60-e553-5e46-8cf0-5d240275dae8.webm",
+            "kind": "video",
+            "fit": "contain",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "positions": {},
+        "captions": []
+      },
+      "managerCopyStatus": "READY_FROM_MEDICAL_PLAN",
+      "preservation": "Full original record retained here and in before-story-apply snapshot, never discarded."
+    }
+  ],
+  "media": {
+    "E02.1": {
+      "src": "media/editor/3186987a-5924-5fed-924d-ce4890cc752a.webm",
+      "duration": 18,
+      "sha256": null,
+      "width": 1536,
+      "height": 746,
+      "filmId": "sport-walks",
+      "sourceFilm": "content/meeting-2026-12-16/infrastructure-stories/sport-walks/sport-walks.webm",
+      "status": "PENDING_NATIVE_EXPORT_AND_HASH_NOT_PUBLISHABLE"
+    },
+    "E02.3": {
+      "src": "media/editor/d2bf5936-845c-5c6d-83d0-2b7eb8e6b33e.webm",
+      "duration": 20,
+      "sha256": null,
+      "width": 1536,
+      "height": 746,
+      "filmId": "sport-training",
+      "sourceFilm": "content/meeting-2026-12-16/infrastructure-stories/sport-training/sport-training.webm",
+      "status": "PENDING_NATIVE_EXPORT_AND_HASH_NOT_PUBLISHABLE"
+    },
+    "E03.1": {
+      "src": "media/editor/294f4e3a-d52b-5e9b-ab49-fded7d0383fa.webm",
+      "duration": 18,
+      "sha256": null,
+      "width": 1536,
+      "height": 746,
+      "filmId": "shops-daily",
+      "sourceFilm": "content/meeting-2026-12-16/infrastructure-stories/shops-daily/shops-daily.webm",
+      "status": "PENDING_NATIVE_EXPORT_AND_HASH_NOT_PUBLISHABLE"
+    },
+    "E03.2": {
+      "src": "media/editor/4e36e944-6913-559c-9a56-ee990d1dee71.webm",
+      "duration": 18,
+      "sha256": null,
+      "width": 1536,
+      "height": 746,
+      "filmId": "shops-weekend",
+      "sourceFilm": "content/meeting-2026-12-16/infrastructure-stories/shops-weekend/shops-weekend.webm",
+      "status": "PENDING_NATIVE_EXPORT_AND_HASH_NOT_PUBLISHABLE"
+    },
+    "E04.1": {
+      "src": "media/editor/5bda71b9-9c33-51a7-8a1e-e5d2e6f525a5.webm",
+      "duration": 20,
+      "sha256": null,
+      "width": 1536,
+      "height": 746,
+      "filmId": "medical-everyday",
+      "sourceFilm": "content/meeting-2026-12-16/infrastructure-stories/medical-everyday/medical-everyday.webm",
+      "status": "PENDING_NATIVE_EXPORT_AND_HASH_NOT_PUBLISHABLE"
+    },
+    "E04.2": {
+      "src": "media/editor/3f903b60-e553-5e46-8cf0-5d240275dae8.webm",
+      "duration": 20,
+      "sha256": null,
+      "width": 1536,
+      "height": 746,
+      "filmId": "medical-visit",
+      "sourceFilm": "content/meeting-2026-12-16/infrastructure-stories/medical-visit/medical-visit.webm",
+      "status": "PENDING_NATIVE_EXPORT_AND_HASH_NOT_PUBLISHABLE"
+    }
+  },
+  "skippedAdded": [
+    "C-26802937-401a-4334-ad13-ceb792967849",
+    "E02.4",
+    "C-a36d4532-2166-49eb-ab1d-61593be5818d",
+    "E02.6",
+    "E02.7",
+    "E02.8",
+    "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
+    "E03.4",
+    "E03.5",
+    "E03.6",
+    "E03.7",
+    "E04.3",
+    "C-ab341196-326b-438c-a086-362e16604eb8",
+    "E04.5",
+    "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066",
+    "E04.7",
+    "E04.8"
+  ],
+  "layoutBefore": {
+    "skipped-slides": [
+      "E01.7",
+      "E01.8",
+      "E01.9",
+      "E02.2",
+      "E02.5",
+      "E03.3",
+      "E04.4",
+      "E04.6",
+      "U02",
+      "U03",
+      "U04",
+      "C-57f8efe1-5313-473d-b2dd-935606ae79e5",
+      "C-790df492-b65b-504d-aaa4-b4586c612ae8",
+      "C-9801a55d-1994-5211-9bf4-36ab9405d2b1",
+      "U06",
+      "T02.2",
+      "E01.2",
+      "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea",
+      "C-2f02afe5-ab06-495c-b426-e67fdc190aa3"
+    ]
+  },
+  "layoutAfter": {
+    "skipped-slides": [
+      "E01.7",
+      "E01.8",
+      "E01.9",
+      "E02.2",
+      "E02.5",
+      "E03.3",
+      "E04.4",
+      "E04.6",
+      "U02",
+      "U03",
+      "U04",
+      "C-57f8efe1-5313-473d-b2dd-935606ae79e5",
+      "C-790df492-b65b-504d-aaa4-b4586c612ae8",
+      "C-9801a55d-1994-5211-9bf4-36ab9405d2b1",
+      "U06",
+      "T02.2",
+      "E01.2",
+      "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea",
+      "C-2f02afe5-ab06-495c-b426-e67fdc190aa3",
+      "C-26802937-401a-4334-ad13-ceb792967849",
+      "E02.4",
+      "C-a36d4532-2166-49eb-ab1d-61593be5818d",
+      "E02.6",
+      "E02.7",
+      "E02.8",
+      "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
+      "E03.4",
+      "E03.5",
+      "E03.6",
+      "E03.7",
+      "E04.3",
+      "C-ab341196-326b-438c-a086-362e16604eb8",
+      "E04.5",
+      "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066",
+      "E04.7",
+      "E04.8"
+    ]
+  },
+  "graphEdgesUnchanged": true,
+  "applyGates": [
+    "Native exports exist; full decode/preview accepted.",
+    "Replace each null sha256 with actual accepted WebM hash; verify duration/dimensions.",
+    "Parent replaces provisional manager copy for first four films.",
+    "Archive exact before-story-apply.json before applying.",
+    "Recheck a19 document hash and per-record before.",
+    "Apply only six changed keys and 17 declared skipped additions; preserve every other key and layout value.",
+    "Set new revision and updatedAt; build; candidate acceptance; commit and publish only completed release."
+  ],
+  "appliedReceiptShape": {
+    "revision": "NEW_UUID_AFTER_APPLY",
+    "changedKeys": [
+      "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+      "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+      "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+      "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]"
+    ],
+    "media": {
+      "E02.1": {
+        "src": "media/editor/3186987a-5924-5fed-924d-ce4890cc752a.webm",
+        "duration": 18,
+        "sha256": "ACTUAL_64_HEX_SHA256"
+      },
+      "E02.3": {
+        "src": "media/editor/d2bf5936-845c-5c6d-83d0-2b7eb8e6b33e.webm",
+        "duration": 20,
+        "sha256": "ACTUAL_64_HEX_SHA256"
+      },
+      "E03.1": {
+        "src": "media/editor/294f4e3a-d52b-5e9b-ab49-fded7d0383fa.webm",
+        "duration": 18,
+        "sha256": "ACTUAL_64_HEX_SHA256"
+      },
+      "E03.2": {
+        "src": "media/editor/4e36e944-6913-559c-9a56-ee990d1dee71.webm",
+        "duration": 18,
+        "sha256": "ACTUAL_64_HEX_SHA256"
+      },
+      "E04.1": {
+        "src": "media/editor/5bda71b9-9c33-51a7-8a1e-e5d2e6f525a5.webm",
+        "duration": 20,
+        "sha256": "ACTUAL_64_HEX_SHA256"
+      },
+      "E04.2": {
+        "src": "media/editor/3f903b60-e553-5e46-8cf0-5d240275dae8.webm",
+        "duration": 20,
+        "sha256": "ACTUAL_64_HEX_SHA256"
+      }
+    },
+    "skippedAdded": [
+      "C-26802937-401a-4334-ad13-ceb792967849",
+      "E02.4",
+      "C-a36d4532-2166-49eb-ab1d-61593be5818d",
+      "E02.6",
+      "E02.7",
+      "E02.8",
+      "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
+      "E03.4",
+      "E03.5",
+      "E03.6",
+      "E03.7",
+      "E04.3",
+      "C-ab341196-326b-438c-a086-362e16604eb8",
+      "E04.5",
+      "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066",
+      "E04.7",
+      "E04.8"
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "checks": [
+    {
+      "name": "Independent fields of the same scene merge",
+      "ok": true
+    },
+    {
+      "name": "The same text requires an explicit choice",
+      "ok": true
+    },
+    {
+      "name": "Revision and timestamp changes alone are not editorial changes",
+      "ok": true
+    },
+    {
+      "name": "Independent added objects keep both IDs",
+      "ok": true
+    },
+    {
+      "name": "Different properties of different objects remain independent",
+      "ok": true
+    },
+    {
+      "name": "Deleting an object while the other author edits it is a conflict",
+      "ok": true
+    },
+    {
+      "name": "Deleting a scene does not silently erase the other edit",
+      "ok": true
+    },
+    {
+      "name": "Conflicting reorders require a decision",
+      "ok": true
+    },
+    {
+      "name": "Gemma repro: content change survives another author reorder",
+      "ok": true
+    },
+    {
+      "name": "Content changes survive explicit conflicting order resolution",
+      "ok": true
+    },
+    {
+      "name": "Independent transition groups merge",
+      "ok": true
+    },
+    {
+      "name": "Two destinations for the same condition conflict",
+      "ok": true
+    },
+    {
+      "name": "Different hidden screens merge as a set",
+      "ok": true
+    },
+    {
+      "name": "Hiding a screen conflicts with the other author editing it",
+      "ok": true
+    },
+    {
+      "name": "Media is selected as one unit, preventing a WebP src with video metadata",
+      "ok": true
+    },
+    {
+      "name": "Scalar types remain distinct in nested arrays",
+      "ok": true
+    },
+    {
+      "name": "Deleting a caption conflicts with another author moving it from its default position",
+      "ok": true
+    }
+  ]
+}

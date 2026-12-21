@@ -1,0 +1,5 @@
+# Design
+
+Copy source active U07 content into custom C-UUID with stage=4, after=U06, detached=no. Transfer the four source needs choices (school/daycare, shops/services, sport, health) and omit source next-* pointers into author-only infrastructure subbranches. The new slide is linear: U06 → new slide → existing U07. The fifth stage retains its own selection and existing inferred needs behavior. Choices fill the shared request using current label interpretation; they do not directly jump into the fifth-stage branches. Do not claim every selected topic automatically starts a fifth-stage story.
+
+Initialize exact source active records for accents 0–4, copy WebP byte-for-byte, and preserve all pre-existing records/layout except the single route-link insertion. Review first with Gemma, verify placement, all four choices, main-dialog synchronization, media/text preservation after choices, next/back, reload and client privacy. Publish final and verify live. Existing authored facts are transferred without new factual validation; runtime remains unchanged.

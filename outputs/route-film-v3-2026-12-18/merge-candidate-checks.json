@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "name": "All records except combined manager text remain exact",
+      "ok": true
+    },
+    {
+      "name": "Only one skipped marker added",
+      "ok": true
+    },
+    {
+      "name": "Document validates",
+      "ok": true
+    },
+    {
+      "name": "Supplied 13-second car clip remains assigned",
+      "ok": true
+    },
+    {
+      "name": "Next goes directly to T02.3",
+      "ok": true
+    },
+    {
+      "name": "Back returns to combined slide",
+      "ok": true
+    },
+    {
+      "name": "Graph omits the duplicate node",
+      "ok": true
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-19T12:22:51.078Z",
+  "live": false,
+  "checks": [
+    {
+      "name": "Candidate schema accepted",
+      "ok": true
+    },
+    {
+      "name": "Native 1920x932, 22-second delivery",
+      "ok": true
+    },
+    {
+      "name": "Correct final media source",
+      "ok": true
+    },
+    {
+      "name": "Automatic play after complete file plus 2s",
+      "ok": true
+    },
+    {
+      "name": "Late client has no video controls",
+      "ok": true
+    },
+    {
+      "name": "Client receives private slow speed 0.5",
+      "ok": true
+    },
+    {
+      "name": "Client receives private slow speed 0.75",
+      "ok": true
+    },
+    {
+      "name": "Both windows seek through native path phases",
+      "ok": true
+    },
+    {
+      "name": "Client ends on final frame at selected speed",
+      "ok": true
+    },
+    {
+      "name": "Complete fourth block: both stories then shared conclusion and infrastructure",
+      "ok": true
+    },
+    {
+      "name": "Back remains correct",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

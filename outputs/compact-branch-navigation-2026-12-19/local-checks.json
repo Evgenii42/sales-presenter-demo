@@ -1,0 +1,133 @@
+{
+  "checks": [
+    {
+      "name": "Navigation is outside both stage and shared canvas",
+      "ok": true
+    },
+    {
+      "name": "Client has no private navigation or script",
+      "ok": true
+    },
+    {
+      "name": "Child story lists kindergarten and school without other interests",
+      "ok": true
+    },
+    {
+      "name": "School can be opened directly without the big graph",
+      "ok": true
+    },
+    {
+      "name": "Jump preserves the selected child interest",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 1",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 2",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 3",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 4",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 5",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 6",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 7",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 8",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 9",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 10",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 11",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 12",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 13",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 14",
+      "ok": true
+    },
+    {
+      "name": "Visible selected itinerary 15",
+      "ok": true
+    },
+    {
+      "name": "Next label names the second selected story",
+      "ok": true
+    },
+    {
+      "name": "Next follows the same order as the private strip",
+      "ok": true
+    },
+    {
+      "name": "Jump back preserves both selected stories",
+      "ok": true
+    },
+    {
+      "name": "Unknown interest does not invent a route",
+      "ok": true
+    },
+    {
+      "name": "Private chooser opens existing graph",
+      "ok": true
+    },
+    {
+      "name": "All five buttons are visible without horizontal clipping",
+      "ok": true
+    },
+    {
+      "name": "Map hides slide navigation",
+      "ok": true
+    },
+    {
+      "name": "Stopping map restores navigation",
+      "ok": true
+    },
+    {
+      "name": "Live author title edit updates navigation without rebuilding",
+      "ok": true
+    },
+    {
+      "name": "Deleting a source slide immediately removes it from navigation",
+      "ok": true
+    },
+    {
+      "name": "Client stays free of private UI after editing",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

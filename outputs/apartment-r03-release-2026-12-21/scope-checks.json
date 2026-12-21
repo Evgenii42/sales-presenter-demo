@@ -1,0 +1,346 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "All 184 existing author records retained",
+      "ok": true
+    },
+    {
+      "name": "Exactly 10 additive records and layout unchanged",
+      "ok": true
+    },
+    {
+      "name": "Final document exact worktree bytes unchanged",
+      "ok": true
+    },
+    {
+      "name": "Final document exact Git blob unchanged",
+      "ok": true
+    },
+    {
+      "name": "workspaces/marial/presentation-edits.json unchanged",
+      "ok": true
+    },
+    {
+      "name": "outputs/eco-bunino-hugo/static/workspaces/marial/presentation-edits.json unchanged",
+      "ok": true
+    },
+    {
+      "name": "workspaces/nikitas/presentation-edits.json unchanged",
+      "ok": true
+    },
+    {
+      "name": "outputs/eco-bunino-hugo/static/workspaces/nikitas/presentation-edits.json unchanged",
+      "ok": true
+    },
+    {
+      "name": "workspaces/zhanna/presentation-edits.json unchanged",
+      "ok": true
+    },
+    {
+      "name": "outputs/eco-bunino-hugo/static/workspaces/zhanna/presentation-edits.json unchanged",
+      "ok": true
+    },
+    {
+      "name": "Old chapter defaults retained",
+      "ok": true
+    },
+    {
+      "name": "media/editor/apartment-studio-r03-362fe27e.webm exact SHA",
+      "ok": true
+    },
+    {
+      "name": "media/editor/apartment-2-solo-r03-4e573f78.webm exact SHA",
+      "ok": true
+    },
+    {
+      "name": "media/editor/apartment-2-family-r03-e727a85b.webm exact SHA",
+      "ok": true
+    },
+    {
+      "name": "media/editor/apartment-3-solo-r03-3adcb3ad.webm exact SHA",
+      "ok": true
+    },
+    {
+      "name": "media/editor/apartment-3-family-r03-b97fa3ec.webm exact SHA",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset studio-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset studio.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-studio-r03-362fe27e.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-studio-r03-362fe27e.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset studio.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset studio-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset studio-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset studio-cast.png",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset studio-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset studio-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset studio-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 1-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../meeting-2026-12-20/one-room-life/visit-r04.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-one-room-r04-4c564964.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-one-room-r04-4c564964.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../meeting-2026-12-20/one-room-life/visit-r04.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 1-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 1-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 1-cast.png",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 1-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 1-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 1-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-solo-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-solo.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-2-solo-r03-4e573f78.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-2-solo-r03-4e573f78.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-solo.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-solo-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-solo-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-solo-cast.png",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-solo-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-solo-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-solo-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-family-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-family.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-2-family-r03-e727a85b.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-2-family-r03-e727a85b.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-family.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-family-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-family-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-family-cast.png",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-family-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-family-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 2-family-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-solo-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-solo.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-3-solo-r03-3adcb3ad.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-3-solo-r03-3adcb3ad.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-solo.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-solo-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-solo-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-solo-cast.png",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-solo-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-solo-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-solo-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-family-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-family.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-3-family-r03-b97fa3ec.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset ../../../media/editor/apartment-3-family-r03-b97fa3ec.webm",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-family.mp4",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-family-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-family-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-family-cast.png",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-family-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-family-decoded-scenes.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset 3-family-all-rooms.jpg",
+      "ok": true
+    },
+    {
+      "name": "Gallery asset manifest.json",
+      "ok": true
+    },
+    {
+      "name": "Gallery no private paths",
+      "ok": true
+    }
+  ],
+  "count": 85
+}

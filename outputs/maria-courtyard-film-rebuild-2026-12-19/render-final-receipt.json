@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject();result={'project':p.GetName(),'rendering':p.IsRenderingInProgress(),'jobs':[{'id':x['JobId'],'status':p.GetRenderJobStatus(x['JobId'])}for x in p.GetRenderJobList()]}",
+          "timeout": 20
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"project\": \"Samolet Maria Courtyard Detail 2026-12-19\", \"rendering\": false, \"jobs\": [{\"id\": \"d29a2da9-c24e-4a09-8377-ebb60fa6a0d5\", \"status\": {\"JobStatus\": \"Complete\", \"CompletionPercentage\": 100, \"TimeTakenToRenderInMs\": 23303}}, {\"id\": \"90f299d5-acc5-46e6-a721-b1918d7a7db5\", \"status\": {\"JobStatus\": \"Complete\", \"CompletionPercentage\": 100, \"TimeTakenToRenderInMs\": 10824}}, {\"id\": \"d91cd6ba-293b-4bc5-8311-12be73c2da97\", \"status\": {\"JobStatus\": \"Complete\", \"CompletionPercentage\": 100, \"TimeTakenToRenderInMs\": 11310}}, {\"id\": \"1909d02e-4adf-4e3c-91a0-144b2b29fb16\", \"status\": {\"JobStatus\": \"Complete\", \"CompletionPercentage\": 100, \"TimeTakenToRenderInMs\": 9330}}]}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

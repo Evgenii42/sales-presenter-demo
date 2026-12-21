@@ -1,0 +1,823 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 299 },
+	GlobalRange = { 0, 299 },
+	CurrentID = 29,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 21.2.0.0006",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	Tools = {
+		Background_walk = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-walk-background.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 300,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 300
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 16.5 } },
+		},
+		Photo_walk = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-walk-photo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 300,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 300
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 49.5 } },
+		},
+		Caption2x_walk = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-walk-caption-identified.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 300,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 300
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 82.5 } },
+		},
+		Background_train = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-train-background.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 300,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 300
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 115.5 } },
+		},
+		Photo_train = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-train-photo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 300,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 300
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 148.5 } },
+		},
+		Caption2x_train = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-train-caption-identified.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 300,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 300
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 181.5 } },
+		},
+		Background_pickup = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-pickup-background.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 300,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 300
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 214.5 } },
+		},
+		Photo_pickup = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-pickup-photo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 300,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 300
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 247.5 } },
+		},
+		Caption2x_pickup = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-pickup-caption.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 300,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 300
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 280.5 } },
+		},
+		MediaIn1 = Loader {
+			ExtentSet = true,
+			CustomData = {
+				MediaProps = {
+					MEDIA_AUDIO_TRACKS_DESC = {
+						{
+							MEDIA_AUDIO_BIT_DEPTH = 32,
+							MEDIA_AUDIO_FRAME_RATE = 25,
+							MEDIA_AUDIO_NUM_CHANNELS = 2,
+							MEDIA_AUDIO_SAMPLE_RATE = 48000,
+							MEDIA_AUDIO_START_TIME = 0,
+							MEDIA_AUDIO_TRACK_ID = "Timeline Audio",
+							MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [05 pet]"
+						}
+					},
+					MEDIA_AUDIO_TRACKS_NUM = 1,
+					MEDIA_FORMAT_TYPE = "QuickTime",
+					MEDIA_HAS_AUDIO = true,
+					MEDIA_HEIGHT = 932,
+					MEDIA_ID = "31820806-e1da-4ef1-a86d-be4c7d233f23",
+					MEDIA_IS_SOURCE_RES = true,
+					MEDIA_MARK_IN = 0,
+					MEDIA_MARK_OUT = 299,
+					MEDIA_NAME = "neutral-12.mp4",
+					MEDIA_NUM_FRAMES = 300,
+					MEDIA_NUM_LAYERS = 1,
+					MEDIA_PAR = 1,
+					MEDIA_PATH = "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\outputs\\meeting-stage-five-six-2026-12-19\\production\\neutral-12.mp4",
+					MEDIA_SRC_FRAME_RATE = 25,
+					MEDIA_START_FRAME = 0,
+					MEDIA_WIDTH = 1920,
+				},
+			},
+			Inputs = {
+				GlobalOut = Input { Value = 299, },
+				AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+				Layer = Input { Value = "0", },
+				ClipTimeEnd = Input { Value = 299, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				DeepOutputMode = Input {
+					Value = 0,
+					Disabled = true,
+				},
+				LeftAudio = Input {
+					SourceOp = "Left",
+					Source = "Data",
+				},
+				RightAudio = Input {
+					SourceOp = "Right",
+					Source = "Data",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 49.5 } },
+			Version = 1,
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Multiframe = true,
+					Filename = "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\outputs\\meeting-stage-five-six-2026-12-19\\production\\neutral-12.mp4",
+					Length = 300,
+					LengthSetManually = true,
+					GlobalEnd = 299,
+					TrimOut = 299,
+				}
+			}
+		},
+		Left = AudioDisplay {
+			CtrlWZoom = false,
+		},
+		Right = AudioDisplay {
+			CtrlWZoom = false,
+		},
+		NativePhotoMotion_walk = Transform {
+			Inputs = {
+				Size = Input { Expression = "1+0.025*(min(max((time-0)/99,0),1))", },
+				Input = Input {
+					SourceOp = "Photo_walk",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 49.5 } },
+		},
+		PhotoOverBackground_walk = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Background_walk",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "NativePhotoMotion_walk",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 49.5 } },
+		},
+		TextDownsample_walk = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "Caption2x_walk",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 82.5 } },
+		},
+		NativeCaption_walk = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "PhotoOverBackground_walk",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "TextDownsample_walk",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 82.5 } },
+		},
+		NativePhotoMotion_train = Transform {
+			Inputs = {
+				Size = Input { Expression = "1+0.025*(min(max((time-100)/99,0),1))", },
+				Input = Input {
+					SourceOp = "Photo_train",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 148.5 } },
+		},
+		PhotoOverBackground_train = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Background_train",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "NativePhotoMotion_train",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 148.5 } },
+		},
+		TextDownsample_train = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "Caption2x_train",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 181.5 } },
+		},
+		NativeCaption_train = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "PhotoOverBackground_train",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "TextDownsample_train",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 181.5 } },
+		},
+		NativeDissolve_1 = Merge {
+			Inputs = {
+				Blend = Input { Expression = "min(max((time-97)/6,0),1)", },
+				Background = Input {
+					SourceOp = "NativeCaption_walk",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "NativeCaption_train",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 385, 280.5 } },
+		},
+		NativePhotoMotion_pickup = Transform {
+			Inputs = {
+				Size = Input { Expression = "1+0.025*(min(max((time-200)/99,0),1))", },
+				Input = Input {
+					SourceOp = "Photo_pickup",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 247.5 } },
+		},
+		PhotoOverBackground_pickup = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Background_pickup",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "NativePhotoMotion_pickup",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 247.5 } },
+		},
+		TextDownsample_pickup = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "Caption2x_pickup",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 280.5 } },
+		},
+		NativeCaption_pickup = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "PhotoOverBackground_pickup",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "TextDownsample_pickup",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 280.5 } },
+		},
+		NativeDissolve_2 = Merge {
+			Inputs = {
+				Blend = Input { Expression = "min(max((time-197)/6,0),1)", },
+				Background = Input {
+					SourceOp = "NativeDissolve_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "NativeCaption_pickup",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, 280.5 } },
+		},
+		TimelineMediaBridge = Merge {
+			CtrlWZoom = false,
+			Inputs = {
+				Background = Input {
+					SourceOp = "MediaIn1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "NativeDissolve_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 280.5 } },
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "TimelineMediaBridge",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 49.5 } },
+		}
+	},
+	Frames = {
+		{
+			FrameTypeID = "ChildFrame",
+			Mode = 3,
+			LayoutPreset = 0,
+			PresetName = "Default",
+			Left = 0,
+			Top = 0,
+			Width = 3408,
+			Height = 1285,
+			ZoneInfo = {
+				AuxRight = { Expanded = true },
+				Right = { Expanded = true, },
+				Left = { Expanded = false, },
+				AuxLeft = { Expanded = true },
+				["!Left"] = {
+				},
+				["!Right"] = {
+				}
+			},
+			ViewInfo = {
+				Keyframes = { Show = false, },
+				LayoutStrip = { Show = true, },
+				Inspector = { Show = true, RatioX = 100, RatioY = 1, },
+				Effects = { Show = false, },
+				Viewer2 = { Show = true, RatioX = 1, RatioY = 0.01, },
+				Comments = { Show = false },
+				Clips = { Show = false, },
+				ActionStrip = { Show = true, RatioX = 100, },
+				Time = { Show = true, RatioX = 100, },
+				MediaPool = { Show = false, },
+				Nodes = { Show = true, RatioX = 1, RatioY = 100, },
+				Metadata = { Show = false, },
+				Viewer1 = { Show = true, RatioX = 1, RatioY = 0.01, },
+				Spline = { Show = false, },
+				OuterColumns = {
+					RatioX = 100,
+					RatioY = 1,
+				},
+				OuterLeft = {
+				},
+				CenterSplit = {
+					RatioX = 1,
+					RatioY = 100,
+				},
+				OuterRight = {
+					PixelX = 420,
+					RatioY = 100,
+				},
+				InnerColumns = {
+					RatioX = 100,
+					RatioY = 2.00234192037471,
+				},
+				MainSplit = {
+					RatioX = 100,
+					RatioY = 0.997658079625293,
+				},
+				InnerLeft = {
+				},
+				InnerRight = {
+				},
+				ViewerSplit = {
+					RatioX = 100,
+					RatioY = 1,
+				}
+			},
+			Views = ordered() {
+				MediaPool = "MediaPoolView",
+				Effects = MultiView {
+					Active = "EffectView",
+					ViewList = ordered() {
+						EffectView = "EffectView"
+					},
+				},
+				Nodes = MultiView {
+					Active = "FlowView",
+					ViewList = ordered() {
+						FlowView = "FlowView"
+					},
+					FlowView = FlowView {
+						Flags = {
+							Navigator = true,
+							AutoHideNavigator = true,
+							AutoSnap = true,
+							RemoveRouters = true
+						},
+						NavigatorSize = { 200, 140 },
+						Direction = "Horizontal",
+						PipeStyle = "Direct",
+						RootScale = 1,
+						RootOffset = { -245.333, -21.303 }
+					}
+				},
+				Keyframes = MultiView {
+					Active = "TimelineView",
+					ViewList = ordered() {
+						TimelineView = "TimelineView"
+					},
+					TimelineView = TimelineView {
+						TreeControlState = {
+						},
+						DisplayMode = "All Tools",
+						ShowCurrentTimeTools = false,
+						Filter = "Show All",
+						ShowSelectedTools = false,
+						ShowAnimatedToolsOnly = false,
+						ShowEditBoxes = false,
+						KeyFrameView = {
+							Position = { Left = 232, Bottom = 324 },
+							ScaleX = 1.5936170212766,
+							OffsetX = -36.6531914893617,
+							OffsetY = 0,
+							AutoScaling = "scroll",
+							AutoSnapTo = "frame",
+							AutoSnapToGuidelines = false,
+							GuidelinesGrabEnabled = true,
+							GuidelinesSnapTo = "none"
+						},
+						Spreadsheet = { LeftPos = 232, Visible = false }
+					}
+				},
+				Spline = MultiView {
+					Active = "SplineView",
+					ViewList = ordered() {
+						SplineView = "SplineEditorView"
+					},
+					SplineView = SplineEditorView {
+						LeftPos = 264,
+						ScaleX = 0.2,
+						ScaleY = 0.00334448160535117,
+						OffsetX = -3.4,
+						OffsetY = 0,
+						AutoScaling = "scroll",
+						AutoSnapTo = "frame",
+						AutoSnapToGuidelines = false,
+						GuidelinesSnapTo = "frame",
+						ShowKeyMarkers = false,
+						IndependentHandles = false,
+						ShowNonSplineModifiers = false,
+						GuidelinesGrabEnabled = true,
+						ShowOneToolOnly = false,
+						ShowSelectedTools = false,
+						ShowAllInputs = false,
+						Filter = "Show All"
+					}
+				},
+				Inspector = MultiView {
+					Active = "Tools",
+					ViewList = ordered() {
+						Tools = "ControlView",
+						Modifiers = "ModifierView"
+					},
+				},
+				Viewer1 = MultiView {
+					Active = "LeftView",
+					ViewList = ordered() {
+						LeftView = "PreviewContainer"
+					},
+				},
+				Viewer2 = MultiView {
+					Active = "RightView",
+					ViewList = ordered() {
+						RightView = "PreviewContainer"
+					},
+				},
+				Time = "TimeView",
+				ActionStrip = "ActionStripView",
+				LayoutStrip = "LayoutStripView",
+				Clips = "ClipsView",
+				Metadata = "MetadataView"
+			},
+			Layout = {
+				{ ID = "LayoutStrip", FixedY = 36, Resolve = false, Flat = true },
+				{
+					{
+						{ ID = "MediaPool", Fusion = false, RatioX = 1 },
+						{ ID = "Effects", RatioX = 1 },
+						Zone = "Left",
+						Rows = 2,
+						PaneID = "OuterLeft",
+						PixelX = 420
+					},
+					{
+						{
+							{
+								{ ID = "MediaPool", Fusion = false, RatioX = 1 },
+								{ ID = "Effects", RatioX = 1 },
+								PaneID = "InnerLeft",
+								MaxViews = 1,
+								PixelX = 420,
+								Rows = 2,
+								Zone = "!Left"
+							},
+							{
+								{
+									{ ID = "Viewer1", RatioY = 0.01, RatioX = 1 },
+									{ ID = "Viewer2", RatioX = 1 },
+									RatioY = 1,
+									Columns = 2,
+									PaneID = "ViewerSplit"
+								},
+								{ ID = "Time", FixedY = 83, Photo = false, Flat = true },
+								RatioX = 1,
+								Rows = 2
+							},
+							{
+								{ ID = "Inspector", RatioY = 1 },
+								{ ID = "Metadata", RatioY = 1, Fusion = false },
+								PaneID = "InnerRight",
+								MaxViews = 1,
+								PixelX = 420,
+								Rows = 2,
+								Zone = "!Right"
+							},
+							RatioY = 2,
+							Columns = 3,
+							PaneID = "InnerColumns"
+						},
+						{ ID = "ActionStrip", FixedY = 50, Flat = true },
+						{
+							{ ID = "Nodes", RatioX = 1 },
+							{ ID = "Spline", Photo = false, RatioX = 1 },
+							{ ID = "Keyframes", Photo = false, RatioX = 1 },
+							RatioY = 1,
+							Columns = 3,
+							PaneID = "MainSplit"
+						},
+						{ Fusion = false, ID = "Clips", LARGE_FixedY = 160, MEDIUM_FixedY = 138, SMALL_FixedY = 110 },
+						RatioX = 1,
+						Rows = 4,
+						PaneID = "CenterSplit"
+					},
+					{
+						{ ID = "Inspector", RatioY = 1 },
+						{ ID = "Metadata", RatioY = 1, Fusion = false },
+						Zone = "Right",
+						Rows = 2,
+						PaneID = "OuterRight",
+						PixelX = 420
+					},
+					RatioY = 1,
+					Columns = 3,
+					PaneID = "OuterColumns"
+				},
+				RatioX = 1,
+				Rows = 2,
+				RatioY = 1
+			},
+			TopBar = {
+				Left = { "Left", "MediaPool", "Effects", "Clips", "Nodes", "Console" },
+				Right = { "Spline", "Keyframes", "Metadata", "Inspector", "Right" }
+			}
+		}
+	},
+	Prefs = {
+		Comp = {
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "C:\\Users\\ZEA\\Videos\\CacheClip\\6dccaec6-68f4-439c-af7b-86b9e6ebc00b\\7e7806b4-36c7-49d9-9d7e-fbebf9520486\\57b02a1d-e4d3-40e7-af75-d86131688183\\Fusion",
+				},
+			},
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			FrameFormat = {
+				GuideRatio = 1.77777777777778,
+				DepthPreview = 3,
+				Rate = 25,
+				DepthFull = 3,
+				Height = 932,
+				DepthInteractive = 3,
+			},
+			Views = {
+				RightView = {
+				},
+				LeftView = {
+				},
+				View1 = {
+				},
+			},
+			Unsorted = {
+				GlobalEnd = 299
+			},
+			SpellCheck = {
+			}
+		}
+	},
+}

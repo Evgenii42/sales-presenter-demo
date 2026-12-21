@@ -1,0 +1,21 @@
+{
+  "totalCurrentScripts": 37,
+  "initialSequentialPassed": [
+    "tests/brand-data.cjs",
+    "tests/prototype.cjs",
+    "tests/layout.cjs"
+  ],
+  "remainingExecuted": 34,
+  "remainingInitiallyPassed": 33,
+  "initialFailure": "tests/brand-visual-audit.cjs",
+  "rerun": {
+    "file": "tests/brand-visual-audit.cjs",
+    "passed": true,
+    "variants": 290,
+    "proof": "visual-audit-rerun.log"
+  },
+  "allCurrentScriptsCovered": true,
+  "syncOfflineChecks": 19,
+  "layersChecks": 14,
+  "approvedFramesChecks": 17
+}

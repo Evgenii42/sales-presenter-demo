@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject()\nassert p.GetName()=='Samolet Routes additions 2026-12-18' and not p.IsRenderingInProgress()\nassert p.GetTimelineCount()==1\nline=p.GetTimelineByIndex(1)\nassert line.GetName()=='01 City destinations' and 3<=line.GetTrackCount('video')<11\nfor i in range(1,line.GetTrackCount('video')+1):\n    for item in line.GetItemListInTrack('video',i):\n        path=item.GetMediaPoolItem().GetClipProperty('File Path').replace('\\\\','/')\n        assert '/route-additions/layers/01-city/' in path,path\nassert p.GetMediaPool().DeleteTimelines([line])\nassert resolve.GetProjectManager().SaveProject()\nresult={'removedOnlyNewMarkerProbe':True}\n",
+          "timeout": 10
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"removedOnlyNewMarkerProbe\": true}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

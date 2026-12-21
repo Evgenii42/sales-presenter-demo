@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "name": "Protected bytes: media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: workspaces/base.json",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: workspaces/editor-1/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: workspaces/editor-2/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: workspaces/evgeniiz/base.json",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: workspaces/evgeniiz/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: workspaces/marial/base.json",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: workspaces/marial/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: workspaces/nikitas/base.json",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: workspaces/nikitas/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "All other scene records remain exact",
+      "ok": true
+    },
+    {
+      "name": "Every layout and graph value remains exact",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "page.evaluate: Error: Слишком длинный или некорректный текст.\n    at textValue (http://127.0.0.1:1342/editor-model.js?v=0.35.4:5:89)\n    at validateRecord (http://127.0.0.1:1342/editor-model.js?v=0.35.4:11:23)\n    at Object.validateDoc (http://127.0.0.1:1342/editor-model.js?v=0.35.4:55:23)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:44)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "scene": "S71.1",
+  "method": "CPU-generated supersampled technical schematic animation, not Unreal render or illustration upscale",
+  "fps": 25,
+  "frames": 750,
+  "seconds": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "chapters": [
+    [
+      0,
+      "Тишина в деталях"
+    ],
+    [
+      3.8,
+      "Стена, пол и примыкания"
+    ],
+    [
+      6.4,
+      "Воздушный шум"
+    ],
+    [
+      11.4,
+      "Звукоизоляция"
+    ],
+    [
+      15.8,
+      "Ударный шум"
+    ],
+    [
+      19,
+      "Передача через стык"
+    ],
+    [
+      22.2,
+      "Решения в комплексе"
+    ],
+    [
+      25.88,
+      "Что уточнить по квартире"
+    ]
+  ],
+  "nativeSourceRead": "03-sound/README.md and v2/ordinary-r04/chapters.json; v2/native/SoundV2 contains uproject only, no verified ready level/assets",
+  "noAudio": true,
+  "beats": [
+    {
+      "start": 0,
+      "end": 95,
+      "title": "Тишина складывается из деталей",
+      "visual": "Large two-room cross section with wall/floor/junction and small neutral speaker/footprint icons; three functional labels illuminate in succession. No characters.",
+      "caption": "Разговор, шаги и отдых — разные сценарии одного дома."
+    },
+    {
+      "start": 95,
+      "end": 160,
+      "title": "Стена, пол и примыкания",
+      "visual": "Three labeled construction zones highlighted on the same large cross section; simple moving indicators show the locations, no numeric comparisons.",
+      "caption": "Звукоизоляция зависит от того, как решения работают вместе."
+    },
+    {
+      "start": 160,
+      "end": 285,
+      "title": "Воздушный шум",
+      "visual": "Speaker icon left, blue curves travel toward partition, small transmitted curves appear right. A moving trace connects source, wall and receiving room.",
+      "caption": "Колебания воздуха воздействуют на перегородку."
+    },
+    {
+      "start": 285,
+      "end": 395,
+      "title": "Передача через стену",
+      "visual": "Expanded multilayer wall detail beside large source-receiver rooms, incident/reflected/transmitted curves distinguished; no percentages or dB.",
+      "caption": "Состав конструкции влияет на передачу звука между помещениями."
+    },
+    {
+      "start": 395,
+      "end": 475,
+      "title": "Ударный шум",
+      "visual": "Footprint icon pulses against top of floor slab; blue and amber markers propagate along slab, then downward toward receiving room.",
+      "caption": "Шаг передает вибрацию перекрытию: важны пол и его устройство."
+    },
+    {
+      "start": 475,
+      "end": 555,
+      "title": "Примыкания",
+      "visual": "Junction between floor and wall enlarged, amber path bends through junction. Separate neutral tags for wall and floor.",
+      "caption": "Звук может передаваться и через связанные конструкции."
+    },
+    {
+      "start": 555,
+      "end": 647,
+      "title": "Решения в комплексе",
+      "visual": "Same full room cross section, wall/floor/junction highlights sequentially unite, moving paths stay qualitative.",
+      "caption": "Стена, пол и стыки рассматриваются вместе."
+    },
+    {
+      "start": 647,
+      "end": 750,
+      "title": "Проверим на выбранной квартире",
+      "visual": "Large quiet full-room diagram with 3 clear labeled check items, no promise of absolute silence.",
+      "caption": "Уточним конструкцию стен, состав пола и примыкания по корпусу."
+    }
+  ],
+  "constraints": [
+    "No low-poly person or family art",
+    "No quantitative or competitive acoustic claim",
+    "Large diagram occupies majority of useful frame; minimum40px type",
+    "1080p output rendered at2x and downsampled",
+    "All source functional concepts retained, no claim of actual as-built project detail"
+  ]
+}

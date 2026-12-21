@@ -1,0 +1,37 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Вот текстовое ревью двух сценариев.\n\n### Резюме ревью\nСценарии соответствуют новой цели: вместо «красивых картинок» создана логическая цепочка **«Эмоция/Потребность $\\rightarrow$ Инфраструктура ЖК $\\rightarrow$ Выбор квартиры»**. Структура выдержана, связь с конкретными объектами (арена, фитнес, бульвар) прослеживается.\n\n---\n\n### Критические блокеры и риски\n1.  **Риск «Stock Photo vs Named Venue»:** В сценарии «Work at Home» (сцены 1 и 2) используются иллюстрации (coffee break, grocery shopping). **Важно:** в монтаже нельзя накладывать названия конкретных брендов («ВкусВилл», «Магнит») поверх стоковых фото еды/кофе, если на фото нет их узнаваемого интерьера. Текущий статус `namedVenueIdentityClaim: false` в метаданных это учитывает — это ключевой момент для юридической чистоты.\n2.  **Связь «Финалы $\\rightarrow$ Квартира»:** Переход в конце каждого ролика («Подберем квартиру под ваш ритм») — сильный маркетинговый ход, который закрывает потребность, созданную в начале.\n\n### Анализ сценариев\n\n#### 1. Sport and Nature (23 сек.)\n*   **Связь:** Эмоция (смена обстановки, азарт, привычка) $\\rightarrow$ Объекты (Лес, Двор, Фитнес, Арена) $\\rightarrow$ Выбор под ритм.\n*   **Доказательства:** Все факты (площадь арены, наличие фитнес-студий) подкреплены `managerCopy`.\n*   **Улучшение:** В сцене 4 (Арена) текст очень информативен. Убедиться, что `crossfade` не перегрузит кадр, так как текста много.\n\n#### 2. Work at Home (25 сек.)\n*   **Связь:** Эмоция (пауза, рутина, переключение) $\\rightarrow$ Объекты (Кафе, Магазины, Бульвар, ПВЗ) $\\rightarrow$ Выбор под обычный день.\n*   **Доказательства:** Список брендов (Ozon, Яндекс и др.) в `managerCopy` служит для контекста, а не для прямой привязки к конкретному фото (что правильно, так как фото — иллюстрации).\n*   **Улучшение:** Сцена 3 (Бульвар) — отличный мостик от «работы за экраном» к «жизни в Эко Бунино».\n\n### Вердикт\n**Сценарии готовы к производству.** \n*   **Смысл:** Четкий, без «воды».\n*   **Ясность:** Высокая.\n*   **Доказательства:** Соответствуют манифесту.\n*   **Рекомендация для анимации:** Соблюдать `nativeResolve` — статичные подписи обеспечат читаемость при быстром темпе (23-25 сек на 5-6 сцен).",
+        "reasoning_content": "*   *Goal:* Sell apartments in \"Eco Bunino\" by linking life scenes to specific residential complex (RC) features (not just random pretty pictures).\n*   *Content:* Two video scripts (\"Sport and Nature\" and \"Work at Home\").\n*   *Constraints:*\n    *   No changes to original names/schools/kindergartens.\n    *   No checking of actual organization operations (it's a text review of meaning/clarity/evidence).\n    *   Each scene must have an emotional caption and a short `projectLink` to a specific feature.\n    *   Metadata contains specific instructions (disclaimers removed from main text, but kept in metadata; separation of photos and illustrations; no specific cafe/store names in illustrations; no \"unestablished park\" - replaced with real courtyard; kitchen replaced with boulevard; school replaced with collages; endings lead to apartment selection).\n    *   Facts must be backed by `existingManagerCopy` or `sourceManifest`.\n    *   Animation: `nativeResolve` (short photo motion/crossfade, static captions).\n    *   Word count: Under 350 words.\n    *   Review focus: Critical blockers, emotion $\\rightarrow$ RC feature $\\rightarrow$ apartment choice link, risks of using stock photos as named venues, specific improvements.\n    *   No repetitive disclaimers on every frame.\n\n    *   **Script 1: \"Sport and Nature\" (23s)**\n        *   Scene 1: Forest/Eco-trails. Caption: \"After work - towards the forest\". Link: \"Forest with eco-trails at the border of Eco Bunino\". Evidence: Manager copy mentions forest, park, etc.\n        *   Scene 2: Courtyard/Activity. Caption: \"Going into the courtyard - a change of scenery\". Link: \"Courtyards in Eco Bunino have places for rest and activity\". Evidence: Pergola, sport area.\n        *   Scene 3: Fitness. Caption: \"Training fits your evening\". Link: \"Fitness studios in Eco Bunino\". Evidence: Stop For Fit, Na Sport, XFIT Point. *Note: Image is an illustration, not a named studio.*\n        *   Scene 4: Ice Arena. Caption: \"Meet friends on the ice\". Link: \"Ice arena in Eco Bunino\". Evidence: Samolyot Arena (4000 sqm, 1800 sqm field).\n        *   Scene 5: Conclusion. Caption: \"We will choose an apartment for your rhythm of life\". Link: \"Eco Bunino: walks, training, and meetings on ice\".\n\n    *   **Script 2: \"Work at Home\" (25s)**\n        *   Scene 1: Coffee/Breakfast. Caption: \"Coffee before the first call\". Link: \"Cafes and services work on the first floors of Eco Bunino\". Evidence: Zdravste, VkusVill, Magnit, etc. *Note: Image is an illustration.*\n        *   Scene 2: Groceries. Caption: \"Groceries - between your errands\". Link: \"Shops on the first floors of Eco Bunino\". Evidence: Magnit, Pyaterochka, etc. *Note: Image is an illustration.*\n        *   Scene 3: Lunch/Walk. Caption: \"At lunch - step away from the screen\". Link: \"Boulevard of Eco Bunino for a short walk\". Evidence: Boulevard, paths, lawns.\n        *   Scene 4: Pickups. Caption: \"Pick up an order - on the way home\". Link: \"Pickup points on the first floors of Eco Bunino\". Evidence: Yandex, Ozon, WB, SDEK, Avito.\n        *   Scene 5: Forest/Walk. Caption: \"After calls - for a walk in the forest\". Link: \"Forest at the border of the quarter helps change the scenery\". Evidence: Eco-trails, picnic spots.\n        *   Scene 6: Conclusion. Caption: \"We will choose an apartment for your usual day\". Link: \"Coffee, orders, and walks - life in Eco Bunino\".\n\n    *   *Critical Blockers:*\n        *   The logic \"Emotion $\\rightarrow$ Feature $\\rightarrow$ Choice\" is present.\n        *   The distinction between \"Author Project Photo\" (real) and \"Illustration\" (generic) is crucial to avoid legal/misleading claims.\n        *   The \"namedVenueIdentityClaim\" is correctly set to `false` for illustrations.\n\n    *   *Emotion $\\rightarrow$ Feature $\\rightarrow$ Choice Link:*\n        *   Script 1: Movement/Nature $\\rightarrow$ Forest/Courtyard/Fitness/Arena $\\rightarrow$ Apartment for rhythm. (Good)\n        *   Script 2: Morning/Routine $\\rightarrow"
+      }
+    }
+  ],
+  "created": 1797549331,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1723,
+    "prompt_tokens": 6667,
+    "total_tokens": 8390,
+    "prompt_tokens_details": {
+      "cached_tokens": 7
+    }
+  },
+  "id": "chatcmpl-zSwJPv6zNcyZXlLbH99e2l7L8ZQs9wu2",
+  "timings": {
+    "cache_n": 7,
+    "prompt_n": 6660,
+    "prompt_ms": 3554.579,
+    "prompt_per_token_ms": 0.5337205705705707,
+    "prompt_per_second": 1873.639606828263,
+    "predicted_n": 1723,
+    "predicted_ms": 54834.925,
+    "predicted_per_token_ms": 31.84374274099884,
+    "predicted_per_second": 31.403343763121768
+  }
+}

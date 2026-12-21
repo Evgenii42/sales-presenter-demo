@@ -1,0 +1,329 @@
+{
+  "B07": {
+    "title": "Характер дома",
+    "start": 0,
+    "frames": 625,
+    "seconds": 25.0,
+    "sha256": "15cb3b0c12117c87f1ce7238839029230f9f555fae8bb08f8f779f18b96fef0f",
+    "bytes": 16145675,
+    "shots": [
+      {
+        "frame": 0,
+        "count": 75,
+        "chapter": "От двора к дому"
+      },
+      {
+        "frame": 75,
+        "count": 50,
+        "chapter": "Возвращение"
+      },
+      {
+        "frame": 125,
+        "count": 75,
+        "chapter": "Ритм окон"
+      },
+      {
+        "frame": 200,
+        "count": 100,
+        "chapter": "Когда в окнах загорается свет"
+      },
+      {
+        "frame": 300,
+        "count": 63,
+        "chapter": "Взгляд из окна"
+      },
+      {
+        "frame": 363,
+        "count": 87,
+        "chapter": "Фактура и цвет"
+      },
+      {
+        "frame": 450,
+        "count": 75,
+        "chapter": "Встреча дома"
+      },
+      {
+        "frame": 525,
+        "count": 100,
+        "chapter": "От окна к устройству дома"
+      }
+    ],
+    "edl": [
+      {
+        "frame": 0,
+        "count": 200,
+        "source": "source/01-character.webm",
+        "sourceStartFrame": 0,
+        "sourceSha256": "f9f4b3d428c5d37962998daa9353ecdd8f5cfdd9cde2f0db32b88926e9c73dc8",
+        "sourceEndFrameExclusive": 200,
+        "sourceStartPTS_ms": 0,
+        "recordStartPTS_ms": 0
+      },
+      {
+        "frame": 200,
+        "count": 100,
+        "source": "source/d81fcc87-a727-52ad-8683-543817b8cb41.webm",
+        "sourceStartFrame": 225,
+        "sourceSha256": "74c2ac5badbf22f8a5522a4995ccf37e5a72e0056fda7f7824ba50085a82764c",
+        "sourceEndFrameExclusive": 325,
+        "sourceStartPTS_ms": 9000,
+        "recordStartPTS_ms": 8000
+      },
+      {
+        "frame": 300,
+        "count": 325,
+        "source": "source/01-character.webm",
+        "sourceStartFrame": 200,
+        "sourceSha256": "f9f4b3d428c5d37962998daa9353ecdd8f5cfdd9cde2f0db32b88926e9c73dc8",
+        "sourceEndFrameExclusive": 525,
+        "sourceStartPTS_ms": 8000,
+        "recordStartPTS_ms": 12000
+      }
+    ],
+    "decodedPTS": "source/B07-pts.json"
+  },
+  "B07C": {
+    "title": "Теплый вечер",
+    "start": 0,
+    "frames": 625,
+    "seconds": 25.0,
+    "sha256": "b25f0143fa0d58de4000ca825dcfb15c39e94e07cb045e223f54907c9466bbc7",
+    "bytes": 6473805,
+    "shots": [
+      {
+        "frame": 0,
+        "count": 66,
+        "chapter": "Вечер за столом"
+      },
+      {
+        "frame": 66,
+        "count": 75,
+        "chapter": "Окно у стола"
+      },
+      {
+        "frame": 141,
+        "count": 95,
+        "chapter": "Каркас"
+      },
+      {
+        "frame": 236,
+        "count": 90,
+        "chapter": "Наружная стена"
+      },
+      {
+        "frame": 326,
+        "count": 90,
+        "chapter": "Утепление"
+      },
+      {
+        "frame": 416,
+        "count": 95,
+        "chapter": "Фасад и окно"
+      },
+      {
+        "frame": 511,
+        "count": 114,
+        "chapter": "От тепла к тишине"
+      }
+    ],
+    "edl": [
+      {
+        "frame": 0,
+        "count": 66,
+        "source": "source/warmth-i01.webm",
+        "sourceStartFrame": 0,
+        "sourceEndFrameExclusive": 66,
+        "sourceStartPTS_ms": 0,
+        "recordStartPTS_ms": 0,
+        "sourceSha256": "dc632d7d145b8840b447b960727c1cd434b145fc8439f8ecedf858024a513548"
+      },
+      {
+        "frame": 66,
+        "count": 75,
+        "source": "source/tea.mp4",
+        "sourceStartFrame": 0,
+        "sourceEndFrameExclusive": 75,
+        "sourceStartPTS_ms": 0,
+        "recordStartPTS_ms": 2640,
+        "sourceSha256": "a8d32b8ee4a6b725f8f34aa8a820554f4e98d90a9280997d4cfd857180a1c623"
+      },
+      {
+        "frame": 141,
+        "count": 370,
+        "source": "source/warmth-i01.webm",
+        "sourceStartFrame": 230,
+        "sourceEndFrameExclusive": 600,
+        "sourceStartPTS_ms": 9200,
+        "recordStartPTS_ms": 5640,
+        "sourceSha256": "dc632d7d145b8840b447b960727c1cd434b145fc8439f8ecedf858024a513548"
+      },
+      {
+        "frame": 511,
+        "count": 114,
+        "source": "source/book.mp4",
+        "sourceStartFrame": 0,
+        "sourceEndFrameExclusive": 114,
+        "sourceStartPTS_ms": 0,
+        "recordStartPTS_ms": 20440,
+        "sourceSha256": "a98539e26f569fe2ec3f27a06fbd23212bedd0c9b56fee08de9c565c6d9c0716"
+      }
+    ],
+    "decodedPTS": "source/B07C-pts.json"
+  },
+  "S71.1": {
+    "title": "У каждого свой вечер",
+    "start": 0,
+    "frames": 750,
+    "seconds": 30.0,
+    "sha256": "8af16b20cccf2af696cc649ea832716c081bcea14787fdbe636c117dcbe6a086",
+    "bytes": 7182749,
+    "shots": [
+      {
+        "frame": 0,
+        "count": 95,
+        "chapter": "Звонок и сказка"
+      },
+      {
+        "frame": 95,
+        "count": 65,
+        "chapter": "Работа и отдых"
+      },
+      {
+        "frame": 160,
+        "count": 125,
+        "chapter": "Как голос передается через стену"
+      },
+      {
+        "frame": 285,
+        "count": 110,
+        "chapter": "Снижение передачи звука"
+      },
+      {
+        "frame": 395,
+        "count": 80,
+        "chapter": "Шаг и перекрытие"
+      },
+      {
+        "frame": 475,
+        "count": 80,
+        "chapter": "Передача через стык"
+      },
+      {
+        "frame": 555,
+        "count": 92,
+        "chapter": "Решения в комплексе"
+      },
+      {
+        "frame": 647,
+        "count": 103,
+        "chapter": "Последняя страница"
+      }
+    ],
+    "edl": [
+      {
+        "frame": 0,
+        "count": 160,
+        "source": "source/03-sound.webm",
+        "sourceStartFrame": 0,
+        "sourceSha256": "78388b4ed169a6d4d818c9c17f171b182ba06834d301b414d6c51da67046f81b",
+        "sourceEndFrameExclusive": 160,
+        "sourceStartPTS_ms": 0,
+        "recordStartPTS_ms": 0
+      },
+      {
+        "frame": 160,
+        "count": 125,
+        "source": "source/2fd1a856-bd70-5d8c-965d-1ffe49263b33.webm",
+        "sourceStartFrame": 200,
+        "sourceSha256": "c5777659f1e1fc5826b584538d4a223eddb9be9162c3b2d3e958615d2f462403",
+        "sourceEndFrameExclusive": 325,
+        "sourceStartPTS_ms": 8000,
+        "recordStartPTS_ms": 6400
+      },
+      {
+        "frame": 285,
+        "count": 465,
+        "source": "source/03-sound.webm",
+        "sourceStartFrame": 160,
+        "sourceSha256": "78388b4ed169a6d4d818c9c17f171b182ba06834d301b414d6c51da67046f81b",
+        "sourceEndFrameExclusive": 625,
+        "sourceStartPTS_ms": 6400,
+        "recordStartPTS_ms": 11400
+      }
+    ],
+    "decodedPTS": "source/S71.1-pts.json"
+  },
+  "S73.1": {
+    "title": "Выбор квартиры под свой вечер",
+    "start": 0,
+    "frames": 750,
+    "seconds": 30.0,
+    "sha256": "1773629b327e7869eb8d61f51d8d121f3aa6541e60b7f06ce00a62624dba0ee1",
+    "bytes": 7534894,
+    "shots": [
+      {
+        "frame": 0,
+        "count": 75,
+        "chapter": "Вечер на плане"
+      },
+      {
+        "frame": 75,
+        "count": 150,
+        "chapter": "Спальня и маршрут"
+      },
+      {
+        "frame": 225,
+        "count": 150,
+        "chapter": "Рабочее место"
+      },
+      {
+        "frame": 375,
+        "count": 150,
+        "chapter": "Соседство зон"
+      },
+      {
+        "frame": 525,
+        "count": 125,
+        "chapter": "План из материалов проекта"
+      },
+      {
+        "frame": 650,
+        "count": 100,
+        "chapter": "Проверим на вашем плане"
+      }
+    ],
+    "edl": [
+      {
+        "frame": 0,
+        "count": 525,
+        "source": "source/04-choice.webm",
+        "sourceStartFrame": 0,
+        "sourceSha256": "1f607dfd5357665afbf3b37e9fea3aa8e219adc1fad80c5101cf7ac1a27c7c81",
+        "sourceEndFrameExclusive": 525,
+        "sourceStartPTS_ms": 0,
+        "recordStartPTS_ms": 0
+      },
+      {
+        "frame": 525,
+        "count": 125,
+        "source": "source/plan-card.png",
+        "sourceStartFrame": 0,
+        "sourceSha256": "0a0cca45ebb8178972da7e04b5cffd3ee6bede308baa848afcb87833d5318fca",
+        "sourceEndFrameExclusive": 125,
+        "sourceStartPTS_ms": 0,
+        "recordStartPTS_ms": 21000
+      },
+      {
+        "frame": 650,
+        "count": 100,
+        "source": "source/04-choice.webm",
+        "sourceStartFrame": 525,
+        "sourceSha256": "1f607dfd5357665afbf3b37e9fea3aa8e219adc1fad80c5101cf7ac1a27c7c81",
+        "sourceEndFrameExclusive": 625,
+        "sourceStartPTS_ms": 21000,
+        "recordStartPTS_ms": 26000
+      }
+    ],
+    "decodedPTS": "source/S73.1-pts.json"
+  }
+}

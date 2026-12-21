@@ -1,0 +1,5 @@
+# Design
+
+Content-only active brand U01–U04 overrides in presentation-edits.json. Existing stage title, four-frame order, images, captions, arrows, positions, metadata icons and navigation are preserved. Align Nikita's school material with U03 and sports material with U04. Keep his mandatory-condition question as an optional private prompt at the end of U04. The existing needs dialog records any new information; no new runtime, automatic inference or questionnaire is introduced.
+
+Read the latest main before applying. Store source SHAs, full before/after records and a human-readable editorial mapping. Preserve all unrelated records, including P01/P02 and latest browser edits, plus global and layout values. Local Gemma is the first model review; Together stays disabled. Browser checks cover exact visible copy, private prompts, visual preservation, sequential navigation, and persistence of a sample request across the block and reload. Factual claims remain source material, not independently validated in this editorial change.

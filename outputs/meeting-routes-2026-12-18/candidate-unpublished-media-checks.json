@@ -1,0 +1,15 @@
+{
+  "checks": [
+    {
+      "name": "New route clips are not eagerly loaded by the opening",
+      "ok": true
+    },
+    {
+      "name": "Candidate document validates",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 20000ms exceeded."
+  ]
+}

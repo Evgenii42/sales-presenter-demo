@@ -1,0 +1,90 @@
+{
+  "live": false,
+  "checks": [
+    {
+      "name": "Both additional slides present in stage graph",
+      "ok": true
+    },
+    {
+      "name": "auto C-9801a55d-1994-5211-9bf4-36ab9405d2b1 exact intro text",
+      "ok": true
+    },
+    {
+      "name": "auto C-9801a55d-1994-5211-9bf4-36ab9405d2b1 original photo and private manager notes",
+      "ok": true
+    },
+    {
+      "name": "auto exact expanded sequence and one merge",
+      "ok": true
+    },
+    {
+      "name": "auto reaches infrastructure",
+      "ok": true
+    },
+    {
+      "name": "transit C-790df492-b65b-504d-aaa4-b4586c612ae8 exact intro text",
+      "ok": true
+    },
+    {
+      "name": "transit C-790df492-b65b-504d-aaa4-b4586c612ae8 original photo and private manager notes",
+      "ok": true
+    },
+    {
+      "name": "transit exact expanded sequence and one merge",
+      "ok": true
+    },
+    {
+      "name": "transit reaches infrastructure",
+      "ok": true
+    },
+    {
+      "name": "mixed C-790df492-b65b-504d-aaa4-b4586c612ae8 exact intro text",
+      "ok": true
+    },
+    {
+      "name": "mixed C-790df492-b65b-504d-aaa4-b4586c612ae8 original photo and private manager notes",
+      "ok": true
+    },
+    {
+      "name": "mixed C-9801a55d-1994-5211-9bf4-36ab9405d2b1 exact intro text",
+      "ok": true
+    },
+    {
+      "name": "mixed C-9801a55d-1994-5211-9bf4-36ab9405d2b1 original photo and private manager notes",
+      "ok": true
+    },
+    {
+      "name": "mixed exact expanded sequence and one merge",
+      "ok": true
+    },
+    {
+      "name": "mixed reaches infrastructure",
+      "ok": true
+    },
+    {
+      "name": "walking exact expanded sequence and one merge",
+      "ok": true
+    },
+    {
+      "name": "walking reaches infrastructure",
+      "ok": true
+    },
+    {
+      "name": "Back from infrastructure returns to common route check",
+      "ok": true
+    },
+    {
+      "name": "Mixed selection survives reload",
+      "ok": true
+    },
+    {
+      "name": "Reload keeps new intro as branch entry",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

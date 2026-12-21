@@ -1,0 +1,7 @@
+- [x] Freeze the current publication and protected assets.
+- [x] Merge the two car screens, review and publish that small increment.
+- [x] Verify new routes and source recognizable licensed photographs.
+- [x] Review the faster storyboard with local Gemma.
+- [x] Produce the illustrated film in Resolve and export WebM.
+- [x] Check decoding, visuals, scope and synchronized playback.
+- [x] Publish the illustrated film and record live acceptance.

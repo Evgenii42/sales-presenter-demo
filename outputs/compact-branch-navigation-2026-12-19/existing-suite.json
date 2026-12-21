@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "test": "tests/brand-data.cjs",
+      "ok": true
+    },
+    {
+      "test": "tests/prototype.cjs",
+      "ok": false,
+      "error": "Command failed: C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1216-1161-0_26.1216.1161.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe tests/prototype.cjs\nlocator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#visual-options button').last()\u001b[22m\n\n    at C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\tests\\prototype.cjs:31:32 {\n  log: [ \"  - waiting for locator('#visual-options button').last()\" ],\n  name: 'TimeoutError'\n}\n"
+    }
+  ],
+  "full": false
+}

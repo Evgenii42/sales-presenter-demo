@@ -1,0 +1,25 @@
+{
+  "contentCommit": "35ed38124a6318d67c7760c23bfad30e027ff027",
+  "controlsCommit": "9bf7e5942f4ae82679d67c9b26d665afb92b96b1",
+  "candidateChecks": 57,
+  "liveChecks": 55,
+  "initialLegacyRun": {
+    "scripts": 45,
+    "passed": 44,
+    "failures": [
+      {
+        "file": "tests/zhanna-reference-ui.cjs",
+        "index": 10,
+        "status": 1,
+        "timedOut": false
+      }
+    ]
+  },
+  "correctedReferenceAssertions": 30,
+  "panelAssertions": 9,
+  "testScriptsCovered": 46,
+  "liveUrl": "https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=final",
+  "clientNativeControls": false,
+  "clientPlaybackPanel": false,
+  "sourceFactsExternallyVerified": false
+}

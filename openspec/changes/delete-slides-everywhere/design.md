@@ -1,0 +1,2 @@
+# Reversible slide suppression
+Use skipped-slides as a content setting. Keep logical graph nodes and edges so removing a branch entry, merge or stage boundary does not destroy conditions or earlier-stage exits. The runtime skips their visual frames. A removed question retains a logical transition node with no client frame. Existing hidden-slides and node removal remain compatible. Undo restores the layout snapshot. Keep at least one main presentation screen.

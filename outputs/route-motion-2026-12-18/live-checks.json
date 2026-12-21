@@ -1,0 +1,237 @@
+{
+  "checks": [
+    {
+      "name": "Protected bytes: media/editor/8dfcc82a-2c87-5fc8-9ece-c8103f3d9ec3.webm",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+      "ok": true
+    },
+    {
+      "name": "Protected bytes: media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+      "ok": true
+    },
+    {
+      "name": "All other scene records remain exact",
+      "ok": true
+    },
+    {
+      "name": "Only the agreed duplicate skip changes layout; graph edges stay exact",
+      "ok": true
+    },
+    {
+      "name": "Live Pages serves the exact accepted revision",
+      "ok": true
+    },
+    {
+      "name": "Live immutable WebM bytes match the decoded release",
+      "ok": true
+    },
+    {
+      "name": "Document passes the real validator",
+      "ok": true
+    },
+    {
+      "name": "stadium-luzhniki routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "stadium-spartak routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "stadium-dynamo routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "stadium-cska routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "stadium-lokomotiv routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "stadium-torpedo routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "kremlin routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "vdnh routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "tretyakov routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "sheremetyevo routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "sheremetyevo-d routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "domodedovo routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "zhukovsky routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "station-leningradsky routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "station-yaroslavsky routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "station-kazansky routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "station-kievsky routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "station-belorussky routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "station-paveletsky routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "station-kursky routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "station-rizhsky routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "station-savyolovsky routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "station-vostochny routes to the selected stadium address",
+      "ok": true
+    },
+    {
+      "name": "Personal route addresses still work",
+      "ok": true
+    },
+    {
+      "name": "T01.2 actual new WebM and geometry match in both windows",
+      "ok": true
+    },
+    {
+      "name": "T01.2 starts paused, contained, silent, without loops or client controls",
+      "ok": true
+    },
+    {
+      "name": "T01.2 removes old photo pins and unverified metadata",
+      "ok": true
+    },
+    {
+      "name": "T01.2 actual media uses same-origin delivery",
+      "ok": true
+    },
+    {
+      "name": "T01.2 manager seek reaches the same client frame",
+      "ok": true
+    },
+    {
+      "name": "T01.2 private play, speed and pause synchronize",
+      "ok": true
+    },
+    {
+      "name": "T01.3 actual new WebM and geometry match in both windows",
+      "ok": true
+    },
+    {
+      "name": "T01.3 starts paused, contained, silent, without loops or client controls",
+      "ok": true
+    },
+    {
+      "name": "T01.3 removes old photo pins and unverified metadata",
+      "ok": true
+    },
+    {
+      "name": "T01.3 actual media uses same-origin delivery",
+      "ok": true
+    },
+    {
+      "name": "T01.3 manager seek reaches the same client frame",
+      "ok": true
+    },
+    {
+      "name": "T01.3 private play, speed and pause synchronize",
+      "ok": true
+    },
+    {
+      "name": "T02.6 actual new WebM and geometry match in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.6 starts paused, contained, silent, without loops or client controls",
+      "ok": true
+    },
+    {
+      "name": "T02.6 removes old photo pins and unverified metadata",
+      "ok": true
+    },
+    {
+      "name": "T02.6 actual media uses same-origin delivery",
+      "ok": true
+    },
+    {
+      "name": "T02.6 manager seek reaches the same client frame",
+      "ok": true
+    },
+    {
+      "name": "T02.6 private play, speed and pause synchronize",
+      "ok": true
+    },
+    {
+      "name": "Repeat is explicitly optional in the manager speech",
+      "ok": true
+    },
+    {
+      "name": "Manager can ask for the personal destination",
+      "ok": true
+    },
+    {
+      "name": "Both transport stories still merge once and reach infrastructure",
+      "ok": true
+    },
+    {
+      "name": "Both selected stories remain in meeting needs",
+      "ok": true
+    },
+    {
+      "name": "No private manager panels on the client",
+      "ok": true
+    },
+    {
+      "name": "Client has no narrow-screen overflow",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

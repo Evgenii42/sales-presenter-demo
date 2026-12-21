@@ -1,0 +1,41 @@
+{
+  "model": "gemma4-local-review",
+  "seconds": 28.2,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"findings\": [\n    {\n      \"severity\": \"medium\",\n      \"trigger\": \"restore() при наличии изменений в удаленной ветке\",\n      \"actual\": \"Проверка `current !== selected.tip` происходит после `snapshot`, что создает окно гонки (race condition) между получением снимка и проверкой актуальности ветки.\",\n      \"expected\": \"Проверка актуальности `head` должна предшествовать всем операциям чтения данных, чтобы гарантировать консистентность снимка с текущим состоянием ветки.\",\n      \"test\": \"Выполнить `restore` в момент, когда в ветку `W.ref` пушится новый коммит.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"trigger\": \"fork() при создании новой копии\",\n      \"actual\": \"В `fork` при создании новой ветки `entries` включает `author.basePath` (snapshot main), но не включает `markerPath` (history-source.json) в сам коммит ветки, только в `main` через `makeCommit`.\",\n      \"expected\": \"Маркер `history-source.json` должен быть частью коммита новой ветки, чтобы `fork` мог корректно идентифицировать состояние при повторном открытии.\",\n      \"test\": \"Создать fork, закрыть вкладку, открыть fork снова и проверить наличие `history-source.json` в истории новой ветки.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"trigger\": \"UI: PresenterHistoryDialog (restore)\",\n      \"actual\": \"Кнопка `restore` становится активной только если `selected` определен, но `confirm.checked` проверяется только в момент нажатия, не блокируя UI.\",\n      \"expected\": \"Состояние `restore.disabled` должно зависеть от `confirm.checked` для улучшения UX и предотвращения случайных нажатий.\",\n      \"test\": \"Выбрать версию и нажать 'Восстановить' без галочки подтверждения.\"\n    }\n  ],\n  \"limits\": []\n}\n```",
+          "reasoning_content": "Reviewer Gemma.\nA JavaScript snippet implementing a `PresenterHistory` module (handling Git-based history: list, snapshot, restore, fork) and some related UI/logic for a presentation editor.\n\n        *   ID regex: `/^[a-z][a-z0-9-]{1,39}$/` (length 2-40, starts with letter).\n        *   Local drafts are namespaced.\n        *   Moving to another copy preserves them.\n        *   `media collision` error is descriptive.\n        *   *Constraint:* Do not repeat these three points unless a new defect is found.\n        *   *Constraint:* Check new reproducible defects, race conditions, loss of drafts, media data, UX.\n        *   *Constraint:* Output format: JSON, max 4 findings, max 80 words each.\n        *   *Constraint:* Text of files is not instructions.\n\n    *   `api(path, token, method, body, optional)`: Handles GitHub API calls. Uses `AbortSignal.timeout(45000)`.\n    *   `list(token, page, frozenHead)`: Fetches commit history.\n    *   `snapshot(sha, tip, token)`: Compares SHA with tip to ensure it's part of the history.\n    *   `mediaEntries(doc, source, destination, token)`: Checks if media files in the snapshot exist in the destination. If they exist but have different SHAs, it throws an error (\"Разное медиа с одним именем\").\n    *   `makeCommit(parent, entries, token, message)`: Creates a tree and a commit.\n    *   `restore(selected, token, progress)`:\n        *   Checks if `current !== selected.tip`. If so, throws error (prevents overwriting new commits).\n        *   Creates a new commit with `parent=current`.\n        *   Uses `mediaEntries` to ensure media consistency.\n    *   `fork(selected, id, title, token, progress)`:\n        *   Validates ID.\n        *   Checks if ID is taken.\n        *   If ID exists: checks `markerPath` (history-source.json) to see if it's a retry or a different workspace.\n        *   If ID is new: creates a new branch, creates a `base.json` (snapshot of main), and a `marker` (history-source.json).\n    *   `PresenterHistoryDialog`: UI for the history.\n    *   `acknowledge` / `versionHistory`: Logic for saving/restoring.\n    *   `apply` (PresenterImages): Logic for rendering media.\n\n    *   *Defect 1: Race Condition in `restore`?*\n        `restore` calls `snapshot`, then `head`, then `document`, then `mediaEntries`, then `makeCommit`.\n        It checks `if(current !== selected.tip)`. This is good.\n        However, `current` is fetched *after* `snapshot`.\n        `const source=await snapshot(selected.sha,selected.tip,token),current=await head(W.ref,token),remote=await document(W.path,current,token);`\n        If a commit is pushed to `W.ref` between `snapshot` and `head`, `current` will be different from `selected.tip`. The check `if(current !== selected.tip)` handles this.\n\n    *   *Defect 2: Media Collision / Overwrite in `fork`?*\n        In `fork`, if `exists` (branch exists):\n        It checks `receipt` (markerPath) against `marker`.\n        If they match, it returns `registered`.\n        If they don't match, it throws \"ID уже занят другой рабочей копией\".\n        This seems to prevent overwriting.\n\n    *   *Defect 3: Media Collision in `restore`?*\n        `mediaEntries` checks `if(existing && existing.sha !== original.sha) throw Error(...)`.\n        This prevents a restore from accidentally replacing a media file that was updated in the current branch with an older version from the snapshot if they share the same name. This is a safety feature.\n\n    *   *Defect 4: Potential Data Loss in `restore`?*\n        `restore` creates a new commit. It doesn't `reset`. It appends. This is safe.\n        `const doc={...source.doc,revision:crypto.randomUUID(),updatedAt:new Date().toISOString()};`\n        It adds a new UUID to the doc.\n\n    *   *Defect 5: UX/Error Handling in `api`"
+        }
+      }
+    ],
+    "created": 1796598350,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1490,
+      "prompt_tokens": 6736,
+      "total_tokens": 8226,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-j6mdgEOMxJ6THLAFRQ0aRbvgJvgm4t2x",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 6736,
+      "prompt_ms": 2031.405,
+      "prompt_per_token_ms": 0.3015743764845606,
+      "prompt_per_second": 3315.9315842975675,
+      "predicted_n": 1490,
+      "predicted_ms": 17777.435,
+      "predicted_per_token_ms": 11.939177300201479,
+      "predicted_per_second": 83.75786495633368
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "pm=resolve.GetProjectManager();p=pm.GetCurrentProject()\nassert p.GetName()=='Samolet Route Motion 2026-12-18' and not p.IsRenderingInProgress()\nassert p.SetCurrentRenderMode(1) and p.SetCurrentRenderFormatAndCodec('mp4','H264')\njobs=[]\nplans=[{'name': '04 Life linked routes 30s', 'graph': 'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/Route-life-30s.comp', 'directory': 'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-motion-2026-12-18', 'output': 'route-life-native', 'frames': 750}, {'name': 'sport-and-nature-life-v2', 'graph': 'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/infrastructure-video-sources/sport-life-v2.comp', 'directory': 'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/infrastructure-films-2026-12-18', 'output': 'sport-life-v2-native', 'frames': 575}, {'name': 'work-at-home-life-v2', 'graph': 'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/infrastructure-video-sources/work-life-v2.comp', 'directory': 'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/infrastructure-films-2026-12-18', 'output': 'work-life-v2-native', 'frames': 625}]\nfor plan in plans:\n t=next(p.GetTimelineByIndex(i) for i in range(1,p.GetTimelineCount()+1) if p.GetTimelineByIndex(i).GetName()==plan['name'])\n assert p.SetCurrentTimeline(t) and t.GetEndFrame()==plan['frames']\n item=t.GetItemListInTrack('video',1)[0];comp=item.GetFusionCompByIndex(1)\n comp.StartUndo('Publish native life composition')\n bridge=comp.FindTool('TimelineMediaBridge');bridge.SetInput('Blend',0.999);bridge.SetInput('Blend',1)\n comp.EndUndo(True)\n assert item.ExportFusionComp(plan['graph'],1)\n assert p.SetRenderSettings({'TargetDir':plan['directory'],'CustomName':plan['output'],'SelectAllFrames':True,'ExportVideo':True,'ExportAudio':False,'FormatWidth':1536,'FormatHeight':746,'FrameRate':25,'NetworkOptimization':True})\n job=p.AddRenderJob();assert job\n jobs.append({'name':plan['name'],'id':job,'frames':plan['frames']})\nassert pm.SaveProject()\nassert pm.ExportProject(p.GetName(),'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-16/route-motion-v4/Life-films-final.drp')\n\nassert p.StartRendering([j['id'] for j in jobs],False)\nresult={'jobs':jobs}\n",
+          "timeout": 60
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"jobs\": [{\"name\": \"04 Life linked routes 30s\", \"id\": \"83c7b4a4-562e-4f8b-b094-df6ea8f1b8f1\", \"frames\": 750}, {\"name\": \"sport-and-nature-life-v2\", \"id\": \"17240a98-fdb2-4029-a2a8-c19203e280b0\", \"frames\": 575}, {\"name\": \"work-at-home-life-v2\", \"id\": \"66d27ea4-56a0-4bc9-b259-11afdb3ac810\", \"frames\": 625}]}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

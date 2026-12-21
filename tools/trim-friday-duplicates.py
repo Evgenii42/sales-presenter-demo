@@ -1,0 +1,15 @@
+"""Trim only empty repeated recaps from the Friday source movies; keep source framing/copy."""
+import importlib.util,json,pathlib
+R=pathlib.Path(__file__).resolve().parents[1];sp=importlib.util.spec_from_file_location('clean',R/'tools/clean-main-video-copy.py');c=importlib.util.module_from_spec(sp);sp.loader.exec_module(c);O=R/'outputs/friday-showcase-2026-12-21/duplicate-cuts';O.mkdir(exist_ok=True,parents=True);doc=c.read(O.parent/'candidate.private.json');native=c.read(R/'content/meeting-2026-12-16/infrastructure-stories/sport-shopping-plan.json')['films'];sources={f['targetScene']:f for f in native};films=[]
+for scene,start,end in [('E02.1',0,344),('E02.3',0,369),('E03.1',0,344),('E03.2',0,344),('E04.1',106,244),('E04.2',106,244)]:
+ src=next(v['images']['hero']['src']for k,v in doc['scenes'].items()if k.startswith('[')and json.loads(k)[1]==scene);dest=O/(scene.lower().replace('.','-')+'-friday-trim.webm');probe=json.loads(c.run([c.FP,'-v','error','-show_streams','-of','json',R/src]));v=next(x for x in probe['streams']if x['codec_type']=='video');assert v['r_frame_rate']=='25/1'and not any(x['codec_type']=='audio'for x in probe['streams']);chapters=[];cursor=0
+ if scene in sources:
+  for shot in sources[scene]['scenes']:
+   if start<=cursor<end:chapters.append([(cursor-start)/25,shot['caption']])
+   cursor+=shot['frames']
+ else:chapters=[[0,'Аптека на проспекте Куприна'if scene=='E04.1'else'Поликлиника Троицкая · филиал № 2']]
+ raw=O/(scene+'-encoded.webm');c.run([c.FF,'-v','error','-y','-threads','1','-i',R/src,'-vf',f'trim=start_frame={start}:end_frame={end},setpts=PTS-STARTPTS','-an','-frames:v',end-start,'-c:v','libvpx-vp9','-deadline','realtime','-cpu-used','7','-threads','2','-row-mt','1','-crf','23','-b:v','0',raw]);meta=';FFMETADATA1\n'+''.join(f'[CHAPTER]\nTIMEBASE=1/25\nSTART={round(t*25)}\nEND={round(chapters[i+1][0]*25)if i+1<len(chapters)else end-start}\ntitle={title}\n'for i,(t,title)in enumerate(chapters));(O/(scene+'.ffmeta')).write_text(meta,'utf8');c.run([c.FF,'-v','error','-y','-i',raw,'-i',O/(scene+'.ffmeta'),'-map','0:v','-map_chapters','1','-map_metadata','1','-c','copy',dest]);md5=c.run([c.FF,'-v','error','-threads','1','-i',dest,'-f','framemd5','-threads','1','-']).decode();frames=sum(1 for l in md5.splitlines()if l and not l.startswith('#'));assert frames==end-start;rows=[]
+ for name,n in [('head',0),('mid',frames//2),('tail',frames-1)]:
+  pic=O/(scene+'-'+name+'.jpg');c.run([c.FF,'-v','error','-y','-threads','1','-ss',n/25,'-i',dest,'-frames:v','1','-vf','scale=640:-2','-threads','1',pic]);rows.append(pic.name)
+ films.append({'scene':scene,'file':dest.name,'oldAlias':src,'sha256':c.sha(dest),'bytes':dest.stat().st_size,'frames':frames,'fps':25,'width':v['width'],'height':v['height'],'chapters':chapters,'edl':{'sourceStart':start,'sourceEnd':end,'removed':'Repeated question/collage recap, plus context-free opening for medical clips; original factual scene retained'},'samples':rows});print('FRIDAY',scene,frames,flush=True)
+c.save(O/'release.json',{'films':films,'scope':'Friday duplicate-only cuts; source wording/framing remains original'})

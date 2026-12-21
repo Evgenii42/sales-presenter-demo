@@ -14,6 +14,7 @@ const registeredCustomSlides = new Set();
 
 function syncCustomSlides(doc) {
   const definitions=Object.entries(doc.scenes||{}).filter(([key])=>key.startsWith('$slide:'));
+  const refreshClosing=definitions.some(([key])=>key.slice(7)===currentScene&&Boolean(publicStory.scenes[currentScene]?.meetingClosing)!==Boolean(window.PresenterMeetingClosing?.enabled(doc,currentScene)));
   const desired=new Set(definitions.map(([key])=>key.slice(7)));
   for(const id of registeredCustomSlides)if(!desired.has(id)){
     delete publicStory.scenes[id];delete audienceScenes[id];delete audienceArt['custom-'+id];delete brandContent.scenes[id];delete publicStory.scenePhases[id];delete visualContexts[id];
@@ -24,7 +25,7 @@ function syncCustomSlides(doc) {
     const id=key.slice(7),title=record.fields.title||'Новый слайд',context=record.fields.context||'',artwork='custom-'+id;
     const image=record.images?.hero||{src:'media/ui/brand-full.svg',fit:'contain'};
     audienceArt[artwork]={file:image.src.replace(/^media\//,''),alt:'Самолет'};
-    publicStory.scenes[id]={id,custom:true};const stageNumber=Number(record.fields.stage)||1,stageEntry=brandContent.navigation.find(item=>item.number===stageNumber)?.entry;publicStory.scenePhases[id]=stageNumber<3?-1:(brandContent.phaseMap[stageEntry]??0);
+    publicStory.scenes[id]={id,custom:true,meetingClosing:Boolean(window.PresenterMeetingClosing?.enabled(doc,id))};const stageNumber=Number(record.fields.stage)||1,stageEntry=brandContent.navigation.find(item=>item.number===stageNumber)?.entry;publicStory.scenePhases[id]=stageNumber<3?-1:(brandContent.phaseMap[stageEntry]??0);
     visualContexts[id]=Array.from({length:20},(_,i)=>record.fields.needsMode==='question'&&record.fields['choice-'+(i+1)]?.trim()?{control:record.fields['choice-'+(i+1)],step:1,points:null}:null);
     audienceScenes[id]=[title,artwork,[]];
     brandContent.scenes[id]={title,context,artwork,captions:[],points:null,fit:image.fit};
@@ -35,6 +36,7 @@ function syncCustomSlides(doc) {
     registeredCustomSlides.add(id);
   }
   syncAuthoredScreenTypes(doc);
+  if(refreshClosing&&currentScene){const args=[currentScene,currentProject,currentLiving,currentLivingApproximate,currentEdition];currentScene=undefined;renderScene(...args);}
   if(pendingCustomRender&&publicStory.scenes[pendingCustomRender[0]]){const args=pendingCustomRender;pendingCustomRender=undefined;renderScene(...args);}
   if(pendingCustomState&&publicStory.scenes[pendingCustomState.scene]){const state=pendingCustomState;pendingCustomState=undefined;applyPublicState(state);}
 }
@@ -271,6 +273,10 @@ function renderScene(id, project = demoProject, living = "", approximate = false
       ${id === "U01" ? '<span id="scene-evidence"></span>' : ""}
     </section>`}
   </article>${sharedSlide ? '</div>' : ''}<div class="pointer" aria-hidden="true"></div>`;
+  if(publicStory.scenes[id]?.meetingClosing&&window.PresenterMeetingClosing){
+    const article=stage.querySelector('[data-scene]');article.classList.add('meeting-closing-scene');article.querySelector('figure')?.remove();article.querySelector('.detail')?.remove();
+    const host=document.createElement('section');host.dataset.anchor='visual';host.dataset.meetingClosing='';article.append(host);window.PresenterMeetingClosing.render(host,{},{});
+  }
   pointer = stage.querySelector(".pointer");
   stage.scrollTop = 0;
   sizeSharedSlide();
@@ -286,6 +292,7 @@ function sizeSharedSlide(){
 new ResizeObserver(sizeSharedSlide).observe(stage);
 
 function applyVisualAccent(index) {
+  if(publicStory.scenes[currentScene]?.meetingClosing)return;
   if (currentLiving && !hasAuthoredScreenType(currentScene)) return;
   const alternative = projectScenes[currentScene];
   const scene = alternative || publicStory.scenes[currentScene];
@@ -362,6 +369,7 @@ function applyPublicState(state) {
     renderScene(scene, demoProject, state.living, state.livingApproximate, state.edition);
   }
   applyVisualAccent(state.accent);
+  if(publicStory.scenes[state.scene]?.meetingClosing)window.PresenterMeetingClosing?.render(stage.querySelector('[data-meeting-closing]'),state.closing||{},{});
   if (state.scene === "U20") updateCatalogLinks(state.catalog);
   const section = anchor(state.position?.block);
   if (section && Number.isFinite(state.position.offset)) {
@@ -436,6 +444,7 @@ function showCompanyPreview() {
   select(scenes.includes(requested) ? requested : scenes[0]);
 }
 
+PresenterWorkspace.ready.then(() => {
 if (location.protocol === "file:") {
   if (manager) byId("workspace").hidden = false;
   showClientMessage("Откройте панель через локальный сервер Hugo.");
@@ -456,3 +465,5 @@ if (location.protocol === "file:") {
     }
   }
 }
+
+});

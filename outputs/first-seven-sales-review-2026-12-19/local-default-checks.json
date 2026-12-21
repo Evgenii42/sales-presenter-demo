@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "name": "Fresh catalog URL loaded",
+      "ok": true
+    },
+    {
+      "name": "family-30 source defaults match exact montage chapters",
+      "ok": true
+    },
+    {
+      "name": "character source defaults match exact montage chapters",
+      "ok": true
+    },
+    {
+      "name": "warmth source defaults match exact montage chapters",
+      "ok": true
+    },
+    {
+      "name": "sound source defaults match exact montage chapters",
+      "ok": true
+    },
+    {
+      "name": "Default button restores seven construction chapters instead of Start",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

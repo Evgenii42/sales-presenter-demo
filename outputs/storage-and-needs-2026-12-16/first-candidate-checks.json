@@ -1,0 +1,24 @@
+{
+  "live": false,
+  "checks": [
+    {
+      "name": "Five frames work without required answers",
+      "ok": true
+    },
+    {
+      "name": "Family choices visible",
+      "ok": true
+    },
+    {
+      "name": "Family answer highlighted and fills children",
+      "ok": true
+    },
+    {
+      "name": "Family selection keeps brand content",
+      "ok": false
+    }
+  ],
+  "errors": [
+    "Family selection keeps brand content"
+  ]
+}

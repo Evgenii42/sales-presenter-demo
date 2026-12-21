@@ -1,0 +1,574 @@
+{
+  "base": "https://evgenii42.github.io/sales-presenter-demo/",
+  "checks": [
+    {
+      "name": "route-r02-u05 correct source manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 no added draft title manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 correct source client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 no added draft title client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 chapter count",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 precise chapter defaults",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 client controls absent",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 synchronized chapter 3",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 synchronized chapter 6",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 synchronized chapter 10",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 synchronized chapter 14",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 speed sync",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 correct source manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 no added draft title manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 correct source client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 no added draft title client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 chapter count",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 precise chapter defaults",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 client controls absent",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 synchronized chapter 3.24",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 synchronized chapter 6.12",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 synchronized chapter 10.12",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 synchronized chapter 14.12",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 synchronized chapter 20.12",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 speed sync",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 correct source manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 no added draft title manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 correct source client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 no added draft title client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 chapter count",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 precise chapter defaults",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 client controls absent",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 3.6",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 6.6",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 10.6",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 15.6",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 21.6",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 25.6",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 29.6",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 36.6",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 41.08",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 43.88",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 47.08",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 49.88",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 synchronized chapter 53.48",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 speed sync",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 correct source manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 no added draft title manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 correct source client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 no added draft title client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 chapter count",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 precise chapter defaults",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 client controls absent",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 synchronized chapter 3.28",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 synchronized chapter 8.28",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 synchronized chapter 14.28",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 synchronized chapter 18.28",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 synchronized chapter 22.28",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 synchronized chapter 25.28",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 speed sync",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 correct source manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 no added draft title manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 correct source client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 no added draft title client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 chapter count",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 precise chapter defaults",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 client controls absent",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 synchronized chapter 3.2",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 synchronized chapter 5.88",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 synchronized chapter 9.88",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 synchronized chapter 14.88",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 synchronized chapter 18.88",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 synchronized chapter 21.44",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 speed sync",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 correct source manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 no added draft title manager",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 correct source client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 no added draft title client",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 chapter count",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 precise chapter defaults",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 client controls absent",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 3",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 7",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 12",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 18",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 22",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 26",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 33",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 37",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 40.52",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 synchronized chapter 44.12",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 speed sync",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 gallery without extra status badge",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 gallery notes",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 original comparison",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 gallery source",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 gallery without extra status badge",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 gallery notes",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 original comparison",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 gallery source",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 gallery without extra status badge",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 gallery notes",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 original comparison",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 gallery source",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 gallery without extra status badge",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 gallery notes",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 original comparison",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 gallery source",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 gallery without extra status badge",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 gallery notes",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 original comparison",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 gallery source",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 gallery without extra status badge",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 gallery notes",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 original comparison",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 gallery source",
+      "ok": true
+    },
+    {
+      "name": "All earlier latest deliveries preserved",
+      "ok": true
+    },
+    {
+      "name": "Original inventory preserved",
+      "ok": true
+    },
+    {
+      "name": "Coffee r08 still available",
+      "ok": true
+    },
+    {
+      "name": "Previously published children films retained",
+      "ok": true
+    },
+    {
+      "name": "Preview retains six films and existing reference",
+      "ok": true
+    },
+    {
+      "name": "route-r02-u05 preview URL preserves subpath",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-1 preview URL preserves subpath",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-2 preview URL preserves subpath",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t01-3 preview URL preserves subpath",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-1 preview URL preserves subpath",
+      "ok": true
+    },
+    {
+      "name": "route-r02-t02-6 preview URL preserves subpath",
+      "ok": true
+    },
+    {
+      "name": "Preview attribution link exists",
+      "ok": true
+    },
+    {
+      "name": "Attribution document is reachable",
+      "ok": true
+    },
+    {
+      "name": "No browser errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

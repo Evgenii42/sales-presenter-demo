@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "name": "Authored answer slots are not confused with native topic slots",
+      "ok": true
+    },
+    {
+      "name": "Two imported source answers are selected",
+      "ok": true
+    },
+    {
+      "name": "Both selected summary nodes are highlighted",
+      "ok": true
+    },
+    {
+      "name": "An unselected branch stays unhighlighted",
+      "ok": true
+    },
+    {
+      "name": "Chosen paths have highlighted arrows",
+      "ok": true
+    },
+    {
+      "name": "Both choices are saved in the full needs window",
+      "ok": true
+    },
+    {
+      "name": "Saving unrelated needs keeps both stories",
+      "ok": true
+    },
+    {
+      "name": "Opening one selected graph path preserves both selections",
+      "ok": true
+    },
+    {
+      "name": "Clearing a modal draft and cancelling preserves both selections",
+      "ok": true
+    },
+    {
+      "name": "After the first story, footer announces the second story",
+      "ok": true
+    },
+    {
+      "name": "Second history starts before the common infrastructure summary",
+      "ok": true
+    },
+    {
+      "name": "Back/Next preserves the boundary between selected histories",
+      "ok": true
+    },
+    {
+      "name": "Only after the second story does footer announce shared summary",
+      "ok": true
+    },
+    {
+      "name": "Both stories complete before one shared continuation",
+      "ok": true
+    },
+    {
+      "name": "Cancel does not change saved story choices",
+      "ok": true
+    },
+    {
+      "name": "Changing the full needs window updates the story buttons",
+      "ok": true
+    },
+    {
+      "name": "Graph updates after a choice is removed in the modal",
+      "ok": true
+    },
+    {
+      "name": "Separate clear button unchecks this fork",
+      "ok": true
+    },
+    {
+      "name": "Clearing a fork preserves unrelated request data",
+      "ok": true
+    },
+    {
+      "name": "Reload retains cleared choices and the remaining request",
+      "ok": true
+    },
+    {
+      "name": "Choice ledger, graph and next-slide cues stay private",
+      "ok": true
+    },
+    {
+      "name": "Full selection modal fits a narrow viewport",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
