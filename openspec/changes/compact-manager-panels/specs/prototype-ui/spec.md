@@ -26,3 +26,11 @@ Manager cards SHALL be collapsible while retaining their state and values indepe
 #### Scenario: Present to the client
 - **WHEN** a card is collapsed by the manager
 - **THEN** the client slide, playback and saved needs remain unchanged
+
+### Requirement: Consistent manager disclosure icons
+Native details and enhanced manager cards SHALL use matching chevrons in size, stroke, color, placement and open/closed direction.
+
+#### Scenario: Compare two header types
+- **WHEN** a native and enhanced panel are both open or both closed
+- **THEN** their chevrons have the same18pxgeometry and black1.7stroke
+- **AND** their header insets match
