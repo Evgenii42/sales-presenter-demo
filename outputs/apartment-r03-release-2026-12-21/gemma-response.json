@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "No blocking findings.\n\nThe code adheres to the provided constraints and logic:\n\n*   **Data-Loss/Integrity:** The `prepare` function uses `copy.deepcopy` for the author's candidate and performs strict assertions to ensure the existing `layout` and previously reviewed `scenes` remain unchanged. The `publish` function uses `git read-tree` and `git update-index` to ensure only explicitly tracked/overridden files are committed, preventing accidental deletion of other workspace files.\n*   **Wrong-Workspace:** The logic strictly separates `main` (shared assets/chapters) and `AUTHOR` (Evgenii's private edits). The `main` branch updates only the shared `video-chapters.json` and `index.html` (versioning), while the `author` branch receives the new `presentation-edits.json` and the 10 new scene records.\n*   **Missing-Media/Chapter:** The `prepare` function validates `sha256` and `bytes` for all assets against the manifest before proceeding. It explicitly handles the mapping of the 5 new films and the existing one-room film (r04) into the `manifest.json` and `index.html` for the author's workspace.\n*   **Concurrency:** The `publish` function includes a `fresh() == before` check at the start to prevent publishing if the remote refs have moved, and uses `--atomic` during the final push to ensure both `main` and `AUTHOR` branches are updated or neither is.\n*   **Scope:** The `main` branch's `presentation-edits.json` is checked to remain byte-identical to the original via `assert m.read(ROOT/'presentation-edits.json')==main`."
+      }
+    }
+  ],
+  "created": 1797838705,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 376,
+    "prompt_tokens": 4381,
+    "total_tokens": 4757,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-8WPtHq3pd7BoCIAL1nbhonLsDcs6j3sj",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 4381,
+    "prompt_ms": 20457.589,
+    "prompt_per_token_ms": 4.669616297648939,
+    "prompt_per_second": 214.15035760079058,
+    "predicted_n": 376,
+    "predicted_ms": 43548.98,
+    "predicted_per_token_ms": 116.13061333333334,
+    "predicted_per_second": 8.610993874024144
+  }
+}

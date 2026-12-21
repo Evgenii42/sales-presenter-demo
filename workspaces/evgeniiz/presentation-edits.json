@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "69e93be8-8d9f-4c68-96dc-14f2b423f6b7",
+  "revision": "d12e66cb-8fd1-4e54-a695-090440318aee",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -6935,6 +6935,236 @@
       },
       "captions": [],
       "objects": []
+    },
+    "[\"eko-bunino\",\"C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12\",\"brand\",\"\",0,\"media/editor/apartment-studio-r03-362fe27e.webm\"]": {
+      "fields": {
+        "title": "Студия: Воскресные сырники",
+        "intro": "",
+        "context": "",
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "manager-cue": "Посмотрим, как можно устроить жизнь в этой планировке: воскресные сырники. После ролика сравним показанные места с вашими привычками и задачами.",
+        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к соответствующей главе. После ролика продолжим разбор планировок.",
+        "manager-cue-action-display": "collapsed",
+        "manager-cue-proof": "Иллюстративный вариант обустройства по архивному плану 333994, 23,5 м². Мебель и виды из окон иллюстративные."
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-studio-r03-362fe27e.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "captions": [],
+      "objects": []
+    },
+    "$slide:C-1e63c31d-ddf1-533d-9071-313536ec2b13": {
+      "fields": {
+        "title": "Двухкомнатная: Второй билет",
+        "stage": "9",
+        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
+        "detached": "yes",
+        "role": "apartment-film",
+        "apartment-variant": "2-solo",
+        "needsMode": "none",
+        "context": ""
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-2-solo-r03-4e573f78.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "objects": []
+    },
+    "[\"eko-bunino\",\"C-169cf45e-42cf-5c6b-85ec-62f30efc6a52\",\"brand\",\"\",0,\"media/editor/apartment-3-solo-r03-3adcb3ad.webm\"]": {
+      "fields": {
+        "title": "Трехкомнатная: Синяя заплатка",
+        "intro": "",
+        "context": "",
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "manager-cue": "Посмотрим, как можно устроить жизнь в этой планировке: синяя заплатка. После ролика сравним показанные места с вашими привычками и задачами.",
+        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к соответствующей главе. После ролика продолжим разбор планировок.",
+        "manager-cue-action-display": "collapsed",
+        "manager-cue-proof": "Иллюстративный вариант обустройства по архивному плану 334720, 78,8 м². Мебель и виды из окон иллюстративные."
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-3-solo-r03-3adcb3ad.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "captions": [],
+      "objects": []
+    },
+    "$slide:C-0cfe55be-9a96-50ed-aefd-705ff582c08f": {
+      "fields": {
+        "title": "Трехкомнатная: Луна на прищепке",
+        "stage": "9",
+        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
+        "detached": "yes",
+        "role": "apartment-film",
+        "apartment-variant": "3-family",
+        "needsMode": "none",
+        "context": ""
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-3-family-r03-b97fa3ec.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "objects": []
+    },
+    "$slide:C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12": {
+      "fields": {
+        "title": "Студия: Воскресные сырники",
+        "stage": "9",
+        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
+        "detached": "yes",
+        "role": "apartment-film",
+        "apartment-variant": "studio",
+        "needsMode": "none",
+        "context": ""
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-studio-r03-362fe27e.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "objects": []
+    },
+    "$slide:C-2c8734f8-a950-56f5-8128-d915f78c1214": {
+      "fields": {
+        "title": "Двухкомнатная: Мост к ужину",
+        "stage": "9",
+        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
+        "detached": "yes",
+        "role": "apartment-film",
+        "apartment-variant": "2-family",
+        "needsMode": "none",
+        "context": ""
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-2-family-r03-e727a85b.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "objects": []
+    },
+    "$slide:C-169cf45e-42cf-5c6b-85ec-62f30efc6a52": {
+      "fields": {
+        "title": "Трехкомнатная: Синяя заплатка",
+        "stage": "9",
+        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
+        "detached": "yes",
+        "role": "apartment-film",
+        "apartment-variant": "3-solo",
+        "needsMode": "none",
+        "context": ""
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-3-solo-r03-3adcb3ad.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "objects": []
+    },
+    "[\"eko-bunino\",\"C-2c8734f8-a950-56f5-8128-d915f78c1214\",\"brand\",\"\",0,\"media/editor/apartment-2-family-r03-e727a85b.webm\"]": {
+      "fields": {
+        "title": "Двухкомнатная: Мост к ужину",
+        "intro": "",
+        "context": "",
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "manager-cue": "Посмотрим, как можно устроить жизнь в этой планировке: мост к ужину. После ролика сравним показанные места с вашими привычками и задачами.",
+        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к соответствующей главе. После ролика продолжим разбор планировок.",
+        "manager-cue-action-display": "collapsed",
+        "manager-cue-proof": "Иллюстративный вариант обустройства по архивному плану 334093, 53,8 м². Мебель и виды из окон иллюстративные."
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-2-family-r03-e727a85b.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "captions": [],
+      "objects": []
+    },
+    "[\"eko-bunino\",\"C-1e63c31d-ddf1-533d-9071-313536ec2b13\",\"brand\",\"\",0,\"media/editor/apartment-2-solo-r03-4e573f78.webm\"]": {
+      "fields": {
+        "title": "Двухкомнатная: Второй билет",
+        "intro": "",
+        "context": "",
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "manager-cue": "Посмотрим, как можно устроить жизнь в этой планировке: второй билет. После ролика сравним показанные места с вашими привычками и задачами.",
+        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к соответствующей главе. После ролика продолжим разбор планировок.",
+        "manager-cue-action-display": "collapsed",
+        "manager-cue-proof": "Иллюстративный вариант обустройства по архивному плану 334093, 53,8 м². Мебель и виды из окон иллюстративные."
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-2-solo-r03-4e573f78.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "captions": [],
+      "objects": []
+    },
+    "[\"eko-bunino\",\"C-0cfe55be-9a96-50ed-aefd-705ff582c08f\",\"brand\",\"\",0,\"media/editor/apartment-3-family-r03-b97fa3ec.webm\"]": {
+      "fields": {
+        "title": "Трехкомнатная: Луна на прищепке",
+        "intro": "",
+        "context": "",
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "manager-cue": "Посмотрим, как можно устроить жизнь в этой планировке: луна на прищепке. После ролика сравним показанные места с вашими привычками и задачами.",
+        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к соответствующей главе. После ролика продолжим разбор планировок.",
+        "manager-cue-action-display": "collapsed",
+        "manager-cue-proof": "Иллюстративный вариант обустройства по архивному плану 334720, 78,8 м². Мебель и виды из окон иллюстративные."
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-3-family-r03-b97fa3ec.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "captions": [],
+      "objects": []
     }
   },
   "layout": {
@@ -7086,5 +7316,5 @@
       "B06R|B07|any"
     ]
   },
-  "updatedAt": "2026-12-21T01:06:38.940122+00:00"
+  "updatedAt": "2026-12-21T07:36:54.691959+00:00"
 }
