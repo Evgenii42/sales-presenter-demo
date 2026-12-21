@@ -3,4 +3,6 @@
 - [x] Complete first Gemma code review and root disposition.
 - [x] Verify stage entry, preceding-stage transition, Back, six variants and private needs.
 - [x] Verify hidden welcome fallback and other workspaces.
-- [ ] Publish main and verify actual public rendering and files.
+- [x] Publish main and verify actual public rendering and files.
+
+- [ ] Connect the approved movie in Evgenii without replacing previous author records.

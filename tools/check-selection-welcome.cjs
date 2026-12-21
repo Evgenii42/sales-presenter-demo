@@ -1,7 +1,7 @@
 /* Authored welcome entry, persistent private needs and exactly one matching movie. */
 const fs=require('fs'),{chromium}=require('playwright');
 (async()=>{
- const out='outputs/selection-welcome-2026-12-21',live=process.env.WELCOME_LIVE==='1',prefix=live?'public':'local',base=live?'https://evgenii42.github.io/sales-presenter-demo/':'http://127.0.0.1:1315/',doc=JSON.parse(fs.readFileSync(out+'/candidate.json')),plan=JSON.parse(fs.readFileSync(out+'/plan.json')),checks=[],errors=[];
+ const out='outputs/selection-welcome-2026-12-21',live=process.env.WELCOME_LIVE==='1',workspace=process.env.WELCOME_WORKSPACE||'',prefix=(workspace?'author-':'')+(live?'public':'local'),base=live?'https://evgenii42.github.io/sales-presenter-demo/':'http://127.0.0.1:1315/',doc=JSON.parse(fs.readFileSync(process.env.WELCOME_CANDIDATE||out+'/candidate.json')),plan=JSON.parse(fs.readFileSync(out+'/plan.json')),checks=[],errors=[];
  const check=(name,ok)=>{checks.push({name,ok:!!ok});console.log(name,!!ok);if(!ok)throw Error(name)};
  const b=await chromium.launch(require('../tests/browser-options.cjs')());let p;
  const context=async(d,fixture=!live)=>{const c=await b.newContext({viewport:{width:1500,height:1000}});c.setDefaultTimeout(25000);if(fixture){await c.route('**/presentation-edits.json*',r=>r.fulfill({json:d}));await c.route('https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/**/media/**',r=>{
@@ -9,7 +9,7 @@ const fs=require('fs'),{chromium}=require('playwright');
   return r.fulfill({status:range?206:200,body:data.subarray(start,end+1),headers:{'Content-Type':name.endsWith('webm')?'video/webm':'image/webp','Access-Control-Allow-Origin':'*','Accept-Ranges':'bytes','Content-Length':String(end-start+1),...(range?{'Content-Range':`bytes ${start}-${end}/${data.length}`}:{})}});
  })}return c;};
  try{
-  const c=await context(doc);p=await c.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto(base+'?demo=1');await p.waitForSelector('#editor-entry:not([disabled])');
+  const c=await context(doc);p=await c.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto(base+'?demo=1'+(workspace?'&workspace='+workspace:''));await p.waitForSelector('#editor-entry:not([disabled])');
   const q=await c.newPage();q.on('pageerror',e=>errors.push(e.message));await q.goto(new URL(await p.locator('#client-link').getAttribute('href'),base).href);
   const scene=()=>p.locator('#stage [data-scene]').getAttribute('data-scene');
   const wait=async id=>{for(const page of[p,q])await page.waitForSelector('#stage [data-scene="'+id+'"]');};
