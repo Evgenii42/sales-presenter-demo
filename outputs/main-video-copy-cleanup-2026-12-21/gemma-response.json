@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "### Review: Main Movie-Copy Cleanup (Scope: `Main25movie` Derivatives)\n\n**Status:** Technical Review Complete.\n**Risk Level:** **High** (due to strict immutability requirements and complex frame-accurate dependencies).\n\n#### 1. Critical Blocking Risks\n*   **Chapter/EDL Drift:** The script recalculates chapters from `frameEDL`. Any discrepancy between the `PLAN` dictionary and the actual `endFrame` in the source `projection.json` will cause a mismatch between the video duration and the metadata/index cache, breaking the `decoded == cursor` assertion.\n*   **Still-Image Aspect Ratio/Padding:** The `still()` function uses `ImageOps.contain` to fit images into a $1920 \\times 930$ area. If the original \"registered author\" photos have non-standard aspect ratios, the `box` calculation (based on `diff`) might capture unintended whitespace or cut off critical labels/arrows.\n*   **FFmpeg Threading/Race Conditions:** Using `ThreadPoolExecutor(max_workers=2)` with `libvpx-vp9` (a heavy encoder) on a single local machine without a GPU is highly likely to cause I/O or CPU starvation, potentially leading to corrupted `encoded.webm` files or failed `md5` verification.\n*   **Metadata/Chapter Mapping:** The script uses `copy` mode for the final pass. If the `chapters.ffmeta` generation fails to account for the exact `TIMEBASE=1/25`, the chapter markers in the final `.webm` will be out of sync with the visual content.\n\n#### 2. Compliance Check\n*   **Slogan/Filler Removal:** **Pass.** The `PLAN` logic explicitly replaces \"added-copy\" (AI slogans/filler) with `None` or specific factual labels.\n*   **Data Integrity:** **Pass.** `NOTES` are correctly injected into `E04.2` (clinical) and `T01.3` (route dependence) as required.\n*   **Immutability:** **Pass.** The script targets `O/` (new workspace) and reads from `OLD/`, ensuring `Friday1–6` and `current7–9` remain untouched.\n*   **Visual Constraints:** **Pass.** `mallone` is handled via `PLAN` (static photo), and `Kindergarten4` uses `factualshots`.\n\n#### 3. Recommendation\n**Do not execute** until `all29actualautoplay` and `mediahash` tests are performed on the `local/public` window. Monitor `decoded == cursor` closely; if it fails, the `PLAN` dictionary is out of sync with the source `projection.json`."
+      }
+    }
+  ],
+  "created": 1797856143,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 583,
+    "prompt_tokens": 3918,
+    "total_tokens": 4501,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-vrgrRrb4WVFbhlE9w9SLFOegywX49XXZ",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 3918,
+    "prompt_ms": 16035.272,
+    "prompt_per_token_ms": 4.092718734047984,
+    "prompt_per_second": 244.33636049329252,
+    "predicted_n": 583,
+    "predicted_ms": 61462.643,
+    "predicted_per_token_ms": 105.60591580756014,
+    "predicted_per_second": 9.469166498420838
+  }
+}
