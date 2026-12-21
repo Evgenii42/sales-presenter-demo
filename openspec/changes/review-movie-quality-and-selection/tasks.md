@@ -1,0 +1,8 @@
+- [x] Record user steering and isolate independent producer scopes.
+- [x] Prepare and verify map and metro cuts, retaining the new-stations film.
+- [x] Publish natural video framing separately and verify actual public geometry.
+- [x] Complete city, pet and caption/architecture quality deliveries.
+- [x] Complete condensed selection film and budget conclusion.
+- [x] Integrate fresh main with scope guards; retain all author refs.
+- [x] Verify actual frames, all changed movies/chapters and both windows locally.
+- [ ] Publish and verify public media and presentation flow.

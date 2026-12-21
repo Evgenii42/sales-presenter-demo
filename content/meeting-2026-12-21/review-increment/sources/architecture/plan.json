@@ -1,0 +1,418 @@
+{
+  "films": [
+    {
+      "scene": "B07",
+      "original": "media/editor/block7-evening-r02-b07-15cb3b0c.webm",
+      "originalSha256": "15cb3b0c12117c87f1ce7238839029230f9f555fae8bb08f8f779f18b96fef0f",
+      "oldAlias": "media/editor/main-photo-b07-469b579a.webm",
+      "oldSha256": "469b579a1e9cbdb87c7e6d1a44c4b341a5b40bf5bed5f00613b3ef7161d79363",
+      "recordKeys": [
+        "[\"eko-bunino\",\"B07\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]"
+      ],
+      "frames": 625,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 25.0,
+      "chapters": [
+        [
+          0.0,
+          "От двора к дому"
+        ],
+        [
+          3.0,
+          "Посмотрим, как устроен фасад выбранного корпуса"
+        ],
+        [
+          5.0,
+          "Ритм окон"
+        ],
+        [
+          8.0,
+          "Когда в окнах загорается свет"
+        ],
+        [
+          12.0,
+          "Ритм окон, оттенки и детали помогают узнавать свой дом"
+        ],
+        [
+          14.52,
+          "Фактура и цвет"
+        ],
+        [
+          18.0,
+          "Ритм окон, оттенки и детали помогают узнавать свой дом"
+        ],
+        [
+          21.0,
+          "Посмотрим, как устроен фасад выбранного корпуса"
+        ]
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "source": "original",
+          "topicBadge": null,
+          "title": "От двора к дому"
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 125,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Посмотрим, как устроен фасад выбранного корпуса",
+          "file": "source/b07-01.png",
+          "sha256": "72a8eb57b74d3b166d7aa3da1ad6fc5ce2d6e6852d834588b6558d50a5adc42b",
+          "caption": "Посмотрим, как устроен фасад выбранного корпуса.",
+          "frozenWebpQuality": 78,
+          "previousPreparedStill": "source/stills/b07-01.webp"
+        },
+        {
+          "startFrame": 125,
+          "endFrame": 200,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Ритм окон"
+        },
+        {
+          "startFrame": 200,
+          "endFrame": 300,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Когда в окнах загорается свет"
+        },
+        {
+          "startFrame": 300,
+          "endFrame": 363,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Ритм окон, оттенки и детали помогают узнавать свой дом",
+          "file": "source/b07-04.png",
+          "sha256": "1cf50363ad5340226dfaf228f566e101a677ff8e2859bdb5266a674aaab3b714",
+          "caption": "Ритм окон, оттенки и детали помогают узнавать свой дом.",
+          "frozenWebpQuality": 78,
+          "previousPreparedStill": "source/stills/b07-04.webp"
+        },
+        {
+          "startFrame": 363,
+          "endFrame": 450,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Фактура и цвет"
+        },
+        {
+          "startFrame": 450,
+          "endFrame": 525,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Ритм окон, оттенки и детали помогают узнавать свой дом",
+          "file": "source/b07-06.png",
+          "sha256": "1cf50363ad5340226dfaf228f566e101a677ff8e2859bdb5266a674aaab3b714",
+          "caption": "Ритм окон, оттенки и детали помогают узнавать свой дом.",
+          "frozenWebpQuality": 78,
+          "previousPreparedStill": "source/stills/b07-06.webp"
+        },
+        {
+          "startFrame": 525,
+          "endFrame": 625,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Посмотрим, как устроен фасад выбранного корпуса",
+          "file": "source/b07-07.png",
+          "sha256": "72a8eb57b74d3b166d7aa3da1ad6fc5ce2d6e6852d834588b6558d50a5adc42b",
+          "caption": "Посмотрим, как устроен фасад выбранного корпуса.",
+          "frozenWebpQuality": 78,
+          "previousPreparedStill": "source/stills/b07-07.webp"
+        }
+      ],
+      "file": "B07/b07-clean-r02-final.webm",
+      "sha256": "93654c0ed2da8191540296abffffebf69505ccd85dbf80bd682584a74327be85",
+      "bytes": 11018140,
+      "newAlias": "media/editor/main-architecture-clean-b07-93654c0e.webm",
+      "audioStreams": [],
+      "technology": "CPU compositor/VP9. No Unreal or acoustic performance claim.",
+      "oldSrc": "media/editor/main-photo-b07-469b579a.webm",
+      "oldsha256": "469b579a1e9cbdb87c7e6d1a44c4b341a5b40bf5bed5f00613b3ef7161d79363",
+      "alias": "media/editor/main-architecture-clean-b07-93654c0e.webm",
+      "captionAccentStripe": false,
+      "chapterCount": 8
+    },
+    {
+      "scene": "B07C",
+      "original": "media/editor/block7-evening-r02-b07c-b25f0143.webm",
+      "originalSha256": "b25f0143fa0d58de4000ca825dcfb15c39e94e07cb045e223f54907c9466bbc7",
+      "oldAlias": "media/editor/main-photo-b07c-65a436e2.webm",
+      "oldSha256": "65a436e29424eb7266c7c8577843254d972f69995e889ed77ef93703c47be2ac",
+      "recordKeys": [
+        "[\"eko-bunino\",\"B07C\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]"
+      ],
+      "frames": 625,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 25.0,
+      "chapters": [
+        [
+          0.0,
+          "Уютный вечер начинается со стен, окон и правильных примыканий"
+        ],
+        [
+          2.64,
+          "Разберем роли каркаса, заполнения, утепления и наружной отделки"
+        ],
+        [
+          5.64,
+          "Каркас"
+        ],
+        [
+          9.44,
+          "Стена"
+        ],
+        [
+          13.04,
+          "Утепление"
+        ],
+        [
+          16.64,
+          "Окна"
+        ],
+        [
+          20.44,
+          "Уютный вечер начинается со стен, окон и правильных примыканий"
+        ]
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 66,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Уютный вечер начинается со стен, окон и правильных примыканий",
+          "file": "source/b07c-00.png",
+          "sha256": "8d1fe3f983575e2b291b8ba6e5172c7be64e19dce50b52bb5c67f48f1be42fd5",
+          "caption": "Уютный вечер начинается со стен, окон и правильных примыканий.",
+          "frozenWebpQuality": 86,
+          "previousPreparedStill": "source/stills/b07c-00.webp"
+        },
+        {
+          "startFrame": 66,
+          "endFrame": 141,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Разберем роли каркаса, заполнения, утепления и наружной отделки",
+          "file": "source/b07c-01.png",
+          "sha256": "edab99e88064dd1bee6293e48989ca5ec956aa7a329aac1f1612748a77be83d3",
+          "caption": "Разберем роли каркаса, заполнения, утепления и наружной отделки.",
+          "frozenWebpQuality": 86,
+          "previousPreparedStill": "source/stills/b07c-01.webp"
+        },
+        {
+          "startFrame": 141,
+          "endFrame": 236,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Каркас"
+        },
+        {
+          "startFrame": 236,
+          "endFrame": 326,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Стена"
+        },
+        {
+          "startFrame": 326,
+          "endFrame": 416,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Утепление"
+        },
+        {
+          "startFrame": 416,
+          "endFrame": 511,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Окна"
+        },
+        {
+          "startFrame": 511,
+          "endFrame": 625,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Уютный вечер начинается со стен, окон и правильных примыканий",
+          "file": "source/b07c-06.png",
+          "sha256": "8d1fe3f983575e2b291b8ba6e5172c7be64e19dce50b52bb5c67f48f1be42fd5",
+          "caption": "Уютный вечер начинается со стен, окон и правильных примыканий.",
+          "frozenWebpQuality": 86,
+          "previousPreparedStill": "source/stills/b07c-06.webp"
+        }
+      ],
+      "file": "B07C/b07c-clean-r02-final.webm",
+      "sha256": "cf9b9732607d38b1d5451d7477010478f7a598f5793ced2eae52a63a92bd1558",
+      "bytes": 3653672,
+      "newAlias": "media/editor/main-architecture-clean-b07c-cf9b9732.webm",
+      "audioStreams": [],
+      "technology": "CPU compositor/VP9. No Unreal or acoustic performance claim.",
+      "oldSrc": "media/editor/main-photo-b07c-65a436e2.webm",
+      "oldsha256": "65a436e29424eb7266c7c8577843254d972f69995e889ed77ef93703c47be2ac",
+      "alias": "media/editor/main-architecture-clean-b07c-cf9b9732.webm",
+      "captionAccentStripe": false,
+      "chapterCount": 7
+    },
+    {
+      "scene": "S73.1",
+      "original": "media/editor/block7-evening-r02-s73-1-1773629b.webm",
+      "originalSha256": "1773629b327e7869eb8d61f51d8d121f3aa6541e60b7f06ce00a62624dba0ee1",
+      "oldAlias": "media/editor/main-photo-s73-1-08b18304.webm",
+      "oldSha256": "08b18304c5223e2f051e24c7b3bb6da4d808de081eadb8d78e1564fd13e6f4c6",
+      "recordKeys": [
+        "[\"eko-bunino\",\"S73.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]"
+      ],
+      "frames": 750,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "seconds": 30.0,
+      "chapters": [
+        [
+          0.0,
+          "Теперь сравним расположение комнат с вашим обычным днем"
+        ],
+        [
+          3.0,
+          "Спальня и маршрут"
+        ],
+        [
+          9.0,
+          "Рабочее место"
+        ],
+        [
+          15.0,
+          "Соседство зон"
+        ],
+        [
+          21.0,
+          "План из материалов проекта"
+        ],
+        [
+          26.0,
+          "Проверим рабочее место, спальню и пути через общую зону"
+        ]
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Теперь сравним расположение комнат с вашим обычным днем",
+          "file": "source/s73-1-00.png",
+          "sha256": "0548cb69f584b646eb94d3de49c11221331d5d56a8f6ed871b6c458007e8df6c",
+          "caption": "Теперь сравним расположение комнат с вашим обычным днем.",
+          "frozenWebpQuality": 86,
+          "previousPreparedStill": "source/stills/s73-1-00.webp"
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 225,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Спальня и маршрут"
+        },
+        {
+          "startFrame": 225,
+          "endFrame": 375,
+          "source": "renderer-work-without-light-arrow",
+          "topicBadge": null,
+          "title": "Рабочее место"
+        },
+        {
+          "startFrame": 375,
+          "endFrame": 525,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Соседство зон"
+        },
+        {
+          "startFrame": 525,
+          "endFrame": 650,
+          "source": "original",
+          "topicBadge": null,
+          "title": "План из материалов проекта"
+        },
+        {
+          "startFrame": 650,
+          "endFrame": 750,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Проверим рабочее место, спальню и пути через общую зону",
+          "file": "source/s73-1-05.png",
+          "sha256": "b8b05d943039405de0c38b1bfcd0de4b8958c414a409b508837068007f4fc808",
+          "caption": "Проверим рабочее место, спальню и пути через общую зону.",
+          "frozenWebpQuality": 86,
+          "previousPreparedStill": "source/stills/s73-1-05.webp"
+        }
+      ],
+      "file": "S73.1/s73-1-clean-r02.webm",
+      "sha256": "1d88a9d9d2eb9b6052ffade5698f5c861c439c6e8fb7b9dd016c4a61702db2d7",
+      "bytes": 1081111,
+      "newAlias": "media/editor/main-architecture-clean-s73-1-1d88a9d9.webm",
+      "audioStreams": [],
+      "technology": "CPU compositor/VP9. No Unreal or acoustic performance claim.",
+      "oldSrc": "media/editor/main-photo-s73-1-08b18304.webm",
+      "oldsha256": "08b18304c5223e2f051e24c7b3bb6da4d808de081eadb8d78e1564fd13e6f4c6",
+      "alias": "media/editor/main-architecture-clean-s73-1-1d88a9d9.webm",
+      "captionAccentStripe": false,
+      "chapterCount": 6
+    },
+    {
+      "scene": "S71.1",
+      "oldSrc": "media/editor/block7-evening-r02-s71-1-8af16b20.webm",
+      "sha256": "bcc2594335b60537aec9b8b737399cd244eb4d93d9b7975007b3edd76a26d608",
+      "bytes": 2072408,
+      "fps": 25,
+      "frames": 750,
+      "chapters": [
+        [
+          0,
+          "Тишина в деталях"
+        ],
+        [
+          3.8,
+          "Стена, пол и примыкания"
+        ],
+        [
+          6.4,
+          "Воздушный шум"
+        ],
+        [
+          11.4,
+          "Звукоизоляция"
+        ],
+        [
+          15.8,
+          "Ударный шум"
+        ],
+        [
+          19,
+          "Передача через стык"
+        ],
+        [
+          22.2,
+          "Решения в комплексе"
+        ],
+        [
+          25.88,
+          "Что уточнить по квартире"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"S71.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]"
+      ],
+      "alias": "media/editor/main-photo-s71-1-bcc25943.webm",
+      "seconds": 30.0
+    }
+  ],
+  "scope": "Brand-only derivatives of Architecture4, preserving chapters/durations/semantic animation."
+}

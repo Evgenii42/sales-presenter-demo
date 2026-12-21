@@ -1701,7 +1701,7 @@ function startManager(session, send) {
     window.PresenterBlockNavigation?.refresh();
   }
   function isMeetingClosing(){return Boolean(window.PresenterMeetingClosing?.enabled(activeAuthoringDoc,currentScene));}
-  function closingProjection(){return window.PresenterMeetingClosing.project({rooms:get('lead-rooms'),kids:get('lead-children'),budget:Number(get('lead-budget')),purpose:get('lead-purpose'),when:get('lead-when'),moveDate:get('lead-date'),payment:needsExtra.payment,finish:needsExtra.finish,planFeature:needsExtra['plan-feature'],view:needsExtra.view,area:Number(needsExtra.area),floor:Number(needsExtra.floor),preferences:needsExtra.preferences,topics:[...additionalNeeds,...meetingTopics(),get('lead-topic'),...(get('work')==='yes'?['work']:[])],transport:[...travelChoices,get('lead-transport')]});}
+  function closingProjection(){const goals=selectedChoices('U15').map(n=>({2:'rent',3:'resale'})[n]).filter(Boolean);return window.PresenterMeetingClosing.project({rooms:get('lead-rooms'),kids:get('lead-children'),budget:Number(get('lead-budget')),purpose:get('lead-purpose'),when:get('lead-when'),moveDate:get('lead-date'),payment:needsExtra.payment,finish:needsExtra.finish,planFeature:needsExtra['plan-feature'],view:needsExtra.view,area:Number(needsExtra.area),floor:Number(needsExtra.floor),preferences:needsExtra.preferences,investmentGoals:goals,topics:[...additionalNeeds,...meetingTopics(),get('lead-topic'),...(get('work')==='yes'?['work']:[])],transport:[...travelChoices,get('lead-transport')]});}
   function updateMeetingClosing(){
     if(!isMeetingClosing())return;
     window.PresenterMeetingClosing.render(stage.querySelector('[data-meeting-closing]'),closingProjection(),{manager:true,onEdit:()=>byId('all-needs').click()});
