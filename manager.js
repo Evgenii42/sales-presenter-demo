@@ -207,6 +207,8 @@ function startManager(session, send) {
   let activeAuthoringDoc={scenes:{}};
   function stageHidden(number){return number===10&&activeAuthoringDoc.scenes?.$global?.fields?.['stage-10-visibility']==='hidden';}
   const stageForScene = (id) => {
+    const customStage=Number(activeAuthoringDoc.scenes?.['$slide:'+id]?.fields.stage);
+    if(customStage)return storyStages.find(stage=>stage.number===customStage);
     const gate = publicStory.scenes[id]?.gate || id;
     const comparison = brandContent.comparisonStages[id];
     return storyStages.find(stage => comparison ? stage.number === comparison : (stage.scenes.includes(gate)||stageMembership.find(s=>s.number===stage.number)?.scenes.includes(gate)));
@@ -466,6 +468,10 @@ function startManager(session, send) {
 
   function nextFor(id) {
     if(id==='U20'&&stageHidden(10))return undefined;
+    if(!activeAuthoringDoc.layout?.['story-links-nine']){
+      if(isApartmentWelcome(id)){const film=apartmentFilmTarget();if(film)return film;}
+      if(activeAuthoringDoc.scenes?.['$slide:'+id]?.fields.role==='apartment-film')return 'B09';
+    }
     if (routeGraph.handles(id)) return routeGraph.next(id);
     if (id === "U12") return "U16";
     if (id === "U16") return "U20";
@@ -1267,6 +1273,8 @@ function startManager(session, send) {
     if(followingStory&&experience?.choices.length&&id===experience.entry)byId('next').textContent=routeGraph.next(id)?'Начать выбранную историю':'Выбрать историю';
     if(followingStory&&experience&&id===experience.merge)byId('next').textContent=({6:'К архитектуре и технологиям',7:'К ценности покупки',8:'К подбору квартиры',10:'К кандидатам'})[experience.stage]||byId('next').textContent;
     showApartmentSelection();
+    if(isApartmentWelcome(id)){byId('next').hidden=false;byId('next').textContent=apartmentFilmTarget()?'Посмотреть видеопример':'Посмотреть планировки';byId('skip-scene').hidden=true;}
+    if(activeAuthoringDoc.scenes?.['$slide:'+id]?.fields.role==='apartment-film')byId('next').textContent='К разбору планировок';
     if(id==='U20'&&stageHidden(10)){byId('next').hidden=true;byId('skip-scene').hidden=true;}
     routeGraph.render();
     document.dispatchEvent(new CustomEvent("presenter:scene"));
@@ -1372,6 +1380,11 @@ function startManager(session, send) {
   }
 
   function moveForward(skipEpisodes = false) {
+    if(isApartmentWelcome(currentScene)){
+      const {rooms,variant}=apartmentStorySelection();
+      if(!['0','1','2','3'].includes(rooms)){byId('apartment-story-rooms').focus();return;}
+      if(!variant){byId('apartment-story-children').focus();return;}
+    }
     if(currentScene==='U20'&&stageHidden(10)){meetingSelection.focus();return;}
     if(currentScene==='U15R'&&futureReviewReturn()){continueAfterFuture();return;}
     if(routeGraph.handles(currentScene)&&!routeGraph.next(currentScene)){if(currentScene==='U05'&&!get('lead-transport')&&!hasAuthoredScreenType(currentScene)&&!routeGraph.targets(currentScene).length){byId('visual-controls').scrollIntoView({block:'nearest'});byId('visual-options').querySelector('button:nth-child(2)')?.focus();}else routeGraph.choose();return;}
@@ -1564,15 +1577,27 @@ function startManager(session, send) {
     byId('known-needs-empty').hidden=true;
     byId('known-needs-empty').textContent=isInfrastructureStory(currentScene)?'Если нужная тема еще неизвестна, уточните ее одним вопросом. Известные потребности подтверждаем в разговоре.':'Потребности пока не уточнены. Можно продолжить общий обзор или уточнить запрос.';
   }
+  function isApartmentWelcome(id=currentScene){return activeAuthoringDoc.scenes?.['$slide:'+id]?.fields['apartment-welcome']==='yes';}
+  function apartmentStorySelection(){
+    const rooms=get('lead-rooms'),children=get('lead-children'),familyFrom=activeAuthoringDoc.scenes?.$global?.fields?.['apartment-family-min-rooms']==='2'?2:1;
+    const variant=rooms==='0'?'studio':['1','2','3'].includes(rooms)?Number(rooms)<familyFrom?rooms:['yes','no'].includes(children)?rooms+'-'+(children==='yes'?'family':'solo'):'':'';
+    return{rooms,children,variant,familyFrom};
+  }
+  function apartmentFilmTarget(){
+    const {variant}=apartmentStorySelection();if(!variant)return undefined;
+    const hidden=new Set([...(activeAuthoringDoc.layout?.['hidden-slides']||[]),...skippedSlides]);
+    return Object.entries(activeAuthoringDoc.scenes||{}).find(([key,value])=>key.startsWith('$slide:')&&value.fields.role==='apartment-film'&&value.fields['apartment-variant']===variant&&value.fields.stage==='9'&&value.images?.hero?.kind==='video'&&!hidden.has(key.slice(7))&&publicStory.scenes[key.slice(7)])?.[0].slice(7);
+  }
   function showApartmentSelection(){
     const box=byId('apartment-story-fields');
     box.hidden=stageForScene(currentScene)?.number!==9||activeAuthoringDoc.scenes?.$global?.fields?.['apartment-stories-enabled']!=='yes';
     if(box.hidden)return;
-    const rooms=get('lead-rooms'),children=get('lead-children');
+    const {rooms,children,variant,familyFrom}=apartmentStorySelection();
     byId('apartment-story-rooms').value=rooms;byId('apartment-story-children').value=children;
-    const variant=rooms==='0'?'studio':rooms&&children?rooms+'-'+(children==='yes'?'family':'solo'):'';
     box.dataset.variant=variant;
-    byId('apartment-story-summary').textContent=rooms==='0'?'Студия: общий сценарий жизни.':variant?`${byId('apartment-story-rooms').selectedOptions[0].textContent} · ${children==='yes'?'с детьми':'без детей'}`:rooms?'Уточните, будут ли в квартире жить дети.':'Выберите количество комнат.';
+    byId('apartment-story-summary').textContent=rooms==='0'?'Студия: общий сценарий жизни.':rooms==='1'&&familyFrom===2?'Однокомнатная: общий сценарий жизни.':variant?`${byId('apartment-story-rooms').selectedOptions[0].textContent} · ${children==='yes'?'с детьми':'без детей'}`:rooms?'Уточните, будут ли в квартире жить дети.':'Выберите количество комнат.';
+    const source=byId('apartment-story-source');source.hidden=familyFrom!==2;source.textContent=children?'Ответ о детях сохранен в потребностях.':'Если ответ о детях уже известен, он появится здесь автоматически.';
+    const film=byId('apartment-story-film-status');film.hidden=!isApartmentWelcome()||!variant;film.textContent=apartmentFilmTarget()?'Откроем видеопример выбранной планировки.':'Видеопример пока не подключен. Продолжим разбор планировок.';
   }
   for(const [id,target]of [['apartment-story-rooms','lead-rooms'],['apartment-story-children','lead-children']])byId(id).addEventListener('change',()=>{
     byId(target).value=get(id);
@@ -1661,7 +1686,9 @@ function startManager(session, send) {
   }
   function refreshNextSlide(){
     const next=nextFor(currentScene),label=byId('next-slide-preview');
-    if(currentScene==='U20'&&stageHidden(10))label.textContent='Подбор квартиры: согласуйте следующий шаг';
+    if(isApartmentWelcome()&&!apartmentStorySelection().rooms)label.textContent='Выберите количество комнат';
+    else if(isApartmentWelcome()&&!apartmentStorySelection().variant)label.textContent='Уточните, будут ли в квартире жить дети';
+    else if(currentScene==='U20'&&stageHidden(10))label.textContent='Подбор квартиры: согласуйте следующий шаг';
     else if(stageForScene(currentScene)?.number===2&&stageForScene(next)?.number!==2)label.textContent='Далее: выбор проекта';
     else if(route.at(-1)?.lifePreview)label.textContent='Далее: к выбранной планировке';
     else if(currentScene==='U20'&&route.some(s=>s.id==='U16'))label.textContent='Далее: список кандидатов';
@@ -1732,6 +1759,7 @@ function startManager(session, send) {
       const stage=stageForScene(currentScene);if(!stage||!publicStory.scenes[currentScene])return null;
       const graph=routeGraph.handles(currentScene),hidden=new Set(activeAuthoringDoc.layout?.['hidden-slides']||[]);
       let ids=(graph?routeGraph.sequence():stage.scenes).filter(id=>publicStory.scenes[id]&&stageForScene(id)?.number===stage.number&&!hidden.has(id)&&!skippedSlides.has(id));
+      if(stage.number===9&&!activeAuthoringDoc.layout?.['story-links-nine']){const film=activeAuthoringDoc.scenes?.['$slide:'+currentScene]?.fields.role==='apartment-film'?currentScene:apartmentFilmTarget();if(film&&!ids.includes(film))ids.splice(Math.min(1,ids.length),0,film);}
       ids=[...new Set(ids)];if(!ids.includes(currentScene))ids=[currentScene];
       const next=nextFor(currentScene);
       return{current:currentScene,index:ids.indexOf(currentScene),stage:stage.number,slides:ids.map(id=>({id,title:id===currentScene?byId('stage').querySelector('h1')?.textContent||slideTitle(id,activeAuthoringDoc):slideTitle(id,activeAuthoringDoc)})),next:next?{id:next,title:slideTitle(next,activeAuthoringDoc)}:null,needsChoice:!next&&graph&&!(currentScene==='U20'&&stageHidden(10))};
@@ -1740,18 +1768,18 @@ function startManager(session, send) {
     apply(doc){
       const definitions=Object.entries(doc.scenes||{}).filter(([key])=>key.startsWith('$slide:'));
       skippedSlides=new Set(doc.layout?.['skipped-slides']||[]);
-      const hidden=new Set([...(doc.layout?.['hidden-slides']||[]),...skippedSlides]),signature=JSON.stringify([definitions,[...hidden],doc.scenes?.$global?.fields?.['stage-10-visibility'],doc.scenes?.$global?.fields?.['apartment-stories-enabled']]);if(signature===firstSlidesSignature)return;
+      const hidden=new Set([...(doc.layout?.['hidden-slides']||[]),...skippedSlides]),signature=JSON.stringify([definitions,[...hidden],doc.scenes?.$global?.fields?.['stage-10-visibility'],doc.scenes?.$global?.fields?.['apartment-stories-enabled'],doc.scenes?.$global?.fields?.['apartment-family-min-rooms']]);if(signature===firstSlidesSignature)return;
       firstSlidesSignature=signature;activeAuthoringDoc=doc;const previousStage=stageForScene(currentScene),previousIndex=previousStage?.scenes.indexOf(currentScene)||0;
       const allCustom=[];
       for(const stage of storyStages){
         const base=originalStages.find(item=>item.number===stage.number),slides=base.scenes.filter(id=>!hidden.has(id));
         for(const[key,record]of definitions.filter(([,record])=>Number(record.fields.stage)===stage.number)){
-          const id=key.slice(7);if(hidden.has(id))continue;const after=slides.indexOf(record.fields.after);slides.splice(after>=0?after+1:slides.length,0,id);allCustom.push(id);
+          const id=key.slice(7);if(hidden.has(id))continue;allCustom.push(id);if(record.fields.role==='apartment-film')continue;if(record.fields.position==='first')slides.unshift(id);else{const after=slides.indexOf(record.fields.after);slides.splice(after>=0?after+1:slides.length,0,id);}
         }
-        stage.scenes=slides;const fallback=Object.entries(publicStory.scenes).find(([id])=>!hidden.has(id)&&stageForScene(id)?.number===stage.number)?.[0];stage.entry=slides.includes(base.entry)?base.entry:slides[0]||fallback;
+        stage.scenes=slides;const first=slides.find(id=>activeAuthoringDoc.scenes?.['$slide:'+id]?.fields.position==='first'),fallback=Object.entries(publicStory.scenes).find(([id])=>!hidden.has(id)&&stageForScene(id)?.number===stage.number)?.[0];stage.entry=first|| (slides.includes(base.entry)?base.entry:slides[0]||fallback);
         chapters[stage.number-1].firstElementChild.disabled=!stage.entry;
         chapters[stage.number-1].hidden=stageHidden(stage.number);
-        if(base.groups){stage.groups=base.groups.map(group=>({...group,scenes:group.scenes.filter(id=>slides.includes(id))}));for(const id of slides.filter(id=>!base.scenes.includes(id))){const prior=slides[slides.indexOf(id)-1],group=stage.groups.find(item=>item.scenes.includes(prior))||stage.groups.at(-1);group.scenes.splice(group.scenes.indexOf(prior)+1,0,id);}}
+        if(base.groups?.length){stage.groups=base.groups.map(group=>({...group,scenes:group.scenes.filter(id=>slides.includes(id))}));for(const id of slides.filter(id=>!base.scenes.includes(id))){const prior=slides[slides.indexOf(id)-1],group=activeAuthoringDoc.scenes?.['$slide:'+id]?.fields.position==='first'?stage.groups[0]:stage.groups.find(item=>item.scenes.includes(prior))||stage.groups.at(-1);group.scenes.splice(group.scenes.indexOf(prior)+1,0,id);}}
       }
       openingOrder.splice(0,openingOrder.length,...storyStages.filter(stage=>stage.number<3).flatMap(stage=>stage.scenes));
       const main=storyStages.filter(stage=>stage.number>=3&&!stageHidden(stage.number)).flatMap(stage=>stage.scenes);

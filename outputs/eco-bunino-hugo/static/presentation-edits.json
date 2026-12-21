@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "a4cdecd9-fa45-4e25-8cd3-ab5ff8c5e4fa",
+  "revision": "69e93be8-8d9f-4c68-96dc-14f2b423f6b7",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -31,7 +31,8 @@
         "nav-detail-U01": "От запроса к проверке",
         "nav-title-B06": "Окружение и благоустройство",
         "stage-10-visibility": "hidden",
-        "apartment-stories-enabled": "yes"
+        "apartment-stories-enabled": "yes",
+        "apartment-family-min-rooms": "2"
       },
       "objects": [],
       "images": {}
@@ -6847,6 +6848,93 @@
           "loop": false
         }
       }
+    },
+    "$slide:C-50d5b9e8-55e7-48d3-9146-2a091dee94ca": {
+      "fields": {
+        "title": "Планировки под ваш образ жизни",
+        "context": "Посмотрим несколько планировок в Эко Бунино: сравним комнаты, хранение и места для привычных занятий. Выберем вариант, который подходит именно вам. На иллюстрации - вариант обустройства.",
+        "stage": "9",
+        "after": "",
+        "position": "first",
+        "apartment-welcome": "yes",
+        "needsMode": "none",
+        "detached": "no"
+      },
+      "objects": [],
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-welcome-plan-3ceba204.webp",
+          "fit": "contain"
+        }
+      }
+    },
+    "[\"eko-bunino\",\"C-50d5b9e8-55e7-48d3-9146-2a091dee94ca\",\"brand\",\"\",0,\"media/editor/apartment-welcome-plan-3ceba204.webp\"]": {
+      "fields": {
+        "title": "Планировки под ваш образ жизни",
+        "intro": "Посмотрим несколько планировок в Эко Бунино: сравним комнаты, хранение и места для привычных занятий. Выберем вариант, который подходит именно вам. На иллюстрации - вариант обустройства.",
+        "context": "",
+        "manager-cue-title": "Посмотрим планировки в Эко Бунино",
+        "manager-cue": "Сейчас посмотрим несколько планировок в Эко Бунино и представим обычный день в каждой. Сколько комнат вам интересно рассмотреть?",
+        "manager-cue-action": "Выберите количество комнат. Известный ответ о детях уже сохранен в потребностях. Для студии и однокомнатной сценарий общий; для двух- и трехкомнатной учитываем, будут ли жить дети. После выбора нажмите «Посмотреть планировки».",
+        "manager-cue-action-display": "collapsed",
+        "manager-cue-proof": "",
+        "manager-cue-outcome": ""
+      },
+      "objects": [],
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-welcome-plan-3ceba204.webp",
+          "fit": "contain"
+        }
+      },
+      "captions": []
+    },
+    "$slide:C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d": {
+      "fields": {
+        "title": "Однокомнатная: в гостях",
+        "context": "История одного вечера: от планировки - к прихожей, отдельной кухне и комнате. Вариант обустройства квартиры без отделки.",
+        "stage": "9",
+        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
+        "detached": "yes",
+        "role": "apartment-film",
+        "apartment-variant": "1",
+        "needsMode": "none"
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-one-room-r04-4c564964.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "objects": []
+    },
+    "[\"eko-bunino\",\"C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d\",\"brand\",\"\",0,\"media/editor/apartment-one-room-r04-4c564964.webm\"]": {
+      "fields": {
+        "title": "Однокомнатная: в гостях",
+        "intro": "",
+        "context": "",
+        "manager-cue-title": "В гостях",
+        "manager-cue": "Посмотрим, как можно устроить обычный вечер в однокомнатной: оставить вещи у входа, почитать в комнате и пригласить подругу на вторую чашку. Затем вернемся к планировке и сравним с вашим днем.",
+        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к главе на шкале. После фильма перейдите к разбору планировок.",
+        "manager-cue-action-display": "collapsed",
+        "manager-cue-proof": "Сценарий по архивному плану квартиры 322558, 32,8 м². Меблировка и виды из окон иллюстративные; наличие и условия выбранной квартиры уточняются отдельно.",
+        "video-autostart-delay-ms": "2000",
+        "route-review": "v1"
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/apartment-one-room-r04-4c564964.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "captions": [],
+      "objects": []
     }
   },
   "layout": {
@@ -6998,5 +7086,5 @@
       "B06R|B07|any"
     ]
   },
-  "updatedAt": "2026-12-20T23:18:50.947661+00:00"
+  "updatedAt": "2026-12-21T01:06:38.940122+00:00"
 }
