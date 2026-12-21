@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "name": "Stage nine enters apartment selection welcome",
+      "ok": true
+    },
+    {
+      "name": "studio needs selection stays on welcome in both windows",
+      "ok": true
+    },
+    {
+      "name": "studio correct movie in both windows",
+      "ok": true
+    },
+    {
+      "name": "studio real video duration and autostart in both windows",
+      "ok": true
+    },
+    {
+      "name": "studio only matching apartment movie in current sequence",
+      "ok": true
+    },
+    {
+      "name": "studio exact chapter count",
+      "ok": false
+    }
+  ],
+  "errors": [
+    "Error: studio exact chapter count\n    at check (C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\tools\\check-apartment-r03.cjs:5:90)\n    at C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\tools\\check-apartment-r03.cjs:22:4"
+  ]
+}

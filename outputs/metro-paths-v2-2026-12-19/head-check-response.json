@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject();line=p.GetCurrentTimeline();comp=line.GetItemListInTrack('video',1)[0].GetFusionCompByIndex(1);names=['MovingHead_to_bkl_8','MovingHead_to_mcc_8','MovingHeadMask_to_mcc_8','MovingHeadMask_to_bkl_8'];rows=[]\nfor name in names:\n node=comp.FindTool(name);rows.append({'name':name,'values':[{field:node.GetInput(field,t)for field in ['Blend','Center']}for t in [300,400,445,475,549]]})\nresult={'rows':rows,'settings':line.GetSetting('timelineResolutionWidth')}",
+          "timeout": 20
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"rows\": [{\"name\": \"MovingHead_to_bkl_8\", \"values\": [{\"Blend\": 0.9999999999999998, \"Center\": {\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}}, {\"Blend\": 0.3069767441860464, \"Center\": {\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}}, {\"Blend\": 0.5162790697674419, \"Center\": {\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}}, {\"Blend\": 0.6558139534883721, \"Center\": {\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}}, {\"Blend\": 1.0, \"Center\": {\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}}]}, {\"name\": \"MovingHead_to_mcc_8\", \"values\": [{\"Blend\": 0.0, \"Center\": {\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}}, {\"Blend\": 0.9999999999999998, \"Center\": {\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}}, {\"Blend\": 1.0, \"Center\": {\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}}, {\"Blend\": 0.26, \"Center\": {\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}}, {\"Blend\": 1.0, \"Center\": {\"1\": 0.5, \"2\": 0.5, \"3\": 0.0}}]}, {\"name\": \"MovingHeadMask_to_mcc_8\", \"values\": [{\"Blend\": null, \"Center\": {\"1\": 0.43354869791666667, \"2\": 0.2493236058981233, \"3\": 0.0}}, {\"Blend\": null, \"Center\": {\"1\": 0.4424512634078899, \"2\": 0.3681124979642002, \"3\": 0.0}}, {\"Blend\": null, \"Center\": {\"1\": 0.5178191536458333, \"2\": 0.487617399463807, \"3\": 0.0}}, {\"Blend\": null, \"Center\": {\"1\": 0.5178191536458333, \"2\": 0.487617399463807, \"3\": 0.0}}, {\"Blend\": null, \"Center\": {\"1\": 0.5178191536458333, \"2\": 0.487617399463807, \"3\": 0.0}}]}, {\"name\": \"MovingHeadMask_to_bkl_8\", \"values\": [{\"Blend\": null, \"Center\": {\"1\": 0.4387529313800302, \"2\": 0.33917838290586344, \"3\": 0.0}}, {\"Blend\": null, \"Center\": {\"1\": 0.4573438932291667, \"2\": 0.4407261528150134, \"3\": 0.0}}, {\"Blend\": null, \"Center\": {\"1\": 0.4573438932291667, \"2\": 0.4407261528150134, \"3\": 0.0}}, {\"Blend\": null, \"Center\": {\"1\": 0.4573438932291667, \"2\": 0.4407261528150134, \"3\": 0.0}}, {\"Blend\": null, \"Center\": {\"1\": 0.4573438932291667, \"2\": 0.4407261528150134, \"3\": 0.0}}]}], \"settings\": \"1920\"}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

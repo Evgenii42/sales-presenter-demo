@@ -1,0 +1,12 @@
+const fs=require('fs'),assert=require('assert');
+const catalog=JSON.parse(fs.readFileSync('content/video-chapters.json')).chapters,api=require('../outputs/eco-bunino-hugo/static/video-chapters.js')({PresenterVideoChapterData:catalog});const checks=[];
+const check=(name,fn)=>{fn();checks.push({name,ok:true})};
+check('Valid chapters round-trip',()=>assert.deepStrictEqual(api.parse(api.format([{time:0,title:'Двор'},{time:65,title:'Прогулка'}])),[{time:0,title:'Двор'},{time:65,title:'Прогулка'}]));
+for(const raw of ['00:01 Старт','00:00 Первый\n00:00 Второй','00:00 Первый\n00:60 Неверно','-1:00 Нет','00:00 '+ 'а'.repeat(51),'а'.repeat(1201),'00:00 Начало\n00:10 За концом'])check('Reject malformed '+checks.length,()=>assert.throws(()=>api.parse(raw,10)));
+check('Unknown film has a safe editable start',()=>assert.deepStrictEqual(api.resolve('new.webm',undefined,8),[{time:0,title:'Начало'}]));
+check('Explicit empty override hides chapters',()=>assert.deepStrictEqual(api.resolve('new.webm','',8),[]));
+check('Chapter spelling follows the presentation policy',()=>assert.strictEqual(api.parse('00:00 Ёлки и лёд')[0].title,'Елки и лед'));
+check('More than 24 chapters are rejected',()=>assert.throws(()=>api.parse(Array.from({length:25},(_,i)=>'0:'+String(i).padStart(2,'0')+' Глава').join('\n'))));
+check('Malformed published override cannot break rendering',()=>assert.deepStrictEqual(api.resolve('new.webm','invalid',8),[]));
+check('Every current film has source-linked chapters within its duration',()=>{for(const movie of JSON.parse(fs.readFileSync('outputs/video-chapters-courtyard-summary-2026-12-19/inventory.json'))){const rows=api.resolve(movie.path,undefined,movie.seconds);assert(rows.length>=2);assert.deepStrictEqual(api.parse(api.format(rows),movie.seconds),rows)}});
+fs.writeFileSync('outputs/video-chapters-courtyard-summary-2026-12-19/parser-checks.json',JSON.stringify({checks},null,2));console.log('Chapter parser checks:',checks.length);

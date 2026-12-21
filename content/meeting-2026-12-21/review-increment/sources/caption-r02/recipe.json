@@ -1,0 +1,2246 @@
+{
+  "schemaVersion": 1,
+  "fps": 25,
+  "size": [
+    1920,
+    1080
+  ],
+  "purpose": "Targeted caption cleanup22main films; unchanged stage story and branch graph.",
+  "rootCanApplyOnlyHero": "expectedOldAlias guard, exact recordKeys in delivery-release.json",
+  "films": [
+    {
+      "scene": "U05",
+      "baselineAlias": "media/editor/main-photo-u05-9d581218.webm",
+      "activeMontageSource": "outputs/route-neighbourhood-2026-12-21/u05-r02.webm",
+      "activeMontageSourceSha256": "09bfb84cc29c438ff072d04de92ae32a6d1854309420f6396baa9a372a68e91c",
+      "frames": 759,
+      "chapters": [
+        [
+          0.0,
+          "Выберите привычные поездки: на машине или общественном транспорте"
+        ],
+        [
+          3.0,
+          "Квартал"
+        ],
+        [
+          6.0,
+          "Выезд в город"
+        ],
+        [
+          10.0,
+          "Действующие маршруты"
+        ],
+        [
+          14,
+          "После продления — в Троицк"
+        ],
+        [
+          20.6,
+          "Парки у Десны"
+        ],
+        [
+          23.72,
+          "Научная экскурсия в Троицке"
+        ],
+        [
+          26.84,
+          "Остафьево и Липовый парк"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",3,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-3284951ed38c2a53306b.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          75
+        ],
+        [
+          350,
+          759
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": [
+        0,
+        933,
+        14,
+        147
+      ],
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [],
+      "acceptedFile": "U05/u05-caption-r02.webm",
+      "acceptedSha256": "46a91dfdcf3b80f0c9d3061333a3691266fcfda9fa2b162ac314881ec4aeb4a0"
+    },
+    {
+      "scene": "T01.1",
+      "baselineAlias": "media/editor/main-photo-t01-1-293ba46a.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/T01.1/t01-1-main-r01.webm",
+      "activeMontageSourceSha256": "293ba46a02e0166d4e8891fe001210e7a09008e730aa8714716e6e29bfce6095",
+      "frames": 583,
+      "chapters": [
+        [
+          0.0,
+          "От дома — к остановке и действующим автобусным маршрутам"
+        ],
+        [
+          3.24,
+          "Сравним полный путь до метро в привычный час"
+        ],
+        [
+          6.12,
+          "Остановки у дома"
+        ],
+        [
+          10.12,
+          "Автобусы 971 и 917"
+        ],
+        [
+          14.12,
+          "Пеший маршрут и ориентиры"
+        ],
+        [
+          20.12,
+          "Сравним полный путь до метро в привычный час"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          81
+        ],
+        [
+          81,
+          153
+        ],
+        [
+          503,
+          583
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [],
+      "acceptedFile": "T01.1/t01-1-caption-r02.webm",
+      "acceptedSha256": "9a6812549323c4f41355ebaf2131377fd422669c5b1cf1ced1ed43b6e3df4057"
+    },
+    {
+      "scene": "T01.2",
+      "baselineAlias": "media/editor/main-photo-t01-2-4132152a.webm",
+      "activeMontageSource": "outputs/route-neighbourhood-2026-12-21/t01-2-r02.webm",
+      "activeMontageSourceSha256": "527435c73b8a174e16d6c576eefcfd9f2a802130ad9f6a1f83ecf40825c0c631",
+      "frames": 1587,
+      "chapters": [
+        [
+          0.0,
+          "Работа, учеба и встречи — сравним направления, которые важны вам"
+        ],
+        [
+          3.6,
+          "Пеший участок и пересадки добавляются к времени в метро"
+        ],
+        [
+          6.6,
+          "Город · ВДНХ, учеба, работа и встречи"
+        ],
+        [
+          10.6,
+          "Стадионы и прогулка у Воробьевых гор"
+        ],
+        [
+          15.6,
+          "Аэропорты · участок в метро и пересадка"
+        ],
+        [
+          21.6,
+          "Ленинградский, Ярославский, Казанский и другие вокзалы"
+        ],
+        [
+          25.6,
+          "Другие вокзалы Москвы"
+        ],
+        [
+          29.6,
+          "Популярные направления · выбираем сад"
+        ],
+        [
+          36.6,
+          "В этом примере до метро — около 25 минут по экотропе"
+        ],
+        [
+          41.08,
+          "Работа, учеба и встречи — сравним направления, которые важны вам"
+        ],
+        [
+          43.88,
+          "Пеший участок и пересадки добавляются к времени в метро"
+        ],
+        [
+          47.08,
+          "Выберите несколько мест — проверим путь от выбранного дома"
+        ],
+        [
+          49.88,
+          "Работа, учеба и встречи — сравним направления, которые важны вам"
+        ],
+        [
+          53.48,
+          "Все 26 направлений по времени"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          90
+        ],
+        [
+          90,
+          165
+        ],
+        [
+          915,
+          1027
+        ],
+        [
+          1027,
+          1097
+        ],
+        [
+          1097,
+          1177
+        ],
+        [
+          1177,
+          1247
+        ],
+        [
+          1247,
+          1337
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [
+        {
+          "chapter": 2,
+          "startFrame": 257,
+          "endFrame": 265,
+          "referenceFrame": 256,
+          "side": "tail"
+        },
+        {
+          "chapter": 3,
+          "startFrame": 265,
+          "endFrame": 273,
+          "referenceFrame": 273,
+          "side": "head"
+        },
+        {
+          "chapter": 3,
+          "startFrame": 382,
+          "endFrame": 390,
+          "referenceFrame": 381,
+          "side": "tail"
+        },
+        {
+          "chapter": 4,
+          "startFrame": 390,
+          "endFrame": 398,
+          "referenceFrame": 398,
+          "side": "head"
+        },
+        {
+          "chapter": 4,
+          "startFrame": 532,
+          "endFrame": 540,
+          "referenceFrame": 531,
+          "side": "tail"
+        },
+        {
+          "chapter": 5,
+          "startFrame": 540,
+          "endFrame": 548,
+          "referenceFrame": 548,
+          "side": "head"
+        },
+        {
+          "chapter": 5,
+          "startFrame": 632,
+          "endFrame": 640,
+          "referenceFrame": 631,
+          "side": "tail"
+        },
+        {
+          "chapter": 6,
+          "startFrame": 640,
+          "endFrame": 648,
+          "referenceFrame": 648,
+          "side": "head"
+        },
+        {
+          "chapter": 6,
+          "startFrame": 732,
+          "endFrame": 740,
+          "referenceFrame": 731,
+          "side": "tail"
+        },
+        {
+          "chapter": 7,
+          "startFrame": 740,
+          "endFrame": 748,
+          "referenceFrame": 748,
+          "side": "head"
+        }
+      ],
+      "acceptedFile": "T01.2/t01-2-caption-r03.webm",
+      "acceptedSha256": "177642620172473f50d5cf6195747eb5c03f9fc7b722275d72fe9e00cb14a675"
+    },
+    {
+      "scene": "T01.3",
+      "baselineAlias": "media/editor/main-photo-t01-3-275d5f7a.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/T01.3/t01-3-main-r01.webm",
+      "activeMontageSourceSha256": "275d5f7a4e5ca35253a79209892e6d1eabd4ce23885deb06208d0bd8aed54b4d",
+      "frames": 1251,
+      "chapters": [
+        [
+          0.0,
+          "Действующие поездки и будущие связи показаны раздельно"
+        ],
+        [
+          3.28,
+          "Илья · сегодня - Доезжай до «Новомосковской». Я тебя там встречу."
+        ],
+        [
+          8.28,
+          "После открытия «Сосенок» - Поезд пойдет дальше. Можно будет выйти на одну станцию позже."
+        ],
+        [
+          14.28,
+          "Вера · с Большой кольцевой - Значит, на «Новаторской» пересяду и доеду прямо до «Сосенок»?"
+        ],
+        [
+          18.28,
+          "Илья · с Московского центрального кольца - Да. А когда поедешь с МЦК, сможешь пересесть на «ЗИЛе»."
+        ],
+        [
+          22.28,
+          "Ориентиры на схеме - 17 и 29 минут - от действующей «Новомосковской»."
+        ],
+        [
+          25.28,
+          "После продления: в исходном прогнозе поездка к БКЛ — 25 вместо 45 мину"
+        ],
+        [
+          32.48,
+          "В другую сторону — Троицк"
+        ],
+        [
+          39.88,
+          "В следующий раз встретимся здесь?"
+        ],
+        [
+          43.4,
+          "Прогуляемся от реки до сцены."
+        ],
+        [
+          46.52,
+          "Действующие поездки и будущие связи показаны раздельно"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          82
+        ],
+        [
+          632,
+          812
+        ],
+        [
+          812,
+          997
+        ],
+        [
+          1163,
+          1251
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [
+        {
+          "chapter": 2,
+          "startFrame": 349,
+          "endFrame": 357,
+          "referenceFrame": 348,
+          "side": "tail"
+        },
+        {
+          "chapter": 3,
+          "startFrame": 357,
+          "endFrame": 365,
+          "referenceFrame": 365,
+          "side": "head"
+        },
+        {
+          "chapter": 3,
+          "startFrame": 449,
+          "endFrame": 457,
+          "referenceFrame": 448,
+          "side": "tail"
+        },
+        {
+          "chapter": 4,
+          "startFrame": 457,
+          "endFrame": 465,
+          "referenceFrame": 465,
+          "side": "head"
+        }
+      ],
+      "acceptedFile": "T01.3/t01-3-caption-r03.webm",
+      "acceptedSha256": "f65aabf0f0e1baa01951c8d20abdca5f9325113f95afea4e042582e34e93ebdb"
+    },
+    {
+      "scene": "T02.1",
+      "baselineAlias": "media/editor/main-photo-t02-1-4e6d1ed3.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/T02.1/t02-1-main-r01.webm",
+      "activeMontageSourceSha256": "4e6d1ed354b19301603e9217dfd219c4370338f5408cf11beb451da2c67d6af7",
+      "frames": 616,
+      "chapters": [
+        [
+          0.0,
+          "На автомобиле — через проспект Куприна и Калужское шоссе"
+        ],
+        [
+          3.2,
+          "Текущая дорога и проектируемые связи — разные сценарии"
+        ],
+        [
+          5.88,
+          "Выезд из квартала"
+        ],
+        [
+          9.88,
+          "Сегодняшняя поездка"
+        ],
+        [
+          14.88,
+          "Перспектива"
+        ],
+        [
+          18.88,
+          "Текущая дорога и проектируемые связи — разные сценарии"
+        ],
+        [
+          21.44,
+          "На автомобиле — через проспект Куприна и Калужское шоссе"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          80
+        ],
+        [
+          80,
+          147
+        ],
+        [
+          472,
+          536
+        ],
+        [
+          536,
+          616
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [],
+      "acceptedFile": "T02.1/t02-1-caption-r02.webm",
+      "acceptedSha256": "d30b7098b8aeaeafca59362fec327327cdffb91fc4d06c41863a215ab8a3d068"
+    },
+    {
+      "scene": "T02.2",
+      "baselineAlias": "media/editor/main-photo-t02-2-55023aa8.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/T02.2/t02-2-main-r01.webm",
+      "activeMontageSourceSha256": "55023aa88b1120d6cb101d0066626b7e1b88266fbf9b62703b3e87d0e78f5949",
+      "frames": 675,
+      "chapters": [
+        [
+          0.0,
+          "Сплошная линия — действующая дорога"
+        ],
+        [
+          4.0,
+          "Пунктир показывает дороги в проекте. Сегодня едем по сплошной линии."
+        ],
+        [
+          10.0,
+          "На будущее смотрим связи с Южным Бутовом и Калужским шоссе."
+        ],
+        [
+          16.0,
+          "Проверим, какие направления доступны сейчас"
+        ],
+        [
+          20.0,
+          "Как читать схему"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.2\",\"brand\",\"\",0,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          100
+        ],
+        [
+          400,
+          500
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [],
+      "acceptedFile": "T02.2/t02-2-caption-r02.webm",
+      "acceptedSha256": "ebe8167f2ab2975bd7aeab9b243389092056f88d20a93b0f2116b684a0e5f13e"
+    },
+    {
+      "scene": "T02.4",
+      "baselineAlias": "media/editor/main-photo-t02-4-b507c239.webm",
+      "activeMontageSource": "outputs/route-neighbourhood-2026-12-21/t02-4-r02.webm",
+      "activeMontageSourceSha256": "889f7d0eac4612dd60ae5bb955bbb9a5c2b0f12db41583b891a6ceca5b12b8e4",
+      "frames": 625,
+      "chapters": [
+        [
+          0.0,
+          "Для выходного можно выбрать парк и маршрут за пределами квартала"
+        ],
+        [
+          4.0,
+          "Поедем к прудам в Южном Бутове. Там можно посидеть у воды."
+        ],
+        [
+          9.0,
+          "Для выходного можно выбрать парк и маршрут за пределами квартала"
+        ],
+        [
+          13.0,
+          "Для выходного можно выбрать парк и маршрут за пределами квартала"
+        ],
+        [
+          17.0,
+          "Выходной на машине"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.4\",\"brand\",\"\",0,\"media/brand/photo-d14cbcb0c8ef556a6d8a.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          100
+        ],
+        [
+          225,
+          325
+        ],
+        [
+          325,
+          425
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [],
+      "acceptedFile": "T02.4/t02-4-caption-r02.webm",
+      "acceptedSha256": "5b938d58a58d109278ba5cf4c464c8ffb7cbc1cb14d35271b5d05a021f3efa30"
+    },
+    {
+      "scene": "T02.5",
+      "baselineAlias": "media/editor/main-photo-t02-5-aa5058e0.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/T02.5/t02-5-main-r01.webm",
+      "activeMontageSourceSha256": "aa5058e0828efbbaceb963b12dc4e95ff995b67e3cc65143e28edc3a889cf940",
+      "frames": 600,
+      "chapters": [
+        [
+          0.0,
+          "Парковка становится частью ежедневного пути домой"
+        ],
+        [
+          4.0,
+          "Поставили машину на свободное место. Теперь можно собрать вещи."
+        ],
+        [
+          9.0,
+          "Парковка становится частью ежедневного пути домой"
+        ],
+        [
+          13.0,
+          "При просмотре пройдите от места парковки до своего подъезда"
+        ],
+        [
+          17.0,
+          "Парковка у выбранного дома"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.5\",\"brand\",\"\",0,\"media/brand/photo-9ad1267ecd18a400ac2b.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          100
+        ],
+        [
+          225,
+          325
+        ],
+        [
+          325,
+          425
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [],
+      "acceptedFile": "T02.5/t02-5-caption-r02.webm",
+      "acceptedSha256": "12d560952fb6d122e7ac98eb82999603d592abbb76ed5f39f691f57d8e855bb8"
+    },
+    {
+      "scene": "T02.6",
+      "baselineAlias": "media/editor/main-photo-t02-6-e734da4d.webm",
+      "activeMontageSource": "outputs/route-neighbourhood-2026-12-21/t02-6-r02.webm",
+      "activeMontageSourceSha256": "4f4a78145ee1779bfb0cd5d8b8242fca72269fd3503d4a153bd12676e272298a",
+      "frames": 1353,
+      "chapters": [
+        [
+          0.0,
+          "Для той же поездки можно сравнить автомобиль и метро"
+        ],
+        [
+          3.0,
+          "В город · Третьяковская галерея"
+        ],
+        [
+          7.0,
+          "Парки и стадионы"
+        ],
+        [
+          12.0,
+          "Аэропорты · где заканчивается расчет"
+        ],
+        [
+          18.0,
+          "К родным · вокзалы"
+        ],
+        [
+          22.0,
+          "Другие вокзалы · Павелецкий"
+        ],
+        [
+          26.0,
+          "Выбрать свой маршрут"
+        ],
+        [
+          33.0,
+          "Сравнить полные маршруты"
+        ],
+        [
+          37.0,
+          "Для той же поездки можно сравнить автомобиль и метро"
+        ],
+        [
+          40.52,
+          "Для той же поездки можно сравнить автомобиль и метро"
+        ],
+        [
+          44.12,
+          "Все 26 направлений по времени"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.6\",\"brand\",\"\",0,\"media/routes-metro.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          75
+        ],
+        [
+          925,
+          1013
+        ],
+        [
+          1013,
+          1103
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [
+        {
+          "chapter": 1,
+          "startFrame": 167,
+          "endFrame": 175,
+          "referenceFrame": 166,
+          "side": "tail"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 175,
+          "endFrame": 183,
+          "referenceFrame": 183,
+          "side": "head"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 292,
+          "endFrame": 300,
+          "referenceFrame": 291,
+          "side": "tail"
+        },
+        {
+          "chapter": 3,
+          "startFrame": 300,
+          "endFrame": 308,
+          "referenceFrame": 308,
+          "side": "head"
+        },
+        {
+          "chapter": 3,
+          "startFrame": 442,
+          "endFrame": 450,
+          "referenceFrame": 441,
+          "side": "tail"
+        },
+        {
+          "chapter": 4,
+          "startFrame": 450,
+          "endFrame": 458,
+          "referenceFrame": 458,
+          "side": "head"
+        },
+        {
+          "chapter": 4,
+          "startFrame": 542,
+          "endFrame": 550,
+          "referenceFrame": 541,
+          "side": "tail"
+        },
+        {
+          "chapter": 5,
+          "startFrame": 550,
+          "endFrame": 558,
+          "referenceFrame": 558,
+          "side": "head"
+        },
+        {
+          "chapter": 5,
+          "startFrame": 642,
+          "endFrame": 650,
+          "referenceFrame": 641,
+          "side": "tail"
+        },
+        {
+          "chapter": 6,
+          "startFrame": 650,
+          "endFrame": 658,
+          "referenceFrame": 658,
+          "side": "head"
+        }
+      ],
+      "acceptedFile": "T02.6/t02-6-caption-r03.webm",
+      "acceptedSha256": "88170eb0f40b305ab31eed9655ca08ffa6e031f007c0d96aa75c771398769b4b"
+    },
+    {
+      "scene": "E01.3",
+      "baselineAlias": "media/editor/main-photo-e01-3-097487f1.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/E01.3/e01-3-main-r01.webm",
+      "activeMontageSourceSha256": "097487f165a17263641ff3838951d0f13d5030f705354d6da4dc65b5955aa85a",
+      "frames": 823,
+      "chapters": [
+        [
+          0.0,
+          "Детский сад — часть ежедневного маршрута семьи"
+        ],
+        [
+          3.8,
+          "До садика - 5 минут пешком"
+        ],
+        [
+          6.4,
+          "Детский сад — часть ежедневного маршрута семьи"
+        ],
+        [
+          8.68,
+          "Проверим дорогу, возрастную группу и условия приема"
+        ],
+        [
+          10.8,
+          "Детский сад — часть ежедневного маршрута семьи"
+        ],
+        [
+          12.96,
+          "Проверим дорогу, возрастную группу и условия приема"
+        ],
+        [
+          15.24,
+          "В «Эко Бунино» открыты 3 детских сада"
+        ],
+        [
+          18.12,
+          "В саду есть скалодром и музыкальный зал"
+        ],
+        [
+          21.16,
+          "4 сада на 800 мест. Три открыты, план сдачи четвертого - 2029 год"
+        ],
+        [
+          26.44,
+          "Проверим дорогу, возрастную группу и условия приема"
+        ],
+        [
+          29.84,
+          "Как идти от выбранного дома?"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          95
+        ],
+        [
+          160,
+          217
+        ],
+        [
+          217,
+          270
+        ],
+        [
+          270,
+          324
+        ],
+        [
+          324,
+          381
+        ],
+        [
+          661,
+          746
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [],
+      "acceptedFile": "E01.3/e01-3-caption-r02.webm",
+      "acceptedSha256": "1217a54c2eb5e39d5641d25d934f678ddb0b24f9c7dcecb4248db4fd073216bb"
+    },
+    {
+      "scene": "E01.1",
+      "baselineAlias": "media/editor/main-photo-e01-1-33b931de.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/E01.1/e01-1-main-r01.webm",
+      "activeMontageSourceSha256": "33b931dedeb1b1247df18b730b69e2d31b621917027ff18353dbca081545f895",
+      "frames": 917,
+      "chapters": [
+        [
+          0.0,
+          "Школа рядом: рассмотрим пространство для учебы и занятий"
+        ],
+        [
+          3.52,
+          "Школа на 825 мест уже открыта"
+        ],
+        [
+          5.8,
+          "В школе есть кабинет 3D-моделирования"
+        ],
+        [
+          8.24,
+          "Отдельно уточним условия записи и доступ к кружкам"
+        ],
+        [
+          10.48,
+          "Медицинская лаборатория"
+        ],
+        [
+          12.76,
+          "ИТ-полигон и робокласс"
+        ],
+        [
+          14.56,
+          "Школа рядом: рассмотрим пространство для учебы и занятий"
+        ],
+        [
+          16.64,
+          "Отдельно уточним условия записи и доступ к кружкам"
+        ],
+        [
+          18.88,
+          "Концертный зал школы — пространство для выступлений и репетиций"
+        ],
+        [
+          20.96,
+          "Отдельно уточним условия записи и доступ к кружкам"
+        ],
+        [
+          22.88,
+          "Школа рядом: рассмотрим пространство для учебы и занятий"
+        ],
+        [
+          25.08,
+          "Отдельно уточним условия записи и доступ к кружкам"
+        ],
+        [
+          27.88,
+          "3 школы на 1 850 мест. Одна открыта, план сдачи двух школ - 2027 и 2029 годы"
+        ],
+        [
+          33.4,
+          "Отдельно уточним условия записи и доступ к кружкам"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          88
+        ],
+        [
+          145,
+          206
+        ],
+        [
+          206,
+          262
+        ],
+        [
+          364,
+          416
+        ],
+        [
+          416,
+          472
+        ],
+        [
+          472,
+          524
+        ],
+        [
+          524,
+          572
+        ],
+        [
+          572,
+          627
+        ],
+        [
+          627,
+          697
+        ],
+        [
+          835,
+          917
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [
+        {
+          "chapter": 5,
+          "startFrame": 356,
+          "endFrame": 364,
+          "referenceFrame": 355,
+          "side": "tail"
+        }
+      ],
+      "acceptedFile": "E01.1/e01-1-caption-r03.webm",
+      "acceptedSha256": "9aa4379a631f6e6a405001381fb43d9523ab55b5ae719014a6f04dcc626ce1b7"
+    },
+    {
+      "scene": "E01.4",
+      "baselineAlias": "media/editor/main-photo-e01-4-f31fbdb8.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/E01.4/e01-4-main-r01.webm",
+      "activeMontageSourceSha256": "f31fbdb8677596b77c7920d4a0682aa8290b2775b34314551aa9f581221ddfe5",
+      "frames": 1176,
+      "chapters": [
+        [
+          0.0,
+          "После уроков можно выбрать творчество, технический кружок или лед"
+        ],
+        [
+          3.6,
+          "Школьный корпус «Альфа»: мастерская живописи, хореография, робототехни"
+        ],
+        [
+          9.92,
+          "После звонка"
+        ],
+        [
+          12.12,
+          "Сравним расписание и путь, который подходит вашей семье"
+        ],
+        [
+          14.84,
+          "3D-моделирование: узнать, как записаться в выбранный кружок"
+        ],
+        [
+          17.4,
+          "ИТ-полигон"
+        ],
+        [
+          19.64,
+          "После уроков можно выбрать творчество, технический кружок или лед"
+        ],
+        [
+          22.36,
+          "Самолет Арена"
+        ],
+        [
+          25.04,
+          "После уроков можно выбрать творчество, технический кружок или лед"
+        ],
+        [
+          27.92,
+          "Сравним расписание и путь, который подходит вашей семье"
+        ],
+        [
+          31.36,
+          "После уроков можно выбрать творчество, технический кружок или лед"
+        ],
+        [
+          34.36,
+          "Самолет Арена: фигурное катание, массовые сеансы, прокат"
+        ],
+        [
+          40.04,
+          "Выберите занятие и проверьте дорогу от рассматриваемого корпуса"
+        ],
+        [
+          43.24,
+          "Проверить расписание и дорогу"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E01.4\",\"brand\",\"\",0,\"media/infrastructure-clubs.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          90
+        ],
+        [
+          90,
+          248
+        ],
+        [
+          303,
+          371
+        ],
+        [
+          371,
+          435
+        ],
+        [
+          491,
+          559
+        ],
+        [
+          626,
+          698
+        ],
+        [
+          698,
+          784
+        ],
+        [
+          784,
+          859
+        ],
+        [
+          859,
+          1001
+        ],
+        [
+          1001,
+          1081
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [],
+      "acceptedFile": "E01.4/e01-4-caption-r02.webm",
+      "acceptedSha256": "496343db3ce84303a220e35dc5fda9d03ef2affc1f33514aacf6faa6ac5120b4"
+    },
+    {
+      "scene": "E02.1",
+      "baselineAlias": "media/editor/main-photo-e02-1-f40f68ea.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/E02.1/e02-1-main-r01.webm",
+      "activeMontageSourceSha256": "f40f68ea5e795fa27783f504715e5a8e37e81b2612fa951beeee04034beb7cd7",
+      "frames": 820,
+      "chapters": [
+        [
+          0.0,
+          "После рабочего дня можно выйти на короткую прогулку"
+        ],
+        [
+          3.2,
+          "После рабочего дня"
+        ],
+        [
+          8.2,
+          "Прогулка в своем темпе"
+        ],
+        [
+          12.2,
+          "Выберите удобную длину маршрута от своего дома"
+        ],
+        [
+          16.0,
+          "Экотропа до Новомосковской: в материалах указан путь около2,2км в одну"
+        ],
+        [
+          21.8,
+          "Время поговорить"
+        ],
+        [
+          27.8,
+          "Свой вечерний маршрут"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          80
+        ],
+        [
+          305,
+          400
+        ],
+        [
+          400,
+          545
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [
+        {
+          "chapter": 1,
+          "startFrame": 197,
+          "endFrame": 205,
+          "referenceFrame": 196,
+          "side": "tail"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 205,
+          "endFrame": 213,
+          "referenceFrame": 213,
+          "side": "head"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 297,
+          "endFrame": 305,
+          "referenceFrame": 296,
+          "side": "tail"
+        },
+        {
+          "chapter": 5,
+          "startFrame": 545,
+          "endFrame": 553,
+          "referenceFrame": 553,
+          "side": "head"
+        },
+        {
+          "chapter": 5,
+          "startFrame": 687,
+          "endFrame": 695,
+          "referenceFrame": 686,
+          "side": "tail"
+        },
+        {
+          "chapter": 6,
+          "startFrame": 695,
+          "endFrame": 703,
+          "referenceFrame": 703,
+          "side": "head"
+        }
+      ],
+      "acceptedFile": "E02.1/e02-1-caption-r03.webm",
+      "acceptedSha256": "5780d28bd0e6cfaae677fa4fa445473700e1f6e3cfc8eff8825f03d7714b69ea"
+    },
+    {
+      "scene": "E02.3",
+      "baselineAlias": "media/editor/main-photo-e02-3-672775fd.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/E02.3/e02-3-main-r01.webm",
+      "activeMontageSourceSha256": "672775fdb23c2e9a7e9aa03279d48fc945c898caa9e7d621d3e67ac7c97366d2",
+      "frames": 813,
+      "chapters": [
+        [
+          0.0,
+          "Тренировка в зале, короткая разминка во дворе или катание на льду"
+        ],
+        [
+          3.52,
+          "Время для тренировки"
+        ],
+        [
+          9.52,
+          "Разминка в хорошую погоду"
+        ],
+        [
+          12.52,
+          "Выберите формат, который впишется в вашу обычную неделю"
+        ],
+        [
+          15.52,
+          "XFIT Point: проспект Куприна,38к1"
+        ],
+        [
+          21.52,
+          "Встреча на льду"
+        ],
+        [
+          27.52,
+          "Место для своих занятий"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          88
+        ],
+        [
+          313,
+          388
+        ],
+        [
+          388,
+          538
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [
+        {
+          "chapter": 1,
+          "startFrame": 230,
+          "endFrame": 238,
+          "referenceFrame": 229,
+          "side": "tail"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 238,
+          "endFrame": 246,
+          "referenceFrame": 246,
+          "side": "head"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 305,
+          "endFrame": 313,
+          "referenceFrame": 304,
+          "side": "tail"
+        },
+        {
+          "chapter": 5,
+          "startFrame": 538,
+          "endFrame": 546,
+          "referenceFrame": 546,
+          "side": "head"
+        },
+        {
+          "chapter": 5,
+          "startFrame": 680,
+          "endFrame": 688,
+          "referenceFrame": 679,
+          "side": "tail"
+        },
+        {
+          "chapter": 6,
+          "startFrame": 688,
+          "endFrame": 696,
+          "referenceFrame": 696,
+          "side": "head"
+        }
+      ],
+      "acceptedFile": "E02.3/e02-3-caption-r03.webm",
+      "acceptedSha256": "9a41b8c75aec187e1c01ffd4f7a57c3b03d4a8c730362d1583bf40171ea690a4"
+    },
+    {
+      "scene": "E03.1",
+      "baselineAlias": "media/editor/main-photo-e03-1-171ea71c.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/E03.1/e03-1-main-r01.webm",
+      "activeMontageSourceSha256": "171ea71ccca4ad6a02b579aab9d3b691923b684765c79ab2c3c5342972315b55",
+      "frames": 829,
+      "chapters": [
+        [
+          0.0,
+          "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал"
+        ],
+        [
+          1.6,
+          "Сравним, какие места расположены у выбранного корпуса"
+        ],
+        [
+          4.68,
+          "French Bakery: Эко Бунино, проспект Куприна, 40, корпус 1"
+        ],
+        [
+          6.6,
+          "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал"
+        ],
+        [
+          8.64,
+          "Сравним, какие места расположены у выбранного корпуса"
+        ],
+        [
+          11.92,
+          "Путь за покупками можно совместить с прогулкой по кварталу"
+        ],
+        [
+          13.88,
+          "Фото двора"
+        ],
+        [
+          15.56,
+          "Сравним, какие места расположены у выбранного корпуса"
+        ],
+        [
+          17.08,
+          "Путь за покупками можно совместить с прогулкой по кварталу"
+        ],
+        [
+          19.6,
+          "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал"
+        ],
+        [
+          22.0,
+          "Пункты выдачи на первых этажах квартала: проверьте адрес, часы и готов"
+        ],
+        [
+          24.96,
+          "Путь за покупками можно совместить с прогулкой по кварталу"
+        ],
+        [
+          27.48,
+          "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал"
+        ],
+        [
+          30.68,
+          "Ваш маршрут"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          40
+        ],
+        [
+          40,
+          117
+        ],
+        [
+          117,
+          165
+        ],
+        [
+          165,
+          216
+        ],
+        [
+          216,
+          298
+        ],
+        [
+          298,
+          347
+        ],
+        [
+          389,
+          427
+        ],
+        [
+          427,
+          490
+        ],
+        [
+          490,
+          550
+        ],
+        [
+          550,
+          624
+        ],
+        [
+          624,
+          687
+        ],
+        [
+          687,
+          767
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [],
+      "acceptedFile": "E03.1/e03-1-caption-r02.webm",
+      "acceptedSha256": "a6086e377c17871158bb58ff75a262e5be601609466bbb291a1af97f864c4078"
+    },
+    {
+      "scene": "E03.2",
+      "baselineAlias": "media/editor/main-photo-e03-2-9c71e284.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/E03.2/e03-2-main-r01.webm",
+      "activeMontageSourceSha256": "9c71e284b6c9f123a5549adb8eb6755f1a29843f01ed2abb4432a9f5ba2c2387",
+      "frames": 905,
+      "chapters": [
+        [
+          0.0,
+          "Повседневные покупки рядом с домом; большая закупка — отдельный маршру"
+        ],
+        [
+          3.4,
+          "За повседневным - у дома"
+        ],
+        [
+          7.4,
+          "Повседневные покупки рядом с домом; большая закупка — отдельный маршру"
+        ],
+        [
+          10.8,
+          "Для большой закупки отдельно сравните дорогу до гипермаркета"
+        ],
+        [
+          16.8,
+          "Сегодня - выбрать что-то вместе"
+        ],
+        [
+          21.8,
+          "Одежда и вещи для дома - в одном плане"
+        ],
+        [
+          26.8,
+          "Повседневные покупки рядом с домом; большая закупка — отдельный маршру"
+        ],
+        [
+          30.2,
+          "Покупки сделаны. Вечер еще впереди"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          85
+        ],
+        [
+          185,
+          270
+        ],
+        [
+          270,
+          420
+        ],
+        [
+          670,
+          755
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [
+        {
+          "chapter": 0,
+          "photo": "media/deck/shops.webp",
+          "text": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут."
+        },
+        {
+          "chapter": 2,
+          "photo": "media/deck/shops.webp",
+          "text": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут."
+        },
+        {
+          "chapter": 3,
+          "photo": "media/deck/shops.webp",
+          "text": "Для большой закупки отдельно сравните дорогу до гипермаркета. Старые10минут без пробок не являются гарантией от квартиры."
+        },
+        {
+          "chapter": 6,
+          "photo": "media/deck/shops.webp",
+          "text": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут."
+        }
+      ],
+      "boundaryHolds": [],
+      "acceptedFile": "E03.2/e03-2-caption-r02.webm",
+      "acceptedSha256": "b8222e1a0750c33567082c9f27d79ca4ee53b2690829a6f57dddad79456caf33"
+    },
+    {
+      "scene": "E04.1",
+      "baselineAlias": "media/editor/main-photo-e04-1-1f5d9a58.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/E04.1/e04-1-main-r01.webm",
+      "activeMontageSourceSha256": "1f5d9a587f10423cf288a6abade3ab4ef3ff59580bc2677de3805f5084371d46",
+      "frames": 658,
+      "chapters": [
+        [
+          0.0,
+          "Аптека может быть частью пути домой"
+        ],
+        [
+          3.52,
+          "Одно дело по пути"
+        ],
+        [
+          7.52,
+          "Аптека на Куприна"
+        ],
+        [
+          12.52,
+          "Наличие и часы"
+        ],
+        [
+          17.52,
+          "Аптека может быть частью пути домой"
+        ],
+        [
+          20.32,
+          "Путь от корпуса"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          88
+        ],
+        [
+          438,
+          508
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [],
+      "acceptedFile": "E04.1/e04-1-caption-r02.webm",
+      "acceptedSha256": "d6da62d6bdcad280c486cb690e80c974ff0709cff1c4c6b5ef17567619456ef1"
+    },
+    {
+      "scene": "E04.2",
+      "baselineAlias": "media/editor/main-photo-e04-2-1dcd914a.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/E04.2/e04-2-main-r01.webm",
+      "activeMontageSourceSha256": "1dcd914a45cb5d058d48d4b67ee392d62a01d7fd835d0424a5e314275f6a2e79",
+      "frames": 832,
+      "chapters": [
+        [
+          0.0,
+          "В Коммунарке разные медицинские учреждения: сначала сверим адрес запис"
+        ],
+        [
+          3.28,
+          "Запланированный визит"
+        ],
+        [
+          7.28,
+          "Филиал на Фитаревской"
+        ],
+        [
+          13.28,
+          "Для взрослой профильной консультации - ул. Сосенский Стан, 8с1, корпус 5."
+        ],
+        [
+          19.28,
+          "В Коммунарке разные медицинские учреждения: сначала сверим адрес запис"
+        ],
+        [
+          23.28,
+          "Перед выходом"
+        ],
+        [
+          28.28,
+          "Свой маршрут"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          82
+        ],
+        [
+          482,
+          582
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [
+        {
+          "chapter": 0,
+          "photo": "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-reception-source.jpg",
+          "text": "В Коммунарке разные медицинские учреждения: сначала сверим адрес записи."
+        },
+        {
+          "chapter": 4,
+          "photo": "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-reception-source.jpg",
+          "text": "В Коммунарке разные медицинские учреждения: сначала сверим адрес записи."
+        }
+      ],
+      "boundaryHolds": [],
+      "acceptedFile": "E04.2/e04-2-caption-r02.webm",
+      "acceptedSha256": "297f509cb30365f77988d70a72d85cc3cbc4d1fe44491ce7ec0b1dee38207ec1"
+    },
+    {
+      "scene": "U07R",
+      "baselineAlias": "media/editor/main-photo-u07r-1fbaa0ba.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/U07R/u07r-main-r01.webm",
+      "activeMontageSourceSha256": "1fbaa0ba4ee5a4f35d111982f4728b8ba45d9028e3a2110818a01d446ffe5e01",
+      "frames": 477,
+      "chapters": [
+        [
+          0.0,
+          "В выходной можно выбрать кино, покупки или прогулку у дома"
+        ],
+        [
+          3.8,
+          "Кино и покупки · «Бутово Молл»"
+        ],
+        [
+          7.8,
+          "Прогулка по бульвару"
+        ],
+        [
+          11.8,
+          "Вернемся к тому, что доступно в самом квартале"
+        ],
+        [
+          15.08,
+          "В своем дворе"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"U07R\",\"brand\",\"\",0,\"media/brand/photo-39a172dcfdb8f624d9ac.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          95
+        ],
+        [
+          295,
+          377
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [
+        {
+          "chapter": 0,
+          "photo": "media/editor/4b7b06b5-4a13-4ced-b0cb-2db3bd30d1b4.webp",
+          "text": "В выходной можно выбрать кино, покупки или прогулку у дома."
+        },
+        {
+          "chapter": 3,
+          "photo": "media/editor/4b7b06b5-4a13-4ced-b0cb-2db3bd30d1b4.webp",
+          "text": "Вернемся к тому, что доступно в самом квартале."
+        }
+      ],
+      "boundaryHolds": [
+        {
+          "chapter": 1,
+          "startFrame": 187,
+          "endFrame": 195,
+          "referenceFrame": 186,
+          "side": "tail"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 195,
+          "endFrame": 203,
+          "referenceFrame": 203,
+          "side": "head"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 287,
+          "endFrame": 295,
+          "referenceFrame": 286,
+          "side": "tail"
+        },
+        {
+          "chapter": 4,
+          "startFrame": 377,
+          "endFrame": 385,
+          "referenceFrame": 385,
+          "side": "head"
+        }
+      ],
+      "acceptedFile": "U07R/u07r-caption-r03.webm",
+      "acceptedSha256": "5b4ca76df745e4cb51f19ff86b28c8e4d2dc0c03af359604abfe72585f757b1f"
+    },
+    {
+      "scene": "S61.1",
+      "baselineAlias": "media/editor/main-photo-s61-1-3b93f82c.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/S61.1/s61-1-main-r01.webm",
+      "activeMontageSourceSha256": "3b93f82cbb77851710668c89c27f2af5fd394c14b673236edfd1c6084c1a7653",
+      "frames": 750,
+      "chapters": [
+        [
+          0.0,
+          "Во дворе — разные форматы игры и места для взрослого рядом"
+        ],
+        [
+          2.6,
+          "Выйти всей семьей после обычного дня"
+        ],
+        [
+          6.8,
+          "Дать ребенку место для своих открытий"
+        ],
+        [
+          12.8,
+          "Поменять экран на игру с мячом"
+        ],
+        [
+          17.0,
+          "Во дворе — разные форматы игры и места для взрослого рядом"
+        ],
+        [
+          19.4,
+          "Пройти домой через зеленую аллею"
+        ],
+        [
+          23.6,
+          "Придумать приключение в «Зоополисе»"
+        ],
+        [
+          26.8,
+          "Продумать и вечерний путь домой"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"S61.1\",\"brand\",\"\",0,\"media/brand/photo-7ff7458bfc8c28af85a9.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          65
+        ],
+        [
+          425,
+          485
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [
+        {
+          "chapter": 1,
+          "startFrame": 162,
+          "endFrame": 170,
+          "referenceFrame": 161,
+          "side": "tail"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 170,
+          "endFrame": 178,
+          "referenceFrame": 178,
+          "side": "head"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 312,
+          "endFrame": 320,
+          "referenceFrame": 311,
+          "side": "tail"
+        },
+        {
+          "chapter": 3,
+          "startFrame": 320,
+          "endFrame": 328,
+          "referenceFrame": 328,
+          "side": "head"
+        },
+        {
+          "chapter": 3,
+          "startFrame": 417,
+          "endFrame": 425,
+          "referenceFrame": 416,
+          "side": "tail"
+        },
+        {
+          "chapter": 5,
+          "startFrame": 582,
+          "endFrame": 590,
+          "referenceFrame": 581,
+          "side": "tail"
+        },
+        {
+          "chapter": 6,
+          "startFrame": 590,
+          "endFrame": 598,
+          "referenceFrame": 598,
+          "side": "head"
+        },
+        {
+          "chapter": 6,
+          "startFrame": 662,
+          "endFrame": 670,
+          "referenceFrame": 661,
+          "side": "tail"
+        },
+        {
+          "chapter": 7,
+          "startFrame": 670,
+          "endFrame": 678,
+          "referenceFrame": 678,
+          "side": "head"
+        }
+      ],
+      "acceptedFile": "S61.1/s61-1-caption-r03.webm",
+      "acceptedSha256": "3cb5efb3c80149dfe7f10183103a506f146ab397adfcf89d6bea954fd8dcb626"
+    },
+    {
+      "scene": "S63.1",
+      "baselineAlias": "media/editor/main-photo-s63-1-fa90ec84.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/S63.1/s63-1-main-r01.webm",
+      "activeMontageSourceSha256": "fa90ec8493b099b917445238a24e53762949bbba2016db8b1cb833c0c8e17ed0",
+      "frames": 750,
+      "chapters": [
+        [
+          0.0,
+          "Для спокойного отдыха — дорожки, тень, места для чтения и разговора"
+        ],
+        [
+          3.0,
+          "Выйти на прогулку без большого плана"
+        ],
+        [
+          11.0,
+          "Сделать паузу с книгой или близким человеком"
+        ],
+        [
+          19.0,
+          "Выберите маршрут с удобными местами для паузы"
+        ],
+        [
+          22.0,
+          "Остаться на разговор или партию в шахматы"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"S63.1\",\"brand\",\"\",0,\"media/brand/photo-c560fa0d8451f8f213c7.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          75
+        ],
+        [
+          475,
+          550
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [
+        {
+          "chapter": 1,
+          "startFrame": 267,
+          "endFrame": 275,
+          "referenceFrame": 266,
+          "side": "tail"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 275,
+          "endFrame": 283,
+          "referenceFrame": 283,
+          "side": "head"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 467,
+          "endFrame": 475,
+          "referenceFrame": 466,
+          "side": "tail"
+        },
+        {
+          "chapter": 4,
+          "startFrame": 550,
+          "endFrame": 558,
+          "referenceFrame": 558,
+          "side": "head"
+        }
+      ],
+      "acceptedFile": "S63.1/s63-1-caption-r03.webm",
+      "acceptedSha256": "e2b81ec0af8bc39795c29cb4f64464fe04a5f08bc28a43acb896de54013ebf6d"
+    },
+    {
+      "scene": "S62.1",
+      "baselineAlias": "media/editor/main-photo-s62-1-716eed7e.webm",
+      "activeMontageSource": "outputs/main-photo-films-2026-12-21/S62.1/s62-1-main-r01.webm",
+      "activeMontageSourceSha256": "716eed7ea0f037c283f69450bf64060a7075284c30ecf3f533fc609590694dc8",
+      "frames": 1000,
+      "chapters": [
+        [
+          0.0,
+          "Короткая разминка, игра с мячом, тренировка в клубе или катание на льд"
+        ],
+        [
+          3.0,
+          "Начать с короткой силовой разминки"
+        ],
+        [
+          11.0,
+          "Выделить время для спокойной практики"
+        ],
+        [
+          19.0,
+          "Подберем формат занятий под привычный ритм недели"
+        ],
+        [
+          22.0,
+          "Собраться на игру с друзьями или семьей"
+        ],
+        [
+          30.0,
+          "XFIT Point Эко Бунино: Куприна,38к1"
+        ],
+        [
+          35.0,
+          "Самолет Арена: массовое катание"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"S62.1\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]"
+      ],
+      "whiteFooterAccentIntervals": [
+        [
+          0,
+          75
+        ],
+        [
+          475,
+          550
+        ],
+        [
+          750,
+          875
+        ],
+        [
+          875,
+          1000
+        ]
+      ],
+      "whiteFooterMask": [
+        0,
+        900,
+        14,
+        180
+      ],
+      "U05TailFooterMask": null,
+      "cleanPhotoReplacements": [],
+      "boundaryHolds": [
+        {
+          "chapter": 1,
+          "startFrame": 267,
+          "endFrame": 275,
+          "referenceFrame": 266,
+          "side": "tail"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 275,
+          "endFrame": 283,
+          "referenceFrame": 283,
+          "side": "head"
+        },
+        {
+          "chapter": 2,
+          "startFrame": 467,
+          "endFrame": 475,
+          "referenceFrame": 466,
+          "side": "tail"
+        },
+        {
+          "chapter": 4,
+          "startFrame": 550,
+          "endFrame": 558,
+          "referenceFrame": 558,
+          "side": "head"
+        }
+      ],
+      "acceptedFile": "S62.1/s62-1-caption-r03.webm",
+      "acceptedSha256": "262ba99b1892b76442a67a96d3a7117b3772c826e02339613050c64b71daa88a"
+    }
+  ],
+  "cleanPhotoMapping": {
+    "shopfront": "media/deck/shops.webp",
+    "mall": "media/editor/4b7b06b5-4a13-4ced-b0cb-2db3bd30d1b4.webp",
+    "reception": "content/meeting-2026-12-16/infrastructure-stories/medical-sources/clinic-reception-source.jpg"
+  },
+  "routeBootstrap": {
+    "sourceBuilder": "content/meeting-2026-12-21/route-neighbourhood/build.py",
+    "sourceBuilderSha256": "79b8ce720fcba019d02eddc224b61d3daae9be94f045173a2147f1a40e8ce9e3",
+    "U05": {
+      "baseline": "media/editor/main-photo-u05-9d581218.webm",
+      "baselineSha256": "9d58121806eccdff159f11accb6e125dde7070fb3a6f30af348603317e669d57",
+      "keepFrames": [
+        0,
+        350
+      ],
+      "tailFrames": 409,
+      "tailRenderer": "picture(n), n=0..408, existing geography.json+basemap.webp in same package; CPU Pillow. Remove only rectangle0,933,8,1080 accent, retaining all map labels, text, provenance."
+    },
+    "T01.2": {
+      "baseline": "media/editor/main-photo-t01-2-4132152a.webm",
+      "baselineSha256": "4132152a9fed1abb33fae6201edf172e6ab943cd9799170fd780d4339a96bb59",
+      "removeHalfOpenFrames": [
+        1247,
+        1592
+      ]
+    },
+    "T02.6": {
+      "baseline": "media/editor/main-photo-t02-6-e734da4d.webm",
+      "baselineSha256": "e734da4dff5f815d20aaa4c987d2977aa8352c8a23ce3cae7e45167f07403cf0",
+      "removeHalfOpenFrames": [
+        1013,
+        1354
+      ]
+    },
+    "T02.4": {
+      "baseline": "media/editor/main-photo-t02-4-b507c239.webm",
+      "baselineSha256": "b507c2393f4cc40029a3f88086e0ff61fcc16849b8e773f9b52d092f4260941c",
+      "removeHalfOpenFrames": [
+        325,
+        680
+      ]
+    }
+  },
+  "encoding": {
+    "codec": "libvpx-vp9",
+    "fps": 25,
+    "pixelFormat": "yuv420p",
+    "color": "TV BT709",
+    "crf": 24,
+    "cpuUsed": 6,
+    "threadsPerFilm": 2,
+    "parallelFilms": 2,
+    "audio": "All22sources have no audio stream. Do not remove sound from unrelated future sources."
+  },
+  "nativeU07RAccent": {
+    "chapters": {
+      "1": {
+        "sourceCopyRectangle": [
+          58,
+          794,
+          12,
+          168
+        ],
+        "destination": [
+          44,
+          794
+        ]
+      },
+      "2": {
+        "sourceCopyRectangle": [
+          58,
+          118,
+          12,
+          168
+        ],
+        "destination": [
+          44,
+          118
+        ]
+      },
+      "4": {
+        "sourceCopyRectangle": [
+          58,
+          794,
+          12,
+          168
+        ],
+        "destination": [
+          44,
+          794
+        ]
+      }
+    },
+    "meaning": "Copy adjacent translucent caption-background column to remove decorative blue stripe. Keep caption wording, position, dimensions, and real photo."
+  },
+  "rebuildValidation": [
+    "All output frames and chapter starts match recipe exactly.",
+    "Decode every WebM completely; test metadata, seeks and final end in ordinary Chrome.",
+    "Inspect every chapter head, head+3frames, tail-6frames, tail-2frames.",
+    "Inspect8-frame transition holds and preserve core map/photo/arrow motion.",
+    "No new estimated minutes, distances, institutions or opening promises.",
+    "No byte-identical promise with a different FFmpeg/codec/font version. Keep new immutable filename and new hash."
+  ]
+}

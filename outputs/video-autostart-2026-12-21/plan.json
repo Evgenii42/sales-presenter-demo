@@ -1,0 +1,626 @@
+{
+  "baseRefs": {
+    "refs/heads/codex/edit/editor-1": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/editor-2": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/evgeniiz": "46d0af5c3fe544c7cab91a1f6d0d89b470a8d351",
+    "refs/heads/codex/edit/marial": "cabbad7b3a94cb53a0885c2b586f01f787a48fc5",
+    "refs/heads/codex/edit/nikitas": "536b8b20d9a5273e73a1d165c3b562bdad4c6acd",
+    "refs/heads/codex/edit/zhanna": "996e018bdf798d396969d4b66b2ea21b474057af",
+    "refs/heads/main": "32742f5b55f514309752b546fb078a758deb6431"
+  },
+  "candidateRevision": "061faf56-821c-428f-9c6e-185717cb6830",
+  "patches": [
+    {
+      "key": "[\"eko-bunino\",\"C-1457d240-17db-4c24-9f62-4adbb125f71e\",\"brand\",\"\",0,\"media/editor/selection-summary-7d146123.webm\"]",
+      "field": "route-review",
+      "before": null,
+      "after": "v1"
+    },
+    {
+      "key": "[\"eko-bunino\",\"S83.1\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]",
+      "field": "route-review",
+      "before": null,
+      "after": "v1"
+    },
+    {
+      "key": "[\"eko-bunino\",\"S83.1\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null,
+      "after": "2000"
+    },
+    {
+      "key": "[\"eko-bunino\",\"S82.1\",\"brand\",\"\",0,\"media/deck/horizon-rent.webp\"]",
+      "field": "route-review",
+      "before": null,
+      "after": "v1"
+    },
+    {
+      "key": "[\"eko-bunino\",\"S82.1\",\"brand\",\"\",0,\"media/deck/horizon-rent.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null,
+      "after": "2000"
+    },
+    {
+      "key": "[\"eko-bunino\",\"S82.1\",\"brand\",\"\",0,\"media/deck/horizon-rent.webp\"]",
+      "field": "context",
+      "before": "1,39 млн — условная модель 2026–2028, до расходов и налогов.",
+      "after": ""
+    }
+  ],
+  "inventory": [
+    {
+      "scene": "U05",
+      "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-u05-3b1ae316.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "T02.1",
+      "recordKey": "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-t02-1-ef4a186c.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "T02.3",
+      "recordKey": "[\"eko-bunino\",\"T02.3\",\"brand\",\"\",0,\"media/routes-city.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-t02-3-6240ca52.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "T02.4",
+      "recordKey": "[\"eko-bunino\",\"T02.4\",\"brand\",\"\",0,\"media/brand/photo-d14cbcb0c8ef556a6d8a.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-t02-4-eced5c72.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "T02.5",
+      "recordKey": "[\"eko-bunino\",\"T02.5\",\"brand\",\"\",0,\"media/brand/photo-9ad1267ecd18a400ac2b.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-t02-5-cff7ae08.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "T02.6",
+      "recordKey": "[\"eko-bunino\",\"T02.6\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-t02-6-a5afdc1c.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": "meeting"
+      }
+    },
+    {
+      "scene": "T01.1",
+      "recordKey": "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-t01-1-f11e4ddb.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "T01.2",
+      "recordKey": "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-t01-2-6a126442.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": "meeting"
+      }
+    },
+    {
+      "scene": "T01.3",
+      "recordKey": "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-t01-3-ed98f447.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "E01.1",
+      "recordKey": "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-e01-1-c92b8e95.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "U05",
+      "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-u05-3b1ae316.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "U05",
+      "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-u05-3b1ae316.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "U05",
+      "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",3,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-u05-3b1ae316.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "U05",
+      "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-u05-3b1ae316.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "U05",
+      "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-u05-3b1ae316.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "E01.3",
+      "recordKey": "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-e01-3-56dc53af.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "E01.4",
+      "recordKey": "[\"eko-bunino\",\"E01.4\",\"brand\",\"\",0,\"media/infrastructure-clubs.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-e01-4-ffd0dfd1.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "E02.1",
+      "recordKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-e02-1-6512e2a4.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "E02.3",
+      "recordKey": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-e02-3-3c86fb41.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "E03.1",
+      "recordKey": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-e03-1-793e616e.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "E03.2",
+      "recordKey": "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-e03-2-129208cb.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "E04.1",
+      "recordKey": "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-e04-1-d4337cd5.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "E04.2",
+      "recordKey": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-e04-2-e6597625.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "U07R",
+      "recordKey": "[\"eko-bunino\",\"U07R\",\"brand\",\"\",0,\"media/brand/photo-39a172dcfdb8f624d9ac.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-u07r-41fb4175.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "S61.1",
+      "recordKey": "[\"eko-bunino\",\"S61.1\",\"brand\",\"\",0,\"media/brand/photo-7ff7458bfc8c28af85a9.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-s61-1-176d2b71.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "S62.1",
+      "recordKey": "[\"eko-bunino\",\"S62.1\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-s62-1-e4cc2c56.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "S63.1",
+      "recordKey": "[\"eko-bunino\",\"S63.1\",\"brand\",\"\",0,\"media/brand/photo-c560fa0d8451f8f213c7.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-s63-1-95c9ec2b.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "S64.1",
+      "recordKey": "[\"eko-bunino\",\"S64.1\",\"brand\",\"\",0,\"media/environment-dog-training.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-s64-1-42a1c323.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "B07",
+      "recordKey": "[\"eko-bunino\",\"B07\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-b07-4f0b7a0d.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "B07C",
+      "recordKey": "[\"eko-bunino\",\"B07C\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-b07c-2cfc94ac.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "S71.1",
+      "recordKey": "[\"eko-bunino\",\"S71.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-s71-1-05e0e490.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "S73.1",
+      "recordKey": "[\"eko-bunino\",\"S73.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]",
+      "videos": [
+        "media/editor/review-brand-r03-s73-1-b63a484b.webm"
+      ],
+      "before": {
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+      "recordKey": "[\"eko-bunino\",\"C-1457d240-17db-4c24-9f62-4adbb125f71e\",\"brand\",\"\",0,\"media/editor/selection-summary-7d146123.webm\"]",
+      "videos": [
+        "media/editor/selection-summary-7d146123.webm"
+      ],
+      "before": {
+        "route-review": null,
+        "video-autostart-delay-ms": "2000",
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "S83.1",
+      "recordKey": "[\"eko-bunino\",\"S83.1\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]",
+      "videos": [
+        "media/editor/investment-resale-cad1d6e6.webm"
+      ],
+      "before": {
+        "route-review": null,
+        "video-autostart-delay-ms": null,
+        "video-autostart-once": null
+      }
+    },
+    {
+      "scene": "S82.1",
+      "recordKey": "[\"eko-bunino\",\"S82.1\",\"brand\",\"\",0,\"media/deck/horizon-rent.webp\"]",
+      "videos": [
+        "media/editor/investment-rent-19ba9eef.webm"
+      ],
+      "before": {
+        "route-review": null,
+        "video-autostart-delay-ms": null,
+        "video-autostart-once": null
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "U05",
+      "alias": "media/editor/review-brand-r03-u05-3b1ae316.webm",
+      "once": null
+    },
+    {
+      "scene": "T02.1",
+      "alias": "media/editor/review-brand-r03-t02-1-ef4a186c.webm",
+      "once": null
+    },
+    {
+      "scene": "T02.3",
+      "alias": "media/editor/review-brand-r03-t02-3-6240ca52.webm",
+      "once": null
+    },
+    {
+      "scene": "T02.4",
+      "alias": "media/editor/review-brand-r03-t02-4-eced5c72.webm",
+      "once": null
+    },
+    {
+      "scene": "T02.5",
+      "alias": "media/editor/review-brand-r03-t02-5-cff7ae08.webm",
+      "once": null
+    },
+    {
+      "scene": "T02.6",
+      "alias": "media/editor/review-brand-r03-t02-6-a5afdc1c.webm",
+      "once": "meeting"
+    },
+    {
+      "scene": "T01.1",
+      "alias": "media/editor/review-brand-r03-t01-1-f11e4ddb.webm",
+      "once": null
+    },
+    {
+      "scene": "T01.2",
+      "alias": "media/editor/review-brand-r03-t01-2-6a126442.webm",
+      "once": "meeting"
+    },
+    {
+      "scene": "T01.3",
+      "alias": "media/editor/review-brand-r03-t01-3-ed98f447.webm",
+      "once": null
+    },
+    {
+      "scene": "E01.1",
+      "alias": "media/editor/review-brand-r03-e01-1-c92b8e95.webm",
+      "once": null
+    },
+    {
+      "scene": "E01.3",
+      "alias": "media/editor/review-brand-r03-e01-3-56dc53af.webm",
+      "once": null
+    },
+    {
+      "scene": "E01.4",
+      "alias": "media/editor/review-brand-r03-e01-4-ffd0dfd1.webm",
+      "once": null
+    },
+    {
+      "scene": "E02.1",
+      "alias": "media/editor/review-brand-r03-e02-1-6512e2a4.webm",
+      "once": null
+    },
+    {
+      "scene": "E02.3",
+      "alias": "media/editor/review-brand-r03-e02-3-3c86fb41.webm",
+      "once": null
+    },
+    {
+      "scene": "E03.1",
+      "alias": "media/editor/review-brand-r03-e03-1-793e616e.webm",
+      "once": null
+    },
+    {
+      "scene": "E03.2",
+      "alias": "media/editor/review-brand-r03-e03-2-129208cb.webm",
+      "once": null
+    },
+    {
+      "scene": "E04.1",
+      "alias": "media/editor/review-brand-r03-e04-1-d4337cd5.webm",
+      "once": null
+    },
+    {
+      "scene": "E04.2",
+      "alias": "media/editor/review-brand-r03-e04-2-e6597625.webm",
+      "once": null
+    },
+    {
+      "scene": "U07R",
+      "alias": "media/editor/review-brand-r03-u07r-41fb4175.webm",
+      "once": null
+    },
+    {
+      "scene": "S61.1",
+      "alias": "media/editor/review-brand-r03-s61-1-176d2b71.webm",
+      "once": null
+    },
+    {
+      "scene": "S62.1",
+      "alias": "media/editor/review-brand-r03-s62-1-e4cc2c56.webm",
+      "once": null
+    },
+    {
+      "scene": "S63.1",
+      "alias": "media/editor/review-brand-r03-s63-1-95c9ec2b.webm",
+      "once": null
+    },
+    {
+      "scene": "S64.1",
+      "alias": "media/editor/review-brand-r03-s64-1-42a1c323.webm",
+      "once": null
+    },
+    {
+      "scene": "B07",
+      "alias": "media/editor/review-brand-r03-b07-4f0b7a0d.webm",
+      "once": null
+    },
+    {
+      "scene": "B07C",
+      "alias": "media/editor/review-brand-r03-b07c-2cfc94ac.webm",
+      "once": null
+    },
+    {
+      "scene": "S71.1",
+      "alias": "media/editor/review-brand-r03-s71-1-05e0e490.webm",
+      "once": null
+    },
+    {
+      "scene": "S73.1",
+      "alias": "media/editor/review-brand-r03-s73-1-b63a484b.webm",
+      "once": null
+    },
+    {
+      "scene": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+      "alias": "media/editor/selection-summary-7d146123.webm",
+      "once": null
+    },
+    {
+      "scene": "S83.1",
+      "alias": "media/editor/investment-resale-cad1d6e6.webm",
+      "once": null
+    },
+    {
+      "scene": "S82.1",
+      "alias": "media/editor/investment-rent-19ba9eef.webm",
+      "once": null
+    }
+  ],
+  "authoredOtherwiseExactlyRecoverable": true,
+  "scope": "main only; original media and other author refs unchanged"
+}

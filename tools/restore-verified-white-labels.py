@@ -1,0 +1,6 @@
+"""Cancel the unshipped graphite request using exactly the previously tested white builds."""
+import importlib.util,pathlib,shutil
+R=pathlib.Path(__file__).resolve().parents[1];sp=importlib.util.spec_from_file_location('release',R/'tools/release-clean-main-copy.py');m=importlib.util.module_from_spec(sp);sp.loader.exec_module(m);O=m.O;source=m.read(O/'local-checks.json');by={x['scene']:x['alias']for x in source['autostarts']}
+for scene in['S61.1','S62.1','S63.1']:
+ f=m.read(O/scene/'delivery.json');path=R/by[scene];shutil.copyfile(path,O/f['file']);f.update(sha256=m.sha(path),bytes=path.stat().st_size,restoredWhiteSource=by[scene],recipeSha='restored-exact-verified-white-source');m.save(O/scene/'delivery.json',f)
+m.m.mirror('brand-system.css',m.m.blob('15d6ef1c13073479ba0b8251427f4a043e4c4ea0','brand-system.css'));m.save(O/'theme-cancellation.json',{'graphitePublished':False,'restored':'Exact prior verified white source bytes and exact currently published stylesheet','scenes':{s:by[s]for s in['S61.1','S62.1','S63.1']}});m.save(O/'release.json',{'scope':'main only; exact verified white theme retained','films':[m.read(p)for p in O.glob('*/delivery.json')]});print('Verified white theme restored; graphite never published')

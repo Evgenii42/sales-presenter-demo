@@ -1,0 +1,51 @@
+{
+  "scope": [
+    "T01.3"
+  ],
+  "changedKeys": [
+    "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]"
+  ],
+  "revision": "72cf24be-1bf1-425f-83ba-884e3a23c518",
+  "media": [
+    {
+      "source": "outputs/metro-label-spacing-2026-12-19/metro-final-native.mp4",
+      "path": "media/editor/99b93861-b258-57da-990c-ccd138fc7bdb.webm",
+      "delivery": "content/meeting-2026-12-19/evgenii-routes/metro-label-spacing/metro-final.webm",
+      "sha256": "bb4ed24dbc3e4000a41b2ca1c3579f860eda6d420b75e737beadc6098ab644c5",
+      "bytes": 8218218,
+      "seconds": 22,
+      "frames": 550,
+      "fps": 25,
+      "size": [
+        1920,
+        932
+      ],
+      "audio": false,
+      "reviewedSamples": [
+        0,
+        3,
+        7,
+        10.5,
+        11,
+        12.3,
+        14,
+        15,
+        16.5,
+        18.3,
+        19.5,
+        21.96
+      ]
+    }
+  ],
+  "refsBefore": {
+    "refs/heads/codex/edit/editor-1": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/editor-2": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/evgeniiz": "a0f90892853954e8c677000dcaf736cab6abd189",
+    "refs/heads/codex/edit/marial": "e13d62ac9d650c24b86f379e0f90235c6a3aba46",
+    "refs/heads/codex/edit/nikitas": "3f594bc99ac406d8ce6901b84803ed58da35ad81",
+    "refs/heads/codex/edit/zhanna": "91859a18be1852d4bcf2a4f12b11726c1b65fbf9",
+    "refs/heads/main": "38329b6374dc13072fa93fcd7b34a0a7c66ec6d2"
+  },
+  "authorPath": "workspaces/evgeniiz/presentation-edits.json",
+  "purpose": "Separate overlapping Novatorskaya and Novomoskovskaya station labels only"
+}

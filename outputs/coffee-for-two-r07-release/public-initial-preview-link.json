@@ -1,0 +1,52 @@
+{
+  "base": "https://evgenii42.github.io/sales-presenter-demo/",
+  "checks": [
+    {
+      "name": "Correct r07 source in manager",
+      "ok": true
+    },
+    {
+      "name": "Correct r07 source in client",
+      "ok": true
+    },
+    {
+      "name": "Both windows show exact 28.32-second duration",
+      "ok": true
+    },
+    {
+      "name": "Normal automatic playback works",
+      "ok": true
+    },
+    {
+      "name": "Ten new chapters shown to manager",
+      "ok": true
+    },
+    {
+      "name": "Source defaults contain all exact timestamps",
+      "ok": true
+    },
+    {
+      "name": "Client has no controls or chapter navigation",
+      "ok": true
+    },
+    {
+      "name": "Exact chapter 2 reaches paused client",
+      "ok": true
+    },
+    {
+      "name": "Exact chapter 21.56 reaches paused client",
+      "ok": true
+    },
+    {
+      "name": "Exact chapter 24.88 reaches paused client",
+      "ok": true
+    },
+    {
+      "name": "Speed remains manager-controlled",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "locator.evaluate: NotSupportedError: The element has no supported sources.\n    at C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\tools\\check-coffee-r07.cjs:8:214"
+  ]
+}

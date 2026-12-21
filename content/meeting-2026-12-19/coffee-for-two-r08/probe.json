@@ -1,0 +1,223 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "vp9",
+      "codec_long_name": "Google VP9",
+      "profile": "Profile 0",
+      "codec_type": "video",
+      "codec_tag_string": "[0][0][0][0]",
+      "codec_tag": "0x0000",
+      "mime_codec_string": "vp09.00.40.08",
+      "width": 1920,
+      "height": 1080,
+      "coded_width": 1920,
+      "coded_height": 1080,
+      "has_b_frames": 0,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "16:9",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "25/1",
+      "time_base": "1/1000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "nb_read_frames": "747",
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "ENCODER": "Lavc63.24.100 libvpx-vp9",
+        "HANDLER_NAME": "VideoHandler",
+        "TIMECODE": "00:00:00:00",
+        "DURATION": "00:00:29.880000000"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "time_base": "1/1000000000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 1600000000,
+      "end_time": "1.600000",
+      "tags": {
+        "title": "Пауза"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/1000000000",
+      "start": 1600000000,
+      "start_time": "1.600000",
+      "end": 4680000000,
+      "end_time": "4.680000",
+      "tags": {
+        "title": "Встреча за кофе"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/1000000000",
+      "start": 4680000000,
+      "start_time": "4.680000",
+      "end": 6600000000,
+      "end_time": "6.600000",
+      "tags": {
+        "title": "Без сахара"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/1000000000",
+      "start": 6600000000,
+      "start_time": "6.600000",
+      "end": 8640000000,
+      "end_time": "8.640000",
+      "tags": {
+        "title": "Задержка"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/1000000000",
+      "start": 8640000000,
+      "start_time": "8.640000",
+      "end": 10600000000,
+      "end_time": "10.600000",
+      "tags": {
+        "title": "Аллея"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/1000000000",
+      "start": 10600000000,
+      "start_time": "10.600000",
+      "end": 12280000000,
+      "end_time": "12.280000",
+      "tags": {
+        "title": "Фото двора"
+      }
+    },
+    {
+      "id": 7,
+      "time_base": "1/1000000000",
+      "start": 12280000000,
+      "start_time": "12.280000",
+      "end": 13800000000,
+      "end_time": "13.800000",
+      "tags": {
+        "title": "Белые уши"
+      }
+    },
+    {
+      "id": 8,
+      "time_base": "1/1000000000",
+      "start": 13800000000,
+      "start_time": "13.800000",
+      "end": 16320000000,
+      "end_time": "16.320000",
+      "tags": {
+        "title": "У качелей"
+      }
+    },
+    {
+      "id": 9,
+      "time_base": "1/1000000000",
+      "start": 16320000000,
+      "start_time": "16.320000",
+      "end": 18720000000,
+      "end_time": "18.720000",
+      "tags": {
+        "title": "Планы на ужин"
+      }
+    },
+    {
+      "id": 10,
+      "time_base": "1/1000000000",
+      "start": 18720000000,
+      "start_time": "18.720000",
+      "end": 21680000000,
+      "end_time": "21.680000",
+      "tags": {
+        "title": "За заказом"
+      }
+    },
+    {
+      "id": 11,
+      "time_base": "1/1000000000",
+      "start": 21680000000,
+      "start_time": "21.680000",
+      "end": 24200000000,
+      "end_time": "24.200000",
+      "tags": {
+        "title": "К ужину"
+      }
+    },
+    {
+      "id": 12,
+      "time_base": "1/1000000000",
+      "start": 24200000000,
+      "start_time": "24.200000",
+      "end": 27400000000,
+      "end_time": "27.400000",
+      "tags": {
+        "title": "За столом"
+      }
+    },
+    {
+      "id": 13,
+      "time_base": "1/1000000000",
+      "start": 27400000000,
+      "start_time": "27.400000",
+      "end": 29880000000,
+      "end_time": "29.880000",
+      "tags": {
+        "title": "Ваш маршрут"
+      }
+    }
+  ],
+  "format": {
+    "filename": "outputs\\coffee-r08\\coffee-for-two.webm",
+    "nb_streams": 1,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "matroska,webm",
+    "format_long_name": "Matroska / WebM",
+    "start_time": "0.000000",
+    "duration": "29.880000",
+    "size": "8425084",
+    "bit_rate": "2255711",
+    "probe_score": 100,
+    "tags": {
+      "ENCODER": "Lavf63.16.100"
+    }
+  }
+}

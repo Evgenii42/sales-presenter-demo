@@ -1,0 +1,104 @@
+{
+  "updates": [
+    {
+      "workspace": "final",
+      "before": "73d1112df4dbde68a00e5f554e1458011384475e",
+      "after": "de1fcfa2efa63f20b525298440a09a5c993ba03e",
+      "changed": [
+        "client.html",
+        "editor.css",
+        "index.html",
+        "openspec/changes/complete-blocks-five-seven/specs/narrative-blocks/spec.md",
+        "openspec/changes/complete-blocks-five-seven/tasks.md",
+        "outputs/blocks-five-seven-2026-12-20/final-preservation.json",
+        "outputs/blocks-five-seven-2026-12-20/local-final-route-checks.json",
+        "outputs/blocks-five-seven-2026-12-20/runtime-sync.json",
+        "outputs/blocks-five-seven-2026-12-20/video-geometry-debug.json",
+        "outputs/eco-bunino-hugo/static/client.html",
+        "outputs/eco-bunino-hugo/static/editor.css",
+        "outputs/eco-bunino-hugo/static/index.html",
+        "tools/check-final-narrative-route.cjs",
+        "tools/publish-narrative-frame-fix.py",
+        "tools/sync-manager-context-runtime.py"
+      ],
+      "allAuthorContentMediaAndGraphsExact": true
+    },
+    {
+      "workspace": "evgeniiz",
+      "before": "581e8d58083429f01c539b93d440b3180d33c39d",
+      "after": "2b68dd36d8673a0edde4a308d736b41fd2061aac",
+      "changed": [
+        "client.html",
+        "editor.css",
+        "index.html",
+        "openspec/changes/complete-blocks-five-seven/specs/narrative-blocks/spec.md",
+        "openspec/changes/complete-blocks-five-seven/tasks.md",
+        "outputs/blocks-five-seven-2026-12-20/final-preservation.json",
+        "outputs/blocks-five-seven-2026-12-20/local-final-route-checks.json",
+        "outputs/blocks-five-seven-2026-12-20/runtime-sync.json",
+        "outputs/blocks-five-seven-2026-12-20/video-geometry-debug.json",
+        "outputs/eco-bunino-hugo/static/client.html",
+        "outputs/eco-bunino-hugo/static/editor.css",
+        "outputs/eco-bunino-hugo/static/index.html",
+        "tools/check-final-narrative-route.cjs",
+        "tools/publish-narrative-frame-fix.py",
+        "tools/sync-manager-context-runtime.py"
+      ],
+      "allAuthorContentMediaAndGraphsExact": true
+    },
+    {
+      "workspace": "nikitas",
+      "before": "d0500ea7316b4cb7a6de94061f1df9581a548f06",
+      "after": "536b8b20d9a5273e73a1d165c3b562bdad4c6acd",
+      "changed": [
+        "client.html",
+        "editor.css",
+        "index.html",
+        "outputs/eco-bunino-hugo/static/client.html",
+        "outputs/eco-bunino-hugo/static/editor.css",
+        "outputs/eco-bunino-hugo/static/index.html"
+      ],
+      "allAuthorContentMediaAndGraphsExact": true
+    },
+    {
+      "workspace": "marial",
+      "before": "3d11c8025532a8889fe0bd30ebf663632f46f45c",
+      "after": "cabbad7b3a94cb53a0885c2b586f01f787a48fc5",
+      "changed": [
+        "client.html",
+        "editor.css",
+        "index.html",
+        "outputs/eco-bunino-hugo/static/client.html",
+        "outputs/eco-bunino-hugo/static/editor.css",
+        "outputs/eco-bunino-hugo/static/index.html"
+      ],
+      "allAuthorContentMediaAndGraphsExact": true
+    },
+    {
+      "workspace": "zhanna",
+      "before": "0ffcd47afdd3c993faf559895480bf19fbd85bcf",
+      "after": "996e018bdf798d396969d4b66b2ea21b474057af",
+      "changed": [
+        "client.html",
+        "editor.css",
+        "index.html",
+        "outputs/eco-bunino-hugo/static/client.html",
+        "outputs/eco-bunino-hugo/static/editor.css",
+        "outputs/eco-bunino-hugo/static/index.html"
+      ],
+      "allAuthorContentMediaAndGraphsExact": true
+    }
+  ],
+  "allAuthorContentMediaAndGraphsExact": true,
+  "atomic": true,
+  "force": false,
+  "refsAfter": {
+    "refs/heads/codex/edit/editor-1": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/editor-2": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/evgeniiz": "2b68dd36d8673a0edde4a308d736b41fd2061aac",
+    "refs/heads/codex/edit/marial": "cabbad7b3a94cb53a0885c2b586f01f787a48fc5",
+    "refs/heads/codex/edit/nikitas": "536b8b20d9a5273e73a1d165c3b562bdad4c6acd",
+    "refs/heads/codex/edit/zhanna": "996e018bdf798d396969d4b66b2ea21b474057af",
+    "refs/heads/main": "de1fcfa2efa63f20b525298440a09a5c993ba03e"
+  }
+}

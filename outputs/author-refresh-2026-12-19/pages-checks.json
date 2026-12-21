@@ -1,0 +1,80 @@
+{
+  "main": "cb4a47bb158437c6383efdb81adecb2f7c8136a6",
+  "workflow": "https://github.com/Evgenii42/sales-presenter-demo/actions/runs/50402524192",
+  "deployment": "success",
+  "checks": [
+    {
+      "path": "workspace-registry.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "2c469d8da184f86a21f34ca7cb7f14643bbeadad73c96f5f67576304dbff9d80"
+    },
+    {
+      "path": "team-state.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "a90d13397ac69b8fb0c6b56b2697af136c03d893b03bbb663bbc008d223fcc6e"
+    },
+    {
+      "path": "presentation-edits.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+    },
+    {
+      "path": "workspaces/nikitas/presentation-edits.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+    },
+    {
+      "path": "workspaces/nikitas/base.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+    },
+    {
+      "path": "team/accepted/nikitas.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+    },
+    {
+      "path": "workspaces/evgeniiz/presentation-edits.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+    },
+    {
+      "path": "workspaces/evgeniiz/base.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+    },
+    {
+      "path": "team/accepted/evgeniiz.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+    },
+    {
+      "path": "workspaces/zhanna/presentation-edits.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+    },
+    {
+      "path": "workspaces/zhanna/base.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+    },
+    {
+      "path": "team/accepted/zhanna.json",
+      "status": 200,
+      "matches": true,
+      "sha256": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+    }
+  ],
+  "sourceRevision": "7f376110-6058-42e5-8f87-acced81ef3a6"
+}

@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject();result={'name':p.GetName(),'rendering':p.IsRenderingInProgress(),'jobs':p.GetRenderJobList()}",
+          "timeout": 15
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"name\": \"Samolet Architecture Drafts 2026-12-19\", \"rendering\": false, \"jobs\": [{\"JobId\": \"f5df9751-e6d8-46cf-9e06-b0e56dbabed6\", \"RenderJobName\": \"Job 1\", \"TargetDir\": \"C:\\\\Users\\\\ZEA\\\\Documents\\\\ChatGPT\\\\sales-presenter-demo\\\\outputs\\\\architecture-films-2026-12-19\", \"ExportAlpha\": false, \"OutputFilename\": \"architecture-character-native.mp4\", \"PresetName\": \"Custom\", \"TimelineName\": \"01 architecture-character\", \"MarkIn\": 0, \"MarkOut\": 599, \"FormatWidth\": 1920, \"FormatHeight\": 1080, \"FrameRate\": \"25\", \"PixelAspectRatio\": 1.0, \"AudioBitDepth\": 16, \"AudioSampleRate\": 48000, \"IsExportVideo\": true, \"IsExportAudio\": false, \"RenderMode\": \"Single clip\", \"VideoFormat\": \"MP4\", \"VideoCodec\": \"H.264\", \"AudioCodec\": \"aac\", \"EncodingProfile\": \"Auto\", \"MultiPassEncode\": false, \"NetworkOptimization\": true, \"ClipStartFrame\": 1, \"TimelineStartTimecode\": \"00:00:00:00\"}, {\"JobId\": \"bf503220-2a66-4725-8413-ffad1e7df4c4\", \"RenderJobName\": \"Job 2\", \"TargetDir\": \"C:\\\\Users\\\\ZEA\\\\Documents\\\\ChatGPT\\\\sales-presenter-demo\\\\outputs\\\\architecture-films-2026-12-19\", \"ExportAlpha\": false, \"OutputFilename\": \"architecture-inside-native.mp4\", \"PresetName\": \"Custom\", \"TimelineName\": \"02 architecture-inside\", \"MarkIn\": 0, \"MarkOut\": 599, \"FormatWidth\": 1920, \"FormatHeight\": 1080, \"FrameRate\": \"25\", \"PixelAspectRatio\": 1.0, \"AudioBitDepth\": 16, \"AudioSampleRate\": 48000, \"IsExportVideo\": true, \"IsExportAudio\": false, \"RenderMode\": \"Single clip\", \"VideoFormat\": \"MP4\", \"VideoCodec\": \"H.264\", \"AudioCodec\": \"aac\", \"EncodingProfile\": \"Auto\", \"MultiPassEncode\": false, \"NetworkOptimization\": true, \"ClipStartFrame\": 1, \"TimelineStartTimecode\": \"00:00:00:00\"}, {\"JobId\": \"738e16f5-abdd-4fd2-ac0f-b1c60158a28c\", \"RenderJobName\": \"Job 3\", \"TargetDir\": \"C:\\\\Users\\\\ZEA\\\\Documents\\\\ChatGPT\\\\sales-presenter-demo\\\\outputs\\\\architecture-films-2026-12-19\", \"ExportAlpha\": false, \"OutputFilename\": \"architecture-homecoming-native.mp4\", \"PresetName\": \"Custom\", \"TimelineName\": \"03 architecture-homecoming\", \"MarkIn\": 0, \"MarkOut\": 599, \"FormatWidth\": 1920, \"FormatHeight\": 1080, \"FrameRate\": \"25\", \"PixelAspectRatio\": 1.0, \"AudioBitDepth\": 16, \"AudioSampleRate\": 48000, \"IsExportVideo\": true, \"IsExportAudio\": false, \"RenderMode\": \"Single clip\", \"VideoFormat\": \"MP4\", \"VideoCodec\": \"H.264\", \"AudioCodec\": \"aac\", \"EncodingProfile\": \"Auto\", \"MultiPassEncode\": false, \"NetworkOptimization\": true, \"ClipStartFrame\": 1, \"TimelineStartTimecode\": \"00:00:00:00\"}]}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

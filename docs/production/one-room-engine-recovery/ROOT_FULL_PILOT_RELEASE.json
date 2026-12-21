@@ -1,0 +1,36 @@
+{
+  "id": "root-one-room-full-pilot-release",
+  "createdAt": "2026-12-20T23:27:39.535435+00:00",
+  "packetSha256": "3ded2448978374fb07619dc791197860f293a6a252e3e0a4cad2ee2a88424c00",
+  "replanSha256": "a842f8428f2db2ff7e91595fbb2f505fcf3cb34f112b6ddece0d22960648391d",
+  "contactReviewSha256": "483f9e134bf3bdedaef2a4bc029ad4e1219d5287dd3398ba07810e955f4107c5",
+  "scope": "Only full one-room no-children pilot, same nine shots and official furnished plan, same two adult women; 36 seconds, 900 frames, 25fps, 1920x1080 silent VP9 WebM.",
+  "sourceAndArt": "Use existing approved source first; create only missing separated actor/prop parts needed by the fixed r02 actions, with anchors and ownership. No new storyline, no AR, no whole-picture warp/RIFE replacement for required action. Preserve separate kitchen and sole living room, same sofa, doors and light.",
+  "production": "Native Sequencer/MRQ actor shots, exact EDL and chapters. Root S3 approval only for pilot assembly, preserve known pose-snap polish item. Cover every causal action: bag on floor, coat off/hook, sit/read, tap invite, friend enters, cups on table, both sit/drink, same plan return.",
+  "limits": {
+    "onePilotOnly": true,
+    "otherRooms": 0,
+    "maxOptionsPerShot": 2,
+    "maxProofsPerNewRisk": 2,
+    "noOldLedgerReset": true,
+    "noRepeatedBlindFailures": true
+  },
+  "gpuGrant": {
+    "exclusiveToThisRoomProduction": true,
+    "checkBeforeEachLaunch": true,
+    "minimumFreeMiB": 6000,
+    "requireUtilizationBelowPercent": 10,
+    "waitIfUnavailable": true,
+    "neverStopOtherProcesses": true,
+    "noExtraModelServerWithoutRoot": true
+  },
+  "delivery": [
+    "Full decodable WebM900frames",
+    "Chapters+actual EDL+source/plan mapping",
+    "Source/rig/native receipts",
+    "Cross-shot contact and transition boards",
+    "No publication or customer-facing status badges"
+  ],
+  "userApprovalRequiredBeforeOtherRooms": true,
+  "publicationAuthorized": false
+}

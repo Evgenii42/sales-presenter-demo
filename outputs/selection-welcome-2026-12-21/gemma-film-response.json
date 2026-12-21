@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Вот результаты ревью кода на соответствие предоставленным требованиям:\n\n### 1. Проверка требований (Compliance Check)\n\n*   **Separate welcome первый в этапе 9:** **Выполнено.** В `apartmentStorySelection` и `apartmentFilmTarget` логика завязана на `variant`. В `nextFor` для `apartment-film` прописан переход к `B09`.\n*   **Сохраняемые приватные needs комнаты/дети:** **Выполнено.** В `apartmentStorySelection` используются `get('lead-rooms')` и `get('lead-children')`. В `showApartmentSelection` значения устанавливаются в UI.\n*   **Studio и 1 универсальны:** **Выполнено.** В `apartmentStorySelection` для `rooms === '0'` (studio) `variant` всегда `'studio'`. Для `rooms === '1'` при `familyFrom === 2` (из `apartment-family-min-rooms`) `variant` будет пустой строкой (не угадываем, а оставляем как есть), что соответствует требованию \"не угадывать\".\n*   **Выбор сам не переключает слайд:** **Выполнено.** Изменения в `showApartmentSelection` только обновляют UI и `dataset`, но не вызывают `routeGraph.choose()` или `nextFor`.\n*   **Авторские story-links-nine имеют приоритет:** **Выполнено.** В `nextFor` добавлена проверка `if(!activeAuthoringDoc.layout?.['story-links-nine'])`. Если линки есть, блок с `apartmentFilmTarget` пропускается.\n*   **Back использует отдельный обработчик:** **Подтверждено.** В диффе не затронут `moveForward`, только логика `nextFor` и `refreshNextSlide`.\n*   **$slide custom stage читается при stageForScene:** **Выполнено.** Добавлена строка `const customStage=Number(activeAuthoringDoc.scenes?.['$slide:'+id]?.fields.stage);`.\n*   **Существующие сцены/стрелки не заменяются:** **Выполнено.** Логика `ids.splice` в `refreshNextSlide` вставляет фильм в массив, не заменяя существующие элементы.\n*   **Неизвестные дети (emptyvariant) — защита:** **Выполнено.** В `moveForward` добавлена проверка `if(!variant){...return;}`.\n\n---\n\n### 2. Обнаруженные ошибки\n\n**Ошибка 1: Нарушение логики \"не угадывать\" для 1-комнатных квартир (Маршрут/Выбор)**\n*   **Цитата:** `const variant=rooms==='0'?'studio':['1','2','3'].includes(rooms)?Number(rooms)<familyFrom?rooms:['yes','no'].includes(children)?rooms+'-'+(children==='yes'?'family':'solo'):'':'';`\n*   **Проблема:** Если `rooms === '1'` и `familyFrom === 2` (требуется 2 комнаты), то `Number(rooms) < familyFrom` (1 < 2) возвращает `true`, и `variant` становится равен `'1'`. \n*   **Последствие:** Согласно требованию \"2/3 family/solo, при неизвестных детях 2/3 не угадывать и оставаться на welcome\", для 1-комнатной квартиры при условии, что она \"не подходит\" под семейный стандарт (т.е. `familyFrom` больше 1), `variant` должен быть пустым, чтобы пользователь остался на этапе выбора (welcome). Текущий код принудительно назначает `variant = '1'`, что может привести к попытке найти фильм для \"просто 1-комнатной\", игнорируя состояние \"неизвестно/не подходит\".\n*   **Предположение:** Вероятно, логика `Number(rooms)<familyFrom?rooms` слишком агрессивна и не учитывает, что `variant` должен быть пустым, если мы не можем однозначно определить сценарий (solo/family) из-за отсутствия данных о детях.\n\n**Ошибка 2: Потеря приоритета \"first\" в кастомных слайдах (Старт/Порядок)**\n*   **Цитата:** `if(record.fields.role==='apartment-film')continue;if(record.fields.position==='first')slides.unshift(id);else{...}`\n*   **Проблема:** В `apply(doc)` при обработке `definitions` для `stage.scenes`, если у слайда стоит `role === 'apartment-film'`, выполнение `continue` происходит **до** проверки `position === 'first'`.\n*   **Последствие:** Если автор пометит фильм как `position: 'first'`, он не будет добавлен в начало массива `slides` из-за `continue`. Это нарушает порядок сборки сцен в этапе 9.\n\n**Ошибка 3: Несоответствие UI и логики навигации (Выбор/Маршрут)**\n*   **Цитата:** `if(isApartmentWelcome()&&!apartmentStorySelection().variant)label.textContent='Уточните, будут ли в квартире жить дети';`\n*   **Проблема:** В `refreshNextSlide` текст кнопки меняется на \"Уточните...\", если `variant` пустой. Однако в `moveForward` (который вызывается по кнопке \"Next\") стоит жесткая проверка: `if(!variant){byId('apartment-story-children').focus();return;}`.\n*   **Последствие:** Если пользователь нажал \"Next\", когда `variant` пуст (например, из-за того, что он выбрал 1 комнату, а `familyFrom` требует 2), фокус уйдет на поле детей, но визуально в `refreshNextSlide` текст может не совпасть с тем, что ожидает пользователь от \"кнопки-переключателя\", так как `variant` может быть пустым по разным причинам (не выбраны комнаты или не выбраны дети). Это создает \"тупик\" в UX, где кнопка \"Next\" не ведет к следующему слайду, а просто перекидывает фокус."
+      }
+    }
+  ],
+  "created": 1797814429,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1368,
+    "prompt_tokens": 4834,
+    "total_tokens": 6202,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-og3xXno8yJCaBQNH24VQrkjvg2Cxvk72",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 4834,
+    "prompt_ms": 21043.045,
+    "prompt_per_token_ms": 4.353133016135705,
+    "prompt_per_second": 229.71960569394784,
+    "predicted_n": 1368,
+    "predicted_ms": 180168.806,
+    "predicted_per_token_ms": 131.79868763716166,
+    "predicted_per_second": 7.58732896303925
+  }
+}

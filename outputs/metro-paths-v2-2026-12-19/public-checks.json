@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-19T00:27:58.619Z",
+  "live": true,
+  "checks": [
+    {
+      "name": "Live author revision",
+      "ok": true
+    },
+    {
+      "name": "Live WebM SHA256",
+      "ok": true
+    },
+    {
+      "name": "Candidate schema accepted",
+      "ok": true
+    },
+    {
+      "name": "Native 1920x932, 22-second delivery",
+      "ok": true
+    },
+    {
+      "name": "Correct final media source",
+      "ok": true
+    },
+    {
+      "name": "Automatic play after complete file plus 2s",
+      "ok": true
+    },
+    {
+      "name": "Late client has no video controls",
+      "ok": true
+    },
+    {
+      "name": "Both windows seek through native path phases",
+      "ok": true
+    },
+    {
+      "name": "Client ends on final frame at selected speed",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

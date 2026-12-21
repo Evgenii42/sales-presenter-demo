@@ -1,0 +1,1 @@
+Run in the Git repository with Pillow and FFmpeg (FFMPEG_BIN or PATH). CoFo files are referenced from the existing repository video-kit. No GPU or new image generation is needed. The forest photo is a project source, not a verified exact metro ecotrail. Pickup requires prior order and confirmation.

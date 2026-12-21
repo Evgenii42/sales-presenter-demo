@@ -1,0 +1,93 @@
+/* Samolet design v2, shared manager/client skin. Load LAST.
+   Deliberately excludes SVG/map strokes, photos, video geometry, authored positions,
+   transform/scale, layer ordering, empty editor blocks and collapse behaviour. */
+@font-face{font-family:"CoFo Sans";src:url("media/ui/fonts/CoFoSans-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"CoFo Sans";src:url("media/ui/fonts/CoFoSans-Medium.otf") format("opentype");font-weight:500;font-style:normal;font-display:swap}
+:root{--samolet-blue:#007BFC;--samolet-air:#BBDEFC;--samolet-white:#FFFFFF;--samolet-black:#000000;--samolet-grey:#BDC6D7;--samolet-surface:#F4F6FC;--blue:var(--samolet-blue);--blue-ink:var(--samolet-black);--blue-soft:var(--samolet-air);--surface:var(--samolet-surface);--muted:rgba(0,0,0,.65);--line:var(--samolet-grey);font:16px/1.5 "CoFo Sans","Segoe UI",Arial,sans-serif;color:var(--samolet-black);background:var(--samolet-surface);font-synthesis:none}
+body,button,input,select,textarea,summary{font-family:"CoFo Sans","Segoe UI",Arial,sans-serif;font-synthesis:none}
+body{color:var(--samolet-black);background:var(--samolet-surface)}
+/* UI type: true Medium, never synthesized bold/italic or tracked caps. */
+button,.button,summary,h1,h2,h3,h4,b,strong,legend,label{font-weight:500;font-style:normal;letter-spacing:normal;text-transform:none}
+body :is(h1,h2,h3,h4,b,strong,legend,label,button,summary){font-weight:500!important;font-style:normal!important;letter-spacing:normal!important;text-transform:none!important}
+p,li,small,output,input,select,textarea{font-weight:400;font-style:normal;letter-spacing:normal;text-transform:none}
+.bar,.client-preview,.client-panel,.menu-content,.stage-outline,.project-hub,.editor-dialog{background:var(--samolet-white);color:var(--samolet-black);box-shadow:none}
+.bar{border-radius:0;border-bottom:1px solid var(--samolet-grey)}
+.client-preview,.cue-card,.knowledge-card,.needs-card,.answer,.catalog-filters,.hub-suggestions,.visual-controls,.manager-media-controls,#branch-options{border-radius:16px;color:var(--samolet-black);background:var(--samolet-white)}
+.cue-card,.knowledge-card,.catalog-filters,.visual-controls,.manager-media-controls{padding:24px}
+.tools-fields{gap:8px}
+.cue-card .cue{font-weight:500;letter-spacing:normal;color:var(--samolet-black);line-height:1.5}
+.cue-card .manager-action,.manager-outcome,.cue-card .eyebrow,.known-needs>*,.workspace-badge{background:var(--samolet-surface);color:var(--samolet-black)}
+.cue-card h2,.knowledge-card h2,.catalog-filters legend,.catalog-filters summary,.visual-controls legend,.history-identity b{font-weight:500;letter-spacing:normal;color:var(--samolet-black)}
+.knowledge-card #cue-proof,.catalog-filters label,.catalog-filters .footnote,.knowledge-empty,.footnote,.rail-progress,.history-identity .rail-progress,.scene-intro,.company-intro,.eco-story .detail,.eco-story .detail p,.slide-meta,.slide-meta-address>span,.slide-meta-facts small{color:var(--samolet-black)}
+.stage-outline p,.route-graph p,.graph-next-slide,.cue-card details>summary,.knowledge-card .knowledge-context,.controls .next-slide-preview,#editor-entry{color:var(--samolet-black)}
+.footnote,.knowledge-empty,.catalog-filters .footnote,.rail-progress,.history-identity .rail-progress{font-size:14px}
+button,.button{min-height:44px;min-width:44px;border-radius:12px;box-shadow:none}
+button.primary,.button.primary,.primary{background:var(--samolet-blue);color:var(--samolet-white);font-weight:500;border-color:transparent}
+button.secondary,.button.secondary,.secondary,.visual-options button,.visual-option,.branch-option,.authored-answers button{background:var(--samolet-white);color:var(--samolet-black);border:1px solid var(--samolet-grey)}
+button:not(:disabled):hover,.button:hover,.visual-options button:hover,.branch-option:hover{background:var(--samolet-surface);color:var(--samolet-black)}
+button.primary:not(:disabled):hover,.button.primary:hover{background:var(--samolet-blue);color:var(--samolet-white);box-shadow:inset 0 0 0 99px rgba(0,0,0,.08)}
+button:disabled,.button[aria-disabled=true]{opacity:.4}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[role=separator]:focus-visible{outline:2px solid var(--samolet-blue);outline-offset:2px}
+input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=hidden]),select,textarea,.catalog-filters select,.catalog-filters input:not([type=checkbox]),.editor-dialog select,.editor-dialog textarea{min-height:44px;border:1px solid var(--samolet-grey);border-radius:12px;background:var(--samolet-white);color:var(--samolet-black)}
+input[type=checkbox],input[type=radio],input[type=range]{accent-color:var(--samolet-blue)}
+label,.catalog-filters label{font-size:14px;font-weight:500}
+summary{min-height:44px}
+.icon-button,#client-link{width:44px;height:44px;min-width:44px;background:var(--samolet-white);border:1px solid var(--samolet-grey);color:var(--samolet-black);border-radius:12px}
+/* Keep the horizontal rail compact; 44px targets have their own grid columns. */
+.top-navigation{grid-template-columns:44px minmax(0,1fr) 44px}
+.chapter-scroll{width:44px;height:44px;min-width:44px;min-height:44px;background:var(--samolet-surface);color:var(--samolet-black);border-radius:8px}
+.top-navigation .chapter,.top-navigation .chapter small{color:var(--samolet-black)}
+.top-navigation .chapter{border-radius:8px;border-bottom:2px solid transparent}
+.top-navigation .chapter[aria-current]{background:var(--samolet-white);color:var(--samolet-black);border-bottom-color:var(--samolet-blue)}
+.top-navigation .chapter b,.top-navigation .chapter small,.top-navigation .chapter-number{font-size:12px;letter-spacing:normal}
+.block-navigation{border-bottom-color:var(--samolet-grey)}
+.block-navigation .block-slide,.block-navigation .block-navigation-choose{height:44px;min-height:44px;font-size:12px;background:var(--samolet-white);color:var(--samolet-black);border-color:var(--samolet-grey);border-radius:8px}
+.block-navigation .block-slide[aria-current=step]{background:var(--samolet-air);color:var(--samolet-black);border-color:var(--samolet-blue)}
+.block-navigation .block-slide[data-next-slide=true]{border-color:var(--samolet-blue);border-style:dashed}
+.block-navigation .block-navigation-scroll{flex-basis:44px;width:44px;height:44px;min-height:44px;background:var(--samolet-surface);color:var(--samolet-black)}
+.block-navigation-progress{font-size:12px;color:var(--samolet-black)}
+.stage-outline button{min-height:44px;color:var(--samolet-black);background:var(--samolet-white);border-color:var(--samolet-grey)}
+.stage-outline button[aria-current],.visual-option[aria-pressed=true],.visual-options button[aria-pressed=true],.authored-answers button[aria-pressed=true]{color:var(--samolet-black);background:var(--samolet-air);border-color:var(--samolet-blue)}
+.controls{border-radius:16px;border-color:var(--samolet-grey);box-shadow:none}
+.controls button{min-height:44px}
+.controls #skip-scene{min-height:44px}
+/* Shared 1200x1000 canvas retains all existing layout and author coordinates. */
+.eco-story,.eco-story h1,.eco-story h2,.eco-story h3,.eco-story .scene-intro,.eco-story [data-scene-context],.eco-story .detail p{color:var(--samolet-black);font-style:normal;font-synthesis:none}
+.eco-story.presentation-canvas h1,.presentation-canvas[data-scene=P02] h1{font-weight:500!important;letter-spacing:normal!important}
+.eco-story h2,.company-evidence h2{font-weight:500;letter-spacing:normal}
+.presentation-canvas .scene-label{letter-spacing:normal!important;text-transform:none!important;color:var(--samolet-black)}
+.presentation-canvas[data-scene=P01] .company-evidence article,.presentation-canvas[data-scene=P01] .company-evidence article:first-child{background:var(--samolet-surface);color:var(--samolet-black);border:0}
+.presentation-canvas[data-scene=P01] .company-evidence article:first-child .source-link,.company-evidence .source-link,.cue-sources a,.eco-story .source-link,.scene-links .source-link,.source-link{color:var(--samolet-black);font-weight:400;text-decoration:underline;text-underline-offset:3px}
+.eco-story .source-link{background:var(--samolet-surface)}
+.scene-frame{background:var(--samolet-surface);box-shadow:none}
+/* Opaque labels keep photo detail intact without blur, gradient or dark tint. */
+.presentation-canvas .frame-notes{background:none}
+.presentation-canvas .frame-note>span,.presentation-canvas .frame-note-pinned>span,.presentation-canvas .company-evidence-visual figcaption{background:var(--samolet-white);color:var(--samolet-black);font-weight:400;font-style:normal;letter-spacing:normal;text-transform:none;backdrop-filter:none;box-shadow:none;text-shadow:none;border:1px solid var(--samolet-grey);border-radius:12px}
+.presentation-canvas .frame-note.is-accent>span{background:var(--samolet-air);color:var(--samolet-black);border-color:var(--samolet-blue)}
+/* Closing has white documentary plans, black text and one official blue CTA. */
+.meeting-closing,.meeting-closing h2,.closing-empty,.closing-intro,.closing-source,.closing-badge,.closing-match .closing-badge,.closing-area,.closing-value dt,.closing-value dd,.closing-lot-link{color:var(--samolet-black);font-weight:400}
+.meeting-closing h2,.closing-plan h3,.closing-value dd{font-weight:500}
+.closing-summary{background:var(--samolet-surface)}
+.closing-chip{background:var(--samolet-white);color:var(--samolet-black)}
+.closing-plan{border-color:var(--samolet-grey)}
+.closing-plan.closing-match{border-color:var(--samolet-blue);box-shadow:none;background:var(--samolet-white)}
+.closing-lot-link{text-decoration:underline;text-underline-offset:3px}
+.closing-catalog{position:relative;isolation:isolate;background:transparent;color:var(--samolet-white);font-weight:500;border-radius:12px;padding-inline:24px;min-height:48px}
+.closing-catalog::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--samolet-blue);border-radius:12px;transform:skewX(-5.710593deg)}
+.closing-catalog:hover::before{box-shadow:inset 0 0 0 99px rgba(0,0,0,.08)}
+.editor-toolbar,.editor-toolbar button,.editor-toolbar select{color:var(--samolet-black);font-weight:400}
+.editor-toolbar button{min-height:44px;background:var(--samolet-white);border-color:var(--samolet-grey)}
+.editor-toolbar select{min-height:44px}
+@media(max-width:680px){.cue-card,.knowledge-card,.catalog-filters,.visual-controls,.manager-media-controls{padding:16px}.top-navigation .chapter b{font-size:12px}.connection{gap:4px}.client-preview{border-radius:16px}}
+/* Compact manager chrome. The authored canvas and its photo/arrow coordinates stay intact. */
+@media(min-width:1001px){.bar{min-height:64px;padding:8px 12px}.app-identity{gap:12px}.history-identity{gap:2px}.top-navigation .chapter{min-height:48px;padding:6px 8px}.top-navigation .chapter small{margin-top:2px;line-height:1.2}.layout:not(.client-panel){padding:8px 12px 12px}.client-preview{padding:8px}.tools-fields{gap:6px;padding-bottom:76px}.cue-card,.knowledge-card,.catalog-filters,.visual-controls,.manager-media-controls,.needs-card,.answer,.hub-suggestions,#branch-options{padding:16px}.cue-card .cue{font-size:17px;line-height:1.4}.cue-card .manager-action{margin-top:8px;padding-top:10px;padding-bottom:10px}.knowledge-card h2{font-size:18px;margin-bottom:8px}.controls{padding:4px;bottom:6px}.controls button{min-width:110px;padding:8px 14px}.controls .next-slide-preview{margin:2px 6px}.manager-media-controls h3{margin-bottom:6px}.manager-media-actions{gap:6px}.manager-media-controls input[type=range]{margin:8px 0 2px}.media-chapter-buttons{margin-bottom:4px}.manager-media-controls output{font-size:12px}.catalog-filters legend{margin-bottom:10px}}
+body[data-role=client].shared-slide .client-panel{padding:8px}
+@media(min-width:1001px){.top-navigation .chapter b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.2}.top-navigation .chapter small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tools-fields{padding-bottom:0;scroll-padding-bottom:12px}.tools>.controls{position:static;transform:none;align-self:center;flex:0 0 auto;margin-top:6px;max-width:100%;left:auto;bottom:auto}}
+.manager-collapsible{position:relative}.manager-collapsible>.manager-collapse-toggle{position:absolute;top:4px;right:4px;display:grid;place-items:center;width:44px;height:44px;min-width:44px;min-height:44px;padding:10px;background:transparent;border:0;color:#000;z-index:2}.manager-collapse-toggle svg{width:18px;height:18px}.manager-collapsible>.manager-collapse-label{display:none}.manager-collapsible>.needs-header,.manager-collapsible>legend,.manager-collapsible>h2,.manager-collapsible>h3{padding-right:44px}.manager-collapsible.cue-card>.cue{padding-right:38px}
+body:not(.editor-on) .manager-collapsible[data-manager-collapsed=true]{padding:12px 16px;min-height:56px}body:not(.editor-on) .manager-collapsible[data-manager-collapsed=true]>:not(.manager-collapse-toggle):not(.manager-collapse-label){display:none!important}body:not(.editor-on) .manager-collapsible[data-manager-collapsed=true]>.manager-collapse-label{display:block;font-weight:500;line-height:28px;margin:0;padding-right:44px;cursor:pointer}.manager-collapsible[data-manager-collapsed=true]>.manager-collapse-toggle svg{transform:rotate(180deg)}.editor-on .manager-collapse-toggle,.editor-on .manager-collapse-label{display:none!important}.editor-on .manager-collapsible.cue-card>.cue{padding-right:0}
+/* A disclosure line is content-sized on a mouse screen; touch keeps the44px target. */
+@media(min-width:1001px) and (pointer:fine){.cue-card{padding-bottom:12px}.manager-supplement{margin-top:6px}.manager-supplement>summary{min-height:28px;line-height:20px;padding:4px 0}.knowledge-card>summary,.catalog-filters>summary{min-height:32px}.knowledge-card>summary h2{margin-bottom:0}.knowledge-card .knowledge-context{margin:6px 0 8px;font-size:13px;line-height:1.4}.knowledge-card #cue-proof:not(:empty){padding-bottom:0}.knowledge-card{padding-bottom:12px}}
+/* Native details and enhanced cards use the same18px/1.7stroke chevron at the same inset. */
+.tools-fields>details{position:relative}.tools-fields>details>summary{list-style:none;padding-right:44px}.tools-fields>details>summary::-webkit-details-marker{display:none}.tools-fields>details>summary::after{content:"";position:absolute;top:17px;right:17px;width:18px;height:18px;display:block;color:#000;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='m4 13 6-6 6 6' fill='none' stroke='%23000' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px 18px no-repeat;transform:rotate(180deg)}.tools-fields>details[open]>summary::after{transform:none}
+/* Separate the selected-tab border from the native horizontal scrollbar. */
+.top-navigation .steps{padding-bottom:12px;align-items:flex-start}.top-navigation .chapter{height:56px;min-height:48px;padding-block:4px}.bar{padding-bottom:4px}

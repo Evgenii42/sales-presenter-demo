@@ -1,0 +1,20 @@
+# Main photo narrative and closing
+
+28mainmediaoverridesareprepared,includingT02.2whichremainsreversiblyskipped;27currentlyreachablefilms. Alloldmedia retained. 23940frames,233chapters,1920x1080/25fps. Drawncharacterinsertsreplacedwithrealcontextandconcisetext,notblindcuts. FunctionalB07Cconstructionanimationretained,qualitativeS71sounddiagramredrawnlargerwith2xAAandactualmovingpaths. Noaudioinstream,asbefore;noUE/nativeaudiooracousticperformanceclaim.
+
+Savedneedsflowintooneclosingstage9:managercaneditthrougholdmodal,Canceldoesnotapplydraft,clientonlyreceiveswhitelistedstructuredprojection. Fourofficialarchivedplans,exactroomfirst,otherroomcountsclearlycomparison,noavailability/price/budget-fitclaim. Officialcurrentwebsite401/403preventedliveverification;knownprojectSEOcatalogURL carriesroomsandprice_maxonly. Applicationofexternalfiltersitselfnotverified.
+
+InitialactualGemmaplanreviewandseparateindependentS71projectionretellingretained.Rootactualpreview/contactreviewisnotblind. 27ordinarymastersfull-decodeandboundaryQA:444actualsource/finalboundarysamples,lateE03drawnhandsfoundandremoved. E01schoolcabinet/concertfactsretained;S62XFITusestextaddresscard,notmislabelledoutdoorgym;S64hasdifferentrealcontextsandseparatepickupaddresscard. RealFrenchBakeryimageexactbranch40k1creditinpublicsourcespage,notunrelatedScandinavia3. RootcheckedfinalE03/S62/S64boardsandS71contact.
+
+Mainpreservationgate69assertionspassed;entirepreviousmainpayloadrestorablebyrevertingexplicitglobalflags/28heroaliases/S71cue/hiding9andremoving2newrecords. Authorcachesunchanged. Mainlocaltargetedbrowserchecks:127,errors:0. Evgeniikeepsexperimentalselectionandplaysr03familyfilmthroughcompatiblemainruntime. Additional18closingfixturechecksandunitpassed;OpenSpec101/101.
+
+NegativeinitialrunwaitedforT02.2becauseitwasalreadyhiddensourcecontent,testcorrectedtoverifythesamehiddenstateplusstandaloneplaybackinstead ofreintroducingit. Closingmanagercueinitiallyusedimage-basedkeybutrenderercorrectlyremovesgenericfigure;newrecordkeyusesemptyheroandpropercueisverifiedvisually.
+
+Legacybroadtestentriesearlierfailed:brand-dataactiveAuthoringDocundefinedandprototypeobsoletevisual-optionsselector. Thesearepreservedratherthanclaimingfullsuitegreen. PublicacceptancewillberecordedafteractualPagesdeployment.
+
+Final closing projection also carries saved purpose, move timing/date, payment, finish, layout feature, view, explicit area/floor and fixed preferences. Defaults150m2/floor0 are omitted, all enum values whitelisted; private notes/addresses remain excluded. Additional focused18checks and unit cover these values. Final full media/browser check is repeated against this code before release. Controls11 and lifecycle9 regression checks passed. Portable source package124files mirrored to canonical; sound preview pixels matched the accepted frame.
+
+Final pre-publication acceptance:128 full integrated browser checks passed on the final structured-needs code,19 focused closing/routing checks passed including stage8→closing. Actual local Gemma code review found no blocking issue, perception limitation recorded. All69 scope assertions,11 media-controls and9 lifecycle checks passed; pure closing unit andOpenSpec101/101 also passed. Sourcefiles are mirrored and frozen.
+
+
+Actual public acceptance complete: 129 unique browser assertions passed across two public contexts, covering both windows, all reachable film sources, exact chapters/durations/seek, client without controls, saved needs and stage8→closing. First run stopped after70successful checks on a45second E02.3metadata wait; a fresh context passed that film and all remaining tests with90second network allowance. Both initial failures retained, not counted as passed runs. All28 public WebM downloads match exact master SHA256 and length. Evgenii still selects and plays r03 family film through the new main runtime. Main content88f7c57cfd61984d02f607a23af6e02a491dccf6; all author refs unchanged. Ecotrail research obtained0new verified photos; no unrelated trail substituted.

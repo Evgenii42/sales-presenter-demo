@@ -1,0 +1,60 @@
+{
+  "checks": [
+    {
+      "name": "Valid chapters round-trip",
+      "ok": true
+    },
+    {
+      "name": "Reject malformed 1",
+      "ok": true
+    },
+    {
+      "name": "Reject malformed 2",
+      "ok": true
+    },
+    {
+      "name": "Reject malformed 3",
+      "ok": true
+    },
+    {
+      "name": "Reject malformed 4",
+      "ok": true
+    },
+    {
+      "name": "Reject malformed 5",
+      "ok": true
+    },
+    {
+      "name": "Reject malformed 6",
+      "ok": true
+    },
+    {
+      "name": "Reject malformed 7",
+      "ok": true
+    },
+    {
+      "name": "Unknown film has a safe editable start",
+      "ok": true
+    },
+    {
+      "name": "Explicit empty override hides chapters",
+      "ok": true
+    },
+    {
+      "name": "Chapter spelling follows the presentation policy",
+      "ok": true
+    },
+    {
+      "name": "More than 24 chapters are rejected",
+      "ok": true
+    },
+    {
+      "name": "Malformed published override cannot break rendering",
+      "ok": true
+    },
+    {
+      "name": "Every current film has source-linked chapters within its duration",
+      "ok": true
+    }
+  ]
+}

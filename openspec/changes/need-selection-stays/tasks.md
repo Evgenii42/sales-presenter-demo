@@ -1,0 +1,6 @@
+- [x] Reproduce immediate graph navigation in a failing regression test.
+- [x] Complete first local text-only Gemma review.
+- [x] Separate fork selection/focus from navigation and remove summary selection jumps.
+- [x] Pass native, authored, node, multi-path, private form and five-workspace checks.
+- [x] Validate specification and atomically sync compatible runtime without changing content.
+- [x] Verify public behavior in all five workspaces and record evidence.

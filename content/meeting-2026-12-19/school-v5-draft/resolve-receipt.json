@@ -1,0 +1,21 @@
+[
+  {
+    "tool": "run_script",
+    "arguments": {
+      "script": "manager=resolve.GetProjectManager()\nold=manager.GetCurrentProject()\nassert not old or not old.IsRenderingInProgress()\nif old:manager.SaveProject()\np=manager.CreateProject('Samolet_E03_Children_school_05')\nassert p\np.SetSetting('timelineFrameRate','25')\np.SetSetting('timelineResolutionWidth','1920');p.SetSetting('timelineResolutionHeight','1080')\npool=p.GetMediaPool()\ntimeline=pool.CreateEmptyTimeline('Children school','00:00:00:00')\ncursor=0\nfor path,count in [('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/look.mov', 49), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/opened.mov', 57), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/print.mov', 61), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/plan.mov', 56), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/lab.mov', 57), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/workshop.mov', 45), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/fall.mov', 52), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/repair.mov', 56), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/cue.mov', 52), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/bow.mov', 48), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/notebook.mov', 55), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/return.mov', 41), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/map.mov', 138), ('C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5/end.mov', 86)]:\n item=pool.ImportMedia([path])[0]\n clip=pool.AppendToTimeline([{'mediaPoolItem':item,'startFrame':0,'endFrame':count,'recordFrame':cursor,'mediaType':1,'trackIndex':1}])\n assert clip and clip[0].GetDuration()==count\n cursor+=count\nassert timeline.GetEndFrame()-timeline.GetStartFrame()==cursor\nmanager.SaveProject()\nassert manager.ExportProject(p.GetName(),'C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/outputs/children/school-v5/school.drp')\nassert p.SetCurrentRenderFormatAndCodec('mp4','H264')\np.SetCurrentRenderMode(1)\nassert p.SetRenderSettings({'SelectAllFrames':True,'TargetDir':'C:/Users/ZEA/Documents/Codex/2026-12-19/samolet-video-10-emtalk-interludes/work/children/school-v5','CustomName':'resolved','ExportVideo':True,'ExportAudio':False,'FormatWidth':1920,'FormatHeight':1080,'FrameRate':25})\njob=p.AddRenderJob();assert job and p.StartRendering([job],False)\nresult={'job':job,'duration':cursor}\n",
+      "timeout": 90
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"result\": {\"job\": \"d53c44a5-5f5c-46d9-b4e8-e810bacc70b7\", \"duration\": 853}}"
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-12-19T01:17:04.140Z",
+  "live": false,
+  "checks": [
+    {
+      "name": "Full authored document and graphs accepted",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure selected stories and shared transition once 1",
+      "ok": true
+    },
+    {
+      "name": "Back returns to shared transition 1",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure selected stories and shared transition once 2",
+      "ok": true
+    },
+    {
+      "name": "Back returns to shared transition 2",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure selected stories and shared transition once 3",
+      "ok": true
+    },
+    {
+      "name": "Back returns to shared transition 3",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure selected stories and shared transition once 4",
+      "ok": true
+    },
+    {
+      "name": "Back returns to shared transition 4",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure selected stories and shared transition once 1+4",
+      "ok": true
+    },
+    {
+      "name": "Back returns to shared transition 1+4",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure selected stories and shared transition once 1+2+3+4",
+      "ok": true
+    },
+    {
+      "name": "Back returns to shared transition 1+2+3+4",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "page.waitForSelector: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#stage [data-scene=\"U07R\"]') to be visible\u001b[22m\n"
+  ]
+}

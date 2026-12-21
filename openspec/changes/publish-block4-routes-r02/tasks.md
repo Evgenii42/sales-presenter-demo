@@ -1,0 +1,7 @@
+- [x] Inspect canonical source package and complete first text-only Gemma review.
+- [x] Prepare six-scene candidate including all existing U05 variants.
+- [x] Complete full decoding and exact frame/hash checks for six supplied masters.
+- [x] Pass manager/client checks for all 50 chapters, adapted preview, gallery and scope guards.
+- [x] Validate OpenSpec and push guarded atomic release without force.
+- [x] Verify all public bytes, author JSON and actual browser behavior.
+- [x] Record final links and report to the production chat.

@@ -1,0 +1,41 @@
+# Current root task — new steering21Dec
+
+## Latest release state — supersedes implementation notes below
+
+Main content published at88f7c57cfd61984d02f607a23af6e02a491dccf6. All author refs unchanged, including Evgenii46d0af5c3fe544c7cab91a1f6d0d89b470a8d351.28immutable photographic/technical movies,27reachable andT02.2stillhidden. Stage9closing published; actual public screenshot shows needs, four official archived plans, filtered catalog link. Full public acceptance is currently running; initial CDN deployment-wait failure is retained, not counted as successful. Exact public28movieSHA check is running separately.
+
+Latest user asks for ecotrail photos. Bounded actual research completed inoutputs/ecotrail-context-2026-12-21:50local photos inspected, no confirmed actual walking trail; photo-36380... is a motor road. Public Kvadroom winter-sign candidate and independent portal image could not be retrieved (timeouts), Yandex429 stopped. Broker caption links an SVGicon.0new photos accepted, no invented trail or all-weather claim added. No edit to the frozen film package for this followup. Main photographic narratives retain existing maps/timings scoped to their original source, not a new route measurement.
+
+See outputs/main-photo-closing-release-2026-12-21/publication.json, final checks/report (pending public completion), and docs/handoff/MAIN_PHOTO_CLOSING_2026_12_21.md. Do not rerun prepare/films or duplicate the completed main push. Old detailed implementation notes below are historical.
+
+User authorized allnewr03moviesinEvgenii and then changedMAIN: removeONLYdrawncharacteranimationfromALLvideos, recomposewithrealprojectcontext+textwithoutlosingfacts. Keepconstruction/soundinsulationfunctional animation7andimproveit. Stage9becomesclosingwithsavedneeds/editmore/fourrealofficialarchivedplans andcatalogbuttonwithrooms/budget. Userlater explicitlyaskedInternetphotosifcontextmissing. LatestqualityscreenshotS71.1lowpolylittleperson; dedicatedqualityredrawdone.
+
+## Already actually published
+Evgenii5newr03+oldapprovedone-roomarePUBLIC. MainhostingandEvgeniipushedatomicf67ed30/1d3077; publicacceptance metadatafd6e04370545b8589711444d1788dac8a32255dc +author46d0af5c3fe544c7cab91a1f6d0d89b470a8d351. 66local+85scope+71publicchecks. UseralreadygottwoURLscommentary. Main authoreddata notchangedbythatrelease. mainHEADlocalstill2b79, intentionalisolatedindexcommits, doNOTresettheworktree. Manyunrelateddirtyfilesexist.
+[Allsix](https://evgenii42.github.io/sales-presenter-demo/content/meeting-2026-12-21/apartment-life-r03/index.html) / [Evgenii](https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=evgeniiz&v=0.39-apartments-r03).
+
+## MAIN implementation in progress
+Threeauthorizedsubagents:main_video_inventory(readynext27films,ownoutputs/main-photo-films-2026-12-21),selection_research(doneUIandexternalphoto),sound_quality(doneS71CPUredraw). Existingnative13–15arenotrepurposed. FirstMAINlocalGemmaactualresponse+dispositioninoutputs/main-no-characters-audit-2026-12-21. S71separateindependentGemmaretellinginoutputs/main-sound-quality-2026-12-21, rootviewedpreview/contactandgaveCPUrelease. Modelcriticizedlackquantities/audio;rootrejectsasdeliberatesilentqualitativeschematic,noaudiofromsourceexists. DoNOTclaimUErenderorsoundtrack.
+
+27normalfilms: release.json oldSrc/file/sha/frames/fps/chapters/recordKeys. NOTFINALuntilagentfinishesboundary/factQA. Rootreviewed4previewandE01.1/S62/S64contacts. FoundS61clippedcaption(fixedwithcleanoriginalphoto), foundS62XFITcaptionoveroutdoorgym(requestedrealphotoorclearlyseparateaddresscard), S64samebalconyphotoall27s(requesteddifferentactualentrance/path/courtyard/shopphotos). AgentfoundE03drawnhandsinkeeptail;refreshingE03.1. RootalsopassednewrealFrenchBakeryphotoassetforE03coffeechapters. WAITFINALSTABLE27SHA beforecopy/release.
+
+S71qualityREADY outputs/main-sound-quality-2026-12-21/release.json. NewWebM sound-quality-r01.webm SHA bcc2594335b60537aec9b8b737399cd244eb4d93d9b7975007b3edd76a26d608,2072408bytes,750frames30s1080p25,8chapters. Allchaptersrootactualcontactviewedaccepted. 2xAA CPUtechnicalgraphics, nocharacters, noaudio. Rootstillneedswritegemma-disposition.mdwithretellingadjudicationacceptedcausal3links, noquantifiedeffectclaim.
+
+9UIownedcanonicalfilesmeeting-closing.js/.css+manager.js/show.js allready. tests/meeting-closing.cjsPASS,tools/check-meeting-closing.cjs18fixturechecksPASS. SourceHANDOFFunderoutputs/selection-closing-implementation-2026-12-21. RootalreadyintegratedmoduleJSbeforeSHOWandCSSinbothcanonicalHTML,bumpedshow/managertags0.40, copied4verifiedWebPs. Original322558.svgwaswrong/malformedGENPLAN;useONLYnew322558.webpfromofficialbrowserplan-detail.png. All4plansactualvisualreviewed. Liveofficialwebsite401/403soplanslabelarchival,noavailableprice/budgetfitpromise. CatalogSEO/flats/mkdjekobunino/ withknownrooms/price_max (nochildrenfilter), actualappliedsitefiltersunverified. Safeclientprojectiononlywhiteliststructuredneeds,noaddresses/notes/personalstrings.
+
+Roottools/release-main-photo-closing.py prepareALREADYRUN: outputs/main-photo-closing-release-2026-12-21/{before.private.json,candidate.private.json,refs-before.json,plan.json}; mainrootJSON+canonicalnowNEW9candidate(no28newfilmsyet). Alloldstage9source/customIDsreversiblyhidden,storiesenabledno,closingenabledyes,newcustomID C-739c4453-fb56-4517-9e55-b37bc71ec3b9,2newrecords. Mainallotherfieldsunchangedcurrently. Nodebuildrun, authorcachefullr03preserved. Newhelperfilmsphasewillapply27+S71onlymainhero.src,andfixobsoleteS71charactercueifpresent; then28chaptersadditive. Mustcheckstable27beforecallingfilms.
+
+MainQAtools/check-main-photo-closing.cjscurrentlyrunasEARLY9smokewithplan.newFilms=[]; eventualfinalrunmust28films(+bothwindows/exactchapters/seek/clientcontrols),9needsfromroutes/safeclient/SaveCancel/cardranking/externalpopup,andEvgeniiunchanged. Failsstoreinitiallogs. MainpublicphaseafterpublishrepeatNOfixtures. RootmustcreateOpenSpec/docs/scopegate beforehelperpublish, whichusesisolatedindexandmainfastforwardonly,assertauthorrefsunchanged. PathsallowlisthelperRUNTIME+assets+publicreports. NeverGitaddall/force/reset. Freshrefsguard. Main9and28assetscurrentworkspaceNOTYETPUBLIC.
+
+## External context
+UseraskedInternetphotos. RootbrowsedofficialFrenchBakerytargetandXFITphototour. Oneactualphotoobtainedbyselection_researchordinaryChromeofficialCDN200:outputs/main-external-context-2026-12-21/coffee-address.webp(SHA3cd8a8d15871a0b7507f9acae29092a29c576cb8c1f5875e510813ee76e898d0;1200x900),SOURCE_RECEIPT.jsoncredit/officialaddress40k1. Rootviewedrealstorefrontaccepted, passedagentforE03.1. DoNOTuseScandinavia3 atKuprina3k1(wrongplace). XFITpicturesfailedtimeout; agenttryingrealorclearaddresscard. Rootfailedfetchesinoutputs/main-photo-films-2026-12-21/external areNOTusablephotos. Noanonymity/authbypassused.
+
+## Remaining
+1Collectearly9QAresultfixifneeded.
+2Waitfinal27+boundaryQAandrootviewS62/S64/E03contacts;copynewassetsviahelperfilms.
+3RootwriteS71Gemmadisposition/docs/OpenSpec/mainreport/scopechecks;testbuiltUI+28media+Evgenii;scopeassertallauthoredrecordsretainedexcepttargetedglobal/hero/S71cue+2new/hidden9.
+4PublishONLYMAINnewcontent,don'ttouchauthorrefs;verifyPages+all28assetsnewmain9andregressEvgenii.
+5RecordacceptanceportableinGit, finalselfcontainedlinksbothmainandEvgenii/all6; stateofficialavailability/filterapplicationlimitbriefly. DoNOTclaimallfulllegacytestsgreen: brand-datafailedactiveAuthoringDocundefined,prototypefailedobsolete#visual-options (preservedauthorreleasereport),targetedtestsareindependent.
+
+
+Actual public acceptance complete: 129 unique browser assertions passed across two public contexts, covering both windows, all reachable film sources, exact chapters/durations/seek, client without controls, saved needs and stage8→closing. First run stopped after70successful checks on a45second E02.3metadata wait; a fresh context passed that film and all remaining tests with90second network allowance. Both initial failures retained, not counted as passed runs. All28 public WebM downloads match exact master SHA256 and length. Evgenii still selects and plays r03 family film through the new main runtime. Main content88f7c57cfd61984d02f607a23af6e02a491dccf6; all author refs unchanged. Ecotrail research obtained0new verified photos; no unrelated trail substituted.
