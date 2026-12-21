@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict');
+const m=require('../outputs/eco-bunino-hugo/static/meeting-closing.js');
+const raw={rooms:'0',kids:'yes',budget:15000000,topics:['sport','health','sport','my home address'],transport:['auto','mt','secret'],notes:'PRIVATE',address:'PRIVATE'};
+assert.deepEqual(m.project(raw),{rooms:'0',kids:'yes',budget:15000000,topics:['sport','health'],transport:['auto','mt']});
+assert.deepEqual(m.project({rooms:0,kids:'maybe',budget:'15000000',topics:'sport',transport:{}}),{rooms:'',kids:'',budget:0,topics:[],transport:[]});
+assert.deepEqual(m.project(null),m.project({}));
+assert.equal(m.project({budget:-1}).budget,0);assert.equal(m.project({budget:Infinity}).budget,0);assert.equal(m.project({budget:1e9+1}).budget,0);
+const extra=m.project({purpose:'upgrade',when:'year',moveDate:'2027-05-20',payment:'Ипотека',finish:'White box',planFeature:'Гардеробная',view:'На парк или лес',area:90,floor:6,preferences:['Паркинг','PRIVATE'],notes:'PRIVATE'});assert(m.chips(extra).includes('Площадь до 90 м²'));assert(m.chips(extra).includes('Этаж 6'));assert(m.chips(extra).includes('Въезд до 20.05.2027'));assert(m.chips(extra).includes('Гардеробная'));assert(!JSON.stringify(extra).includes('PRIVATE'));assert(!Object.hasOwn(m.project({area:150,floor:0}),'area'));assert(!Object.hasOwn(m.project({moveDate:'2027-02-31'}),'moveDate'));assert.deepEqual([...new URL(m.catalog(extra)).searchParams.keys()],[]);
+const u=new URL(m.catalog(raw));assert.equal(u.pathname,'/flats/mkdjekobunino/');assert.equal(u.searchParams.get('rooms'),'0');assert.equal(u.searchParams.get('price_max'),'15000000');assert.deepEqual([...u.searchParams.keys()],['rooms','price_max']);
+assert.equal(m.catalog({kids:'yes',rooms:'x',budget:NaN}),'https://samolet.ru/flats/mkdjekobunino/');
+assert.equal(m.matches({rooms:'2'})[0].id,334093);assert.equal(m.matches({rooms:'2'}).filter(x=>x.comparison).length,3);assert.equal(m.matches({}).filter(x=>x.comparison||x.match).length,0);
+assert.equal(m.matches({}).length,4);assert(!JSON.stringify(m.chips(raw)).includes('PRIVATE'));
+const doc={scenes:{$global:{fields:{'meeting-closing-enabled':'yes'}},'$slide:C-local':{fields:{role:'meeting-closing'}}}};assert(m.enabled(doc,'C-local'));assert(!m.enabled({},'C-local'));assert(!m.enabled(doc,'other'));doc.scenes.$global.fields['meeting-closing-enabled']='no';assert(!m.enabled(doc,'C-local'));
+console.log('meeting-closing: whitelist, URL bounds, studio0, matching, comparison labels and opt-in pass');

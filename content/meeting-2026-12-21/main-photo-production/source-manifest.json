@@ -1,0 +1,3498 @@
+{
+  "schemaVersion": 1,
+  "scope": "27 main films; S71.1 delivered independently",
+  "fps": 25,
+  "frozenStillEncoding": "WebP quality78 largest40photo-stills, quality86others; frozencomposition/text/timing preserved, no pixel-byte match promised",
+  "sourcePhoto": {
+    "title": "French Bakery address photo",
+    "path": "source/coffee-address.webp",
+    "sha256": "3cd8a8d15871a0b7507f9acae29092a29c576cb8c1f5875e510813ee76e898d0",
+    "url": "https://frenchbakery.ru/addresses/french-bakery-zk-eko-bunino",
+    "usedPreparedStillSourceSha256": "af06aa3575d6ecd81ddbd1bec1446740315fbbfa8516db444d8d2375e7cb42e4",
+    "note": "Frozen prepared stills originated from supplied JPEG conversion. WebP address source archived for further editing. No opening/promotion date claim."
+  },
+  "films": [
+    {
+      "scene": "U05",
+      "original": "media/editor/route-u05-current-64d6b92d.webm",
+      "originalSha256": "64d6b92d3a27e995919e5ed0390f13324e21116f55893a93441b06f36c0b6a98",
+      "acceptedAlias": "media/editor/main-photo-u05-9d581218.webm",
+      "acceptedSha256": "9d58121806eccdff159f11accb6e125dde7070fb3a6f30af348603317e669d57",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 759,
+      "seconds": 30.36,
+      "chapters": [
+        [
+          0.0,
+          "Выберите привычные поездки: на машине или общественном транспорте"
+        ],
+        [
+          3.0,
+          "Квартал"
+        ],
+        [
+          6.0,
+          "Выезд в город"
+        ],
+        [
+          10.0,
+          "Действующие маршруты"
+        ],
+        [
+          14.0,
+          "После открытия южного участка: поездки по БКЛ и отдельный путь от буду"
+        ],
+        [
+          20.6,
+          "Пройти по деревянной набережной"
+        ],
+        [
+          23.72,
+          "А потом задержаться у горок"
+        ],
+        [
+          26.84,
+          "Сравним путь от конкретного корпуса, а не только время на схеме"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",3,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-3284951ed38c2a53306b.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Выберите привычные поездки: на машине или общественном транспорте",
+          "file": "source/stills/u05-00.webp",
+          "sha256": "e7010aae0c2a30f05493c0367c09808c5c1b5ef3631ede9dfaa80b24d3aa43cd",
+          "caption": "Выберите привычные поездки: на машине или общественном транспорте.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 150,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Квартал"
+        },
+        {
+          "startFrame": 150,
+          "endFrame": 250,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Выезд в город"
+        },
+        {
+          "startFrame": 250,
+          "endFrame": 350,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Действующие маршруты"
+        },
+        {
+          "startFrame": 350,
+          "endFrame": 515,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "После открытия южного участка: поездки по БКЛ и отдельный путь от буду",
+          "file": "source/stills/u05-04.webp",
+          "sha256": "b866508116a66fdc6a9771f0981b44782c4fcc0c8c5194d80591d4cd90721304",
+          "caption": "После открытия южного участка: поездки по БКЛ и отдельный путь от будущей станции до парка в Троицке.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 515,
+          "endFrame": 593,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Пройти по деревянной набережной"
+        },
+        {
+          "startFrame": 593,
+          "endFrame": 671,
+          "source": "original",
+          "topicBadge": null,
+          "title": "А потом задержаться у горок"
+        },
+        {
+          "startFrame": 671,
+          "endFrame": 759,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Сравним путь от конкретного корпуса, а не только время на схеме",
+          "file": "source/stills/u05-07.webp",
+          "sha256": "33f7401149093859ce6d08a2de67069061c72b1cc849b0b16dddb7fdd12fed13",
+          "caption": "Сравним путь от конкретного корпуса, а не только время на схеме.",
+          "frozenWebpQuality": 86
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "T01.1",
+      "original": "media/editor/route-t01-1-r02-88f44fb9.webm",
+      "originalSha256": "88f44fb9bbb0adfcd0bd55a55b90e60f8a3c4464d70d80193b954032ec6bc8dc",
+      "acceptedAlias": "media/editor/main-photo-t01-1-293ba46a.webm",
+      "acceptedSha256": "293ba46a02e0166d4e8891fe001210e7a09008e730aa8714716e6e29bfce6095",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 583,
+      "seconds": 23.32,
+      "chapters": [
+        [
+          0.0,
+          "От дома — к остановке и действующим автобусным маршрутам"
+        ],
+        [
+          3.24,
+          "Сравним полный путь до метро в привычный час"
+        ],
+        [
+          6.12,
+          "Остановки у дома"
+        ],
+        [
+          10.12,
+          "Автобусы 971 и 917"
+        ],
+        [
+          14.12,
+          "Пеший маршрут и ориентиры"
+        ],
+        [
+          20.12,
+          "Сравним полный путь до метро в привычный час"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 81,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "От дома — к остановке и действующим автобусным маршрутам",
+          "file": "source/stills/t01-1-00.webp",
+          "sha256": "15b64baa159b0e9f1d2ce60435c29fbb40a1653cb1c87ee9bc5c3d644693facc",
+          "caption": "От дома — к остановке и действующим автобусным маршрутам.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 81,
+          "endFrame": 153,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Сравним полный путь до метро в привычный час",
+          "file": "source/stills/t01-1-01.webp",
+          "sha256": "d3701598eb4eb804a964acbb91f23663ca565589bdeec970dd265d12d3861943",
+          "caption": "Сравним полный путь до метро в привычный час.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 153,
+          "endFrame": 253,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Остановки у дома"
+        },
+        {
+          "startFrame": 253,
+          "endFrame": 353,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Автобусы 971 и 917"
+        },
+        {
+          "startFrame": 353,
+          "endFrame": 503,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Пеший маршрут и ориентиры"
+        },
+        {
+          "startFrame": 503,
+          "endFrame": 583,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Сравним полный путь до метро в привычный час",
+          "file": "source/stills/t01-1-05.webp",
+          "sha256": "d3701598eb4eb804a964acbb91f23663ca565589bdeec970dd265d12d3861943",
+          "caption": "Сравним полный путь до метро в привычный час.",
+          "frozenWebpQuality": 86
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "T01.2",
+      "original": "media/editor/route-t01-2-current-1ce5b142.webm",
+      "originalSha256": "1ce5b142d8d476e8ca541ab73a4c7af738e58e32b5fd34cccdeab9e029c4d358",
+      "acceptedAlias": "media/editor/main-photo-t01-2-4132152a.webm",
+      "acceptedSha256": "4132152a9fed1abb33fae6201edf172e6ab943cd9799170fd780d4339a96bb59",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 1932,
+      "seconds": 77.28,
+      "chapters": [
+        [
+          0.0,
+          "Работа, учеба и встречи — сравним направления, которые важны вам"
+        ],
+        [
+          3.6,
+          "Пеший участок и пересадки добавляются к времени в метро"
+        ],
+        [
+          6.6,
+          "Город · ВДНХ, учеба, работа и встречи"
+        ],
+        [
+          10.6,
+          "Стадионы и прогулка у Воробьевых гор"
+        ],
+        [
+          15.6,
+          "Аэропорты · участок в метро и пересадка"
+        ],
+        [
+          21.6,
+          "Ленинградский, Ярославский, Казанский и другие вокзалы"
+        ],
+        [
+          25.6,
+          "Другие вокзалы Москвы"
+        ],
+        [
+          29.6,
+          "Популярные направления · выбираем сад"
+        ],
+        [
+          36.6,
+          "В этом примере до метро — около 25 минут по экотропе"
+        ],
+        [
+          41.08,
+          "Работа, учеба и встречи — сравним направления, которые важны вам"
+        ],
+        [
+          43.88,
+          "Пеший участок и пересадки добавляются к времени в метро"
+        ],
+        [
+          47.08,
+          "Выберите несколько мест — проверим путь от выбранного дома"
+        ],
+        [
+          49.88,
+          "После продления линии появится еще одно направление: дорога от будущей"
+        ],
+        [
+          56.88,
+          "Вера, встань у деревянной сцены."
+        ],
+        [
+          60.0,
+          "А второй снимок сделаем у воды."
+        ],
+        [
+          63.68,
+          "Работа, учеба и встречи — сравним направления, которые важны вам"
+        ],
+        [
+          67.28,
+          "Все 26 направлений по времени"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 90,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Работа, учеба и встречи — сравним направления, которые важны вам",
+          "file": "source/stills/t01-2-00.webp",
+          "sha256": "e20f9d6c2ad94bdfb2d16a4cb9ab48e2cff785b01744e581236f6513bfde5369",
+          "caption": "Работа, учеба и встречи — сравним направления, которые важны вам.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 90,
+          "endFrame": 165,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Пеший участок и пересадки добавляются к времени в метро",
+          "file": "source/stills/t01-2-01.webp",
+          "sha256": "31f9834569bd0a6120b039210c19133cb33d049877e932608486bc96aba4d8dc",
+          "caption": "Пеший участок и пересадки добавляются к времени в метро.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 165,
+          "endFrame": 265,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Город · ВДНХ, учеба, работа и встречи"
+        },
+        {
+          "startFrame": 265,
+          "endFrame": 390,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Стадионы и прогулка у Воробьевых гор"
+        },
+        {
+          "startFrame": 390,
+          "endFrame": 540,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Аэропорты · участок в метро и пересадка"
+        },
+        {
+          "startFrame": 540,
+          "endFrame": 640,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Ленинградский, Ярославский, Казанский и другие вокзалы"
+        },
+        {
+          "startFrame": 640,
+          "endFrame": 740,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Другие вокзалы Москвы"
+        },
+        {
+          "startFrame": 740,
+          "endFrame": 915,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Популярные направления · выбираем сад"
+        },
+        {
+          "startFrame": 915,
+          "endFrame": 1027,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "В этом примере до метро — около 25 минут по экотропе",
+          "file": "source/stills/t01-2-08.webp",
+          "sha256": "5360b16847e2e5fe6d2af3efab1dd2418f7ba7e8e5700b62ff71dd644a7447d9",
+          "caption": "В этом примере до метро — около 25 минут по экотропе. Добавьте ожидание транспорта, пересадки и путь от станции к нужному адресу.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 1027,
+          "endFrame": 1097,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Работа, учеба и встречи — сравним направления, которые важны вам",
+          "file": "source/stills/t01-2-09.webp",
+          "sha256": "e20f9d6c2ad94bdfb2d16a4cb9ab48e2cff785b01744e581236f6513bfde5369",
+          "caption": "Работа, учеба и встречи — сравним направления, которые важны вам.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 1097,
+          "endFrame": 1177,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Пеший участок и пересадки добавляются к времени в метро",
+          "file": "source/stills/t01-2-10.webp",
+          "sha256": "31f9834569bd0a6120b039210c19133cb33d049877e932608486bc96aba4d8dc",
+          "caption": "Пеший участок и пересадки добавляются к времени в метро.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 1177,
+          "endFrame": 1247,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Выберите несколько мест — проверим путь от выбранного дома",
+          "file": "source/stills/t01-2-11.webp",
+          "sha256": "5f9533e1014ed9bd794aff7e7fd04f97e9b0b3bdeb6ffe54be65b4123f0fc095",
+          "caption": "Выберите несколько мест — проверим путь от выбранного дома.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 1247,
+          "endFrame": 1422,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "После продления линии появится еще одно направление: дорога от будущей",
+          "file": "source/stills/t01-2-12.webp",
+          "sha256": "0bbdb739b7ff444bbdb64f54888dc807f4fa00ce234bc9a02341f980ee2b1ba2",
+          "caption": "После продления линии появится еще одно направление: дорога от будущей станции до парка считается отдельно.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 1422,
+          "endFrame": 1500,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Вера, встань у деревянной сцены."
+        },
+        {
+          "startFrame": 1500,
+          "endFrame": 1592,
+          "source": "original",
+          "topicBadge": null,
+          "title": "А второй снимок сделаем у воды."
+        },
+        {
+          "startFrame": 1592,
+          "endFrame": 1682,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Работа, учеба и встречи — сравним направления, которые важны вам",
+          "file": "source/stills/t01-2-15.webp",
+          "sha256": "e20f9d6c2ad94bdfb2d16a4cb9ab48e2cff785b01744e581236f6513bfde5369",
+          "caption": "Работа, учеба и встречи — сравним направления, которые важны вам.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 1682,
+          "endFrame": 1932,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Все 26 направлений по времени"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "T01.3",
+      "original": "media/editor/route-t01-3-current-ab24aff1.webm",
+      "originalSha256": "ab24aff1b984ed3027bd3b2d81d45b181ad4420ad85b357d7767de28c15fbcad",
+      "acceptedAlias": "media/editor/main-photo-t01-3-275d5f7a.webm",
+      "acceptedSha256": "275d5f7a4e5ca35253a79209892e6d1eabd4ce23885deb06208d0bd8aed54b4d",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 1251,
+      "seconds": 50.04,
+      "chapters": [
+        [
+          0.0,
+          "Действующие поездки и будущие связи показаны раздельно"
+        ],
+        [
+          3.28,
+          "Илья · сегодня - Доезжай до «Новомосковской». Я тебя там встречу."
+        ],
+        [
+          8.28,
+          "После открытия «Сосенок» - Поезд пойдет дальше. Можно будет выйти на одну станцию позже."
+        ],
+        [
+          14.28,
+          "Вера · с Большой кольцевой - Значит, на «Новаторской» пересяду и доеду прямо до «Сосенок»?"
+        ],
+        [
+          18.28,
+          "Илья · с Московского центрального кольца - Да. А когда поедешь с МЦК, сможешь пересесть на «ЗИЛе»."
+        ],
+        [
+          22.28,
+          "Ориентиры на схеме - 17 и 29 минут - от действующей «Новомосковской»."
+        ],
+        [
+          25.28,
+          "После продления: в исходном прогнозе поездка к БКЛ — 25 вместо 45 мину"
+        ],
+        [
+          32.48,
+          "В другую сторону — Троицк"
+        ],
+        [
+          39.88,
+          "В следующий раз встретимся здесь?"
+        ],
+        [
+          43.4,
+          "Прогуляемся от реки до сцены."
+        ],
+        [
+          46.52,
+          "Действующие поездки и будущие связи показаны раздельно"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 82,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Действующие поездки и будущие связи показаны раздельно",
+          "file": "source/stills/t01-3-00.webp",
+          "sha256": "e7fa87e42ec787fdff7171492c3712dddfe5ba5f0d75456a4ae47cd90b0736c1",
+          "caption": "Действующие поездки и будущие связи показаны раздельно.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 82,
+          "endFrame": 207,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Илья · сегодня - Доезжай до «Новомосковской». Я тебя там встречу."
+        },
+        {
+          "startFrame": 207,
+          "endFrame": 357,
+          "source": "original",
+          "topicBadge": null,
+          "title": "После открытия «Сосенок» - Поезд пойдет дальше. Можно будет выйти на одну станцию позже."
+        },
+        {
+          "startFrame": 357,
+          "endFrame": 457,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Вера · с Большой кольцевой - Значит, на «Новаторской» пересяду и доеду прямо до «Сосенок»?"
+        },
+        {
+          "startFrame": 457,
+          "endFrame": 557,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Илья · с Московского центрального кольца - Да. А когда поедешь с МЦК, сможешь пересесть на «ЗИЛе»."
+        },
+        {
+          "startFrame": 557,
+          "endFrame": 632,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Ориентиры на схеме - 17 и 29 минут - от действующей «Новомосковской»."
+        },
+        {
+          "startFrame": 632,
+          "endFrame": 812,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "После продления: в исходном прогнозе поездка к БКЛ — 25 вместо 45 мину",
+          "file": "source/stills/t01-3-06.webp",
+          "sha256": "ec656b2b8d9cfa3153e40d1343d8d66c372454d4362666c2d8290ea3da89b358",
+          "caption": "После продления: в исходном прогнозе поездка к БКЛ — 25 вместо 45 минут для жителей зоны обслуживания Сосенок. Полный путь от квартиры считаем отдельно.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 812,
+          "endFrame": 997,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "В другую сторону — Троицк",
+          "file": "source/stills/t01-3-07.webp",
+          "sha256": "6c4112901a11f94954de701f75c4e1a921616f03f28a1d992a7d5ab2a4d5ffaa",
+          "caption": "В другую сторону — Троицк. До парка от будущей станции нужен отдельный маршрут.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 997,
+          "endFrame": 1085,
+          "source": "original",
+          "topicBadge": null,
+          "title": "В следующий раз встретимся здесь?"
+        },
+        {
+          "startFrame": 1085,
+          "endFrame": 1163,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Прогуляемся от реки до сцены."
+        },
+        {
+          "startFrame": 1163,
+          "endFrame": 1251,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Действующие поездки и будущие связи показаны раздельно",
+          "file": "source/stills/t01-3-10.webp",
+          "sha256": "e7fa87e42ec787fdff7171492c3712dddfe5ba5f0d75456a4ae47cd90b0736c1",
+          "caption": "Действующие поездки и будущие связи показаны раздельно.",
+          "frozenWebpQuality": 86
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "T02.1",
+      "original": "media/editor/route-t02-1-r02-40438b3c.webm",
+      "originalSha256": "40438b3cc4cdce4f48faf5dd6c89aacdb32475560f1dedd77abc534f64602957",
+      "acceptedAlias": "media/editor/main-photo-t02-1-4e6d1ed3.webm",
+      "acceptedSha256": "4e6d1ed354b19301603e9217dfd219c4370338f5408cf11beb451da2c67d6af7",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 616,
+      "seconds": 24.64,
+      "chapters": [
+        [
+          0.0,
+          "На автомобиле — через проспект Куприна и Калужское шоссе"
+        ],
+        [
+          3.2,
+          "Текущая дорога и проектируемые связи — разные сценарии"
+        ],
+        [
+          5.88,
+          "Выезд из квартала"
+        ],
+        [
+          9.88,
+          "Сегодняшняя поездка"
+        ],
+        [
+          14.88,
+          "Перспектива"
+        ],
+        [
+          18.88,
+          "Текущая дорога и проектируемые связи — разные сценарии"
+        ],
+        [
+          21.44,
+          "На автомобиле — через проспект Куприна и Калужское шоссе"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 80,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "На автомобиле — через проспект Куприна и Калужское шоссе",
+          "file": "source/stills/t02-1-00.webp",
+          "sha256": "853446a6e1b604a2b27aca3b62382f5a6bf29912b479e3bda5f240c9444919d4",
+          "caption": "На автомобиле — через проспект Куприна и Калужское шоссе.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 80,
+          "endFrame": 147,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Текущая дорога и проектируемые связи — разные сценарии",
+          "file": "source/stills/t02-1-01.webp",
+          "sha256": "03027e09690e67e0c0a42fc40e946f7676d0461909a456f87940f0151d2a7ee0",
+          "caption": "Текущая дорога и проектируемые связи — разные сценарии.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 147,
+          "endFrame": 247,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Выезд из квартала"
+        },
+        {
+          "startFrame": 247,
+          "endFrame": 372,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Сегодняшняя поездка"
+        },
+        {
+          "startFrame": 372,
+          "endFrame": 472,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Перспектива"
+        },
+        {
+          "startFrame": 472,
+          "endFrame": 536,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Текущая дорога и проектируемые связи — разные сценарии",
+          "file": "source/stills/t02-1-05.webp",
+          "sha256": "03027e09690e67e0c0a42fc40e946f7676d0461909a456f87940f0151d2a7ee0",
+          "caption": "Текущая дорога и проектируемые связи — разные сценарии.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 536,
+          "endFrame": 616,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "На автомобиле — через проспект Куприна и Калужское шоссе",
+          "file": "source/stills/t02-1-06.webp",
+          "sha256": "853446a6e1b604a2b27aca3b62382f5a6bf29912b479e3bda5f240c9444919d4",
+          "caption": "На автомобиле — через проспект Куприна и Калужское шоссе.",
+          "frozenWebpQuality": 86
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "T02.2",
+      "original": "media/editor/route-t02-2-current-1537d33d.webm",
+      "originalSha256": "1537d33dc667a785d52f0ea3f3b9213bf063926d4c0acb1741143257f592e308",
+      "acceptedAlias": "media/editor/main-photo-t02-2-55023aa8.webm",
+      "acceptedSha256": "55023aa88b1120d6cb101d0066626b7e1b88266fbf9b62703b3e87d0e78f5949",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 675,
+      "seconds": 27.0,
+      "chapters": [
+        [
+          0.0,
+          "Сплошная линия — действующая дорога"
+        ],
+        [
+          4.0,
+          "Пунктир показывает дороги в проекте. Сегодня едем по сплошной линии."
+        ],
+        [
+          10.0,
+          "На будущее смотрим связи с Южным Бутовом и Калужским шоссе."
+        ],
+        [
+          16.0,
+          "Проверим, какие направления доступны сейчас"
+        ],
+        [
+          20.0,
+          "Как читать схему"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.2\",\"brand\",\"\",0,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 100,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Сплошная линия — действующая дорога",
+          "file": "source/stills/t02-2-00.webp",
+          "sha256": "7279ad08bfd78b40a4ae062463df5a837cb1581bcf280960e5b34b49cf397ac2",
+          "caption": "Сплошная линия — действующая дорога. Пунктир — проектные связи.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 100,
+          "endFrame": 250,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Пунктир показывает дороги в проекте. Сегодня едем по сплошной линии."
+        },
+        {
+          "startFrame": 250,
+          "endFrame": 400,
+          "source": "original",
+          "topicBadge": null,
+          "title": "На будущее смотрим связи с Южным Бутовом и Калужским шоссе."
+        },
+        {
+          "startFrame": 400,
+          "endFrame": 500,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Проверим, какие направления доступны сейчас",
+          "file": "source/stills/t02-2-03.webp",
+          "sha256": "578eb4bedcd436df8ab01068d0f8355db02d03de071c95be316b2ef9d0053e53",
+          "caption": "Проверим, какие направления доступны сейчас.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 500,
+          "endFrame": 675,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Как читать схему"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "T02.3",
+      "original": "media/editor/route-t02-3-current-133f2d21.webm",
+      "originalSha256": "133f2d2110d948a4301466c4f4563a11d45b1760b16e714488548220aa2521e2",
+      "acceptedAlias": "media/editor/main-photo-t02-3-7000217f.webm",
+      "acceptedSha256": "7000217fa5e53f093b5714be491034da62e1048b7792d6d058f737d5d1408fa2",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 675,
+      "seconds": 27.0,
+      "chapters": [
+        [
+          0.0,
+          "В центр на машине: сравним дорогу к нужному адресу"
+        ],
+        [
+          4.0,
+          "Пап, а если встретить бабушку у фонтана в ГУМе?"
+        ],
+        [
+          9.0,
+          "В центр на машине: сравним дорогу к нужному адресу"
+        ],
+        [
+          13.0,
+          "Время зависит от часа выезда и выбранного корпуса"
+        ],
+        [
+          17.0,
+          "На машине из квартала"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.3\",\"brand\",\"\",0,\"media/routes-city.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 100,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "В центр на машине: сравним дорогу к нужному адресу",
+          "file": "source/stills/t02-3-00.webp",
+          "sha256": "675f66431721ed630aed715042daa4e7ea9646722aed8630de6919f5079fafba",
+          "caption": "В центр на машине: сравним дорогу к нужному адресу.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 100,
+          "endFrame": 225,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Пап, а если встретить бабушку у фонтана в ГУМе?"
+        },
+        {
+          "startFrame": 225,
+          "endFrame": 325,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "В центр на машине: сравним дорогу к нужному адресу",
+          "file": "source/stills/t02-3-02.webp",
+          "sha256": "675f66431721ed630aed715042daa4e7ea9646722aed8630de6919f5079fafba",
+          "caption": "В центр на машине: сравним дорогу к нужному адресу.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 325,
+          "endFrame": 425,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Время зависит от часа выезда и выбранного корпуса",
+          "file": "source/stills/t02-3-03.webp",
+          "sha256": "61fb5d728589b73e114ca9b8a343e37ec69c0f84115c03e7e45a5a86f67eecf2",
+          "caption": "Время зависит от часа выезда и выбранного корпуса.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 425,
+          "endFrame": 675,
+          "source": "original",
+          "topicBadge": null,
+          "title": "На машине из квартала"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "T02.4",
+      "original": "media/editor/route-t02-4-current-c80aca59.webm",
+      "originalSha256": "c80aca599a437b10187753bcb55d7c778f117091e06b48c2a2a42222b5011212",
+      "acceptedAlias": "media/editor/main-photo-t02-4-b507c239.webm",
+      "acceptedSha256": "b507c2393f4cc40029a3f88086e0ff61fcc16849b8e773f9b52d092f4260941c",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 980,
+      "seconds": 39.2,
+      "chapters": [
+        [
+          0.0,
+          "Для выходного можно выбрать парк и маршрут за пределами квартала"
+        ],
+        [
+          4.0,
+          "Поедем к прудам в Южном Бутове. Там можно посидеть у воды."
+        ],
+        [
+          9.0,
+          "Для выходного можно выбрать парк и маршрут за пределами квартала"
+        ],
+        [
+          13.0,
+          "После открытия южного участка — еще один способ добраться в Троицк"
+        ],
+        [
+          20.2,
+          "Пап, смотри, как деревья отражаются в реке!"
+        ],
+        [
+          23.88,
+          "А после рисунка - на качели?"
+        ],
+        [
+          27.2,
+          "Для выходного можно выбрать парк и маршрут за пределами квартала"
+        ],
+        [
+          31.2,
+          "Выходной на машине"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.4\",\"brand\",\"\",0,\"media/brand/photo-d14cbcb0c8ef556a6d8a.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 100,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Для выходного можно выбрать парк и маршрут за пределами квартала",
+          "file": "source/stills/t02-4-00.webp",
+          "sha256": "a404f2191a9e38abe370a277a7d8b93d078e8824653672debf3c183e4319dc2f",
+          "caption": "Для выходного можно выбрать парк и маршрут за пределами квартала.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 100,
+          "endFrame": 225,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Поедем к прудам в Южном Бутове. Там можно посидеть у воды."
+        },
+        {
+          "startFrame": 225,
+          "endFrame": 325,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Для выходного можно выбрать парк и маршрут за пределами квартала",
+          "file": "source/stills/t02-4-02.webp",
+          "sha256": "a404f2191a9e38abe370a277a7d8b93d078e8824653672debf3c183e4319dc2f",
+          "caption": "Для выходного можно выбрать парк и маршрут за пределами квартала.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 325,
+          "endFrame": 505,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "После открытия южного участка — еще один способ добраться в Троицк",
+          "file": "source/stills/t02-4-03.webp",
+          "sha256": "88fb17d797ff3c71c41a7f624cf6cdd4e26c761c38944e4b962f5353fe720875",
+          "caption": "После открытия южного участка — еще один способ добраться в Троицк. Парк не у самой станции.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 505,
+          "endFrame": 597,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Пап, смотри, как деревья отражаются в реке!"
+        },
+        {
+          "startFrame": 597,
+          "endFrame": 680,
+          "source": "original",
+          "topicBadge": null,
+          "title": "А после рисунка - на качели?"
+        },
+        {
+          "startFrame": 680,
+          "endFrame": 780,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Для выходного можно выбрать парк и маршрут за пределами квартала",
+          "file": "source/stills/t02-4-06.webp",
+          "sha256": "a404f2191a9e38abe370a277a7d8b93d078e8824653672debf3c183e4319dc2f",
+          "caption": "Для выходного можно выбрать парк и маршрут за пределами квартала.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 780,
+          "endFrame": 980,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Выходной на машине"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "T02.5",
+      "original": "media/editor/route-t02-5-current-b588bbce.webm",
+      "originalSha256": "b588bbcea59f3352c3cd155f738e4bc14c837cc9956efc001a5c4f74194d01cf",
+      "acceptedAlias": "media/editor/main-photo-t02-5-aa5058e0.webm",
+      "acceptedSha256": "aa5058e0828efbbaceb963b12dc4e95ff995b67e3cc65143e28edc3a889cf940",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 600,
+      "seconds": 24.0,
+      "chapters": [
+        [
+          0.0,
+          "Парковка становится частью ежедневного пути домой"
+        ],
+        [
+          4.0,
+          "Поставили машину на свободное место. Теперь можно собрать вещи."
+        ],
+        [
+          9.0,
+          "Парковка становится частью ежедневного пути домой"
+        ],
+        [
+          13.0,
+          "При просмотре пройдите от места парковки до своего подъезда"
+        ],
+        [
+          17.0,
+          "Парковка у выбранного дома"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.5\",\"brand\",\"\",0,\"media/brand/photo-9ad1267ecd18a400ac2b.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 100,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Парковка становится частью ежедневного пути домой",
+          "file": "source/stills/t02-5-00.webp",
+          "sha256": "4482b66b2384d757664d2f8aa631b7382e810a8928acbf11d0377ec695c790fa",
+          "caption": "Парковка становится частью ежедневного пути домой.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 100,
+          "endFrame": 225,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Поставили машину на свободное место. Теперь можно собрать вещи."
+        },
+        {
+          "startFrame": 225,
+          "endFrame": 325,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Парковка становится частью ежедневного пути домой",
+          "file": "source/stills/t02-5-02.webp",
+          "sha256": "4482b66b2384d757664d2f8aa631b7382e810a8928acbf11d0377ec695c790fa",
+          "caption": "Парковка становится частью ежедневного пути домой.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 325,
+          "endFrame": 425,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "При просмотре пройдите от места парковки до своего подъезда",
+          "file": "source/stills/t02-5-03.webp",
+          "sha256": "2356f705dea1645d61f32e7b83b420a82586857ce24776fcdbb3884230316ee0",
+          "caption": "При просмотре пройдите от места парковки до своего подъезда.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 425,
+          "endFrame": 600,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Парковка у выбранного дома"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "T02.6",
+      "original": "media/editor/route-t02-6-current-1fd577f7.webm",
+      "originalSha256": "1fd577f7854a0ad08b86828bed73c7c73ecf02f74ddf93ddba767326f52fca13",
+      "acceptedAlias": "media/editor/main-photo-t02-6-e734da4d.webm",
+      "acceptedSha256": "e734da4dff5f815d20aaa4c987d2977aa8352c8a23ce3cae7e45167f07403cf0",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 1694,
+      "seconds": 67.76,
+      "chapters": [
+        [
+          0.0,
+          "Для той же поездки можно сравнить автомобиль и метро"
+        ],
+        [
+          3.0,
+          "В город · Третьяковская галерея"
+        ],
+        [
+          7.0,
+          "Парки и стадионы"
+        ],
+        [
+          12.0,
+          "Аэропорты · где заканчивается расчет"
+        ],
+        [
+          18.0,
+          "К родным · вокзалы"
+        ],
+        [
+          22.0,
+          "Другие вокзалы · Павелецкий"
+        ],
+        [
+          26.0,
+          "Выбрать свой маршрут"
+        ],
+        [
+          33.0,
+          "Сравнить полные маршруты"
+        ],
+        [
+          37.0,
+          "Для той же поездки можно сравнить автомобиль и метро"
+        ],
+        [
+          40.52,
+          "Сегодня — через Новомосковскую"
+        ],
+        [
+          47.52,
+          "Сначала прокатимся с горки…"
+        ],
+        [
+          50.72,
+          "…а потом возьмем альбом и спустимся к воде."
+        ],
+        [
+          54.16,
+          "Для той же поездки можно сравнить автомобиль и метро"
+        ],
+        [
+          57.76,
+          "Все 26 направлений по времени"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"T02.6\",\"brand\",\"\",0,\"media/routes-metro.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Для той же поездки можно сравнить автомобиль и метро",
+          "file": "source/stills/t02-6-00.webp",
+          "sha256": "c53e3dda021a75e3aee1a18ab3f17d9dd8810a0ed2756684fda9d64aa64fbddf",
+          "caption": "Для той же поездки можно сравнить автомобиль и метро.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 175,
+          "source": "original",
+          "topicBadge": null,
+          "title": "В город · Третьяковская галерея"
+        },
+        {
+          "startFrame": 175,
+          "endFrame": 300,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Парки и стадионы"
+        },
+        {
+          "startFrame": 300,
+          "endFrame": 450,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Аэропорты · где заканчивается расчет"
+        },
+        {
+          "startFrame": 450,
+          "endFrame": 550,
+          "source": "original",
+          "topicBadge": null,
+          "title": "К родным · вокзалы"
+        },
+        {
+          "startFrame": 550,
+          "endFrame": 650,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Другие вокзалы · Павелецкий"
+        },
+        {
+          "startFrame": 650,
+          "endFrame": 825,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Выбрать свой маршрут"
+        },
+        {
+          "startFrame": 825,
+          "endFrame": 925,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Сравнить полные маршруты"
+        },
+        {
+          "startFrame": 925,
+          "endFrame": 1013,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Для той же поездки можно сравнить автомобиль и метро",
+          "file": "source/stills/t02-6-08.webp",
+          "sha256": "c53e3dda021a75e3aee1a18ab3f17d9dd8810a0ed2756684fda9d64aa64fbddf",
+          "caption": "Для той же поездки можно сравнить автомобиль и метро.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 1013,
+          "endFrame": 1188,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Сегодня — через Новомосковскую",
+          "file": "source/stills/t02-6-09.webp",
+          "sha256": "938e3325dcd6730bb75d6659cdb4f6f03f452d4afbe3e74340ff0d9fabea042c",
+          "caption": "Сегодня — через Новомосковскую. После продления — возможность поездки в сторону Троицка.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 1188,
+          "endFrame": 1268,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Сначала прокатимся с горки…"
+        },
+        {
+          "startFrame": 1268,
+          "endFrame": 1354,
+          "source": "original",
+          "topicBadge": null,
+          "title": "…а потом возьмем альбом и спустимся к воде."
+        },
+        {
+          "startFrame": 1354,
+          "endFrame": 1444,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Для той же поездки можно сравнить автомобиль и метро",
+          "file": "source/stills/t02-6-12.webp",
+          "sha256": "c53e3dda021a75e3aee1a18ab3f17d9dd8810a0ed2756684fda9d64aa64fbddf",
+          "caption": "Для той же поездки можно сравнить автомобиль и метро.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 1444,
+          "endFrame": 1694,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Все 26 направлений по времени"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "E01.3",
+      "original": "media/editor/block5-friends-r02-e01-3-b7cf5dc3.webm",
+      "originalSha256": "b7cf5dc37debbc0312dc6f90b67fa6bbfd22203238baae13084bd08fedb07031",
+      "acceptedAlias": "media/editor/main-photo-e01-3-097487f1.webm",
+      "acceptedSha256": "097487f165a17263641ff3838951d0f13d5030f705354d6da4dc65b5955aa85a",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 823,
+      "seconds": 32.92,
+      "chapters": [
+        [
+          0.0,
+          "Детский сад — часть ежедневного маршрута семьи"
+        ],
+        [
+          3.8,
+          "До садика - 5 минут пешком"
+        ],
+        [
+          6.4,
+          "Детский сад — часть ежедневного маршрута семьи"
+        ],
+        [
+          8.68,
+          "Проверим дорогу, возрастную группу и условия приема"
+        ],
+        [
+          10.8,
+          "Детский сад — часть ежедневного маршрута семьи"
+        ],
+        [
+          12.96,
+          "Проверим дорогу, возрастную группу и условия приема"
+        ],
+        [
+          15.24,
+          "В «Эко Бунино» открыты 3 детских сада"
+        ],
+        [
+          18.12,
+          "В саду есть скалодром и музыкальный зал"
+        ],
+        [
+          21.16,
+          "4 сада на 800 мест. Три открыты, план сдачи четвертого - 2029 год"
+        ],
+        [
+          26.44,
+          "Проверим дорогу, возрастную группу и условия приема"
+        ],
+        [
+          29.84,
+          "Как идти от выбранного дома?"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 95,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Детский сад — часть ежедневного маршрута семьи",
+          "file": "source/stills/e01-3-00.webp",
+          "sha256": "ee35a7376e8ef60182e33b3ab548368c9d01413cfdfd52b195f9673cf083399c",
+          "caption": "Детский сад — часть ежедневного маршрута семьи.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 95,
+          "endFrame": 160,
+          "source": "original",
+          "topicBadge": null,
+          "title": "До садика - 5 минут пешком"
+        },
+        {
+          "startFrame": 160,
+          "endFrame": 217,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Детский сад — часть ежедневного маршрута семьи",
+          "file": "source/stills/e01-3-02.webp",
+          "sha256": "ee35a7376e8ef60182e33b3ab548368c9d01413cfdfd52b195f9673cf083399c",
+          "caption": "Детский сад — часть ежедневного маршрута семьи.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 217,
+          "endFrame": 270,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Проверим дорогу, возрастную группу и условия приема",
+          "file": "source/stills/e01-3-03.webp",
+          "sha256": "7a8a709875ef7012d7ae935bf90fb1bc8a2d67b59a0f582d96c9c294c28d2225",
+          "caption": "Проверим дорогу, возрастную группу и условия приема.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 270,
+          "endFrame": 324,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Детский сад — часть ежедневного маршрута семьи",
+          "file": "source/stills/e01-3-04.webp",
+          "sha256": "ee35a7376e8ef60182e33b3ab548368c9d01413cfdfd52b195f9673cf083399c",
+          "caption": "Детский сад — часть ежедневного маршрута семьи.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 324,
+          "endFrame": 381,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Проверим дорогу, возрастную группу и условия приема",
+          "file": "source/stills/e01-3-05.webp",
+          "sha256": "7a8a709875ef7012d7ae935bf90fb1bc8a2d67b59a0f582d96c9c294c28d2225",
+          "caption": "Проверим дорогу, возрастную группу и условия приема.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 381,
+          "endFrame": 453,
+          "source": "original",
+          "topicBadge": null,
+          "title": "В «Эко Бунино» открыты 3 детских сада"
+        },
+        {
+          "startFrame": 453,
+          "endFrame": 529,
+          "source": "original",
+          "topicBadge": null,
+          "title": "В саду есть скалодром и музыкальный зал"
+        },
+        {
+          "startFrame": 529,
+          "endFrame": 661,
+          "source": "original",
+          "topicBadge": null,
+          "title": "4 сада на 800 мест. Три открыты, план сдачи четвертого - 2029 год"
+        },
+        {
+          "startFrame": 661,
+          "endFrame": 746,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Проверим дорогу, возрастную группу и условия приема",
+          "file": "source/stills/e01-3-09.webp",
+          "sha256": "7a8a709875ef7012d7ae935bf90fb1bc8a2d67b59a0f582d96c9c294c28d2225",
+          "caption": "Проверим дорогу, возрастную группу и условия приема.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 746,
+          "endFrame": 823,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Как идти от выбранного дома?"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "E01.1",
+      "original": "media/editor/block5-friends-r02-e01-1-60613092.webm",
+      "originalSha256": "6061309253dd34cc5f89f35152add2b2e051aebba8abc0f64e55be7fad7e626f",
+      "acceptedAlias": "media/editor/main-photo-e01-1-33b931de.webm",
+      "acceptedSha256": "33b931dedeb1b1247df18b730b69e2d31b621917027ff18353dbca081545f895",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 917,
+      "seconds": 36.68,
+      "chapters": [
+        [
+          0.0,
+          "Школа рядом: рассмотрим пространство для учебы и занятий"
+        ],
+        [
+          3.52,
+          "Школа на 825 мест уже открыта"
+        ],
+        [
+          5.8,
+          "В школе есть кабинет 3D-моделирования"
+        ],
+        [
+          8.24,
+          "Отдельно уточним условия записи и доступ к кружкам"
+        ],
+        [
+          10.48,
+          "Медицинская лаборатория"
+        ],
+        [
+          12.76,
+          "ИТ-полигон и робокласс"
+        ],
+        [
+          14.56,
+          "Школа рядом: рассмотрим пространство для учебы и занятий"
+        ],
+        [
+          16.64,
+          "Отдельно уточним условия записи и доступ к кружкам"
+        ],
+        [
+          18.88,
+          "Концертный зал школы — пространство для выступлений и репетиций"
+        ],
+        [
+          20.96,
+          "Отдельно уточним условия записи и доступ к кружкам"
+        ],
+        [
+          22.88,
+          "Школа рядом: рассмотрим пространство для учебы и занятий"
+        ],
+        [
+          25.08,
+          "Отдельно уточним условия записи и доступ к кружкам"
+        ],
+        [
+          27.88,
+          "3 школы на 1 850 мест. Одна открыта, план сдачи двух школ - 2027 и 2029 годы"
+        ],
+        [
+          33.4,
+          "Отдельно уточним условия записи и доступ к кружкам"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 88,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Школа рядом: рассмотрим пространство для учебы и занятий",
+          "file": "source/stills/e01-1-00.webp",
+          "sha256": "0bf58b56bcb6cd40438dd4a216d8d2ec78b883db31b4868f141a48a6ba502418",
+          "caption": "Школа рядом: рассмотрим пространство для учебы и занятий.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 88,
+          "endFrame": 145,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Школа на 825 мест уже открыта"
+        },
+        {
+          "startFrame": 145,
+          "endFrame": 206,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "В школе есть кабинет 3D-моделирования",
+          "file": "source/stills/e01-1-02.webp",
+          "sha256": "735922461c6acdfbdbce76517df73a50e89465c59872afaf5213f797562c6525",
+          "caption": "В школе есть кабинет 3D-моделирования. Условия занятий и записи уточняем отдельно.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 206,
+          "endFrame": 262,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Отдельно уточним условия записи и доступ к кружкам",
+          "file": "source/stills/e01-1-03.webp",
+          "sha256": "5135411e3d5b91cbe176b4c677cab01f03ea8e88a169b986d8d0d6d92b706f6b",
+          "caption": "Отдельно уточним условия записи и доступ к кружкам.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 262,
+          "endFrame": 319,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Медицинская лаборатория"
+        },
+        {
+          "startFrame": 319,
+          "endFrame": 364,
+          "source": "original",
+          "topicBadge": null,
+          "title": "ИТ-полигон и робокласс"
+        },
+        {
+          "startFrame": 364,
+          "endFrame": 416,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Школа рядом: рассмотрим пространство для учебы и занятий",
+          "file": "source/stills/e01-1-06.webp",
+          "sha256": "0c701122b91e68f518482dffa3e2847671c78a3c76c7bb124a1b7949b6b989e1",
+          "caption": "Школа рядом: рассмотрим пространство для учебы и занятий.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 416,
+          "endFrame": 472,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Отдельно уточним условия записи и доступ к кружкам",
+          "file": "source/stills/e01-1-07.webp",
+          "sha256": "572a464f4f45076818511837dfd2d1174ea5ce1027e1d76d273b3f318cc79a9a",
+          "caption": "Отдельно уточним условия записи и доступ к кружкам.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 472,
+          "endFrame": 524,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Концертный зал школы — пространство для выступлений и репетиций",
+          "file": "source/stills/e01-1-08.webp",
+          "sha256": "d537bff8395f1fe6b4d329e7358378431744062ff242b2e80fa69d960ffc5717",
+          "caption": "Концертный зал школы — пространство для выступлений и репетиций. Условия участия уточняем.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 524,
+          "endFrame": 572,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Отдельно уточним условия записи и доступ к кружкам",
+          "file": "source/stills/e01-1-09.webp",
+          "sha256": "c2be393fb129d0d0636aae3173cbfa4930e070c7c088a18c25b83d92fbb3e4f2",
+          "caption": "Отдельно уточним условия записи и доступ к кружкам.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 572,
+          "endFrame": 627,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Школа рядом: рассмотрим пространство для учебы и занятий",
+          "file": "source/stills/e01-1-10.webp",
+          "sha256": "97c03da3a27ec008db481b574136a1aa53403e21ebf5989ffdf3f5a2c79cb290",
+          "caption": "Школа рядом: рассмотрим пространство для учебы и занятий.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 627,
+          "endFrame": 697,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Отдельно уточним условия записи и доступ к кружкам",
+          "file": "source/stills/e01-1-11.webp",
+          "sha256": "c2be393fb129d0d0636aae3173cbfa4930e070c7c088a18c25b83d92fbb3e4f2",
+          "caption": "Отдельно уточним условия записи и доступ к кружкам.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 697,
+          "endFrame": 835,
+          "source": "original",
+          "topicBadge": null,
+          "title": "3 школы на 1 850 мест. Одна открыта, план сдачи двух школ - 2027 и 2029 годы"
+        },
+        {
+          "startFrame": 835,
+          "endFrame": 917,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Отдельно уточним условия записи и доступ к кружкам",
+          "file": "source/stills/e01-1-13.webp",
+          "sha256": "d681e9890789c418b9de20f2d902d3b8f668a363790c616dbc911988f10f4de3",
+          "caption": "Отдельно уточним условия записи и доступ к кружкам.",
+          "frozenWebpQuality": 78
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "E01.4",
+      "original": "media/editor/block5-friends-r02-e01-4-5e2bb8cf.webm",
+      "originalSha256": "5e2bb8cfc647dc79ab594aa091fb1ee4502224ed05e79f99f5b66cb0e971b045",
+      "acceptedAlias": "media/editor/main-photo-e01-4-f31fbdb8.webm",
+      "acceptedSha256": "f31fbdb8677596b77c7920d4a0682aa8290b2775b34314551aa9f581221ddfe5",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 1176,
+      "seconds": 47.04,
+      "chapters": [
+        [
+          0.0,
+          "После уроков можно выбрать творчество, технический кружок или лед"
+        ],
+        [
+          3.6,
+          "Школьный корпус «Альфа»: мастерская живописи, хореография, робототехни"
+        ],
+        [
+          9.92,
+          "После звонка"
+        ],
+        [
+          12.12,
+          "Сравним расписание и путь, который подходит вашей семье"
+        ],
+        [
+          14.84,
+          "3D-моделирование: узнать, как записаться в выбранный кружок"
+        ],
+        [
+          17.4,
+          "ИТ-полигон"
+        ],
+        [
+          19.64,
+          "После уроков можно выбрать творчество, технический кружок или лед"
+        ],
+        [
+          22.36,
+          "Самолет Арена"
+        ],
+        [
+          25.04,
+          "После уроков можно выбрать творчество, технический кружок или лед"
+        ],
+        [
+          27.92,
+          "Сравним расписание и путь, который подходит вашей семье"
+        ],
+        [
+          31.36,
+          "После уроков можно выбрать творчество, технический кружок или лед"
+        ],
+        [
+          34.36,
+          "Самолет Арена: фигурное катание, массовые сеансы, прокат"
+        ],
+        [
+          40.04,
+          "Выберите занятие и проверьте дорогу от рассматриваемого корпуса"
+        ],
+        [
+          43.24,
+          "Проверить расписание и дорогу"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E01.4\",\"brand\",\"\",0,\"media/infrastructure-clubs.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 90,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "После уроков можно выбрать творчество, технический кружок или лед",
+          "file": "source/stills/e01-4-00.webp",
+          "sha256": "0292c7ea6fcc9d7fcdc57558a3ec2878aa55a852eade758c64f4538c05a37fe5",
+          "caption": "После уроков можно выбрать творчество, технический кружок или лед.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 90,
+          "endFrame": 248,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Школьный корпус «Альфа»: мастерская живописи, хореография, робототехни",
+          "file": "source/stills/e01-4-01.webp",
+          "sha256": "34195baa05a00644d606b8751fa73ef7d7b9065f77d2f6a1959933946a4c8787",
+          "caption": "Школьный корпус «Альфа»: мастерская живописи, хореография, робототехника и 3D-печать. Уточните условия участия.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 248,
+          "endFrame": 303,
+          "source": "original",
+          "topicBadge": null,
+          "title": "После звонка"
+        },
+        {
+          "startFrame": 303,
+          "endFrame": 371,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Сравним расписание и путь, который подходит вашей семье",
+          "file": "source/stills/e01-4-03.webp",
+          "sha256": "9f6438b52ecbc42bb89cfc8f7d1321c15e245e840d96cdb51a9e8c0faf4eca6f",
+          "caption": "Сравним расписание и путь, который подходит вашей семье.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 371,
+          "endFrame": 435,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "3D-моделирование: узнать, как записаться в выбранный кружок",
+          "file": "source/stills/e01-4-04.webp",
+          "sha256": "8899bfd3c95b1e760ca2652b28d4f1a912f3a5fefd906a07363a21069b6281fa",
+          "caption": "3D-моделирование: узнать, как записаться в выбранный кружок.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 435,
+          "endFrame": 491,
+          "source": "original",
+          "topicBadge": null,
+          "title": "ИТ-полигон"
+        },
+        {
+          "startFrame": 491,
+          "endFrame": 559,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "После уроков можно выбрать творчество, технический кружок или лед",
+          "file": "source/stills/e01-4-06.webp",
+          "sha256": "0292c7ea6fcc9d7fcdc57558a3ec2878aa55a852eade758c64f4538c05a37fe5",
+          "caption": "После уроков можно выбрать творчество, технический кружок или лед.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 559,
+          "endFrame": 626,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Самолет Арена"
+        },
+        {
+          "startFrame": 626,
+          "endFrame": 698,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "После уроков можно выбрать творчество, технический кружок или лед",
+          "file": "source/stills/e01-4-08.webp",
+          "sha256": "0292c7ea6fcc9d7fcdc57558a3ec2878aa55a852eade758c64f4538c05a37fe5",
+          "caption": "После уроков можно выбрать творчество, технический кружок или лед.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 698,
+          "endFrame": 784,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Сравним расписание и путь, который подходит вашей семье",
+          "file": "source/stills/e01-4-09.webp",
+          "sha256": "9f6438b52ecbc42bb89cfc8f7d1321c15e245e840d96cdb51a9e8c0faf4eca6f",
+          "caption": "Сравним расписание и путь, который подходит вашей семье.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 784,
+          "endFrame": 859,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "После уроков можно выбрать творчество, технический кружок или лед",
+          "file": "source/stills/e01-4-10.webp",
+          "sha256": "00ce9e306e9e63a3a82ccf348bc43c1ac1941e2ec68dd54ebc34df18c98b4e44",
+          "caption": "После уроков можно выбрать творчество, технический кружок или лед.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 859,
+          "endFrame": 1001,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Самолет Арена: фигурное катание, массовые сеансы, прокат",
+          "file": "source/stills/e01-4-11.webp",
+          "sha256": "f501a013484791231e67536d7949b90bbbf610713619786b8625eea8b4c07fcb",
+          "caption": "Самолет Арена: фигурное катание, массовые сеансы, прокат. Уточните расписание.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 1001,
+          "endFrame": 1081,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Выберите занятие и проверьте дорогу от рассматриваемого корпуса",
+          "file": "source/stills/e01-4-12.webp",
+          "sha256": "5fbcb550b04a42bcf6709f44f38acd57c976a636aedf2039d97bf4511ca14cb1",
+          "caption": "Выберите занятие и проверьте дорогу от рассматриваемого корпуса.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 1081,
+          "endFrame": 1176,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Проверить расписание и дорогу"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "E02.1",
+      "original": "media/editor/block5-friends-r02-e02-1-b0c13640.webm",
+      "originalSha256": "b0c13640a6bf5144271e42521a3b3c66a854e3985a9533219c008bef0c31bd81",
+      "acceptedAlias": "media/editor/main-photo-e02-1-f40f68ea.webm",
+      "acceptedSha256": "f40f68ea5e795fa27783f504715e5a8e37e81b2612fa951beeee04034beb7cd7",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 820,
+      "seconds": 32.8,
+      "chapters": [
+        [
+          0.0,
+          "После рабочего дня можно выйти на короткую прогулку"
+        ],
+        [
+          3.2,
+          "После рабочего дня"
+        ],
+        [
+          8.2,
+          "Прогулка в своем темпе"
+        ],
+        [
+          12.2,
+          "Выберите удобную длину маршрута от своего дома"
+        ],
+        [
+          16.0,
+          "Экотропа до Новомосковской: в материалах указан путь около2,2км в одну"
+        ],
+        [
+          21.8,
+          "Время поговорить"
+        ],
+        [
+          27.8,
+          "Свой вечерний маршрут"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 80,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "После рабочего дня можно выйти на короткую прогулку",
+          "file": "source/stills/e02-1-00.webp",
+          "sha256": "a24e8b822ce31f3eaa7dd97bdb7ae2540ab96008e89925e17ed2e5b08cb8f66a",
+          "caption": "После рабочего дня можно выйти на короткую прогулку.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 80,
+          "endFrame": 205,
+          "source": "original",
+          "topicBadge": null,
+          "title": "После рабочего дня"
+        },
+        {
+          "startFrame": 205,
+          "endFrame": 305,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Прогулка в своем темпе"
+        },
+        {
+          "startFrame": 305,
+          "endFrame": 400,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Выберите удобную длину маршрута от своего дома",
+          "file": "source/stills/e02-1-03.webp",
+          "sha256": "800795700aebfa5abcff06e7165d77ed4326abdd5583a2258e55a2572740c331",
+          "caption": "Выберите удобную длину маршрута от своего дома.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 400,
+          "endFrame": 545,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Экотропа до Новомосковской: в материалах указан путь около2,2км в одну",
+          "file": "source/stills/e02-1-04.webp",
+          "sha256": "b0c3ef8f9ef80b66aadecb7df9f9bd3075b53a7581845e981a1c6927a9b46681",
+          "caption": "Экотропа до Новомосковской: в материалах указан путь около2,2км в одну сторону. Для короткой прогулки можно развернуться раньше.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 545,
+          "endFrame": 695,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Время поговорить"
+        },
+        {
+          "startFrame": 695,
+          "endFrame": 820,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Свой вечерний маршрут"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "E02.3",
+      "original": "media/editor/block5-friends-r02-e02-3-ba6245b0.webm",
+      "originalSha256": "ba6245b07e7d45ec5b1feeb2476486554f4fc3cc517fc30b4b6853237164ac22",
+      "acceptedAlias": "media/editor/main-photo-e02-3-672775fd.webm",
+      "acceptedSha256": "672775fdb23c2e9a7e9aa03279d48fc945c898caa9e7d621d3e67ac7c97366d2",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 813,
+      "seconds": 32.52,
+      "chapters": [
+        [
+          0.0,
+          "Тренировка в зале, короткая разминка во дворе или катание на льду"
+        ],
+        [
+          3.52,
+          "Время для тренировки"
+        ],
+        [
+          9.52,
+          "Разминка в хорошую погоду"
+        ],
+        [
+          12.52,
+          "Выберите формат, который впишется в вашу обычную неделю"
+        ],
+        [
+          15.52,
+          "XFIT Point: проспект Куприна,38к1"
+        ],
+        [
+          21.52,
+          "Встреча на льду"
+        ],
+        [
+          27.52,
+          "Место для своих занятий"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 88,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Тренировка в зале, короткая разминка во дворе или катание на льду",
+          "file": "source/stills/e02-3-00.webp",
+          "sha256": "fb7c6e3494aeab2ec715b08457965c8f5a5465300bd65f274530438356a9dbba",
+          "caption": "Тренировка в зале, короткая разминка во дворе или катание на льду.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 88,
+          "endFrame": 238,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Время для тренировки"
+        },
+        {
+          "startFrame": 238,
+          "endFrame": 313,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Разминка в хорошую погоду"
+        },
+        {
+          "startFrame": 313,
+          "endFrame": 388,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Выберите формат, который впишется в вашу обычную неделю",
+          "file": "source/stills/e02-3-03.webp",
+          "sha256": "f7f8cada769531d2ec18adfdba1965a251dd8425200afa1de834723153d27820",
+          "caption": "Выберите формат, который впишется в вашу обычную неделю.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 388,
+          "endFrame": 538,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "XFIT Point: проспект Куприна,38к1",
+          "file": "source/stills/e02-3-04.webp",
+          "sha256": "65e0ed969ac74a44af3ffb00ceedca06228e147e847263e5bfb50e6b9c954352",
+          "caption": "XFIT Point: проспект Куприна,38к1. Тренажеры, свободные веса и растяжка; расписание уточняем.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 538,
+          "endFrame": 688,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Встреча на льду"
+        },
+        {
+          "startFrame": 688,
+          "endFrame": 813,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Место для своих занятий"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "E03.1",
+      "original": "media/editor/block5-friends-r02-e03-1-a4d4ca00.webm",
+      "originalSha256": "a4d4ca00fdca2ee1fedeeb4f8f151e6a05ce37b1ffd29d723f01bed455616e1d",
+      "acceptedAlias": "media/editor/main-photo-e03-1-171ea71c.webm",
+      "acceptedSha256": "171ea71ccca4ad6a02b579aab9d3b691923b684765c79ab2c3c5342972315b55",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 829,
+      "seconds": 33.16,
+      "chapters": [
+        [
+          0.0,
+          "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал"
+        ],
+        [
+          1.6,
+          "Сравним, какие места расположены у выбранного корпуса"
+        ],
+        [
+          4.68,
+          "French Bakery: Эко Бунино, проспект Куприна, 40, корпус 1"
+        ],
+        [
+          6.6,
+          "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал"
+        ],
+        [
+          8.64,
+          "Сравним, какие места расположены у выбранного корпуса"
+        ],
+        [
+          11.92,
+          "Путь за покупками можно совместить с прогулкой по кварталу"
+        ],
+        [
+          13.88,
+          "Фото двора"
+        ],
+        [
+          15.56,
+          "Сравним, какие места расположены у выбранного корпуса"
+        ],
+        [
+          17.08,
+          "Путь за покупками можно совместить с прогулкой по кварталу"
+        ],
+        [
+          19.6,
+          "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал"
+        ],
+        [
+          22.0,
+          "Пункты выдачи на первых этажах квартала: проверьте адрес, часы и готов"
+        ],
+        [
+          24.96,
+          "Путь за покупками можно совместить с прогулкой по кварталу"
+        ],
+        [
+          27.48,
+          "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал"
+        ],
+        [
+          30.68,
+          "Ваш маршрут"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 40,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал",
+          "file": "source/stills/e03-1-00.webp",
+          "sha256": "6a9443e15555318a2b3612cdba2838e7a7a006a773b807341024c6f8846ab10f",
+          "caption": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 40,
+          "endFrame": 117,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Сравним, какие места расположены у выбранного корпуса",
+          "file": "source/stills/e03-1-01.webp",
+          "sha256": "578b2b9d0d99e5ec43f8b32467401a2428c0a0aeb4330f9e3381d2f9d4358808",
+          "caption": "Сравним, какие места расположены у выбранного корпуса.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 117,
+          "endFrame": 165,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "French Bakery: Эко Бунино, проспект Куприна, 40, корпус 1",
+          "file": "source/stills/e03-1-02.webp",
+          "sha256": "73acd108bc7420da33b2bf08a031acec7b9a11a9f23a1939a3e93c4b0403942c",
+          "caption": "French Bakery: Эко Бунино, проспект Куприна, 40, корпус 1. Часы работы и наличие уточняем.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 165,
+          "endFrame": 216,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал",
+          "file": "source/stills/e03-1-03.webp",
+          "sha256": "04540e4de3b638b9d1fc41b7d41586c59e764eefec123bba3920810296c6e537",
+          "caption": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 216,
+          "endFrame": 298,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Сравним, какие места расположены у выбранного корпуса",
+          "file": "source/stills/e03-1-04.webp",
+          "sha256": "e284bf3ea690199a4063ba67bb10192aea35442d9fe32ecb2dc84829041b77ef",
+          "caption": "Сравним, какие места расположены у выбранного корпуса.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 298,
+          "endFrame": 347,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Путь за покупками можно совместить с прогулкой по кварталу",
+          "file": "source/stills/e03-1-05.webp",
+          "sha256": "17c8245bd9d96464ab20bb8d9aebc42798a995a20101f52cda156a27746693d1",
+          "caption": "Путь за покупками можно совместить с прогулкой по кварталу.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 347,
+          "endFrame": 389,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Фото двора"
+        },
+        {
+          "startFrame": 389,
+          "endFrame": 427,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Сравним, какие места расположены у выбранного корпуса",
+          "file": "source/stills/e03-1-07.webp",
+          "sha256": "b36021aeaaeca004db200a605b3ec34b5d4844de3020facdeb939caadc692d67",
+          "caption": "Сравним, какие места расположены у выбранного корпуса.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 427,
+          "endFrame": 490,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Путь за покупками можно совместить с прогулкой по кварталу",
+          "file": "source/stills/e03-1-08.webp",
+          "sha256": "17c8245bd9d96464ab20bb8d9aebc42798a995a20101f52cda156a27746693d1",
+          "caption": "Путь за покупками можно совместить с прогулкой по кварталу.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 490,
+          "endFrame": 550,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал",
+          "file": "source/stills/e03-1-09.webp",
+          "sha256": "da238051ef32763ec32662bcb8ba8869ee87b4a87602b73f4a04ea5048ed440a",
+          "caption": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 550,
+          "endFrame": 624,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Пункты выдачи на первых этажах квартала: проверьте адрес, часы и готов",
+          "file": "source/stills/e03-1-10.webp",
+          "sha256": "b87e94c68c81c1faee979264578c07812dabb22224acdad899a44de045cd601e",
+          "caption": "Пункты выдачи на первых этажах квартала: проверьте адрес, часы и готовность своего заказа.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 624,
+          "endFrame": 687,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Путь за покупками можно совместить с прогулкой по кварталу",
+          "file": "source/stills/e03-1-11.webp",
+          "sha256": "17c8245bd9d96464ab20bb8d9aebc42798a995a20101f52cda156a27746693d1",
+          "caption": "Путь за покупками можно совместить с прогулкой по кварталу.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 687,
+          "endFrame": 767,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартал",
+          "file": "source/stills/e03-1-12.webp",
+          "sha256": "da238051ef32763ec32662bcb8ba8869ee87b4a87602b73f4a04ea5048ed440a",
+          "caption": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 767,
+          "endFrame": 829,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Ваш маршрут"
+        }
+      ],
+      "credits": [
+        {
+          "source": "https://frenchbakery.ru/addresses/french-bakery-zk-eko-bunino",
+          "title": "French Bakery official address page, Куприна40к1",
+          "usage": "archivephoto only; no claims about today opening or promotions"
+        }
+      ]
+    },
+    {
+      "scene": "E03.2",
+      "original": "media/editor/block5-friends-r02-e03-2-830bf032.webm",
+      "originalSha256": "830bf032562433ecc8a537144c1dce8c7b0263c869996e68e212cd566de7f03a",
+      "acceptedAlias": "media/editor/main-photo-e03-2-9c71e284.webm",
+      "acceptedSha256": "9c71e284b6c9f123a5549adb8eb6755f1a29843f01ed2abb4432a9f5ba2c2387",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 905,
+      "seconds": 36.2,
+      "chapters": [
+        [
+          0.0,
+          "Повседневные покупки рядом с домом; большая закупка — отдельный маршру"
+        ],
+        [
+          3.4,
+          "За повседневным - у дома"
+        ],
+        [
+          7.4,
+          "Повседневные покупки рядом с домом; большая закупка — отдельный маршру"
+        ],
+        [
+          10.8,
+          "Для большой закупки отдельно сравните дорогу до гипермаркета"
+        ],
+        [
+          16.8,
+          "Сегодня - выбрать что-то вместе"
+        ],
+        [
+          21.8,
+          "Одежда и вещи для дома - в одном плане"
+        ],
+        [
+          26.8,
+          "Повседневные покупки рядом с домом; большая закупка — отдельный маршру"
+        ],
+        [
+          30.2,
+          "Покупки сделаны. Вечер еще впереди"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 85,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Повседневные покупки рядом с домом; большая закупка — отдельный маршру",
+          "file": "source/stills/e03-2-00.webp",
+          "sha256": "04a3e84e439d098640ecdefed5e83a9705bfd29f35407862ddb46c83d630bc75",
+          "caption": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 85,
+          "endFrame": 185,
+          "source": "original",
+          "topicBadge": null,
+          "title": "За повседневным - у дома"
+        },
+        {
+          "startFrame": 185,
+          "endFrame": 270,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Повседневные покупки рядом с домом; большая закупка — отдельный маршру",
+          "file": "source/stills/e03-2-02.webp",
+          "sha256": "04a3e84e439d098640ecdefed5e83a9705bfd29f35407862ddb46c83d630bc75",
+          "caption": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 270,
+          "endFrame": 420,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Для большой закупки отдельно сравните дорогу до гипермаркета",
+          "file": "source/stills/e03-2-03.webp",
+          "sha256": "50919ede4c995bd73de0a03473e4b5829aea51a05b1a3e7f17aceef6c1df7f63",
+          "caption": "Для большой закупки отдельно сравните дорогу до гипермаркета. Старые10минут без пробок не являются гарантией от квартиры.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 420,
+          "endFrame": 545,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Сегодня - выбрать что-то вместе"
+        },
+        {
+          "startFrame": 545,
+          "endFrame": 670,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Одежда и вещи для дома - в одном плане"
+        },
+        {
+          "startFrame": 670,
+          "endFrame": 755,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Повседневные покупки рядом с домом; большая закупка — отдельный маршру",
+          "file": "source/stills/e03-2-06.webp",
+          "sha256": "04a3e84e439d098640ecdefed5e83a9705bfd29f35407862ddb46c83d630bc75",
+          "caption": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 755,
+          "endFrame": 905,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Покупки сделаны. Вечер еще впереди"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "E04.1",
+      "original": "media/editor/block5-friends-r02-e04-1-0bc923af.webm",
+      "originalSha256": "0bc923aface3e36a95a5a0f2156616f7b7df6fd050f4122d5e0ae8570f8ecf28",
+      "acceptedAlias": "media/editor/main-photo-e04-1-1f5d9a58.webm",
+      "acceptedSha256": "1f5d9a587f10423cf288a6abade3ab4ef3ff59580bc2677de3805f5084371d46",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 658,
+      "seconds": 26.32,
+      "chapters": [
+        [
+          0.0,
+          "Аптека может быть частью пути домой"
+        ],
+        [
+          3.52,
+          "Одно дело по пути"
+        ],
+        [
+          7.52,
+          "Аптека на Куприна"
+        ],
+        [
+          12.52,
+          "Наличие и часы"
+        ],
+        [
+          17.52,
+          "Аптека может быть частью пути домой"
+        ],
+        [
+          20.32,
+          "Путь от корпуса"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 88,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Аптека может быть частью пути домой",
+          "file": "source/stills/e04-1-00.webp",
+          "sha256": "adca56e69d59d69cd641954765f3189642299fec69507c5e233c51f7ab13a133",
+          "caption": "Аптека может быть частью пути домой.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 88,
+          "endFrame": 188,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Одно дело по пути"
+        },
+        {
+          "startFrame": 188,
+          "endFrame": 313,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Аптека на Куприна"
+        },
+        {
+          "startFrame": 313,
+          "endFrame": 438,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Наличие и часы"
+        },
+        {
+          "startFrame": 438,
+          "endFrame": 508,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Аптека может быть частью пути домой",
+          "file": "source/stills/e04-1-04.webp",
+          "sha256": "adca56e69d59d69cd641954765f3189642299fec69507c5e233c51f7ab13a133",
+          "caption": "Аптека может быть частью пути домой.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 508,
+          "endFrame": 658,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Путь от корпуса"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "E04.2",
+      "original": "media/editor/block5-friends-r02-e04-2-bafb6f73.webm",
+      "originalSha256": "bafb6f73255a79ad497a58e2feeefd5ceaa2a76e115d3525564c1613e05b075c",
+      "acceptedAlias": "media/editor/main-photo-e04-2-1dcd914a.webm",
+      "acceptedSha256": "1dcd914a45cb5d058d48d4b67ee392d62a01d7fd835d0424a5e314275f6a2e79",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 832,
+      "seconds": 33.28,
+      "chapters": [
+        [
+          0.0,
+          "В Коммунарке разные медицинские учреждения: сначала сверим адрес запис"
+        ],
+        [
+          3.28,
+          "Запланированный визит"
+        ],
+        [
+          7.28,
+          "Филиал на Фитаревской"
+        ],
+        [
+          13.28,
+          "Для взрослой профильной консультации - ул. Сосенский Стан, 8с1, корпус 5."
+        ],
+        [
+          19.28,
+          "В Коммунарке разные медицинские учреждения: сначала сверим адрес запис"
+        ],
+        [
+          23.28,
+          "Перед выходом"
+        ],
+        [
+          28.28,
+          "Свой маршрут"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 82,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "В Коммунарке разные медицинские учреждения: сначала сверим адрес запис",
+          "file": "source/stills/e04-2-00.webp",
+          "sha256": "4ef9e7d2fb12913c5e268e2d4555556016335220c771c46090b5a1ebf58e7a41",
+          "caption": "В Коммунарке разные медицинские учреждения: сначала сверим адрес записи.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 82,
+          "endFrame": 182,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Запланированный визит"
+        },
+        {
+          "startFrame": 182,
+          "endFrame": 332,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Филиал на Фитаревской"
+        },
+        {
+          "startFrame": 332,
+          "endFrame": 482,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Для взрослой профильной консультации - ул. Сосенский Стан, 8с1, корпус 5."
+        },
+        {
+          "startFrame": 482,
+          "endFrame": 582,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "В Коммунарке разные медицинские учреждения: сначала сверим адрес запис",
+          "file": "source/stills/e04-2-04.webp",
+          "sha256": "4ef9e7d2fb12913c5e268e2d4555556016335220c771c46090b5a1ebf58e7a41",
+          "caption": "В Коммунарке разные медицинские учреждения: сначала сверим адрес записи.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 582,
+          "endFrame": 707,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Перед выходом"
+        },
+        {
+          "startFrame": 707,
+          "endFrame": 832,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Свой маршрут"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "U07R",
+      "original": "media/editor/block5-friends-r02-u07r-b02f7ff2.webm",
+      "originalSha256": "b02f7ff26a461ce9d1d48583da13d5b5fe388e32429db84e793c3bdae7daa58d",
+      "acceptedAlias": "media/editor/main-photo-u07r-1fbaa0ba.webm",
+      "acceptedSha256": "1fbaa0ba4ee5a4f35d111982f4728b8ba45d9028e3a2110818a01d446ffe5e01",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 477,
+      "seconds": 19.08,
+      "chapters": [
+        [
+          0.0,
+          "В выходной можно выбрать кино, покупки или прогулку у дома"
+        ],
+        [
+          3.8,
+          "Кино и покупки · «Бутово Молл»"
+        ],
+        [
+          7.8,
+          "Прогулка по бульвару"
+        ],
+        [
+          11.8,
+          "Вернемся к тому, что доступно в самом квартале"
+        ],
+        [
+          15.08,
+          "В своем дворе"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"U07R\",\"brand\",\"\",0,\"media/brand/photo-39a172dcfdb8f624d9ac.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 95,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "В выходной можно выбрать кино, покупки или прогулку у дома",
+          "file": "source/stills/u07r-00.webp",
+          "sha256": "4a42a22810cc7254ff0c13a495ad589a7e9802a0afbd16d20ceb81cbcb2fcb21",
+          "caption": "В выходной можно выбрать кино, покупки или прогулку у дома.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 95,
+          "endFrame": 195,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Кино и покупки · «Бутово Молл»"
+        },
+        {
+          "startFrame": 195,
+          "endFrame": 295,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Прогулка по бульвару"
+        },
+        {
+          "startFrame": 295,
+          "endFrame": 377,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Вернемся к тому, что доступно в самом квартале",
+          "file": "source/stills/u07r-03.webp",
+          "sha256": "adf20d8682e0b64443f3c4d8f4326bc25202054ca3b29145067effc928755238",
+          "caption": "Вернемся к тому, что доступно в самом квартале.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 377,
+          "endFrame": 477,
+          "source": "original",
+          "topicBadge": null,
+          "title": "В своем дворе"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "S61.1",
+      "original": "media/editor/block6-environment-r02-s61-1-38b5dc59.webm",
+      "originalSha256": "38b5dc599a6e64bfab25bdb2ca1f9cdbad6ebbd1a18f652a4ad17a7d9319bc20",
+      "acceptedAlias": "media/editor/main-photo-s61-1-3b93f82c.webm",
+      "acceptedSha256": "3b93f82cbb77851710668c89c27f2af5fd394c14b673236edfd1c6084c1a7653",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 750,
+      "seconds": 30.0,
+      "chapters": [
+        [
+          0.0,
+          "Во дворе — разные форматы игры и места для взрослого рядом"
+        ],
+        [
+          2.6,
+          "Выйти всей семьей после обычного дня"
+        ],
+        [
+          6.8,
+          "Дать ребенку место для своих открытий"
+        ],
+        [
+          12.8,
+          "Поменять экран на игру с мячом"
+        ],
+        [
+          17.0,
+          "Во дворе — разные форматы игры и места для взрослого рядом"
+        ],
+        [
+          19.4,
+          "Пройти домой через зеленую аллею"
+        ],
+        [
+          23.6,
+          "Придумать приключение в «Зоополисе»"
+        ],
+        [
+          26.8,
+          "Продумать и вечерний путь домой"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"S61.1\",\"brand\",\"\",0,\"media/brand/photo-7ff7458bfc8c28af85a9.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 65,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Во дворе — разные форматы игры и места для взрослого рядом",
+          "file": "source/stills/s61-1-00.webp",
+          "sha256": "7fa67cbc64925812ba7c90663cbe44bf245713486b2becd0aee087a1edba35b7",
+          "caption": "Во дворе — разные форматы игры и места для взрослого рядом.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 65,
+          "endFrame": 170,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Выйти всей семьей после обычного дня"
+        },
+        {
+          "startFrame": 170,
+          "endFrame": 320,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Дать ребенку место для своих открытий"
+        },
+        {
+          "startFrame": 320,
+          "endFrame": 425,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Поменять экран на игру с мячом"
+        },
+        {
+          "startFrame": 425,
+          "endFrame": 485,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Во дворе — разные форматы игры и места для взрослого рядом",
+          "file": "source/stills/s61-1-04.webp",
+          "sha256": "7fa67cbc64925812ba7c90663cbe44bf245713486b2becd0aee087a1edba35b7",
+          "caption": "Во дворе — разные форматы игры и места для взрослого рядом.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 485,
+          "endFrame": 590,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Пройти домой через зеленую аллею"
+        },
+        {
+          "startFrame": 590,
+          "endFrame": 670,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Придумать приключение в «Зоополисе»"
+        },
+        {
+          "startFrame": 670,
+          "endFrame": 750,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Продумать и вечерний путь домой"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "S63.1",
+      "original": "media/editor/block6-environment-r02-s63-1-6d551ac7.webm",
+      "originalSha256": "6d551ac7e52f7cf9198313fb148d90c047832b7bc7c1c1b9d11e9cf5dcc8380e",
+      "acceptedAlias": "media/editor/main-photo-s63-1-fa90ec84.webm",
+      "acceptedSha256": "fa90ec8493b099b917445238a24e53762949bbba2016db8b1cb833c0c8e17ed0",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 750,
+      "seconds": 30.0,
+      "chapters": [
+        [
+          0.0,
+          "Для спокойного отдыха — дорожки, тень, места для чтения и разговора"
+        ],
+        [
+          3.0,
+          "Выйти на прогулку без большого плана"
+        ],
+        [
+          11.0,
+          "Сделать паузу с книгой или близким человеком"
+        ],
+        [
+          19.0,
+          "Выберите маршрут с удобными местами для паузы"
+        ],
+        [
+          22.0,
+          "Остаться на разговор или партию в шахматы"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"S63.1\",\"brand\",\"\",0,\"media/brand/photo-c560fa0d8451f8f213c7.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Для спокойного отдыха — дорожки, тень, места для чтения и разговора",
+          "file": "source/stills/s63-1-00.webp",
+          "sha256": "58f7d9e58497556aa55d423ae9b4814313d92c369719ba4e1fc440b269ef180d",
+          "caption": "Для спокойного отдыха — дорожки, тень, места для чтения и разговора.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 275,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Выйти на прогулку без большого плана"
+        },
+        {
+          "startFrame": 275,
+          "endFrame": 475,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Сделать паузу с книгой или близким человеком"
+        },
+        {
+          "startFrame": 475,
+          "endFrame": 550,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Выберите маршрут с удобными местами для паузы",
+          "file": "source/stills/s63-1-03.webp",
+          "sha256": "3a7a44a936fe527e6afc0b73ffffa197566eb1ea333384f4f73319ccb7f44e2f",
+          "caption": "Выберите маршрут с удобными местами для паузы.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 550,
+          "endFrame": 750,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Остаться на разговор или партию в шахматы"
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "S64.1",
+      "original": "media/editor/block6-environment-r02-s64-1-9d45a671.webm",
+      "originalSha256": "9d45a6718cdcbf765671f513a7716f9368b4854deffcab6a2ac044fb23d83f85",
+      "acceptedAlias": "media/editor/main-photo-s64-1-3d45c576.webm",
+      "acceptedSha256": "3d45c5760b53d82e918674a5348e2e8b64b176be8f2628c9f2c848d3cfdd98ba",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 675,
+      "seconds": 27.0,
+      "chapters": [
+        [
+          0.0,
+          "Прогулка с питомцем: выберите удобный выход из дома"
+        ],
+        [
+          3.0,
+          "Для занятий с питомцем уточните доступность площадки и правила посещен"
+        ],
+        [
+          10.0,
+          "Лесной маршрут можно чередовать с коротким кругом у дома"
+        ],
+        [
+          17.0,
+          "Корм и другие покупки можно получить по пути домой — сначала проверьте"
+        ],
+        [
+          20.0,
+          "«Мокрый нос», Куприна,34к2 — пункт выдачи"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"S64.1\",\"brand\",\"\",0,\"media/environment-dog-training.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Прогулка с питомцем: выберите удобный выход из дома",
+          "file": "source/stills/s64-1-00.webp",
+          "sha256": "266fccccd6fbe550f274833084425a757267c42d4d8953e46abdd431291a3cdf",
+          "caption": "Прогулка с питомцем: выберите удобный выход из дома.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 250,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Для занятий с питомцем уточните доступность площадки и правила посещен",
+          "file": "source/stills/s64-1-01.webp",
+          "sha256": "f7ff5f950d6d131f46625f2921fdd86aaee92ef6c990108f0939c07a3604fdba",
+          "caption": "Для занятий с питомцем уточните доступность площадки и правила посещения.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 250,
+          "endFrame": 425,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Лесной маршрут можно чередовать с коротким кругом у дома",
+          "file": "source/stills/s64-1-02.webp",
+          "sha256": "7bad687c981e86aac6e398e1bb251b058faf0219d4348de92db3e49c29a4da7c",
+          "caption": "Лесной маршрут можно чередовать с коротким кругом у дома.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 425,
+          "endFrame": 500,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Корм и другие покупки можно получить по пути домой — сначала проверьте",
+          "file": "source/stills/s64-1-03.webp",
+          "sha256": "11060bab14af943c14a1f2d2773e3ff24e9ce04d6584e47ead97f59e2fa24ce0",
+          "caption": "Корм и другие покупки можно получить по пути домой — сначала проверьте заказ.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 500,
+          "endFrame": 675,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "«Мокрый нос», Куприна,34к2 — пункт выдачи",
+          "file": "source/stills/s64-1-04.webp",
+          "sha256": "cc8d21e5343ee450ac01bf445586a2dd19038986eb2b1cd26298615f1b222073",
+          "caption": "«Мокрый нос», Куприна,34к2 — пункт выдачи. Часы и ассортимент уточняются.",
+          "frozenWebpQuality": 78
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "S62.1",
+      "original": "media/editor/block6-sport-r03-s62-1-47d9b76c.webm",
+      "originalSha256": "47d9b76cf7f3ad14a2a58c630bfc0d93b8e91db4c219a4c866b204e495fc09e2",
+      "acceptedAlias": "media/editor/main-photo-s62-1-716eed7e.webm",
+      "acceptedSha256": "716eed7ea0f037c283f69450bf64060a7075284c30ecf3f533fc609590694dc8",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 1000,
+      "seconds": 40.0,
+      "chapters": [
+        [
+          0.0,
+          "Короткая разминка, игра с мячом, тренировка в клубе или катание на льд"
+        ],
+        [
+          3.0,
+          "Начать с короткой силовой разминки"
+        ],
+        [
+          11.0,
+          "Выделить время для спокойной практики"
+        ],
+        [
+          19.0,
+          "Подберем формат занятий под привычный ритм недели"
+        ],
+        [
+          22.0,
+          "Собраться на игру с друзьями или семьей"
+        ],
+        [
+          30.0,
+          "XFIT Point Эко Бунино: Куприна,38к1"
+        ],
+        [
+          35.0,
+          "Самолет Арена: массовое катание"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"S62.1\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Короткая разминка, игра с мячом, тренировка в клубе или катание на льд",
+          "file": "source/stills/s62-1-00.webp",
+          "sha256": "1e86abab2ac6dc65310dc5e20d200aae59ff9e62719a95e8055e04c0c7f84741",
+          "caption": "Короткая разминка, игра с мячом, тренировка в клубе или катание на льду.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 275,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Начать с короткой силовой разминки"
+        },
+        {
+          "startFrame": 275,
+          "endFrame": 475,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Выделить время для спокойной практики"
+        },
+        {
+          "startFrame": 475,
+          "endFrame": 550,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Подберем формат занятий под привычный ритм недели",
+          "file": "source/stills/s62-1-03.webp",
+          "sha256": "2fca956fcf284a0f5643765e12f42731f3d01fefcbbd8c44c557c2825415e515",
+          "caption": "Подберем формат занятий под привычный ритм недели.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 550,
+          "endFrame": 750,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Собраться на игру с друзьями или семьей"
+        },
+        {
+          "startFrame": 750,
+          "endFrame": 875,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "XFIT Point Эко Бунино: Куприна,38к1",
+          "file": "source/stills/s62-1-05.webp",
+          "sha256": "7f0a8c5dbe47e40b858ad8e9dc9a08469446fc11acbc7912fafaa976de7cded6",
+          "caption": "XFIT Point Эко Бунино: Куприна,38к1. Выберите удобный формат и время тренировки.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 875,
+          "endFrame": 1000,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Самолет Арена: массовое катание",
+          "file": "source/stills/s62-1-06.webp",
+          "sha256": "1a06ff217cd58b03e149d8824528297e03757c0c7cdcfd8e29af97cf3727a609",
+          "caption": "Самолет Арена: массовое катание. Уточните сеанс, прокат и маршрут.",
+          "frozenWebpQuality": 86
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "B07",
+      "original": "media/editor/block7-evening-r02-b07-15cb3b0c.webm",
+      "originalSha256": "15cb3b0c12117c87f1ce7238839029230f9f555fae8bb08f8f779f18b96fef0f",
+      "acceptedAlias": "media/editor/main-photo-b07-469b579a.webm",
+      "acceptedSha256": "469b579a1e9cbdb87c7e6d1a44c4b341a5b40bf5bed5f00613b3ef7161d79363",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 625,
+      "seconds": 25.0,
+      "chapters": [
+        [
+          0.0,
+          "От двора к дому"
+        ],
+        [
+          3.0,
+          "Посмотрим, как устроен фасад выбранного корпуса"
+        ],
+        [
+          5.0,
+          "Ритм окон"
+        ],
+        [
+          8.0,
+          "Когда в окнах загорается свет"
+        ],
+        [
+          12.0,
+          "Ритм окон, оттенки и детали помогают узнавать свой дом"
+        ],
+        [
+          14.52,
+          "Фактура и цвет"
+        ],
+        [
+          18.0,
+          "Ритм окон, оттенки и детали помогают узнавать свой дом"
+        ],
+        [
+          21.0,
+          "Посмотрим, как устроен фасад выбранного корпуса"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"B07\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "source": "original",
+          "topicBadge": null,
+          "title": "От двора к дому"
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 125,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Посмотрим, как устроен фасад выбранного корпуса",
+          "file": "source/stills/b07-01.webp",
+          "sha256": "b385049dbd5b18f08788d9fa5455981efa06821067a86dc47b583ca8e3d8195b",
+          "caption": "Посмотрим, как устроен фасад выбранного корпуса.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 125,
+          "endFrame": 200,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Ритм окон"
+        },
+        {
+          "startFrame": 200,
+          "endFrame": 300,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Когда в окнах загорается свет"
+        },
+        {
+          "startFrame": 300,
+          "endFrame": 363,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Ритм окон, оттенки и детали помогают узнавать свой дом",
+          "file": "source/stills/b07-04.webp",
+          "sha256": "316dc4aec3b46277f2cf7fbc75b3ae1fff3061b3c25ae8a6f52969a3e643f20e",
+          "caption": "Ритм окон, оттенки и детали помогают узнавать свой дом.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 363,
+          "endFrame": 450,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Фактура и цвет"
+        },
+        {
+          "startFrame": 450,
+          "endFrame": 525,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Ритм окон, оттенки и детали помогают узнавать свой дом",
+          "file": "source/stills/b07-06.webp",
+          "sha256": "316dc4aec3b46277f2cf7fbc75b3ae1fff3061b3c25ae8a6f52969a3e643f20e",
+          "caption": "Ритм окон, оттенки и детали помогают узнавать свой дом.",
+          "frozenWebpQuality": 78
+        },
+        {
+          "startFrame": 525,
+          "endFrame": 625,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Посмотрим, как устроен фасад выбранного корпуса",
+          "file": "source/stills/b07-07.webp",
+          "sha256": "b385049dbd5b18f08788d9fa5455981efa06821067a86dc47b583ca8e3d8195b",
+          "caption": "Посмотрим, как устроен фасад выбранного корпуса.",
+          "frozenWebpQuality": 78
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "B07C",
+      "original": "media/editor/block7-evening-r02-b07c-b25f0143.webm",
+      "originalSha256": "b25f0143fa0d58de4000ca825dcfb15c39e94e07cb045e223f54907c9466bbc7",
+      "acceptedAlias": "media/editor/main-photo-b07c-65a436e2.webm",
+      "acceptedSha256": "65a436e29424eb7266c7c8577843254d972f69995e889ed77ef93703c47be2ac",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 625,
+      "seconds": 25.0,
+      "chapters": [
+        [
+          0.0,
+          "Уютный вечер начинается со стен, окон и правильных примыканий"
+        ],
+        [
+          2.64,
+          "Разберем роли каркаса, заполнения, утепления и наружной отделки"
+        ],
+        [
+          5.64,
+          "Каркас"
+        ],
+        [
+          9.44,
+          "Стена"
+        ],
+        [
+          13.04,
+          "Утепление"
+        ],
+        [
+          16.64,
+          "Окна"
+        ],
+        [
+          20.44,
+          "Уютный вечер начинается со стен, окон и правильных примыканий"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"B07C\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 66,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Уютный вечер начинается со стен, окон и правильных примыканий",
+          "file": "source/stills/b07c-00.webp",
+          "sha256": "beb3e9b8a97e55779e8e7aded5950e64b10cb1fd708320d6489747c0c935e235",
+          "caption": "Уютный вечер начинается со стен, окон и правильных примыканий.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 66,
+          "endFrame": 141,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Разберем роли каркаса, заполнения, утепления и наружной отделки",
+          "file": "source/stills/b07c-01.webp",
+          "sha256": "60a9e7e4ebaa2ba48cb032f9ad281334a0ef4f282e99d97b2a6df595eceb6be7",
+          "caption": "Разберем роли каркаса, заполнения, утепления и наружной отделки.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 141,
+          "endFrame": 236,
+          "source": "original",
+          "topicBadge": "Каркас",
+          "title": "Каркас"
+        },
+        {
+          "startFrame": 236,
+          "endFrame": 326,
+          "source": "original",
+          "topicBadge": "Стена",
+          "title": "Стена"
+        },
+        {
+          "startFrame": 326,
+          "endFrame": 416,
+          "source": "original",
+          "topicBadge": "Утепление",
+          "title": "Утепление"
+        },
+        {
+          "startFrame": 416,
+          "endFrame": 511,
+          "source": "original",
+          "topicBadge": "Окна",
+          "title": "Окна"
+        },
+        {
+          "startFrame": 511,
+          "endFrame": 625,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Уютный вечер начинается со стен, окон и правильных примыканий",
+          "file": "source/stills/b07c-06.webp",
+          "sha256": "beb3e9b8a97e55779e8e7aded5950e64b10cb1fd708320d6489747c0c935e235",
+          "caption": "Уютный вечер начинается со стен, окон и правильных примыканий.",
+          "frozenWebpQuality": 86
+        }
+      ],
+      "credits": []
+    },
+    {
+      "scene": "S73.1",
+      "original": "media/editor/block7-evening-r02-s73-1-1773629b.webm",
+      "originalSha256": "1773629b327e7869eb8d61f51d8d121f3aa6541e60b7f06ce00a62624dba0ee1",
+      "acceptedAlias": "media/editor/main-photo-s73-1-08b18304.webm",
+      "acceptedSha256": "08b18304c5223e2f051e24c7b3bb6da4d808de081eadb8d78e1564fd13e6f4c6",
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 750,
+      "seconds": 30.0,
+      "chapters": [
+        [
+          0.0,
+          "Теперь сравним расположение комнат с вашим обычным днем"
+        ],
+        [
+          3.0,
+          "Спальня и маршрут"
+        ],
+        [
+          9.0,
+          "Рабочее место"
+        ],
+        [
+          15.0,
+          "Соседство зон"
+        ],
+        [
+          21.0,
+          "План из материалов проекта"
+        ],
+        [
+          26.0,
+          "Проверим рабочее место, спальню и пути через общую зону"
+        ]
+      ],
+      "recordKeys": [
+        "[\"eko-bunino\",\"S73.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]"
+      ],
+      "edl": [
+        {
+          "startFrame": 0,
+          "endFrame": 75,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Теперь сравним расположение комнат с вашим обычным днем",
+          "file": "source/stills/s73-1-00.webp",
+          "sha256": "f1a3be88306c44431e7670be74c1931ce9ed997a744a3b822d35b6c7e8cdb282",
+          "caption": "Теперь сравним расположение комнат с вашим обычным днем.",
+          "frozenWebpQuality": 86
+        },
+        {
+          "startFrame": 75,
+          "endFrame": 225,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Спальня и маршрут"
+        },
+        {
+          "startFrame": 225,
+          "endFrame": 375,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Рабочее место"
+        },
+        {
+          "startFrame": 375,
+          "endFrame": 525,
+          "source": "original",
+          "topicBadge": null,
+          "title": "Соседство зон"
+        },
+        {
+          "startFrame": 525,
+          "endFrame": 650,
+          "source": "original",
+          "topicBadge": null,
+          "title": "План из материалов проекта"
+        },
+        {
+          "startFrame": 650,
+          "endFrame": 750,
+          "source": "prepared-still",
+          "topicBadge": null,
+          "title": "Проверим рабочее место, спальню и пути через общую зону",
+          "file": "source/stills/s73-1-05.webp",
+          "sha256": "169fe477c8a3819ddc654a4a275c23a0e71916ca0dffd077e6297d6693715cf7",
+          "caption": "Проверим рабочее место, спальню и пути через общую зону.",
+          "frozenWebpQuality": 86
+        }
+      ],
+      "credits": []
+    }
+  ]
+}
