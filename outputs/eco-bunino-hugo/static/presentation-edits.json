@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "a4cdecd9-fa45-4e25-8cd3-ab5ff8c5e4fa",
+  "revision": "87998d1e-04e5-431c-a610-ad0c59b3dcd3",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -103,7 +103,7 @@
     "[\"eko-bunino\",\"U01\",\"brand\",\"\",0,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]": {
       "fields": {
         "context": "",
-        "intro": "Готовый мини-город в Новой Москве со столичной регистрацией и сложившейся инфраструктурой: здесь уже работают магазины, открыты детские сады и школа, а по соседству принимает гостей собственная ледовая арена. \n\nПуть до станции метро «Новомосковская» превращается в приятную прогулку — всего 25 минут по благоустроенной лесной экотропе.",
+        "intro": "",
         "title": "Эко Бунино – Москва с лесом по соседству",
         "slide-meta-title": "",
         "slide-meta-location": "",
@@ -135,20 +135,20 @@
           "kind": "arrow",
           "color": "#ffffff",
           "stroke": 3,
-          "x": 147.91147415231836,
-          "y": 467.5045034986079,
+          "x": 147.91147415231842,
+          "y": 379.75452050125796,
           "w": -0.05896194632472884,
-          "h": 44.42655849114732
+          "h": 44.426558491147375
         },
         {
           "id": "c4c46495-7906-47a8-a152-c27d52fdc423",
           "kind": "arrow",
           "color": "#ffffff",
           "stroke": 3,
-          "x": 421.20150514673105,
-          "y": 323.5535614309851,
-          "w": -58.440327981009375,
-          "h": 23.451629409681914
+          "x": 421.201505146731,
+          "y": 235.80357843363518,
+          "w": -58.44032798100932,
+          "h": 23.451629409681942
         },
         {
           "id": "0145d110-02b6-4dc7-b9f1-762410a3757f",
@@ -156,19 +156,19 @@
           "color": "#ffffff",
           "stroke": 3,
           "x": 561.9951694326675,
-          "y": 497.22600208939247,
-          "w": -31.29593962827437,
-          "h": 35.02886995870375
+          "y": 409.4760190920425,
+          "w": -31.295939628274255,
+          "h": 35.02886995870381
         },
         {
           "id": "ffe5e024-a70f-4847-8e2d-07e5a424d99d",
           "kind": "arrow",
           "color": "#ffffff",
           "stroke": 3,
-          "x": 784.1100457141672,
-          "y": 606.3532717263082,
-          "w": 41.27385999647561,
-          "h": -0.24759042175344348
+          "x": 784.1100457141673,
+          "y": 518.6032887289582,
+          "w": 41.27385999647527,
+          "h": -0.2475904217533298
         }
       ],
       "images": {
@@ -330,8 +330,8 @@
       "images": {
         "hero": {
           "src": "media/editor/route-t02-3-current-133f2d21.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -401,8 +401,8 @@
       "images": {
         "hero": {
           "src": "media/editor/route-t02-4-current-c80aca59.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -458,8 +458,8 @@
       "images": {
         "hero": {
           "src": "media/editor/route-t02-5-current-b588bbce.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -2311,8 +2311,8 @@
       "images": {
         "hero": {
           "src": "media/editor/block5-friends-r02-e01-4-5e2bb8cf.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -3498,8 +3498,7 @@
           "fit": "contain",
           "kind": "video",
           "muted": true,
-          "loop": false,
-          "autoplay": false
+          "loop": false
         }
       },
       "positions": {},
@@ -6002,8 +6001,7 @@
           "fit": "contain",
           "kind": "video",
           "muted": true,
-          "loop": false,
-          "autoplay": false
+          "loop": false
         }
       },
       "positions": {},
@@ -6493,8 +6491,7 @@
           "fit": "contain",
           "kind": "video",
           "muted": true,
-          "loop": false,
-          "autoplay": false
+          "loop": false
         }
       },
       "positions": {},
@@ -6522,8 +6519,7 @@
           "fit": "contain",
           "kind": "video",
           "muted": true,
-          "loop": false,
-          "autoplay": false
+          "loop": false
         }
       },
       "positions": {},
@@ -6620,8 +6616,7 @@
           "fit": "contain",
           "kind": "video",
           "muted": true,
-          "loop": false,
-          "autoplay": false
+          "loop": false
         }
       },
       "positions": {},
@@ -6770,17 +6765,16 @@
         "manager-cue-action-display": "collapsed",
         "manager-cue-proof": "Реальные фасады из переданного набора. Анимация бытовых ситуаций и условные схемы, не отзывы жителей. Нет подтвержденных измерений тишины и экономии для всех корпусов. Состав конструкций, примыкания и параметры нужно сверять по выбранному корпусу. Источники и ограничения: content/meeting-2026-12-19/ARCHITECTURE_CLAIM_LEDGER.md."
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/block7-evening-r02-b07-15cb3b0c.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
-          "loop": false,
-          "autoplay": false
+          "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"B07C\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]": {
@@ -6794,17 +6788,16 @@
         "manager-cue-action-display": "collapsed",
         "manager-cue-proof": "Реальные фасады из переданного набора. Анимация бытовых ситуаций и условные схемы, не отзывы жителей. Нет подтвержденных измерений тишины и экономии для всех корпусов. Состав конструкций, примыкания и параметры нужно сверять по выбранному корпусу. Источники и ограничения: content/meeting-2026-12-19/ARCHITECTURE_CLAIM_LEDGER.md."
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/block7-evening-r02-b07c-b25f0143.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
-          "loop": false,
-          "autoplay": false
+          "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"S71.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]": {
@@ -6818,17 +6811,16 @@
         "manager-cue-action-display": "collapsed",
         "manager-cue-proof": "Реальные фасады из переданного набора. Анимация бытовых ситуаций и условные схемы, не отзывы жителей. Нет подтвержденных измерений тишины и экономии для всех корпусов. Состав конструкций, примыкания и параметры нужно сверять по выбранному корпусу. Источники и ограничения: content/meeting-2026-12-19/ARCHITECTURE_CLAIM_LEDGER.md."
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/block7-evening-r02-s71-1-8af16b20.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
-          "loop": false,
-          "autoplay": false
+          "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"S73.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]": {
@@ -6841,8 +6833,8 @@
       "images": {
         "hero": {
           "src": "media/editor/block7-evening-r02-s73-1-1773629b.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6998,5 +6990,5 @@
       "B06R|B07|any"
     ]
   },
-  "updatedAt": "2026-12-20T23:18:50.947661+00:00"
+  "updatedAt": "2026-12-21T00:00:40.557308+00:00"
 }
