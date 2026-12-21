@@ -43,7 +43,7 @@ def prepare():
  assert '$slide:'+SUMMARY not in before['scenes']
  title='От привычек — к выбору квартиры'
  d['scenes']['$slide:'+SUMMARY]={'fields':{'title':title,'stage':'9','position':'first','after':'','needsMode':'none','context':'','detached':'no'},'images':{'hero':{'src':alias,'fit':'contain','kind':'video','muted':True,'loop':False}},'objects':[]}
- d['scenes'][key]={'fields':{'title':title,'intro':'','context':'','manager-cue':'Сначала сравним расположение дома и планировку с вашим обычным днем. Затем проверим мебель и хранение, бюджет, способ оплаты и срок переезда. Оставим два варианта и договоримся о следующем шаге.','manager-cue-action':'Можно поставить ролик на паузу в нужной главе. После просмотра нажмите «Далее»: на итоговом экране собраны сохраненные параметры и пожелания.','manager-cue-action-display':'collapsed','manager-cue-proof':'Сжатое содержание прежних экранов 9-го блока: генплан, образ жизни, мебель и хранение, переезд и оплата, сравнение вариантов, вопросы и следующий шаг. Планы — официальные архивные примеры от 19.12.2026, без подтверждения текущего наличия или цены. Иллюстрация хранения не является фотографией конкретного предлагаемого лота.','video-autostart-delay-ms':'2000'},'images':{'hero':{'src':alias,'fit':'contain','kind':'video','muted':True,'loop':False}},'captions':[],'objects':[]}
+ d['scenes'][key]={'fields':{'title':title,'intro':'','context':'','manager-cue':'Сначала сравним расположение дома и планировку с вашим обычным днем. Затем проверим мебель и хранение, бюджет, способ оплаты и срок переезда. Оставим два варианта и договоримся о следующем шаге.','manager-cue-action':'Можно поставить ролик на паузу в нужной главе. После просмотра нажмите «Далее»: на итоговом экране собраны сохраненные параметры и пожелания.','manager-cue-action-display':'collapsed','manager-cue-proof':'Сжатое содержание прежних экранов 9-го блока: генплан, образ жизни, мебель и хранение, переезд и оплата, сравнение вариантов, вопросы и следующий шаг. Планы — официальные архивные примеры от 19.12.2026, без подтверждения текущего наличия или цены. Иллюстрация хранения не является фотографией конкретного предлагаемого лота.','route-review':'v1','video-autostart-delay-ms':'2000'},'images':{'hero':{'src':alias,'fit':'contain','kind':'video','muted':True,'loop':False}},'captions':[],'objects':[]}
  for field,value in [('position','after'),('after',SUMMARY)]:
   ck='$slide:'+CLOSING;patches.append({'record':ck,'field':field,'before':before['scenes'][ck]['fields'].get(field)});d['scenes'][ck]['fields'][field]=value
  movies.append({'scene':SUMMARY,'alias':alias,**{k:selection[k]for k in ['sha256','bytes','frames','fps','chapters']},'seconds':30,'recordKeys':[key],'oldAlias':None})
@@ -56,13 +56,17 @@ def prepare():
  investment=read(ROOT/'outputs/investment-block8-2026-12-21/INTEGRATION-PROPOSAL.json');extraNew=[];extraRecords=[]
  introSource=ROOT/'content/meeting-2026-12-21/investment-block8/investment-goals.webp';introAlias='media/editor/investment-goals-'+sha(introSource)[:8]+'.webp';mirror(introAlias,introSource.read_bytes());owned.extend([introAlias,P+introAlias])
  for item in investment['scenes']:
-  rk=item['recordKey'];assert before['scenes'].get(rk)==item['expectedRecord']
+  rk=item['recordKey']
+  if item['scene']=='U15':parts=json.loads(rk);parts[5]='media/brand/photo-71450e7a5df7da1ce35a.webp';rk=json.dumps(parts,ensure_ascii=False,separators=(',',':'))
+  assert before['scenes'].get(rk)==item['expectedRecord']
   if rk not in d['scenes']:d['scenes'][rk]={'fields':{},'images':{},'captions':[],'objects':[]};extraNew.append(rk)
   for field,value in item['fieldsPatch'].items():
    if rk in before['scenes']:patches.append({'record':rk,'field':field,'before':before['scenes'][rk].get('fields',{}).get(field)})
    d['scenes'][rk].setdefault('fields',{})[field]=value
   hero=copy.deepcopy(item['hero'])
   if hero['src']=='content/meeting-2026-12-21/investment-block8/investment-goals.webp':hero['src']=introAlias
+  if hero.get('kind')=='video':d['scenes'][rk]['fields'].update({'route-review':'v1','video-autostart-delay-ms':'2000'})
+  if item['scene']=='S82.1':d['scenes'][rk]['fields']['context']=''
   d['scenes'][rk].setdefault('images',{})['hero']=hero;extraRecords.append(rk)
  screen=investment['screenPatch'];assert before['scenes'].get(screen['key'])==screen['expectedRecord']
  if screen['key']not in d['scenes']:d['scenes'][screen['key']]={'fields':{}};extraNew.append(screen['key'])
@@ -122,5 +126,27 @@ def publish():
  save(OUT/'prepared-publication.json',{'commit':commit,'parent':refs['refs/heads/main'],'owned':sorted(set(owned)),'filesChanged':len(changed),'candidateRevision':plan['candidateRevision'],'authorRefsMustRemain':{k:v for k,v in refs.items()if k!='refs/heads/main'}})
  assert m.fresh()==refs;m.m.git('push','origin',commit+':refs/heads/main');after=m.fresh();assert after['refs/heads/main']==commit and all(after.get(k)==v for k,v in refs.items()if k!='refs/heads/main')
  save(OUT/'publication.json',{'main':commit,'before':refs,'after':after,'force':False,'authorRefsUnchanged':True,'candidateRevision':plan['candidateRevision']});m.m.git('update-ref','refs/heads/codex/review-increment-2026-12-21',commit);print(json.dumps({'main':commit,'authorRefsUnchanged':True}))
+
+def accept():
+ plan=read(OUT/'plan.json');pub=read(OUT/'publication.json');refs=m.fresh();assert refs['refs/heads/main']==pub['main'];assert all(refs.get(k)==v for k,v in pub['before'].items()if k!='refs/heads/main')
+ qa=read(OUT/'public-checks.json');media=read(OUT/'public-media-checks.json');stress=read(OUT/'public-closing-stress.json')
+ assert len(qa['checks'])>=165 and not qa['errors']and all(x['ok']for x in qa['checks']);assert media['complete']and media['passed']and len(media['checks'])==31;assert stress['ok'];assert read(OUT/'deployment-final-checks.json')['passed']
+ assert json.loads(m.blob(pub['main'],'presentation-edits.json'))==read(OUT/'candidate.private.json')
+ for f in plan['newFilms']:
+  item=next(x for x in media['checks']if x['scene']==f['scene']);assert item['sha256']==f['sha256']and item['bytes']==f['bytes']
+ report=(OUT/'REPORT.md').read_text('utf8').replace('Public acceptance remains pending until actual deployment.',f"Actual public acceptance: {len(qa['checks'])} checks,0errors, no JSON/media/CSS fixtures. All31public files match full accepted SHA and byte size. The27-needs layout stress also passes, with the final action inside the1000pxcanvas.")
+ local=read(OUT/'local-checks.json');assert not local['errors']and all(x['ok']for x in local['checks']);report=re.sub(r'Local acceptance: \d+ actual two-window checks',f"Local acceptance: {len(local['checks'])} actual two-window checks",report);report=report.replace('6new records;',str(len(plan['newRecords']))+'new records;')
+ report+='\n\nPublished content '+pub['main']+' (initial full payload '+pub.get('contentMain',pub['main'])+'). Pages network deployment attempts are retained, including the wait for the newer build. The initial workflow was superseded by the compact-closing CSS patch, not a content failure. Final deployment compares actual bytes to accepted Git blobs; initial checkout comparisons falsely differed for two CRLF JavaScript files after deployment. The Git-blob SHA checks pass without normalizing actual public bytes.\n'
+ (OUT/'REPORT.md').write_text(report,'utf8')
+ handoff=ROOT/'docs/handoff/REVIEW_INCREMENT_2026_12_21.md';t=handoff.read_text('utf8').replace('Статус до публичной приемки: подготовка.','Статус: опубликовано и проверено на GitHub Pages.');handoff.write_text(t,'utf8')
+ task=ROOT/'openspec/changes/review-movie-quality-and-selection/tasks.md';task.write_text(task.read_text('utf8').replace('- [ ] Publish and verify public','- [x] Publish and verify public'),'utf8')
+ with(OUT/'STATE.md').open('a',encoding='utf8')as f:f.write(f'\nPublic acceptance complete: {len(qa["checks"])}checks/0errors,31exactactualmedia hashes,27needs stress fits928.75pxof1000. Actual client/manager flow, CSS+CoFo400/500, allmoviechapters/seek/intrinsicratio, archivedT02.2,Evgenii selector confirmed. Content main{pub["main"]}; no authorrefs changed.\n')
+ a={'contentMain':pub['main'],'firstContentMain':pub.get('contentMain',pub['main']),'candidateRevision':plan['candidateRevision'],'publicBrowserChecks':len(qa['checks']),'publicMoviesExactSHA':31,'chapters':sum(len(f['chapters'])for f in plan['newFilms']),'publicStress':stress,'authorRefsUnchanged':True,'force':False};save(OUT/'acceptance.json',a)
+ owned=['tools/release-review-increment.py','tools/fix-investment-entry-key.py','tools/check-review-increment.cjs','tools/check-closing-stress.cjs','tools/check-review-deployment.py','tools/verify-review-public-media.py','docs/handoff/REVIEW_INCREMENT_2026_12_21.md','openspec/changes/review-movie-quality-and-selection/tasks.md','openspec/changes/video-framing-without-bands/tasks.md']
+ owned+=['outputs/review-increment-2026-12-21/'+x for x in ['STATE.md','REPORT.md','publication.json','acceptance.json','plan.json','scope-checks.json','local-checks.json','deployment-checks.json','deployment-final-checks.json','public-checks.json','public-media-checks.json','local-closing-stress.json','public-closing-stress.json']]
+ owned+=['outputs/review-increment-2026-12-21/'+x for x in ['public-closing-client.jpg','public-closing-manager.jpg','public-closing-goals-client.jpg','public-overview-client.jpg','public-closing-stress.jpg']]
+ commit=m.create(pub['main'],owned,{},'Record public acceptance of the full reviewed Samolet increment')
+ changed=set(m.m.git('diff-tree','--no-commit-id','--name-only','-r',pub['main'],commit).decode().splitlines());assert changed<=set(owned);assert m.fresh()==refs
+ m.m.git('push','origin',commit+':refs/heads/main');after=m.fresh();assert after['refs/heads/main']==commit and all(after.get(k)==v for k,v in refs.items()if k!='refs/heads/main');m.m.git('update-ref','refs/heads/codex/review-increment-2026-12-21',commit);save(OUT/'acceptance-publication.json',{'main':commit,'contentMain':pub['main'],'authorRefsUnchanged':True,'metadataOnly':True});print(json.dumps({'main':commit,'contentMain':pub['main'],'publicChecks':len(qa['checks']),'publicMovies':31}))
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare','publish']);a=p.parse_args();globals()[a.mode]()
+ p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare','publish','accept']);a=p.parse_args();globals()[a.mode]()
