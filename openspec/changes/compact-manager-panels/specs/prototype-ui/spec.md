@@ -34,3 +34,11 @@ Native details and enhanced manager cards SHALL use matching chevrons in size, s
 - **WHEN** a native and enhanced panel are both open or both closed
 - **THEN** their chevrons have the same18pxgeometry and black1.7stroke
 - **AND** their header insets match
+
+### Requirement: Separate chapter tabs from the scrollbar
+The top navigation SHALL provide a clear gap between the selected-tab border and the horizontal scrollbar while retaining compact, readable tabs.
+
+#### Scenario: Scroll the chapter navigation
+- **WHEN** the manager scrolls at normal or enlarged display scale
+- **THEN** the selected-tab border does not touch the scrollbar
+- **AND** chapter labels and scroll buttons remain usable
