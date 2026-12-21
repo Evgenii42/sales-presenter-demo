@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "### Code Review: Manager UI Increment\n\n**Status:** Approved (with minor observations)\n**Scope:** Manager-only UI enhancement (collapsible panels & compact spacing).\n\n---\n\n#### 1. Blockers & Risk Assessment\n\n*   **Input Loss:** **Low Risk.** \n    *   The script uses `display: none !important` on children when collapsed. This removes elements from the layout flow but does not destroy the DOM nodes or clear their values. \n    *   The `toggle` event listener for `<details>` elements correctly checks `!document.body.classList.contains('editor-on')` before calling `store()`, preventing state desync during editing.\n*   **Scope / Data Mutation:** **No Risk.**\n    *   The script is strictly read-only regarding the application state. It uses `WeakSet` for tracking initialized elements and `localStorage` only for UI preference (`samolet.manager.panels.v1`).\n    *   It does not touch `authored1200x1000canvas` or any `customerdata`.\n*   **Keyboard Accessibility:** **Medium Risk (Improvement suggested).**\n    *   The `manager-collapse-label` is a `<p>` tag. While it has a `click` listener, it is not natively focusable. \n    *   *Observation:* Users navigating via keyboard will only hit the `<button>` (the toggle). Since the toggle's `aria-label` is updated dynamically, it is accessible, but the label itself is \"dead\" to keyboard users.\n*   **Title Collision:** **Low Risk.**\n    *   The `title()` function has a robust fallback chain: `names[id]` $\\rightarrow$ `h2/h3/legend/summary` $\\rightarrow$ `aria-label` $\\rightarrow$ `\"Параметры\"`. This prevents empty headers.\n*   **Client Leakage:** **No Risk.**\n    *   The script exits immediately if `document.body.dataset.role !== 'manager'`.\n    *   The CSS uses `body[data-role=client]` selectors to ensure client-side views remain unaffected by manager-specific styles.\n\n#### 2. Logic & Implementation\n\n*   **MutationObserver:** The use of `scan()` inside a `MutationObserver` is necessary because manager panels may be injected dynamically. Using a `WeakSet` (`initialized`) is an excellent way to prevent infinite loops and redundant processing during re-scans.\n*   **CSS Specificity:** The use of `!important` on `display: none` for collapsed children is appropriate here to override any existing layout-heavy styles (like `flex` or `grid`) that might otherwise prevent the element from truly disappearing.\n*   **Compact Spacing:** The CSS changes effectively target `padding`, `gap`, and `margin` across the `tools-fields` and various card types without touching the coordinate-sensitive canvas elements.\n\n#### 3. Technical Observations\n\n*   **Performance:** The `scan()` function uses `[...host.children].entries()`. For a standard manager UI, this is negligible, but it is efficient enough for the intended use case.\n*   **Error Handling:** The `try...catch` around `localStorage` is good practice to handle `QuotaExceededError` or disabled cookies.\n*   **Edge Case:** If a user collapses a `<details>` element, the `toggle` event is used. If they collapse a `div`, the `click` event is used. The logic handles both via the `if(card.matches('details'))` branch.\n\n#### 4. Summary of Changes\n| Feature | Implementation | Impact |\n| :--- | :--- | :--- |\n| **Collapsibility** | `details` (native) & `div/section` (custom) | High (UI density) |\n| **Persistence** | `localStorage` (Manager-only key) | High (UX) |\n| **Compactness** | Reduced padding/gaps in `SharedCSS` | Medium (Visual) |\n| **Editor Mode** | `display: none` on labels/toggles | High (Prevents UI clutter during editing) |\n\n**Verdict:** The implementation is safe, follows the \"manager-only\" constraint, and correctly avoids mutating the core authored content or client-side view."
+      }
+    }
+  ],
+  "created": 1797850800,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 927,
+    "prompt_tokens": 1776,
+    "total_tokens": 2703,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-AvC0bG76LJk0LVjPaT8q3D0yf5bgfDrK",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1776,
+    "prompt_ms": 8820.34,
+    "prompt_per_token_ms": 4.9664076576576575,
+    "prompt_per_second": 201.35278231904894,
+    "predicted_n": 927,
+    "predicted_ms": 83933.387,
+    "predicted_per_token_ms": 90.64080669546436,
+    "predicted_per_second": 11.032558474019403
+  }
+}

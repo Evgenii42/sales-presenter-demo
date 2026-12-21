@@ -1,0 +1,6 @@
+- [x] Record user priority and keep movie/pop-up work separate.
+- [x] Measure baseline across42scenes and two desktop viewports.
+- [x] Implement compact chrome and manager-only disclosures.
+- [ ] Complete first Gemma review and actual disclosure/state checks.
+- [ ] Verify all stages locally and publish with author/media guards.
+- [ ] Verify actual public layout and provide shareable main link.
