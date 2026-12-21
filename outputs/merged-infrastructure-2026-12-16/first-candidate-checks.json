@@ -1,0 +1,16 @@
+{
+  "live": false,
+  "checks": [
+    {
+      "name": "Four authored priorities",
+      "ok": true
+    },
+    {
+      "name": "Selection retains the authored entry 1",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "page.waitForFunction: Timeout 12000ms exceeded."
+  ]
+}

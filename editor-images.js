@@ -110,7 +110,7 @@
       const result=validate({src:`media/editor/${crypto.randomUUID()}.${ext}`,fit:'cover',dataUrl});await saveAsset(result.src,dataUrl);return result;
     }finally{bitmap.close();}
   }
-  async function publish(doc,cache,apiBase,headers,onProgress){
+  async function publish(doc,cache,apiBase,headers,onProgress,ref='main',request=fetch){
     const pending=new Map();
     for(const scene of Object.values(doc.scenes))for(const image of Object.values(scene.images||{}))if(cache.has(image.src))pending.set(image.src,cache.get(image.src));
     let index=0;
@@ -121,11 +121,11 @@
       onProgress(`Сохраняем медиа ${++index} из ${pending.size}…`);
       const url=`${apiBase}/${src.split('/').map(encodeURIComponent).join('/')}`;
       const sha=await blobSha(parsed.bytes),matches=file=>file.sha===sha||typeof file.content==='string'&&file.content.replace(/\s/g,'')===parsed.base64;
-      const existing=await fetch(url+'?ref=main',{headers,cache:'no-store'});
+      const existing=await request(url+'?ref='+encodeURIComponent(ref),{headers,cache:'no-store'});
       if(existing.ok){const file=await existing.json();if(!matches(file))throw Error('В GitHub уже есть другой файл с этим именем. Загрузите медиа заново.');continue;}
       if(existing.status!==404)throw Error(`GitHub: ${existing.status}. Не удалось проверить файл медиа.`);
-      const response=await fetch(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Add presentation media',content:parsed.base64,branch:'main'})});
-      if(response.status===422||response.status===409){const retry=await fetch(url+'?ref=main',{headers,cache:'no-store'});if(retry.ok){const file=await retry.json();if(matches(file))continue;}}
+      const response=await request(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Add presentation media',content:parsed.base64,branch:ref})});
+      if(response.status===422||response.status===409){const retry=await request(url+'?ref='+encodeURIComponent(ref),{headers,cache:'no-store'});if(retry.ok){const file=await retry.json();if(matches(file))continue;}}
       if(!response.ok)throw Error(`GitHub: ${response.status}. Медиа не опубликовано. Общий JSON не изменен; уже загруженные файлы можно использовать при повторе.`);
     }
     return pending.size;
@@ -146,13 +146,14 @@
   function forStorage(assets){const small={};let budget=500000;for(const[src,data]of Object.entries(assets)){saveAsset(src,data).catch(error=>document.dispatchEvent(new CustomEvent('presenter:media-error',{detail:error.message})));if(data.length<250000&&data.length<=budget){small[src]=data;budget-=data.length;}}return small;}
   async function hydrate(doc,cache){const paths=new Set(Object.values(doc.scenes||{}).flatMap(scene=>Object.values(scene.images||{}).map(image=>image.src)));for(const src of paths)if(!cache.has(src)&&/^media\/editor\//.test(src)){try{const data=await PresenterMediaStore.get(src);if(data){validate({src,dataUrl:data});cache.set(src,data);stored.set(src,data);}}catch{}}}
   async function storeAll(cache){for(const[src,data]of cache)await saveAsset(src,data);}
-  function apply(target,image,cache){
+  function apply(target,image,cache,sourceRef){
     const video=image?.kind==='video'||/\.webm$/i.test(image?.src||''),tag=video?'VIDEO':target.node.dataset.editorOriginalTag||'IMG';let media=target.node;
     if(media.tagName!==tag){const next=document.createElement(tag.toLowerCase());for(const attribute of media.attributes)if(!['src','controls','playsinline','preload','muted','loop','data-editor-fallback-bound'].includes(attribute.name))next.setAttribute(attribute.name,attribute.value);if(media.tagName==='VIDEO')media.pause();media.replaceWith(next);media=next;}
-    const key=image?.src||media.dataset.editorOriginalSrc,src=image?(cache.get(key)||remoteSources.get(key)||key):key;
+    const mediaRef=sourceRef||PresenterWorkspace.mediaRef||PresenterWorkspace.ref,key=image?.src||media.dataset.editorOriginalSrc,branchSrc=image&&/^media\/editor\//.test(key)&&mediaRef!=='main'?'https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+mediaRef+'/'+key:null,src=image?(cache.get(key)||branchSrc||remoteSources.get(key)||key):key;
     media.dataset.editorImageTarget=target.id;if(image)media.dataset.editorMediaSrc=key;else delete media.dataset.editorMediaSrc;
-    if(video){media.controls=true;media.playsInline=true;media.preload='metadata';media.muted=image.muted!==false;media.loop=image.loop===true;media.setAttribute('aria-label','Видео презентации');}
-    if(!media.dataset.editorFallbackBound){media.dataset.editorFallbackBound='true';media.addEventListener('error',event=>{const path=media.dataset.editorMediaSrc;if(path&&/^media\/editor\/[a-f0-9-]{36}\.(?:webm|webp|png|jpg)$/i.test(path)&&!remoteSources.has(path)){const url='https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/'+path;remoteSources.set(path,url);media.src=url;event.stopImmediatePropagation();}});}
+    if(video){media.controls=false;media.disablePictureInPicture=true;media.playsInline=true;media.preload='metadata';media.muted=image.muted!==false;media.loop=image.loop===true;media.setAttribute('aria-label','Видео презентации');}
+    media.dataset.editorMediaRef=mediaRef;
+    if(!media.dataset.editorFallbackBound){media.dataset.editorFallbackBound='true';media.addEventListener('error',event=>{const path=media.dataset.editorMediaSrc;if(path&&/^media\/editor\/[a-f0-9-]{36}\.(?:webm|webp|png|jpg)$/i.test(path)&&!remoteSources.has(path)){const url='https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+(media.dataset.editorMediaRef||PresenterWorkspace.ref||'main')+'/'+path;remoteSources.set(path,url);media.src=url;event.stopImmediatePropagation();}});}
     if(media.getAttribute('src')!==src)media.setAttribute('src',src);media.style.objectFit=image?.fit||media.dataset.editorOriginalFit;return media;
   }
   async function blobSha(bytes){const prefix=new TextEncoder().encode('blob '+bytes.length+'\0'),all=new Uint8Array(prefix.length+bytes.length);all.set(prefix);all.set(bytes,prefix.length);return [...new Uint8Array(await crypto.subtle.digest('SHA-1',all))].map(x=>x.toString(16).padStart(2,'0')).join('');}

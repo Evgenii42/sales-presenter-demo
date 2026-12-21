@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "1. **Несоответствие визуального ряда в ролике «Pet»**: во втором кадре (`train`) используется иллюстративное фото (`environment-dog-training.webp`), а не реальное фото объекта, что нарушает принцип использования только реальных фото проекта.\n\n2. **Логическая ошибка в ролике «Weekend»**: в первом кадре (`mall`) указан адрес «Чечерский проезд, 51», однако в тексте (cue) и контексте ролика акцент сделан на «Бутово Молл». Необходимо убедиться, что адрес в деталях соответствует фактическому расположению ТЦ, чтобы не вводить клиента в заблуждение относительно пешей доступности."
+      }
+    }
+  ],
+  "created": 1797642609,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 148,
+    "prompt_tokens": 1810,
+    "total_tokens": 1958,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-FtsyKhbyZkbxAStxzczKD5DRpO3OA9xG",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1810,
+    "prompt_ms": 12003.057,
+    "prompt_per_token_ms": 6.6315232044198895,
+    "prompt_per_second": 150.7949183278893,
+    "predicted_n": 148,
+    "predicted_ms": 21075.542,
+    "predicted_per_token_ms": 143.37103401360545,
+    "predicted_per_second": 6.97490958951376
+  }
+}

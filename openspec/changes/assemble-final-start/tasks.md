@@ -1,0 +1,3 @@
+- [x] Prepare exact P01 field assembly.
+- [x] Local Gemma review and visual verification.
+- [x] Publish and verify final.

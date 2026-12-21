@@ -1,0 +1,94 @@
+{
+  "base": "http://127.0.0.1:1315/",
+  "checks": [
+    {
+      "name": "Correct r08 source in manager",
+      "ok": true
+    },
+    {
+      "name": "Correct r08 source in client",
+      "ok": true
+    },
+    {
+      "name": "Both windows show exact 29.88-second duration",
+      "ok": true
+    },
+    {
+      "name": "Normal automatic playback works",
+      "ok": true
+    },
+    {
+      "name": "Thirteen new chapters shown to manager",
+      "ok": true
+    },
+    {
+      "name": "Source defaults contain all exact timestamps",
+      "ok": true
+    },
+    {
+      "name": "Client has no controls or chapter navigation",
+      "ok": true
+    },
+    {
+      "name": "Exact chapter 1.6 reaches paused client",
+      "ok": true
+    },
+    {
+      "name": "Exact chapter 16.32 reaches paused client",
+      "ok": true
+    },
+    {
+      "name": "Exact chapter 27.4 reaches paused client",
+      "ok": true
+    },
+    {
+      "name": "Speed remains manager-controlled",
+      "ok": true
+    },
+    {
+      "name": "Preview URL preserves repository subpath",
+      "ok": true
+    },
+    {
+      "name": "Standalone story plays supplied source",
+      "ok": true
+    },
+    {
+      "name": "Standalone story reaches end",
+      "ok": true
+    },
+    {
+      "name": "Selected seven authored story links retained",
+      "ok": true
+    },
+    {
+      "name": "Story scene link works",
+      "ok": true
+    },
+    {
+      "name": "Gallery supports notes for r08",
+      "ok": true
+    },
+    {
+      "name": "r07 remains directly available for comparison",
+      "ok": true
+    },
+    {
+      "name": "Comparison reveals the unchanged r07 card",
+      "ok": true
+    },
+    {
+      "name": "All earlier latest deliveries remain",
+      "ok": true
+    },
+    {
+      "name": "Old inventory remains",
+      "ok": true
+    },
+    {
+      "name": "No browser errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

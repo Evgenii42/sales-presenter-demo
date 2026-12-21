@@ -1,0 +1,6 @@
+- [x] Freeze refs and read feedback.
+- [x] Complete first local Gemma review and address findings.
+- [x] Prepare thin network, station dots and native paths.
+- [x] Render, decode and inspect motion samples.
+- [x] Verify exact scope and publish.
+- [x] Verify live Pages manager/client and record evidence.

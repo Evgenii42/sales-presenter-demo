@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "name": "Native family film has six meaningful chapters",
+      "ok": true
+    },
+    {
+      "name": "Timeline has five internal division marks",
+      "ok": true
+    },
+    {
+      "name": "Client has no chapter module or controls",
+      "ok": true
+    },
+    {
+      "name": "Chapter click seeks both paused windows",
+      "ok": true
+    },
+    {
+      "name": "Active chapter is highlighted",
+      "ok": true
+    },
+    {
+      "name": "Keyboard chapter activation works",
+      "ok": true
+    },
+    {
+      "name": "A chapter jump keeps playback running in both windows",
+      "ok": true
+    },
+    {
+      "name": "Invalid times stay in dialog with an explanation",
+      "ok": true
+    },
+    {
+      "name": "Author can restore chapters from the source plan",
+      "ok": true
+    },
+    {
+      "name": "Author can replace chapters without a rebuild",
+      "ok": true
+    },
+    {
+      "name": "Chapter edit is in the normal publishable document draft",
+      "ok": true
+    },
+    {
+      "name": "Chapter edit survives reloading",
+      "ok": true
+    },
+    {
+      "name": "Another film receives its own chapters without leaking the prior override",
+      "ok": true
+    },
+    {
+      "name": "Summary exactly once after selected stories 15",
+      "ok": true
+    },
+    {
+      "name": "Restored summary text is applied to the actual frame",
+      "ok": true
+    },
+    {
+      "name": "Summary does not ask the same choices again",
+      "ok": true
+    },
+    {
+      "name": "Summary shares identical customer title",
+      "ok": true
+    },
+    {
+      "name": "Back from summary returns to the last selected film",
+      "ok": true
+    },
+    {
+      "name": "Summary leads to linear architecture after all four stories",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

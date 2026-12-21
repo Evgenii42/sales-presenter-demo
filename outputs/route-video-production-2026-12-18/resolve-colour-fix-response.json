@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject()\nassert p.GetName()=='Samolet Routes additions 2026-12-18' and not p.IsRenderingInProgress()\nchanged=[]\nfor item in p.GetMediaPool().GetRootFolder().GetClipList():\n    props=item.GetClipProperty()\n    if props.get('Video Codec')=='Animation':\n        path=props.get('File Path','').replace('\\\\','/')\n        assert '/route-additions/layers/' in path\n        assert item.SetClipProperty('Data Level','Full'),path\n        assert item.GetClipProperty('Data Level')=='Full'\n        changed.append(path)\nline=next(p.GetTimelineByIndex(i) for i in range(1,6) if p.GetTimelineByIndex(i).GetName()=='06 General practical routes')\nassert p.SetCurrentTimeline(line)\nassert line.SetCurrentTimecode('00:00:57:00')\nassert p.ExportCurrentFrameAsStill('C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-video-production-2026-12-18/native-full-range-check.png')\nassert resolve.GetProjectManager().SaveProject()\nresult={'fullRangeSources':len(changed),'still':'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-video-production-2026-12-18/native-full-range-check.png'}\n",
+          "timeout": 20
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"error\": \"Traceback (most recent call last):\\n  File \\\"<script>\\\", line 15, in <module>\\n    assert p.ExportCurrentFrameAsStill('C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-video-production-2026-12-18/native-full-range-check.png')\\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\nAssertionError\\n\"}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

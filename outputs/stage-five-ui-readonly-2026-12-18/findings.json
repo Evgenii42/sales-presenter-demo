@@ -1,0 +1,132 @@
+{
+  "revision": "67297d10-0060-44c5-8b54-9e004eca8d63",
+  "base": "http://127.0.0.1:1342/",
+  "fixture": false,
+  "documentUnchanged": true,
+  "screens": 17,
+  "childrenNextJourney": "12active screens thenU07R;real buttons;noeditmode",
+  "findings": [
+    {
+      "priority": "P1",
+      "id": "visible_legacy_cues",
+      "scenes": [
+        "C-f9506daf-e28b-57df-9c15-0d336f3ba34a",
+        "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184"
+      ],
+      "finding": "Actual manager displays old exacttime/distance and oldsegment speech above the newly rewritten blue action. Sports says XFit in10minutes; health says polyclinicMMKC4.1km viaecotrail. Their BZ/new action calls for checking concrete address, so visible speech contradicts the revised caution.",
+      "suggestion": "Preserve original cue in existing archive fields; use current combined manager text in blue action and suppress stale duplicate speech.",
+      "proof": [
+        "C-f9506daf-e28b-57df-9c15-0d336f3ba34a-manager.jpg",
+        "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184-manager.jpg"
+      ]
+    },
+    {
+      "priority": "P2",
+      "id": "health_intro_wrong_visual",
+      "scenes": [
+        "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184"
+      ],
+      "finding": "Client sees a bedroom/unmade bed under Health and everyday tasks. It supplies no visible link to the project pharmacy/medical services; this is the live hero overridebda4e3..., not a missing image.",
+      "suggestion": "Choose an existing real project/services asset with a relevant life task; retain the current header meaning.",
+      "proof": [
+        "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184-client.jpg",
+        "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184-manager.jpg"
+      ]
+    },
+    {
+      "priority": "P2",
+      "id": "empty_blue_action",
+      "scenes": [
+        "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d",
+        "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb"
+      ],
+      "finding": "Both active children-chain custom screens have empty manager-cue-action. Actual sequential buttons reproduce the gap; their speech remains only in the plain upper manager block. These screens also render generic stage5context/needs instead of the selectedstorycard visible on neighboring E01screens.",
+      "suggestion": "Bring useful existing speech into the blue manager action, preserving manual text in archive. Review branchcontext classification if consistent selectedstorycard is required.",
+      "proof": [
+        "sequential-C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d-manager.jpg",
+        "sequential-C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb-manager.jpg",
+        "sequential-children.json"
+      ]
+    },
+    {
+      "priority": "P2",
+      "id": "outside_sport_uses_project_courts",
+      "scenes": [
+        "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb"
+      ],
+      "finding": "Sport in the surrounding area shows projectcourts/schoolphoto. The visible managerBZ explicitly says the photo does not show a found externalclub. The client cannot see that distinction.",
+      "suggestion": "Use a verified externalfacility illustration or phrase the visual as a project-based lead into checking surrounding options.",
+      "proof": [
+        "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb-client.jpg",
+        "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb-manager.jpg"
+      ]
+    },
+    {
+      "priority": "P3",
+      "id": "long_children_chain",
+      "scenes": [
+        "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65",
+        "E01.3",
+        "E01.1",
+        "E01.4",
+        "C-4e28ec96-567a-4999-a830-e39d87927cce",
+        "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d",
+        "E01.5",
+        "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb",
+        "E01.6",
+        "C-8db79db0-270e-424c-beaf-d1e64ae5c145",
+        "E01.10",
+        "E01.11"
+      ],
+      "finding": "Children branch contains12active screens and then U07R, including9static pages after the twoNikita movies, then separate pharmacy/clinic cards. Other three branches have3active screens each. SequentialNext reached all12 and U07R without a deadend.",
+      "suggestion": "Review which static childdetails remain in the main narrative versus optional extras; the pharmacy/clinic tail also overlaps the dedicated health branch. Preserve all original records if navigation is shortened.",
+      "proof": [
+        "sequential-children.json"
+      ]
+    },
+    {
+      "priority": "PASS",
+      "id": "fallback_E014_valid",
+      "scenes": [
+        "E01.4"
+      ],
+      "finding": "Empty images.hero override falls back successfully to media/infrastructure-clubs.webp1672px. Actual client and manager show mother/childcreativeactivity with all3pills. No blankimage.",
+      "suggestion": "An explicit hero may make ownership clearer, but no replacement is required to fix an actual blank.",
+      "proof": [
+        "E01.4-client.jpg",
+        "E01.4-manager.jpg"
+      ]
+    },
+    {
+      "priority": "PASS",
+      "id": "no_blank_or_errors",
+      "scenes": [
+        "U07",
+        "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65",
+        "E01.3",
+        "E01.1",
+        "E01.4",
+        "C-4e28ec96-567a-4999-a830-e39d87927cce",
+        "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d",
+        "E01.5",
+        "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb",
+        "E01.6",
+        "C-8db79db0-270e-424c-beaf-d1e64ae5c145",
+        "E01.10",
+        "E01.11",
+        "C-f9506daf-e28b-57df-9c15-0d336f3ba34a",
+        "C-714bba27-6e70-51c0-9ee5-5127d06ad08a",
+        "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184",
+        "U07R"
+      ],
+      "finding": "17distinctscreens captured in manager/client on actual1342currentrevision, no fixture. Images loaded with positive naturaldimensions; twoNikita movies readyState4,1280x720,17.6/20.5seconds,noMediaError, no stale photo pills on those videos. No pageerrors or HTTP400+. U07 and U07R have complete nonblank imagery/copy. DocumentSHA unchanged.",
+      "proof": [
+        "actual-ui-audit.json",
+        "U07-client.jpg",
+        "U07R-client.jpg",
+        "E01.3-client.jpg",
+        "E01.1-client.jpg"
+      ]
+    }
+  ]
+}

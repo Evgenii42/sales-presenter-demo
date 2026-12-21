@@ -348,6 +348,18 @@ const brandContent = {
       "points": null,
       "presentation": "narrative"
     },
+    "B07C": {
+      "title": "Что скрывается за фасадом",
+      "context": "У дома есть несущая конструкция, наружные стены и фасадная отделка. Вместе они формируют пространство, в котором вы будете жить. Разберем устройство вашего корпуса и свяжем его с планировкой, ремонтом и повседневным комфортом.",
+      "captions": [
+        "Конструкция дома",
+        "Наружные стены",
+        "Отделка фасада"
+      ],
+      "artwork": "brand-2fb0e3924b0fdd9e0a9c",
+      "points": null,
+      "presentation": "narrative"
+    },
     "T01.1": {
       "title": "Остановку можно выбрать под свой маршрут",
       "context": "Рядом с кварталом есть автобусные остановки. Посмотрим, от какой удобнее ехать в нужную вам сторону, и как пройти к ней от выбранного дома.",
@@ -3643,6 +3655,13 @@ const brandContent = {
     "B06",
     "B06R",
     "B07",
+    "B07C",
+    "S76.2",
+    "S73.1",
+    "S74.1",
+    "S71.1",
+    "S72.1",
+    "S75.1",
     "U08",
     "U15",
     "U15R",
@@ -3719,6 +3738,13 @@ const brandContent = {
     "B06": 1,
     "B06R": 1,
     "B07": 1,
+    "B07C": 1,
+    "S76.2": 1,
+    "S73.1": 1,
+    "S74.1": 1,
+    "S71.1": 1,
+    "S72.1": 1,
+    "S75.1": 1,
     "U08": 1,
     "U15": 2,
     "U15R": 2,
@@ -3895,70 +3921,46 @@ const brandContent = {
       "stage": 7,
       "entry": "B07",
       "merge": "U08",
-      "choices": [
-        {
-          "index": 1,
-          "branch": "S71",
-          "title": "Шумоизоляция",
-          "first": "S71.1",
-          "topic": "experience-S71"
-        },
-        {
-          "index": 2,
-          "branch": "S72",
-          "title": "Коммунальные платежи",
-          "first": "S72.1",
-          "topic": "experience-S72"
-        },
-        {
-          "index": 3,
-          "branch": "S73",
-          "title": "Параметры квартиры",
-          "first": "S73.1",
-          "topic": "experience-S73"
-        },
-        {
-          "index": 4,
-          "branch": "S74",
-          "title": "Инженерные системы",
-          "first": "S74.1",
-          "topic": "experience-S74"
-        },
-        {
-          "index": 5,
-          "branch": "S75",
-          "title": "Лифты",
-          "first": "S75.1",
-          "topic": "experience-S75"
-        },
-        {
-          "index": 6,
-          "branch": "S76",
-          "title": "Эстетика",
-          "first": "S76.1",
-          "topic": "experience-S76"
-        }
-      ],
+      "choices": [],
       "legacyBranches": [
         "H01",
-        "H02"
+        "H02",
+        "S71",
+        "S72",
+        "S73",
+        "S74",
+        "S75",
+        "S76"
       ],
       "scenes": [
         "B07",
-        "U08",
-        "S71.1",
-        "S71.2",
-        "S72.1",
-        "S72.2",
+        "B07C",
+        "S76.2",
         "S73.1",
-        "S73.2",
         "S74.1",
-        "S74.2",
+        "S71.1",
+        "S72.1",
         "S75.1",
+        "U08",
+        "S71.2",
+        "S72.2",
+        "S73.2",
+        "S74.2",
         "S75.2",
         "S76.1",
-        "S76.2",
         "S76.3"
+      ],
+      "presentation": "linear",
+      "linearOrder": [
+        "B07",
+        "B07C",
+        "S76.2",
+        "S73.1",
+        "S74.1",
+        "S71.1",
+        "S72.1",
+        "S75.1",
+        "U08"
       ]
     },
     "8": {
@@ -4222,6 +4224,13 @@ const brandContent = {
       "entry": "B07",
       "scenes": [
         "B07",
+        "B07C",
+        "S76.2",
+        "S73.1",
+        "S74.1",
+        "S71.1",
+        "S72.1",
+        "S75.1",
         "U08"
       ],
       "optional": false,
@@ -4322,7 +4331,11 @@ if (brandContent.infrastructure) visualContexts.U07 = brandContent.infrastructur
 function sourceStoryExperience(id) {return Object.values(brandContent.experiences||{}).find(config=>config.scenes.includes(id));}
 for (const config of Object.values(brandContent.experiences||{})) if(config.choices.length) visualContexts[config.entry]=config.choices.map(choice=>({control:choice.title,topic:choice.topic,branch:choice.branch,step:1,points:null}));
 for (const [branch, gate] of Object.entries(brandContent.branchGates)) {
-  for (let step = 1; step <= brandContent.branchLengths[branch]; step++) publicStory.scenes[`${branch}.${step}`].gate = gate;
+  for (let step = 1; step <= brandContent.branchLengths[branch]; step++) {
+    const id=`${branch}.${step}`;
+    if(brandContent.main.includes(id)) delete publicStory.scenes[id].gate;
+    else publicStory.scenes[id].gate = gate;
+  }
 }
 for (const [id,frame] of Object.entries(brandContent.scenes)) if(frame.gallery) visualContexts[id]=frame.gallery.map(item=>({title:frame.title,context:frame.context,...item,step:1,points:null,gallery:true}));
 function brandFrameFor(id, original, profile = "") {

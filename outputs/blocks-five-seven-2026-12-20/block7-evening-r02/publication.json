@@ -1,0 +1,64 @@
+{
+  "main": "73d1112df4dbde68a00e5f554e1458011384475e",
+  "author": "581e8d58083429f01c539b93d440b3180d33c39d",
+  "atomic": true,
+  "force": false,
+  "refsBefore": {
+    "refs/heads/codex/edit/editor-1": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/editor-2": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/evgeniiz": "51c5805eff5c9b04ead761dff9f6b2b9e0491783",
+    "refs/heads/codex/edit/marial": "2fb36e1e19ad34679999e50512efe25d23873c4f",
+    "refs/heads/codex/edit/nikitas": "267134b78e5796a182c2cbd197078ef882114536",
+    "refs/heads/codex/edit/zhanna": "2b96ea5056fd4af401ec4d11e9f50d07bd67a760",
+    "refs/heads/main": "8e4723e0c6d20b3409716cb7dddc252d1ba75fae"
+  },
+  "refsAfter": {
+    "refs/heads/codex/edit/editor-1": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/editor-2": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/evgeniiz": "581e8d58083429f01c539b93d440b3180d33c39d",
+    "refs/heads/codex/edit/marial": "3d11c8025532a8889fe0bd30ebf663632f46f45c",
+    "refs/heads/codex/edit/nikitas": "d0500ea7316b4cb7a6de94061f1df9581a548f06",
+    "refs/heads/codex/edit/zhanna": "0ffcd47afdd3c993faf559895480bf19fbd85bcf",
+    "refs/heads/main": "73d1112df4dbde68a00e5f554e1458011384475e"
+  },
+  "contentReleaseOtherAuthorsUnchanged": true,
+  "otherAuthorContentExact": true,
+  "runtimeSync": [
+    {
+      "workspace": "nikitas",
+      "before": "267134b78e5796a182c2cbd197078ef882114536",
+      "after": "d0500ea7316b4cb7a6de94061f1df9581a548f06",
+      "changed": [
+        "editor.js",
+        "index.html",
+        "outputs/eco-bunino-hugo/static/editor.js",
+        "outputs/eco-bunino-hugo/static/index.html"
+      ],
+      "allAuthorContentMediaAndGraphsExact": true
+    },
+    {
+      "workspace": "marial",
+      "before": "2fb36e1e19ad34679999e50512efe25d23873c4f",
+      "after": "3d11c8025532a8889fe0bd30ebf663632f46f45c",
+      "changed": [
+        "editor.js",
+        "index.html",
+        "outputs/eco-bunino-hugo/static/editor.js",
+        "outputs/eco-bunino-hugo/static/index.html"
+      ],
+      "allAuthorContentMediaAndGraphsExact": true
+    },
+    {
+      "workspace": "zhanna",
+      "before": "2b96ea5056fd4af401ec4d11e9f50d07bd67a760",
+      "after": "0ffcd47afdd3c993faf559895480bf19fbd85bcf",
+      "changed": [
+        "editor.js",
+        "index.html",
+        "outputs/eco-bunino-hugo/static/editor.js",
+        "outputs/eco-bunino-hugo/static/index.html"
+      ],
+      "allAuthorContentMediaAndGraphsExact": true
+    }
+  ]
+}

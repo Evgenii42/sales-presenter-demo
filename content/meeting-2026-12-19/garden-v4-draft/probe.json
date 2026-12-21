@@ -1,0 +1,190 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "vp9",
+      "codec_long_name": "Google VP9",
+      "profile": "Profile 0",
+      "codec_type": "video",
+      "codec_tag_string": "[0][0][0][0]",
+      "codec_tag": "0x0000",
+      "mime_codec_string": "vp09.00.40.08",
+      "width": 1920,
+      "height": 1080,
+      "coded_width": 1920,
+      "coded_height": 1080,
+      "has_b_frames": 0,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "16:9",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "25/1",
+      "time_base": "1/1000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "nb_read_frames": "699",
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "ENCODER": "Lavc63.24.100 libvpx-vp9",
+        "HANDLER_NAME": "VideoHandler",
+        "TIMECODE": "00:00:00:00",
+        "DURATION": "00:00:27.960000000"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "time_base": "1/1000000000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 2240000000,
+      "end_time": "2.240000",
+      "tags": {
+        "title": "Маша замечает площадку"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/1000000000",
+      "start": 2240000000,
+      "start_time": "2.240000",
+      "end": 4840000000,
+      "end_time": "4.840000",
+      "tags": {
+        "title": "До садика — 5 минут пешком"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/1000000000",
+      "start": 4840000000,
+      "start_time": "4.840000",
+      "end": 7120000000,
+      "end_time": "7.120000",
+      "tags": {
+        "title": "А если я сяду одна?"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/1000000000",
+      "start": 7120000000,
+      "start_time": "7.120000",
+      "end": 9240000000,
+      "end_time": "9.240000",
+      "tags": {
+        "title": "Садись напротив!"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/1000000000",
+      "start": 9240000000,
+      "start_time": "9.240000",
+      "end": 11400000000,
+      "end_time": "11.400000",
+      "tags": {
+        "title": "Теперь я наверху!"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/1000000000",
+      "start": 11400000000,
+      "start_time": "11.400000",
+      "end": 13680000000,
+      "end_time": "13.680000",
+      "tags": {
+        "title": "Завтра ещё покачаемся?"
+      }
+    },
+    {
+      "id": 7,
+      "time_base": "1/1000000000",
+      "start": 13680000000,
+      "start_time": "13.680000",
+      "end": 16560000000,
+      "end_time": "16.560000",
+      "tags": {
+        "title": "В «Эко Бунино» открыты 3 детских сада"
+      }
+    },
+    {
+      "id": 8,
+      "time_base": "1/1000000000",
+      "start": 16560000000,
+      "start_time": "16.560000",
+      "end": 19600000000,
+      "end_time": "19.600000",
+      "tags": {
+        "title": "В саду есть скалодром и музыкальный зал"
+      }
+    },
+    {
+      "id": 9,
+      "time_base": "1/1000000000",
+      "start": 19600000000,
+      "start_time": "19.600000",
+      "end": 24880000000,
+      "end_time": "24.880000",
+      "tags": {
+        "title": "4 сада на 800 мест. Три открыты, сдача четвёртого в 2029 году"
+      }
+    },
+    {
+      "id": 10,
+      "time_base": "1/1000000000",
+      "start": 24880000000,
+      "start_time": "24.880000",
+      "end": 27960000000,
+      "end_time": "27.960000",
+      "tags": {
+        "title": "Как идти от выбранного дома?"
+      }
+    }
+  ],
+  "format": {
+    "filename": "outputs\\children\\garden-v4\\garden.webm",
+    "nb_streams": 1,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "matroska,webm",
+    "format_long_name": "Matroska / WebM",
+    "start_time": "0.000000",
+    "duration": "27.960000",
+    "size": "6500507",
+    "bit_rate": "1859944",
+    "probe_score": 100,
+    "tags": {
+      "ENCODER": "Lavf63.16.100"
+    }
+  }
+}

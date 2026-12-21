@@ -1,0 +1,14 @@
+{
+  "model": "gemma4-local-review",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Независимо перескажи, что увидит зритель по этой покадровой проекции технического ролика. Сначала опиши 3главные причинные связи (не намерение автора). Затем найди конкретные ошибки физического смысла/неподтвержденные обещания/неясные смены воздушного и ударного шума. Не утверждай, что видел видео. Если изтекста что-то не доказано, явно скажи.\n\n0–3.8s · Тишина складывается из деталей\nLarge two-room cross section with wall/floor/junction and small neutral speaker/footprint icons; three functional labels illuminate in succession. No characters.\nРазговор, шаги и отдых — разные сценарии одного дома.\n\n3.8–6.4s · Стена, пол и примыкания\nThree labeled construction zones highlighted on the same large cross section; simple moving indicators show the locations, no numeric comparisons.\nЗвукоизоляция зависит от того, как решения работают вместе.\n\n6.4–11.4s · Воздушный шум\nSpeaker icon left, blue curves travel toward partition, small transmitted curves appear right. A moving trace connects source, wall and receiving room.\nКолебания воздуха воздействуют на перегородку.\n\n11.4–15.8s · Передача через стену\nExpanded multilayer wall detail beside large source-receiver rooms, incident/reflected/transmitted curves distinguished; no percentages or dB.\nСостав конструкции влияет на передачу звука между помещениями.\n\n15.8–19s · Ударный шум\nFootprint icon pulses against top of floor slab; blue and amber markers propagate along slab, then downward toward receiving room.\nШаг передает вибрацию перекрытию: важны пол и его устройство.\n\n19–22.2s · Примыкания\nJunction between floor and wall enlarged, amber path bends through junction. Separate neutral tags for wall and floor.\nЗвук может передаваться и через связанные конструкции.\n\n22.2–25.88s · Решения в комплексе\nSame full room cross section, wall/floor/junction highlights sequentially unite, moving paths stay qualitative.\nСтена, пол и стыки рассматриваются вместе.\n\n25.88–30s · Проверим на выбранной квартире\nLarge quiet full-room diagram with 3 clear labeled check items, no promise of absolute silence.\nУточним конструкцию стен, состав пола и примыкания по корпусу."
+    }
+  ],
+  "temperature": 0.1,
+  "max_tokens": 1400,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}

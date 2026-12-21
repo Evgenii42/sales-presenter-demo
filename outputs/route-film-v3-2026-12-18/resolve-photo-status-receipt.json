@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "pm=resolve.GetProjectManager()\nname='Samolet Route Photos 2026-12-18'\np=pm.GetCurrentProject()\nassert p and p.GetName()==name\njobs=p.GetRenderJobList()\nresult={'project':name,'rendering':p.IsRenderingInProgress(),'jobs':[{'id':x['JobId'],'status':p.GetRenderJobStatus(x['JobId'])} for x in jobs]}\n",
+          "timeout": 60
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"project\": \"Samolet Route Photos 2026-12-18\", \"rendering\": false, \"jobs\": [{\"id\": \"70a3b9b3-1dbf-49ad-bb23-ac1fc90779af\", \"status\": {\"JobStatus\": \"Complete\", \"CompletionPercentage\": 100, \"TimeTakenToRenderInMs\": 2805}}]}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

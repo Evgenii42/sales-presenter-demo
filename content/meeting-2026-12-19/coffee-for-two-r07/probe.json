@@ -1,0 +1,190 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "vp9",
+      "codec_long_name": "Google VP9",
+      "profile": "Profile 0",
+      "codec_type": "video",
+      "codec_tag_string": "[0][0][0][0]",
+      "codec_tag": "0x0000",
+      "mime_codec_string": "vp09.00.40.08",
+      "width": 1920,
+      "height": 1080,
+      "coded_width": 1920,
+      "coded_height": 1080,
+      "has_b_frames": 0,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "16:9",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "25/1",
+      "time_base": "1/1000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "nb_read_frames": "708",
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "ENCODER": "Lavc63.24.100 libvpx-vp9",
+        "HANDLER_NAME": "VideoHandler",
+        "TIMECODE": "00:00:00:00",
+        "DURATION": "00:00:28.320000000"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "time_base": "1/1000000000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 2000000000,
+      "end_time": "2.000000",
+      "tags": {
+        "title": "Пауза"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/1000000000",
+      "start": 2000000000,
+      "start_time": "2.000000",
+      "end": 5600000000,
+      "end_time": "5.600000",
+      "tags": {
+        "title": "Позвать Леру"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/1000000000",
+      "start": 5600000000,
+      "start_time": "5.600000",
+      "end": 8000000000,
+      "end_time": "8.000000",
+      "tags": {
+        "title": "Без сахара"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/1000000000",
+      "start": 8000000000,
+      "start_time": "8.000000",
+      "end": 10600000000,
+      "end_time": "10.600000",
+      "tags": {
+        "title": "Задержка"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/1000000000",
+      "start": 10600000000,
+      "start_time": "10.600000",
+      "end": 13000000000,
+      "end_time": "13.000000",
+      "tags": {
+        "title": "Взгляд на аллею"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/1000000000",
+      "start": 13000000000,
+      "start_time": "13.000000",
+      "end": 15600000000,
+      "end_time": "15.600000",
+      "tags": {
+        "title": "Белый кролик"
+      }
+    },
+    {
+      "id": 7,
+      "time_base": "1/1000000000",
+      "start": 15600000000,
+      "start_time": "15.600000",
+      "end": 18120000000,
+      "end_time": "18.120000",
+      "tags": {
+        "title": "Знакомые уши"
+      }
+    },
+    {
+      "id": 8,
+      "time_base": "1/1000000000",
+      "start": 18120000000,
+      "start_time": "18.120000",
+      "end": 21560000000,
+      "end_time": "21.560000",
+      "tags": {
+        "title": "На качелях"
+      }
+    },
+    {
+      "id": 9,
+      "time_base": "1/1000000000",
+      "start": 21560000000,
+      "start_time": "21.560000",
+      "end": 24880000000,
+      "end_time": "24.880000",
+      "tags": {
+        "title": "Встреча"
+      }
+    },
+    {
+      "id": 10,
+      "time_base": "1/1000000000",
+      "start": 24880000000,
+      "start_time": "24.880000",
+      "end": 28320000000,
+      "end_time": "28.320000",
+      "tags": {
+        "title": "Ваш двор"
+      }
+    }
+  ],
+  "format": {
+    "filename": "outputs\\coffee-r07\\coffee-for-two.webm",
+    "nb_streams": 1,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "matroska,webm",
+    "format_long_name": "Matroska / WebM",
+    "start_time": "0.000000",
+    "duration": "28.320000",
+    "size": "7505632",
+    "bit_rate": "2120235",
+    "probe_score": 100,
+    "tags": {
+      "ENCODER": "Lavf63.16.100"
+    }
+  }
+}

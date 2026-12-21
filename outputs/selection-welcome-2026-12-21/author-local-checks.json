@@ -1,0 +1,253 @@
+{
+  "checks": [
+    {
+      "name": "Stage nine starts with new independent welcome",
+      "ok": true
+    },
+    {
+      "name": "Original genplan remains in stage nine",
+      "ok": true
+    },
+    {
+      "name": "Client does not expose private apartment selectors",
+      "ok": true
+    },
+    {
+      "name": "Only nine visible stages in final",
+      "ok": true
+    },
+    {
+      "name": "Missing room count stays on welcome and focuses selector",
+      "ok": true
+    },
+    {
+      "name": "Variant 0/yes",
+      "ok": true
+    },
+    {
+      "name": "Changing 0/yes does not navigate",
+      "ok": true
+    },
+    {
+      "name": "Variant 0/no",
+      "ok": true
+    },
+    {
+      "name": "Changing 0/no does not navigate",
+      "ok": true
+    },
+    {
+      "name": "Variant 1/yes",
+      "ok": true
+    },
+    {
+      "name": "Changing 1/yes does not navigate",
+      "ok": true
+    },
+    {
+      "name": "Variant 1/no",
+      "ok": true
+    },
+    {
+      "name": "Changing 1/no does not navigate",
+      "ok": true
+    },
+    {
+      "name": "Variant 2/yes",
+      "ok": true
+    },
+    {
+      "name": "Changing 2/yes does not navigate",
+      "ok": true
+    },
+    {
+      "name": "Variant 2/no",
+      "ok": true
+    },
+    {
+      "name": "Changing 2/no does not navigate",
+      "ok": true
+    },
+    {
+      "name": "Variant 3/yes",
+      "ok": true
+    },
+    {
+      "name": "Changing 3/yes does not navigate",
+      "ok": true
+    },
+    {
+      "name": "Variant 3/no",
+      "ok": true
+    },
+    {
+      "name": "Changing 3/no does not navigate",
+      "ok": true
+    },
+    {
+      "name": "Exactly six variants",
+      "ok": true
+    },
+    {
+      "name": "Unknown children for 2 do not guess a movie",
+      "ok": true
+    },
+    {
+      "name": "Unknown children for 3 do not guess a movie",
+      "ok": true
+    },
+    {
+      "name": "Large needs menu shares the same answers",
+      "ok": true
+    },
+    {
+      "name": "Private answers survive reload",
+      "ok": true
+    },
+    {
+      "name": "Universal one-room film plays for children unknown",
+      "ok": true
+    },
+    {
+      "name": "Film next leads to existing plan B09",
+      "ok": true
+    },
+    {
+      "name": "Back returns to welcome and retains children unknown",
+      "ok": true
+    },
+    {
+      "name": "Universal one-room film plays for children yes",
+      "ok": true
+    },
+    {
+      "name": "Film next leads to existing plan B09",
+      "ok": true
+    },
+    {
+      "name": "Back returns to welcome and retains children yes",
+      "ok": true
+    },
+    {
+      "name": "Universal one-room film plays for children no",
+      "ok": true
+    },
+    {
+      "name": "Film next leads to existing plan B09",
+      "ok": true
+    },
+    {
+      "name": "Back returns to welcome and retains children no",
+      "ok": true
+    },
+    {
+      "name": "Autostart and duration are correct in both windows",
+      "ok": true
+    },
+    {
+      "name": "Nine exact source chapters present",
+      "ok": true
+    },
+    {
+      "name": "Fractional chapter seek synchronizes both windows",
+      "ok": true
+    },
+    {
+      "name": "Client video is clean of native controls and private timeline",
+      "ok": true
+    },
+    {
+      "name": "Film returns to original genplan",
+      "ok": true
+    },
+    {
+      "name": "Back from genplan returns to selected movie",
+      "ok": true
+    },
+    {
+      "name": "Unpublished 0/yes does not add one-room to its sequence",
+      "ok": true
+    },
+    {
+      "name": "No placeholder film for 0/yes",
+      "ok": true
+    },
+    {
+      "name": "Unpublished 2/yes does not add one-room to its sequence",
+      "ok": true
+    },
+    {
+      "name": "No placeholder film for 2/yes",
+      "ok": true
+    },
+    {
+      "name": "Unpublished 2/no does not add one-room to its sequence",
+      "ok": true
+    },
+    {
+      "name": "No placeholder film for 2/no",
+      "ok": true
+    },
+    {
+      "name": "Unpublished 3/yes does not add one-room to its sequence",
+      "ok": true
+    },
+    {
+      "name": "No placeholder film for 3/yes",
+      "ok": true
+    },
+    {
+      "name": "Unpublished 3/no does not add one-room to its sequence",
+      "ok": true
+    },
+    {
+      "name": "No placeholder film for 3/no",
+      "ok": true
+    },
+    {
+      "name": "Universal studio preserves saved children",
+      "ok": true
+    },
+    {
+      "name": "End of stage eight enters new welcome",
+      "ok": true
+    },
+    {
+      "name": "Clear needs clears both room and child answers",
+      "ok": true
+    },
+    {
+      "name": "Private controls fit narrow manager column",
+      "ok": true
+    },
+    {
+      "name": "hidden welcome falls back to original B09",
+      "ok": true
+    },
+    {
+      "name": "deleted welcome falls back to original B09",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz keeps previous stage-nine entry",
+      "ok": true
+    },
+    {
+      "name": "nikitas keeps previous stage-nine entry",
+      "ok": true
+    },
+    {
+      "name": "marial keeps previous stage-nine entry",
+      "ok": true
+    },
+    {
+      "name": "zhanna keeps previous stage-nine entry",
+      "ok": true
+    },
+    {
+      "name": "No browser exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

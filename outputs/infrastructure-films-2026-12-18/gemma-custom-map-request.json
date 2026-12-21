@@ -1,0 +1,11 @@
+{
+  "model": "gemma4-local-review",
+  "temperature": 0.1,
+  "max_tokens": 2200,
+  "messages": [
+    {
+      "role": "user",
+      "content": "Первое локальное ревью маленькой правки JS. В презентации кастомный вводный экран пятого этапа не распознавался функцией isInfrastructureStory: она проверяет только встроенный каталог. Поэтому существующая панель инфраструктуры была скрыта, ссылка оставалась от предыдущего экрана. В showInfrastructureControls(id) добавлено: const active=isInfrastructureStory(id)||(edition()===\"brand\"&&demoProject===currentProject&&stageForScene(id)?.number===5); const box=byId(\"infrastructure-controls\"); box.hidden=!active; if(!active)return; Дальше прежний код обновляет href через infrastructureMapQuery(id); он берет manager-map-query точной записи, иначе исходный встроенный mapQuery, иначе общий поиск инфраструктуры Эко Бунино. edition(), currentProject, stageForScene определены в текущем модуле/общем runtime; stageForScene возвращает этап кастомного экрана или undefined. Новый UI-тест проверяет видимость панели кастомного медицинского вступления, точную тему карты и загрузку правильной картинки в обоих окнах. Регрессионный тест проверяет старый E04.2 в документе без override: исходный адрес остается. Данные и клиентский интерфейс не меняются этой JS-правкой. Назови только реальные блокеры или необходимые проверки, до150слов. Не ставь балл без запуска."
+    }
+  ]
+}

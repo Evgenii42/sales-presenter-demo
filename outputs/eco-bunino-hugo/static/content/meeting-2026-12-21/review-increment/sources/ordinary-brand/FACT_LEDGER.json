@@ -1,0 +1,4220 @@
+[
+  {
+    "scene": "E01.1",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 88,
+        "sourceText": "Тим, зачем твоему роботу фонарь?",
+        "newText": "Школа рядом: рассмотрим пространство для учебы и занятий.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 88,
+        "endFrame": 145,
+        "sourceText": "Школа на 825 мест уже открыта",
+        "newText": "Школа на 825 мест уже открыта",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 145,
+        "endFrame": 206,
+        "sourceText": "Кабинет 3D-моделирования",
+        "newText": "В школе есть кабинет 3D-моделирования. Условия занятий и записи уточняем отдельно.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 206,
+        "endFrame": 262,
+        "sourceText": "Идея робота-фонарщика",
+        "newText": "Отдельно уточним условия записи и доступ к кружкам.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 262,
+        "endFrame": 319,
+        "sourceText": "Медицинская лаборатория",
+        "newText": "Медицинская лаборатория",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 319,
+        "endFrame": 364,
+        "sourceText": "ИТ-полигон и робокласс",
+        "newText": "ИТ-полигон и робокласс",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 364,
+        "endFrame": 416,
+        "sourceText": "У робота отлетело колесо",
+        "newText": "Школа рядом: рассмотрим пространство для учебы и занятий.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 416,
+        "endFrame": 472,
+        "sourceText": "Ребята закрепляют колесо",
+        "newText": "Отдельно уточним условия записи и доступ к кружкам.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 472,
+        "endFrame": 524,
+        "sourceText": "Концертный зал и репетиция",
+        "newText": "Концертный зал школы — пространство для выступлений и репетиций. Условия участия уточняем.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 524,
+        "endFrame": 572,
+        "sourceText": "Успел к реплике!",
+        "newText": "Отдельно уточним условия записи и доступ к кружкам.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 572,
+        "endFrame": 627,
+        "sourceText": "Чтобы на сцене было видно, куда ехать!",
+        "newText": "Школа рядом: рассмотрим пространство для учебы и занятий.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 11,
+        "newChapter": 11,
+        "startFrame": 627,
+        "endFrame": 697,
+        "sourceText": "Так вот что ты придумал.",
+        "newText": "Отдельно уточним условия записи и доступ к кружкам.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 12,
+        "newChapter": 12,
+        "startFrame": 697,
+        "endFrame": 835,
+        "sourceText": "3 школы на 1 850 мест. Одна открыта, план сдачи двух школ - 2027 и 2029 годы",
+        "newText": "3 школы на 1 850 мест. Одна открыта, план сдачи двух школ - 2027 и 2029 годы",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 13,
+        "newChapter": 13,
+        "startFrame": 835,
+        "endFrame": 917,
+        "sourceText": "Покажешь, как он едет? Узнаем, как попасть в робокласс.",
+        "newText": "Отдельно уточним условия записи и доступ к кружкам.",
+        "action": "replace_character_scene"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 88,
+        "visibleText": "Школа рядом: рассмотрим пространство для учебы и занятий.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 88,
+        "endFrame": 145,
+        "visibleText": "Школа на 825 мест уже открыта",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 145,
+        "endFrame": 206,
+        "visibleText": "В школе есть кабинет 3D-моделирования. Условия занятий и записи уточняем отдельно.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 206,
+        "endFrame": 262,
+        "visibleText": "Отдельно уточним условия записи и доступ к кружкам.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 262,
+        "endFrame": 319,
+        "visibleText": "Медицинская лаборатория",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 319,
+        "endFrame": 364,
+        "visibleText": "ИТ-полигон и робокласс",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 364,
+        "endFrame": 416,
+        "visibleText": "Школа рядом: рассмотрим пространство для учебы и занятий.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 416,
+        "endFrame": 472,
+        "visibleText": "Отдельно уточним условия записи и доступ к кружкам.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 472,
+        "endFrame": 524,
+        "visibleText": "Концертный зал школы — пространство для выступлений и репетиций. Условия участия уточняем.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 524,
+        "endFrame": 572,
+        "visibleText": "Отдельно уточним условия записи и доступ к кружкам.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 572,
+        "endFrame": 627,
+        "visibleText": "Школа рядом: рассмотрим пространство для учебы и занятий.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 11,
+        "newChapter": 11,
+        "startFrame": 627,
+        "endFrame": 697,
+        "visibleText": "Отдельно уточним условия записи и доступ к кружкам.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 12,
+        "newChapter": 12,
+        "startFrame": 697,
+        "endFrame": 835,
+        "visibleText": "3 школы на 1 850 мест. Одна открыта, план сдачи двух школ - 2027 и 2029 годы",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 13,
+        "newChapter": 13,
+        "startFrame": 835,
+        "endFrame": 917,
+        "visibleText": "Отдельно уточним условия записи и доступ к кружкам.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "E01.3",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 95,
+        "sourceText": "Это мои Маша и Тим. У каждого уже есть вопрос!",
+        "newText": "Детский сад — часть ежедневного маршрута семьи.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 95,
+        "endFrame": 160,
+        "sourceText": "До садика - 5 минут пешком",
+        "newText": "До садика - 5 минут пешком",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 160,
+        "endFrame": 217,
+        "sourceText": "А если я сяду одна?",
+        "newText": "Детский сад — часть ежедневного маршрута семьи.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 217,
+        "endFrame": 270,
+        "sourceText": "Садись напротив!",
+        "newText": "Проверим дорогу, возрастную группу и условия приема.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 270,
+        "endFrame": 324,
+        "sourceText": "Теперь я наверху!",
+        "newText": "Детский сад — часть ежедневного маршрута семьи.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 324,
+        "endFrame": 381,
+        "sourceText": "Завтра еще покачаемся?",
+        "newText": "Проверим дорогу, возрастную группу и условия приема.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 381,
+        "endFrame": 453,
+        "sourceText": "В «Эко Бунино» открыты 3 детских сада",
+        "newText": "В «Эко Бунино» открыты 3 детских сада",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 453,
+        "endFrame": 529,
+        "sourceText": "В саду есть скалодром и музыкальный зал",
+        "newText": "В саду есть скалодром и музыкальный зал",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 529,
+        "endFrame": 661,
+        "sourceText": "4 сада на 800 мест. Три открыты, план сдачи четвертого - 2029 год",
+        "newText": "4 сада на 800 мест. Три открыты, план сдачи четвертого - 2029 год",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 661,
+        "endFrame": 746,
+        "sourceText": "Покажу тебе! Когда я внизу, она наверху.",
+        "newText": "Проверим дорогу, возрастную группу и условия приема.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 746,
+        "endFrame": 823,
+        "sourceText": "Как идти от выбранного дома?",
+        "newText": "Как идти от выбранного дома?",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 95,
+        "visibleText": "Детский сад — часть ежедневного маршрута семьи.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 95,
+        "endFrame": 160,
+        "visibleText": "До садика - 5 минут пешком",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 160,
+        "endFrame": 217,
+        "visibleText": "Детский сад — часть ежедневного маршрута семьи.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 217,
+        "endFrame": 270,
+        "visibleText": "Проверим дорогу, возрастную группу и условия приема.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 270,
+        "endFrame": 324,
+        "visibleText": "Детский сад — часть ежедневного маршрута семьи.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 324,
+        "endFrame": 381,
+        "visibleText": "Проверим дорогу, возрастную группу и условия приема.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 381,
+        "endFrame": 453,
+        "visibleText": "В «Эко Бунино» открыты 3 детских сада",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 453,
+        "endFrame": 529,
+        "visibleText": "В саду есть скалодром и музыкальный зал",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 529,
+        "endFrame": 661,
+        "visibleText": "4 сада на 800 мест. Три открыты, план сдачи четвертого - 2029 год",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 661,
+        "endFrame": 746,
+        "visibleText": "Проверим дорогу, возрастную группу и условия приема.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 746,
+        "endFrame": 823,
+        "visibleText": "Как идти от выбранного дома?",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "E01.4",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 90,
+        "sourceText": "Это для Леры из нашего класса. Она все время рисует коньки.",
+        "newText": "После уроков можно выбрать творчество, технический кружок или лед.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 90,
+        "endFrame": 248,
+        "sourceText": "В школьном корпусе «Альфа» есть мастерская живописи, класс хореографии, робототехника и 3D-печать.",
+        "newText": "Школьный корпус «Альфа»: мастерская живописи, хореография, робототехника и 3D-печать. Уточните условия участия.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 248,
+        "endFrame": 303,
+        "sourceText": "После звонка",
+        "newText": "После звонка",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 303,
+        "endFrame": 371,
+        "sourceText": "Лера рисует фигуристку",
+        "newText": "Сравним расписание и путь, который подходит вашей семье.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 371,
+        "endFrame": 435,
+        "sourceText": "Кабинет 3D-моделирования",
+        "newText": "3D-моделирование: узнать, как записаться в выбранный кружок.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 435,
+        "endFrame": 491,
+        "sourceText": "ИТ-полигон",
+        "newText": "ИТ-полигон",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 491,
+        "endFrame": 559,
+        "sourceText": "Дуга на бумаге",
+        "newText": "После уроков можно выбрать творчество, технический кружок или лед.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 559,
+        "endFrame": 626,
+        "sourceText": "Самолет Арена",
+        "newText": "Самолет Арена",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 626,
+        "endFrame": 698,
+        "sourceText": "Первый раз у бортика",
+        "newText": "После уроков можно выбрать творчество, технический кружок или лед.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 698,
+        "endFrame": 784,
+        "sourceText": "Первый самостоятельный след",
+        "newText": "Сравним расписание и путь, который подходит вашей семье.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 784,
+        "endFrame": 859,
+        "sourceText": "А ты, Тим, начал бы с модели? Давай посмотрим оба занятия.",
+        "newText": "После уроков можно выбрать творчество, технический кружок или лед.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 11,
+        "newChapter": 11,
+        "startFrame": 859,
+        "endFrame": 1001,
+        "sourceText": "В «Самолет Арене» есть фигурное катание, массовые сеансы и прокат коньков.",
+        "newText": "Самолет Арена: фигурное катание, массовые сеансы, прокат. Уточните расписание.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 12,
+        "newChapter": 12,
+        "startFrame": 1001,
+        "endFrame": 1081,
+        "sourceText": "Выбрать занятие",
+        "newText": "Выберите занятие и проверьте дорогу от рассматриваемого корпуса.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 13,
+        "newChapter": 13,
+        "startFrame": 1081,
+        "endFrame": 1176,
+        "sourceText": "Проверить расписание и дорогу",
+        "newText": "Проверить расписание и дорогу",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 90,
+        "visibleText": "После уроков можно выбрать творчество, технический кружок или лед.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 90,
+        "endFrame": 248,
+        "visibleText": "Школьный корпус «Альфа»: мастерская живописи, хореография, робототехника и 3D-печать. Уточните условия участия.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 248,
+        "endFrame": 303,
+        "visibleText": "После звонка",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 303,
+        "endFrame": 371,
+        "visibleText": "Сравним расписание и путь, который подходит вашей семье.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 371,
+        "endFrame": 435,
+        "visibleText": "3D-моделирование: узнать, как записаться в выбранный кружок.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 435,
+        "endFrame": 491,
+        "visibleText": "ИТ-полигон",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 491,
+        "endFrame": 559,
+        "visibleText": "После уроков можно выбрать творчество, технический кружок или лед.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 559,
+        "endFrame": 626,
+        "visibleText": "Самолет Арена",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 626,
+        "endFrame": 698,
+        "visibleText": "После уроков можно выбрать творчество, технический кружок или лед.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 698,
+        "endFrame": 784,
+        "visibleText": "Сравним расписание и путь, который подходит вашей семье.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 784,
+        "endFrame": 859,
+        "visibleText": "После уроков можно выбрать творчество, технический кружок или лед.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 11,
+        "newChapter": 11,
+        "startFrame": 859,
+        "endFrame": 1001,
+        "visibleText": "Самолет Арена: фигурное катание, массовые сеансы, прокат. Уточните расписание.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 12,
+        "newChapter": 12,
+        "startFrame": 1001,
+        "endFrame": 1081,
+        "visibleText": "Выберите занятие и проверьте дорогу от рассматриваемого корпуса.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 13,
+        "newChapter": 13,
+        "startFrame": 1081,
+        "endFrame": 1176,
+        "visibleText": "Проверить расписание и дорогу",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "E02.1",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 80,
+        "sourceText": "Весь день за ноутбуком. Пойдем, пока светло?",
+        "newText": "После рабочего дня можно выйти на короткую прогулку.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 80,
+        "endFrame": 205,
+        "sourceText": "После рабочего дня",
+        "newText": "После рабочего дня",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 205,
+        "endFrame": 305,
+        "sourceText": "Прогулка в своем темпе",
+        "newText": "Прогулка в своем темпе",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 305,
+        "endFrame": 400,
+        "sourceText": "Давай немного пройдемся. До ужина как раз успеем.",
+        "newText": "Выберите удобную длину маршрута от своего дома.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 400,
+        "endFrame": 545,
+        "sourceText": "Около 2,2 км в одну сторону. Туда и обратно - около 4,4 км.",
+        "newText": "Экотропа до Новомосковской: в материалах указан путь около2,2км в одну сторону. Для короткой прогулки можно развернуться раньше.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 545,
+        "endFrame": 695,
+        "sourceText": "Время поговорить",
+        "newText": "Время поговорить",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 695,
+        "endFrame": 820,
+        "sourceText": "Свой вечерний маршрут",
+        "newText": "Свой вечерний маршрут",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 80,
+        "visibleText": "После рабочего дня можно выйти на короткую прогулку.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 80,
+        "endFrame": 205,
+        "visibleText": "Закончить работу - выйти навстречу лесу · Лес у границы Эко Бунино",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 205,
+        "endFrame": 305,
+        "visibleText": "Прогулки в своем темпе · Дворы и прогулочные пространства квартала",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 305,
+        "endFrame": 400,
+        "visibleText": "Выберите удобную длину маршрута от своего дома.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 400,
+        "endFrame": 545,
+        "visibleText": "Экотропа до Новомосковской: в материалах указан путь около2,2км в одну сторону. Для короткой прогулки можно развернуться раньше.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 545,
+        "endFrame": 695,
+        "visibleText": "Время на прогулку и разговор · Места для отдыха во дворах Эко Бунино",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 695,
+        "endFrame": 820,
+        "visibleText": "Где вам хотелось бы начинать прогулку? · Сравним расположение корпусов под вашу привычку",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "E02.3",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 88,
+        "sourceText": "Я уже переобулась. Думала, одна сегодня буду.",
+        "newText": "Тренировка в зале, короткая разминка во дворе или катание на льду.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 88,
+        "endFrame": 238,
+        "sourceText": "Время для тренировки",
+        "newText": "Время для тренировки",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 238,
+        "endFrame": 313,
+        "sourceText": "Разминка в хорошую погоду",
+        "newText": "Разминка в хорошую погоду",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 313,
+        "endFrame": 388,
+        "sourceText": "Я успела! В следующий раз давай выберем день для льда.",
+        "newText": "Выберите формат, который впишется в вашу обычную неделю.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 388,
+        "endFrame": 538,
+        "sourceText": "Проспект Куприна, 38, корпус 1. В зале есть тренажеры, свободные веса и зона растяжки.",
+        "newText": "XFIT Point: проспект Куприна,38к1. Тренажеры, свободные веса и растяжка; расписание уточняем.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 538,
+        "endFrame": 688,
+        "sourceText": "Встреча на льду",
+        "newText": "Встреча на льду",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 688,
+        "endFrame": 813,
+        "sourceText": "Место для своих занятий",
+        "newText": "Место для своих занятий",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 88,
+        "visibleText": "Тренировка в зале, короткая разминка во дворе или катание на льду.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 88,
+        "endFrame": 238,
+        "visibleText": "Тренировка - часть вашего обычного вечера · XFIT Point Эко Бунино: проспект Куприна, 38к1 · Справа - пример занятия",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 238,
+        "endFrame": 313,
+        "visibleText": "Сделать короткую тренировку во дворе · Спортивные площадки Эко Бунино",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 313,
+        "endFrame": 388,
+        "visibleText": "Выберите формат, который впишется в вашу обычную неделю.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 388,
+        "endFrame": 538,
+        "visibleText": "XFIT Point Эко Бунино. Куприна, 38, корпус 1. Тренажеры, свободные веса и растяжка. Расписание, часы и условия уточняем у клуба. Фото квартала — контекст расположения.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 538,
+        "endFrame": 688,
+        "visibleText": "В выходной - на коньки с друзьями · На Самолет Арене есть массовое катание и прокат коньков",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 688,
+        "endFrame": 813,
+        "visibleText": "Какой вечер вы выбираете? · Учтем любимые занятия при выборе корпуса",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "E03.1",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 40,
+        "sourceText": "Пауза",
+        "newText": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 40,
+        "endFrame": 117,
+        "sourceText": "Встреча за кофе",
+        "newText": "Сравним, какие места расположены у выбранного корпуса.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 117,
+        "endFrame": 165,
+        "sourceText": "Без сахара",
+        "newText": "French Bakery: Эко Бунино, проспект Куприна, 40, корпус 1. Часы работы и наличие уточняем.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 165,
+        "endFrame": 216,
+        "sourceText": "Задержка",
+        "newText": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 216,
+        "endFrame": 298,
+        "sourceText": "Маша и Тим сегодня с папой. Уже бегу!",
+        "newText": "Сравним, какие места расположены у выбранного корпуса.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 298,
+        "endFrame": 347,
+        "sourceText": "Аллея",
+        "newText": "Путь за покупками можно совместить с прогулкой по кварталу.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 347,
+        "endFrame": 389,
+        "sourceText": "Фото двора",
+        "newText": "Фото двора",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 389,
+        "endFrame": 427,
+        "sourceText": "Белые уши",
+        "newText": "Сравним, какие места расположены у выбранного корпуса.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 427,
+        "endFrame": 490,
+        "sourceText": "У качелей",
+        "newText": "Путь за покупками можно совместить с прогулкой по кварталу.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 490,
+        "endFrame": 550,
+        "sourceText": "Планы на ужин",
+        "newText": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 550,
+        "endFrame": 624,
+        "sourceText": "За заказом",
+        "newText": "Пункты выдачи на первых этажах квартала: проверьте адрес, часы и готовность своего заказа.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 11,
+        "newChapter": 11,
+        "startFrame": 624,
+        "endFrame": 687,
+        "sourceText": "К ужину",
+        "newText": "Путь за покупками можно совместить с прогулкой по кварталу.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 12,
+        "newChapter": 12,
+        "startFrame": 687,
+        "endFrame": 767,
+        "sourceText": "За столом",
+        "newText": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 13,
+        "newChapter": 13,
+        "startFrame": 767,
+        "endFrame": 829,
+        "sourceText": "Ваш маршрут",
+        "newText": "Ваш маршрут",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 40,
+        "visibleText": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 40,
+        "endFrame": 117,
+        "visibleText": "Сравним, какие места расположены у выбранного корпуса.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 117,
+        "endFrame": 165,
+        "visibleText": "French Bakery: Эко Бунино, проспект Куприна, 40, корпус 1. Часы работы и наличие уточняем.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 165,
+        "endFrame": 216,
+        "visibleText": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 216,
+        "endFrame": 298,
+        "visibleText": "Сравним, какие места расположены у выбранного корпуса.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 298,
+        "endFrame": 347,
+        "visibleText": "Путь за покупками можно совместить с прогулкой по кварталу.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 347,
+        "endFrame": 389,
+        "visibleText": "От какого корпуса начнем маршрут? Сравним расположение корпусов под ваши привычные дела.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 389,
+        "endFrame": 427,
+        "visibleText": "Сравним, какие места расположены у выбранного корпуса.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 427,
+        "endFrame": 490,
+        "visibleText": "Путь за покупками можно совместить с прогулкой по кварталу.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 490,
+        "endFrame": 550,
+        "visibleText": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 550,
+        "endFrame": 624,
+        "visibleText": "Пункты выдачи на первых этажах квартала: проверьте адрес, часы и готовность своего заказа.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 11,
+        "newChapter": 11,
+        "startFrame": 624,
+        "endFrame": 687,
+        "visibleText": "Путь за покупками можно совместить с прогулкой по кварталу.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 12,
+        "newChapter": 12,
+        "startFrame": 687,
+        "endFrame": 767,
+        "visibleText": "Кофе, повседневные покупки и выдача заказов — на первых этажах квартала.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 13,
+        "newChapter": 13,
+        "startFrame": 767,
+        "endFrame": 829,
+        "visibleText": "От какого корпуса начнем маршрут? Сравним расположение корпусов под ваши привычные дела.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "E03.2",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 85,
+        "sourceText": "В субботу повторим? Я с Машей и Тимом.",
+        "newText": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 85,
+        "endFrame": 185,
+        "sourceText": "За повседневным - у дома",
+        "newText": "За повседневным - у дома",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 185,
+        "endFrame": 270,
+        "sourceText": "Сегодня беру продукты к ужину. За вещами поедем отдельно.",
+        "newText": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 270,
+        "endFrame": 420,
+        "sourceText": "До «Глобуса» в материалах проекта - от 10 минут на машине без пробок.",
+        "newText": "Для большой закупки отдельно сравните дорогу до гипермаркета. Старые10минут без пробок не являются гарантией от квартиры.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 420,
+        "endFrame": 545,
+        "sourceText": "Сегодня - выбрать что-то вместе",
+        "newText": "Сегодня - выбрать что-то вместе",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 545,
+        "endFrame": 670,
+        "sourceText": "Одежда и вещи для дома - в одном плане",
+        "newText": "Одежда и вещи для дома - в одном плане",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 670,
+        "endFrame": 755,
+        "sourceText": "Четыре тарелки есть. Осталось выбрать, что приготовить вместе.",
+        "newText": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 755,
+        "endFrame": 905,
+        "sourceText": "Покупки сделаны. Вечер еще впереди",
+        "newText": "Покупки сделаны. Вечер еще впереди",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 85,
+        "visibleText": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 85,
+        "endFrame": 185,
+        "visibleText": "Выходной, в котором есть ваши планы · Начинаем день в Эко Бунино",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 185,
+        "endFrame": 270,
+        "visibleText": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 270,
+        "endFrame": 420,
+        "visibleText": "Для большой закупки отдельно сравните дорогу до гипермаркета. Старые10минут без пробок не являются гарантией от квартиры.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 420,
+        "endFrame": 545,
+        "visibleText": "Шопинг в своем ритме · МЕГА Теплый Стан: магазины одежды и товаров для дома · Иллюстрация шопинга",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 545,
+        "endFrame": 670,
+        "visibleText": "А небольшой заказ - забрать по пути домой · Пункты выдачи уже работают на первых этажах",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 670,
+        "endFrame": 755,
+        "visibleText": "Повседневные покупки рядом с домом; большая закупка — отдельный маршрут.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 755,
+        "endFrame": 905,
+        "visibleText": "Какой маршрут подходит именно вам? · Сравним путь от разных корпусов до выбранных магазинов",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "E04.1",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 88,
+        "sourceText": "Аптека по дороге. Сначала проверю, есть ли мой заказ.",
+        "newText": "Аптека может быть частью пути домой.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 88,
+        "endFrame": 188,
+        "sourceText": "Одно дело по пути",
+        "newText": "Одно дело по пути",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 188,
+        "endFrame": 313,
+        "sourceText": "Аптека на Куприна",
+        "newText": "Аптека на Куприна",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 313,
+        "endFrame": 438,
+        "sourceText": "Наличие и часы",
+        "newText": "Наличие и часы",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 438,
+        "endFrame": 508,
+        "sourceText": "Вот адрес. Сверю часы, прежде чем выходить.",
+        "newText": "Аптека может быть частью пути домой.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 508,
+        "endFrame": 658,
+        "sourceText": "Путь от корпуса",
+        "newText": "Путь от корпуса",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 88,
+        "visibleText": "Аптека может быть частью пути домой.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 88,
+        "endFrame": 188,
+        "visibleText": "По дороге домой · Зайти по делу — и к своим планам · Иллюстрация посещения, не фото филиала",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 188,
+        "endFrame": 313,
+        "visibleText": "Знакомый адрес · Горздрав №2473 · проспект Куприна, 34/2 · Фото Эко Бунино и иллюстрация посещения",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 313,
+        "endFrame": 438,
+        "visibleText": "Проверить — и зайти · Наличие товара и часы уточним у аптеки · Эко Бунино · фотография квартала",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 438,
+        "endFrame": 508,
+        "visibleText": "Аптека может быть частью пути домой.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 508,
+        "endFrame": 658,
+        "visibleText": "Вернуться к своему вечеру · Проверим путь от выбранного корпуса · Фото квартала, не схема маршрута",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "E04.2",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 82,
+        "sourceText": "В записи написано «Коммунарка». Какой именно адрес?",
+        "newText": "В Коммунарке разные медицинские учреждения: сначала сверим адрес записи.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 82,
+        "endFrame": 182,
+        "sourceText": "Запланированный визит",
+        "newText": "Запланированный визит",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 182,
+        "endFrame": 332,
+        "sourceText": "Филиал на Фитаревской",
+        "newText": "Филиал на Фитаревской",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 332,
+        "endFrame": 482,
+        "sourceText": "Для взрослой профильной консультации - ул. Сосенский Стан, 8с1, корпус 5.",
+        "newText": "Для взрослой профильной консультации - ул. Сосенский Стан, 8с1, корпус 5.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 482,
+        "endFrame": 582,
+        "sourceText": "У меня запись в поликлинику на Фитаревской, 27с1. Теперь понятно.",
+        "newText": "В Коммунарке разные медицинские учреждения: сначала сверим адрес записи.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 582,
+        "endFrame": 707,
+        "sourceText": "Перед выходом",
+        "newText": "Перед выходом",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 707,
+        "endFrame": 832,
+        "sourceText": "Свой маршрут",
+        "newText": "Свой маршрут",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 82,
+        "visibleText": "В Коммунарке разные медицинские учреждения: сначала сверим адрес записи.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 82,
+        "endFrame": 182,
+        "visibleText": "На прием — с понятным планом · Сначала запись и точный адрес · Филиал №2 поликлиники Троицкая · фото учреждения",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 182,
+        "endFrame": 332,
+        "visibleText": "Проверим нужный филиал · Поликлиника Троицкая · филиал №2 · Фитаревская, 27с1 · Коммунарка · Официальное фото филиала, не ММКЦ Коммунарка",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 332,
+        "endFrame": 482,
+        "visibleText": "ММКЦ «Коммунарка». Для взрослой профильной консультации - ул. Сосенский Стан, 8с1, корпус 5.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 482,
+        "endFrame": 582,
+        "visibleText": "В Коммунарке разные медицинские учреждения: сначала сверим адрес записи.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 582,
+        "endFrame": 707,
+        "visibleText": "Знать, куда идти · Уточним запись, отделение и вход · Официальное фото филиала №2",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 707,
+        "endFrame": 832,
+        "visibleText": "Вписать визит в свой день · Сравним путь от выбранного корпуса · Фото квартала, не схема маршрута",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "S61.1",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 65,
+        "sourceText": "Я на качели! А я возьму мяч.",
+        "newText": "Во дворе — разные форматы игры и места для взрослого рядом.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 65,
+        "endFrame": 170,
+        "sourceText": "Выйти всей семьей после обычного дня",
+        "newText": "Выйти всей семьей после обычного дня",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 170,
+        "endFrame": 320,
+        "sourceText": "Дать ребенку место для своих открытий",
+        "newText": "Дать ребенку место для своих открытий",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 320,
+        "endFrame": 425,
+        "sourceText": "Поменять экран на игру с мячом",
+        "newText": "Поменять экран на игру с мячом",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 425,
+        "endFrame": 485,
+        "sourceText": "А слона по дороге домой увидим?",
+        "newText": "Во дворе — разные форматы игры и места для взрослого рядом.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 485,
+        "endFrame": 590,
+        "sourceText": "Пройти домой через зеленую аллею",
+        "newText": "Пройти домой через зеленую аллею",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 590,
+        "endFrame": 670,
+        "sourceText": "Придумать приключение в «Зоополисе»",
+        "newText": "Придумать приключение в «Зоополисе»",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 670,
+        "endFrame": 750,
+        "sourceText": "Продумать и вечерний путь домой",
+        "newText": "Продумать и вечерний путь домой",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 65,
+        "visibleText": "Во дворе — разные форматы игры и места для взрослого рядом.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 65,
+        "endFrame": 170,
+        "visibleText": "Выйти всей семьей после обычного дня Качели, пергола и места для короткой паузы",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "e7a86916-a568-4200-a104-127ec112f769",
+            "text": "Качели — для беззаботных минут \nи хорошего настроения",
+            "sourceBox": [
+              255,
+              395,
+              837,
+              530
+            ]
+          },
+          {
+            "captionId": "4345418d-1d27-4fdc-8789-d2853e4e9ba4",
+            "text": "Отдыхать в легкой тени \nажурной перголы",
+            "sourceBox": [
+              1398,
+              397,
+              1825,
+              532
+            ]
+          },
+          {
+            "captionId": "11ff8013-7fc1-41e8-800d-f7a54ee092ed",
+            "text": "Присесть с книгой или сделать \nпаузу на свежем воздухе",
+            "sourceBox": [
+              319,
+              830,
+              854,
+              963
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 170,
+        "endFrame": 320,
+        "visibleText": "Дать ребенку место для своих открытий Канатная паутина, горка и дорожки для прогулки",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "359aead3-8e89-43d8-befc-3c3fe3521f4e",
+            "text": "Развивать ловкость \nна канатной паутине",
+            "sourceBox": [
+              100,
+              363,
+              476,
+              497
+            ]
+          },
+          {
+            "captionId": "95047fe4-957a-43a8-9c11-3c020f7a516b",
+            "text": "Покорять вершины \nи скатываться с горки",
+            "sourceBox": [
+              1136,
+              404,
+              1526,
+              539
+            ]
+          },
+          {
+            "captionId": "4dc9e42a-71b1-4b05-b5dd-8264846c9020",
+            "text": "Отдыхать, наблюдая \nза игрой ребенка",
+            "sourceBox": [
+              1523,
+              710,
+              1905,
+              845
+            ]
+          },
+          {
+            "captionId": "8e768052-f2cf-4929-96a1-d8490a6ee949",
+            "text": "Гулять с коляской \nили кататься на самокате",
+            "sourceBox": [
+              437,
+              793,
+              879,
+              928
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 320,
+        "endFrame": 425,
+        "visibleText": "Поменять экран на игру с мячом Площадка и места, где можно перевести дух",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "4c2d76f2-3c1f-4d9b-a97d-83bd88d512d7",
+            "text": "Больше игры, \nменьше экранов",
+            "sourceBox": [
+              115,
+              615,
+              428,
+              750
+            ]
+          },
+          {
+            "captionId": "8dc2a32e-c31e-438f-87ba-715e3a8dff41",
+            "text": "Маленький матч \nпосле большого дня",
+            "sourceBox": [
+              1525,
+              673,
+              1894,
+              808
+            ]
+          },
+          {
+            "captionId": "957b2892-af75-426e-ac85-674d36438dd3",
+            "text": "Перевести дух \nи поболтать о своем",
+            "sourceBox": [
+              837,
+              814,
+              1208,
+              949
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 425,
+        "endFrame": 485,
+        "visibleText": "Во дворе — разные форматы игры и места для взрослого рядом.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 485,
+        "endFrame": 590,
+        "visibleText": "Пройти домой через зеленую аллею Детские занятия и отдых взрослых вдоль одного пути",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "adda4741-d89a-4d8c-aaca-b0e7920cadf6",
+            "text": "Большие приключения \nмаленьких жителей",
+            "sourceBox": [
+              1473,
+              142,
+              1897,
+              277
+            ]
+          },
+          {
+            "captionId": "d09ee557-7674-46ff-968f-14ffeeada1e7",
+            "text": "Прогулки по аллее, \nкоторые сближают",
+            "sourceBox": [
+              708,
+              610,
+              1070,
+              745
+            ]
+          },
+          {
+            "captionId": "ceab2fe2-a22c-4c31-a0da-67130b94d06e",
+            "text": "Пока дети покоряют горки, \nвы познаете дзен",
+            "sourceBox": [
+              2,
+              642,
+              483,
+              775
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 590,
+        "endFrame": 670,
+        "visibleText": "Придумать приключение в «Зоополисе» Горка-слон, тоннель и скамейки рядом",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "725d1ac6-ade7-49e2-a44b-52828de1b72b",
+            "text": "Слон, с которым \nне соскучишься",
+            "sourceBox": [
+              185,
+              177,
+              505,
+              312
+            ]
+          },
+          {
+            "captionId": "b50509b0-4ce0-43e3-97f6-4ae42cb0b307",
+            "text": "Детям — приключения, \nродителям — отдых рядом",
+            "sourceBox": [
+              1217,
+              353,
+              1687,
+              488
+            ]
+          },
+          {
+            "captionId": "77bd5278-bc60-4973-b650-c94103f43602",
+            "text": "Покорять тоннели, \nпридумывать истории",
+            "sourceBox": [
+              431,
+              679,
+              831,
+              812
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 670,
+        "endFrame": 750,
+        "visibleText": "Продумать и вечерний путь домой Освещение вдоль дорожек: проверим путь от своего подъезда",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "444e4d30-7b41-44d9-86f8-5934030011dc",
+            "text": "Гулять с комфортом \nпосле заката",
+            "sourceBox": [
+              790,
+              693,
+              1163,
+              828
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      }
+    ]
+  },
+  {
+    "scene": "S62.1",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 75,
+        "sourceText": "Плечи затекли. Выйду размяться.",
+        "newText": "Короткая разминка, игра с мячом, тренировка в клубе или катание на льду.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 75,
+        "endFrame": 275,
+        "sourceText": "Начать с короткой силовой разминки",
+        "newText": "Начать с короткой силовой разминки",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 275,
+        "endFrame": 475,
+        "sourceText": "Выделить время для спокойной практики",
+        "newText": "Выделить время для спокойной практики",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 475,
+        "endFrame": 550,
+        "sourceText": "Мы во дворе. Сыграем?",
+        "newText": "Подберем формат занятий под привычный ритм недели.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 550,
+        "endFrame": 750,
+        "sourceText": "Собраться на игру с друзьями или семьей",
+        "newText": "Собраться на игру с друзьями или семьей",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 750,
+        "endFrame": 875,
+        "sourceText": "Будний вечер в XFIT Point",
+        "newText": "XFIT Point Эко Бунино: Куприна,38к1. Выберите удобный формат и время тренировки.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 875,
+        "endFrame": 1000,
+        "sourceText": "Выходной на льду",
+        "newText": "Самолет Арена: массовое катание. Уточните сеанс, прокат и маршрут.",
+        "action": "recompose_fact_without_characters"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 75,
+        "visibleText": "Короткая разминка, игра с мячом, тренировка в клубе или катание на льду.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 75,
+        "endFrame": 275,
+        "visibleText": "Начать с короткой силовой разминки Турники, кольца и рукоход рядом с домами",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "3c3716ec-2635-4523-9ae9-75cd75c94d0c",
+            "text": "Крепкий хват — \nуверенный прогресс",
+            "sourceBox": [
+              750,
+              334,
+              1123,
+              467
+            ]
+          },
+          {
+            "captionId": "b8113e51-90d4-466f-8d67-5491d50ac55f",
+            "text": "Подтягиваться \nк новым результатам",
+            "sourceBox": [
+              1346,
+              429,
+              1728,
+              562
+            ]
+          },
+          {
+            "captionId": "67650dac-7112-479c-bc29-bb0a66ea5764",
+            "text": "Укреплять руки, плечи \nи мышцы корпуса",
+            "sourceBox": [
+              30,
+              466,
+              441,
+              601
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 275,
+        "endFrame": 475,
+        "visibleText": "Выделить время для спокойной практики Зеленое пространство для занятий на свежем воздухе",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "42720712-8c3f-4051-ac89-af370cf04c6a",
+            "text": "Поймать утренний дзен\nрядом с домом",
+            "sourceBox": [
+              1139,
+              249,
+              1561,
+              384
+            ]
+          },
+          {
+            "captionId": "dd8dfb14-c5aa-416d-8c44-b768616b3b2c",
+            "text": "Летний луг — \nпрямо за порогом",
+            "sourceBox": [
+              74,
+              305,
+              413,
+              441
+            ]
+          },
+          {
+            "captionId": "049b2030-72f5-4e7e-90de-9e32462e0ae9",
+            "text": "Присесть, выдохнуть, \nпочувствовать момент",
+            "sourceBox": [
+              31,
+              555,
+              438,
+              691
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 475,
+        "endFrame": 550,
+        "visibleText": "Подберем формат занятий под привычный ритм недели.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 550,
+        "endFrame": 750,
+        "visibleText": "Собраться на игру с друзьями или семьей Игровая площадка во дворе и места для паузы",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "4c2d76f2-3c1f-4d9b-a97d-83bd88d512d7",
+            "text": "Больше игры, \nменьше экранов",
+            "sourceBox": [
+              115,
+              615,
+              428,
+              750
+            ]
+          },
+          {
+            "captionId": "8dc2a32e-c31e-438f-87ba-715e3a8dff41",
+            "text": "Маленький матч \nпосле большого дня",
+            "sourceBox": [
+              1525,
+              673,
+              1894,
+              808
+            ]
+          },
+          {
+            "captionId": "957b2892-af75-426e-ac85-674d36438dd3",
+            "text": "Перевести дух \nи поболтать о своем",
+            "sourceBox": [
+              837,
+              814,
+              1208,
+              949
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 750,
+        "endFrame": 875,
+        "visibleText": "XFIT Point Эко Бунино. Куприна, 38, корпус 1. Тренажеры, свободные веса и растяжка. Расписание, часы и условия уточняем у клуба. Фото квартала — контекст расположения.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 875,
+        "endFrame": 1000,
+        "visibleText": "Самолет Арена: массовое катание. Уточните сеанс, прокат и маршрут.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "S63.1",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 75,
+        "sourceText": "Я задержусь. Бери книгу, встретимся у перголы!",
+        "newText": "Для спокойного отдыха — дорожки, тень, места для чтения и разговора.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 75,
+        "endFrame": 275,
+        "sourceText": "Выйти на прогулку без большого плана",
+        "newText": "Выйти на прогулку без большого плана",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 275,
+        "endFrame": 475,
+        "sourceText": "Сделать паузу с книгой или близким человеком",
+        "newText": "Сделать паузу с книгой или близким человеком",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 475,
+        "endFrame": 550,
+        "sourceText": "Я успела почитать. Присядем? Столько новостей.",
+        "newText": "Выберите маршрут с удобными местами для паузы.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 550,
+        "endFrame": 750,
+        "sourceText": "Остаться на разговор или партию в шахматы",
+        "newText": "Остаться на разговор или партию в шахматы",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 75,
+        "visibleText": "Для спокойного отдыха — дорожки, тень, места для чтения и разговора.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 75,
+        "endFrame": 275,
+        "visibleText": "Выйти на прогулку без большого плана Пергола с качелями, дорожки и скульптуры на аллее",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "af8f418a-5ca3-4b9e-9766-4725a41a4f19",
+            "text": "Ловить лето \nв кружевной тени",
+            "sourceBox": [
+              948,
+              254,
+              1282,
+              389
+            ]
+          },
+          {
+            "captionId": "791a91c6-56b0-4cc8-af60-162428c4978a",
+            "text": "Качаться, общаться \nи отпускать заботы",
+            "sourceBox": [
+              45,
+              538,
+              409,
+              673
+            ]
+          },
+          {
+            "captionId": "48042216-d790-4159-b604-fcce1020c0b6",
+            "text": "Прогулка без повода — \nпрямо у дома",
+            "sourceBox": [
+              1260,
+              717,
+              1687,
+              851
+            ]
+          },
+          {
+            "captionId": "0da51e18-de28-44ea-a495-c8a844822dfb",
+            "text": "Встречать маленькие \nчудеса по пути домой",
+            "sourceBox": [
+              478,
+              809,
+              872,
+              944
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 275,
+        "endFrame": 475,
+        "visibleText": "Сделать паузу с книгой или близким человеком Лежаки, тень перголы и скамьи вдоль прогулочного пути",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "d57e97fd-0f26-4c01-9ce9-2f0c8f58d106",
+            "text": "Кружевная прохлада \nв летний день",
+            "sourceBox": [
+              463,
+              145,
+              851,
+              278
+            ]
+          },
+          {
+            "captionId": "19e6d75f-1c7d-408d-92f1-769f2f4a4ba8",
+            "text": "Идти по ровным \nдорожкам без спешки",
+            "sourceBox": [
+              1491,
+              476,
+              1890,
+              611
+            ]
+          },
+          {
+            "captionId": "835c1532-92dd-49fe-944a-b1cc680aa8d6",
+            "text": "Отдыхать на лежаке \nи наблюдать за кварталом",
+            "sourceBox": [
+              8,
+              541,
+              471,
+              676
+            ]
+          },
+          {
+            "captionId": "41933137-f6e1-4461-a515-7dc38f52a15d",
+            "text": "Присесть на минутку. \nОстаться на разговор",
+            "sourceBox": [
+              1029,
+              594,
+              1421,
+              729
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 475,
+        "endFrame": 550,
+        "visibleText": "Выберите маршрут с удобными местами для паузы.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 550,
+        "endFrame": 750,
+        "visibleText": "Остаться на разговор или партию в шахматы Беседка с местами для общения во дворе",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [
+          {
+            "captionId": "587606be-db33-4024-b424-b175e4f5f90b",
+            "text": "Посидеть рядом, \nпоговорить по душам",
+            "sourceBox": [
+              839,
+              291,
+              1231,
+              426
+            ]
+          },
+          {
+            "captionId": "f47d0f62-cd7e-4c07-bf71-cc1e25f067b9",
+            "text": "Сыграть партию \nв шахматы",
+            "sourceBox": [
+              1356,
+              476,
+              1673,
+              610
+            ]
+          }
+        ],
+        "arrowsRegistered": true
+      }
+    ]
+  },
+  {
+    "scene": "T01.1",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 81,
+        "sourceText": "Когда мы в последний раз были в том саду?",
+        "newText": "От дома — к остановке и действующим автобусным маршрутам.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 81,
+        "endFrame": 153,
+        "sourceText": "Вера, у тебя сегодня есть час на прогулку?",
+        "newText": "Сравним полный путь до метро в привычный час.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 153,
+        "endFrame": 253,
+        "sourceText": "Остановки у дома",
+        "newText": "Остановки у дома",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 253,
+        "endFrame": 353,
+        "sourceText": "Автобусы 971 и 917",
+        "newText": "Автобусы 971 и 917",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 353,
+        "endFrame": 503,
+        "sourceText": "Пеший маршрут и ориентиры",
+        "newText": "Пеший маршрут и ориентиры",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 503,
+        "endFrame": 583,
+        "sourceText": "Снимок взял. Теперь решим, где встретимся.",
+        "newText": "Сравним полный путь до метро в привычный час.",
+        "action": "replace_character_scene"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 81,
+        "visibleText": "От дома — к остановке и действующим автобусным маршрутам.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 81,
+        "endFrame": 153,
+        "visibleText": "Сравним полный путь до метро в привычный час.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 153,
+        "endFrame": 253,
+        "visibleText": "Остановки у дома",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 253,
+        "endFrame": 353,
+        "visibleText": "Автобусы 971 и 917",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 353,
+        "endFrame": 503,
+        "visibleText": "Пеший маршрут и ориентиры",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 503,
+        "endFrame": 583,
+        "visibleText": "Сравним полный путь до метро в привычный час.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "T01.2",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 90,
+        "sourceText": "Выбрать место до поезда",
+        "newText": "Работа, учеба и встречи — сравним направления, которые важны вам.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 90,
+        "endFrame": 165,
+        "sourceText": "Три часа на встречу",
+        "newText": "Пеший участок и пересадки добавляются к времени в метро.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 165,
+        "endFrame": 265,
+        "sourceText": "Город · ВДНХ, учеба, работа и встречи",
+        "newText": "Город · ВДНХ, учеба, работа и встречи",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 265,
+        "endFrame": 390,
+        "sourceText": "Стадионы и прогулка у Воробьевых гор",
+        "newText": "Стадионы и прогулка у Воробьевых гор",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 390,
+        "endFrame": 540,
+        "sourceText": "Аэропорты · участок в метро и пересадка",
+        "newText": "Аэропорты · участок в метро и пересадка",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 540,
+        "endFrame": 640,
+        "sourceText": "Ленинградский, Ярославский, Казанский и другие вокзалы",
+        "newText": "Ленинградский, Ярославский, Казанский и другие вокзалы",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 640,
+        "endFrame": 740,
+        "sourceText": "Другие вокзалы Москвы",
+        "newText": "Другие вокзалы Москвы",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 740,
+        "endFrame": 915,
+        "sourceText": "Популярные направления · выбираем сад",
+        "newText": "Популярные направления · выбираем сад",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 915,
+        "endFrame": 1027,
+        "sourceText": "Пешая часть считается отдельно",
+        "newText": "В этом примере до метро — около 25 минут по экотропе. Добавьте ожидание транспорта, пересадки и путь от станции к нужному адресу.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 1027,
+        "endFrame": 1097,
+        "sourceText": "Встреча в саду",
+        "newText": "Работа, учеба и встречи — сравним направления, которые важны вам.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 1097,
+        "endFrame": 1177,
+        "sourceText": "Тот же ракурс",
+        "newText": "Пеший участок и пересадки добавляются к времени в метро.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 11,
+        "newChapter": 11,
+        "startFrame": 1177,
+        "endFrame": 1247,
+        "sourceText": "Две фотографии",
+        "newText": "Выберите несколько мест — проверим путь от выбранного дома.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 12,
+        "newChapter": 12,
+        "startFrame": 1247,
+        "endFrame": 1422,
+        "sourceText": "Следующая прогулка · после продления",
+        "newText": "После продления линии появится еще одно направление: дорога от будущей станции до парка считается отдельно.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 13,
+        "newChapter": 13,
+        "startFrame": 1422,
+        "endFrame": 1500,
+        "sourceText": "Вера, встань у деревянной сцены.",
+        "newText": "Вера, встань у деревянной сцены.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 14,
+        "newChapter": 14,
+        "startFrame": 1500,
+        "endFrame": 1592,
+        "sourceText": "А второй снимок сделаем у воды.",
+        "newText": "А второй снимок сделаем у воды.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 15,
+        "newChapter": 15,
+        "startFrame": 1592,
+        "endFrame": 1682,
+        "sourceText": "Мысль героя",
+        "newText": "Работа, учеба и встречи — сравним направления, которые важны вам.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 16,
+        "newChapter": 16,
+        "startFrame": 1682,
+        "endFrame": 1932,
+        "sourceText": "Все 26 направлений по времени",
+        "newText": "Все 26 направлений по времени",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 90,
+        "visibleText": "Работа, учеба и встречи — сравним направления, которые важны вам.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 90,
+        "endFrame": 165,
+        "visibleText": "Пеший участок и пересадки добавляются к времени в метро.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 165,
+        "endFrame": 265,
+        "visibleText": "Город · ВДНХ, учеба, работа и встречи",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 265,
+        "endFrame": 390,
+        "visibleText": "Стадионы и прогулка у Воробьевых гор",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 390,
+        "endFrame": 540,
+        "visibleText": "Аэропорты · участок в метро и пересадка",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 540,
+        "endFrame": 640,
+        "visibleText": "Ленинградский, Ярославский, Казанский и другие вокзалы",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 640,
+        "endFrame": 740,
+        "visibleText": "Другие вокзалы Москвы",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 740,
+        "endFrame": 915,
+        "visibleText": "Популярные направления · выбираем сад",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 915,
+        "endFrame": 1027,
+        "visibleText": "В этом примере до метро — около 25 минут по экотропе. Добавьте ожидание транспорта, пересадки и путь от станции к нужному адресу.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 1027,
+        "endFrame": 1097,
+        "visibleText": "Работа, учеба и встречи — сравним направления, которые важны вам.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 1097,
+        "endFrame": 1177,
+        "visibleText": "Пеший участок и пересадки добавляются к времени в метро.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 11,
+        "newChapter": 11,
+        "startFrame": 1177,
+        "endFrame": 1247,
+        "visibleText": "Выберите несколько мест — проверим путь от выбранного дома.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 12,
+        "newChapter": 12,
+        "startFrame": 1247,
+        "endFrame": 1337,
+        "visibleText": "После продления линии появится еще одно направление: дорога от будущей станции до парка считается отдельно.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 13,
+        "newChapter": 13,
+        "startFrame": 1337,
+        "endFrame": 1587,
+        "visibleText": "Все 26 направлений по времени",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "T01.3",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 82,
+        "sourceText": "Вера - На чай после работы? Я же на другом конце БКЛ.",
+        "newText": "Действующие поездки и будущие связи показаны раздельно.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 82,
+        "endFrame": 207,
+        "sourceText": "Илья · сегодня - Доезжай до «Новомосковской». Я тебя там встречу.",
+        "newText": "Илья · сегодня - Доезжай до «Новомосковской». Я тебя там встречу.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 207,
+        "endFrame": 357,
+        "sourceText": "После открытия «Сосенок» - Поезд пойдет дальше. Можно будет выйти на одну станцию позже.",
+        "newText": "После открытия «Сосенок» - Поезд пойдет дальше. Можно будет выйти на одну станцию позже.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 357,
+        "endFrame": 457,
+        "sourceText": "Вера · с Большой кольцевой - Значит, на «Новаторской» пересяду и доеду прямо до «Сосенок»?",
+        "newText": "Вера · с Большой кольцевой - Значит, на «Новаторской» пересяду и доеду прямо до «Сосенок»?",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 457,
+        "endFrame": 557,
+        "sourceText": "Илья · с Московского центрального кольца - Да. А когда поедешь с МЦК, сможешь пересесть на «ЗИЛе».",
+        "newText": "Илья · с Московского центрального кольца - Да. А когда поедешь с МЦК, сможешь пересесть на «ЗИЛе».",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 557,
+        "endFrame": 632,
+        "sourceText": "Ориентиры на схеме - 17 и 29 минут - от действующей «Новомосковской».",
+        "newText": "Ориентиры на схеме - 17 и 29 минут - от действующей «Новомосковской».",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 632,
+        "endFrame": 812,
+        "sourceText": "Прогноз города · до БКЛ",
+        "newText": "После продления: в исходном прогнозе поездка к БКЛ — 25 вместо 45 минут для жителей зоны обслуживания Сосенок. Полный путь от квартиры считаем отдельно.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 812,
+        "endFrame": 997,
+        "sourceText": "В другую сторону · Троицк",
+        "newText": "В другую сторону — Троицк. До парка от будущей станции нужен отдельный маршрут.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 997,
+        "endFrame": 1085,
+        "sourceText": "В следующий раз встретимся здесь?",
+        "newText": "В следующий раз встретимся здесь?",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 1085,
+        "endFrame": 1163,
+        "sourceText": "Прогуляемся от реки до сцены.",
+        "newText": "Прогуляемся от реки до сцены.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 1163,
+        "endFrame": 1251,
+        "sourceText": "Вера - Тогда присылай адрес. В следующий раз чай у тебя!",
+        "newText": "Действующие поездки и будущие связи показаны раздельно.",
+        "action": "replace_character_scene"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 82,
+        "visibleText": "Действующие поездки и будущие связи показаны раздельно.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 82,
+        "endFrame": 207,
+        "visibleText": "Илья · сегодня - Доезжай до «Новомосковской». Я тебя там встречу.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 207,
+        "endFrame": 357,
+        "visibleText": "После открытия «Сосенок» - Поезд пойдет дальше. Можно будет выйти на одну станцию позже.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 357,
+        "endFrame": 457,
+        "visibleText": "Вера · с Большой кольцевой - Значит, на «Новаторской» пересяду и доеду прямо до «Сосенок»?",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 457,
+        "endFrame": 557,
+        "visibleText": "Илья · с Московского центрального кольца - Да. А когда поедешь с МЦК, сможешь пересесть на «ЗИЛе».",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 557,
+        "endFrame": 632,
+        "visibleText": "Ориентиры на схеме - 17 и 29 минут - от действующей «Новомосковской».",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 632,
+        "endFrame": 812,
+        "visibleText": "После продления: в исходном прогнозе поездка к БКЛ — 25 вместо 45 минут для жителей зоны обслуживания Сосенок. Полный путь от квартиры считаем отдельно.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 812,
+        "endFrame": 997,
+        "visibleText": "В другую сторону — Троицк. До парка от будущей станции нужен отдельный маршрут.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 997,
+        "endFrame": 1085,
+        "visibleText": "В следующий раз встретимся здесь?",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 1085,
+        "endFrame": 1163,
+        "visibleText": "Прогуляемся от реки до сцены.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 1163,
+        "endFrame": 1251,
+        "visibleText": "Действующие поездки и будущие связи показаны раздельно.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "T02.1",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 80,
+        "sourceText": "Пап, а в музее она правда вот такая маленькая?",
+        "newText": "На автомобиле — через проспект Куприна и Калужское шоссе.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 80,
+        "endFrame": 147,
+        "sourceText": "Возьми альбом. Сравним.",
+        "newText": "Текущая дорога и проектируемые связи — разные сценарии.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 147,
+        "endFrame": 247,
+        "sourceText": "Выезд из квартала",
+        "newText": "Выезд из квартала",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 247,
+        "endFrame": 372,
+        "sourceText": "Сегодняшняя поездка",
+        "newText": "Сегодняшняя поездка",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 372,
+        "endFrame": 472,
+        "sourceText": "Перспектива",
+        "newText": "Перспектива",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 472,
+        "endFrame": 536,
+        "sourceText": "Дальше до галереи - пешком.",
+        "newText": "Текущая дорога и проектируемые связи — разные сценарии.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 536,
+        "endFrame": 616,
+        "sourceText": "Пап. Она же во всю стену!",
+        "newText": "На автомобиле — через проспект Куприна и Калужское шоссе.",
+        "action": "replace_character_scene"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 80,
+        "visibleText": "На автомобиле — через проспект Куприна и Калужское шоссе.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 80,
+        "endFrame": 147,
+        "visibleText": "Текущая дорога и проектируемые связи — разные сценарии.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 147,
+        "endFrame": 247,
+        "visibleText": "Выезд из квартала",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 247,
+        "endFrame": 372,
+        "visibleText": "Сегодняшняя поездка",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 372,
+        "endFrame": 472,
+        "visibleText": "Перспектива",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 472,
+        "endFrame": 536,
+        "visibleText": "Текущая дорога и проектируемые связи — разные сценарии.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 536,
+        "endFrame": 616,
+        "visibleText": "На автомобиле — через проспект Куприна и Калужское шоссе.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "T02.2",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 100,
+        "sourceText": "Пап, а по синей линии к бабушке быстрее?",
+        "newText": "Сплошная линия — действующая дорога. Пунктир — проектные связи.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 100,
+        "endFrame": 250,
+        "sourceText": "Пунктир показывает дороги в проекте. Сегодня едем по сплошной линии.",
+        "newText": "Пунктир показывает дороги в проекте. Сегодня едем по сплошной линии.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 250,
+        "endFrame": 400,
+        "sourceText": "На будущее смотрим связи с Южным Бутовом и Калужским шоссе.",
+        "newText": "На будущее смотрим связи с Южным Бутовом и Калужским шоссе.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 400,
+        "endFrame": 500,
+        "sourceText": "Тогда карандашом. Дорисую, когда откроют.",
+        "newText": "Проверим, какие направления доступны сейчас.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 500,
+        "endFrame": 675,
+        "sourceText": "Как читать схему",
+        "newText": "Как читать схему",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 100,
+        "visibleText": "Сплошная линия — действующая дорога. Пунктир — проектные связи.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 100,
+        "endFrame": 250,
+        "visibleText": "Пунктир показывает дороги в проекте. Сегодня едем по сплошной линии.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 250,
+        "endFrame": 400,
+        "visibleText": "На будущее смотрим связи с Южным Бутовом и Калужским шоссе.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 400,
+        "endFrame": 500,
+        "visibleText": "Проверим, какие направления доступны сейчас.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 500,
+        "endFrame": 675,
+        "visibleText": "Как читать схему",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "T02.3",
+    "previousFactLedger": "FACT_LEDGER.json",
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 75,
+        "visibleText": "Дома — лес по соседству. В городе — планы на каждый день.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 75,
+        "endFrame": 175,
+        "visibleText": "Из квартала — через проспект Куприна. Сначала — понятный выезд из квартала.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 175,
+        "endFrame": 275,
+        "visibleText": "Утром — на занятия или встречу у МГУ. Работа и учеба на юго-западе Москвы.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 275,
+        "endFrame": 350,
+        "visibleText": "Калужское шоссе — один из выездов в город. Полный путь проверяем до вашего адреса.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 350,
+        "endFrame": 425,
+        "visibleText": "После дел — встреча в центре. Кремль и Москва-река — ориентиры для поездки.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 425,
+        "endFrame": 500,
+        "visibleText": "Сегодня — музей. В другой раз — друзья. Выбираете место — сравниваете дорогу.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 500,
+        "endFrame": 575,
+        "visibleText": "В другой день — к рейсу. Во Внуково — отдельный маршрут.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 575,
+        "endFrame": 700,
+        "visibleText": "К самолету — с запасом на дорогу. Парковку и путь до терминала считаем отдельно.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 700,
+        "endFrame": 800,
+        "visibleText": "Дом у леса. Город — по вашему плану. Выберем квартиру и сравним ваши маршруты.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "T02.4",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 100,
+        "sourceText": "Фонтан уже есть. А как нарисовать воду, если она все время движется?",
+        "newText": "Для выходного можно выбрать парк и маршрут за пределами квартала.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 100,
+        "endFrame": 225,
+        "sourceText": "Поедем к прудам в Южном Бутове. Там можно посидеть у воды.",
+        "newText": "Поедем к прудам в Южном Бутове. Там можно посидеть у воды.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 225,
+        "endFrame": 325,
+        "sourceText": "Если рисовать отражение, оно чуть-чуть другое каждую минуту!",
+        "newText": "Для выходного можно выбрать парк и маршрут за пределами квартала.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 325,
+        "endFrame": 505,
+        "sourceText": "Идея следующего рисунка · Троицк",
+        "newText": "После открытия южного участка — еще один способ добраться в Троицк. Парк не у самой станции.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 505,
+        "endFrame": 597,
+        "sourceText": "Пап, смотри, как деревья отражаются в реке!",
+        "newText": "Пап, смотри, как деревья отражаются в реке!",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 597,
+        "endFrame": 680,
+        "sourceText": "А после рисунка - на качели?",
+        "newText": "А после рисунка - на качели?",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 680,
+        "endFrame": 780,
+        "sourceText": "Покажу бабушке, как в воде поместилось целое дерево.",
+        "newText": "Для выходного можно выбрать парк и маршрут за пределами квартала.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 780,
+        "endFrame": 980,
+        "sourceText": "Выходной на машине",
+        "newText": "Выходной на машине",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 100,
+        "visibleText": "Для выходного можно выбрать парк и маршрут за пределами квартала.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 100,
+        "endFrame": 225,
+        "visibleText": "Поедем к прудам в Южном Бутове. Там можно посидеть у воды.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 225,
+        "endFrame": 325,
+        "visibleText": "Для выходного можно выбрать парк и маршрут за пределами квартала.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 325,
+        "endFrame": 425,
+        "visibleText": "После открытия южного участка — еще один способ добраться в Троицк. Парк не у самой станции.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 425,
+        "endFrame": 625,
+        "visibleText": "Выходной на машине",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "T02.5",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 100,
+        "sourceText": "Пап, листок! Он выпал, когда я доставала альбом.",
+        "newText": "Парковка становится частью ежедневного пути домой.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 100,
+        "endFrame": 225,
+        "sourceText": "Поставили машину на свободное место. Теперь можно собрать вещи.",
+        "newText": "Поставили машину на свободное место. Теперь можно собрать вещи.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 225,
+        "endFrame": 325,
+        "sourceText": "Держи рисунок, а сумки возьму я.",
+        "newText": "Парковка становится частью ежедневного пути домой.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 325,
+        "endFrame": 425,
+        "sourceText": "Дома вклею его рядом с фонтаном.",
+        "newText": "При просмотре пройдите от места парковки до своего подъезда.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 425,
+        "endFrame": 600,
+        "sourceText": "Парковка у выбранного дома",
+        "newText": "Парковка у выбранного дома",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 100,
+        "visibleText": "Парковка становится частью ежедневного пути домой.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 100,
+        "endFrame": 225,
+        "visibleText": "Поставили машину на свободное место. Теперь можно собрать вещи.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 225,
+        "endFrame": 325,
+        "visibleText": "Парковка становится частью ежедневного пути домой.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 325,
+        "endFrame": 425,
+        "visibleText": "При просмотре пройдите от места парковки до своего подъезда.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 425,
+        "endFrame": 600,
+        "visibleText": "Парковка у выбранного дома",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "T02.6",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 75,
+        "sourceText": "Другой способ попасть в галерею",
+        "newText": "Для той же поездки можно сравнить автомобиль и метро.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 75,
+        "endFrame": 175,
+        "sourceText": "В город · Третьяковская галерея",
+        "newText": "В город · Третьяковская галерея",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 175,
+        "endFrame": 300,
+        "sourceText": "Парки и стадионы",
+        "newText": "Парки и стадионы",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 300,
+        "endFrame": 450,
+        "sourceText": "Аэропорты · где заканчивается расчет",
+        "newText": "Аэропорты · где заканчивается расчет",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 450,
+        "endFrame": 550,
+        "sourceText": "К родным · вокзалы",
+        "newText": "К родным · вокзалы",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 550,
+        "endFrame": 650,
+        "sourceText": "Другие вокзалы · Павелецкий",
+        "newText": "Другие вокзалы · Павелецкий",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 650,
+        "endFrame": 825,
+        "sourceText": "Выбрать свой маршрут",
+        "newText": "Выбрать свой маршрут",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 825,
+        "endFrame": 925,
+        "sourceText": "Сравнить полные маршруты",
+        "newText": "Сравнить полные маршруты",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 925,
+        "endFrame": 1013,
+        "sourceText": "Следующая семейная поездка",
+        "newText": "Для той же поездки можно сравнить автомобиль и метро.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 1013,
+        "endFrame": 1188,
+        "sourceText": "Две стороны будущей линии",
+        "newText": "Сегодня — через Новомосковскую. После продления — возможность поездки в сторону Троицка.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 1188,
+        "endFrame": 1268,
+        "sourceText": "Сначала прокатимся с горки…",
+        "newText": "Сначала прокатимся с горки…",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 11,
+        "newChapter": 11,
+        "startFrame": 1268,
+        "endFrame": 1354,
+        "sourceText": "…а потом возьмем альбом и спустимся к воде.",
+        "newText": "…а потом возьмем альбом и спустимся к воде.",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 12,
+        "newChapter": 12,
+        "startFrame": 1354,
+        "endFrame": 1444,
+        "sourceText": "Мысль героя",
+        "newText": "Для той же поездки можно сравнить автомобиль и метро.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 13,
+        "newChapter": 13,
+        "startFrame": 1444,
+        "endFrame": 1694,
+        "sourceText": "Все 26 направлений по времени",
+        "newText": "Все 26 направлений по времени",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 75,
+        "visibleText": "Для той же поездки можно сравнить автомобиль и метро.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 75,
+        "endFrame": 175,
+        "visibleText": "В город · Третьяковская галерея",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 175,
+        "endFrame": 300,
+        "visibleText": "Парки и стадионы",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 300,
+        "endFrame": 450,
+        "visibleText": "Аэропорты · где заканчивается расчет",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 450,
+        "endFrame": 550,
+        "visibleText": "К родным · вокзалы",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 550,
+        "endFrame": 650,
+        "visibleText": "Другие вокзалы · Павелецкий",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 650,
+        "endFrame": 825,
+        "visibleText": "Выбрать свой маршрут",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 825,
+        "endFrame": 925,
+        "visibleText": "Сравнить полные маршруты",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 8,
+        "newChapter": 8,
+        "startFrame": 925,
+        "endFrame": 1013,
+        "visibleText": "Для той же поездки можно сравнить автомобиль и метро.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 9,
+        "newChapter": 9,
+        "startFrame": 1013,
+        "endFrame": 1103,
+        "visibleText": "Сегодня — через Новомосковскую. После продления — возможность поездки в сторону Троицка.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 10,
+        "newChapter": 10,
+        "startFrame": 1103,
+        "endFrame": 1353,
+        "visibleText": "Все 26 направлений по времени",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "U05",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 75,
+        "sourceText": "У Ильи - старый снимок. У папы с дочкой - альбом.",
+        "newText": "Выберите привычные поездки: на машине или общественном транспорте.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 75,
+        "endFrame": 150,
+        "sourceText": "Квартал",
+        "newText": "Квартал",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 150,
+        "endFrame": 250,
+        "sourceText": "Выезд в город",
+        "newText": "Выезд в город",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 250,
+        "endFrame": 350,
+        "sourceText": "Действующие маршруты",
+        "newText": "Действующие маршруты",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 350,
+        "endFrame": 515,
+        "sourceText": "После продления · два направления",
+        "newText": "После открытия южного участка: поездки по БКЛ и отдельный путь от будущей станции до парка в Троицке.",
+        "action": "recompose_fact_without_characters"
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 515,
+        "endFrame": 593,
+        "sourceText": "Пройти по деревянной набережной",
+        "newText": "Пройти по деревянной набережной",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 593,
+        "endFrame": 671,
+        "sourceText": "А потом задержаться у горок",
+        "newText": "А потом задержаться у горок",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 671,
+        "endFrame": 759,
+        "sourceText": "Прогуляться в саду или увидеть картину вживую?",
+        "newText": "Сравним путь от конкретного корпуса, а не только время на схеме.",
+        "action": "replace_character_scene"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 75,
+        "visibleText": "Выберите привычные поездки: на машине или общественном транспорте.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 75,
+        "endFrame": 150,
+        "visibleText": "Квартал",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 150,
+        "endFrame": 250,
+        "visibleText": "Выезд в город",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 250,
+        "endFrame": 350,
+        "visibleText": "Действующие маршруты",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 350,
+        "endFrame": 515,
+        "visibleText": "После открытия южного участка: поездки по БКЛ и отдельный путь от будущей станции до парка в Троицке.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 5,
+        "newChapter": 5,
+        "startFrame": 515,
+        "endFrame": 593,
+        "visibleText": "Парки у Десны",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 6,
+        "newChapter": 6,
+        "startFrame": 593,
+        "endFrame": 671,
+        "visibleText": "Научная экскурсия в Троицке",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 7,
+        "newChapter": 7,
+        "startFrame": 671,
+        "endFrame": 759,
+        "visibleText": "Сравним путь от конкретного корпуса, а не только время на схеме.",
+        "action": "native factual/geographical interval retained with prior boundary holds",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  },
+  {
+    "scene": "U07R",
+    "previousFactLedger": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 95,
+        "sourceText": "В выходной встретимся все вместе? Можно в кино или просто на прогулку.",
+        "newText": "В выходной можно выбрать кино, покупки или прогулку у дома.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 95,
+        "endFrame": 195,
+        "sourceText": "Кино и покупки · «Бутово Молл»",
+        "newText": "Кино и покупки · «Бутово Молл»",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 195,
+        "endFrame": 295,
+        "sourceText": "Прогулка по бульвару",
+        "newText": "Прогулка по бульвару",
+        "action": "keep_exact_source_interval"
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 295,
+        "endFrame": 377,
+        "sourceText": "Давай начнем с прогулки у дома. Дети уже придумали, во что играть.",
+        "newText": "Вернемся к тому, что доступно в самом квартале.",
+        "action": "replace_character_scene"
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 377,
+        "endFrame": 477,
+        "sourceText": "В своем дворе",
+        "newText": "В своем дворе",
+        "action": "keep_exact_source_interval"
+      }
+    ],
+    "sourceChapterToNewChapter": [
+      {
+        "sourceChapter": 0,
+        "newChapter": 0,
+        "startFrame": 0,
+        "endFrame": 95,
+        "visibleText": "В выходной можно выбрать кино, покупки или прогулку у дома.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 1,
+        "newChapter": 1,
+        "startFrame": 95,
+        "endFrame": 195,
+        "visibleText": "Выбрать кино или покупки · «Бутово Молл» · Чечерский проезд, 51",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 2,
+        "newChapter": 2,
+        "startFrame": 195,
+        "endFrame": 295,
+        "visibleText": "Или остаться на прогулку у дома · Бульвар между домами Эко Бунино",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 3,
+        "newChapter": 3,
+        "startFrame": 295,
+        "endFrame": 377,
+        "visibleText": "Вернемся к тому, что доступно в самом квартале.",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      },
+      {
+        "sourceChapter": 4,
+        "newChapter": 4,
+        "startFrame": 377,
+        "endFrame": 477,
+        "visibleText": "Вернуться в свой привычный квартал · Дальше - места для вашего отдыха во дворе",
+        "action": "clean real-photo / isolated-author-label composition, same timing",
+        "authorCaptions": [],
+        "arrowsRegistered": false
+      }
+    ]
+  }
+]

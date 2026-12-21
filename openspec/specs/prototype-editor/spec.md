@@ -224,3 +224,137 @@ The prototype SHALL support uploaded WebP images and WebM video in the presentat
 #### Scenario: Reject invalid media
 - **WHEN** a file is malformed, unsupported or exceeds the published limit
 - **THEN** the editor explains the issue and preserves the previous slide media and draft
+
+
+### Requirement: Browse immutable workspace content history
+The editor SHALL show the registered workspace ref and paginated commits for its content file, frozen to a head SHA, and SHALL validate a selected snapshot without changing the presentation.
+
+#### Scenario: Inspect an old save
+- **WHEN** the editor selects a commit from an older page
+- **THEN** its validated content metadata and commit link are shown
+- **AND** the current presentation and draft remain unchanged
+
+### Requirement: Restore content without rewriting Git history
+A confirmed restore SHALL archive the local draft and append a content-only commit using a non-force ref update, retaining application code and referenced historical media.
+
+#### Scenario: Continue after a restore
+- **WHEN** an editor confirms a historical snapshot with a write token
+- **THEN** the former head remains the parent of the restore commit
+- **AND** normal editing and publication continue from the restored state
+
+#### Scenario: Another commit appears
+- **WHEN** the workspace head changes after history was loaded
+- **THEN** a different remote payload is not overwritten
+- **AND** the local draft remains recoverable
+
+#### Scenario: The restore acknowledgment is lost
+- **WHEN** explicit retry finds the selected payload already saved
+- **THEN** the existing commit is acknowledged without a second restore commit
+
+
+#### Scenario: A live client sees restored media
+- **WHEN** a restore brings back uploaded media absent from the previously loaded head
+- **THEN** the client preview resolves that media at the restored commit without a page reload
+
+### Requirement: Start a separate workspace from a historical snapshot
+An editor with owner access SHALL be able to create a named registered copy from a selected snapshot, using the current final content as its merge baseline and preserving the source workspace.
+
+#### Scenario: Complete interrupted registration
+- **WHEN** the author branch was initialized but registry CAS failed
+- **THEN** retry with the same ID and source marker completes registration
+- **AND** existing edits in that author branch are preserved
+
+#### Scenario: Reuse historical media
+- **WHEN** a selected snapshot references WebP or WebM missing from current main
+- **THEN** the new branch includes those immutable Git blobs
+- **AND** an existing UUID with different content blocks the operation
+
+### Requirement: Explain history operations and protect credentials
+History operations SHALL show real progress, bound API requests, block repeated submission while pending, and keep tokens out of persistent storage.
+
+#### Scenario: A restore takes time
+- **WHEN** GitHub has not completed a requested write
+- **THEN** the stage and elapsed time remain visible and cancel is disabled
+- **AND** the token is cleared after the attempt or leaving the dialog
+
+
+### Requirement: Author optional icon headers on every frame
+Every original, added and answer-specific frame SHALL support an optional header above its heading with title, location and ordered icon captions. Its editor template SHALL be empty until manually filled.
+
+#### Scenario: An empty header
+- **WHEN** an editor opens any frame
+- **THEN** the header can be filled from an empty template or toolbar action
+- **AND** the client sees no placeholder or blank icon rows
+
+#### Scenario: Change header items
+- **WHEN** an editor adds, reorders or removes icon caption rows and saves
+- **THEN** the frame shows the resulting content in the same scaled composition for the manager and client
+- **AND** cancel preserves the previous content
+
+#### Scenario: A different answer
+- **WHEN** another answer-specific frame is selected
+- **THEN** its header can be authored independently without overwriting the first answer header
+
+#### Scenario: Choose ordinary importance markers
+- **WHEN** an editor chooses an icon for a caption
+- **THEN** common symbols for importance, information, questions, checks and flags are available before location-specific categories
+- **AND** the selected symbol is previewed beside the selector
+
+### Requirement: Persist icon header changes in existing workspace documents
+Header changes SHALL use the existing validated edit document, undo, local storage, preview and publication flow without changing sibling content fields or introducing a separate service.
+
+#### Scenario: Reload published metadata
+- **WHEN** header edits are published and opened in a fresh browser
+- **THEN** the same captions and icon choices are rendered for that frame
+- **AND** the current author workspace publication scope is preserved
+
+### Requirement: Preserve explicit caption line breaks
+Image captions SHALL preserve explicit newline characters through editing, local persistence, publication and client rendering.
+
+#### Scenario: Make a two-line caption
+- **WHEN** an editor enters Shift+Enter while editing a caption on the slide or Enter in its text dialog
+- **THEN** the saved caption contains a newline and appears on separate lines in both views
+
+
+### Requirement: Synchronize only the approved client content slice
+An explicitly approved source snapshot SHALL be copied into registered workspaces through descendant commits while preserving manager fields, navigation, later scenes and application code.
+
+#### Scenario: Approve Maria content through the start of infrastructure
+- **WHEN** the approved 17 frame records and their media are synchronized
+- **THEN** all four active copies contain the same client slice
+- **AND** their individual manager fields and unrelated records are preserved
+
+#### Scenario: A sync write acknowledgment is lost
+- **WHEN** a pending ref update may already have succeeded
+- **THEN** retry inspects the recorded candidate SHA and completes the same plan without resetting completed branches
+
+### Requirement: Share drawing and caption stacking in both views
+The editor SHALL provide front/back actions for drawings and captions using one persisted stacking order in manager and client views.
+
+#### Scenario: Bring an arrow above a caption
+- **WHEN** an editor selects the arrow and brings it to the front
+- **THEN** its pixels cover the caption at the overlap in both views
+- **AND** sending it backward reverses that order in both views
+
+#### Scenario: Select a covered caption
+- **WHEN** another object covers a caption
+- **THEN** the caption remains selectable in the object list and can be brought forward
+
+#### Scenario: Reload published layers
+- **WHEN** the edit snapshot is saved and reloaded
+- **THEN** layer order is retained with undo, preview and publication
+- **AND** legacy generic-field readers preserve the stored settings
+
+### Requirement: Preserve client description line breaks
+Client description paragraphs SHALL render explicit newlines in both views without changing the saved words.
+
+#### Scenario: Add a description line
+- **WHEN** the editor enters Enter in a description textarea or Shift+Enter inline
+- **THEN** the description displays separate lines in the manager preview and client screen
+
+### Requirement: Keep editor placeholders out of shared geometry
+Editor-only placeholders SHALL NOT shift the shared slide geometry relative to the client view.
+
+#### Scenario: A slide has an empty optional header
+- **WHEN** editing mode is enabled or disabled
+- **THEN** a drawing overlaps the same caption position in both modes

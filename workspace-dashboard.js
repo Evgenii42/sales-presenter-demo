@@ -1,4 +1,7 @@
-(() => {
+(async () => {
+  await PresenterWorkspace.ready;
+  if(!PresenterWorkspace.valid){document.getElementById('merge-status').textContent=PresenterWorkspace.error||'Неизвестная рабочая копия.';document.getElementById('load-workspaces').disabled=true;return;}
+  if(PresenterWorkspace.team){PresenterTeamDashboard.start();return;}
   'use strict';
   const W=PresenterWorkspace,M=PresenterMerge,G=PresenterWorkspaceGitHub,{validateDoc}=PresenterEditsModel(PresenterImages);
   const $=id=>document.getElementById(id),node=(tag,text,className)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(className)n.className=className;return n;};

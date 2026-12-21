@@ -1,0 +1,328 @@
+{
+  "edition": "r02",
+  "workspace": "evgeniiz",
+  "films": [
+    {
+      "id": "route-r02-u05",
+      "scene": "U05",
+      "title": "Две поездки в центр",
+      "src": "media/editor/route-u05-r02-e2dbf2f7.webm",
+      "sha256": "e2dbf2f75ffa66ba0cc4e2ca377cce1e74426dc3e8cf57a14306f58479b1f993",
+      "bytes": 12667620,
+      "frames": 438,
+      "seconds": 17.52,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "chapters": [
+        {
+          "time": 0.0,
+          "title": "У Ильи - старый снимок. У папы с дочкой - альбом."
+        },
+        {
+          "time": 3.0,
+          "title": "Квартал"
+        },
+        {
+          "time": 6.0,
+          "title": "Выезд в город"
+        },
+        {
+          "time": 10.0,
+          "title": "Действующие маршруты"
+        },
+        {
+          "time": 14.0,
+          "title": "Прогуляться в саду или увидеть картину вживую?"
+        }
+      ],
+      "keys": [
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",3,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+        "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-3284951ed38c2a53306b.webp\"]"
+      ],
+      "previousSrc": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm"
+    },
+    {
+      "id": "route-r02-t01-1",
+      "scene": "T01.1",
+      "title": "Илья находит старый снимок",
+      "src": "media/editor/route-t01-1-r02-88f44fb9.webm",
+      "sha256": "88f44fb9bbb0adfcd0bd55a55b90e60f8a3c4464d70d80193b954032ec6bc8dc",
+      "bytes": 7222888,
+      "frames": 583,
+      "seconds": 23.32,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "chapters": [
+        {
+          "time": 0.0,
+          "title": "Когда мы в последний раз были в том саду?"
+        },
+        {
+          "time": 3.24,
+          "title": "Вера, у тебя сегодня есть час на прогулку?"
+        },
+        {
+          "time": 6.12,
+          "title": "Остановки у дома"
+        },
+        {
+          "time": 10.12,
+          "title": "Автобусы 971 и 917"
+        },
+        {
+          "time": 14.12,
+          "title": "Пеший маршрут и ориентиры"
+        },
+        {
+          "time": 20.12,
+          "title": "Снимок взял. Теперь решим, где встретимся."
+        }
+      ],
+      "keys": [
+        "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]"
+      ],
+      "previousSrc": "media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm"
+    },
+    {
+      "id": "route-r02-t01-2",
+      "scene": "T01.2",
+      "title": "От дома к любимым местам",
+      "src": "media/editor/route-t01-2-r02-1b658544.webm",
+      "sha256": "1b65854403d4f58b48b1b501d2a2044a25b8131b8fe3ed5d1123482717e150a5",
+      "bytes": 9762448,
+      "frames": 1587,
+      "seconds": 63.48,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "chapters": [
+        {
+          "time": 0.0,
+          "title": "Выбрать место до поезда"
+        },
+        {
+          "time": 3.6,
+          "title": "Три часа на встречу"
+        },
+        {
+          "time": 6.6,
+          "title": "Город · ВДНХ, учеба, работа и встречи"
+        },
+        {
+          "time": 10.6,
+          "title": "Стадионы и прогулка у Воробьевых гор"
+        },
+        {
+          "time": 15.6,
+          "title": "Аэропорты · участок в метро и пересадка"
+        },
+        {
+          "time": 21.6,
+          "title": "Ленинградский, Ярославский, Казанский и другие вокзалы"
+        },
+        {
+          "time": 25.6,
+          "title": "Другие вокзалы Москвы"
+        },
+        {
+          "time": 29.6,
+          "title": "Популярные направления · выбираем сад"
+        },
+        {
+          "time": 36.6,
+          "title": "Пешая часть считается отдельно"
+        },
+        {
+          "time": 41.08,
+          "title": "Встреча в саду"
+        },
+        {
+          "time": 43.88,
+          "title": "Тот же ракурс"
+        },
+        {
+          "time": 47.08,
+          "title": "Две фотографии"
+        },
+        {
+          "time": 49.88,
+          "title": "Мысль героя"
+        },
+        {
+          "time": 53.48,
+          "title": "Все 26 направлений по времени"
+        }
+      ],
+      "keys": [
+        "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]"
+      ],
+      "previousSrc": "media/editor/75c0742d-0085-56dd-b191-498f45657153.webm"
+    },
+    {
+      "id": "route-r02-t01-3",
+      "scene": "T01.3",
+      "title": "В следующий раз - ко мне",
+      "src": "media/editor/route-t01-3-r02-b8cc4892.webm",
+      "sha256": "b8cc489228d195dc683dfb243b65fe041e722754d71b7386b55ef407db1b46f0",
+      "bytes": 8239391,
+      "frames": 720,
+      "seconds": 28.8,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "chapters": [
+        {
+          "time": 0.0,
+          "title": "А в следующий раз - ко мне? Как ты поедешь?"
+        },
+        {
+          "time": 3.28,
+          "title": "Сегодня и после открытия"
+        },
+        {
+          "time": 8.28,
+          "title": "Продление Троицкой линии"
+        },
+        {
+          "time": 14.28,
+          "title": "Связь с БКЛ"
+        },
+        {
+          "time": 18.28,
+          "title": "Связь с МЦК"
+        },
+        {
+          "time": 22.28,
+          "title": "Точка отсчета времени"
+        },
+        {
+          "time": 25.28,
+          "title": "Тогда следующий снимок сделаем у тебя!"
+        }
+      ],
+      "keys": [
+        "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]"
+      ],
+      "previousSrc": "media/editor/99b93861-b258-57da-990c-ccd138fc7bdb.webm"
+    },
+    {
+      "id": "route-r02-t02-1",
+      "scene": "T02.1",
+      "title": "Из альбома - в Третьяковку",
+      "src": "media/editor/route-t02-1-r02-40438b3c.webm",
+      "sha256": "40438b3cc4cdce4f48faf5dd6c89aacdb32475560f1dedd77abc534f64602957",
+      "bytes": 7512398,
+      "frames": 616,
+      "seconds": 24.64,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "chapters": [
+        {
+          "time": 0.0,
+          "title": "Пап, а в музее она правда вот такая маленькая?"
+        },
+        {
+          "time": 3.2,
+          "title": "Возьми альбом. Сравним."
+        },
+        {
+          "time": 5.88,
+          "title": "Выезд из квартала"
+        },
+        {
+          "time": 9.88,
+          "title": "Сегодняшняя поездка"
+        },
+        {
+          "time": 14.88,
+          "title": "Перспектива"
+        },
+        {
+          "time": 18.88,
+          "title": "Дальше до галереи - пешком."
+        },
+        {
+          "time": 21.44,
+          "title": "Пап. Она же во всю стену!"
+        }
+      ],
+      "keys": [
+        "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]"
+      ],
+      "previousSrc": "media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm"
+    },
+    {
+      "id": "route-r02-t02-6",
+      "scene": "T02.6",
+      "title": "Когда удобнее оставить машину",
+      "src": "media/editor/route-t02-6-r02-5e283e70.webm",
+      "sha256": "5e283e707e3f7fd5fc178eca9e99ded22af249c21311c61285f69e2f5e418451",
+      "bytes": 9284970,
+      "frames": 1353,
+      "seconds": 54.12,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "chapters": [
+        {
+          "time": 0.0,
+          "title": "Другой способ попасть в галерею"
+        },
+        {
+          "time": 3.0,
+          "title": "В город · Третьяковская галерея"
+        },
+        {
+          "time": 7.0,
+          "title": "Парки и стадионы"
+        },
+        {
+          "time": 12.0,
+          "title": "Аэропорты · где заканчивается расчет"
+        },
+        {
+          "time": 18.0,
+          "title": "К родным · вокзалы"
+        },
+        {
+          "time": 22.0,
+          "title": "Другие вокзалы · Павелецкий"
+        },
+        {
+          "time": 26.0,
+          "title": "Выбрать свой маршрут"
+        },
+        {
+          "time": 33.0,
+          "title": "Сравнить полные маршруты"
+        },
+        {
+          "time": 37.0,
+          "title": "Следующая семейная поездка"
+        },
+        {
+          "time": 40.52,
+          "title": "Мысль героя"
+        },
+        {
+          "time": 44.12,
+          "title": "Все 26 направлений по времени"
+        }
+      ],
+      "keys": [
+        "[\"eko-bunino\",\"T02.6\",\"brand\",\"\",0,\"media/routes-metro.webp\"]"
+      ],
+      "previousSrc": "media/editor/75c0742d-0085-56dd-b191-498f45657153.webm"
+    }
+  ],
+  "totalFrames": 5297,
+  "totalChapters": 50,
+  "sourceMastersUnchanged": true
+}

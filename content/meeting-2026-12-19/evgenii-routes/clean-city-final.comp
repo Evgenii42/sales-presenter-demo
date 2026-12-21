@@ -1,0 +1,3112 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 749 },
+	GlobalRange = { 0, 749 },
+	CurrentID = 176,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 21.2.0.0006",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	Tools = {
+		Base_city = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/city-clean-base-verified.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 16.5 } },
+		},
+		Photo_city_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/city-mgu.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 49.5 } },
+		},
+		Photo_city_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/city-rudn.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 82.5 } },
+		},
+		Photo_city_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/city-kremlin.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 115.5 } },
+		},
+		Photo_city_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/city-vdnh.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 148.5 } },
+		},
+		Photo_city_4 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/city-city.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 181.5 } },
+		},
+		Photo_city_5 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/city-gallery.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 214.5 } },
+		},
+		Base_stadiums = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stadiums-clean-base-verified.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 247.5 } },
+		},
+		Photo_stadiums_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stadiums-luzhniki.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 280.5 } },
+		},
+		Photo_stadiums_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stadiums-spartak.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 313.5 } },
+		},
+		Photo_stadiums_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stadiums-dynamo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 346.5 } },
+		},
+		Photo_stadiums_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stadiums-cska.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 379.5 } },
+		},
+		Photo_stadiums_4 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stadiums-lokomotiv.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 412.5 } },
+		},
+		Photo_stadiums_5 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stadiums-torpedo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 445.5 } },
+		},
+		Base_airports = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/airports-clean-base-verified.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 478.5 } },
+		},
+		Photo_airports_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/airports-vnukovo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 511.5 } },
+		},
+		Photo_airports_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/airports-sheremetyevo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 544.5 } },
+		},
+		Photo_airports_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/airports-domodedovo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 577.5 } },
+		},
+		Photo_airports_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/airports-zhukovsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 610.5 } },
+		},
+		Base_stations_a = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-a-clean-base-verified.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 643.5 } },
+		},
+		Photo_stations_a_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-a-leningradsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 676.5 } },
+		},
+		Photo_stations_a_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-a-yaroslavsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 709.5 } },
+		},
+		Photo_stations_a_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-a-kazansky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 742.5 } },
+		},
+		Photo_stations_a_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-a-kievsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 775.5 } },
+		},
+		Photo_stations_a_4 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-a-belorussky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 808.5 } },
+		},
+		Base_stations_b = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-b-clean-base-verified.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 841.5 } },
+		},
+		Photo_stations_b_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-b-paveletsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 874.5 } },
+		},
+		Photo_stations_b_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-b-kursky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 907.5 } },
+		},
+		Photo_stations_b_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-b-rizhsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 940.5 } },
+		},
+		Photo_stations_b_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-b-savyolovsky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 973.5 } },
+		},
+		Photo_stations_b_4 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-b-vostochny.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 1006.5 } },
+		},
+		Base_personal = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/personal-clean-base-verified.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 1039.5 } },
+		},
+		Photo_personal_0 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/personal-kremlin.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 1072.5 } },
+		},
+		Photo_personal_1 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/personal-vdnh.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 1105.5 } },
+		},
+		Photo_personal_2 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/personal-luzhniki.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 1138.5 } },
+		},
+		Photo_personal_3 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/personal-rudn.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 1171.5 } },
+		},
+		Photo_personal_4 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/personal-vnukovo.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 1204.5 } },
+		},
+		Photo_personal_5 = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/personal-kazansky.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 750,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 750
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 1237.5 } },
+		},
+		MediaIn1 = Loader {
+			ExtentSet = true,
+			CustomData = {
+				MediaProps = {
+					MEDIA_AUDIO_TRACKS_DESC = {
+						{
+							MEDIA_AUDIO_BIT_DEPTH = 32,
+							MEDIA_AUDIO_FRAME_RATE = 25,
+							MEDIA_AUDIO_NUM_CHANNELS = 2,
+							MEDIA_AUDIO_SAMPLE_RATE = 48000,
+							MEDIA_AUDIO_START_TIME = 0,
+							MEDIA_AUDIO_TRACK_ID = "Timeline Audio",
+							MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [01 Clean destination stories 30s]"
+						}
+					},
+					MEDIA_AUDIO_TRACKS_NUM = 1,
+					MEDIA_FORMAT_TYPE = "QuickTime",
+					MEDIA_HAS_AUDIO = true,
+					MEDIA_HEIGHT = 746,
+					MEDIA_ID = "15c10a96-dd07-48c8-b830-275b40dea1bb",
+					MEDIA_IS_SOURCE_RES = true,
+					MEDIA_MARK_IN = 0,
+					MEDIA_MARK_OUT = 749,
+					MEDIA_NAME = "neutral-30.mp4",
+					MEDIA_NUM_FRAMES = 750,
+					MEDIA_NUM_LAYERS = 1,
+					MEDIA_PAR = 1,
+					MEDIA_PATH = "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\outputs\\evgenii-route-review-2026-12-19\\neutral-30.mp4",
+					MEDIA_SRC_FRAME_RATE = 25,
+					MEDIA_START_FRAME = 0,
+					MEDIA_WIDTH = 1536,
+				},
+			},
+			Inputs = {
+				GlobalOut = Input { Value = 749, },
+				AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+				Layer = Input { Value = "0", },
+				ClipTimeEnd = Input { Value = 749, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				DeepOutputMode = Input {
+					Value = 0,
+					Disabled = true,
+				},
+				LeftAudio = Input {
+					SourceOp = "Left",
+					Source = "Data",
+				},
+				RightAudio = Input {
+					SourceOp = "Right",
+					Source = "Data",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 49.5 } },
+			Version = 1,
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Multiframe = true,
+					Filename = "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\outputs\\evgenii-route-review-2026-12-19\\neutral-30.mp4",
+					Length = 750,
+					LengthSetManually = true,
+					GlobalEnd = 749,
+					TrimOut = 749,
+				}
+			}
+		},
+		Left = AudioDisplay {
+			CtrlWZoom = false,
+		},
+		Right = AudioDisplay {
+			CtrlWZoom = false,
+		},
+		PhotoMotion_city_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.0865885416666667, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_city_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_0",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 49.5 } },
+		},
+		PhotoMotion_city_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33, 1.01166666666667 }, Flags = { Linear = true } },
+				[99] = { 1.035, LH = { 66, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_city_0 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Base_city",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_city_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 49.5 } },
+		},
+		PhotoMotion_city_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.404296875, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_city_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 82.5 } },
+		},
+		PhotoMotion_city_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33, 1.01166666666667 }, Flags = { Linear = true } },
+				[99] = { 1.035, LH = { 66, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_city_1 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_city_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 82.5 } },
+		},
+		PhotoMotion_city_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.722005208333333, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_city_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_2",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 115.5 } },
+		},
+		PhotoMotion_city_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33, 1.01166666666667 }, Flags = { Linear = true } },
+				[99] = { 1.035, LH = { 66, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_city_2 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_city_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 115.5 } },
+		},
+		PhotoMotion_city_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.0865885416666667, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_city_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_3",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 148.5 } },
+		},
+		PhotoMotion_city_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33, 1.01166666666667 }, Flags = { Linear = true } },
+				[99] = { 1.035, LH = { 66, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_city_3 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_city_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 148.5 } },
+		},
+		PhotoMotion_city_4 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.404296875, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_city_4Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_4",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 181.5 } },
+		},
+		PhotoMotion_city_4Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33, 1.01166666666667 }, Flags = { Linear = true } },
+				[99] = { 1.035, LH = { 66, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_city_4 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_city_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 181.5 } },
+		},
+		PhotoMotion_city_5 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.722005208333333, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_city_5Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_city_5",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 214.5 } },
+		},
+		PhotoMotion_city_5Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33, 1.01166666666667 }, Flags = { Linear = true } },
+				[99] = { 1.035, LH = { 66, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_city_5 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Reveal_city_4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_city_5",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 214.5 } },
+		},
+		PhotoMotion_stadiums_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.0865885416666667, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stadiums_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_0",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 280.5 } },
+		},
+		PhotoMotion_stadiums_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33.3333333333333, 1 }, Flags = { Linear = true } },
+				[100] = { 1, LH = { 66.6666666666667, 1 }, RH = { 141.333333333333, 1.01166666666667 }, Flags = { Linear = true } },
+				[224] = { 1.035, LH = { 182.666666666667, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Base_stadiums",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stadiums_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 280.5 } },
+		},
+		Reveal_stadiums_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 33.3333333333333, 0 }, Flags = { Linear = true } },
+				[100] = { 0, LH = { 66.6666666666667, 0 }, RH = { 102, 0.333333333333333 }, Flags = { Linear = true } },
+				[106] = { 1, LH = { 104, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stadiums_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.404296875, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stadiums_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 313.5 } },
+		},
+		PhotoMotion_stadiums_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33.3333333333333, 1 }, Flags = { Linear = true } },
+				[100] = { 1, LH = { 66.6666666666667, 1 }, RH = { 141.333333333333, 1.01166666666667 }, Flags = { Linear = true } },
+				[224] = { 1.035, LH = { 182.666666666667, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stadiums_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stadiums_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 313.5 } },
+		},
+		Reveal_stadiums_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 34, 0 }, Flags = { Linear = true } },
+				[102] = { 0, LH = { 68, 0 }, RH = { 104, 0.333333333333333 }, Flags = { Linear = true } },
+				[108] = { 1, LH = { 106, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stadiums_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.722005208333333, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stadiums_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_2",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 346.5 } },
+		},
+		PhotoMotion_stadiums_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33.3333333333333, 1 }, Flags = { Linear = true } },
+				[100] = { 1, LH = { 66.6666666666667, 1 }, RH = { 141.333333333333, 1.01166666666667 }, Flags = { Linear = true } },
+				[224] = { 1.035, LH = { 182.666666666667, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stadiums_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stadiums_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 346.5 } },
+		},
+		Reveal_stadiums_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 34.6666666666667, 0 }, Flags = { Linear = true } },
+				[104] = { 0, LH = { 69.3333333333333, 0 }, RH = { 106, 0.333333333333333 }, Flags = { Linear = true } },
+				[110] = { 1, LH = { 108, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stadiums_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.0865885416666667, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stadiums_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_3",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 379.5 } },
+		},
+		PhotoMotion_stadiums_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33.3333333333333, 1 }, Flags = { Linear = true } },
+				[100] = { 1, LH = { 66.6666666666667, 1 }, RH = { 141.333333333333, 1.01166666666667 }, Flags = { Linear = true } },
+				[224] = { 1.035, LH = { 182.666666666667, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stadiums_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stadiums_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 379.5 } },
+		},
+		Reveal_stadiums_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 35.3333333333333, 0 }, Flags = { Linear = true } },
+				[106] = { 0, LH = { 70.6666666666667, 0 }, RH = { 108, 0.333333333333333 }, Flags = { Linear = true } },
+				[112] = { 1, LH = { 110, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stadiums_4 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.404296875, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stadiums_4Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_4",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 412.5 } },
+		},
+		PhotoMotion_stadiums_4Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33.3333333333333, 1 }, Flags = { Linear = true } },
+				[100] = { 1, LH = { 66.6666666666667, 1 }, RH = { 141.333333333333, 1.01166666666667 }, Flags = { Linear = true } },
+				[224] = { 1.035, LH = { 182.666666666667, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_4 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_4Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stadiums_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stadiums_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 412.5 } },
+		},
+		Reveal_stadiums_4Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 36, 0 }, Flags = { Linear = true } },
+				[108] = { 0, LH = { 72, 0 }, RH = { 110, 0.333333333333333 }, Flags = { Linear = true } },
+				[114] = { 1, LH = { 112, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stadiums_5 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.722005208333333, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stadiums_5Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stadiums_5",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 445.5 } },
+		},
+		PhotoMotion_stadiums_5Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 33.3333333333333, 1 }, Flags = { Linear = true } },
+				[100] = { 1, LH = { 66.6666666666667, 1 }, RH = { 141.333333333333, 1.01166666666667 }, Flags = { Linear = true } },
+				[224] = { 1.035, LH = { 182.666666666667, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stadiums_5 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stadiums_5Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stadiums_4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stadiums_5",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 445.5 } },
+		},
+		Reveal_stadiums_5Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 36, 0 }, Flags = { Linear = true } },
+				[108] = { 0, LH = { 72, 0 }, RH = { 110, 0.333333333333333 }, Flags = { Linear = true } },
+				[114] = { 1, LH = { 112, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterTransition_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "ChapterTransition_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_city_5",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Reveal_stadiums_5",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 385, 1237.5 } },
+		},
+		ChapterTransition_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 32, 0 }, Flags = { Linear = true } },
+				[96] = { 0, LH = { 64, 0 }, RH = { 98.6666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[104] = { 1, LH = { 101.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_airports_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.0865885416666667, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_airports_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_airports_0",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 511.5 } },
+		},
+		PhotoMotion_airports_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 75, 1 }, Flags = { Linear = true } },
+				[225] = { 1, LH = { 150, 1 }, RH = { 274.666666666667, 1.01166666666667 }, Flags = { Linear = true } },
+				[374] = { 1.035, LH = { 324.333333333333, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_airports_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_airports_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Base_airports",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_airports_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 511.5 } },
+		},
+		Reveal_airports_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 75, 0 }, Flags = { Linear = true } },
+				[225] = { 0, LH = { 150, 0 }, RH = { 227, 0.333333333333333 }, Flags = { Linear = true } },
+				[231] = { 1, LH = { 229, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_airports_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.563802083333333, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_airports_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_airports_1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 544.5 } },
+		},
+		PhotoMotion_airports_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 75, 1 }, Flags = { Linear = true } },
+				[225] = { 1, LH = { 150, 1 }, RH = { 274.666666666667, 1.01166666666667 }, Flags = { Linear = true } },
+				[374] = { 1.035, LH = { 324.333333333333, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_airports_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_airports_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_airports_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_airports_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 544.5 } },
+		},
+		Reveal_airports_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 75.6666666666667, 0 }, Flags = { Linear = true } },
+				[227] = { 0, LH = { 151.333333333333, 0 }, RH = { 229, 0.333333333333333 }, Flags = { Linear = true } },
+				[233] = { 1, LH = { 231, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_airports_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.0865885416666667, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_airports_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_airports_2",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 577.5 } },
+		},
+		PhotoMotion_airports_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 75, 1 }, Flags = { Linear = true } },
+				[225] = { 1, LH = { 150, 1 }, RH = { 274.666666666667, 1.01166666666667 }, Flags = { Linear = true } },
+				[374] = { 1.035, LH = { 324.333333333333, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_airports_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_airports_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_airports_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_airports_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 577.5 } },
+		},
+		Reveal_airports_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 76.3333333333333, 0 }, Flags = { Linear = true } },
+				[229] = { 0, LH = { 152.666666666667, 0 }, RH = { 231, 0.333333333333333 }, Flags = { Linear = true } },
+				[235] = { 1, LH = { 233, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_airports_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.563802083333333, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_airports_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_airports_3",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 610.5 } },
+		},
+		PhotoMotion_airports_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 75, 1 }, Flags = { Linear = true } },
+				[225] = { 1, LH = { 150, 1 }, RH = { 274.666666666667, 1.01166666666667 }, Flags = { Linear = true } },
+				[374] = { 1.035, LH = { 324.333333333333, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_airports_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_airports_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_airports_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_airports_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 610.5 } },
+		},
+		Reveal_airports_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 77, 0 }, Flags = { Linear = true } },
+				[231] = { 0, LH = { 154, 0 }, RH = { 233, 0.333333333333333 }, Flags = { Linear = true } },
+				[237] = { 1, LH = { 235, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterTransition_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "ChapterTransition_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "ChapterTransition_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Reveal_airports_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, 1237.5 } },
+		},
+		ChapterTransition_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 73.6666666666667, 0 }, Flags = { Linear = true } },
+				[221] = { 0, LH = { 147.333333333333, 0 }, RH = { 223.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[229] = { 1, LH = { 226.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stations_a_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.1181640625, 0.60455764075067 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stations_a_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_a_0",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 676.5 } },
+		},
+		PhotoMotion_stations_a_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 125, 1 }, Flags = { Linear = true } },
+				[375] = { 1, LH = { 250, 1 }, RH = { 408, 1.01166666666667 }, Flags = { Linear = true } },
+				[474] = { 1.035, LH = { 441, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_a_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_a_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Base_stations_a",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stations_a_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 676.5 } },
+		},
+		Reveal_stations_a_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 125, 0 }, Flags = { Linear = true } },
+				[375] = { 0, LH = { 250, 0 }, RH = { 377, 0.333333333333333 }, Flags = { Linear = true } },
+				[381] = { 1, LH = { 379, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stations_a_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.308919270833333, 0.60455764075067 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stations_a_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_a_1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 709.5 } },
+		},
+		PhotoMotion_stations_a_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 125, 1 }, Flags = { Linear = true } },
+				[375] = { 1, LH = { 250, 1 }, RH = { 408, 1.01166666666667 }, Flags = { Linear = true } },
+				[474] = { 1.035, LH = { 441, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_a_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_a_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_a_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stations_a_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 709.5 } },
+		},
+		Reveal_stations_a_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 125.666666666667, 0 }, Flags = { Linear = true } },
+				[377] = { 0, LH = { 251.333333333333, 0 }, RH = { 379, 0.333333333333333 }, Flags = { Linear = true } },
+				[383] = { 1, LH = { 381, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stations_a_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.499674479166667, 0.60455764075067 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stations_a_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_a_2",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 742.5 } },
+		},
+		PhotoMotion_stations_a_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 125, 1 }, Flags = { Linear = true } },
+				[375] = { 1, LH = { 250, 1 }, RH = { 408, 1.01166666666667 }, Flags = { Linear = true } },
+				[474] = { 1.035, LH = { 441, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_a_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_a_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_a_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stations_a_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 742.5 } },
+		},
+		Reveal_stations_a_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 126.333333333333, 0 }, Flags = { Linear = true } },
+				[379] = { 0, LH = { 252.666666666667, 0 }, RH = { 381, 0.333333333333333 }, Flags = { Linear = true } },
+				[385] = { 1, LH = { 383, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stations_a_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.6904296875, 0.60455764075067 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stations_a_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_a_3",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 775.5 } },
+		},
+		PhotoMotion_stations_a_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 125, 1 }, Flags = { Linear = true } },
+				[375] = { 1, LH = { 250, 1 }, RH = { 408, 1.01166666666667 }, Flags = { Linear = true } },
+				[474] = { 1.035, LH = { 441, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_a_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_a_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_a_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stations_a_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 775.5 } },
+		},
+		Reveal_stations_a_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 127, 0 }, Flags = { Linear = true } },
+				[381] = { 0, LH = { 254, 0 }, RH = { 383, 0.333333333333333 }, Flags = { Linear = true } },
+				[387] = { 1, LH = { 385, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stations_a_4 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.881184895833333, 0.60455764075067 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stations_a_4Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_a_4",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 808.5 } },
+		},
+		PhotoMotion_stations_a_4Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 125, 1 }, Flags = { Linear = true } },
+				[375] = { 1, LH = { 250, 1 }, RH = { 408, 1.01166666666667 }, Flags = { Linear = true } },
+				[474] = { 1.035, LH = { 441, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_a_4 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_a_4Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_a_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stations_a_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 808.5 } },
+		},
+		Reveal_stations_a_4Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 127.666666666667, 0 }, Flags = { Linear = true } },
+				[383] = { 0, LH = { 255.333333333333, 0 }, RH = { 385, 0.333333333333333 }, Flags = { Linear = true } },
+				[389] = { 1, LH = { 387, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterTransition_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "ChapterTransition_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "ChapterTransition_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Reveal_stations_a_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 1237.5 } },
+		},
+		ChapterTransition_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 123.666666666667, 0 }, Flags = { Linear = true } },
+				[371] = { 0, LH = { 247.333333333333, 0 }, RH = { 373.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[379] = { 1, LH = { 376.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stations_b_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.1181640625, 0.60455764075067 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stations_b_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_b_0",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 874.5 } },
+		},
+		PhotoMotion_stations_b_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 158.333333333333, 1 }, Flags = { Linear = true } },
+				[475] = { 1, LH = { 316.666666666667, 1 }, RH = { 508, 1.01166666666667 }, Flags = { Linear = true } },
+				[574] = { 1.035, LH = { 541, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_b_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_b_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Base_stations_b",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stations_b_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 874.5 } },
+		},
+		Reveal_stations_b_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 158.333333333333, 0 }, Flags = { Linear = true } },
+				[475] = { 0, LH = { 316.666666666667, 0 }, RH = { 477, 0.333333333333333 }, Flags = { Linear = true } },
+				[481] = { 1, LH = { 479, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stations_b_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.308919270833333, 0.60455764075067 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stations_b_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_b_1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 907.5 } },
+		},
+		PhotoMotion_stations_b_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 158.333333333333, 1 }, Flags = { Linear = true } },
+				[475] = { 1, LH = { 316.666666666667, 1 }, RH = { 508, 1.01166666666667 }, Flags = { Linear = true } },
+				[574] = { 1.035, LH = { 541, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_b_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_b_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_b_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stations_b_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 907.5 } },
+		},
+		Reveal_stations_b_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 159, 0 }, Flags = { Linear = true } },
+				[477] = { 0, LH = { 318, 0 }, RH = { 479, 0.333333333333333 }, Flags = { Linear = true } },
+				[483] = { 1, LH = { 481, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stations_b_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.499674479166667, 0.60455764075067 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stations_b_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_b_2",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 940.5 } },
+		},
+		PhotoMotion_stations_b_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 158.333333333333, 1 }, Flags = { Linear = true } },
+				[475] = { 1, LH = { 316.666666666667, 1 }, RH = { 508, 1.01166666666667 }, Flags = { Linear = true } },
+				[574] = { 1.035, LH = { 541, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_b_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_b_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_b_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stations_b_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 940.5 } },
+		},
+		Reveal_stations_b_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 159.666666666667, 0 }, Flags = { Linear = true } },
+				[479] = { 0, LH = { 319.333333333333, 0 }, RH = { 481, 0.333333333333333 }, Flags = { Linear = true } },
+				[485] = { 1, LH = { 483, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stations_b_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.6904296875, 0.60455764075067 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stations_b_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_b_3",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 973.5 } },
+		},
+		PhotoMotion_stations_b_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 158.333333333333, 1 }, Flags = { Linear = true } },
+				[475] = { 1, LH = { 316.666666666667, 1 }, RH = { 508, 1.01166666666667 }, Flags = { Linear = true } },
+				[574] = { 1.035, LH = { 541, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_b_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_b_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_b_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stations_b_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 973.5 } },
+		},
+		Reveal_stations_b_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 160.333333333333, 0 }, Flags = { Linear = true } },
+				[481] = { 0, LH = { 320.666666666667, 0 }, RH = { 483, 0.333333333333333 }, Flags = { Linear = true } },
+				[487] = { 1, LH = { 485, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_stations_b_4 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.881184895833333, 0.60455764075067 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_stations_b_4Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_stations_b_4",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 1006.5 } },
+		},
+		PhotoMotion_stations_b_4Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 158.333333333333, 1 }, Flags = { Linear = true } },
+				[475] = { 1, LH = { 316.666666666667, 1 }, RH = { 508, 1.01166666666667 }, Flags = { Linear = true } },
+				[574] = { 1.035, LH = { 541, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_stations_b_4 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_stations_b_4Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_stations_b_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_stations_b_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 1006.5 } },
+		},
+		Reveal_stations_b_4Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 161, 0 }, Flags = { Linear = true } },
+				[483] = { 0, LH = { 322, 0 }, RH = { 485, 0.333333333333333 }, Flags = { Linear = true } },
+				[489] = { 1, LH = { 487, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterTransition_4 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "ChapterTransition_4Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "ChapterTransition_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Reveal_stations_b_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 715, 1237.5 } },
+		},
+		ChapterTransition_4Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 157, 0 }, Flags = { Linear = true } },
+				[471] = { 0, LH = { 314, 0 }, RH = { 473.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[479] = { 1, LH = { 476.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_personal_0 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.0865885416666667, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_personal_0Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_personal_0",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 1072.5 } },
+		},
+		PhotoMotion_personal_0Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 191.666666666667, 1 }, Flags = { Linear = true } },
+				[575] = { 1, LH = { 383.333333333333, 1 }, RH = { 633, 1.01166666666667 }, Flags = { Linear = true } },
+				[749] = { 1.035, LH = { 691, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_personal_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_personal_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Base_personal",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_personal_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 1072.5 } },
+		},
+		Reveal_personal_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 191.666666666667, 0 }, Flags = { Linear = true } },
+				[575] = { 0, LH = { 383.333333333333, 0 }, RH = { 577, 0.333333333333333 }, Flags = { Linear = true } },
+				[581] = { 1, LH = { 579, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_personal_1 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.404296875, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_personal_1Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_personal_1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 1105.5 } },
+		},
+		PhotoMotion_personal_1Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 191.666666666667, 1 }, Flags = { Linear = true } },
+				[575] = { 1, LH = { 383.333333333333, 1 }, RH = { 633, 1.01166666666667 }, Flags = { Linear = true } },
+				[749] = { 1.035, LH = { 691, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_personal_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_personal_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_personal_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_personal_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 1105.5 } },
+		},
+		Reveal_personal_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 192.333333333333, 0 }, Flags = { Linear = true } },
+				[577] = { 0, LH = { 384.666666666667, 0 }, RH = { 579, 0.333333333333333 }, Flags = { Linear = true } },
+				[583] = { 1, LH = { 581, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_personal_2 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.722005208333333, 0.640750670241287 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_personal_2Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_personal_2",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 1138.5 } },
+		},
+		PhotoMotion_personal_2Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 191.666666666667, 1 }, Flags = { Linear = true } },
+				[575] = { 1, LH = { 383.333333333333, 1 }, RH = { 633, 1.01166666666667 }, Flags = { Linear = true } },
+				[749] = { 1.035, LH = { 691, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_personal_2 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_personal_2Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_personal_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_personal_2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 1138.5 } },
+		},
+		Reveal_personal_2Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 193, 0 }, Flags = { Linear = true } },
+				[579] = { 0, LH = { 386, 0 }, RH = { 581, 0.333333333333333 }, Flags = { Linear = true } },
+				[585] = { 1, LH = { 583, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_personal_3 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.0865885416666667, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_personal_3Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_personal_3",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 1171.5 } },
+		},
+		PhotoMotion_personal_3Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 191.666666666667, 1 }, Flags = { Linear = true } },
+				[575] = { 1, LH = { 383.333333333333, 1 }, RH = { 633, 1.01166666666667 }, Flags = { Linear = true } },
+				[749] = { 1.035, LH = { 691, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_personal_3 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_personal_3Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_personal_2",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_personal_3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 1171.5 } },
+		},
+		Reveal_personal_3Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 193.666666666667, 0 }, Flags = { Linear = true } },
+				[581] = { 0, LH = { 387.333333333333, 0 }, RH = { 583, 0.333333333333333 }, Flags = { Linear = true } },
+				[587] = { 1, LH = { 585, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_personal_4 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.404296875, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_personal_4Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_personal_4",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 1204.5 } },
+		},
+		PhotoMotion_personal_4Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 191.666666666667, 1 }, Flags = { Linear = true } },
+				[575] = { 1, LH = { 383.333333333333, 1 }, RH = { 633, 1.01166666666667 }, Flags = { Linear = true } },
+				[749] = { 1.035, LH = { 691, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_personal_4 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_personal_4Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_personal_3",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_personal_4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 1204.5 } },
+		},
+		Reveal_personal_4Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 194.333333333333, 0 }, Flags = { Linear = true } },
+				[583] = { 0, LH = { 388.666666666667, 0 }, RH = { 585, 0.333333333333333 }, Flags = { Linear = true } },
+				[589] = { 1, LH = { 587, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PhotoMotion_personal_5 = Transform {
+			Inputs = {
+				Pivot = Input { Value = { 0.722005208333333, 0.28686327077748 }, },
+				Size = Input {
+					SourceOp = "PhotoMotion_personal_5Size",
+					Source = "Value",
+				},
+				Input = Input {
+					SourceOp = "Photo_personal_5",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 1237.5 } },
+		},
+		PhotoMotion_personal_5Size = BezierSpline {
+			SplineColor = { Red = 225, Green = 0, Blue = 225 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 1, RH = { 191.666666666667, 1 }, Flags = { Linear = true } },
+				[575] = { 1, LH = { 383.333333333333, 1 }, RH = { 633, 1.01166666666667 }, Flags = { Linear = true } },
+				[749] = { 1.035, LH = { 691, 1.02333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Reveal_personal_5 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Reveal_personal_5Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Reveal_personal_4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PhotoMotion_personal_5",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 1237.5 } },
+		},
+		Reveal_personal_5Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 194.333333333333, 0 }, Flags = { Linear = true } },
+				[583] = { 0, LH = { 388.666666666667, 0 }, RH = { 585, 0.333333333333333 }, Flags = { Linear = true } },
+				[589] = { 1, LH = { 587, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		ChapterTransition_5 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "ChapterTransition_5Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "ChapterTransition_4",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Reveal_personal_5",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 825, 1237.5 } },
+		},
+		ChapterTransition_5Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, RH = { 190.333333333333, 0 }, Flags = { Linear = true } },
+				[571] = { 0, LH = { 380.666666666667, 0 }, RH = { 573.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[579] = { 1, LH = { 576.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		TimelineMediaBridge = Merge {
+			CtrlWZoom = false,
+			Inputs = {
+				Background = Input {
+					SourceOp = "MediaIn1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "ChapterTransition_5",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 935, 1237.5 } },
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "TimelineMediaBridge",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 49.5 } },
+		}
+	},
+	Frames = {
+		{
+			FrameTypeID = "ChildFrame",
+			Mode = 3,
+			LayoutPreset = 0,
+			PresetName = "Default",
+			Left = 0,
+			Top = 0,
+			Width = 3408,
+			Height = 1285,
+			ZoneInfo = {
+				AuxRight = { Expanded = true },
+				Right = { Expanded = true, },
+				Left = { Expanded = false, },
+				AuxLeft = { Expanded = true },
+				["!Left"] = {
+				},
+				["!Right"] = {
+				}
+			},
+			ViewInfo = {
+				Keyframes = { Show = false, },
+				LayoutStrip = { Show = true, },
+				Inspector = { Show = true, RatioX = 100, RatioY = 1, },
+				Effects = { Show = false, },
+				Viewer2 = { Show = true, RatioX = 1, RatioY = 0.01, },
+				Comments = { Show = false },
+				Clips = { Show = false, },
+				ActionStrip = { Show = true, RatioX = 100, },
+				Time = { Show = true, RatioX = 100, },
+				MediaPool = { Show = false, },
+				Nodes = { Show = true, RatioX = 1, RatioY = 100, },
+				Metadata = { Show = false, },
+				Viewer1 = { Show = true, RatioX = 1, RatioY = 0.01, },
+				Spline = { Show = false, },
+				OuterColumns = {
+					RatioX = 100,
+					RatioY = 1,
+				},
+				OuterLeft = {
+				},
+				CenterSplit = {
+					RatioX = 1,
+					RatioY = 100,
+				},
+				OuterRight = {
+					PixelX = 420,
+					RatioY = 100,
+				},
+				InnerColumns = {
+					RatioX = 100,
+					RatioY = 2.00162337662338,
+				},
+				MainSplit = {
+					RatioX = 100,
+					RatioY = 0.998376623376623,
+				},
+				InnerLeft = {
+				},
+				InnerRight = {
+				},
+				ViewerSplit = {
+					RatioX = 100,
+					RatioY = 1,
+				}
+			},
+			Views = ordered() {
+				MediaPool = "MediaPoolView",
+				Effects = MultiView {
+					Active = "EffectView",
+					ViewList = ordered() {
+						EffectView = "EffectView"
+					},
+				},
+				Nodes = MultiView {
+					Active = "FlowView",
+					ViewList = ordered() {
+						FlowView = "FlowView"
+					},
+					FlowView = FlowView {
+						Flags = {
+							Navigator = true,
+							AutoHideNavigator = true,
+							AutoSnap = true,
+							RemoveRouters = true
+						},
+						NavigatorSize = { 200, 140 },
+						Direction = "Horizontal",
+						PipeStyle = "Direct",
+						RootScale = 1,
+						RootOffset = { -575.333, -978.273 }
+					}
+				},
+				Keyframes = MultiView {
+					Active = "TimelineView",
+					ViewList = ordered() {
+						TimelineView = "TimelineView"
+					},
+					TimelineView = TimelineView {
+						TreeControlState = {
+						},
+						DisplayMode = "All Tools",
+						ShowCurrentTimeTools = false,
+						Filter = "Show All",
+						ShowSelectedTools = false,
+						ShowAnimatedToolsOnly = false,
+						ShowEditBoxes = false,
+						KeyFrameView = {
+							Position = { Left = 232, Bottom = 324 },
+							ScaleX = 1.5936170212766,
+							OffsetX = -36.6531914893617,
+							OffsetY = 0,
+							AutoScaling = "scroll",
+							AutoSnapTo = "frame",
+							AutoSnapToGuidelines = true,
+							GuidelinesGrabEnabled = true,
+							GuidelinesSnapTo = "none"
+						},
+						Spreadsheet = { LeftPos = 232, Visible = false }
+					}
+				},
+				Spline = MultiView {
+					Active = "SplineView",
+					ViewList = ordered() {
+						SplineView = "SplineEditorView"
+					},
+					SplineView = SplineEditorView {
+						LeftPos = 264,
+						ScaleX = 0.2,
+						ScaleY = 0.00334448160535117,
+						OffsetX = -3.4,
+						OffsetY = 0,
+						AutoScaling = "scroll",
+						AutoSnapTo = "frame",
+						AutoSnapToGuidelines = true,
+						GuidelinesSnapTo = "frame",
+						ShowKeyMarkers = false,
+						IndependentHandles = false,
+						ShowNonSplineModifiers = false,
+						GuidelinesGrabEnabled = true,
+						ShowOneToolOnly = false,
+						ShowSelectedTools = false,
+						ShowAllInputs = false,
+						Filter = "Show All"
+					}
+				},
+				Inspector = MultiView {
+					Active = "Tools",
+					ViewList = ordered() {
+						Tools = "ControlView",
+						Modifiers = "ModifierView"
+					},
+				},
+				Viewer1 = MultiView {
+					Active = "LeftView",
+					ViewList = ordered() {
+						LeftView = "PreviewContainer"
+					},
+				},
+				Viewer2 = MultiView {
+					Active = "RightView",
+					ViewList = ordered() {
+						RightView = "PreviewContainer"
+					},
+				},
+				Time = "TimeView",
+				ActionStrip = "ActionStripView",
+				LayoutStrip = "LayoutStripView",
+				Clips = "ClipsView",
+				Metadata = "MetadataView"
+			},
+			Layout = {
+				{ ID = "LayoutStrip", FixedY = 36, Resolve = false, Flat = true },
+				{
+					{
+						{ ID = "MediaPool", Fusion = false, RatioX = 1 },
+						{ ID = "Effects", RatioX = 1 },
+						Zone = "Left",
+						Rows = 2,
+						PaneID = "OuterLeft",
+						PixelX = 420
+					},
+					{
+						{
+							{
+								{ ID = "MediaPool", Fusion = false, RatioX = 1 },
+								{ ID = "Effects", RatioX = 1 },
+								PaneID = "InnerLeft",
+								MaxViews = 1,
+								PixelX = 420,
+								Rows = 2,
+								Zone = "!Left"
+							},
+							{
+								{
+									{ ID = "Viewer1", RatioY = 0.01, RatioX = 1 },
+									{ ID = "Viewer2", RatioX = 1 },
+									RatioY = 1,
+									Columns = 2,
+									PaneID = "ViewerSplit"
+								},
+								{ ID = "Time", FixedY = 83, Photo = false, Flat = true },
+								RatioX = 1,
+								Rows = 2
+							},
+							{
+								{ ID = "Inspector", RatioY = 1 },
+								{ ID = "Metadata", RatioY = 1, Fusion = false },
+								PaneID = "InnerRight",
+								MaxViews = 1,
+								PixelX = 420,
+								Rows = 2,
+								Zone = "!Right"
+							},
+							RatioY = 2,
+							Columns = 3,
+							PaneID = "InnerColumns"
+						},
+						{ ID = "ActionStrip", FixedY = 50, Flat = true },
+						{
+							{ ID = "Nodes", RatioX = 1 },
+							{ ID = "Spline", Photo = false, RatioX = 1 },
+							{ ID = "Keyframes", Photo = false, RatioX = 1 },
+							RatioY = 1,
+							Columns = 3,
+							PaneID = "MainSplit"
+						},
+						{ Fusion = false, ID = "Clips", LARGE_FixedY = 160, MEDIUM_FixedY = 138, SMALL_FixedY = 110 },
+						RatioX = 1,
+						Rows = 4,
+						PaneID = "CenterSplit"
+					},
+					{
+						{ ID = "Inspector", RatioY = 1 },
+						{ ID = "Metadata", RatioY = 1, Fusion = false },
+						Zone = "Right",
+						Rows = 2,
+						PaneID = "OuterRight",
+						PixelX = 420
+					},
+					RatioY = 1,
+					Columns = 3,
+					PaneID = "OuterColumns"
+				},
+				RatioX = 1,
+				Rows = 2,
+				RatioY = 1
+			},
+			TopBar = {
+				Left = { "Left", "MediaPool", "Effects", "Clips", "Nodes", "Console" },
+				Right = { "Spline", "Keyframes", "Metadata", "Inspector", "Right" }
+			}
+		}
+	},
+	Prefs = {
+		Comp = {
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "C:\\Users\\ZEA\\Videos\\CacheClip\\a9d3ed7b-1ca2-401a-8010-fc09c74086a5\\d113cf9a-ac40-4840-bac9-ed3846c1da25\\caf9c696-7e3b-44a8-8483-c8c50f1cc12b\\Fusion",
+				},
+			},
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			FrameFormat = {
+				GuideRatio = 1.77777777777778,
+				DepthPreview = 3,
+				Rate = 25,
+				Width = 1536,
+				DepthFull = 3,
+				Height = 746,
+				DepthInteractive = 3,
+			},
+			Views = {
+				RightView = {
+					Viewer = {
+						Layer = ":Default",
+					},
+				},
+				LeftView = {
+				},
+				View1 = {
+				},
+			},
+			Unsorted = {
+				GlobalEnd = 749
+			},
+			SpellCheck = {
+			}
+		}
+	},
+}

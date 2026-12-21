@@ -1,0 +1,30 @@
+{
+  "id": "root-exact-plate-pivot-repair",
+  "createdAt": "2026-12-20T23:21:57.963386+00:00",
+  "decision": "authorize_minimal_technical_registration_repair",
+  "reason": "Confirmed UE PaperSprite.cpp rounds custom half-pixel pivot when snap_pivot_to_pixel_grid is enabled; saved plate differs by 0.5 source pixel. Other eight sprites match. No MRQ queue or native frames have been created.",
+  "diagnosis_sha256": "6d93c3665ebe6095cebb162d72f87a2d737b12e23af43e75c09ab24659eb5f28",
+  "candidate_sha256": "07429d66648d4203ea0c3f1be4787859928543ae3af4cc7a225a1a150074c337",
+  "original_build_sha256": "471f12fb0ba7ceade2eca3fe64b4809fffa77e7333a3baa044c527f993bd32e0",
+  "packet_sha256": "3ded2448978374fb07619dc791197860f293a6a252e3e0a4cad2ee2a88424c00",
+  "scope": "Separate project copy. Turn off snap and restore plate pivot 836/470.5. Keep original project and all logs. Verify exactly one changed uasset and 37 exact preserved packages; verify fractional pivot+geometry and exact nine pivots on reload with existing 0.01 tolerance. Then one actual 61-frame MRQ checkpoint.",
+  "budget": {
+    "repairEditor": 1,
+    "reloadEditor": 1,
+    "mrqQueue": 1,
+    "newArtCalls": 0,
+    "otherRooms": 0
+  },
+  "gpuGrant": {
+    "minimumFreeMiB": 6000,
+    "requireUtilizationBelowPercent": 10,
+    "checkBeforeEachLaunch": true,
+    "waitIfUnavailable": true,
+    "neverStopOtherProcesses": true
+  },
+  "oldAttemptLedgerRemainsUnchanged": true,
+  "noArtisticBudgetReset": true,
+  "onError": "stop_with_evidence_no_automatic_retry",
+  "fullFilmStillRequiresRootContactAcceptance": true,
+  "publicationAuthorized": false
+}

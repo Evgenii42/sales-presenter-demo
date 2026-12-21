@@ -1,0 +1,11 @@
+{
+  "checks": [
+    {
+      "name": "New route clips are not eagerly loaded by the opening",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "page.evaluate: Error: Некорректный экран.\n    at Object.validateDoc (http://127.0.0.1:1340/editor-model.js?v=0.35.4:64:63)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:49)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  ]
+}

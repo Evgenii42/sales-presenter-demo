@@ -1,5 +1,6 @@
 /* Prototype editor. The PIN reveals tools; GitHub credentials authorize publication. */
-(() => {
+(async () => {
+  await PresenterWorkspace.ready;
   'use strict';
   const isManager = document.body.dataset.role === 'manager';
   const stageEl = document.getElementById('stage');
@@ -14,15 +15,16 @@
   const clone = value => JSON.parse(JSON.stringify(value));
   const equal = (a,b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
   const bounded = (value,min,max) => Math.max(min,Math.min(max,value));
-  let published = emptyDoc(), drafts = {scenes:{},layout:{}}, remotePreview;
+  let published = emptyDoc(), drafts = {scenes:{},layout:{}}, remotePreview,remotePreviewMediaRef;
   let enabled = false, tool = 'select', color = '#ff4b4b', stroke = 3;
   let currentKey = '', frameEl, imageEl, canvas, fields = new Map(), baseCaptions = [];
   let captionDrag;const placementNodes=new Map();
   let selected, selectedBlock, drawing, inlineEdit, reconciling = false, queued = false;
   let histories = [], redos = [], channel, channelSession, previewEnabled = true;
   let toolbar, statusEl, dragBlock;
-  let savedRevision;
-  let publicationReady=false;
+  let savedRevision,savedBaseSnapshot,readToken='';
+  let draftGeneration=0;
+  let publicationReady=false,publicationApplied=false;
   const orderDefaults = new WeakMap();
   const textBounds = new Map();
   const element = (tag,attrs={},text) => {
@@ -53,12 +55,12 @@
   const captions = () => clone(record().captions??baseCaptions);
   function report(text) { if(statusEl)statusEl.textContent=text; }
   function persist() {
-    try { savedRevision=published.revision;localStorage.setItem(storageKey,JSON.stringify({...drafts,baseRevision:savedRevision,assets:imageTools.forStorage(imageTools.referenced(drafts,imageCache,published))}));report('Сохранено в этом браузере. Для остальных: «Опубликовать».'); }
+    try { savedRevision=published.revision;savedBaseSnapshot=clone(published);localStorage.setItem(storageKey,JSON.stringify({...drafts,baseRevision:savedRevision,baseSnapshot:savedBaseSnapshot,assets:imageTools.forStorage(imageTools.referenced(drafts,imageCache,published))}));report('Сохранено в этом браузере. Для остальных: «Опубликовать».'); }
     catch (_) { report('Браузер не сохранил правки. Скачайте JSON, прежде чем закрывать страницу.'); }
     sendPreview();
   }
   function change(group,key,value,history=true) {
-    const before=clone(drafts);
+    draftGeneration++;const before=clone(drafts);
     const original=Object.hasOwn(drafts[group],key)?drafts[group][key].before:published[group][key]??null;
     if(equal(value,original))delete drafts[group][key];
     else drafts[group][key]={before:clone(original),after:clone(value)};
@@ -66,7 +68,7 @@
     persist();reconcile();
   }
   function changeMany(operations){
-    const before=clone(drafts);
+    draftGeneration++;const before=clone(drafts);
     for(const[group,key,value]of operations){const original=Object.hasOwn(drafts[group],key)?drafts[group][key].before:published[group][key]??null;if(equal(value,original))delete drafts[group][key];else drafts[group][key]={before:clone(original),after:clone(value)};}
     histories.push(before);if(histories.length>80)histories.shift();redos=[];persist();reconcile();
   }
@@ -80,7 +82,7 @@
   function commit(value) { change('scenes',currentKey,validateRecord(value)); }
   function undo(redo=false) {
     const from=redo?redos:histories,to=redo?histories:redos;if(!from.length)return;
-    to.push(clone(drafts));drafts=from.pop();selected=undefined;persist();reconcile();
+    draftGeneration++;to.push(clone(drafts));drafts=from.pop();selected=undefined;persist();reconcile();
   }
   function sessionId() {
     return isManager?document.getElementById('client-link')?.hash.slice(1):location.hash.slice(1);
@@ -89,15 +91,15 @@
     const id=sessionId();if(!id||channelSession===id||!window.BroadcastChannel)return;
     channel?.close();channelSession=id;channel=new BroadcastChannel(`samolet-editor:${workspace.id}:${id}`);
     channel.onmessage=({data})=>{
-      if(isManager){if(data?.type==='editor-ready')sendPreview();return;}
+      if(isManager){if(data?.type==='editor-ready'||data?.type==='media-ready'&&data.key===currentKey)sendPreview();return;}
       if(data?.type==='media-playback'){PresenterMediaPlayback.apply(stageEl,currentKey,data.state);return;}
       if(data?.type==='editor-preview'){
-        try{remotePreview=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;imageTools.hydrate(remotePreview||emptyDoc(),imageCache).then(reconcile);reconcile();}catch(_){/* Ignore invalid preview messages. */}
+        try{const doc=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;remotePreview=doc;remotePreviewMediaRef=doc&&(/^[a-f0-9]{40}$/i.test(data.mediaRef)||data.mediaRef===workspace.ref)?data.mediaRef:undefined;imageTools.hydrate(remotePreview||emptyDoc(),imageCache).then(reconcile);reconcile();}catch(_){/* Ignore invalid preview messages. */}
       }
     };
     if(!isManager)channel.postMessage({type:'editor-ready'});
   }
-  function sendPreview(){connectPreview();if(isManager){channel?.postMessage({type:'editor-preview',doc:previewEnabled?imageTools.withData(mergedDoc(),imageCache,true):null});sendMediaState();}}
+  function sendPreview(){connectPreview();if(isManager){channel?.postMessage({type:'editor-preview',doc:previewEnabled?imageTools.withData(mergedDoc(),imageCache,true):null,mediaRef:workspace.mediaRef||workspace.ref});sendMediaState();}}
   function sendMediaState(){if(!isManager)return;for(const video of stageEl.querySelectorAll('video[data-editor-media-src]')){const state=PresenterMediaPlayback.state(stageEl,currentKey,video);if(state)channel?.postMessage({type:'media-playback',state});}}
   function getKey() {
     const story=stageEl.querySelector('[data-scene]');if(!story)return '';
@@ -131,6 +133,8 @@
   function fieldRecord(desc){return desc.scope==='global'?clone(mergedDoc().scenes['$global']||emptyRecord()):record();}
   function saveField(key,text){const desc=fields.get(key);if(!desc)return;const value=fieldRecord(desc);value.fields[key]=text.slice(0,1200);change('scenes',desc.scope==='global'?'$global':currentKey,value);}
   function renderCaptions(value){
+    const videoFrame=stageEl.querySelector('.scene-frame');
+    videoFrame?.classList.toggle('video-captions-below',value.fields['video-caption-placement']==='below'&&value.images?.hero?.kind==='video');
     const groups=[];
     const hero=stageEl.querySelector('.scene-frame .frame-notes');if(hero)groups.push({list:hero,target:undefined});
     stageEl.querySelectorAll('.company-evidence article').forEach((card,i)=>{
@@ -192,7 +196,7 @@
   function renderObjects(value=record()){
     if(!frameEl||(!imageEl&&!frameEl.classList.contains('presentation-canvas')))return;
     if(!canvas||canvas.parentElement!==frameEl){canvas=svg('svg',{'class':'annotation-layer','viewBox':'0 0 1000 1000','preserveAspectRatio':'none','aria-label':'Рисунки и текст на изображении'});frameEl.append(canvas);}
-    const g=geometry();if(!g){canvas.replaceChildren();return;}
+    const g=geometry();if(!g){canvas.replaceChildren();PresenterLayers.split(canvas,[],value);return;}
     Object.assign(canvas.style,{left:`${g.left}px`,top:`${g.top}px`,width:`${g.width}px`,height:`${g.height}px`});
     const children=[];
     for(const object of value.objects){
@@ -223,12 +227,13 @@
     }
     canvas.replaceChildren(...children);
     const objectList=toolbar?.querySelector('#editor-object-list');
-    if(objectList){const signature=value.objects.map(o=>`${o.id}:${o.kind}`).join('|');if(objectList.dataset.signature!==signature){const names={rect:'Квадрат',circle:'Круг',arrow:'Стрелка',pencil:'Карандаш',text:'Текст'};objectList.replaceChildren(new Option('Выбрать объект',''),...value.objects.map((o,i)=>new Option(`${i+1}. ${names[o.kind]}`,o.id)));objectList.dataset.signature=signature;}objectList.value=selected?.id||'';}
+    if(objectList){const captionOptions=[...placementNodes].map(([key,item])=>['placement:'+key,'Плашка: '+item.field.textContent.trim().slice(0,55)]),signature=JSON.stringify([value.objects.map(o=>`${o.id}:${o.kind}`),captionOptions]);if(objectList.dataset.signature!==signature){const names={rect:'Квадрат',circle:'Круг',arrow:'Стрелка',pencil:'Карандаш',text:'Текст'};objectList.replaceChildren(new Option('Выбрать объект',''),...value.objects.map((o,i)=>new Option(`${i+1}. ${names[o.kind]}`,o.id)),...captionOptions.map(([id,label])=>new Option(label,id)));objectList.dataset.signature=signature;}objectList.value=selected?.id||(selected?.placement?'placement:'+selected.placement:'');}
     for(const object of value.objects.filter(o=>o.kind==='text')){
       const group=[...canvas.children].find(node=>node.dataset.object===object.id),text=group?.querySelector('text');if(!text)continue;
       const box=text.getBBox(),b={x:object.x+box.x,y:object.y+box.y*g.width/g.height,w:Math.max(10,box.width),h:Math.max(10,box.height*g.width/g.height)};textBounds.set(object.id,b);
       if(enabled&&selected?.id===object.id){group.append(svg('rect',{x:b.x-3,y:b.y-3,width:b.w+6,height:b.h+6,fill:'none',stroke:'#007bfc','stroke-width':1,'stroke-dasharray':'5 3','vector-effect':'non-scaling-stroke'}));group.append(svg('rect',{x:b.x+b.w-7,y:b.y+b.h-7,width:14,height:14,fill:'#fff',stroke:'#007bfc','stroke-width':2,'vector-effect':'non-scaling-stroke','data-resize':object.id}));}
     }
+    PresenterLayers.split(canvas,children,value);
   }
   const containerDefinitions=()=>[
     ['navigation',document.getElementById('chapters'),node=>node.querySelector('.chapter')?.dataset.chapter],
@@ -257,6 +262,21 @@
       }
     });
   }
+  function renderManagerSupplement(value){
+    const action=document.getElementById('cue-action');if(!action)return;
+    let panel=document.getElementById('manager-supplement');
+    if(value.fields['manager-cue-action-display']!=='collapsed'){
+      if(panel){panel.before(action);panel.remove();}return;
+    }
+    if(!panel){
+      panel=element('details',{id:'manager-supplement',class:'manager-supplement'});
+      panel.append(element('summary',{},'Дополнительный текст'));
+      action.before(panel);panel.append(action);
+    }
+    const state=currentKey+'|'+enabled;
+    if(panel.dataset.state!==state){panel.open=enabled;panel.dataset.state=state;}
+    panel.hidden=!enabled&&!action.textContent.trim();
+  }
   function reconcile(){
     if(reconciling||inlineEdit)return;reconciling=true;
     try{
@@ -276,22 +296,37 @@
       for(const [id,desc] of fields){
         if(!desc.node.isConnected)continue;
         const source=fieldRecord(desc).fields;
-        const text=Object.hasOwn(source,id)?source[id]:desc.original;
+        const rawText=Object.hasOwn(source,id)?source[id]:desc.original;
+        const text=window.PresenterText?PresenterText.plain(rawText):rawText;
         if(desc.node.textContent!==text)desc.node.textContent=text;
         desc.applied=text;
       }
+      PresenterSlideMeta.render(stageEl,value.fields,isManager&&enabled,editSlideMeta);
       if(isManager){
         const knowledge=document.getElementById('knowledge-card'),proof=document.getElementById('cue-proof');
-        knowledge.hidden=!enabled&&!proof.textContent.trim()&&document.getElementById('cue-sources').hidden;
+        // Optional source details stay at the relevant point of the working story.
+        // The link is manager-only and accepts repository content pages, never executable URLs.
+        let contextLink=document.getElementById('manager-context-link');
+        const contextUrl=value.fields['manager-context-url']||'';
+        const validContext=/^content\/[A-Za-z0-9_./-]+\.html(?:#[A-Za-z0-9_.:-]+)?$/.test(contextUrl)&&!contextUrl.split('/').includes('..');
+        if(validContext){
+          if(!contextLink){contextLink=document.createElement('a');contextLink.id='manager-context-link';contextLink.className='footnote';contextLink.style.display='block';contextLink.style.marginTop='12px';contextLink.target='_blank';contextLink.rel='noopener';proof.after(contextLink);}
+          contextLink.textContent='Материалы к разговору ↗';contextLink.href=contextUrl;
+        }else contextLink?.remove();
+        knowledge.hidden=!enabled&&!proof.textContent.trim()&&document.getElementById('cue-sources').hidden&&!validContext;
+        document.getElementById('knowledge-context').textContent=`К слайду «${stageEl.querySelector('h1')?.textContent||''}»`;
       }
       for(const target of imageTools.targets(stageEl)){
-        const media=imageTools.apply(target,value.images[target.id],imageCache);if(target.id==='hero')imageEl=media;
+        const media=imageTools.apply(target,value.images[target.id],imageCache,remotePreviewMediaRef||workspace.mediaRef);if(target.id==='hero')imageEl=media;
       }
-      PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});}});
-      renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();
+      const routeReview=value.fields['route-review']==='v1';
+      if(routeReview)for(const video of stageEl.querySelectorAll('video[data-editor-media-src]'))video.preload='auto';
+      PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,review:routeReview,request:()=>{connectPreview();channel?.postMessage({type:'media-ready',key:currentKey});},send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});}});
+      document.dispatchEvent(new CustomEvent('presenter:media-policy',{detail:{key:currentKey,review:routeReview,delay:Number(value.fields['video-autostart-delay-ms'])||0,once:value.fields['video-autostart-once']==='meeting',editing:enabled,chapterOverrides:Object.fromEntries(Object.entries(value.fields).filter(([k])=>k.startsWith('media-chapters-')).map(([k,v])=>[k.slice(15),v]))}}));
+      renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();PresenterLayers.captions(placementNodes,value);
       if(enabled&&selected?.field)fields.get(selected.field)?.node.classList.add('editor-selected');
       if(enabled&&selected?.caption)[...stageEl.querySelectorAll('[data-editor-caption]')].find(n=>n.dataset.editorCaption===selected.caption)?.classList.add('editor-selected');
-      if(isManager){window.PresenterSlideController?.refreshTitles(doc);const remove=toolbar?.querySelector('#editor-delete-slide');if(remove)remove.disabled=!window.PresenterSlideController?.canDelete();}
+      if(isManager){window.PresenterSlideController?.refreshTitles(doc,publicationApplied);window.PresenterMeetingUI?.refresh();renderManagerSupplement(value);const remove=toolbar?.querySelector('#editor-delete-slide');if(remove)remove.disabled=!window.PresenterSlideController?.canDelete();}
     }finally{reconciling=false;}
   }
   function schedule(){if(queued||reconciling)return;queued=true;requestAnimationFrame(()=>{queued=false;reconcile();});}
@@ -317,7 +352,7 @@
     const paste=e=>{e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain'));};target.addEventListener('paste',paste);
     target.addEventListener('blur',()=>{
       target.removeEventListener('keydown',keydown);target.removeEventListener('paste',paste);target.contentEditable='false';inlineEdit=undefined;
-      const text=target.textContent.slice(0,1200);
+      const text=target.innerText.replace(/\r\n?/g,'\n').replace(/\n$/,'').slice(0,1200);
       if(cancel){target.textContent=original;reconcile();return;}
       target.textContent=original;
       if(target.dataset.editorCaption){const value=record();value.captions=captions().map(c=>c.id===target.dataset.editorCaption?{...c,text:text.slice(0,600)}:c);commit(value);}
@@ -328,11 +363,21 @@
     const dialog=element('dialog',{class:'editor-dialog'});dialog.append(element('h2',{},title));
     const content=element('div');body(content);dialog.append(content);const status=element('p',{role:'status'});dialog.append(status);
     const actions=element('div',{class:'dialog-actions'}),cancel=element('button',{type:'button',class:'secondary'},'Отмена'),save=element('button',{type:'button',class:'primary'},'Продолжить');
-    cancel.onclick=()=>dialog.close();save.onclick=async()=>{save.disabled=true;try{await accept(content,status);dialog.close();}catch(e){status.textContent=e.message;}finally{save.disabled=false;}};
+    const publication=title.startsWith('Опубликовать:');cancel.onclick=()=>dialog.close();dialog.addEventListener('cancel',event=>{if(publication&&dialog.dataset.pending)event.preventDefault();});save.onclick=async()=>{save.disabled=true;if(publication){cancel.disabled=true;dialog.dataset.pending='true';}try{const result=await accept(content,status);if(result!==false)dialog.close();}catch(e){status.textContent=e.message;if(publication)status.classList.add('publication-error');}finally{save.disabled=false;cancel.disabled=false;delete dialog.dataset.pending;}};
     actions.append(cancel,save);dialog.append(actions);dialog.addEventListener('keydown',event=>{if(event.key==='Enter'&&event.target.tagName==='INPUT'){event.preventDefault();save.click();}});dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();dialog.querySelector('input')?.focus();return dialog;
   }
   function askText(title,initial,accept){
-    const dialog=modal(title,body=>{const label=element('label',{},'Текст');const input=element('textarea',{rows:4,maxlength:600,'aria-label':'Текст объекта'});input.value=initial;body.append(label,input);},body=>accept(body.querySelector('textarea').value));dialog.querySelector('textarea').focus();
+    const dialog=modal(title,body=>{const label=element('label',{},'Текст');const input=element('textarea',{rows:4,maxlength:600,'aria-label':'Текст объекта'});input.value=initial;body.append(label,input,element('p',{},'Enter переносит текст на новую строку. На самом слайде: Shift+Enter — новая строка, Enter — сохранить.'));},body=>accept(body.querySelector('textarea').value));dialog.querySelector('textarea').focus();
+  }
+  function editSlideMeta(){
+    const key=currentKey;
+    PresenterSlideMeta.edit({modal,element,fields:record().fields,save:fields=>{
+      if(!enabled||key!==currentKey)throw Error('Слайд изменился. Откройте настройки верхнего блока заново.');
+      const value=record();value.fields=fields;
+      PresenterSlideMeta.render(stageEl,fields,true,editSlideMeta);
+      if(!PresenterSlideMeta.fits(stageEl)){PresenterSlideMeta.render(stageEl,record().fields,true,editSlideMeta);throw Error('Верхний блок не помещается на слайде. Сократите подписи или перенесите часть информации на другой слайд. Текущие правки не изменены.');}
+      try{commit(value);}catch(error){PresenterSlideMeta.render(stageEl,record().fields,true,editSlideMeta);throw error;}
+    }});
   }
   function addCaption(){
     const targets=imageTools.targets(stageEl),save=(text,target)=>{
@@ -352,7 +397,7 @@
     const controller=window.PresenterSlideController;if(!controller)return report('Дождитесь загрузки презентации.');
     modal('Новый экран',body=>{
       body.append(element('label',{},'Название слайда'),element('input',{maxlength:120,'aria-label':'Название слайда',value:'Новый слайд'}));
-      const select=element('select',{'aria-label':'Этап нового экрана'});brandContent.navigation.forEach(stage=>select.append(new Option(stage.number+'. '+stage.title,String(stage.number))));select.value=String(preset.stage||controller.stage());body.append(select);const label=element('label',{}),check=element('input',{type:'checkbox','aria-label':'Создать без связей'});check.checked=Boolean(preset.detached);label.append(check,document.createTextNode(' Создать без связей'));body.append(label);
+      const select=element('select',{id:'new-slide-stage','aria-label':'Этап нового экрана'});brandContent.navigation.forEach(stage=>select.append(new Option(stage.number+'. '+stage.title,String(stage.number))));select.value=String(preset.stage||controller.stage());body.append(element('label',{for:'new-slide-stage'},'Этап нового экрана'),select);const label=element('label',{}),check=element('input',{type:'checkbox','aria-label':'Создать без связей'});check.checked=Boolean(preset.detached);label.append(check,document.createTextNode(' Создать без связей'));body.append(label);
     },body=>{
       const title=body.querySelector('input').value.trim();if(!title)throw Error('Введите название.');
       const number=Number(body.querySelector('select').value),after=preset.after||controller.after();
@@ -371,7 +416,7 @@
     const editable=['title','intro','context','manager-cue','manager-cue-action'].filter(key=>fields.get(key)?.node.isConnected);
     const labels={title:'Заголовок для клиента',intro:'Текст под заголовком',context:'Текст под картинкой','manager-cue':'Реплика менеджера','manager-cue-action':'Подсказка менеджеру'};
     const dialog=modal('Тексты слайда',body=>{
-      body.append(element('p',{},'Реплику и подсказку видит только менеджер. Клиент видит заголовок и обычный текст.'));
+      body.append(element('p',{},'Реплику и подсказку видит только менеджер. Клиент видит заголовок и обычный текст. В полях Enter переносит строку. На самом слайде: Shift+Enter — перенос, Enter — сохранить.'));
       for(const key of editable){const label=element('label',{},labels[key]),input=element('textarea',{'data-text-key':key,'aria-label':labels[key],rows:key==='title'?2:3,maxlength:1200});input.value=fields.get(key).node.textContent;label.append(input);body.append(label);}
     },body=>{const value=record();body.querySelectorAll('[data-text-key]').forEach(input=>value.fields[input.dataset.textKey]=input.value);commit(value);});
     dialog.querySelector('.dialog-actions .primary').textContent='Сохранить';
@@ -390,7 +435,7 @@
   }
   function deleteSlide(){
     const controller=window.PresenterSlideController;if(!controller?.canDelete())return;
-    removeAuthoredNode(currentScene,controller.stage());report('Экран удален. Его можно вернуть кнопкой отмены.');
+    const doc=mergedDoc(),skipped=[...new Set([...(doc.layout['skipped-slides']||[]),currentScene])];change('layout','skipped-slides',skipped);report('Экран удален. Его можно вернуть кнопкой отмены.');
   }
   function configureNeeds(){
     const id=currentScene,custom=Boolean(publicStory.scenes[id]?.custom),definitionKey=(custom?'$slide:':'$screen:')+id,definition=clone(mergedDoc().scenes[definitionKey]||emptyRecord());
@@ -420,7 +465,7 @@
       const addRow=row=>{
         const wrap=element('div',{class:'editor-choice-row'}),input=element('input',{'data-answer-slot':row.slot,'aria-label':'Ответ '+row.slot,maxlength:120});input.value=row.label;
         const frame=element('button',{type:'button'},'Настроить кадр'),remove=element('button',{type:'button','aria-label':'Удалить ответ '+row.slot},'×');
-        remove.onclick=()=>wrap.remove();frame.onclick=()=>{try{saveConfiguration(body);window.PresenterSlideController.selectChoice(row.slot);dialog.close();report('Выбран ответ «'+input.value.trim()+'». Меняйте картинку, тексты и плашки обычными инструментами.');}catch(error){dialog.querySelector('[role=status]').textContent=error.message;}};
+        remove.onclick=()=>wrap.remove();frame.onclick=()=>{try{saveConfiguration(body);window.PresenterSlideController.selectChoice(row.slot,true);dialog.close();report('Выбран ответ «'+input.value.trim()+'». Меняйте картинку, тексты и плашки обычными инструментами.');}catch(error){dialog.querySelector('[role=status]').textContent=error.message;}};
         const next=element('select',{'data-next-slot':row.slot,'aria-label':'Переход после ответа '+row.slot});next.append(new Option('Продолжить по истории',''));const doc=mergedDoc(),number=window.PresenterSlideController.stage();window.RouteGraphModel.ids(doc,number).filter(target=>target!==id).forEach(target=>next.append(new Option(doc.scenes?.['$node:'+target]?.fields.title||doc.scenes?.['$slide:'+target]?.fields.title||brandContent.scenes[target]?.title||target,target)));next.value=row.next||'';wrap.append(input,next);if(window.PresenterSlideController.stage()===4){const transport=element('select',{'data-transport-slot':row.slot,'aria-label':'Способ поездки для ответа '+row.slot});for(const[v,t]of [['','Не менять способ поездки'],['auto','На машине'],['mt','Общественный транспорт'],['pd','Пешком']])transport.append(new Option(t,v));transport.value=row.transport||'';wrap.append(transport);}wrap.append(frame,remove);list.append(wrap);
       };
       rows.forEach(addRow);
@@ -430,8 +475,15 @@
     },saveConfiguration);
     dialog.querySelector('.dialog-actions .primary').textContent='Сохранить';
   }
+  function moveVisualLayer(front){
+    const key=selected?.id?'object:'+selected.id:selected?.placement|| (selected?.caption?'caption:'+selected.caption:'');
+    if(!key)return report('Выберите рисунок или плашку. Скрытый рисунок можно выбрать в списке объектов.');
+    const value=record(),keys=[...value.objects.map(o=>'object:'+o.id),...placementNodes.keys()];
+    commit(PresenterLayers.move(value,key,front,keys));report(front?'Объект перенесен на передний план.':'Объект перенесен на задний план.');
+  }
   function removeSelected(){
     const value=record();
+    if(selected?.id)delete value.fields['overlay-layer-object:'+selected.id];if(selected?.caption)delete value.fields['overlay-layer-caption:'+selected.caption];
     if(selected?.id)value.objects=value.objects.filter(o=>o.id!==selected.id);
     else if(selected?.caption){value.captions=captions().filter(c=>c.id!==selected.caption);if(value.positions)delete value.positions[`caption:${selected.caption}`];}
     else if(selected?.field){saveField(selected.field,'');selected=undefined;return;}
@@ -453,6 +505,7 @@
   }
   function pointerDown(event){
     if(!enabled||event.button!==0||inlineEdit)return;
+    if(event.target.closest('.slide-meta-edit'))return;
     if(tool==='select'&&event.target.closest('video'))return;
     const native=event.target.closest('[data-editor-field],[data-editor-caption]');
     if(tool==='select'&&native){
@@ -493,51 +546,96 @@
   function pointerUp(event){
     if(captionDrag){
       const d=captionDrag;captionDrag=undefined;if(d.capture.hasPointerCapture(event.pointerId))d.capture.releasePointerCapture(event.pointerId);
-      if(d.moved){const value=record();value.positions={...value.positions,[d.key]:d.latest};commit(value);}return;
+      if(d.moved){const value=record();value.positions={...value.positions,[d.key]:d.latest};if(d.key.startsWith('caption:')&&value.fields['video-caption-placement']==='below')delete value.fields['video-caption-placement'];commit(value);}return;
     }
     if(!drawing)return;const value=drawing.latest||drawing.value;const wasCreate=Boolean(drawing.value);drawing=undefined;
     if(frameEl?.hasPointerCapture(event.pointerId))frameEl.releasePointerCapture(event.pointerId);
     if(value){const o=value.objects.find(o=>o.id===selected?.id);if(wasCreate&&o&&((o.kind==='pencil'&&o.points.length<2)||(o.kind!=='pencil'&&Math.abs(o.w)+Math.abs(o.h)<2))){renderObjects();return;}try{commit(value);}catch(error){report(error.message);renderObjects();}}else renderObjects();
   }
-  async function publishGitHub(){
-    if(!Object.keys(drafts.scenes).length&&!Object.keys(drafts.layout).length){report('Нет неопубликованных правок.');return;}
-    modal('Опубликовать: '+workspace.title,body=>{
-      body.append(element('p',{},'Опубликуется текущий вариант этой рабочей копии: тексты, медиа, плашки и их расположение. Другие копии не изменятся. Ответы клиента и заметки встречи не публикуются.'));
-      body.append(element('label',{},'GitHub-токен: Contents → Read and write для sales-presenter-demo'));
-      body.append(element('input',{type:'password',autocomplete:'off','aria-label':'GitHub-токен',placeholder:'github_pat_… или ghp_…'}));
-      body.append(element('p',{},'Вставьте полное значение токена, не его название или ссылку. Код 8378 открывает редактор и не дает доступа к GitHub.'));
-      body.append(element('a',{href:'https://github.com/settings/personal-access-tokens',target:'_blank',rel:'noopener noreferrer'},'Открыть настройки токенов GitHub ↗'));
-    },async(body,status)=>{
-      const input=body.querySelector('input'),token=input.value.trim();if(!token)throw Error('Нужен токен GitHub. Код 8378 только открывает инструменты.');
-      if(token==='8378')throw Error('8378 — код редактора. Для публикации нужно полное значение GitHub-токена. Локальные правки сохранены.');
-      status.textContent='Проверяем актуальную версию в GitHub…';
-      if(!workspace.valid)throw Error('Неизвестная рабочая копия. Откройте одну из трех рабочих ссылок.');
-      const url=workspace.apiPath;
-      const headers={Accept:'application/vnd.github+json',Authorization:`Bearer ${token}`,'X-GitHub-Api-Version':'2022-11-28'};
-      try{
-        const response=await fetch(url+'?ref=main',{headers,cache:'no-store'});
-        if(!response.ok)throw Error(response.status===401?'GitHub: 401. Токен не принят. Вставьте полное значение токена; если оно уже полное, перевыпустите токен в настройках GitHub. Локальные правки сохранены.':`GitHub: ${response.status}. Проверьте токен и доступ к репозиторию.`);
-        const file=await response.json();const remote=validateDoc(PresenterWorkspaceGitHub.decode(file));if(remote.revision!==published.revision&&!PresenterMerge.equal(PresenterMerge.payload(remote),PresenterMerge.payload(published)))throw Error('Эта рабочая копия изменилась после открытия. Локальный черновик сохранен. Скачайте его и загрузите свежую версию перед объединением.');
-        const latest=validateDoc(mergedDoc());
-        latest.revision=crypto.randomUUID();latest.updatedAt=new Date().toISOString();
-        const encoded=new TextEncoder().encode(JSON.stringify(latest,null,2));let binary='';for(const byte of encoded)binary+=String.fromCharCode(byte);
-        if(encoded.byteLength>900000)throw Error('Файл правок больше 900 КБ. Скачайте JSON и сократите тексты или количество фигур перед публикацией.');
-        await imageTools.publish(latest,imageCache,workspace.contentsRoot,headers,text=>{status.textContent=text;});
-        const putSnapshot=sha=>fetch(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Publish current presentation snapshot',content:btoa(binary),sha,branch:'main'})});
-        let put=await putSnapshot(file.sha);
-        if(!put.ok)throw Error(put.status===409?'Версия в GitHub изменилась. Повторите публикацию: чужие правки не перезаписаны. Загруженные картинки останутся в репозитории.':put.status===401?'GitHub: 401. Токен не принят. Проверьте полное значение или перевыпустите его. Локальные правки сохранены.':`GitHub: ${put.status}. Публикация не выполнена. Загруженные картинки можно использовать при повторе.`);
-        published=validateDoc(latest);drafts={scenes:{},layout:{}};histories=[];redos=[];persist();reconcile();report('Текущая версия опубликована. В других окнах она загрузится при обновлении страницы.');
-      }finally{input.value='';}
+  function acknowledge(saved,sentGeneration,mediaRef){
+      workspace.mediaRef=/^[a-f0-9]{40}$/i.test(mediaRef)?mediaRef:workspace.ref;
+      const current=validateDoc(mergedDoc());published=validateDoc(saved);drafts={scenes:{},layout:{}};
+      if(draftGeneration!==sentGeneration)for(const group of ['scenes','layout'])for(const key of new Set([...Object.keys(published[group]),...Object.keys(current[group])])){const before=published[group][key]??null,after=current[group][key]??null;if(!equal(before,after))drafts[group][key]={before:clone(before),after:clone(after)};}
+      histories=[];redos=[];persist();reconcile();const message=draftGeneration===sentGeneration?'Текущая версия опубликована. В других окнах она загрузится при обновлении страницы.':'Отправленный снимок опубликован. Более новые правки сохранены в черновике.';report(message);return message;
+    }
+  function versionHistory(){
+    PresenterHistoryDialog({modal,element,report,
+      prepareRestore:async()=>{
+        if(!enabled||!PresenterEditorSession.held)throw Error('Сначала войдите в редактор этой копии.');
+        const generation=draftGeneration,current=validateDoc(mergedDoc()),pending=Object.keys(imageTools.referenced(drafts,imageCache,published));
+        await imageTools.hydrate(current,imageCache);await imageTools.storeAll(imageCache);await PresenterRecovery.save(current,pending,true);return generation;
+      },
+      applyRestore:async(result,generation)=>{
+        if(!enabled||!PresenterEditorSession.held)return;
+        acknowledge(result.doc,generation,result.commit);
+      }
     });
   }
+  async function publishGitHub(){
+    if(!Object.keys(drafts.scenes).length&&!Object.keys(drafts.layout).length){report('Нет неопубликованных правок.');return;}
+    let feedback,completed=false;
+    const dialog=modal('Опубликовать: '+workspace.title,body=>{
+      body.append(element('p',{},'Сохраним текущие тексты, медиа, плашки и их расположение в копии «'+workspace.title+'». Ответы клиента и заметки встречи не публикуются.'));
+      body.append(element('label',{},'GitHub-токен: Contents → Read and write для sales-presenter-demo'));
+      body.append(element('input',{type:'password',autocomplete:'off','aria-label':'GitHub-токен',placeholder:'Полное значение токена GitHub'}));
+      body.append(element('p',{},'Код 8378 открывает редактор. Для отправки нужен GitHub-токен.'));
+      feedback=PresenterPublishFeedback(body);
+    },async(body,status)=>{
+      if(completed)return;
+      const input=body.querySelector('input'),token=input.value.trim();
+      if(!token)throw Error('Нужен токен GitHub. Код 8378 только открывает инструменты.');
+      if(token==='8378'){input.value='';throw Error('8378 — код редактора. Для публикации нужно полное значение GitHub-токена. Локальные правки сохранены.');}
+      feedback.start(status);input.disabled=true;
+      try{
+        if(!workspace.valid)throw Error('Неизвестная рабочая копия. Откройте ее со страницы рабочих версий.');
+        const sentGeneration=draftGeneration,latest=validateDoc(mergedDoc()),url=workspace.apiPath;
+        latest.revision=crypto.randomUUID();latest.updatedAt=new Date().toISOString();
+        const headers={Accept:'application/vnd.github+json',Authorization:`Bearer ${token}`,'X-GitHub-Api-Version':'2022-11-28'};
+        const response=await feedback.request(url+'?ref='+encodeURIComponent(workspace.ref),{headers,cache:'no-store'});
+        if(!response.ok)throw Error(response.status===401?'GitHub: 401. Токен не принят. Проверьте полное значение токена. Локальные правки сохранены.':`GitHub: ${response.status}. Проверьте токен и доступ к репозиторию. Локальный черновик сохранен.`);
+        const file=await feedback.json(response),remote=validateDoc(PresenterWorkspaceGitHub.decode(file));
+        if(!PresenterMerge.equal(PresenterMerge.payload(remote),PresenterMerge.payload(published))){
+          if(PresenterMerge.equal(PresenterMerge.payload(remote),PresenterMerge.payload(latest))){const message=acknowledge(remote,sentGeneration);completed=true;feedback.complete('Эти изменения уже сохранены в GitHub. Повторная запись не потребовалась. '+message);return false;}
+          throw Error('Эта рабочая копия изменилась после открытия. Локальный черновик сохранен. Скачайте его и загрузите свежую версию перед объединением.');
+        }
+        const encoded=new TextEncoder().encode(JSON.stringify(latest,null,2));let binary='';for(const byte of encoded)binary+=String.fromCharCode(byte);
+        if(encoded.byteLength>900000)throw Error('Файл правок больше 900 КБ. Скачайте JSON и сократите тексты или количество фигур перед публикацией.');
+        feedback.stage(1,'Проверяем и сохраняем картинки и видео…');
+        await imageTools.publish(latest,imageCache,workspace.contentsRoot,headers,text=>feedback.stage(1,text),workspace.ref,(url,options)=>feedback.request(url,options,90000));
+        feedback.stage(2,'Отправляем текущий снимок правок в GitHub…');
+        const put=await feedback.request(url,{method:'PUT',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({message:'Publish current presentation snapshot',content:btoa(binary),sha:file.sha,branch:workspace.ref})});
+        if(!put.ok)throw Error(put.status===409?'Версия в GitHub изменилась. Повторите публикацию: чужие правки не перезаписаны. Загруженные картинки останутся в репозитории.':put.status===401?'GitHub: 401. Токен не принят. Локальные правки сохранены.':`GitHub: ${put.status}. Публикация не подтверждена. Локальный черновик сохранен.`);
+        feedback.stage(3,'Получаем подтверждение сохранения от GitHub…');
+        const confirmation=await feedback.json(put);if(!confirmation.commit?.sha)throw Error('GitHub не вернул подтверждение версии. Результат отправки пока не подтвержден. Локальный черновик сохранен.');
+        const message=acknowledge(latest,sentGeneration,confirmation.commit.sha);completed=true;feedback.complete(message,confirmation.commit.sha);return false;
+      }catch(error){feedback.fail(error);throw error;}finally{input.value='';input.disabled=false;}
+    });
+    dialog.classList.add('editor-publication-dialog');dialog.addEventListener('close',()=>{feedback.close();const input=dialog.querySelector('input');if(input)input.value='';});
+  }
   function exportJSON(){const pending=new Map(Object.entries(imageTools.referenced(drafts,imageCache,published)));const blob=new Blob([JSON.stringify(imageTools.withData(mergedDoc(),pending),null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=element('a',{href:url,download:'presentation-edits.json'});link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-  function exportPreviousDraft(){
-    const saved=localStorage.getItem(storageKey+'.previous');if(!saved)return report('Предыдущего черновика нет.');
-    const url=URL.createObjectURL(new Blob([saved],{type:'application/json'}));element('a',{href:url,download:'presentation-previous-draft.json'}).click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  async function exportPreviousDraft(){
+    try{const saved=localStorage.getItem(storageKey+'.previous');if(!saved)return report('Предыдущего черновика нет.');const doc=JSON.parse(saved);await imageTools.hydrate(doc,imageCache);for(const src of doc.recovery?.pending||[])if(!imageCache.has(src))throw Error('Файл архива отсутствует в этом браузере: '+src+'. Загрузите его заново.');const portable=imageTools.withData(doc,imageCache),url=URL.createObjectURL(new Blob([JSON.stringify(portable,null,2)],{type:'application/json'}));element('a',{href:url,download:'presentation-previous-draft.json'}).click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(error){report(error.message);}
+  }
+  async function recoveryHistory(){
+    try{const archives=await PresenterRecovery.list();if(!archives.length)return report('История восстановления пока пуста.');modal('История восстановления',body=>{body.append(element('p',{},'Скачайте нужный снимок, затем загрузите JSON для подтверждаемого восстановления. Снимки хранятся только в этом браузере.'));const select=element('select',{'aria-label':'Снимок восстановления'});for(const archive of archives)select.append(new Option(new Date(archive.at).toLocaleString('ru-RU'),archive.id));body.append(select);},async body=>{const archive=await PresenterRecovery.get(body.querySelector('select').value);if(!archive)throw Error('Снимок не найден.');await imageTools.hydrate(archive.doc,imageCache);for(const src of archive.pending)if(!imageCache.has(src))throw Error('Медиа снимка отсутствует: '+src);const doc=imageTools.withData(archive.doc,imageCache);doc.recovery={kind:'full-snapshot',completeBase:archive.completeBase!==false,pending:archive.pending};const url=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)],{type:'application/json'}));element('a',{href:url,download:'presentation-recovery.json'}).click();setTimeout(()=>URL.revokeObjectURL(url),1000);});}catch(error){report(error.message);}
   }
   function importJSON(){
     const input=element('input',{type:'file',accept:'.json,application/json'});
-    input.onchange=async()=>{try{const file=input.files[0];if(!file)return;if(file.size>40_000_000)throw Error('Файл больше 40 МБ.');const doc=imageTools.ingest(validateDoc(JSON.parse(await file.text())),imageCache);await imageTools.storeAll(imageCache);const before=clone(drafts),future=clone(drafts);for(const [key,value]of Object.entries(doc.scenes))future.scenes[key]={before:published.scenes[key]||null,after:value};imageTools.checkPending(imageTools.referenced(future,imageCache,published));for(const group of ['scenes','layout'])for(const [key,value]of Object.entries(doc[group]))change(group,key,value,false);histories.push(before);redos=[];report('JSON импортирован в локальный черновик. Для всех: «Опубликовать».');}catch(e){report(e.message);}};input.click();
+    input.onchange=async()=>{try{
+      const file=input.files[0];if(!file)return;if(file.size>40_000_000)throw Error('Файл больше 40 МБ.');
+      const raw=JSON.parse(await file.text()),isRecovery=raw.recovery?.kind==='full-snapshot'&&raw.recovery?.completeBase!==false,doc=imageTools.ingest(validateDoc(raw),imageCache);
+      await imageTools.hydrate(doc,imageCache);await imageTools.storeAll(imageCache);
+      const apply=async()=>{
+        const before=clone(drafts),current=mergedDoc(),future=clone(drafts),operations=[];
+        if(isRecovery){await imageTools.hydrate(current,imageCache);await imageTools.storeAll(imageCache);await PresenterRecovery.save(current);}
+        for(const group of ['scenes','layout'])for(const key of new Set([...Object.keys(doc[group]),...(isRecovery?Object.keys(current[group]):[])])){
+          const value=doc[group][key]??null;operations.push([group,key,value]);if(group==='scenes')future.scenes[key]={before:published.scenes[key]||null,after:value};
+        }
+        imageTools.checkPending(imageTools.referenced(future,imageCache,published));changeMany(operations);report(isRecovery?'Снимок восстановлен локально, включая удаленные слайды. Текущая версия сохранена в истории восстановления. Для команды: «Опубликовать».':'JSON импортирован в локальный черновик. Для всех: «Опубликовать».');
+      };
+      if(isRecovery)modal('Восстановить снимок?',body=>body.append(element('p',{},'Локальная копия будет заменена снимком, включая порядок, удаленные слайды и медиа. Текущая копия сохранится в истории восстановления. Общая публикация не изменится до отдельного сохранения.')),apply);
+      else await apply();
+    }catch(error){report(error.message);}};input.click();
   }
   function replaceImage(){
     const targets=imageTools.targets(stageEl);if(!targets.length){report('На этом кадре нет медиа для замены.');return;}
@@ -571,21 +669,21 @@
       if(target==='hero'&&!body.querySelector('[aria-label="Сохранить рисунки"]').checked)value.objects=[];commit(value);report('Медиа изменено в черновике. Для коллег: «Опубликовать».');
     });dialog.classList.add('editor-image-dialog');dialog.querySelector('.dialog-actions .primary').textContent='Заменить';dialog.addEventListener('close',()=>dialog.querySelectorAll('video').forEach(video=>video.pause()));
   }
-  function enable(){enabled=true;document.body.classList.add('editor-on');const knowledge=document.getElementById('knowledge-card');if(knowledge?.hidden)knowledge.open=true;toolbar.hidden=false;chooseTool('select');reconcile();report('Режим правок. Двойной щелчок по тексту; рисунки создаются на изображении. Код 8378 — переключатель прототипа, не защита доступа.');}
+  async function enable(){if(!await PresenterEditorSession.acquire())throw Error('Эта рабочая копия уже редактируется в другой вкладке. Нажмите там «Готово» или закройте вкладку, затем повторите вход.');try{readLocalDraft();if(!await loadPublished())throw Error('Актуальная публикация недоступна. Повторите вход позже; черновик сохранен.');}catch(error){PresenterEditorSession.close();throw error;}enabled=true;document.body.classList.add('editor-on');const knowledge=document.getElementById('knowledge-card');if(knowledge?.hidden)knowledge.open=true;toolbar.hidden=false;chooseTool('select');reconcile();report('Режим правок. Двойной щелчок по тексту; рисунки создаются на изображении. Код 8378 — переключатель прототипа, не защита доступа.');}
   function buildUI(){
     const entry=element('button',{id:'editor-entry',disabled:true,type:'button',class:'editor-entry',title:'Редактировать прототип','aria-label':'Открыть режим редактирования'},'✎');
-    entry.onclick=()=>{if(enabled)return;modal('Режим редактирования',body=>{body.append(element('label',{},'Код прототипа'));body.append(element('input',{type:'password',inputmode:'numeric',maxlength:4,autocomplete:'off','aria-label':'Код редактирования'}));body.append(element('p',{},'Правки сначала сохраняются в этом браузере. Общая публикация требует доступа к GitHub.'));},body=>{if(body.querySelector('input').value!=='8378')throw Error('Неверный код.');enable();});};document.body.append(entry);
+    entry.onclick=()=>{if(enabled)return;modal('Режим редактирования',body=>{body.append(element('label',{},'Код прототипа'));body.append(element('input',{type:'password',inputmode:'numeric',maxlength:4,autocomplete:'off','aria-label':'Код редактирования'}));body.append(element('p',{},'Правки сначала сохраняются в этом браузере. Общая публикация требует доступа к GitHub.'));const details=element('details'),summary=element('summary',{},'GitHub ограничил загрузку?');details.append(summary,element('p',{},'Укажите токен только при ошибке API. Он остается в памяти вкладки до выхода из редактора.'),element('input',{type:'password',autocomplete:'off','aria-label':'Токен для загрузки'}));body.append(details);},body=>{if(body.querySelector('input').value!=='8378')throw Error('Неверный код.');readToken=body.querySelector('[aria-label="Токен для загрузки"]').value.trim();return enable();});};document.body.append(entry);
     toolbar=element('section',{class:'editor-toolbar',hidden:true,'aria-label':'Инструменты редактирования'});
     const tools=element('div',{class:'editor-tools',role:'group','aria-label':'Инструмент'});
     for(const [id,label]of [['select','↖ Выбрать'],['move','⠿ Блоки'],['circle','○ Круг'],['rect','□ Квадрат'],['pencil','✎ Карандаш'],['arrow','↗ Стрелка'],['text','Т Текст']]){const b=element('button',{type:'button','data-tool':id,'aria-pressed':false},label);b.onclick=()=>chooseTool(id);tools.append(b);}toolbar.append(tools);
-    const objectList=element('select',{id:'editor-object-list','aria-label':'Выбрать рисунок или текст'});objectList.onchange=()=>{const id=objectList.value;chooseTool('select');if(id)selected={id};renderObjects();};toolbar.append(objectList);
+    const objectList=element('select',{id:'editor-object-list','aria-label':'Выбрать рисунок или текст'});objectList.onchange=()=>{const id=objectList.value;chooseTool('select');if(id.startsWith('placement:')){const item=placementNodes.get(id.slice(10));if(item)selectNative(item.field);}else if(id)selected={id};renderObjects();};toolbar.append(objectList);
     const action=(label,fn,attrs={})=>{const b=element('button',{type:'button',...attrs},label);b.onclick=fn;toolbar.append(b);return b;};
-    action('+ Слайд',createSlide);action('Удалить слайд',deleteSlide,{id:'editor-delete-slide'});action('Тексты',editSlideTexts);action('Тип экрана',configureNeeds);action('Медиа',replaceImage);action('+ Плашка',addCaption);action('Изменить текст',editSelected);action('Удалить',removeSelected);action('↶',()=>undo(),{'aria-label':'Отменить'});action('↷',()=>undo(true),{'aria-label':'Повторить'});action('↑',()=>moveSelected(-1),{'aria-label':'Переместить блок раньше'});action('↓',()=>moveSelected(1),{'aria-label':'Переместить блок позже'});
+    action('+ Слайд',createSlide);action('Удалить слайд',deleteSlide,{id:'editor-delete-slide'});action('Тексты',editSlideTexts);action('Верхний блок',editSlideMeta);action('Тип экрана',configureNeeds);action('Медиа',replaceImage);action('+ Плашка',addCaption);action('Изменить текст',editSelected);action('Удалить',removeSelected);action('На передний план',()=>moveVisualLayer(true));action('На задний план',()=>moveVisualLayer(false));action('↶',()=>undo(),{'aria-label':'Отменить'});action('↷',()=>undo(true),{'aria-label':'Повторить'});action('↑',()=>moveSelected(-1),{'aria-label':'Переместить блок раньше'});action('↓',()=>moveSelected(1),{'aria-label':'Переместить блок позже'});
     const label=element('label',{},'Цвет'),picker=element('input',{type:'color',value:color,'aria-label':'Цвет объекта'});picker.oninput=()=>{color=picker.value;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.color=color;commit(value);}}};label.append(picker);toolbar.append(label);
     const widthLabel=element('label',{},'Линия'),width=element('input',{type:'number',min:1,max:12,value:3,'aria-label':'Толщина линии'});width.onchange=()=>{stroke=bounded(Number(width.value)||3,1,12);width.value=stroke;if(selected?.id){const value=record(),o=value.objects.find(o=>o.id===selected.id);if(o){o.stroke=stroke;commit(value);}}};widthLabel.append(width);toolbar.append(widthLabel);
     const extra=element('details'),summary=element('summary',{},'Файл и сброс'),extraBody=element('div',{class:'editor-extra'});extra.append(summary,extraBody);
-    for(const [label,fn]of [['Скачать JSON',exportJSON],['Загрузить JSON',importJSON],['Очистить правки слайда',()=>{selected=undefined;commit(emptyRecord());}],['Отбросить локальный черновик',()=>modal('Отбросить локальные правки?',body=>body.append(element('p',{},'Общая версия в GitHub останется без изменений. Сначала скачайте свой JSON, если правки еще нужны. После сброса можно обновить страницу для получения общей версии.')),()=>{histories.push(clone(drafts));redos=[];drafts={scenes:{},layout:{}};selected=undefined;persist();reconcile();report('Локальный черновик отброшен. Обновите страницу, чтобы получить последнюю общую версию.');})],['Показ правок клиенту: вкл.',()=>{previewEnabled=!previewEnabled;toggle.textContent=`Показ правок клиенту: ${previewEnabled?'вкл.':'выкл.'}`;sendPreview();}]]){const b=element('button',{type:'button'},label);b.onclick=fn;extraBody.append(b);if(label.startsWith('Показ'))var toggle=b;}const previous=element('button',{id:'editor-previous',type:'button',hidden:!localStorage.getItem(storageKey+'.previous')},'Скачать предыдущий черновик');previous.onclick=exportPreviousDraft;extraBody.append(previous);toolbar.append(extra);
-    const scope=element('span',{class:'workspace-badge'},workspace.title);toolbar.append(scope);const copies=element('a',{href:'workspaces.html',target:'_blank',rel:'noopener noreferrer',class:'workspace-link'},'Рабочие копии ↗');toolbar.append(copies);action('Опубликовать',publishGitHub,{class:'editor-publish'});action('Готово',()=>{inlineEdit?.blur();enabled=false;toolbar.hidden=true;document.body.classList.remove('editor-on');selected=undefined;reconcile();});
+    for(const [label,fn]of [['Скачать JSON',exportJSON],['Загрузить JSON',importJSON],['Очистить правки слайда',()=>{selected=undefined;commit(emptyRecord());}],['Отбросить локальный черновик',()=>modal('Отбросить локальные правки?',body=>body.append(element('p',{},'Общая версия в GitHub останется без изменений. Сначала скачайте свой JSON, если правки еще нужны. После сброса можно обновить страницу для получения общей версии.')),()=>{draftGeneration++;histories.push(clone(drafts));redos=[];drafts={scenes:{},layout:{}};selected=undefined;persist();reconcile();report('Локальный черновик отброшен. Обновите страницу, чтобы получить последнюю общую версию.');})],['Показ правок клиенту: вкл.',()=>{previewEnabled=!previewEnabled;toggle.textContent=`Показ правок клиенту: ${previewEnabled?'вкл.':'выкл.'}`;sendPreview();}]]){const b=element('button',{type:'button'},label);b.onclick=fn;extraBody.append(b);if(label.startsWith('Показ'))var toggle=b;}const previous=element('button',{id:'editor-previous',type:'button',hidden:!localStorage.getItem(storageKey+'.previous')},'Скачать предыдущий черновик');previous.onclick=exportPreviousDraft;extraBody.append(previous);const recovery=element('button',{type:'button'},'История восстановления');recovery.onclick=recoveryHistory;extraBody.append(recovery);toolbar.append(extra);
+    const scope=element('span',{class:'workspace-badge'},workspace.title);toolbar.append(scope);const copies=element('a',{href:'workspaces.html',target:'_blank',rel:'noopener noreferrer',class:'workspace-link'},'Рабочие копии ↗');toolbar.append(copies);action('Ветка и история',versionHistory);action('Опубликовать',publishGitHub,{class:'editor-publish'});action('Готово',()=>{inlineEdit?.blur();readToken='';PresenterEditorSession.close();enabled=false;toolbar.hidden=true;document.body.classList.remove('editor-on');selected=undefined;reconcile();});
     statusEl=element('div',{class:'editor-status',role:'status','aria-live':'polite'});toolbar.append(statusEl);document.body.append(toolbar);
     document.addEventListener('pointerdown',pointerDown,true);document.addEventListener('pointermove',pointerMove);document.addEventListener('pointerup',pointerUp);document.addEventListener('pointercancel',event=>{drawing=undefined;captionDrag=undefined;reconcile();renderObjects();});
     document.addEventListener('dblclick',event=>{if(!enabled||tool!=='select')return;const native=event.target.closest('[data-editor-field],[data-editor-caption]');if(native){event.preventDefault();event.stopPropagation();editNative(native);}else if(event.target.closest('[data-object]'))editSelected();},true);
@@ -605,8 +703,12 @@
       if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='z'){event.preventDefault();undo(event.shiftKey);}if(['Delete','Backspace'].includes(event.key)){event.preventDefault();removeSelected();}if(event.key==='Escape'){selected=undefined;selectedBlock=undefined;chooseTool('select');}});
   }
   document.addEventListener('presenter:media-error',event=>report(event.detail));
+  function readLocalDraft(){
+    drafts={scenes:{},layout:{}};savedRevision=undefined;savedBaseSnapshot=undefined;
+    try{const saved=JSON.parse(localStorage.getItem(storageKey)||(workspace.id==='final'?localStorage.getItem('samolet.presenter.edits.v1'):null)||'null');if(saved){savedRevision=saved.baseRevision;savedBaseSnapshot=saved.baseSnapshot?imageTools.ingest(validateDoc(saved.baseSnapshot),imageCache):undefined;for(const [src,dataUrl]of Object.entries(saved.assets||{}))imageCache.set(src,imageTools.validate({src,dataUrl}).dataUrl);for(const group of ['scenes','layout'])for(const [key,entry]of Object.entries(saved[group]||{})){const normalized={};for(const side of ['before','after']){if(entry[side]===null)normalized[side]=null;else{const doc=emptyDoc();doc[group][key]=entry[side];normalized[side]=imageTools.ingest(validateDoc(doc,{deferGraph:true}),imageCache)[group][key];}}drafts[group][key]=normalized;}}}catch(_){drafts={scenes:{},layout:{}};imageCache.clear();}
+  }
   if(isManager){
-    try{const saved=JSON.parse(localStorage.getItem(storageKey)||(workspace.id==='final'?localStorage.getItem('samolet.presenter.edits.v1'):null)||'null');if(saved){savedRevision=saved.baseRevision;for(const [src,dataUrl]of Object.entries(saved.assets||{}))imageCache.set(src,imageTools.validate({src,dataUrl}).dataUrl);for(const group of ['scenes','layout'])for(const [key,entry]of Object.entries(saved[group]||{})){const normalized={};for(const side of ['before','after']){if(entry[side]===null)normalized[side]=null;else{const doc=emptyDoc();doc[group][key]=entry[side];normalized[side]=imageTools.ingest(validateDoc(doc,{deferGraph:true}),imageCache)[group][key];}}drafts[group][key]=normalized;}}}catch(_){drafts={scenes:{},layout:{}};imageCache.clear();}
+    readLocalDraft();
     buildUI();
     document.getElementById('knowledge-add')?.addEventListener('click',()=>{
       if(!enabled)return;
@@ -621,24 +723,46 @@
   async function loadPublished(){
     try{
       const local=await fetch(`${workspace.path}?v=${showRelease}`,{cache:'no-store'});
-      if(!local.ok)throw Error('Нет опубликованной презентации.');
-      let doc=await local.json();
+      if(!local.ok&&workspace.ref==='main')throw Error('Нет опубликованной презентации.');
+      let doc=local.ok?await local.json():emptyDoc();
+      let publicationSource='site';
       if(!local.headers.get('X-Presenter-Test-Fixture')&&!( !isManager&&remotePreview)){
         try{
-          const response=await fetch(workspace.apiPath+'?ref=main',{cache:'no-store',headers:{Accept:'application/vnd.github+json'}});
-          if(response.ok){const file=await response.json();const bytes=Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0));doc=JSON.parse(new TextDecoder().decode(bytes));}
-          else report('Показана версия сайта. GitHub временно не отдал более свежую публикацию.');
-        }catch(_){report('Показана сохраненная версия сайта.');}
+          const readHeaders={Accept:'application/vnd.github+json',...(readToken?{Authorization:'Bearer '+readToken}:{})};
+          let mediaRef=workspace.ref;
+          if(workspace.ref!=='main'){const refResponse=await fetch(workspace.apiRoot+'/git/ref/heads/'+workspace.ref,{cache:'no-store',headers:readHeaders,signal:AbortSignal.timeout(10000)});if(!refResponse.ok)throw Error('GitHub не отдал рабочую ветку ('+refResponse.status+').');mediaRef=(await refResponse.json()).object.sha;}
+          const response=await fetch(workspace.apiPath+'?ref='+encodeURIComponent(mediaRef),{cache:'no-store',headers:readHeaders,signal:AbortSignal.timeout(10000)});
+          if(!response.ok)throw Error('GitHub не отдал публикацию ('+response.status+').');
+          const file=await response.json(),bytes=Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0));
+          doc=validateDoc(JSON.parse(new TextDecoder().decode(bytes)));workspace.mediaRef=mediaRef;publicationSource='github';
+        }catch(error){
+          // Public raw reads do not share the anonymous Contents API limit. Never send a token here.
+          try{
+            const raw=await fetch('https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+workspace.ref+'/'+workspace.path+'?v='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(10000)});
+            if(!raw.ok)throw Error('Снимок ветки недоступен.');
+            doc=validateDoc(await raw.json());workspace.mediaRef=workspace.ref;publicationSource='raw';
+          }catch{
+            if(!local.ok)throw Error('Не удалось загрузить рабочую копию. Повторите позже или укажите токен при входе.');
+            // This is the deployed snapshot of THIS workspace, never the final or an empty template.
+            workspace.mediaRef='main';report('Показан сохраненный снимок этой рабочей копии с сайта. При публикации проверим актуальную ветку GitHub.');
+          }
+        }
       }
       const next=imageTools.ingest(validateDoc(doc),imageCache);let archived=false;
-      if(isManager&&savedRevision&&savedRevision!==next.revision&&(Object.keys(drafts.scenes).length||Object.keys(drafts.layout).length)){
-        localStorage.setItem(storageKey+'.previous',JSON.stringify(imageTools.withData(mergedDoc(),imageCache)));
+      workspace.publicationSource=publicationSource;stageEl.dataset.publicationSource=publicationSource;
+      const changedBase=savedBaseSnapshot?!PresenterMerge.equal(PresenterMerge.payload(savedBaseSnapshot),PresenterMerge.payload(next)):savedRevision&&savedRevision!==next.revision;
+      if(isManager&&changedBase&&(Object.keys(drafts.scenes).length||Object.keys(drafts.layout).length)&&PresenterEditorSession.held){
+        const old=clone(savedBaseSnapshot||emptyDoc());for(const group of ['scenes','layout'])for(const[key,entry]of Object.entries(drafts[group])){if(entry.after===null)delete old[group][key];else old[group][key]=clone(entry.after);}
+        await imageTools.hydrate(old,imageCache);await imageTools.storeAll(imageCache);
+        const known=new Set(Object.values((savedBaseSnapshot||emptyDoc()).scenes).flatMap(scene=>Object.values(scene.images||{}).map(image=>image.src))),pending=[...new Set(Object.values(old.scenes).flatMap(scene=>Object.values(scene.images||{}).map(image=>image.src)).filter(src=>/^media\/editor\//.test(src)&&!known.has(src)))];
+        const archive=await PresenterRecovery.save(old,pending,Boolean(savedBaseSnapshot));old.recovery={kind:'full-snapshot',id:archive.id,pending,completeBase:Boolean(savedBaseSnapshot)};localStorage.setItem(storageKey+'.previous',JSON.stringify(old));
         drafts={scenes:{},layout:{}};histories=[];redos=[];archived=true;
       }
-      published=next;await imageTools.hydrate(mergedDoc(),imageCache);if(archived){document.getElementById('editor-previous').hidden=false;persist();report('Загружена последняя публикация. Предыдущий черновик можно скачать в меню «Файл и сброс».');}reconcile();sendPreview();
-    }catch(_){report('Публикация не загрузилась. Локальный черновик сохранен.');reconcile();}
+      if(isManager&&changedBase&&!PresenterEditorSession.held){drafts={scenes:{},layout:{}};report('Локальный черновик сохранен. Для сверки войдите в редактор после закрытия другой редактирующей вкладки.');}published=next;publicationApplied=true;savedBaseSnapshot=clone(next);await imageTools.hydrate(mergedDoc(),imageCache);if(archived){document.getElementById('editor-previous').hidden=false;persist();report('Загружена последняя публикация. Предыдущий черновик можно скачать в меню «Файл и сброс».');}reconcile();sendPreview();return true;
+    }catch(error){report('Публикация не загрузилась. '+error.message+' Локальный черновик сохранен.');reconcile();return false;}
     finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=!workspace.valid;}
   }
+  if(isManager)window.PresenterMediaChapterEditor={enabled:()=>enabled,save:(target,text)=>{if(!enabled)throw Error('Войдите в редактор.');const media=imageTools.targets(stageEl).find(t=>t.id===target)?.node;if(media?.tagName!=='VIDEO')throw Error('Видео больше нет на слайде.');PresenterVideoChapters.parse(text,Number.isFinite(media.duration)?media.duration:Infinity);const value=record();value.fields['media-chapters-'+target]=text;change('scenes',currentKey,value);}};
   if(isManager)window.PresenterGraphEditor={
     enabled:()=>enabled,
     hasGraph:number=>Boolean(mergedDoc().layout[window.RouteGraphModel.key(number)]),
@@ -651,8 +775,8 @@
     },
     remove:removeAuthoredNode
   };
-  loadPublished();
+  if(isManager)PresenterEditorSession.acquire().then(()=>loadPublished()).catch(error=>{report(error.message);publicationReady=true;}).finally(()=>{if(!enabled)PresenterEditorSession.close();});else loadPublished();
   reconcile();
-  addEventListener('pagehide',()=>{channel?.close();channel=undefined;channelSession=undefined;});
+  addEventListener('pagehide',()=>{if(isManager){readToken='';enabled=false;if(toolbar)toolbar.hidden=true;document.body.classList.remove('editor-on');PresenterEditorSession.close();}channel?.close();channel=undefined;channelSession=undefined;});
   addEventListener('pageshow',()=>{connectPreview();sendPreview();});
 })();

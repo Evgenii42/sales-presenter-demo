@@ -1,0 +1,18 @@
+{
+  "live": false,
+  "checks": [
+    {
+      "name": "Known automobile need preselects the correct native slot",
+      "ok": true
+    },
+    {
+      "name": "Root picture survives mode selection",
+      "ok": false
+    }
+  ],
+  "errors": [
+    "Root picture survives mode selection"
+  ],
+  "syntheticDisplayCapture": true,
+  "syntheticMapDestination": true
+}

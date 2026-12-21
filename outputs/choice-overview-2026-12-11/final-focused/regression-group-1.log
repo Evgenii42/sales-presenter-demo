@@ -1,0 +1,26 @@
+RUN tests/slide-choices.cjs
+{"passed":16,"errors":[]}
+RUN tests/choice-overview.cjs
+Authored answer slots are not confused with native topic slots true
+Two imported source answers are selected true
+Both selected summary nodes are highlighted true
+An unselected branch stays unhighlighted true
+Chosen paths have highlighted arrows true
+Both choices are saved in the full needs window true
+Saving unrelated needs keeps both stories true
+Opening one selected graph path preserves both selections true
+Clearing a modal draft and cancelling preserves both selections true
+After the first story, footer announces the second story true
+Second history starts before the common infrastructure summary true
+Back/Next preserves the boundary between selected histories true
+Only after the second story does footer announce shared summary true
+Both stories complete before one shared continuation true
+Cancel does not change saved story choices true
+Changing the full needs window updates the story buttons true
+Graph updates after a choice is removed in the modal true
+Separate clear button unchecks this fork true
+Clearing a fork preserves unrelated request data true
+Reload retains cleared choices and the remaining request true
+Choice ledger, graph and next-slide cues stay private true
+Full selection modal fits a narrow viewport true
+No runtime exceptions true

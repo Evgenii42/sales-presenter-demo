@@ -37,7 +37,7 @@
           const group=a=>{const out={};for(const line of a){const[from,to,mode]=line.split('|'),key=from+'|'+mode;(out[key]||=[]).push(to);}for(const key in out)out[key].sort();return out;};
           const grouped=walk([...path,'$transitions'],group(arrays[0]),arrays.slice(1).map(group));return Object.entries(grouped).flatMap(([key,targets])=>{const[from,mode]=key.split('|');return targets.map(to=>from+'|'+to+'|'+mode);});
         }
-        if(path[0]==='layout'&&last==='hidden-slides'){
+        if(path[0]==='layout'&&['hidden-slides','skipped-slides'].includes(last)){
           const ids=[...new Set(arrays.flat())],sets=arrays.map(a=>new Set(a));return ids.filter(id=>walk([...path,id],sets[0].has(id),sets.slice(1).map(s=>s.has(id))));
         }
       }
@@ -54,15 +54,17 @@
       if(crossed){const selected=conflict(['scenes',key,'$caption-placement'],scene,docs.map(d=>at(d.scenes,key)),'Один автор удаляет плашку, другой перемещает ее. Выберите вариант слайда.');if(selected===MISSING)delete candidate.scenes[key];else candidate.scenes[key]=selected;}
     }
     // Hiding a screen must not silently conceal the other author's edits to it.
-    const hidden=new Set(base.layout?.['hidden-slides']||[]),allHidden=new Set(docs.flatMap(d=>d.layout['hidden-slides']||[]));
+    for(const visibilityKey of ['hidden-slides','skipped-slides']){
+    const hidden=new Set(base.layout?.[visibilityKey]||[]),allHidden=new Set(docs.flatMap(d=>d.layout[visibilityKey]||[]));
     for(const id of allHidden){
       if(hidden.has(id))continue;
       const relevant=key=>{if(key===('$slide:'+id)||key===('$node:'+id)||key===('$screen:'+id)||key===('$label:'+id))return true;try{return JSON.parse(key)[1]===id;}catch{return false;}};
-      const hides=docs.map(d=>(d.layout['hidden-slides']||[]).includes(id)),edits=docs.map(d=>[...new Set([...Object.keys(base.scenes||{}),...Object.keys(d.scenes)])].filter(relevant).some(key=>!equal(at(d.scenes,key),at(base.scenes||{},key))));
+      const hides=docs.map(d=>(d.layout[visibilityKey]||[]).includes(id)),edits=docs.map(d=>[...new Set([...Object.keys(base.scenes||{}),...Object.keys(d.scenes)])].filter(relevant).some(key=>!equal(at(d.scenes,key),at(base.scenes||{},key))));
       if(hides.some((value,i)=>value&&edits.some((edited,j)=>edited&&j!==i&&!hides[j]))){
-        const value=conflict(['layout','hidden-slides','$screen:'+id],false,hides,'Один автор удаляет экран, другой меняет его');
-        const out=new Set(candidate.layout['hidden-slides']||[]);if(value)out.add(id);else out.delete(id);candidate.layout['hidden-slides']=[...out];
+        const value=conflict(['layout',visibilityKey,'$screen:'+id],false,hides,'Один автор удаляет экран, другой меняет его');
+        const out=new Set(candidate.layout[visibilityKey]||[]);if(value)out.add(id);else out.delete(id);candidate.layout[visibilityKey]=[...out];
       }
+    }
     }
     return{doc:{...candidate,revision:'merge-preview'},conflicts,unresolved:conflicts.filter(c=>!c.resolved).length};
   }

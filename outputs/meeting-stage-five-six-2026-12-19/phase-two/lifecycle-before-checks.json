@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-12-19T01:40:30.001Z",
+  "old": true,
+  "checks": [
+    {
+      "name": "Requested old/new playback implementation is actually loaded",
+      "ok": true
+    },
+    {
+      "name": "Detached manager video pauses and releases its source",
+      "ok": false
+    }
+  ],
+  "errors": [
+    "Detached manager video pauses and releases its source"
+  ]
+}

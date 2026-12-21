@@ -1,0 +1,3 @@
+const fs=require('node:fs'),{spawnSync}=require('node:child_process');
+const commands=JSON.parse(fs.readFileSync('package.json','utf8')).scripts.test.split(' && ').slice(12),results=[];
+for(const command of commands){const file=command.replace('node ','');console.log('RUN '+file);const started=Date.now(),result=spawnSync(process.execPath,[file],{stdio:'inherit',env:process.env});results.push({file,exitCode:result.status,seconds:Math.round((Date.now()-started)/1000)});fs.writeFileSync('outputs/editor-history-2026-12-07/regression-remaining.json',JSON.stringify(results,null,2));if(result.status!==0)process.exit(result.status||1);}

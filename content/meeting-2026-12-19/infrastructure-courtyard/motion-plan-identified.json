@@ -1,0 +1,318 @@
+{
+  "width": 1920,
+  "height": 932,
+  "fps": 25,
+  "transitionFrames": 6,
+  "source": "existing brand/user media, no new model-generated imagery",
+  "films": [
+    {
+      "id": "weekend",
+      "scene": "U07R",
+      "stage": 5,
+      "title": "У выходного может быть свой маршрут",
+      "cue": "Для выходного можно выбрать кино, покупки или прогулку в квартале. В «Бутово Молл» работает кинотеатр. Теперь вернемся домой и посмотрим места для отдыха во дворе.",
+      "proof": "Кинотеатр «Синема Парк» подтвержден официальной страницей ТРЦ «Бутово Молл», Чечерский проезд, 51: https://butovomall.ru/shops/sinema-park/. Время дороги не обещается. Бульвар и вид квартала - исходные фотографии проекта. Аквапарк, космические развлечения и строительные игры не подписываются на фото торгового центра. Точный путь к ТРЦ выбираем отдельно.",
+      "shots": [
+        {
+          "id": "mall",
+          "photo": "media/editor/4b7b06b5-4a13-4ced-b0cb-2db3bd30d1b4.webp",
+          "title": "Выбрать кино или покупки",
+          "detail": "«Бутово Молл» · Чечерский проезд, 51",
+          "seconds": 4,
+          "centering": [
+            0.5,
+            0.85
+          ],
+          "start": 0,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/weekend-mall-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/weekend-mall-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/weekend-mall-caption.png"
+        },
+        {
+          "id": "walk",
+          "photo": "media/brand/photo-186880ad16c9ba94884e.webp",
+          "title": "Или остаться на прогулку у дома",
+          "detail": "Бульвар между домами Эко Бунино",
+          "seconds": 4,
+          "centering": [
+            0.5,
+            0.85
+          ],
+          "captionPlacement": "top",
+          "start": 100,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/weekend-walk-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/weekend-walk-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/weekend-walk-caption.png"
+        },
+        {
+          "id": "home",
+          "photo": "media/brand/photo-75dae61d400df1bcc659.webp",
+          "title": "Вернуться в свой привычный квартал",
+          "detail": "Дальше - места для вашего отдыха во дворе",
+          "seconds": 4,
+          "centering": [
+            0.5,
+            0.55
+          ],
+          "start": 200,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/weekend-home-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/weekend-home-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/weekend-home-caption.png"
+        }
+      ],
+      "seconds": 12,
+      "frames": 300,
+      "cueAction": "00-04 с: Выбрать кино или покупки. «Бутово Молл» · Чечерский проезд, 51.\n04-08 с: Или остаться на прогулку у дома. Бульвар между домами Эко Бунино.\n08-12 с: Вернуться в свой привычный квартал. Дальше - места для вашего отдыха во дворе."
+    },
+    {
+      "id": "family",
+      "scene": "S61.1",
+      "stage": 6,
+      "title": "Семейный вечер во дворе",
+      "cue": "После обычного дня можно выйти с ребенком на площадку и пройти домой по бульвару. На просмотре выберем удобный для вашей семьи путь от подъезда.",
+      "proof": "Использованы исходные фотографии проекта: качели с родителями, игровой парк «Зоополис», бульвар и дорожки. При выборе корпуса проверяются подход, освещение и фактическое оборудование выбранной площадки. Это не гарантия отсутствия травм, постоянной тишины или свободного места. Исходные кадры S61.1-S61.6 и их редакторские объекты сохранены в снимке до пересборки.",
+      "shots": [
+        {
+          "id": "play",
+          "photo": "media/brand/photo-7437391e59a835b701f2.webp",
+          "title": "Выйти с ребенком после обычного дня",
+          "detail": "Игровые площадки у домов",
+          "seconds": 5,
+          "centering": [
+            0.5,
+            0.85
+          ],
+          "captionPlacement": "top",
+          "start": 0,
+          "frames": 125,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/family-play-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/family-play-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/family-play-caption.png"
+        },
+        {
+          "id": "discover",
+          "photo": "media/brand/photo-7885bcf6ad1bbe8b6f0d.webp",
+          "title": "Дать место игре и маленьким открытиям",
+          "detail": "Игровой парк «Зоополис» в квартале",
+          "seconds": 5,
+          "centering": [
+            0.5,
+            0.85
+          ],
+          "captionPlacement": "top",
+          "start": 125,
+          "frames": 125,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/family-discover-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/family-discover-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/family-discover-caption.png"
+        },
+        {
+          "id": "together",
+          "photo": "media/brand/photo-186880ad16c9ba94884e.webp",
+          "title": "Пройти домой своим двором",
+          "detail": "Прогулка может стать частью семейного вечера",
+          "seconds": 4,
+          "centering": [
+            0.5,
+            0.85
+          ],
+          "captionPlacement": "top",
+          "start": 250,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/family-together-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/family-together-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/family-together-caption.png"
+        }
+      ],
+      "seconds": 14,
+      "frames": 350,
+      "cueAction": "00-05 с: Выйти с ребенком после обычного дня. Игровые площадки у домов.\n05-10 с: Дать место игре и маленьким открытиям. Игровой парк «Зоополис» в квартале.\n10-14 с: Пройти домой своим двором. Прогулка может стать частью семейного вечера."
+    },
+    {
+      "id": "active",
+      "scene": "S62.1",
+      "stage": 6,
+      "title": "Движение в своем ритме",
+      "cue": "Для короткой разминки есть дворовые тренажеры, для игры с мячом - площадки у домов. На просмотре сравним путь к ним от выбранного подъезда.",
+      "proof": "Дворовые тренажеры и площадки у домов показаны на исходных фото проекта. Не обещаются режим работы, отсутствие других посетителей, доступ к отдельной школьной территории или гарантированная экономия времени. Спортивный сценарий включается только по выбранному интересу. Материал об арене и фитнес-клубе остается в отдельном пятом блоке.",
+      "shots": [
+        {
+          "id": "warmup",
+          "photo": "media/brand/photo-af02854b67ebb783991f.webp",
+          "title": "Размяться между обычными делами",
+          "detail": "Уличные тренажеры во дворе",
+          "seconds": 4,
+          "centering": [
+            0.5,
+            1
+          ],
+          "captionPlacement": "top",
+          "start": 0,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/active-warmup-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/active-warmup-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/active-warmup-caption.png"
+        },
+        {
+          "id": "game",
+          "photo": "media/brand/photo-2ceb3a36b74732bf55f8.webp",
+          "title": "Выбрать площадку под свое занятие",
+          "detail": "Игры с мячом на площадках у домов",
+          "seconds": 4,
+          "centering": [
+            0.5,
+            1
+          ],
+          "captionPlacement": "top",
+          "start": 100,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/active-game-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/active-game-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/active-game-caption.png"
+        },
+        {
+          "id": "routine",
+          "photo": "media/brand/photo-6afd65bee4b0aac14d4c.webp",
+          "title": "Найти место движению в своем дне",
+          "detail": "Короткая активная пауза рядом с домом",
+          "seconds": 4,
+          "centering": [
+            0.5,
+            1
+          ],
+          "captionPlacement": "top",
+          "start": 200,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/active-routine-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/active-routine-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/active-routine-caption.png"
+        }
+      ],
+      "seconds": 12,
+      "frames": 300,
+      "cueAction": "00-04 с: Размяться между обычными делами. Уличные тренажеры во дворе.\n04-08 с: Выбрать площадку под свое занятие. Игры с мячом на площадках у домов.\n08-12 с: Найти место движению в своем дне. Короткая активная пауза рядом с домом."
+    },
+    {
+      "id": "calm",
+      "scene": "S63.1",
+      "stage": 6,
+      "title": "Место для спокойной паузы",
+      "cue": "Под перголой можно присесть с близкими, поговорить с соседями или сделать паузу с книгой. На просмотре пройдем к подходящему месту от выбранного подъезда.",
+      "proof": "Использованы предоставленные фотографии деревянной беседки и пергол с лавочками и качелями. Кадры показывают варианты отдыха, не гарантируют отсутствие шума, других людей или доступность каждого места у любого корпуса. Для конкретного выбора полезно пройти маршрут в привычное клиенту время. Прежние S63.1/S63.2 остаются в архивном снимке.",
+      "shots": [
+        {
+          "id": "talk",
+          "photo": "media/brand/photo-d1a7360e7877ec1504a4.webp",
+          "title": "Выйти на разговор, не планируя поездку",
+          "detail": "Беседки и места для встреч во дворе",
+          "seconds": 4,
+          "centering": [
+            0.5,
+            1
+          ],
+          "captionPlacement": "top",
+          "start": 0,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/calm-talk-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/calm-talk-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/calm-talk-caption.png"
+        },
+        {
+          "id": "pause",
+          "photo": "media/brand/photo-dbd15ee946a1cd11aa5d.webp",
+          "title": "Найти свой формат спокойного отдыха",
+          "detail": "Навесы, лавочки и качели у домов",
+          "seconds": 4,
+          "centering": [
+            0.5,
+            1
+          ],
+          "captionPlacement": "top",
+          "start": 100,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/calm-pause-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/calm-pause-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/calm-pause-caption.png"
+        },
+        {
+          "id": "evening",
+          "photo": "media/brand/photo-e13e7d72e0b86d7933a0.webp",
+          "title": "Оставить вечер для близких",
+          "detail": "Свой путь от подъезда можно пройти на просмотре",
+          "seconds": 4,
+          "centering": [
+            0.5,
+            1
+          ],
+          "captionPlacement": "top",
+          "start": 200,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/calm-evening-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/calm-evening-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/calm-evening-caption.png"
+        }
+      ],
+      "seconds": 12,
+      "frames": 300,
+      "cueAction": "00-04 с: Выйти на разговор, не планируя поездку. Беседки и места для встреч во дворе.\n04-08 с: Найти свой формат спокойного отдыха. Навесы, лавочки и качели у домов.\n08-12 с: Оставить вечер для близких. Свой путь от подъезда можно пройти на просмотре."
+    },
+    {
+      "id": "pet",
+      "scene": "S64.1",
+      "stage": 6,
+      "title": "Прогулка с питомцем и привычные дела",
+      "cue": "Важны не только прогулки, но и обычные дела для питомца. На Куприна, 34к2 указан пункт выдачи «Мокрый нос». Подберем маршрут с учетом вашего подъезда.",
+      "proof": "Первые два кадра - существующие иллюстрации сценариев из презентации; они не являются фотоподтверждением фактического оснащения площадки у выбранного корпуса. Доступ и оборудование проверяются на месте. Пункт выдачи, а не гарантированно полный зоомагазин: официальный источник https://mokryinos.ru/shop/prospekt-kuprina-34k2, адрес Куприна, 34к2; ассортимент и наличие уточняются у оператора. Медицинские и ветеринарные услуги не обещаются.",
+      "shots": [
+        {
+          "id": "walk",
+          "photo": "media/editor/fc3beba3-a76d-4dea-9e26-5d50612ce8a5.webp",
+          "title": "Выбрать свой маршрут прогулки",
+          "detail": "Продумать свой путь и привычные остановки",
+          "seconds": 4,
+          "fit": "contain",
+          "illustration": true,
+          "start": 0,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-walk-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-walk-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-walk-caption-identified.png"
+        },
+        {
+          "id": "train",
+          "photo": "media/environment-dog-training.webp",
+          "title": "От прогулки - к занятиям с питомцем",
+          "detail": "Выбрать подходящее место для движения",
+          "seconds": 4,
+          "fit": "contain",
+          "illustration": true,
+          "start": 100,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-train-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-train-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-train-caption-identified.png"
+        },
+        {
+          "id": "pickup",
+          "photo": null,
+          "title": "Пополнить запасы корма в квартале",
+          "detail": "Пункт выдачи «Мокрый нос» · Куприна, 34к2",
+          "seconds": 4,
+          "graphic": "pet-pickup",
+          "source": "https://mokryinos.ru/shop/prospekt-kuprina-34k2",
+          "start": 200,
+          "frames": 100,
+          "background": "content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-pickup-background.png",
+          "foreground": "content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-pickup-photo.png",
+          "caption": "content/meeting-2026-12-19/infrastructure-courtyard/layers/pet-pickup-caption.png"
+        }
+      ],
+      "seconds": 12,
+      "frames": 300,
+      "cueAction": "00-04 с: Выбрать свой маршрут прогулки. Продумать свой путь и привычные остановки.\n04-08 с: От прогулки - к занятиям с питомцем. Выбрать подходящее место для движения.\n08-12 с: Пополнить запасы корма в квартале. Пункт выдачи «Мокрый нос» · Куприна, 34к2."
+    }
+  ]
+}

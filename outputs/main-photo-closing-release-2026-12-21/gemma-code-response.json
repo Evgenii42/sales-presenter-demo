@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Based on the provided code, here is the review of the specific implementation risks requested:\n\n### 1. Wrong Workspace\n*   **Risk Level: Low (Mitigated).**\n*   **Analysis:** The script uses `pathlib.Path(__file__).resolve().parents[1]` to establish the `ROOT` and explicitly checks for workspace integrity in the `publish()` function.\n*   **Implementation Detail:** The `publish()` function contains an explicit assertion: `assert not m.m.git('diff',refs['refs/heads/main'],commit,'--',path),path` for the `workspaces` and `team` directories. This prevents the script from committing changes to unintended workspace/team configuration files.\n\n### 2. Authored Data Loss\n*   **Risk Level: Low (Mitigated).**\n*   **Analysis:** The script follows a \"copy-modify-verify\" pattern rather than an \"in-place\" modification pattern.\n*   **Implementation Detail:** \n    *   It creates `before.private.json` and `candidate.private.json` to preserve state.\n    *   The `films()` function uses `copy.deepcopy(before)` and specifically iterates through `recordKeys` to ensure that `manager-cue` and `manager-cue-action` fields are preserved or updated via controlled regex, rather than being overwritten by a generic template.\n    *   The `publish()` function asserts that `m.fresh() == refs` to ensure no concurrent changes were lost.\n\n### 3. Leaking Private Meeting Notes/Addresses\n*   **Risk Level: Low (Mitigated).**\n*   **Analysis:** The data transformation logic acts as a strict whitelist/filter.\n*   **Implementation Detail:** \n    *   The `project()` function in the JS module is the only way data enters the UI. It uses a strict whitelist approach: `Object.entries(enumLabels).map(...)` and specific checks for `area`, `floor`, and `moveDate`. \n    *   The `chips()` function only pulls from `p.rooms`, `p.kids`, `p.budget`, `p.moveDate`, `p.area`, `p.floor`, `p.topics`, and `p.transport`. \n    *   Crucially, `rawnotes` and `addresses` are not included in the `extra` object or the `chips` mapping, meaning they are physically impossible to render in the `render()` function even if they exist in the `raw` input.\n\n### 4. Accidental Auto-Navigation\n*   **Risk Level: Low (Mitigated).**\n*   **Analysis:** Navigation is restricted to explicit user actions or controlled URL generation.\n*   **Implementation Detail:** \n    *   The `catalog(p)` function generates a URL using `URLSearchParams` based on the *projected* (sanitized) data, not the raw data.\n    *   The UI elements for navigation are explicitly defined as `<a>` tags with `target='_blank'` and `rel='noopener noreferrer'`, requiring a physical click to trigger navigation. There are no `window.location` assignments or `useEffect`-style triggers in the provided logic.\n\n### 5. Claiming Live Property Availability\n*   **Risk Level: Medium (Mitigated via Disclaimer).**\n*   **Analysis:** The code uses \"illustrative\" data as requested, but the risk is the user's perception of the UI.\n*   **Implementation Detail:** \n    *   The code includes a hardcoded disclaimer in the `render()` function: `\"Ниже — примеры по официальным планам. Наличие и стоимость проверим в каталоге.\"` (Below are examples based on official plans. Availability and cost will be checked in the catalog).\n    *   The `matches()` function uses a `comparison` flag to distinguish between a \"match\" and a \"comparison\" (illustrative) item.\n    *   The footer explicitly states: `\"Примеры не подтверждают наличие или соответствие бюджету.\"` (Examples do not confirm availability or budget compliance).\n    *   The `plans` array is hardcoded with specific IDs, ensuring the UI displays static \"archive\" data rather than a live API feed."
+      }
+    }
+  ],
+  "created": 1797841193,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 905,
+    "prompt_tokens": 5972,
+    "total_tokens": 6877,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-2eY7krjWU0AMn5Zg2nKMYkJxbEGSd3QX",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 5972,
+    "prompt_ms": 25300.883,
+    "prompt_per_token_ms": 4.236584561286001,
+    "prompt_per_second": 236.03919278232303,
+    "predicted_n": 905,
+    "predicted_ms": 105004.609,
+    "predicted_per_token_ms": 116.15554092920354,
+    "predicted_per_second": 8.609145909014337
+  }
+}

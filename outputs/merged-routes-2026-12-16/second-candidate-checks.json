@@ -1,0 +1,26 @@
+{
+  "live": false,
+  "checks": [
+    {
+      "name": "Known automobile need preselects the correct native slot",
+      "ok": true
+    },
+    {
+      "name": "Root picture survives mode selection",
+      "ok": true
+    },
+    {
+      "name": "auto selection highlighted",
+      "ok": true
+    },
+    {
+      "name": "auto T02.1 exact copy and original captions",
+      "ok": false
+    }
+  ],
+  "errors": [
+    "auto T02.1 exact copy and original captions"
+  ],
+  "syntheticDisplayCapture": true,
+  "syntheticMapDestination": true
+}

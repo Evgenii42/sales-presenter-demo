@@ -1,0 +1,389 @@
+RUN tests/editor-publish.cjs
+{"passed":12,"errors":[]}
+RUN tests/brand-content.cjs
+{
+  "passed": 87,
+  "checks": [
+    {
+      "name": "Supplied brand edition opens by default",
+      "ok": true
+    },
+    {
+      "name": "Source brand heading is visible",
+      "ok": true
+    },
+    {
+      "name": "Company stage follows intake",
+      "ok": true
+    },
+    {
+      "name": "One working edition is shown",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U01",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U02",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U03",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U04",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U05",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for T02.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U06",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U07",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.7",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.8",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.9",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.10",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for E01.11",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U07R",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure stories merge before the environment stage",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B06",
+      "ok": true
+    },
+    {
+      "name": "Real photo has no inherited spatial caption points in B06",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.3",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.4",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.5",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S61.6",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B06R",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B07",
+      "ok": true
+    },
+    {
+      "name": "Real photo has no inherited spatial caption points in B07",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S71.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S71.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U08",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U15",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S81.1",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for S81.2",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U15R",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for B09",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for P03",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U09",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/self-family",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile self-family",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/upgrade",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile upgrade",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/parents",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile parents",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/child-home",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile child-home",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/rent",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile rent",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/resale",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile resale",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U09/independent",
+      "ok": true
+    },
+    {
+      "name": "Plan action follows the selected profile independent",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U10",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/self-family",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/self-no-children",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/upgrade",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/parents",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/child-home",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/rent",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/resale",
+      "ok": true
+    },
+    {
+      "name": "Manager cue matches the selected life profile U10/independent",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U11",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U13",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U14",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U17",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U18",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U19",
+      "ok": true
+    },
+    {
+      "name": "Client sees brand content for U20",
+      "ok": true
+    },
+    {
+      "name": "Core source stages and universal purchase value precede the catalog",
+      "ok": true
+    },
+    {
+      "name": "Manager guidance never enters the client interface",
+      "ok": true
+    },
+    {
+      "name": "All supplied WebP photos are available to the editor",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ]
+}
+RUN tests/zhanna-reference-ui.cjs
+{"passed":29,"errors":[]}
+RUN tests/needs-dialog.cjs
+{"passed":11,"errors":[]}
+RUN tests/moscow-map.cjs
+{"passed":20,"errors":[]}
+RUN tests/route-graph.cjs
+{"passed":24,"errors":[]}
+RUN tests/authoring-stages.cjs
+{"passed":52,"errors":[]}
+RUN tests/following-stages.cjs
+{"passed":210,"errors":[]}
+RUN tests/editor-video.cjs
+{"passed":21,"bytes":1976309,"errors":[]}
+RUN tests/publication-feedback.cjs
+Cancel before sending makes no API call true
+Slow preflight displays a live timer and active first step true
+Sending blocks duplicate submission and misleading cancellation true
+Escape keeps an in-flight publication visible true
+PUT has its own sending step true
+Progress dialog fits viewport 1600 true
+Progress dialog fits viewport 390 true
+A successful HTTP response is not acknowledged before its commit receipt true
+Success remains visible until explicit acknowledgment true
+Receipt exposes the saved commit and clears credentials true
+Missing receipt retains the unpublished local draft true
+Retry detects the already saved snapshot without a second PUT true
+Timeout stops the spinner and keeps retry usable true
+A retry can publish after a transport failure true
+No runtime exceptions true
+{"passed":15,"errors":[]}
+RUN tests/slide-meta-icons.cjs
+{"passed":8,"icons":56,"errors":[]}

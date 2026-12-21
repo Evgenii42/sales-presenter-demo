@@ -1,0 +1,48 @@
+{
+  "mode": "probe",
+  "mainBefore": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+  "writes": [
+    {
+      "ref": "codex/qa-isolated-c4e48f1ef4b2-0",
+      "status": 201
+    },
+    {
+      "ref": "codex/qa-isolated-c4e48f1ef4b2-1",
+      "status": 201
+    },
+    {
+      "ref": "codex/qa-isolated-c4e48f1ef4b2-2",
+      "status": 201
+    },
+    {
+      "ref": "codex/qa-isolated-c4e48f1ef4b2-3",
+      "status": 201
+    }
+  ],
+  "allAccepted": true,
+  "mediaPromotion": {
+    "sameBlob": true,
+    "bytes": 62074,
+    "sourceCommit": "955b1b36e210c398479d6b234700f5fae0c06070",
+    "targetCommit": "2be028f4bf55680bb81f45cca4049be1f4a8de12"
+  },
+  "mainUnchanged": true,
+  "cleanup": [
+    {
+      "ref": "codex/qa-isolated-c4e48f1ef4b2-0",
+      "deleted": true
+    },
+    {
+      "ref": "codex/qa-isolated-c4e48f1ef4b2-1",
+      "deleted": true
+    },
+    {
+      "ref": "codex/qa-isolated-c4e48f1ef4b2-2",
+      "deleted": true
+    },
+    {
+      "ref": "codex/qa-isolated-c4e48f1ef4b2-3",
+      "deleted": true
+    }
+  ]
+}

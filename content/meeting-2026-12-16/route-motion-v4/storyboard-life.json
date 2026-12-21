@@ -1,0 +1,329 @@
+{
+  "version": "4-life",
+  "sourceVariant": "r2",
+  "width": 1536,
+  "height": 746,
+  "fps": 25,
+  "durationSeconds": 30,
+  "start": "От метро Новомосковская: 1 - красная линия, 16 - Троицкая линия",
+  "scope": "Примерное время между станциями по расчету nametro.info на 18.12.2026. Подходы, ожидание и путь от метро до места отдельно. Это не время от квартиры.",
+  "license": "CC BY-SA 4.0 for this new illustrated film and its newly authored graphics only. The rest of the prototype and existing films are not relicensed.",
+  "scenes": [
+    {
+      "id": "city",
+      "seconds": 5,
+      "title": "Из «Эко Бунино» - на учебу, работу и встречи",
+      "subtitle": "Работа, учеба и встречи в городе. Посмотрим, как ваши поездки впишутся в жизнь в квартале.",
+      "cards": [
+        {
+          "id": "mgu",
+          "name": "МГУ",
+          "station": "Университет",
+          "minutes": 30,
+          "line": 1,
+          "transfers": 0,
+          "note": "Далее пешком к корпусу",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-universitet"
+        },
+        {
+          "id": "rudn",
+          "name": "РУДН",
+          "station": "Университет Дружбы Народов",
+          "minutes": 14,
+          "line": 16,
+          "transfers": 0,
+          "note": "Далее пешком к корпусу",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-universitet-druzhby-narodov"
+        },
+        {
+          "id": "kremlin",
+          "name": "Кремль",
+          "station": "Библиотека им. Ленина",
+          "minutes": 45,
+          "line": 1,
+          "transfers": 0,
+          "note": "Далее пешком к входу",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-biblioteka-imeni-lenina"
+        },
+        {
+          "id": "vdnh",
+          "name": "ВДНХ",
+          "station": "ВДНХ",
+          "minutes": 52,
+          "line": 16,
+          "transfers": 1,
+          "note": "Далее пешком к павильону",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-vdnkh"
+        },
+        {
+          "id": "city",
+          "name": "Москва-Сити",
+          "station": "Деловой центр",
+          "minutes": 46,
+          "line": 16,
+          "transfers": 2,
+          "note": "Далее пешком к башне",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-delovoy-tsentr-8"
+        },
+        {
+          "id": "gallery",
+          "name": "Третьяковская галерея",
+          "station": "Третьяковская",
+          "minutes": 37,
+          "line": 16,
+          "transfers": 1,
+          "note": "Основное здание в Лаврушинском",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-tretyakovskaya"
+        }
+      ],
+      "chapter": 1
+    },
+    {
+      "id": "stadiums",
+      "sourceVariant": "r3",
+      "seconds": 5,
+      "title": "Вечер, который хочется провести на матче",
+      "subtitle": "Из «Эко Бунино» - к вашей команде. Построим маршрут с пересадками и подходом к сектору.",
+      "cards": [
+        {
+          "id": "luzhniki",
+          "name": "Лужники",
+          "station": "Воробьевы горы",
+          "minutes": 33,
+          "line": 1,
+          "transfers": 0,
+          "note": "Далее пешком к сектору",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-vorobyovy-gory"
+        },
+        {
+          "id": "spartak",
+          "name": "Лукойл Арена",
+          "station": "Спартак",
+          "minutes": 54,
+          "line": 16,
+          "transfers": 2,
+          "note": "Далее 3-5 мин пешком",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-spartak"
+        },
+        {
+          "id": "dynamo",
+          "name": "ВТБ Арена",
+          "station": "Петровский парк",
+          "minutes": 46,
+          "line": 16,
+          "transfers": 1,
+          "note": "Далее пешком к сектору",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-petrovskiy-park"
+        },
+        {
+          "id": "cska",
+          "name": "ВЭБ Арена",
+          "station": "ЦСКА",
+          "minutes": 44,
+          "line": 16,
+          "transfers": 1,
+          "note": "Далее пешком к сектору",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-cska"
+        },
+        {
+          "id": "lokomotiv",
+          "name": "РЖД Арена",
+          "station": "Черкизовская",
+          "minutes": 66,
+          "line": 1,
+          "transfers": 0,
+          "note": "Далее пешком к сектору",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-cherkizovskaya"
+        },
+        {
+          "id": "torpedo",
+          "name": "Торпедо",
+          "station": "Автозаводская, МЦК",
+          "minutes": 39,
+          "line": 16,
+          "transfers": 1,
+          "note": "Далее около 15 мин пешком",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-avtozavodskaya-14"
+        }
+      ],
+      "chapter": 2
+    },
+    {
+      "id": "airports",
+      "seconds": 8,
+      "title": "В отпуск - или навстречу близким",
+      "subtitle": "Выберем путь из «Эко Бунино» к вашему рейсу. На карточках - только участок на метро.",
+      "cards": [
+        {
+          "id": "vnukovo",
+          "name": "Внуково",
+          "station": "Аэропорт Внуково",
+          "minutes": 55,
+          "line": 16,
+          "transfers": 2,
+          "note": "Метро приходит к терминалу А",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-aeroport-vnukovo"
+        },
+        {
+          "id": "sheremetyevo",
+          "name": "Шереметьево",
+          "station": "Белорусская",
+          "minutes": 55,
+          "line": 1,
+          "transfers": 1,
+          "note": "Затем Аэроэкспресс; сверим терминал",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-belorusskaya-5"
+        },
+        {
+          "id": "domodedovo",
+          "name": "Домодедово",
+          "station": "Павелецкая",
+          "minutes": 52,
+          "line": 1,
+          "transfers": 1,
+          "note": "Затем Аэроэкспресс до аэропорта",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-paveletskaya-5"
+        },
+        {
+          "id": "zhukovsky",
+          "name": "Жуковский",
+          "station": "Комсомольская",
+          "minutes": 55,
+          "line": 1,
+          "transfers": 0,
+          "note": "Затем поезд до Отдыха и маршрутка 2А",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-komsomolskaya-1"
+        }
+      ],
+      "chapter": 3
+    },
+    {
+      "id": "stations-a",
+      "seconds": 4,
+      "chapter": 4,
+      "page": "1/2",
+      "title": "К родным или на выходные в другой город",
+      "subtitle": "Какой вокзал нужен вам? Учтем дорогу от выбранного корпуса и время на посадку.",
+      "cards": [
+        {
+          "id": "leningradsky",
+          "name": "Ленинградский",
+          "station": "Комсомольская",
+          "minutes": 55,
+          "line": 1,
+          "transfers": 0,
+          "note": "",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-komsomolskaya-1"
+        },
+        {
+          "id": "yaroslavsky",
+          "name": "Ярославский",
+          "station": "Комсомольская",
+          "minutes": 55,
+          "line": 1,
+          "transfers": 0,
+          "note": "",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-komsomolskaya-1"
+        },
+        {
+          "id": "kazansky",
+          "name": "Казанский",
+          "station": "Комсомольская",
+          "minutes": 55,
+          "line": 1,
+          "transfers": 0,
+          "note": "",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-komsomolskaya-1"
+        },
+        {
+          "id": "kievsky",
+          "name": "Киевский",
+          "station": "Киевская",
+          "minutes": 49,
+          "line": 1,
+          "transfers": 1,
+          "note": "",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-kievskaya-5"
+        },
+        {
+          "id": "belorussky",
+          "name": "Белорусский",
+          "station": "Белорусская",
+          "minutes": 55,
+          "line": 1,
+          "transfers": 1,
+          "note": "",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-belorusskaya-5"
+        }
+      ]
+    },
+    {
+      "id": "stations-b",
+      "seconds": 4,
+      "chapter": 4,
+      "page": "2/2",
+      "title": "К родным или на выходные в другой город",
+      "subtitle": "Какой вокзал нужен вам? Учтем дорогу от выбранного корпуса и время на посадку.",
+      "cards": [
+        {
+          "id": "paveletsky",
+          "name": "Павелецкий",
+          "station": "Павелецкая",
+          "minutes": 52,
+          "line": 1,
+          "transfers": 1,
+          "note": "",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-paveletskaya-5"
+        },
+        {
+          "id": "kursky",
+          "name": "Курский",
+          "station": "Курская",
+          "minutes": 57,
+          "line": 1,
+          "transfers": 1,
+          "note": "",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-kurskaya-5"
+        },
+        {
+          "id": "rizhsky",
+          "name": "Рижский",
+          "station": "Рижская",
+          "minutes": 48,
+          "line": 16,
+          "transfers": 1,
+          "note": "",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-rizhskaya"
+        },
+        {
+          "id": "savyolovsky",
+          "name": "Савеловский",
+          "station": "Савеловская",
+          "minutes": 50,
+          "line": 16,
+          "transfers": 1,
+          "note": "",
+          "source": "https://nametro.info/moscow/novomoskovskaya-16-to-savyolovskaya-11"
+        },
+        {
+          "id": "vostochny",
+          "name": "Восточный",
+          "station": "Черкизовская",
+          "minutes": 66,
+          "line": 1,
+          "transfers": 0,
+          "note": "",
+          "source": "https://nametro.info/moscow/novomoskovskaya-1-to-cherkizovskaya"
+        }
+      ]
+    },
+    {
+      "id": "personal",
+      "seconds": 4,
+      "title": "Квартира, от которой начинается ваш день",
+      "subtitle": "Ваши планы в городе. Ваш дом в «Эко Бунино». Какой маршрут посмотрим для вас?",
+      "cards": [],
+      "chapter": 5
+    }
+  ]
+}

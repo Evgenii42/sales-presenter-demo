@@ -1,0 +1,288 @@
+{
+  "revision": "291ee7fb-b19d-4dbf-9597-c80abbf92cb2",
+  "results": [
+    {
+      "name": "pages-metadata",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "preload": "metadata",
+      "network": [
+        {
+          "at": 1797554411329,
+          "status": 206,
+          "range": "bytes 0-6121075/6121076",
+          "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        },
+        {
+          "at": 1797554411433,
+          "failed": "net::ERR_ABORTED",
+          "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        },
+        {
+          "at": 1797554411438,
+          "failed": "net::ERR_ABORTED",
+          "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        },
+        {
+          "at": 1797554411655,
+          "status": 206,
+          "range": "bytes 458752-6121075/6121076",
+          "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        }
+      ],
+      "before": {
+        "time": 0,
+        "duration": 20,
+        "buffered": [
+          [
+            0,
+            1.498
+          ]
+        ]
+      },
+      "final": {
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "error": {
+          "code": 3,
+          "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+        },
+        "events": [
+          {
+            "at": 1797554411379,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554411379,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554411437,
+            "type": "seeking",
+            "time": 19,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554412089,
+            "type": "error",
+            "time": 19,
+            "readyState": 1,
+            "error": {
+              "code": 3,
+              "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "raw-metadata",
+      "url": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "preload": "metadata",
+      "network": [
+        {
+          "at": 1797554412406,
+          "status": 206,
+          "range": "bytes 0-6121075/6121076",
+          "url": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        },
+        {
+          "at": 1797554412438,
+          "failed": "net::ERR_ABORTED",
+          "url": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        },
+        {
+          "at": 1797554412439,
+          "failed": "net::ERR_ABORTED",
+          "url": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        },
+        {
+          "at": 1797554412540,
+          "status": 206,
+          "range": "bytes 458752-6121075/6121076",
+          "url": "https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/main/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        }
+      ],
+      "before": {
+        "time": 0,
+        "duration": 20,
+        "buffered": [
+          [
+            0,
+            1.552
+          ]
+        ]
+      },
+      "final": {
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "error": {
+          "code": 3,
+          "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+        },
+        "events": [
+          {
+            "at": 1797554412423,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554412423,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554412439,
+            "type": "seeking",
+            "time": 19,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554412959,
+            "type": "error",
+            "time": 19,
+            "readyState": 1,
+            "error": {
+              "code": 3,
+              "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "local-metadata",
+      "url": "http://127.0.0.1:1342/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "preload": "metadata",
+      "network": [
+        {
+          "at": 1797554413070,
+          "status": 206,
+          "range": "bytes 0-6121075/6121076",
+          "url": "http://127.0.0.1:1342/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        },
+        {
+          "at": 1797554413089,
+          "failed": "net::ERR_ABORTED",
+          "url": "http://127.0.0.1:1342/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        },
+        {
+          "at": 1797554413090,
+          "failed": "net::ERR_ABORTED",
+          "url": "http://127.0.0.1:1342/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        },
+        {
+          "at": 1797554413102,
+          "status": 206,
+          "range": "bytes 1048576-6121075/6121076",
+          "url": "http://127.0.0.1:1342/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm"
+        }
+      ],
+      "before": {
+        "time": 0,
+        "duration": 20,
+        "buffered": [
+          [
+            0,
+            3.426
+          ]
+        ]
+      },
+      "final": {
+        "time": 19,
+        "duration": 20,
+        "seeking": true,
+        "readyState": 1,
+        "error": {
+          "code": 3,
+          "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+        },
+        "events": [
+          {
+            "at": 1797554413073,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554413073,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          },
+          {
+            "at": 1797554413090,
+            "type": "seeking",
+            "time": 19,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554413114,
+            "type": "error",
+            "time": 19,
+            "readyState": 1,
+            "error": {
+              "code": 3,
+              "message": "PipelineStatus::PIPELINE_ERROR_DECODE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "pages-full-preload",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm?probe=1797554410851",
+      "preload": "auto",
+      "network": [
+        {
+          "at": 1797554413435,
+          "status": 206,
+          "range": "bytes 0-6121075/6121076",
+          "url": "https://evgenii42.github.io/sales-presenter-demo/media/editor/892d60ad-40d2-550c-83f6-601be1b3e891.webm?probe=1797554410851"
+        }
+      ],
+      "waitError": "page.waitForFunction: Timeout 30000ms exceeded.",
+      "final": {
+        "time": 0,
+        "duration": 20,
+        "seeking": false,
+        "readyState": 4,
+        "error": null,
+        "events": [
+          {
+            "at": 1797554413483,
+            "type": "loadedmetadata",
+            "time": 0,
+            "readyState": 1,
+            "error": null
+          },
+          {
+            "at": 1797554413509,
+            "type": "loadeddata",
+            "time": 0,
+            "readyState": 4,
+            "error": null
+          }
+        ]
+      }
+    }
+  ]
+}

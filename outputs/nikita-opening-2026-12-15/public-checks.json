@@ -1,0 +1,46 @@
+{
+  "live": true,
+  "checks": [
+    {
+      "name": "Exact Nikita text title",
+      "ok": true
+    },
+    {
+      "name": "Exact Nikita text manager-cue",
+      "ok": true
+    },
+    {
+      "name": "Exact Nikita text manager-cue-action",
+      "ok": true
+    },
+    {
+      "name": "Exact Nikita text manager-cue-proof",
+      "ok": true
+    },
+    {
+      "name": "Four exact Nikita photos",
+      "ok": true
+    },
+    {
+      "name": "No old photo pills",
+      "ok": true
+    },
+    {
+      "name": "Same client and manager opening title",
+      "ok": true
+    },
+    {
+      "name": "Client loads exact four photos",
+      "ok": true
+    },
+    {
+      "name": "Manager speech stays private",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

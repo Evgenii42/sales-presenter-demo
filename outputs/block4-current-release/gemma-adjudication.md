@@ -1,0 +1,7 @@
+# First model review
+
+Local Gemma reviewed text only; no visual score or visual acceptance is claimed. Its first response reached the token limit; the bounded follow-up completed. Accepted risks: overlays on new video heroes, preservation of U05 aliases and metadata, accurate source attribution and separation of forecast/current times. The source has six existing U05 aliases, not six new aliases. Model wording suggesting numeric filtering or two autostarts is not a factual finding about this implementation.
+
+Checks protect all original manager fields, captions, positions, header metadata, image siblings, graph links, interactive definitions and skip settings. Browser checks cover original caption and icon counts, exact current chapter defaults, synchronized playback and seeking, two-second automatic start, source links and the prior need-selection fix. All ten masters receive complete decode/frame/hash checks. T02.2 remains deliberately skipped in the actual itinerary; its five chapters are checked on the complete viewing page instead of falsely claiming that the configured presentation now shows it.
+
+Source review: the municipal notice supports the territory-level 45-to-25-minute forecast; museum information supports the park location and identifies lost estate buildings. The park page returned HTTP 200 and named My District when fetched with a normal user agent. Its original attribution/license links are retained from the producer. No new legal assurance or apartment-to-destination travel guarantee is made.

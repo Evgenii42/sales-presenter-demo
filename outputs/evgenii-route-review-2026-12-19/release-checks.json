@@ -1,0 +1,11 @@
+{
+  "localIntegrationPassed": 26,
+  "scopePassed": 16,
+  "dataPassed": 569,
+  "syntaxPassed": 21,
+  "legacyControlsPassed": 9,
+  "openSpecStrict": true,
+  "rawEvidenceWhitespace": "git diff --check reports trailing spaces in two original FFmpeg progress lines; logs preserved exactly. No source whitespace errors.",
+  "firstGemma": "completed; 3 risk findings addressed",
+  "additionalGemmaCodePass": "timeout, not counted as approval"
+}

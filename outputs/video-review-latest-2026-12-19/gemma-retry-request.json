@@ -1,0 +1,14 @@
+{
+  "model": "gemma4-local-review",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Текстовое ревью. Видеогалерея: 8 последних WebM (3 на ревью, 5 с известными дефектами) +21 текущий файл. Черновики явно помечены, JSON истории и чужие ветки не меняем. Без autoplay, один плеер играет, chapters ждут loadedmetadata. Заметки localStorage по SHA, ошибка storage сохраняет в памяти, экспорт Markdown. Прямо написано: заметки не отправляются в GitHub. Публикуем gallery+media в main и author fast-forward atomic без force. Кадры ты не видел. Назови до 3 конкретных рисков и минимальные проверки, коротко. Не ставь баллы."
+    }
+  ],
+  "temperature": 0.1,
+  "max_tokens": 650,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}
