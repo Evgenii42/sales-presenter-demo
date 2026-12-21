@@ -2,4 +2,4 @@
 - [x] Reproject the four arrows while preserving current main content.
 - [x] Complete first Gemma review and root disposition.
 - [x] Verify raw-image targets in both windows at two sizes.
-- [ ] Publish main only and verify the actual public document and view.
+- [x] Publish main only and verify the actual public document and view.

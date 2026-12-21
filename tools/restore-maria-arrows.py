@@ -69,5 +69,16 @@ def publish():
     m.git('update-ref',branch,main,plan['localHead']);m.git('reset','--mixed',main)
     m.write(OUT/'publication.json',{'main':main,'before':refs,'after':after,'otherAuthorsUnchanged':True,'force':False})
     print(json.dumps({'main':main,'onlyFourArrowsChanged':True,'otherAuthorsUnchanged':True}))
+def record():
+    release=m.read(OUT/'publication.json');refs=m.refs();assert refs==release['after']
+    qa=m.read(OUT/'public-checks.json');assert not qa['errors']and all(c['ok']for c in qa['checks']);assert m.read(OUT/'public-document.json')['exact']
+    paths=['tools/restore-maria-arrows.py','openspec/changes/restore-maria-image-arrows/tasks.md']+[(OUT/n).relative_to(ROOT).as_posix()for n in ['REPORT.md','publication.json','public-checks.json','public-document.json','public-deploy-attempts.json','public-manager.jpg','public-client.jpg']]
+    main=m.create(refs['refs/heads/main'],paths,'Record public acceptance of the restored Maria arrows')
+    for p in ['presentation-edits.json','workspaces','media','team',P+'presentation-edits.json']:assert not m.git('diff',refs['refs/heads/main'],main,'--',p)
+    assert m.refs()==refs
+    m.git('push','origin',main+':refs/heads/main');after=m.refs();assert after['refs/heads/main']==main and all(v==after.get(k)for k,v in refs.items()if k!='refs/heads/main')
+    branch=m.git('symbolic-ref','-q','HEAD').decode().strip();m.git('update-ref',branch,main,refs['refs/heads/main']);m.git('reset','--mixed',main)
+    m.write(OUT/'publication-acceptance.json',{'main':main,'metadataOnly':True,'publicChecks':len(qa['checks']),'otherAuthorsUnchanged':True})
+    print(json.dumps({'main':main,'metadataOnly':True}))
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare','review','verify','publish']);globals()[p.parse_args().mode]()
+    p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare','review','verify','publish','record']);globals()[p.parse_args().mode]()
