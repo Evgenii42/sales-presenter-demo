@@ -35,13 +35,13 @@
   <script src="story-sequence.js?v=0.35.4" defer></script>
   <script src="need-autofill.js?v=0.35.4" defer></script>
   <script src="meeting-choices.js?v=0.35.4" defer></script>
-  <script src="route-graph.js?v=0.37-needs-stay1" defer></script>
-  <script src="manager.js?v=0.38-apartment-selection1" defer></script>
+  <script src="route-graph.js?v=0.39-apartment-welcome1" defer></script>
+  <script src="manager.js?v=0.39-apartment-welcome1" defer></script>
   <script src="block-navigation.js?v=0.35.6-block-navigation4" defer></script>
   <script src="design.js?v=0.35.4" defer></script>
   <script src="editor-media-store.js?v=0.35.4" defer></script>
   <script src="media-playback.js?v=0.35.4-media-lifecycle1" defer></script>
-  <script src="video-chapters-data.js?v=0.38-block6-sport-r03" defer></script>
+  <script src="video-chapters-data.js?v=0.39-apartment-welcome1" defer></script>
   <script src="video-chapters.js?v=0.35.6-chapters1" defer></script>
   <script src="media-controls.js?v=0.35.6-chapters1" defer></script>
   <script src="editor-images.js?v=0.35.4-private-controls" defer></script>
@@ -358,6 +358,8 @@
             <div><label for="apartment-story-children">В квартире будут жить дети?</label>
               <select id="apartment-story-children"><option value="">Пока не уточнили</option><option value="yes">Да</option><option value="no">Нет</option></select></div>
             <p id="apartment-story-summary" class="footnote" aria-live="polite"></p>
+            <p id="apartment-story-source" class="footnote" hidden></p>
+            <p id="apartment-story-film-status" class="footnote" aria-live="polite" hidden></p>
           </fieldset>
           <fieldset id="catalog-filters" class="catalog-filters" hidden>
             <legend>Согласованные параметры</legend>
