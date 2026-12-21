@@ -1,0 +1,43 @@
+{
+  "choices": [
+    {
+      "finish_reason": "length",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ],
+  "created": 1797683524,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 900,
+    "prompt_tokens": 415,
+    "total_tokens": 1315,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-tY9kNIQNxxLnF8Z1rzikW6IudlYYtAmd",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 415,
+    "prompt_ms": 2280.363,
+    "prompt_per_token_ms": 5.494850602409638,
+    "prompt_per_second": 181.98856936373727,
+    "predicted_n": 900,
+    "predicted_ms": 69188.08,
+    "predicted_per_token_ms": 76.96115684093438,
+    "predicted_per_second": 12.99356767813184
+  },
+  "_reviewReceipt": {
+    "visibleOutputAndMetadataOnly": true,
+    "rawResponseSha256": "54cd4bea19855c736dfd26e8fadabec8454db80359537d52b132f90cd6f5efe2",
+    "redactedFields": [
+      "reasoning_content"
+    ]
+  }
+}

@@ -1,0 +1,674 @@
+{
+  "baseRefs": {
+    "refs/heads/codex/edit/editor-1": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/editor-2": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/evgeniiz": "46d0af5c3fe544c7cab91a1f6d0d89b470a8d351",
+    "refs/heads/codex/edit/marial": "cabbad7b3a94cb53a0885c2b586f01f787a48fc5",
+    "refs/heads/codex/edit/nikitas": "536b8b20d9a5273e73a1d165c3b562bdad4c6acd",
+    "refs/heads/codex/edit/zhanna": "996e018bdf798d396969d4b66b2ea21b474057af",
+    "refs/heads/main": "9f12f36b6f39a00209107a199af6e9815ad4b805"
+  },
+  "fridayCommit": "6793f8842b3b9a67c7ba7b3766b700b1fe0a15be",
+  "currentCommit": "9f12f36b6f39a00209107a199af6e9815ad4b805",
+  "id": "friday-789",
+  "ref": "refs/heads/codex/edit/friday-789",
+  "author": {
+    "id": "friday-789",
+    "title": "Пятница + 7, 8, 9",
+    "ref": "codex/edit/friday-789",
+    "path": "workspaces/friday-789/presentation-edits.json",
+    "basePath": "workspaces/friday-789/base.json"
+  },
+  "revision": "4b1e4bc9-a68b-4213-a861-a80566034716",
+  "highIds": [
+    "B07",
+    "B07C",
+    "B09",
+    "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+    "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
+    "C-739c4453-fb56-4517-9e55-b37bc71ec3b9",
+    "C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d",
+    "D01.1",
+    "D01.2",
+    "D01.3",
+    "D01.4",
+    "F03.1",
+    "F03.2",
+    "F03.3",
+    "F03.4",
+    "H01.1",
+    "H01.2",
+    "H01.3",
+    "H01.4",
+    "H02.1",
+    "H02.2",
+    "H02.3",
+    "H02.4",
+    "I01.1",
+    "I01.2",
+    "I01.3",
+    "I01.4",
+    "I02.1",
+    "I02.2",
+    "I02.3",
+    "I02.4",
+    "L01.1",
+    "L01.2",
+    "L01.3",
+    "L01.4",
+    "L02.1",
+    "L02.2",
+    "L02.3",
+    "L02.4",
+    "L03.1",
+    "L03.2",
+    "L03.3",
+    "L03.4",
+    "L04.1",
+    "L04.2",
+    "L04.3",
+    "L04.4",
+    "P03",
+    "R01.1",
+    "R01.2",
+    "R01.3",
+    "R01.4",
+    "R02.1",
+    "R02.2",
+    "R02.3",
+    "R02.4",
+    "R03.1",
+    "R03.2",
+    "R03.3",
+    "R03.4",
+    "S101.1",
+    "S101.2",
+    "S102.1",
+    "S102.2",
+    "S103.1",
+    "S103.2",
+    "S104.1",
+    "S104.2",
+    "S71.1",
+    "S71.2",
+    "S72.1",
+    "S72.2",
+    "S73.1",
+    "S73.2",
+    "S74.1",
+    "S74.2",
+    "S75.1",
+    "S75.2",
+    "S76.1",
+    "S76.2",
+    "S76.3",
+    "S81.1",
+    "S81.2",
+    "S82.1",
+    "S82.2",
+    "S82.3",
+    "S83.1",
+    "S83.2",
+    "S83.3",
+    "U08",
+    "U09",
+    "U10",
+    "U11",
+    "U12",
+    "U13",
+    "U14",
+    "U15",
+    "U15R",
+    "U16",
+    "U17",
+    "U18",
+    "U19",
+    "U20"
+  ],
+  "policyCompatibilityChanges": [
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"T02.6\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"T02.6\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",3,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",3,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+      "field": "route-review",
+      "before": null
+    },
+    {
+      "key": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+      "field": "video-autostart-delay-ms",
+      "before": null
+    }
+  ],
+  "fridayLowRecords": 174,
+  "currentHighRecords": 17,
+  "media": [
+    {
+      "path": "media/brand/photo-1d55156778eb43020c2f.webp",
+      "blob": "5d42d2de437251e5ab4b0f4a2423cd617471c5c4"
+    },
+    {
+      "path": "media/brand/photo-2ceb3a36b74732bf55f8.webp",
+      "blob": "5f1a1616ce8ed386cd2a077ad78073e9fa38e7bd"
+    },
+    {
+      "path": "media/brand/photo-6afd65bee4b0aac14d4c.webp",
+      "blob": "21b41080c2bbf40c75cfa79898c0b23dd0bf1397"
+    },
+    {
+      "path": "media/brand/photo-d14cbcb0c8ef556a6d8a.webp",
+      "blob": "056c1949bb9c8097010b93826da96a87f9d742c2"
+    },
+    {
+      "path": "media/brand/photo-f1b11753561f15b9fb0b.webp",
+      "blob": "75ba23eb8d62e7a9ea894d9fbf9b1eaf7ad0b548"
+    },
+    {
+      "path": "media/deck/dining.webp",
+      "blob": "8b5fc2f3387253741432bccac67ddd3ef4098e2a"
+    },
+    {
+      "path": "media/editor/053841e6-0841-5017-80a4-e40e1628976f.webm",
+      "blob": "07639ab124cfe85f461a56fd8c97c48283b40151"
+    },
+    {
+      "path": "media/editor/0b6accfb-5fef-42bb-99d4-ee4f0cc3cc23.webp",
+      "blob": "8a990b2da9a892e7d2596cab4bf79aba1fcf58cd"
+    },
+    {
+      "path": "media/editor/0c7ba074-64db-4e4d-ae9d-90cdf42154af.webp",
+      "blob": "0bedb32e66e8578307af502369391852317b20fc"
+    },
+    {
+      "path": "media/editor/100db9b4-2b89-4dd7-a6c8-e7a4565872ca.webp",
+      "blob": "ffc20b1d8bef32cf53227cbef31594ebe66a0628"
+    },
+    {
+      "path": "media/editor/1468c3db-21e8-5caf-bde3-2b96707ed79f.webm",
+      "blob": "43a8b72516535bf70a67f8efcc271a331b6ecbb2"
+    },
+    {
+      "path": "media/editor/167ab428-a224-47ec-8550-4b6d72169687.webp",
+      "blob": "69b392a6d49b5139ea5fd43f6295dd3b99ca40de"
+    },
+    {
+      "path": "media/editor/1a71ed79-0d25-5d34-b875-7f4c57692ee5.webm",
+      "blob": "bba68880adba49c08c677dc7a107555002655713"
+    },
+    {
+      "path": "media/editor/1a7f0a36-bf4b-4558-bd8c-e644893c1115.webp",
+      "blob": "fdccaafef0e1e9e23e9a098011cf3b726da2fedc"
+    },
+    {
+      "path": "media/editor/1e46dcde-5374-4404-98f6-30b7e6f4aef2.webp",
+      "blob": "91e4349be4c7c8a706af610cbb71d2b41662d0be"
+    },
+    {
+      "path": "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+      "blob": "c75856cc3928a35c5f5c40c84ee453cfee51a6c6"
+    },
+    {
+      "path": "media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+      "blob": "26f1efad9d3562a1a67fab8e372a2f1f5d7af000"
+    },
+    {
+      "path": "media/editor/249f53ae-85ba-4104-99b2-52a2b6d3a5f2.webp",
+      "blob": "f4eb43ca890a1a764b02e0467d7a6b057a4ebcac"
+    },
+    {
+      "path": "media/editor/25ac12e9-cf54-46bd-a506-4dc74e94d866.webp",
+      "blob": "f2f21f290a4fd73f8ca2e0847fde20aea9996ece"
+    },
+    {
+      "path": "media/editor/25b3eec2-d9ed-45ab-9f66-667c49cc63e6.webp",
+      "blob": "e4f7fb5de9fe811b49a29952e9a0f04183b545f8"
+    },
+    {
+      "path": "media/editor/27fa6271-30f1-4fc3-afac-abf99614d79d.webp",
+      "blob": "c6bc12829e626d1ec4cd1200332cf5cd635aa61a"
+    },
+    {
+      "path": "media/editor/2b4545f3-e554-4a55-bbf1-a707661a379f.webp",
+      "blob": "c231fc7a5c90319054b2ceb829d33ae792dc0e87"
+    },
+    {
+      "path": "media/editor/3046bcdc-4b89-4ce8-b4ab-f6768a56ded8.webp",
+      "blob": "8b7c0c7172ec24f6e2fa1d0dfc2edb4489423796"
+    },
+    {
+      "path": "media/editor/3515be76-19aa-5bd5-8a8d-968b305d8d1a.webm",
+      "blob": "279a380668669107558ab08ecd9e8bfaab55ac82"
+    },
+    {
+      "path": "media/editor/357f7f09-457b-4d29-a2d8-e51421580000.webp",
+      "blob": "29309c471397f1aaea10e277fa3e3439eb941fd0"
+    },
+    {
+      "path": "media/editor/3f18a487-41fb-5189-9421-26fd64a5b96e.webm",
+      "blob": "41f28b0942e610b6f14ed977066c864cd459ccd3"
+    },
+    {
+      "path": "media/editor/459fc0e6-0ee1-5066-a104-68fdd2b86fb9.webp",
+      "blob": "6db728c4b67cfc3cac8078d5dcf91bd2739a84c8"
+    },
+    {
+      "path": "media/editor/4824f991-f9fc-454b-9fd7-0009ceb3957b.webp",
+      "blob": "720bd0266c3892df57aa0865f80022d6bcefaed3"
+    },
+    {
+      "path": "media/editor/4b7b06b5-4a13-4ced-b0cb-2db3bd30d1b4.webp",
+      "blob": "40128bb97f7ddae9f98864164b8f9fe21b4bcbfc"
+    },
+    {
+      "path": "media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+      "blob": "7a85ad58cd0037fd5ae602d90ae3eef02b698248"
+    },
+    {
+      "path": "media/editor/4dc805ef-7556-4b27-97aa-2ad5e357826a.webp",
+      "blob": "534b1e7c81539d2811487856638da24c68496fb7"
+    },
+    {
+      "path": "media/editor/50e29ac0-2cdf-45c4-bb90-aff1f47e45f5.webp",
+      "blob": "0441737d954f4af88a7c4b7fbb74849a162f113e"
+    },
+    {
+      "path": "media/editor/523a7a4c-1175-550c-8299-83f28a1ab017.webp",
+      "blob": "fe854c5403ec2c5f05c54a24418b83c451283c6d"
+    },
+    {
+      "path": "media/editor/53256c1c-9f51-491f-bc5e-b86f2cdd9e35.webp",
+      "blob": "ad538534d76a44911602da7bb52fd2bb45280be4"
+    },
+    {
+      "path": "media/editor/5552262c-8a69-49ea-acda-11ed3d911476.webp",
+      "blob": "9387fd924e07814cda87bd2a8037b6eff1ad897e"
+    },
+    {
+      "path": "media/editor/566698ff-e3bf-43dc-81aa-e96ccc6e82c0.webp",
+      "blob": "c75856cc3928a35c5f5c40c84ee453cfee51a6c6"
+    },
+    {
+      "path": "media/editor/5878454a-4f2c-409d-a7a5-ec5719932c7e.webp",
+      "blob": "0dcdb64be1286b3eafb0d0c5f85b0f97a5077e68"
+    },
+    {
+      "path": "media/editor/5de20fd0-34d4-5631-8fe2-0ffec5353bf6.webp",
+      "blob": "cd1c67b666b4d5fb996601e920c5e28799de9080"
+    },
+    {
+      "path": "media/editor/5e941123-21c0-41c5-8c3b-dd80bc10be17.webp",
+      "blob": "249ae78c739a76176f40861b5a352f3c37499997"
+    },
+    {
+      "path": "media/editor/6a794390-e13c-4857-a011-37b9a530d0ea.webp",
+      "blob": "721c5c83e832c8acc2af236d61f034cf6f0887e3"
+    },
+    {
+      "path": "media/editor/6b765773-bb73-4cc2-bf5d-7cfa25969c04.webp",
+      "blob": "c7f5d81eecb73687ae4db28456478e07dee75733"
+    },
+    {
+      "path": "media/editor/714299c4-ec42-4d67-9c11-d5470a04a362.webp",
+      "blob": "de934d9015adce6bd46a726b6f1ee0ac9c0240f1"
+    },
+    {
+      "path": "media/editor/81927db0-4a51-4424-897d-dc4dec28eb19.webp",
+      "blob": "0917cd068cd3edd8fa889436ee1d8326459ac4b3"
+    },
+    {
+      "path": "media/editor/82586fe9-c493-5340-8c88-204a4b0737ee.webm",
+      "blob": "24dff52767e81d9bb97229c47c8224a897b617da"
+    },
+    {
+      "path": "media/editor/8879f5c1-4955-5fa5-9c87-3e007af9d094.webm",
+      "blob": "34c991aa35fb23ca06f7efdc6361e9cf1d203fc9"
+    },
+    {
+      "path": "media/editor/8e95bb55-f3d8-4c23-a105-847c6fb6d1a3.webp",
+      "blob": "29309c471397f1aaea10e277fa3e3439eb941fd0"
+    },
+    {
+      "path": "media/editor/9288885e-f998-58c4-9c1f-11b7bfd562d4.webp",
+      "blob": "9010f75725d5a97f5f90d62359dedaaeb0be3788"
+    },
+    {
+      "path": "media/editor/93ba7437-27c1-538e-9538-c283717bc7f6.webp",
+      "blob": "5e334d997eb1addf432c5086f7ccaf0131fa00cb"
+    },
+    {
+      "path": "media/editor/af1befc8-3570-5fcd-9582-55c12e5c98d7.webp",
+      "blob": "4d201891a692a311a5792960525ca2291a23d71d"
+    },
+    {
+      "path": "media/editor/apartment-one-room-r04-4c564964.webm",
+      "blob": "878a00802cb2e4fc6962c33928cd26c4ea429b1c"
+    },
+    {
+      "path": "media/editor/apartment-welcome-plan-3ceba204.webp",
+      "blob": "50db24889cf0c0150035e989d52fdccaded0df8b"
+    },
+    {
+      "path": "media/editor/b2e68388-2122-5dfb-8e5e-5c2cb60008e9.webp",
+      "blob": "9b7909f582837d00fd8fe7980a706fb512f64857"
+    },
+    {
+      "path": "media/editor/b53803a3-87c1-4f28-bdfe-14f3304d34a8.webp",
+      "blob": "0f92b9256112af2f5e308228b6bcb6c82fb33946"
+    },
+    {
+      "path": "media/editor/b883a266-69b0-5bb2-98d3-a481d03af081.webm",
+      "blob": "2f51fb28e70f488ec55cd907fbfe1ef11b0ef3d2"
+    },
+    {
+      "path": "media/editor/b8f4f19c-e779-4470-b17a-b277f83640d4.webp",
+      "blob": "271d7e630aa63fae20a957d212ab96119b33af3e"
+    },
+    {
+      "path": "media/editor/b946cb0e-48dc-4b20-b63b-7b637a84d1bf.webp",
+      "blob": "984ebdcbfb1c3aec95f3adb4e40adf7db4641c03"
+    },
+    {
+      "path": "media/editor/bda4e3f8-e86a-5831-bec8-756db1ad2d0b.webp",
+      "blob": "1fe75ce309444149a08d8665b1e39cbc38963199"
+    },
+    {
+      "path": "media/editor/bfe6f016-92cf-48ac-b8f2-46ab9aecb22f.webp",
+      "blob": "9fbf127d56d9af205ecb8b110a574b64303ca560"
+    },
+    {
+      "path": "media/editor/c037345c-4a3f-4b14-bb41-44d3a6942735.webp",
+      "blob": "6bcb6bbe1ebb282f5b54765743bb1739fc037403"
+    },
+    {
+      "path": "media/editor/c23d80b6-3c29-5668-b890-6c034834c2db.webp",
+      "blob": "20e57055d5e745c0e82e16cffbe5ade9e1ad510f"
+    },
+    {
+      "path": "media/editor/c774d267-2aaa-4dc1-a2ae-c939be200e13.webp",
+      "blob": "dbd7b11fe94df4e2f913601871ab922fdb365a01"
+    },
+    {
+      "path": "media/editor/ce99541a-5e3c-41cc-adf5-9cf8c395002e.webp",
+      "blob": "05c2824d96d35c1362deaed3b8afbf1cf67d07aa"
+    },
+    {
+      "path": "media/editor/d3bdb7af-8978-5608-9cd2-0c4f6aa121af.webp",
+      "blob": "e13b333cbf34d7f9db423b5fc76dfe2a4f75746d"
+    },
+    {
+      "path": "media/editor/d526f3d3-ec9d-4596-8ee7-af92821d7750.webp",
+      "blob": "29309c471397f1aaea10e277fa3e3439eb941fd0"
+    },
+    {
+      "path": "media/editor/d6a33843-d664-412b-82b4-c9d84999d8d6.webp",
+      "blob": "c77d8f0ea3188b7109a84d78a41ff71e4fe6c934"
+    },
+    {
+      "path": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+      "blob": "2d3ba9e2cde2c03684e3bea95e0c5697028eac19"
+    },
+    {
+      "path": "media/editor/ea09b149-41b9-59f2-93a1-adf0fb4366b6.webp",
+      "blob": "8898d94f01214ea22d11223e258ecaf00a1d2048"
+    },
+    {
+      "path": "media/editor/ee6aae40-11f5-4911-ae57-85a69bd6d30d.webp",
+      "blob": "98629c5fbe452f5c708d65b7c3668ebf166ee80e"
+    },
+    {
+      "path": "media/editor/efc13f38-57cb-4a78-9bf9-3f08ff2785d4.webp",
+      "blob": "29309c471397f1aaea10e277fa3e3439eb941fd0"
+    },
+    {
+      "path": "media/editor/f566f716-0519-5d43-86cb-3d63d6d4a822.webm",
+      "blob": "93001c5e2549779eb9df9ab4a02a836243cef699"
+    },
+    {
+      "path": "media/editor/f7d9ffb0-260d-52b1-a0d0-3e404ef12d0c.webm",
+      "blob": "165d676a7ab617d3d3fc97c7d6e03d27c92e304e"
+    },
+    {
+      "path": "media/editor/fadc8dee-29ac-4c12-99b5-0aee22dca9e0.webp",
+      "blob": "a6c2ea6e063b51bdd4883f5e7fbc5d863df745de"
+    },
+    {
+      "path": "media/editor/fc3beba3-a76d-4dea-9e26-5d50612ce8a5.webp",
+      "blob": "ebabc3da5c5bb633301037a2f8006acccfb6b991"
+    },
+    {
+      "path": "media/editor/fc56db37-8fb7-426f-87f8-5e99c35ad3b4.webp",
+      "blob": "0d1a1f3c1abb047dd3f8ee031ad8b2ff17afd2dc"
+    },
+    {
+      "path": "media/editor/ff6cf40b-abc7-4e3a-b2db-4d84bf5160f2.webp",
+      "blob": "507b7cab2bc2ea2bd22aa587826828c3b4948ff7"
+    },
+    {
+      "path": "media/editor/investment-goals-e5288e1d.webp",
+      "blob": "20cd77d6b5bf345b4ab5ffdd9c9134d4eb2fcc31"
+    },
+    {
+      "path": "media/editor/investment-rent-19ba9eef.webm",
+      "blob": "0c0c7672772b2b7d9a919afbe6104f617630127b"
+    },
+    {
+      "path": "media/editor/investment-resale-cad1d6e6.webm",
+      "blob": "fa99ba15170ba5e5d18b2def1e102e8bc0184517"
+    },
+    {
+      "path": "media/editor/review-brand-r03-b07-4f0b7a0d.webm",
+      "blob": "ce736447520bb533b8bd88617ba8c3ecd5a39416"
+    },
+    {
+      "path": "media/editor/review-brand-r03-b07c-2cfc94ac.webm",
+      "blob": "65ba376d5bd1ff4c0ee58634bc99f6babed8b646"
+    },
+    {
+      "path": "media/editor/review-brand-r03-s71-1-05e0e490.webm",
+      "blob": "1ac0e86ad50a9ac4bde4465071b7058f67acce12"
+    },
+    {
+      "path": "media/editor/review-brand-r03-s73-1-b63a484b.webm",
+      "blob": "bae3dc613f771efbdbf2a9b95acac7871a89c92a"
+    },
+    {
+      "path": "media/editor/selection-summary-7d146123.webm",
+      "blob": "f3b8ddcad9d2ed378b8852f951c19cbc8cb417b8"
+    },
+    {
+      "path": "media/infrastructure-market.webp",
+      "blob": "a510c9b54dac663d5da0f08ac557e4ff95bc4a60"
+    },
+    {
+      "path": "media/ui/brand-full.svg",
+      "blob": "4690e91073c7cf37146c6f9f88e69d09454ca29a"
+    }
+  ],
+  "owned": [
+    "workspaces/friday-789/presentation-edits.json",
+    "outputs/eco-bunino-hugo/static/workspaces/friday-789/presentation-edits.json",
+    "workspaces/friday-789/base.json",
+    "outputs/eco-bunino-hugo/static/workspaces/friday-789/base.json",
+    "workspace-registry.json",
+    "outputs/eco-bunino-hugo/static/workspace-registry.json"
+  ],
+  "mainPresentationUnchanged": true,
+  "runtimeUnchanged": true
+}

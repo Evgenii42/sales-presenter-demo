@@ -1,0 +1,25 @@
+{
+  "checks": [
+    {
+      "name": "Custom walking choice stays on current slide",
+      "ok": true
+    },
+    {
+      "name": "Walking is stored as actual transport mode",
+      "ok": true
+    },
+    {
+      "name": "Walking also appears in full needs modal",
+      "ok": true
+    },
+    {
+      "name": "Deselect walking stays and clears its mode",
+      "ok": true
+    },
+    {
+      "name": "Only Next enters the walking screen",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "**Review Summary: codex/edit/friday-789**\n\nThe branch successfully implements the requested hybrid state: merging Friday source (`6793f88`) content (IDs 1–6) with current main content (IDs 7–9) and current navigation/runtime.\n\n**Compliance Check:**\n*   **Data Integrity:** Low-stage Friday records (174) and high-stage current records (17) are correctly scoped by explicit stage ownership.\n*   **Graph/Visibility:** Friday graphs (3–6) and high-stage hidden/skipped IDs are preserved. Current graphs (7–10) and high-stage hidden/skipped IDs are preserved. Stage 10 remains hidden.\n*   **Media/Assets:** All referenced media exists in `currentmain` via exact Git blobs.\n*   **Structural Integrity:** `mainPresentation` and `runtime` (CSS/JS/HTML) remain untouched. Workspace is additive.\n\n**Concrete Blocking Risks:**\n1.  **Autoplay Policy Bloat:** The `policyCompatibilityChanges` list is extensive (40+ entries). While these are only `route-review` and `video-autostart-delay-ms` flags, the high volume of metadata updates for brand/route media could trigger unexpected re-renders or cache invalidation in the runtime if the registry update is not handled atomically.\n2.  **Registry Conflict:** The `pushatomicnoforce` requirement implies a strict dependency on the `workspace-registry.json`. If the `currentmain` branch has moved since the workspace was branched, the `freshrefguards` may block the push.\n3.  **Media Pathing:** Ensure the `media/` paths in the `policyCompatibilityChanges` (e.g., `media/brand/photo-...`) align perfectly with the `currentmain` asset manifest to avoid 404s during the `publicchecksafterdeploy` phase.\n\n**Status:** **Approved for staging/test.** Proceed with `two-window` boundary tests."
+      }
+    }
+  ],
+  "created": 1797855324,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 434,
+    "prompt_tokens": 2779,
+    "total_tokens": 3213,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-qHBbeuKxw8MyGutJZoA43Ar2KkfG3EKv",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 2779,
+    "prompt_ms": 11018.014,
+    "prompt_per_token_ms": 3.964740554156171,
+    "prompt_per_second": 252.2233135663106,
+    "predicted_n": 434,
+    "predicted_ms": 43478.066,
+    "predicted_per_token_ms": 100.41123787528868,
+    "predicted_per_second": 9.95904463643806
+  }
+}

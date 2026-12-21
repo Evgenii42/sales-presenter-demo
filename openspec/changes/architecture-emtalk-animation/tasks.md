@@ -4,4 +4,4 @@
 - [x] Review the animation plan with local Gemma.
 - [x] Produce and inspect the three animated films.
 - [x] Accept DELIVERY.json and integrate only into Evgenii.
-- [ ] Verify the published customer/player experience and preserve other workspaces.
+- [x] Verify the published customer/player experience and preserve other workspaces.

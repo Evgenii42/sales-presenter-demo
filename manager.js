@@ -470,7 +470,8 @@ function startManager(session, send) {
     if(id==='U20'&&stageHidden(10))return undefined;
     if(!activeAuthoringDoc.layout?.['story-links-nine']){
       if(isApartmentWelcome(id)){const film=apartmentFilmTarget();if(film)return film;}
-      if(activeAuthoringDoc.scenes?.['$slide:'+id]?.fields.role==='apartment-film')return 'B09';
+      updateMeetingClosing();
+    if(activeAuthoringDoc.scenes?.['$slide:'+id]?.fields.role==='apartment-film')return 'B09';
     }
     if (routeGraph.handles(id)) return routeGraph.next(id);
     if (id === "U12") return "U16";
@@ -511,6 +512,7 @@ function startManager(session, send) {
   }
 
   function publish() {
+    updateMeetingClosing();
     persistMeeting();
     const living = currentLiving;
     const accent = living || isProjectOverview(currentScene) ? 0 : accents.get(sceneKey());
@@ -521,7 +523,8 @@ function startManager(session, send) {
       ...(living && { living }),
       ...(currentLivingApproximate && { livingApproximate: true }),
       ...(accent && { accent }),
-      ...(currentScene === "U20" && catalog ? { catalog } : {})
+      ...(currentScene === "U20" && catalog ? { catalog } : {}),
+      ...(isMeetingClosing()?{closing:closingProjection()}: {})
     });
   }
 
@@ -1274,6 +1277,7 @@ function startManager(session, send) {
     if(followingStory&&experience&&id===experience.merge)byId('next').textContent=({6:'К архитектуре и технологиям',7:'К ценности покупки',8:'К подбору квартиры',10:'К кандидатам'})[experience.stage]||byId('next').textContent;
     showApartmentSelection();
     if(isApartmentWelcome(id)){byId('next').hidden=false;byId('next').textContent=apartmentFilmTarget()?'Посмотреть видеопример':'Посмотреть планировки';byId('skip-scene').hidden=true;}
+    updateMeetingClosing();
     if(activeAuthoringDoc.scenes?.['$slide:'+id]?.fields.role==='apartment-film')byId('next').textContent='К разбору планировок';
     if(id==='U20'&&stageHidden(10)){byId('next').hidden=true;byId('skip-scene').hidden=true;}
     routeGraph.render();
@@ -1380,6 +1384,7 @@ function startManager(session, send) {
   }
 
   function moveForward(skipEpisodes = false) {
+    if(isMeetingClosing()){window.open(window.PresenterMeetingClosing.catalog(closingProjection()),'_blank','noopener,noreferrer');return;}
     if(isApartmentWelcome(currentScene)){
       const {rooms,variant}=apartmentStorySelection();
       if(!['0','1','2','3'].includes(rooms)){byId('apartment-story-rooms').focus();return;}
@@ -1590,7 +1595,7 @@ function startManager(session, send) {
   }
   function showApartmentSelection(){
     const box=byId('apartment-story-fields');
-    box.hidden=stageForScene(currentScene)?.number!==9||activeAuthoringDoc.scenes?.$global?.fields?.['apartment-stories-enabled']!=='yes';
+    box.hidden=isMeetingClosing()||stageForScene(currentScene)?.number!==9||activeAuthoringDoc.scenes?.$global?.fields?.['apartment-stories-enabled']!=='yes';
     if(box.hidden)return;
     const {rooms,children,variant,familyFrom}=apartmentStorySelection();
     byId('apartment-story-rooms').value=rooms;byId('apartment-story-children').value=children;
@@ -1695,6 +1700,14 @@ function startManager(session, send) {
     else label.textContent=next?'Следующий слайд: '+slideTitle(next,activeAuthoringDoc):routeGraph.handles(currentScene)?'Выберите истории для продолжения':'История завершена';
     window.PresenterBlockNavigation?.refresh();
   }
+  function isMeetingClosing(){return Boolean(window.PresenterMeetingClosing?.enabled(activeAuthoringDoc,currentScene));}
+  function closingProjection(){const goals=selectedChoices('U15').map(n=>({2:'rent',3:'resale'})[n]).filter(Boolean);return window.PresenterMeetingClosing.project({rooms:get('lead-rooms'),kids:get('lead-children'),budget:Number(get('lead-budget')),purpose:get('lead-purpose'),when:get('lead-when'),moveDate:get('lead-date'),payment:needsExtra.payment,finish:needsExtra.finish,planFeature:needsExtra['plan-feature'],view:needsExtra.view,area:Number(needsExtra.area),floor:Number(needsExtra.floor),preferences:needsExtra.preferences,investmentGoals:goals,topics:[...additionalNeeds,...meetingTopics(),get('lead-topic'),...(get('work')==='yes'?['work']:[])],transport:[...travelChoices,get('lead-transport')]});}
+  function updateMeetingClosing(){
+    if(!isMeetingClosing())return;
+    window.PresenterMeetingClosing.render(stage.querySelector('[data-meeting-closing]'),closingProjection(),{manager:true,onEdit:()=>byId('all-needs').click()});
+    byId('next').hidden=false;byId('next').disabled=false;byId('next').textContent='Открыть подбор';byId('skip-scene').hidden=true;
+    byId('next-slide-preview').textContent='Перейдем к актуальным предложениям Эко Бунино';
+  }
   const meetingStorageKey=PresenterWorkspace.key('samolet.presenter.meeting.v1')+'.'+session;
   const meetingFields=[...new Set([...Object.values(needsBindings),'children','school','work','future','priority','room-count','price-limit','lead-route-limit'])];
   function persistMeeting(){
@@ -1724,7 +1737,7 @@ function startManager(session, send) {
     const hasNeeds=byId('known-needs').children.length>0,interactive=['authored-needs','infrastructure-controls','experience-controls','visual-controls'].some(id=>!byId(id).hidden);
     byId('needs-card').classList.toggle('empty-needs',!hasNeeds&&!interactive&&!editing);
     byId('all-needs').textContent=hasNeeds?'Изменить потребности':'Потребности';
-    refreshNextSlide();
+    refreshNextSlide();updateMeetingClosing();
   }
   window.PresenterMeetingUI={refresh:refreshMeetingUI};
   function showAuthoredNeeds(doc){

@@ -1,0 +1,86 @@
+{
+  "live": true,
+  "checks": [
+    {
+      "name": ".cue-card keyboard collapse",
+      "ok": true
+    },
+    {
+      "name": ".cue-card compact folded row",
+      "ok": true
+    },
+    {
+      "name": ".cue-card client content unchanged",
+      "ok": true
+    },
+    {
+      "name": "#needs-card keyboard collapse",
+      "ok": true
+    },
+    {
+      "name": "#needs-card compact folded row",
+      "ok": true
+    },
+    {
+      "name": "#needs-card client content unchanged",
+      "ok": true
+    },
+    {
+      "name": "Needs values preserved when expanded",
+      "ok": true
+    },
+    {
+      "name": "Existing native knowledge details collapses",
+      "ok": true
+    },
+    {
+      "name": ".cue-card remembered after reload",
+      "ok": true
+    },
+    {
+      "name": "#needs-card remembered after reload",
+      "ok": true
+    },
+    {
+      "name": "Native details choice remembered",
+      "ok": true
+    },
+    {
+      "name": "Client has no disclosure controls",
+      "ok": true
+    },
+    {
+      "name": "Editor shows folded cue content",
+      "ok": true
+    },
+    {
+      "name": "Editor shows folded needs content",
+      "ok": true
+    },
+    {
+      "name": "Editor hides manager disclosure buttons",
+      "ok": true
+    },
+    {
+      "name": "Exiting editor restores folded view",
+      "ok": true
+    },
+    {
+      "name": "Video panel collapses without removing media",
+      "ok": true
+    },
+    {
+      "name": "Video controls restore",
+      "ok": true
+    },
+    {
+      "name": "Footer cannot overlap scrollable manager content",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
