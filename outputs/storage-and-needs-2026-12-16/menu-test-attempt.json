@@ -1,0 +1,56 @@
+{
+  "live": false,
+  "checks": [
+    {
+      "name": "Five frames work without required answers",
+      "ok": true
+    },
+    {
+      "name": "Family choices visible",
+      "ok": true
+    },
+    {
+      "name": "Family answer highlighted and fills children",
+      "ok": true
+    },
+    {
+      "name": "Family selection keeps brand content",
+      "ok": true
+    },
+    {
+      "name": "Forest keeps known needs",
+      "ok": true
+    },
+    {
+      "name": "School question matches school frame",
+      "ok": true
+    },
+    {
+      "name": "Daycare selected",
+      "ok": true
+    },
+    {
+      "name": "Sport question matches leisure frame",
+      "ok": true
+    },
+    {
+      "name": "Sport selected",
+      "ok": true
+    },
+    {
+      "name": "Next preview names storage slide",
+      "ok": true
+    },
+    {
+      "name": "Storage is still stage three",
+      "ok": true
+    },
+    {
+      "name": "Stage menu contains five slides ending with storage",
+      "ok": false
+    }
+  ],
+  "errors": [
+    "Stage menu contains five slides ending with storage"
+  ]
+}

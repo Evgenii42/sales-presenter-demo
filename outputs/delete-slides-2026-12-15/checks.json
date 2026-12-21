@@ -1,0 +1,233 @@
+{
+  "checks": [
+    {
+      "name": "Can delete P01",
+      "ok": true
+    },
+    {
+      "name": "Frame removed P01",
+      "ok": true
+    },
+    {
+      "name": "Undo restores P01",
+      "ok": true
+    },
+    {
+      "name": "Can delete P02",
+      "ok": true
+    },
+    {
+      "name": "Frame removed P02",
+      "ok": true
+    },
+    {
+      "name": "Undo restores P02",
+      "ok": true
+    },
+    {
+      "name": "Can delete U01",
+      "ok": true
+    },
+    {
+      "name": "Frame removed U01",
+      "ok": true
+    },
+    {
+      "name": "Undo restores U01",
+      "ok": true
+    },
+    {
+      "name": "Can delete U05",
+      "ok": true
+    },
+    {
+      "name": "Frame removed U05",
+      "ok": true
+    },
+    {
+      "name": "Undo restores U05",
+      "ok": true
+    },
+    {
+      "name": "Can delete U07",
+      "ok": true
+    },
+    {
+      "name": "Frame removed U07",
+      "ok": true
+    },
+    {
+      "name": "Undo restores U07",
+      "ok": true
+    },
+    {
+      "name": "Can delete B06",
+      "ok": true
+    },
+    {
+      "name": "Frame removed B06",
+      "ok": true
+    },
+    {
+      "name": "Undo restores B06",
+      "ok": true
+    },
+    {
+      "name": "Can delete B07",
+      "ok": true
+    },
+    {
+      "name": "Frame removed B07",
+      "ok": true
+    },
+    {
+      "name": "Undo restores B07",
+      "ok": true
+    },
+    {
+      "name": "Can delete U15",
+      "ok": true
+    },
+    {
+      "name": "Frame removed U15",
+      "ok": true
+    },
+    {
+      "name": "Undo restores U15",
+      "ok": true
+    },
+    {
+      "name": "Can delete B09",
+      "ok": true
+    },
+    {
+      "name": "Frame removed B09",
+      "ok": true
+    },
+    {
+      "name": "Undo restores B09",
+      "ok": true
+    },
+    {
+      "name": "Can delete U12",
+      "ok": true
+    },
+    {
+      "name": "Frame removed U12",
+      "ok": true
+    },
+    {
+      "name": "Undo restores U12",
+      "ok": true
+    },
+    {
+      "name": "Can delete T02.1",
+      "ok": true
+    },
+    {
+      "name": "Frame removed T02.1",
+      "ok": true
+    },
+    {
+      "name": "Undo restores T02.1",
+      "ok": true
+    },
+    {
+      "name": "Can delete T02.6",
+      "ok": true
+    },
+    {
+      "name": "Frame removed T02.6",
+      "ok": true
+    },
+    {
+      "name": "Undo restores T02.6",
+      "ok": true
+    },
+    {
+      "name": "Can delete E01.1",
+      "ok": true
+    },
+    {
+      "name": "Frame removed E01.1",
+      "ok": true
+    },
+    {
+      "name": "Undo restores E01.1",
+      "ok": true
+    },
+    {
+      "name": "Can delete E01.11",
+      "ok": true
+    },
+    {
+      "name": "Frame removed E01.11",
+      "ok": true
+    },
+    {
+      "name": "Undo restores E01.11",
+      "ok": true
+    },
+    {
+      "name": "Can delete U07R",
+      "ok": true
+    },
+    {
+      "name": "Frame removed U07R",
+      "ok": true
+    },
+    {
+      "name": "Undo restores U07R",
+      "ok": true
+    },
+    {
+      "name": "Can delete S61.1",
+      "ok": true
+    },
+    {
+      "name": "Frame removed S61.1",
+      "ok": true
+    },
+    {
+      "name": "Undo restores S61.1",
+      "ok": true
+    },
+    {
+      "name": "Can delete S104.1",
+      "ok": true
+    },
+    {
+      "name": "Frame removed S104.1",
+      "ok": true
+    },
+    {
+      "name": "Undo restores S104.1",
+      "ok": true
+    },
+    {
+      "name": "Next bypasses deleted branch detail",
+      "ok": true
+    },
+    {
+      "name": "Deletion survives reload",
+      "ok": true
+    },
+    {
+      "name": "Deleted merge keeps stage continuation",
+      "ok": true
+    },
+    {
+      "name": "Deleted gate preserves a selected branch on stage entry",
+      "ok": true
+    },
+    {
+      "name": "Deleted unselected gate still offers logical branch choices",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

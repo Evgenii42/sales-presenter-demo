@@ -1,0 +1,62 @@
+[
+  {
+    "name": "medical-visit-remux.webm",
+    "command": [
+      "C:\\Users\\ZEA\\AppData\\Local\\Temp\\samolet-video-audit-deps\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+      "-hide_banner",
+      "-v",
+      "error",
+      "-i",
+      "media\\editor\\892d60ad-40d2-550c-83f6-601be1b3e891.webm",
+      "-map",
+      "0:v:0",
+      "-c:v",
+      "copy",
+      "-an",
+      "outputs\\infrastructure-films-2026-12-18\\seek-encoder\\medical-visit-remux.webm"
+    ],
+    "exitCode": 0,
+    "seconds": 0.09,
+    "stderr": ""
+  },
+  {
+    "name": "medical-visit-short-gop.webm",
+    "command": [
+      "C:\\Users\\ZEA\\AppData\\Local\\Temp\\samolet-video-audit-deps\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+      "-hide_banner",
+      "-v",
+      "error",
+      "-i",
+      "outputs\\infrastructure-films-2026-12-18\\medical-visit-story-native.mp4",
+      "-map",
+      "0:v:0",
+      "-an",
+      "-c:v",
+      "libvpx-vp9",
+      "-crf",
+      "22",
+      "-b:v",
+      "0",
+      "-pix_fmt",
+      "yuv420p",
+      "-r",
+      "25",
+      "-fps_mode",
+      "cfr",
+      "-g",
+      "25",
+      "-keyint_min",
+      "25",
+      "-deadline",
+      "good",
+      "-cpu-used",
+      "4",
+      "-threads",
+      "4",
+      "outputs\\infrastructure-films-2026-12-18\\seek-encoder\\medical-visit-short-gop.webm"
+    ],
+    "exitCode": 0,
+    "seconds": 31.07,
+    "stderr": ""
+  }
+]

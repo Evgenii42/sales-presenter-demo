@@ -1,0 +1,11 @@
+- [x] Verify primary-source medical names, addresses and organizational distinction.
+- [x] Inspect official clinic photos and preserve provenance/hashes.
+- [x] Prepare two four-scene static packages and native-safe filenames.
+- [x] Preserve original target records without applying changes.
+- [x] Run first local Gemma text review of all six new stories and save real response/finish reason.
+- [x] Reject the model suggestion that implies unverified medical proximity/access.
+- [x] Validate six-target17skip proposal on a clone with actual document validator.
+- [x] Prepare eight-film, four-branch candidate/live acceptance checker.
+- [x] Render, completely decode and inspect the two native WebM films through the parent production workflow.
+- [x] Apply approved release with before snapshot and scope receipt.
+- [x] Execute candidate and actual live two-window/media/needs acceptance:98 pre-completion checks, then143 complete-stage checks plus42 current-guide/map checks, all passed.

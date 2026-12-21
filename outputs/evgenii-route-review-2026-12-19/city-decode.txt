@@ -1,0 +1,59 @@
+Input #0, matroska,webm, from 'C:\Users\ZEA\Documents\ChatGPT\sales-presenter-demo\content\meeting-2026-12-19\evgenii-routes\city-review-final.webm':
+  Metadata:
+    title           : From home to Moscow destinations
+    COMMENT         : Sources and credits: https://evgenii42.github.io/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/README.md
+    MAJOR_BRAND     : isom
+    MINOR_VERSION   : 512
+    COMPATIBLE_BRANDS: isomiso2avc1mp41
+    ENCODER         : Lavf63.1.102
+  Duration: 00:00:30.00, start: 0.000000, bitrate: 1219 kb/s
+  Stream #0:0: Video: vp9 (Profile 0), yuv420p(tv, bt709, progressive), 1536x746, SAR 1:1 DAR 768:373, 25 fps, 25 tbr, 1k tbn (default)
+    Metadata:
+      ENCODER         : Lavc63.1.102 libvpx-vp9
+      HANDLER_NAME    : VideoHandler
+      TIMECODE        : 00:00:00:00
+      DURATION        : 00:00:30.000000000
+Stream mapping:
+  Stream #0:0 -> #0:0 (vp9 (native) -> wrapped_avframe (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    title           : From home to Moscow destinations
+    COMMENT         : Sources and credits: https://evgenii42.github.io/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/README.md
+    MAJOR_BRAND     : isom
+    MINOR_VERSION   : 512
+    COMPATIBLE_BRANDS: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0: Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 1536x746 [SAR 1:1 DAR 768:373], q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      HANDLER_NAME    : VideoHandler
+      TIMECODE        : 00:00:00:00
+      DURATION        : 00:00:30.000000000
+[out#0/null @ 0000028b5df0ce00] video:311KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  750 fps=0.0 q=-0.0 Lsize=N/A time=00:00:30.00 bitrate=N/A speed=57.3x elapsed=0:00:00.52    
+
+frame=736
+fps=0.00
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=29440000
+out_time_ms=29440000
+out_time=00:00:29.440000
+dup_frames=0
+drop_frames=0
+speed=57.3x
+progress=continue
+frame=750
+fps=0.00
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=30000000
+out_time_ms=30000000
+out_time=00:00:30.000000
+dup_frames=0
+drop_frames=0
+speed=57.3x
+progress=end

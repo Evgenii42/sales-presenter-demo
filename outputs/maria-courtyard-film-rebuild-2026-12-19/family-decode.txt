@@ -1,0 +1,71 @@
+Input #0, matroska,webm, from 'C:\Users\ZEA\Documents\ChatGPT\sales-presenter-demo\content\meeting-2026-12-19\maria-courtyard-rebuild\family-final.webm':
+  Metadata:
+    title           : Eco Bunino - family
+    COMMENT         : Maria authored courtyard source; native Resolve montage
+    MAJOR_BRAND     : isom
+    MINOR_VERSION   : 512
+    COMPATIBLE_BRANDS: isomiso2avc1mp41
+    ENCODER         : Lavf63.1.102
+  Duration: 00:00:36.00, start: 0.000000, bitrate: 2563 kb/s
+  Stream #0:0: Video: vp9 (Profile 0), yuv420p(tv, bt709, progressive), 1920x1080, SAR 1:1 DAR 16:9, 25 fps, 25 tbr, 1k tbn (default)
+    Metadata:
+      ENCODER         : Lavc63.1.102 libvpx-vp9
+      HANDLER_NAME    : VideoHandler
+      TIMECODE        : 00:00:00:00
+      DURATION        : 00:00:36.000000000
+Stream mapping:
+  Stream #0:0 -> #0:0 (vp9 (native) -> wrapped_avframe (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    title           : Eco Bunino - family
+    COMMENT         : Maria authored courtyard source; native Resolve montage
+    MAJOR_BRAND     : isom
+    MINOR_VERSION   : 512
+    COMPATIBLE_BRANDS: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0: Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 25 fps, 25 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 wrapped_avframe
+      HANDLER_NAME    : VideoHandler
+      TIMECODE        : 00:00:00:00
+      DURATION        : 00:00:36.000000000
+[out#0/null @ 000002494e4dddc0] video:373KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  900 fps=686 q=-0.0 Lsize=N/A time=00:00:36.00 bitrate=N/A speed=27.4x elapsed=0:00:01.31    
+
+frame=356
+fps=0.00
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=14240000
+out_time_ms=14240000
+out_time=00:00:14.240000
+dup_frames=0
+drop_frames=0
+speed=27.2x
+progress=continue
+frame=718
+fps=693.41
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=28720000
+out_time_ms=28720000
+out_time=00:00:28.720000
+dup_frames=0
+drop_frames=0
+speed=27.7x
+progress=continue
+frame=900
+fps=685.59
+stream_0_0_q=-0.0
+bitrate=N/A
+total_size=N/A
+out_time_us=36000000
+out_time_ms=36000000
+out_time=00:00:36.000000
+dup_frames=0
+drop_frames=0
+speed=27.4x
+progress=end

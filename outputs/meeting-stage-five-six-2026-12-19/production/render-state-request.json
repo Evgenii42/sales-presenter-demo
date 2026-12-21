@@ -1,0 +1,1 @@
+[{"name": "run_script", "arguments": {"script": "p=resolve.GetProjectManager().GetCurrentProject();result={'project':p.GetName(),'rendering':p.IsRenderingInProgress(),'jobs':p.GetRenderJobList()}", "timeout": 10}}]

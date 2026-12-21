@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "### Review and Validation Report\n\n#### 1. Content & Flow Analysis (Retell & Flag)\n*   **Retell (The 6-Chapter CPU Video):** The logic follows the requested 6-step progression:\n    1.  **Aerial/Genplan:** `SHOTS[0]` (Location/Routes).\n    2.  **Lifestyle/Plans:** `SHOTS[1]` (Daily routine/Work/Rest).\n    3.  **Storage/Furniture:** `SHOTS[2]` (Closet/Corridors/Dimensions).\n    4.  **Budget/Move:** `SHOTS[3]` (Price/Payment/Fit-out/Keys).\n    5.  **Comparison:** `SHOTS[4]` (Two plans/Main criteria).\n    6.  **Next Step:** `SHOTS[5]` (Aerial/Viewing/Calculation).\n*   **Flag (Blocking Content/Data Issues):** \n    *   **Data Integrity:** The code correctly uses `ImageOps.contain` and `ImageOps.fit` to prevent aspect ratio distortion of official plans.\n    *   **No Claims:** The code strictly adheres to the \"No available room/price/guaranteed date\" rule. It uses `Уточнить` (Clarify) as the fallback for all missing core values in the `parameters` function.\n    *   **Privacy:** The `project` function is a pure transformation; it does not transmit `privateaddress` or `notes`. It only maps validated, sanitized inputs to a projection object.\n\n#### 2. Code Review (Python/FFMPEG)\n*   **Structure:** The `frame(n)` function is mathematically sound for a 750-frame (30s @ 25fps) sequence. The easing function `e=e*e*(3-2*e)` provides smooth transitions for the \"pop-in\" effects.\n*   **Compliance:** \n    *   **No Characters:** The video is purely architectural/textual (no drawn characters).\n    *   **No Old Slides:** The logic is rebuilt from `SHOTS` and does not attempt to restore `11 old slides`.\n    *   **Last Stage:** The `main` function correctly handles the `selection-summary-r01.webm` as the final output.\n*   **Technical Note:** The FFMPEG pipe uses `libvpx-vp9` with `realtime` and `cpu-used 6` for efficient CPU rendering, which is appropriate for a local Gemma-driven environment.\n\n#### 3. Public Safe Projection (JavaScript)\n*   **Security/Privacy:** The `WeakMap` for `signatures` ensures that the `render` function only executes once per unique state, preventing unnecessary DOM manipulation or data leakage.\n*   **Data Safety:** The `project` function acts as a strict validator (Sanitization Layer). It enforces:\n    *   `budget`: Max $10^9$, must be integer.\n    *   `area`: $14\\text{--}150\\text{ m}^2$.\n    *   `floor`: $1\\text{--}30$.\n    *   `moveDate`: Strict ISO format validation.\n*   **Closing Logic:** \n    *   **Whitelist:** The `parameters` function implements the \"structured whitelist\" for Budget, Rooms, Area, Move Date, Payment, and Kids.\n    *   **Catalog Link:** The `catalog` function correctly builds the URL using `URLSearchParams`, ensuring only the sanitized `rooms` and `price_max` are passed to the external site.\n    *   **Disclaimer:** The footer explicitly states: *\"Архивные планы от 19.12.2026... Примеры не подтверждают наличие...\"* (Archived plans... Examples do not confirm availability), satisfying the legal requirement.\n\n#### 4. Final Verification of Constraints\n| Constraint | Status | Implementation Detail |\n| :--- | :--- | :--- |\n| **No drawn characters** | ✅ Pass | Purely text/image/shape based. |\n| **No 11 old slides** | ✅ Pass | New 6-chapter structure only. |\n| **Last stage = Closing** | ✅ Pass | `render` function is the final UI state. |\n| **No auto-navigate** | ✅ Pass | User must click `closing-catalog` or `closing-lot-link`. |\n| **Core values (Missing)** | ✅ Pass | Defaults to `Уточнить` (Clarify). |\n| **Official Archive** | ✅ Pass | Uses `media/editor/closing-plan-{lot}.webp`. |\n\n**Conclusion:** The code is safe for deployment. It maintains a strict separation between \"Meeting State\" (Private) and \"Projection\" (Public/Safe). The video generation is optimized for CPU and follows the exact narrative arc requested."
+      }
+    }
+  ],
+  "created": 1797846070,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1058,
+    "prompt_tokens": 5681,
+    "total_tokens": 6739,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-npmKdJW51bPeEbcXjDbL1hLtm4Eg0Yve",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 5681,
+    "prompt_ms": 24870.463,
+    "prompt_per_token_ms": 4.377831895792994,
+    "prompt_per_second": 228.42357217073123,
+    "predicted_n": 1058,
+    "predicted_ms": 129960.586,
+    "predicted_per_token_ms": 122.95230463576158,
+    "predicted_per_second": 8.133235102525623
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "name": "Needs open in a private native modal",
+      "ok": true
+    },
+    {
+      "name": "Opening needs does not change the client scene",
+      "ok": true
+    },
+    {
+      "name": "Cancel does not change current needs",
+      "ok": true
+    },
+    {
+      "name": "Distribute helps mark needs for manual confirmation",
+      "ok": true
+    },
+    {
+      "name": "Save applies needs without leaving the shared slide",
+      "ok": true
+    },
+    {
+      "name": "Private modal text never appears on the client",
+      "ok": true
+    },
+    {
+      "name": "Saved details reopen in the manager modal",
+      "ok": true
+    },
+    {
+      "name": "Reset followed by cancel keeps the saved request",
+      "ok": true
+    },
+    {
+      "name": "Needs from a project stage do not navigate the client",
+      "ok": true
+    },
+    {
+      "name": "Mobile modal stays inside the viewport",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

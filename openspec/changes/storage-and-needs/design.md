@@ -1,0 +1,9 @@
+# Design
+
+Reuse the existing custom-slide and authored-needs mechanisms. Clone Nikita's active U04 content/media/captions to a new C-UUID with a stage-3 definition after final U04. Insert it between U04 and U05 in story-links-three. The source remains preserved at its immutable SHA. Copy the media blob byte-for-byte to main.
+
+Map source $screen:U01 to final U01 (family), source U02 to final U03 (school), source U03 to final U04 (sport), source U04 to the new custom definition (mandatory conditions). Forest U02 retains the known-needs view. Source storage import metadata incorrectly says repair; use storage. Existing answer-label interpretation, multiple choice and needs dialog persist answers; no runtime changes. Questions are visible as requested, and the sequence remains navigable without an answer. Adapt only final U04's outgoing transition/private action to lead to the new last slide. Preserve its leisure title, photo, intro and captions, and all other existing records.
+
+Review first with local Gemma, then browser-test the five-frame sequence, visible controls, actual selections and multiple conditions, dialog synchronization, reload, back navigation, menu membership, client privacy and exit to routes. This change supersedes the earlier decision to keep all questions only in private prose. Source content is copied as requested, without independent revalidation of project facts or replacing its illustration.
+
+Selecting an answer changes currentAccent. Like Nikita's source snapshot, initialize identical active records for every answer slot (3 family, 5 school, 3 sport, 6 conditions). This preserves all authored copy and visual settings after a selection and leaves answer variants independently editable. The first candidate failed this preservation check before the additional records were created; retain its evidence.

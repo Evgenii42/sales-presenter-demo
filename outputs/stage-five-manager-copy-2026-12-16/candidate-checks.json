@@ -1,0 +1,1338 @@
+{
+  "live": false,
+  "checks": [
+    {
+      "name": "All non-stage-five records are unchanged",
+      "ok": true
+    },
+    {
+      "name": "All other stage graphs remain unchanged",
+      "ok": true
+    },
+    {
+      "name": "All 13 reviewed manual manager values stay exact",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 1 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 1",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 1",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 1",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 1",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 1",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 1",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 1",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 1",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 2 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 2",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 2",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 2",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 2",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 2",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 2",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 2",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 2",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 3 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 3",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 3",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 3",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 3",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 3",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 3",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 3",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 3",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 4 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 4",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 4",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 4",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 4",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 4",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 4",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 4",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 4",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 5 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 5",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 5",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 5",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 5",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 5",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 5",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 5",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 5",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 6 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 6",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 6",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 6",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 6",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 6",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 6",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 6",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 6",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 7 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 7",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 7",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 7",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 7",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 7",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 7",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 7",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 7",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 8 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 8",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 8",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 8",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 8",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 8",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 8",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 8",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 8",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 9 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 9",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 9",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 9",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 9",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 9",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 9",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 9",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 9",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 10 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 10",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 10",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 10",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 10",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 10",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 10",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 10",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 10",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 11 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 11",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 11",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 11",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 11",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 11",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 11",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 11",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 11",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 12 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 12",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 12",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 12",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 12",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 12",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 12",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 12",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 12",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 13 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 13",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 13",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 13",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 13",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 13",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 13",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 13",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 13",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 14 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 14",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 14",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 14",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 14",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 14",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 14",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 14",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 14",
+      "ok": true
+    },
+    {
+      "name": "Static multi-choice plan 15 has one final merge",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.5 appears only in selected branch, mask 15",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.6 appears only in selected branch, mask 15",
+      "ok": true
+    },
+    {
+      "name": "Restored E01.8 appears only in selected branch, mask 15",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.2 appears only in selected branch, mask 15",
+      "ok": true
+    },
+    {
+      "name": "Restored E02.5 appears only in selected branch, mask 15",
+      "ok": true
+    },
+    {
+      "name": "Restored E03.3 appears only in selected branch, mask 15",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.4 appears only in selected branch, mask 15",
+      "ok": true
+    },
+    {
+      "name": "Restored E04.6 appears only in selected branch, mask 15",
+      "ok": true
+    },
+    {
+      "name": "Root answer variant 1 keeps customer prose empty",
+      "ok": true
+    },
+    {
+      "name": "Root variant 1 retains reviewed blue copy",
+      "ok": true
+    },
+    {
+      "name": "Root answer variant 2 keeps customer prose empty",
+      "ok": true
+    },
+    {
+      "name": "Root variant 2 retains reviewed blue copy",
+      "ok": true
+    },
+    {
+      "name": "Root answer variant 3 keeps customer prose empty",
+      "ok": true
+    },
+    {
+      "name": "Root variant 3 retains reviewed blue copy",
+      "ok": true
+    },
+    {
+      "name": "Root answer variant 4 keeps customer prose empty",
+      "ok": true
+    },
+    {
+      "name": "Root variant 4 retains reviewed blue copy",
+      "ok": true
+    },
+    {
+      "name": "All 43 stage-five scenes are covered by the combined route",
+      "ok": true
+    },
+    {
+      "name": "U07 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "U07 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "U07 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "U07 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E01.1 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E01.1 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E01.1 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E01.1 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E01.2 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E01.2 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E01.2 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E01.2 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E01.3 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E01.3 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E01.3 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E01.3 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-2f02afe5-ab06-495c-b426-e67fdc190aa3 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-2f02afe5-ab06-495c-b426-e67fdc190aa3 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-2f02afe5-ab06-495c-b426-e67fdc190aa3 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-2f02afe5-ab06-495c-b426-e67fdc190aa3 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E01.4 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E01.4 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E01.4 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E01.4 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-4e28ec96-567a-4999-a830-e39d87927cce explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-4e28ec96-567a-4999-a830-e39d87927cce uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-4e28ec96-567a-4999-a830-e39d87927cce client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-4e28ec96-567a-4999-a830-e39d87927cce contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-4e28ec96-567a-4999-a830-e39d87927cce remains deletable with the standard editor",
+      "ok": true
+    },
+    {
+      "name": "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d remains deletable with the standard editor",
+      "ok": true
+    },
+    {
+      "name": "E01.5 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E01.5 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E01.5 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E01.5 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb remains deletable with the standard editor",
+      "ok": true
+    },
+    {
+      "name": "E01.6 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E01.6 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E01.6 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E01.6 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-8db79db0-270e-424c-beaf-d1e64ae5c145 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-8db79db0-270e-424c-beaf-d1e64ae5c145 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-8db79db0-270e-424c-beaf-d1e64ae5c145 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-8db79db0-270e-424c-beaf-d1e64ae5c145 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E01.10 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E01.10 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E01.10 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E01.10 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E01.11 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E01.11 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E01.11 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E01.11 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E02.1 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E02.1 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E02.1 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E02.1 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-26802937-401a-4334-ad13-ceb792967849 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-26802937-401a-4334-ad13-ceb792967849 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-26802937-401a-4334-ad13-ceb792967849 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-26802937-401a-4334-ad13-ceb792967849 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-26802937-401a-4334-ad13-ceb792967849 remains deletable with the standard editor",
+      "ok": true
+    },
+    {
+      "name": "E02.3 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E02.3 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E02.3 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E02.3 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E02.4 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E02.4 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E02.4 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E02.4 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-a36d4532-2166-49eb-ab1d-61593be5818d explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-a36d4532-2166-49eb-ab1d-61593be5818d uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-a36d4532-2166-49eb-ab1d-61593be5818d client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-a36d4532-2166-49eb-ab1d-61593be5818d contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-a36d4532-2166-49eb-ab1d-61593be5818d remains deletable with the standard editor",
+      "ok": true
+    },
+    {
+      "name": "E02.6 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E02.6 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E02.6 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E02.6 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E02.7 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E02.7 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E02.7 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E02.7 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E02.8 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E02.8 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E02.8 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E02.8 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E03.1 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E03.1 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E03.1 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E03.1 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E03.2 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E03.2 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E03.2 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E03.2 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53 remains deletable with the standard editor",
+      "ok": true
+    },
+    {
+      "name": "E03.4 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E03.4 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E03.4 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E03.4 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E03.5 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E03.5 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E03.5 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E03.5 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E03.6 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E03.6 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E03.6 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E03.6 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E03.7 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E03.7 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E03.7 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E03.7 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E04.1 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E04.1 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E04.1 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E04.1 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E04.2 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E04.2 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E04.2 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E04.2 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E04.3 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E04.3 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E04.3 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E04.3 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-ab341196-326b-438c-a086-362e16604eb8 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-ab341196-326b-438c-a086-362e16604eb8 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-ab341196-326b-438c-a086-362e16604eb8 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-ab341196-326b-438c-a086-362e16604eb8 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-ab341196-326b-438c-a086-362e16604eb8 remains deletable with the standard editor",
+      "ok": true
+    },
+    {
+      "name": "E04.5 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E04.5 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E04.5 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E04.5 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066 remains deletable with the standard editor",
+      "ok": true
+    },
+    {
+      "name": "E04.7 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E04.7 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E04.7 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E04.7 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "E04.8 explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "E04.8 uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "E04.8 client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "E04.8 contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "U07R explanatory copy is private and in blue",
+      "ok": true
+    },
+    {
+      "name": "U07R uses the matching manager speech",
+      "ok": true
+    },
+    {
+      "name": "U07R client keeps matching visual composition",
+      "ok": true
+    },
+    {
+      "name": "U07R contains no working deletion marker",
+      "ok": true
+    },
+    {
+      "name": "All four stories run sequentially, including eight separate alternatives",
+      "ok": true
+    },
+    {
+      "name": "Client has no private manager controls",
+      "ok": true
+    },
+    {
+      "name": "A separate alternative can actually be deleted",
+      "ok": true
+    },
+    {
+      "name": "Undo restores the alternative and its blue text",
+      "ok": true
+    },
+    {
+      "name": "Selection and private prose format survive reload",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

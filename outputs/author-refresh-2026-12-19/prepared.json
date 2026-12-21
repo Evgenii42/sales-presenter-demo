@@ -1,0 +1,85 @@
+{
+  "main": "6793f8842b3b9a67c7ba7b3766b700b1fe0a15be",
+  "authors": [
+    {
+      "id": "nikitas",
+      "ref": "refs/heads/codex/edit/nikitas",
+      "before": "c39313ba0158ef9e648b6260ef780bbe488f4093",
+      "after": "3f594bc99ac406d8ce6901b84803ed58da35ad81",
+      "parents": [
+        "c39313ba0158ef9e648b6260ef780bbe488f4093",
+        "6793f8842b3b9a67c7ba7b3766b700b1fe0a15be"
+      ],
+      "tree": "bc64364aa981c91cdb5f6003458cd9a4bd96d563"
+    },
+    {
+      "id": "evgeniiz",
+      "ref": "refs/heads/codex/edit/evgeniiz",
+      "before": "f1b526c828908aea0d813d3111fb6ea98378878f",
+      "after": "da8abf1db595d6f950d2dd646e96f3500c839c7b",
+      "parents": [
+        "f1b526c828908aea0d813d3111fb6ea98378878f",
+        "6793f8842b3b9a67c7ba7b3766b700b1fe0a15be"
+      ],
+      "tree": "bd9937ea4f2672769f2d269b7606de249e52a05b"
+    },
+    {
+      "id": "zhanna",
+      "ref": "refs/heads/codex/edit/zhanna",
+      "before": null,
+      "after": "91859a18be1852d4bcf2a4f12b11726c1b65fbf9",
+      "parents": [
+        "6793f8842b3b9a67c7ba7b3766b700b1fe0a15be"
+      ],
+      "tree": "b79f8dd0a3faa6611c0442209f4866f39e71ee3c"
+    }
+  ],
+  "changedPaths": [
+    "outputs/eco-bunino-hugo/static/team-state.json",
+    "outputs/eco-bunino-hugo/static/team/accepted/evgeniiz.json",
+    "outputs/eco-bunino-hugo/static/team/accepted/nikitas.json",
+    "outputs/eco-bunino-hugo/static/team/accepted/zhanna.json",
+    "outputs/eco-bunino-hugo/static/workspace-registry.json",
+    "outputs/eco-bunino-hugo/static/workspaces/evgeniiz/base.json",
+    "outputs/eco-bunino-hugo/static/workspaces/evgeniiz/presentation-edits.json",
+    "outputs/eco-bunino-hugo/static/workspaces/nikitas/base.json",
+    "outputs/eco-bunino-hugo/static/workspaces/nikitas/presentation-edits.json",
+    "outputs/eco-bunino-hugo/static/workspaces/zhanna/base.json",
+    "outputs/eco-bunino-hugo/static/workspaces/zhanna/presentation-edits.json",
+    "team-state.json",
+    "team/accepted/evgeniiz.json",
+    "team/accepted/nikitas.json",
+    "team/accepted/zhanna.json",
+    "workspace-registry.json",
+    "workspaces/evgeniiz/base.json",
+    "workspaces/evgeniiz/presentation-edits.json",
+    "workspaces/nikitas/base.json",
+    "workspaces/nikitas/presentation-edits.json",
+    "workspaces/zhanna/base.json",
+    "workspaces/zhanna/presentation-edits.json"
+  ],
+  "fileSha256": {
+    "workspace-registry.json": "2c469d8da184f86a21f34ca7cb7f14643bbeadad73c96f5f67576304dbff9d80",
+    "team-state.json": "a90d13397ac69b8fb0c6b56b2697af136c03d893b03bbb663bbc008d223fcc6e",
+    "workspaces/nikitas/presentation-edits.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "workspaces/nikitas/base.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "team/accepted/nikitas.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "workspaces/evgeniiz/presentation-edits.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "workspaces/evgeniiz/base.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "team/accepted/evgeniiz.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "workspaces/zhanna/presentation-edits.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "workspaces/zhanna/base.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "team/accepted/zhanna.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "outputs/eco-bunino-hugo/static/workspace-registry.json": "2c469d8da184f86a21f34ca7cb7f14643bbeadad73c96f5f67576304dbff9d80",
+    "outputs/eco-bunino-hugo/static/team-state.json": "a90d13397ac69b8fb0c6b56b2697af136c03d893b03bbb663bbc008d223fcc6e",
+    "outputs/eco-bunino-hugo/static/workspaces/nikitas/presentation-edits.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "outputs/eco-bunino-hugo/static/workspaces/nikitas/base.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "outputs/eco-bunino-hugo/static/team/accepted/nikitas.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "outputs/eco-bunino-hugo/static/workspaces/evgeniiz/presentation-edits.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "outputs/eco-bunino-hugo/static/workspaces/evgeniiz/base.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "outputs/eco-bunino-hugo/static/team/accepted/evgeniiz.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "outputs/eco-bunino-hugo/static/workspaces/zhanna/presentation-edits.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "outputs/eco-bunino-hugo/static/workspaces/zhanna/base.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3",
+    "outputs/eco-bunino-hugo/static/team/accepted/zhanna.json": "05e3d33262490e182dc1c57534e8c8714f33a06b7a882568eab530a9a3961ea3"
+  }
+}

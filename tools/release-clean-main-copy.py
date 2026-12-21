@@ -1,0 +1,63 @@
+"""Publish the current clean-copy main alongside, not over, Friday showcase."""
+import argparse,copy,datetime,hashlib,importlib.util,json,pathlib,re,uuid,urllib.request
+R=pathlib.Path(__file__).resolve().parents[1];O=R/'outputs/main-video-copy-cleanup-2026-12-21';s=importlib.util.spec_from_file_location('release',R/'tools/release-apartment-r03.py');m=importlib.util.module_from_spec(s);s.loader.exec_module(m);P=m.P
+TITLES={'U05':'Транспорт и маршруты','T01.1':'Общественный транспорт у квартала','T01.2':'Поездки на метро','T01.3':'Троицкая линия: действующие и будущие станции','T02.1':'Выезды из квартала','T02.3':'Поездки на автомобиле','T02.4':'Парки поблизости','T02.5':'Парковка у дома','T02.6':'Автомобиль и метро: маршруты','E01.1':'Школа № 338 в Эко Бунино','E01.3':'Детские сады в Эко Бунино','E01.4':'Кружки и спортивные занятия','E02.1':'Лес и прогулочные дорожки','E02.3':'Фитнес и катание на льду','E03.1':'Кофейни и пункты выдачи','E03.2':'Магазины и торговые центры','E04.1':'Аптеки рядом с кварталом','E04.2':'Медицинские учреждения','S61.1':'Детские площадки','S62.1':'Спортивные площадки, фитнес и ледовая арена','S63.1':'Места для прогулок и отдыха','S64.1':'Прогулка с собакой','B07':'Фасады и материалы','B07C':'Конструкция дома','S73.1':'Планировка и размещение мебели'}
+def read(p):return json.loads(p.read_bytes())
+def save(p,v):m.m.write(p,v)
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def prepare():
+ refs=m.fresh();assert 'refs/heads/codex/edit/friday-789'in refs;main=refs['refs/heads/main'];before=json.loads(m.blob(main,'presentation-edits.json'));d=copy.deepcopy(before);chap=json.loads(m.blob(main,'content/video-chapters.json'));films=read(O/'release.json')['films'];assert len(films)==25 and {f['scene']for f in films}==set(TITLES);owned=[];changes=[]
+ for f in films:
+  source=O/f['file'];assert sha(source)==f['sha256']and f['fullDecodedFrames']==f['frames'];alias='media/editor/clean-copy-r05-'+f['scene'].lower().replace('.','-')+'-'+f['sha256'][:8]+'.webm';m.mirror(alias,source.read_bytes());owned.extend([alias,P+alias]);chap['chapters'][alias]=f['chapters'];f['alias']=alias;matches=[]
+  for key,rec in d['scenes'].items():
+   if rec.get('images',{}).get('hero',{}).get('src')==f['oldAlias']:
+    rec['images']['hero']['src']=alias;rec.setdefault('fields',{})['title']=TITLES[f['scene']];changes.append({'key':key,'before':before['scenes'][key],'after':copy.deepcopy(rec)});matches.append(key)
+  assert matches and any(k.startswith('[')for k in matches),f['scene'];f['recordKeys']=matches
+ static={'scene':'U07R','src':'media/editor/4b7b06b5-4a13-4ced-b0cb-2db3bd30d1b4.webp'}
+ for key,rec in d['scenes'].items():
+  if key.startswith('[')and json.loads(key)[1]=='U07R':
+   assert rec['images']['hero']['kind']=='video';rec['images']['hero']={'src':static['src'],'kind':'image','fit':'contain'};rec['fields'].update(title='ТЦ «Бутово Молл»',intro='Кино и покупки',context='Чечерский проезд, 51');changes.append({'key':key,'before':before['scenes'][key],'after':copy.deepcopy(rec)})
+ restored=copy.deepcopy(d)
+ for x in changes:restored['scenes'][x['key']]=x['before']
+ assert restored==before
+ for x in changes:
+  old=copy.deepcopy(x['before']);new=copy.deepcopy(x['after']);old.pop('images',None);new.pop('images',None)
+  for f in['title','intro','context']:old.get('fields',{}).pop(f,None);new.get('fields',{}).pop(f,None)
+  assert old==new,'Manager copy/overlays/positions/choices were modified'
+ d.update(revision=str(uuid.uuid4()),updatedAt=datetime.datetime.now(datetime.timezone.utc).isoformat());save(O/'candidate.private.json',d);save(O/'before.private.json',before)
+ for name,value in[('presentation-edits.json',d),('content/video-chapters.json',chap)]:
+  for pre in['',P]:save(R/(pre+name),value);owned.append(pre+name)
+ # Update the second working version only by explicit duplicate cuts and shared current7–9.
+ fp=R/'outputs/friday-showcase-2026-12-21';ref='refs/heads/codex/edit/friday-789';fdoc=json.loads(m.blob(refs[ref],'workspaces/friday-789/presentation-edits.json'));fbefore=copy.deepcopy(fdoc);fridayFilms=read(fp/'duplicate-cuts/release.json')['films'];fridayOwned=[]
+ for f in fridayFilms:
+  source=fp/'duplicate-cuts'/f['file'];assert sha(source)==f['sha256'];alias='media/editor/friday-trim-'+f['scene'].lower().replace('.','-')+'-'+f['sha256'][:8]+'.webm';m.mirror(alias,source.read_bytes());owned.extend([alias,P+alias]);fridayOwned.extend([alias,P+alias]);chap['chapters'][alias]=f['chapters'];f['alias']=alias
+  matches=[k for k,v in fdoc['scenes'].items()if v.get('images',{}).get('hero',{}).get('src')==f['oldAlias']];assert matches
+  for k in matches:fdoc['scenes'][k]['images']['hero']['src']=alias
+ high=set(read(fp/'plan.json')['highIds']);fdoc['scenes']={k:v for k,v in fdoc['scenes'].items()if not(k.startswith('[')and json.loads(k)[1]in high)and not(k.startswith(('$slide:','$node:','$screen:','$label:'))and k.split(':',1)[1]in high)}
+ fdoc['scenes'].update({k:copy.deepcopy(v)for k,v in d['scenes'].items()if(k.startswith('[')and json.loads(k)[1]in high)or(k.startswith(('$slide:','$node:','$screen:','$label:'))and k.split(':',1)[1]in high)})
+ assert fdoc['layout']==fbefore['layout'];fdoc.update(revision=str(uuid.uuid4()),updatedAt=datetime.datetime.now(datetime.timezone.utc).isoformat());save(O/'friday-before.private.json',fbefore);save(O/'friday-candidate.private.json',fdoc)
+ for pre in['',P]:path=pre+'workspaces/friday-789/presentation-edits.json';save(R/path,fdoc);owned.append(path);fridayOwned.append(path)
+ for pre in['',P]:save(R/(pre+'content/video-chapters.json'),chap)
+ m.mirror('video-chapters-data.js',('window.PresenterVideoChapterData='+json.dumps(chap['chapters'],ensure_ascii=False,separators=(',',':'))+';\n').encode());owned+=['video-chapters-data.js',P+'video-chapters-data.js']
+ # Explicit user override of the global white photo-label theme; no geometry/UI navigation edits.
+ css=(R/(P+'brand-system.css')).read_bytes();m.mirror('brand-system.css',css);owned+=['brand-system.css',P+'brand-system.css']
+ for name in['index.html','client.html']:
+  html=m.blob(main,name).decode();html=re.sub(r'video-chapters-data\.js\?v=[^"\s]+','video-chapters-data.js?v=0.45-clean-copy1',html);html=re.sub(r'brand-system\.css\?v=[^"\s]+','brand-system.css?v=0.46-white1',html);m.mirror(name,html.encode());owned+=[name,P+name]
+ hidden=set(d['layout'].get('hidden-slides',[])+d['layout'].get('skipped-slides',[]));scenes=[]
+ for key,rec in d['scenes'].items():
+  if not key.startswith('['):continue
+  scene=json.loads(key)[1];src=rec.get('images',{}).get('hero',{}).get('src','')
+  if scene not in hidden and src.endswith('.webm')and scene not in[x['scene']for x in scenes]:assert rec.get('fields',{}).get('route-review')=='v1'and rec['fields']['video-autostart-delay-ms']=='2000';scenes.append({'scene':scene,'alias':src})
+ assert len(scenes)==29;save(O/'plan.json',{'baseRefs':refs,'candidateRevision':d['revision'],'films':films,'static':static,'scenes':scenes,'owned':owned,'fridayOwned':fridayOwned,'fridayFilms':fridayFilms,'fridayRevision':fdoc['revision'],'fridayRef':ref,'authoredChanges':[{'key':x['key'],'scene':json.loads(x['key'])[1]if x['key'].startswith('[')else x['key']}for x in changes],'otherAuthoredFieldsExactlyRecoverable':True,'fridayBasePreserved':refs[ref],'removedFrames':sum(f['oldFrames']-f['frames']for f in films),'decodedFrames':sum(f['frames']for f in films),'chapters':sum(len(f['chapters'])for f in films)});print('prepared',len(films),'main films +',len(fridayFilms),'Friday cuts,',len(scenes),'visible main videos')
+def review():
+ prompt='Review scoped main movie-copy cleanup. User explicitly reports repetitive AI-like slogans and wants facts/context preserved, plus separate Friday1–6/current7–9 workspace (already published, must remain unchanged). Main25movie derivatives: remove duplicated former character-replacement intervals and generic slogans; keep distinct factual shots, maps, all native transport tables, original Maria registered photo/arrow labels, engineering construction/acoustic/plan animation. New still captions are concise existing names/addresses/objects; important qualifications retained: illustrative gym photo, adult clinical consultation, route/corpus dependence, future vs current metro. Original movies remain immutable, every author ref inclfriday unchanged. Kindergarten4factualshots;schoolalluniqueclassrooms+map;malloneexistingstaticphotoasuserasked. Chapters recalculated fromframeEDL. Physical decode+heads/mids/tails generated; actual visual approval pending. No new facts or times. Construction/photo/plan removeonlyplaceholderintros/outros; acousticmovieunchanged. Main authored guard reverses onlyhero/title and mallintro/context exactly; manager speech,proof,choices,overlays,positions,graphs remain. Currentruntimeunchangedexceptgeneratedchaptercatalog+indexcachekey. Local/public bothwindow seek,all29actualautoplay and mediahash tests required beforecompletion. FirstlocalGemma reviewer; no externalGPU. Find real blocking risks, do not claim independent visual verification. Return <=300words.\n'+(R/'tools/clean-main-video-copy.py').read_text('utf8')[:12000]
+ req={'model':'gemma4-local-review','messages':[{'role':'user','content':prompt}],'temperature':0.1,'max_tokens':900,'chat_template_kwargs':{'enable_thinking':False}};save(O/'gemma-request.private.json',req);data=json.load(urllib.request.urlopen(urllib.request.Request('http://127.0.0.1:8094/v1/chat/completions',data=json.dumps(req).encode(),headers={'Content-Type':'application/json'}),timeout=180));assert data['choices'][0]['message']['content'];save(O/'gemma-response.json',data);print(data['choices'][0]['message']['content'])
+def publish():
+ plan=read(O/'plan.json');refs=plan['baseRefs'];assert m.fresh()==refs;assert read(O/'local-visual-checks.json')['passed'];auto=read(O/'local-checks.json');assert not auto['errors']and len(auto['autostarts'])==29;assert read(O/'visual-acceptance.json')['accepted'];assert(O/'gemma-response.json').exists();owned=plan['owned']+['tools/clean-main-video-copy.py','tools/clean-main-video-extras.py','tools/release-clean-main-copy.py','tools/check-reviewed-video-scenes.cjs','tools/check-video-autostart.cjs','tools/check-final-showcases.cjs','tools/qa-clean-main-copy.py','tools/trim-friday-duplicates.py','tools/audit-friday-movies.py','tools/restore-verified-white-labels.py']+[p.relative_to(R).as_posix()for p in(R/'openspec/changes/clean-main-video-copy').rglob('*')if p.is_file()]+['outputs/main-video-copy-cleanup-2026-12-21/'+x for x in['plan.json','release.json','editorial-plan.json','local-visual-checks.json','local-checks.json','visual-acceptance.json','gemma-response.json','gemma-disposition.md','REPORT.md','local-final-smoke.json','technical-checks.json','theme-cancellation.json']];commit=m.create(refs['refs/heads/main'],owned,{},'Remove repetitive movie filler and AI-like captions from current main; preserve Friday showcase')
+ for path in['workspace-registry.json',P+'workspace-registry.json','team',P+'team','editor.js',P+'editor.js','media-controls.js',P+'media-controls.js','brand-system.css',P+'brand-system.css']:assert not m.m.git('diff',refs['refs/heads/main'],commit,'--',path),path
+ for pre in['',P]:assert set(m.m.git('diff','--name-only',refs['refs/heads/main'],commit,'--',pre+'workspaces').decode().splitlines())<={pre+'workspaces/friday-789/presentation-edits.json'}
+ for f in plan['films']:assert sha(O/f['file'])==f['sha256']
+ assert read(O/'local-final-smoke.json')['passed'];authorPaths=plan['fridayOwned']+[p for p in plan['owned']if p.endswith(('video-chapters-data.js','content/video-chapters.json','brand-system.css','index.html','client.html'))or p.startswith(('media/','outputs/eco-bunino-hugo/static/media/'))];author=m.create(refs[plan['fridayRef']],authorPaths,{},'Trim empty Friday movie recaps and retain shared current blocks7–9 and graphite labels')
+ assert m.fresh()==refs;m.m.git('push','--atomic','origin',commit+':refs/heads/main',author+':'+plan['fridayRef']);after=m.fresh();assert after['refs/heads/main']==commit and after[plan['fridayRef']]==author and all(after.get(k)==v for k,v in refs.items()if k not in['refs/heads/main',plan['fridayRef']]);save(O/'publication.json',{'main':commit,'friday':author,'before':refs,'after':after,'otherAuthorRefsUnchanged':True,'fridaySourcePreservedInHistory':plan['fridayBasePreserved']});m.m.git('update-ref','refs/heads/codex/clean-main-video-copy-2026-12-21',commit);print(commit,author)
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('mode',choices=['prepare','review','publish']);globals()[p.parse_args().mode]()

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Shop need infers only the services story",
+    "ok": true
+  },
+  {
+    "name": "Inferred story is reflected in the main needs form",
+    "ok": true
+  },
+  {
+    "name": "Shopping does not invent remote-work need",
+    "ok": true
+  },
+  {
+    "name": "Saving unrelated needs preserves the inferred story",
+    "ok": true
+  },
+  {
+    "name": "Explicit override wins over shop inference",
+    "ok": true
+  },
+  {
+    "name": "Explicit override survives reload",
+    "ok": true
+  },
+  {
+    "name": "Explicit empty overrides known topics after reload",
+    "ok": true
+  },
+  {
+    "name": "Entry still has authored copy",
+    "ok": true
+  }
+]

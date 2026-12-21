@@ -1,0 +1,5 @@
+{
+  "issue": "Exporter manifest accidentally catalogued its generated photo layer as the author original, after Object.assign. Original DOM export and rendered pixels were correct; fixed by retaining authorPhoto before assigning layer paths.",
+  "affected": 15,
+  "resolved": true
+}

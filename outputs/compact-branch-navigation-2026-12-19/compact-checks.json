@@ -1,0 +1,122 @@
+{
+  "checks": [
+    {
+      "name": "1711 navigation stays at most 40px",
+      "ok": true
+    },
+    {
+      "name": "1711 one row, no wrapped slide buttons",
+      "ok": true
+    },
+    {
+      "name": "1711 meaningful short labels replace chopped headings",
+      "ok": true
+    },
+    {
+      "name": "1711 full titles available for truncated labels",
+      "ok": true
+    },
+    {
+      "name": "1711 active slide automatically remains visible",
+      "ok": true
+    },
+    {
+      "name": "Compact navigation remains private",
+      "ok": true
+    },
+    {
+      "name": "1280 navigation stays at most 40px",
+      "ok": true
+    },
+    {
+      "name": "1280 one row, no wrapped slide buttons",
+      "ok": true
+    },
+    {
+      "name": "1280 meaningful short labels replace chopped headings",
+      "ok": true
+    },
+    {
+      "name": "1280 full titles available for truncated labels",
+      "ok": true
+    },
+    {
+      "name": "1280 active slide automatically remains visible",
+      "ok": true
+    },
+    {
+      "name": "900 navigation stays at most 40px",
+      "ok": true
+    },
+    {
+      "name": "900 one row, no wrapped slide buttons",
+      "ok": true
+    },
+    {
+      "name": "900 meaningful short labels replace chopped headings",
+      "ok": true
+    },
+    {
+      "name": "900 full titles available for truncated labels",
+      "ok": true
+    },
+    {
+      "name": "900 active slide automatically remains visible",
+      "ok": true
+    },
+    {
+      "name": "Long story exposes horizontal scroll controls",
+      "ok": true
+    },
+    {
+      "name": "Scroll control moves the long list",
+      "ok": true
+    },
+    {
+      "name": "Long list remains at most 40px",
+      "ok": true
+    },
+    {
+      "name": "right edge click reveals both adjacent slides",
+      "ok": true
+    },
+    {
+      "name": "left edge click reveals both adjacent slides",
+      "ok": true
+    },
+    {
+      "name": "Long-list final item automatically revealed",
+      "ok": true
+    },
+    {
+      "name": "At least 60 percent less height than previous release",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "measurements": [
+    {
+      "kind": "before",
+      "height": 149.984375
+    },
+    {
+      "kind": "after",
+      "width": 1711,
+      "height": 35
+    },
+    {
+      "kind": "after",
+      "width": 1280,
+      "height": 35
+    },
+    {
+      "kind": "after",
+      "width": 900,
+      "height": 35
+    }
+  ]
+}

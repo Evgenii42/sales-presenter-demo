@@ -1,0 +1,59 @@
+{
+  "checks": [
+    {
+      "name": "All records outside the exact stage5 update remain unchanged",
+      "ok": true
+    },
+    {
+      "name": "Other stage graphs remain unchanged",
+      "ok": true
+    },
+    {
+      "name": "Protected author document C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/workspaces/base.json",
+      "ok": true
+    },
+    {
+      "name": "Protected author document C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/workspaces/editor-1/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Protected author document C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/workspaces/editor-2/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Protected author document C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/workspaces/evgeniiz/base.json",
+      "ok": true
+    },
+    {
+      "name": "Protected author document C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/workspaces/evgeniiz/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Protected author document C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/workspaces/marial/base.json",
+      "ok": true
+    },
+    {
+      "name": "Protected author document C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/workspaces/marial/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Protected author document C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/workspaces/nikitas/base.json",
+      "ok": true
+    },
+    {
+      "name": "Protected author document C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/workspaces/nikitas/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Original media bytes E01.3",
+      "ok": true
+    },
+    {
+      "name": "Original media bytes E01.1",
+      "ok": true
+    }
+  ],
+  "errors": [
+    "page.evaluate: Error: Есть слайд, до которого нельзя дойти от начала этапа.\n    at Object.validate (http://127.0.0.1:1342/route-graph.js?v=0.35.4:46:51)\n    at Object.validateDoc (http://127.0.0.1:1342/editor-model.js?v=0.35.4:78:173)\n    at eval (eval at evaluate (:311:30), <anonymous>:1:44)\n    at UtilityScript.evaluate (<anonymous>:313:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "seconds": 24.3,
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "```json\n{\n  \"findings\": [\n    {\n      \"severity\": \"high\",\n      \"trigger\": \"sync() function: prop replacement\",\n      \"actual\": \"The code performs a full replacement of 'layers', 'captions', and 'positions' arrays from the source scene.\",\n      \"expected\": \"Layers and captions must preserve the target's stacking context and per-role CSS order to maintain visual integrity.\",\n      \"test\": \"Verify if target-specific layer ordering is overwritten by source-only arrays.\"\n    },\n    {\n      \"severity\": \"medium\",\n      \"trigger\": \"sync() function: object property loss\",\n      \"actual\": \"The entire 'objects' array is replaced from the source, discarding any non-client metadata attached to objects in the target.\",\n      \"expected\": \"Managerial fields/metadata within the 'objects' collection must be preserved, not overwritten by the source slice.\",\n      \"test\": \"Check if target-specific object properties exist after sync.\"\n    },\n    {\n      \"severity\": \"low\",\n      \"trigger\": \"apply() function: partial state\",\n      \"actual\": \"The script updates author branches sequentially; a failure mid-loop leaves the system in a partially synchronized state.\",\n      \"expected\": \"The operation should be atomic or provide a rollback mechanism to prevent inconsistent workspace states.\",\n      \"test\": \"Simulate network failure during the second branch update.\"\n    }\n  ],\n  \"limits\": []\n}\n```",
+          "reasoning_content": "First Model Reviewer Gemma.\nA Python script designed to synchronize a specific subset of client-side data (Maria's 17 frame records) from a source branch (`marial`) to four active copies (workspaces) and finally to `main`.\n\n        *   Source: Immutable Git SHA.\n        *   Scope: Specific scene IDs (`SCOPE`).\n        *   Operation: `read-only` plan, `PATCH` with `force: false` (non-destructive).\n        *   Content: Only client-side fields (`title`, `intro`, `context`, `slide-media-`, `evidence-...`).\n        *   Preservation: Managerial fields, navigation, subsequent sections, and layout must remain unchanged.\n        *   Editor Layers: Shared numeric layer map, SVG per object, captions same stacking context, per-role CSS order preservation.\n        *   Output: JSON with up to 4 findings, max 60 words per finding.\n\n    *   `SCOPE`: Defines which scenes are being synced.\n    *   `client_field(key)`: Identifies which fields are \"client-side\" (allowed to be overwritten).\n    *   `sync(source, target)`:\n        *   Deep copies target.\n        *   Iterates through source scenes.\n        *   If `scene_id` in `SCOPE`:\n            *   Keeps non-client fields from the *target* (managerial/navigation).\n            *   Updates client fields from the *source*.\n            *   Overwrites `objects`, `images`, `captions`, `positions`, `layers` entirely from the source.\n        *   If `scene_id` not in `SCOPE`:\n            *   Asserts `old == now` (no changes allowed).\n        *   Asserts `layout` remains unchanged.\n    *   `plan()`:\n        *   Reads registry.\n        *   Identifies `marial` as source.\n        *   Performs `sync` on all copies.\n        *   Checks for media UUID collisions.\n        *   Generates a plan.\n    *   `apply(data)`:\n        *   Preflight checks (stale heads, media collisions).\n        *   Commits to author branches (non-force).\n        *   Commits to `main` (final step).\n\n    *   *Defect 1: Data Loss in `sync` function (Layers/Positions/Captions).*\n        *   The code does: `for prop in ['objects','images','captions','positions','layers']: if prop in scene: record[prop]=copy.deepcopy(scene[prop])`.\n        *   The user requirement says: \"shared numeric layer map, SVG per object, captions same stacking context, per-role CSS per-role CSS не должен менять порядок.\"\n        *   *Problem:* The `sync` function *overwrites* the entire `layers` and `captions` arrays from the source. If the target branch had specific layer ordering or stacking context adjustments (e.g., for accessibility or role-based CSS), they are wiped out and replaced by the source's version. This violates the \"captions same stacking context\" and \"per-role CSS\" requirement if the source doesn't match the target's structural order.\n\n    *   *Defect 2: Scope/Integrity (Non-client fields in `objects`).*\n        *   The `sync` function preserves non-client fields in the `fields` dictionary.\n        *   However, it *replaces* the entire `objects` list.\n        *   If an object inside `objects` contains metadata that is *not* in `client_field` (e.g., a manager-only property attached to an object), it is lost because the whole `objects` array is replaced by `scene['objects']`.\n        *   *Wait*, the requirement says \"сохранив менеджерские поля/навигацию/последующие разделы/код\". If \"managerial fields\" are inside the `objects` array (common in complex JSON schemas), they are lost.\n\n    *   *Defect 3: Race Condition / Stale Plan.*\n        *   The `apply` function checks `head(w['ref']) != w['sha']`. This is good.\n        *   However, the `commit` function uses `api('PATCH', ... 'force': False)`. This is safe.\n        *   But, the `apply` function performs multiple commits in a loop. If the script fails halfway through (e.g., network error on the 3rd branch), the first two branches are updated, but the `main` branch is not. The `receipt` is written, but the"
+        }
+      }
+    ],
+    "created": 1796817400,
+    "model": "gemma4-local-review",
+    "system_fingerprint": "b12849-84250b88e",
+    "object": "chat.completion",
+    "usage": {
+      "completion_tokens": 1353,
+      "prompt_tokens": 3053,
+      "total_tokens": 4406,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "id": "chatcmpl-FbayzEWQnajtmMo7Kx0ynnX4Hhksba3W",
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 3053,
+      "prompt_ms": 1380.026,
+      "prompt_per_token_ms": 0.45202292826727813,
+      "prompt_per_second": 2212.2771599955363,
+      "predicted_n": 1353,
+      "predicted_ms": 17151.7,
+      "predicted_per_token_ms": 12.686168639053255,
+      "predicted_per_second": 78.82600558545217
+    }
+  }
+}

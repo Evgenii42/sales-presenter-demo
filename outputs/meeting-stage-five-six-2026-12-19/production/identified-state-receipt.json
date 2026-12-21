@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "p=resolve.GetProjectManager().GetCurrentProject();result={'project':p.GetName(),'rendering':p.IsRenderingInProgress()}",
+          "timeout": 10
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"project\": \"Samolet Daily Life 2026-12-19\", \"rendering\": false}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "facts": [
+    {
+      "fact": "Школа825мест;3школы1850мест;планы2027/2029",
+      "scene": "E01.1",
+      "sourceChapters": [
+        1,
+        12
+      ],
+      "newChapters": [
+        1,
+        12
+      ],
+      "proof": "source intervals retained exactly under re-encoding"
+    },
+    {
+      "fact": "3открытыхсада;4сада800мест;план4го2029",
+      "scene": "E01.3",
+      "sourceChapters": [
+        6,
+        8
+      ],
+      "newChapters": [
+        6,
+        8
+      ],
+      "proof": "source intervals retained"
+    },
+    {
+      "fact": "Около2,2кмв однусторону, короткийразворотвозможен",
+      "scene": "E02.1",
+      "sourceChapters": [
+        4
+      ],
+      "newChapters": [
+        4
+      ],
+      "proof": "recomposed neutral caption"
+    },
+    {
+      "fact": "XFITКуприна38к1;тренажеры/веса/растяжка;массовыйлед/прокат/расписаниеАрены",
+      "scene": "E02.3",
+      "sourceChapters": [
+        4,
+        5
+      ],
+      "newChapters": [
+        4,
+        5
+      ],
+      "proof": "neutralcardandoriginalarena source"
+    },
+    {
+      "fact": "XFITКуприна38к1 иСамолетАрена",
+      "scene": "S62.1",
+      "sourceChapters": [
+        5,
+        6
+      ],
+      "newChapters": [
+        5,
+        6
+      ],
+      "proof": "neutral cards replace drawn illustrations, no attraction removed"
+    },
+    {
+      "fact": "Фитаревская27с1 — отдельноеучреждениеотММКЦСосенскийСтан8с1к5",
+      "scene": "E04.2",
+      "sourceChapters": [
+        2,
+        3
+      ],
+      "newChapters": [
+        2,
+        3
+      ],
+      "proof": "both original clinic address scenes preserved"
+    },
+    {
+      "fact": "17/29мин отдействующейНовомосковской, неотквартиры;45→25 прогноз для зоныСосенок",
+      "scene": "T01.3",
+      "sourceChapters": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "newChapters": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "proof": "map scenes retained, forecast re-captioned with scope"
+    },
+    {
+      "fact": "FrenchBakeryКуприна40к1",
+      "scene": "E03.1",
+      "sourceChapters": [
+        2
+      ],
+      "newChapters": [
+        2
+      ],
+      "proof": "new plaincaption retains name/address"
+    },
+    {
+      "fact": "Будущиемаршруты/проектныесвязи, отдельныйпутьотТроицкадопарка",
+      "scene": "T02.6",
+      "sourceChapters": [
+        9
+      ],
+      "newChapters": [
+        9
+      ],
+      "proof": "neutral caption explicitly differentiates current/future"
+    },
+    {
+      "fact": "Строительнаяанимациякаркас/стена/утепление/окно",
+      "scene": "B07C",
+      "sourceChapters": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "newChapters": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "proof": "full original functional animation with compact topical badge, no diagram cropped"
+    }
+  ],
+  "allPerChapterMappings": "See release.json films[].factLedger",
+  "notes": "Historicalminutesnotguaranteesfromeveryapartment; oldsourcefilesretained; noTTS/audioinvented"
+}

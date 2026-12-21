@@ -1,0 +1,173 @@
+{
+  "decodeFrames": 1000,
+  "authorFramesCompared": 600,
+  "baselineSha256": "42652bed5026c83ac765dcbc6be1b9b2a8850cd50a2ec5d7eb714f0ba1449b7e",
+  "sha256": "47d9b76cf7f3ad14a2a58c630bfc0d93b8e91db4c219a4c866b204e495fc09e2",
+  "comparisonResolution": [
+    480,
+    270
+  ],
+  "segments": [
+    {
+      "startFrame": 0,
+      "count": 75,
+      "authorPhoto": false,
+      "worstFrameMeanAbsoluteLumaDifference": 0.323
+    },
+    {
+      "startFrame": 75,
+      "count": 200,
+      "authorPhoto": true,
+      "worstFrameMeanAbsoluteLumaDifference": 0.665
+    },
+    {
+      "startFrame": 275,
+      "count": 200,
+      "authorPhoto": true,
+      "worstFrameMeanAbsoluteLumaDifference": 0.771
+    },
+    {
+      "startFrame": 550,
+      "count": 200,
+      "authorPhoto": true,
+      "worstFrameMeanAbsoluteLumaDifference": 0.723
+    }
+  ],
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "vp9",
+        "codec_long_name": "Google VP9",
+        "profile": "Profile 0",
+        "codec_type": "video",
+        "codec_tag_string": "[0][0][0][0]",
+        "codec_tag": "0x0000",
+        "mime_codec_string": "vp09.00.40.08",
+        "width": 1920,
+        "height": 1080,
+        "coded_width": 1920,
+        "coded_height": 1080,
+        "has_b_frames": 0,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "r_frame_rate": "25/1",
+        "avg_frame_rate": "25/1",
+        "time_base": "1/1000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "nb_read_frames": "1000",
+        "disposition": {
+          "default": 0,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "ENCODER": "Lavc63.24.100 libvpx-vp9",
+          "DURATION": "00:00:40.000000000"
+        }
+      }
+    ],
+    "chapters": [
+      {
+        "id": 1,
+        "time_base": "1/1000000000",
+        "start": 0,
+        "start_time": "0.000000",
+        "end": 3000000000,
+        "end_time": "3.000000",
+        "tags": {
+          "title": "Плечи затекли. Выйду размяться."
+        }
+      },
+      {
+        "id": 2,
+        "time_base": "1/1000000000",
+        "start": 3000000000,
+        "start_time": "3.000000",
+        "end": 11000000000,
+        "end_time": "11.000000",
+        "tags": {
+          "title": "Начать с короткой силовой разминки"
+        }
+      },
+      {
+        "id": 3,
+        "time_base": "1/1000000000",
+        "start": 11000000000,
+        "start_time": "11.000000",
+        "end": 19000000000,
+        "end_time": "19.000000",
+        "tags": {
+          "title": "Выделить время для спокойной практики"
+        }
+      },
+      {
+        "id": 4,
+        "time_base": "1/1000000000",
+        "start": 19000000000,
+        "start_time": "19.000000",
+        "end": 22000000000,
+        "end_time": "22.000000",
+        "tags": {
+          "title": "Мы во дворе. Сыграем?"
+        }
+      },
+      {
+        "id": 5,
+        "time_base": "1/1000000000",
+        "start": 22000000000,
+        "start_time": "22.000000",
+        "end": 30000000000,
+        "end_time": "30.000000",
+        "tags": {
+          "title": "Собраться на игру с друзьями или семьей"
+        }
+      },
+      {
+        "id": 6,
+        "time_base": "1/1000000000",
+        "start": 30000000000,
+        "start_time": "30.000000",
+        "end": 35000000000,
+        "end_time": "35.000000",
+        "tags": {
+          "title": "Будний вечер в XFIT Point"
+        }
+      },
+      {
+        "id": 7,
+        "time_base": "1/1000000000",
+        "start": 35000000000,
+        "start_time": "35.000000",
+        "end": 40000000000,
+        "end_time": "40.000000",
+        "tags": {
+          "title": "Выходной на льду"
+        }
+      }
+    ]
+  }
+}

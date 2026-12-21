@@ -1,0 +1,5 @@
+- [x] Review the plan with local Gemma first.
+- [x] Preserve the original project and render the changed caption in a new project.
+- [x] Decode all 550 frames and inspect native samples.
+- [x] Verify scope and real manager/client playback, including slow rates.
+- [x] Publish the scoped document update and verify Pages.

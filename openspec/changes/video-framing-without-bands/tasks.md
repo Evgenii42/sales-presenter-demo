@@ -1,0 +1,5 @@
+- [x] Diagnose actual public geometry and decoded movie edges.
+- [x] First local Gemma review and disposition.
+- [x] Verify both windows, legacy ratio, captions and unchanged photos locally.
+- [ ] Publish shared CSS without author/content changes.
+- [ ] Check actual public CSS and video geometry.

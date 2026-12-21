@@ -1,0 +1,619 @@
+{
+  "actualPublicNetwork": true,
+  "commit": "11314b434ebbf4be9e13220fa1359bc8d0370145",
+  "attempts": [
+    {
+      "attempt": 1,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 4,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 5,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 6,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 7,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 8,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 9,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 10,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 11,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 12,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 13,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 14,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "61f79ad92bfbfed87b8db85026d0584c34fcaa9f2fbf1d9f3ba3f6dcd4fdb092",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "c0f8d82eb33c710831d93be87cfc0084848b45138d9cf4e8a279f5d3f9b21046",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "ok": false,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 15,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": false,
+          "actualSha256": "3bd0acf82f0f2877e3dd8ef34094b5cf993f2ddb635cf7f709bffa16b5d25b06",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "027e67964a82a08618f04f9a3cee92075a66e93bc2cf467a81e6879f861e9634",
+          "expectedSha256": "027e67964a82a08618f04f9a3cee92075a66e93bc2cf467a81e6879f861e9634"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    },
+    {
+      "attempt": 16,
+      "checks": [
+        {
+          "name": "index.html",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668",
+          "expectedSha256": "ef41b0e3077d5211f328a367f66be9b65e2e27f2244c987522f223ce38607668"
+        },
+        {
+          "name": "client.html",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756",
+          "expectedSha256": "8764500b642279f2266732d6a484a3166ae056b89bd2fa245f3d4d0ac43af756"
+        },
+        {
+          "name": "brand-system.css",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e",
+          "expectedSha256": "3357a5c1c251d5d89e2818197d757924d6f79dda772b267462d38d1dbca6e68e"
+        },
+        {
+          "name": "manager-panels.js",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "027e67964a82a08618f04f9a3cee92075a66e93bc2cf467a81e6879f861e9634",
+          "expectedSha256": "027e67964a82a08618f04f9a3cee92075a66e93bc2cf467a81e6879f861e9634"
+        },
+        {
+          "name": "presentation-edits.json",
+          "status": 200,
+          "ok": true,
+          "actualSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6",
+          "expectedSha256": "27f635f4e667d2996ec6a9dd8dd6fb3bb352d9497445cb7183289bc34a8da4b6"
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

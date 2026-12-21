@@ -1,0 +1,51 @@
+{
+  "live": false,
+  "flowOnly": true,
+  "checks": [
+    {
+      "name": "Four authored priorities",
+      "ok": true
+    },
+    {
+      "name": "Prior confirmed topics select all four correct priorities",
+      "ok": true
+    },
+    {
+      "name": "Topics remain in the main needs form",
+      "ok": true
+    },
+    {
+      "name": "Inferred priorities persist across reload",
+      "ok": true
+    },
+    {
+      "name": "Explicit clear suppresses inference",
+      "ok": true
+    },
+    {
+      "name": "Explicit clear survives reload",
+      "ok": true
+    },
+    {
+      "name": "Selected stories are recorded in the main needs dialog",
+      "ok": true
+    },
+    {
+      "name": "Manual multiple selection survives reload",
+      "ok": true
+    },
+    {
+      "name": "Graph contains all introductions and completed custom slides",
+      "ok": true
+    },
+    {
+      "name": "Client has no private sales controls",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

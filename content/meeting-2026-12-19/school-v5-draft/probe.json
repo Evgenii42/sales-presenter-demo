@@ -1,0 +1,234 @@
+{
+  "streams": [
+    {
+      "index": 0,
+      "codec_name": "vp9",
+      "codec_long_name": "Google VP9",
+      "profile": "Profile 0",
+      "codec_type": "video",
+      "codec_tag_string": "[0][0][0][0]",
+      "codec_tag": "0x0000",
+      "mime_codec_string": "vp09.00.40.08",
+      "width": 1920,
+      "height": 1080,
+      "coded_width": 1920,
+      "coded_height": 1080,
+      "has_b_frames": 0,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "16:9",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "chroma_location": "left",
+      "field_order": "progressive",
+      "refs": 1,
+      "r_frame_rate": "25/1",
+      "avg_frame_rate": "25/1",
+      "time_base": "1/1000",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "nb_read_frames": "853",
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "ENCODER": "Lavc63.24.100 libvpx-vp9",
+        "HANDLER_NAME": "VideoHandler",
+        "TIMECODE": "00:00:00:00",
+        "DURATION": "00:00:34.120000000"
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "time_base": "1/1000000000",
+      "start": 0,
+      "start_time": "0.000000",
+      "end": 1960000000,
+      "end_time": "1.960000",
+      "tags": {
+        "title": "Тим замечает принтер"
+      }
+    },
+    {
+      "id": 2,
+      "time_base": "1/1000000000",
+      "start": 1960000000,
+      "start_time": "1.960000",
+      "end": 4240000000,
+      "end_time": "4.240000",
+      "tags": {
+        "title": "Школа на 825 мест уже открыта"
+      }
+    },
+    {
+      "id": 3,
+      "time_base": "1/1000000000",
+      "start": 4240000000,
+      "start_time": "4.240000",
+      "end": 6680000000,
+      "end_time": "6.680000",
+      "tags": {
+        "title": "Кабинет 3D-моделирования"
+      }
+    },
+    {
+      "id": 4,
+      "time_base": "1/1000000000",
+      "start": 6680000000,
+      "start_time": "6.680000",
+      "end": 8920000000,
+      "end_time": "8.920000",
+      "tags": {
+        "title": "Идея робота-фонарщика"
+      }
+    },
+    {
+      "id": 5,
+      "time_base": "1/1000000000",
+      "start": 8920000000,
+      "start_time": "8.920000",
+      "end": 11200000000,
+      "end_time": "11.200000",
+      "tags": {
+        "title": "Медицинская лаборатория"
+      }
+    },
+    {
+      "id": 6,
+      "time_base": "1/1000000000",
+      "start": 11200000000,
+      "start_time": "11.200000",
+      "end": 13000000000,
+      "end_time": "13.000000",
+      "tags": {
+        "title": "ИТ-полигон и робокласс"
+      }
+    },
+    {
+      "id": 7,
+      "time_base": "1/1000000000",
+      "start": 13000000000,
+      "start_time": "13.000000",
+      "end": 15080000000,
+      "end_time": "15.080000",
+      "tags": {
+        "title": "У робота отлетело колесо"
+      }
+    },
+    {
+      "id": 8,
+      "time_base": "1/1000000000",
+      "start": 15080000000,
+      "start_time": "15.080000",
+      "end": 17320000000,
+      "end_time": "17.320000",
+      "tags": {
+        "title": "Ребята закрепляют колесо"
+      }
+    },
+    {
+      "id": 9,
+      "time_base": "1/1000000000",
+      "start": 17320000000,
+      "start_time": "17.320000",
+      "end": 19400000000,
+      "end_time": "19.400000",
+      "tags": {
+        "title": "Концертный зал и репетиция"
+      }
+    },
+    {
+      "id": 10,
+      "time_base": "1/1000000000",
+      "start": 19400000000,
+      "start_time": "19.400000",
+      "end": 21320000000,
+      "end_time": "21.320000",
+      "tags": {
+        "title": "Успел к реплике!"
+      }
+    },
+    {
+      "id": 11,
+      "time_base": "1/1000000000",
+      "start": 21320000000,
+      "start_time": "21.320000",
+      "end": 23520000000,
+      "end_time": "23.520000",
+      "tags": {
+        "title": "Со сцены — в блокнот Тима"
+      }
+    },
+    {
+      "id": 12,
+      "time_base": "1/1000000000",
+      "start": 23520000000,
+      "start_time": "23.520000",
+      "end": 25160000000,
+      "end_time": "25.160000",
+      "tags": {
+        "title": "Тим показывает маме рисунок"
+      }
+    },
+    {
+      "id": 13,
+      "time_base": "1/1000000000",
+      "start": 25160000000,
+      "start_time": "25.160000",
+      "end": 30680000000,
+      "end_time": "30.680000",
+      "tags": {
+        "title": "3 школы на 1 850 мест. Одна открыта, сдача ещё двух в 2027 и 2029 годах"
+      }
+    },
+    {
+      "id": 14,
+      "time_base": "1/1000000000",
+      "start": 30680000000,
+      "start_time": "30.680000",
+      "end": 34120000000,
+      "end_time": "34.120000",
+      "tags": {
+        "title": "Давай узнаем, как тебе попасть в робокласс"
+      }
+    }
+  ],
+  "format": {
+    "filename": "outputs\\children\\school-v5\\school.webm",
+    "nb_streams": 1,
+    "nb_programs": 0,
+    "nb_stream_groups": 0,
+    "format_name": "matroska,webm",
+    "format_long_name": "Matroska / WebM",
+    "start_time": "0.000000",
+    "duration": "34.120000",
+    "size": "11788067",
+    "bit_rate": "2763907",
+    "probe_score": 100,
+    "tags": {
+      "ENCODER": "Lavf63.16.100"
+    }
+  }
+}

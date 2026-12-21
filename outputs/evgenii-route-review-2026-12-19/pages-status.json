@@ -1,0 +1,48 @@
+{
+  "pages": {
+    "status": "building",
+    "commit": null,
+    "build_type": "legacy",
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "html_url": "https://evgenii42.github.io/sales-presenter-demo/",
+    "error": null,
+    "updated_at": null
+  },
+  "pages/builds/latest": {
+    "status": "building",
+    "commit": "1c327c3f23392076121e6a92a78e40b419714f7a",
+    "build_type": null,
+    "source": null,
+    "html_url": null,
+    "error": {
+      "message": null
+    },
+    "updated_at": "2026-12-18T23:45:11Z"
+  },
+  "actions/runs?per_page=3": [
+    {
+      "name": "pages build and deployment",
+      "head_sha": "1c327c3f23392076121e6a92a78e40b419714f7a",
+      "status": "queued",
+      "conclusion": null,
+      "html_url": "https://github.com/Evgenii42/sales-presenter-demo/actions/runs/50412752108"
+    },
+    {
+      "name": "pages build and deployment",
+      "head_sha": "5a7ca2f7c93b5895f1c8a22450db98d80cd09207",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/Evgenii42/sales-presenter-demo/actions/runs/50403151549"
+    },
+    {
+      "name": "pages build and deployment",
+      "head_sha": "cb4a47bb158437c6383efdb81adecb2f7c8136a6",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/Evgenii42/sales-presenter-demo/actions/runs/50402524192"
+    }
+  ]
+}

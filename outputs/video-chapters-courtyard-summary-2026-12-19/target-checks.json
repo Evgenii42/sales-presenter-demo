@@ -1,0 +1,32 @@
+{
+  "checks": [
+    {
+      "name": "First target has its six source chapters",
+      "ok": true
+    },
+    {
+      "name": "Second target uses its own three chapter labels",
+      "ok": true
+    },
+    {
+      "name": "Chapter changes only the selected target",
+      "ok": true
+    },
+    {
+      "name": "Replaced same-source node has live chapter handlers",
+      "ok": true
+    },
+    {
+      "name": "New uploaded film has editable start fallback",
+      "ok": true
+    },
+    {
+      "name": "Explicit empty target override hides its chapters",
+      "ok": true
+    },
+    {
+      "name": "Removing media clears chapter controls",
+      "ok": true
+    }
+  ]
+}

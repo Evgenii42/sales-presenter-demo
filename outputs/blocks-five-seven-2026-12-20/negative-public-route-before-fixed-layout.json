@@ -1,0 +1,107 @@
+{
+  "checks": [
+    {
+      "name": "Infrastructure choice stays 1",
+      "ok": true
+    },
+    {
+      "name": "Infrastructure choice stays 2",
+      "ok": true
+    },
+    {
+      "name": "Children and sport retain existing introduction without other two paths",
+      "ok": true
+    },
+    {
+      "name": "Environment choice stays 1",
+      "ok": true
+    },
+    {
+      "name": "Environment choice stays 2",
+      "ok": true
+    },
+    {
+      "name": "Environment choice stays 3",
+      "ok": true
+    },
+    {
+      "name": "Environment choice stays 4",
+      "ok": true
+    },
+    {
+      "name": "All four environment films followed once",
+      "ok": true
+    },
+    {
+      "name": "Architecture starts after shared conclusion",
+      "ok": true
+    },
+    {
+      "name": "Back and Next preserve the common conclusion",
+      "ok": true
+    },
+    {
+      "name": "No architecture branch choice on B07",
+      "ok": true
+    },
+    {
+      "name": "No architecture branch choice on B07C",
+      "ok": true
+    },
+    {
+      "name": "No architecture branch choice on S76.2",
+      "ok": true
+    },
+    {
+      "name": "No architecture branch choice on S73.1",
+      "ok": true
+    },
+    {
+      "name": "No architecture branch choice on S74.1",
+      "ok": true
+    },
+    {
+      "name": "No architecture branch choice on S71.1",
+      "ok": true
+    },
+    {
+      "name": "No architecture branch choice on S72.1",
+      "ok": true
+    },
+    {
+      "name": "No architecture branch choice on S75.1",
+      "ok": true
+    },
+    {
+      "name": "Eight architecture screens remain sequential before U08",
+      "ok": true
+    },
+    {
+      "name": "S76.2 original static companion retained",
+      "ok": true
+    },
+    {
+      "name": "S74.1 original static companion retained",
+      "ok": true
+    },
+    {
+      "name": "S72.1 original static companion retained",
+      "ok": true
+    },
+    {
+      "name": "S75.1 original static companion retained",
+      "ok": true
+    },
+    {
+      "name": "Source captions survive default-image replacement",
+      "ok": true
+    },
+    {
+      "name": "Inherited movie and captions fit entire frame manager",
+      "ok": false
+    }
+  ],
+  "errors": [
+    "Error: Inherited movie and captions fit entire frame manager\n    at check (C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\tools\\check-final-narrative-route.cjs:3:397)\n    at C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\tools\\check-final-narrative-route.cjs:17:55"
+  ]
+}

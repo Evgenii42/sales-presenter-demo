@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "pm=resolve.GetProjectManager()\np=pm.GetCurrentProject()\nassert p.GetName()=='Samolet Routes additions 2026-12-18' and not p.IsRenderingInProgress()\nassert p.GetTimelineCount()==3\nlines=[p.GetTimelineByIndex(i) for i in range(1,4)]\nassert set(x.GetName() for x in lines)=={'01 City destinations','02 Future extension','03 Metro alternative'}\nfor line in lines:\n    for i in range(1,line.GetTrackCount('video')+1):\n        for item in line.GetItemListInTrack('video',i):\n            path=item.GetMediaPoolItem().GetClipProperty('File Path').replace('\\\\','/')\n            assert '/route-additions/layers/' in path,path\nassert pm.ExportProject(p.GetName(),'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/route-video-production-2026-12-18/draft-native-project.drp')\nassert p.GetMediaPool().DeleteTimelines(lines)\nassert pm.SaveProject()\nresult={'archivedNewDraftTimelines':3,'previouslySuppliedVideosNotImported':True}\n",
+          "timeout": 20
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"archivedNewDraftTimelines\": 3, \"previouslySuppliedVideosNotImported\": true}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,649 @@
+{
+  "checks": [
+    {
+      "name": "Served brand stylesheet exactly matches canonical source",
+      "ok": true
+    },
+    {
+      "name": "Official CoFo Regular font exact SHA",
+      "ok": true
+    },
+    {
+      "name": "Official CoFo Medium font exact SHA",
+      "ok": true
+    },
+    {
+      "name": "Manager brand stylesheet is linked last without injection",
+      "ok": true
+    },
+    {
+      "name": "Manager true 400/500 CoFo faces loaded",
+      "ok": true
+    },
+    {
+      "name": "Client brand stylesheet is linked last without injection",
+      "ok": true
+    },
+    {
+      "name": "Client true 400/500 CoFo faces loaded",
+      "ok": true
+    },
+    {
+      "name": "P01/0 original fixed canvas and brand heading",
+      "ok": true
+    },
+    {
+      "name": "P01/1 original fixed canvas and brand heading",
+      "ok": true
+    },
+    {
+      "name": "P02/0 original fixed canvas and brand heading",
+      "ok": true
+    },
+    {
+      "name": "P02/1 original fixed canvas and brand heading",
+      "ok": true
+    },
+    {
+      "name": "U01/0 original fixed canvas and brand heading",
+      "ok": true
+    },
+    {
+      "name": "U01/1 original fixed canvas and brand heading",
+      "ok": true
+    },
+    {
+      "name": "U05/0 original fixed canvas and brand heading",
+      "ok": true
+    },
+    {
+      "name": "U05/1 original fixed canvas and brand heading",
+      "ok": true
+    },
+    {
+      "name": "Manager empty budget remains explicitly unknown",
+      "ok": true
+    },
+    {
+      "name": "Client empty budget remains explicitly unknown",
+      "ok": true
+    },
+    {
+      "name": "Needs save stays on the source route slide",
+      "ok": true
+    },
+    {
+      "name": "Stage nine starts with one recap movie",
+      "ok": true
+    },
+    {
+      "name": "Explicit Next leads to concluding slide in both windows",
+      "ok": true
+    },
+    {
+      "name": "All four archived plans decode",
+      "ok": true
+    },
+    {
+      "name": "manager budget/rooms/area/payment/family preserved",
+      "ok": true
+    },
+    {
+      "name": "manager missing move timing is explicit",
+      "ok": true
+    },
+    {
+      "name": "manager private text excluded",
+      "ok": true
+    },
+    {
+      "name": "client budget/rooms/area/payment/family preserved",
+      "ok": true
+    },
+    {
+      "name": "client missing move timing is explicit",
+      "ok": true
+    },
+    {
+      "name": "client private text excluded",
+      "ok": true
+    },
+    {
+      "name": "Only manager has edit needs action",
+      "ok": true
+    },
+    {
+      "name": "Cancel retains old budget",
+      "ok": true
+    },
+    {
+      "name": "Save updates both windows without navigation",
+      "ok": true
+    },
+    {
+      "name": "Catalog carries only room count and budget",
+      "ok": true
+    },
+    {
+      "name": "Investment choice 2 stays on entry",
+      "ok": true
+    },
+    {
+      "name": "Investment choice 3 stays on entry",
+      "ok": true
+    },
+    {
+      "name": "Multiple investment stories proceed sequentially to S82.1",
+      "ok": true
+    },
+    {
+      "name": "Multiple investment stories proceed sequentially to S83.1",
+      "ok": true
+    },
+    {
+      "name": "Multiple investment stories proceed sequentially to C-1457d240-17db-4c24-9f62-4adbb125f71e",
+      "ok": true
+    },
+    {
+      "name": "Both investment goals appear in final needs",
+      "ok": true
+    },
+    {
+      "name": "E01.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "E01.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "E01.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "E01.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "E01.3 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "E01.3 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "E01.3 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "E01.3 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "E01.4 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "E01.4 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "E01.4 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "E01.4 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "E02.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "E02.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "E02.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "E02.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "E02.3 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "E02.3 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "E02.3 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "E02.3 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "E03.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "E03.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "E03.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "E03.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "E03.2 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "E03.2 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "E03.2 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "E03.2 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "E04.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "E04.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "E04.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "E04.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "E04.2 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "E04.2 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "E04.2 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "E04.2 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "S61.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "S61.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "S61.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "S61.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "S62.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "S62.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "S62.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "S62.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "S63.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "S63.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "S63.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "S63.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "T01.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "T01.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T01.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "T01.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "T01.2 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "T01.2 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T01.2 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "T01.2 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "T01.3 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "T01.3 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T01.3 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "T01.3 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "T02.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T02.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "T02.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "T02.2 remains hidden",
+      "ok": true
+    },
+    {
+      "name": "T02.2 archived movie plays",
+      "ok": true
+    },
+    {
+      "name": "T02.3 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.3 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T02.3 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "T02.3 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "T02.4 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.4 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T02.4 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "T02.4 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "T02.5 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.5 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T02.5 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "T02.5 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "T02.6 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.6 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T02.6 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "T02.6 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "U05 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "U05 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "U05 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "U05 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "U07R new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "U07R exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "U07R chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "U07R client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "B07 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "B07 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "B07 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "B07 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "B07C new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "B07C exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "B07C chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "B07C client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "S73.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "S73.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "S73.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "S73.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "S71.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "S71.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "S71.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "S71.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "S64.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "S64.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "S64.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "S64.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "C-1457d240-17db-4c24-9f62-4adbb125f71e new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "C-1457d240-17db-4c24-9f62-4adbb125f71e exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "C-1457d240-17db-4c24-9f62-4adbb125f71e chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "C-1457d240-17db-4c24-9f62-4adbb125f71e client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "S83.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "S83.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "S83.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "S83.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "S82.1 new source and duration in both windows",
+      "ok": true
+    },
+    {
+      "name": "S82.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "S82.1 chapter controls actual client video",
+      "ok": true
+    },
+    {
+      "name": "S82.1 client controls absent, complete intrinsic frame",
+      "ok": true
+    },
+    {
+      "name": "Evgenii experimental selector remains available",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

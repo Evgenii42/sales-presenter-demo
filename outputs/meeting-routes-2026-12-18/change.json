@@ -1,0 +1,102 @@
+{
+  "sources": {
+    "final": {
+      "sha": "02740eda42d736faadccf2d091d4549cd7da3da5",
+      "path": "presentation-edits.json"
+    },
+    "nikitas": {
+      "sha": "c39313ba0158ef9e648b6260ef780bbe488f4093",
+      "path": "workspaces/nikitas/presentation-edits.json"
+    },
+    "marial": {
+      "sha": "e13d62ac9d650c24b86f379e0f90235c6a3aba46",
+      "path": "workspaces/marial/presentation-edits.json"
+    }
+  },
+  "media": [
+    {
+      "scene": "U05",
+      "source": "content/meeting-2026-12-16/sources/01 Обзор маршрутов.webm",
+      "src": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+      "sha256": "520a4f9370e2efbec27440d914fc26b2ac3e3d419147d762a2a259d0d044a7cd",
+      "bytes": 14407049,
+      "duration": 11
+    },
+    {
+      "scene": "T01.1",
+      "source": "content/meeting-2026-12-16/sources/02 Общественный транспорт.webm",
+      "src": "media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+      "sha256": "74a1b31ff22dc17f527cca3603f26afc90fc0fc210b95dd84edb5b996d38badb",
+      "bytes": 5815492,
+      "duration": 14
+    },
+    {
+      "scene": "T02.1",
+      "source": "content/meeting-2026-12-16/sources/03 Личный транспорт.webm",
+      "src": "media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+      "sha256": "6c48139aea82ffa8bd146a07acea67188beca6e0462484ac3e87194d2dde6df6",
+      "bytes": 7148863,
+      "duration": 13
+    },
+    {
+      "scene": "T02.2",
+      "source": "content/meeting-2026-12-16/sources/03 Личный транспорт.webm",
+      "sourceTimestamp": 12,
+      "src": "media/editor/af1befc8-3570-5fcd-9582-55c12e5c98d7.webp",
+      "sha256": "81f63e52c35549e14dfa9c9ad8b072b52a5991b580450d311cfff897a85d0e86"
+    }
+  ],
+  "changedKeys": [
+    "$screen:U05",
+    "$slide:C-22011da3-ab2e-403f-b854-d548a013ab38",
+    "[\"eko-bunino\",\"C-183f44b0-a1ad-4bcd-b049-608e721403da\",\"brand\",\"\",0,\"media/editor/93ba7437-27c1-538e-9538-c283717bc7f6.webp\"]",
+    "[\"eko-bunino\",\"C-183f44b0-a1ad-4bcd-b049-608e721403da\",\"brand\",\"\",1,\"media/editor/93ba7437-27c1-538e-9538-c283717bc7f6.webp\"]",
+    "[\"eko-bunino\",\"C-183f44b0-a1ad-4bcd-b049-608e721403da\",\"brand\",\"\",2,\"media/editor/93ba7437-27c1-538e-9538-c283717bc7f6.webp\"]",
+    "[\"eko-bunino\",\"C-183f44b0-a1ad-4bcd-b049-608e721403da\",\"brand\",\"\",3,\"media/editor/93ba7437-27c1-538e-9538-c283717bc7f6.webp\"]",
+    "[\"eko-bunino\",\"C-183f44b0-a1ad-4bcd-b049-608e721403da\",\"brand\",\"\",4,\"media/editor/93ba7437-27c1-538e-9538-c283717bc7f6.webp\"]",
+    "[\"eko-bunino\",\"C-22011da3-ab2e-403f-b854-d548a013ab38\",\"brand\",\"\",0,\"media/editor/ea09b149-41b9-59f2-93a1-adf0fb4366b6.webp\"]",
+    "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]",
+    "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+    "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]",
+    "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+    "[\"eko-bunino\",\"T02.2\",\"brand\",\"\",0,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+    "[\"eko-bunino\",\"T02.3\",\"brand\",\"\",0,\"media/routes-city.webp\"]",
+    "[\"eko-bunino\",\"T02.4\",\"brand\",\"\",0,\"media/brand/photo-d14cbcb0c8ef556a6d8a.webp\"]",
+    "[\"eko-bunino\",\"T02.5\",\"brand\",\"\",0,\"media/brand/photo-9ad1267ecd18a400ac2b.webp\"]",
+    "[\"eko-bunino\",\"T02.6\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+    "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+    "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+    "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+    "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+    "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+    "[\"eko-bunino\",\"U05\",\"brand\",\"\",3,\"media/brand/photo-75dae61d400df1bcc659.webp\"]"
+  ],
+  "skipped": [
+    "C-790df492-b65b-504d-aaa4-b4586c612ae8",
+    "C-9801a55d-1994-5211-9bf4-36ab9405d2b1",
+    "U06"
+  ],
+  "links": [
+    "U05|T01.1|answer1",
+    "U05|T02.1|answer2",
+    "T01.1|T01.2|any",
+    "T01.2|T01.3|any",
+    "T01.3|C-22011da3-ab2e-403f-b854-d548a013ab38|any",
+    "T02.1|T02.2|any",
+    "T02.2|T02.3|any",
+    "T02.3|T02.4|any",
+    "T02.4|T02.5|any",
+    "T02.5|T02.6|any",
+    "T02.6|C-22011da3-ab2e-403f-b854-d548a013ab38|any",
+    "C-22011da3-ab2e-403f-b854-d548a013ab38|C-183f44b0-a1ad-4bcd-b049-608e721403da|any",
+    "C-183f44b0-a1ad-4bcd-b049-608e721403da|U07|any"
+  ],
+  "morning": "C-22011da3-ab2e-403f-b854-d548a013ab38",
+  "wayhome": "C-183f44b0-a1ad-4bcd-b049-608e721403da",
+  "preserved": [
+    "stages 1–3 and 5–10",
+    "author refs and base snapshots",
+    "retired slide records",
+    "map controls and private meeting storage"
+  ]
+}

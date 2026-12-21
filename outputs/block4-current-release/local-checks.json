@@ -1,0 +1,974 @@
+{
+  "base": "http://127.0.0.1:1315/",
+  "checks": [
+    {
+      "name": "U05 exact source manager",
+      "ok": true
+    },
+    {
+      "name": "U05 ordinary title manager",
+      "ok": true
+    },
+    {
+      "name": "U05 exact source client",
+      "ok": true
+    },
+    {
+      "name": "U05 ordinary title client",
+      "ok": true
+    },
+    {
+      "name": "U05 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "U05 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "U05 precise defaults",
+      "ok": true
+    },
+    {
+      "name": "U05 no customer controls",
+      "ok": true
+    },
+    {
+      "name": "U05 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "U05 synchronized chapter 3",
+      "ok": true
+    },
+    {
+      "name": "U05 synchronized chapter 6",
+      "ok": true
+    },
+    {
+      "name": "U05 synchronized chapter 10",
+      "ok": true
+    },
+    {
+      "name": "U05 synchronized chapter 14",
+      "ok": true
+    },
+    {
+      "name": "U05 synchronized chapter 20.6",
+      "ok": true
+    },
+    {
+      "name": "U05 synchronized chapter 23.72",
+      "ok": true
+    },
+    {
+      "name": "U05 synchronized chapter 26.84",
+      "ok": true
+    },
+    {
+      "name": "U05 speed sync",
+      "ok": true
+    },
+    {
+      "name": "T01.1 exact source manager",
+      "ok": true
+    },
+    {
+      "name": "T01.1 ordinary title manager",
+      "ok": true
+    },
+    {
+      "name": "T01.1 exact source client",
+      "ok": true
+    },
+    {
+      "name": "T01.1 ordinary title client",
+      "ok": true
+    },
+    {
+      "name": "T01.1 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "T01.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T01.1 precise defaults",
+      "ok": true
+    },
+    {
+      "name": "T01.1 no customer controls",
+      "ok": true
+    },
+    {
+      "name": "T01.1 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "T01.1 synchronized chapter 3.24",
+      "ok": true
+    },
+    {
+      "name": "T01.1 synchronized chapter 6.12",
+      "ok": true
+    },
+    {
+      "name": "T01.1 synchronized chapter 10.12",
+      "ok": true
+    },
+    {
+      "name": "T01.1 synchronized chapter 14.12",
+      "ok": true
+    },
+    {
+      "name": "T01.1 synchronized chapter 20.12",
+      "ok": true
+    },
+    {
+      "name": "T01.1 speed sync",
+      "ok": true
+    },
+    {
+      "name": "T01.2 exact source manager",
+      "ok": true
+    },
+    {
+      "name": "T01.2 ordinary title manager",
+      "ok": true
+    },
+    {
+      "name": "T01.2 exact source client",
+      "ok": true
+    },
+    {
+      "name": "T01.2 ordinary title client",
+      "ok": true
+    },
+    {
+      "name": "T01.2 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "T01.2 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T01.2 precise defaults",
+      "ok": true
+    },
+    {
+      "name": "T01.2 no customer controls",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 3.6",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 6.6",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 10.6",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 15.6",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 21.6",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 25.6",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 29.6",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 36.6",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 41.08",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 43.88",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 47.08",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 49.88",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 56.88",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 60",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 63.68",
+      "ok": true
+    },
+    {
+      "name": "T01.2 synchronized chapter 67.28",
+      "ok": true
+    },
+    {
+      "name": "T01.2 speed sync",
+      "ok": true
+    },
+    {
+      "name": "T01.3 exact source manager",
+      "ok": true
+    },
+    {
+      "name": "T01.3 ordinary title manager",
+      "ok": true
+    },
+    {
+      "name": "T01.3 exact source client",
+      "ok": true
+    },
+    {
+      "name": "T01.3 ordinary title client",
+      "ok": true
+    },
+    {
+      "name": "T01.3 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "T01.3 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T01.3 precise defaults",
+      "ok": true
+    },
+    {
+      "name": "T01.3 no customer controls",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 3.28",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 8.28",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 14.28",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 18.28",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 22.28",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 25.28",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 32.48",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 39.88",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 43.4",
+      "ok": true
+    },
+    {
+      "name": "T01.3 synchronized chapter 46.52",
+      "ok": true
+    },
+    {
+      "name": "T01.3 speed sync",
+      "ok": true
+    },
+    {
+      "name": "T02.1 exact source manager",
+      "ok": true
+    },
+    {
+      "name": "T02.1 ordinary title manager",
+      "ok": true
+    },
+    {
+      "name": "T02.1 exact source client",
+      "ok": true
+    },
+    {
+      "name": "T02.1 ordinary title client",
+      "ok": true
+    },
+    {
+      "name": "T02.1 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.1 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T02.1 precise defaults",
+      "ok": true
+    },
+    {
+      "name": "T02.1 no customer controls",
+      "ok": true
+    },
+    {
+      "name": "T02.1 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "T02.1 synchronized chapter 3.2",
+      "ok": true
+    },
+    {
+      "name": "T02.1 synchronized chapter 5.88",
+      "ok": true
+    },
+    {
+      "name": "T02.1 synchronized chapter 9.88",
+      "ok": true
+    },
+    {
+      "name": "T02.1 synchronized chapter 14.88",
+      "ok": true
+    },
+    {
+      "name": "T02.1 synchronized chapter 18.88",
+      "ok": true
+    },
+    {
+      "name": "T02.1 synchronized chapter 21.44",
+      "ok": true
+    },
+    {
+      "name": "T02.1 speed sync",
+      "ok": true
+    },
+    {
+      "name": "T02.3 exact source manager",
+      "ok": true
+    },
+    {
+      "name": "T02.3 ordinary title manager",
+      "ok": true
+    },
+    {
+      "name": "T02.3 exact source client",
+      "ok": true
+    },
+    {
+      "name": "T02.3 ordinary title client",
+      "ok": true
+    },
+    {
+      "name": "T02.3 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.3 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T02.3 precise defaults",
+      "ok": true
+    },
+    {
+      "name": "T02.3 no customer controls",
+      "ok": true
+    },
+    {
+      "name": "T02.3 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "T02.3 synchronized chapter 4",
+      "ok": true
+    },
+    {
+      "name": "T02.3 synchronized chapter 9",
+      "ok": true
+    },
+    {
+      "name": "T02.3 synchronized chapter 13",
+      "ok": true
+    },
+    {
+      "name": "T02.3 synchronized chapter 17",
+      "ok": true
+    },
+    {
+      "name": "T02.3 speed sync",
+      "ok": true
+    },
+    {
+      "name": "T02.3 original captions manager",
+      "ok": true
+    },
+    {
+      "name": "T02.3 original captions client",
+      "ok": true
+    },
+    {
+      "name": "T02.3 captions do not cover the film manager",
+      "ok": true
+    },
+    {
+      "name": "T02.3 captions do not cover the film client",
+      "ok": true
+    },
+    {
+      "name": "Existing top icons manager",
+      "ok": true
+    },
+    {
+      "name": "Existing top icons client",
+      "ok": true
+    },
+    {
+      "name": "T02.4 exact source manager",
+      "ok": true
+    },
+    {
+      "name": "T02.4 ordinary title manager",
+      "ok": true
+    },
+    {
+      "name": "T02.4 exact source client",
+      "ok": true
+    },
+    {
+      "name": "T02.4 ordinary title client",
+      "ok": true
+    },
+    {
+      "name": "T02.4 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.4 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T02.4 precise defaults",
+      "ok": true
+    },
+    {
+      "name": "T02.4 no customer controls",
+      "ok": true
+    },
+    {
+      "name": "T02.4 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "T02.4 synchronized chapter 4",
+      "ok": true
+    },
+    {
+      "name": "T02.4 synchronized chapter 9",
+      "ok": true
+    },
+    {
+      "name": "T02.4 synchronized chapter 13",
+      "ok": true
+    },
+    {
+      "name": "T02.4 synchronized chapter 20.2",
+      "ok": true
+    },
+    {
+      "name": "T02.4 synchronized chapter 23.88",
+      "ok": true
+    },
+    {
+      "name": "T02.4 synchronized chapter 27.2",
+      "ok": true
+    },
+    {
+      "name": "T02.4 synchronized chapter 31.2",
+      "ok": true
+    },
+    {
+      "name": "T02.4 speed sync",
+      "ok": true
+    },
+    {
+      "name": "T02.4 original captions manager",
+      "ok": true
+    },
+    {
+      "name": "T02.4 original captions client",
+      "ok": true
+    },
+    {
+      "name": "T02.4 captions do not cover the film manager",
+      "ok": true
+    },
+    {
+      "name": "T02.4 captions do not cover the film client",
+      "ok": true
+    },
+    {
+      "name": "T02.5 exact source manager",
+      "ok": true
+    },
+    {
+      "name": "T02.5 ordinary title manager",
+      "ok": true
+    },
+    {
+      "name": "T02.5 exact source client",
+      "ok": true
+    },
+    {
+      "name": "T02.5 ordinary title client",
+      "ok": true
+    },
+    {
+      "name": "T02.5 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.5 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T02.5 precise defaults",
+      "ok": true
+    },
+    {
+      "name": "T02.5 no customer controls",
+      "ok": true
+    },
+    {
+      "name": "T02.5 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "T02.5 synchronized chapter 4",
+      "ok": true
+    },
+    {
+      "name": "T02.5 synchronized chapter 9",
+      "ok": true
+    },
+    {
+      "name": "T02.5 synchronized chapter 13",
+      "ok": true
+    },
+    {
+      "name": "T02.5 synchronized chapter 17",
+      "ok": true
+    },
+    {
+      "name": "T02.5 speed sync",
+      "ok": true
+    },
+    {
+      "name": "T02.5 original captions manager",
+      "ok": true
+    },
+    {
+      "name": "T02.5 original captions client",
+      "ok": true
+    },
+    {
+      "name": "T02.5 captions do not cover the film manager",
+      "ok": true
+    },
+    {
+      "name": "T02.5 captions do not cover the film client",
+      "ok": true
+    },
+    {
+      "name": "T02.6 exact source manager",
+      "ok": true
+    },
+    {
+      "name": "T02.6 ordinary title manager",
+      "ok": true
+    },
+    {
+      "name": "T02.6 exact source client",
+      "ok": true
+    },
+    {
+      "name": "T02.6 ordinary title client",
+      "ok": true
+    },
+    {
+      "name": "T02.6 automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "T02.6 exact chapter count",
+      "ok": true
+    },
+    {
+      "name": "T02.6 precise defaults",
+      "ok": true
+    },
+    {
+      "name": "T02.6 no customer controls",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 0",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 3",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 7",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 12",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 18",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 22",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 26",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 33",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 37",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 40.52",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 47.52",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 50.72",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 54.16",
+      "ok": true
+    },
+    {
+      "name": "T02.6 synchronized chapter 57.76",
+      "ok": true
+    },
+    {
+      "name": "T02.6 speed sync",
+      "ok": true
+    },
+    {
+      "name": "Need choice still stays on U05",
+      "ok": true
+    },
+    {
+      "name": "Client stays after need choice",
+      "ok": true
+    },
+    {
+      "name": "U05 gallery no status badge",
+      "ok": true
+    },
+    {
+      "name": "U05 review notes",
+      "ok": true
+    },
+    {
+      "name": "U05 prior-film comparison",
+      "ok": true
+    },
+    {
+      "name": "U05 gallery exact source",
+      "ok": true
+    },
+    {
+      "name": "T01.1 gallery no status badge",
+      "ok": true
+    },
+    {
+      "name": "T01.1 review notes",
+      "ok": true
+    },
+    {
+      "name": "T01.1 prior-film comparison",
+      "ok": true
+    },
+    {
+      "name": "T01.1 gallery exact source",
+      "ok": true
+    },
+    {
+      "name": "T01.2 gallery no status badge",
+      "ok": true
+    },
+    {
+      "name": "T01.2 review notes",
+      "ok": true
+    },
+    {
+      "name": "T01.2 prior-film comparison",
+      "ok": true
+    },
+    {
+      "name": "T01.2 gallery exact source",
+      "ok": true
+    },
+    {
+      "name": "T01.3 gallery no status badge",
+      "ok": true
+    },
+    {
+      "name": "T01.3 review notes",
+      "ok": true
+    },
+    {
+      "name": "T01.3 prior-film comparison",
+      "ok": true
+    },
+    {
+      "name": "T01.3 gallery exact source",
+      "ok": true
+    },
+    {
+      "name": "T02.1 gallery no status badge",
+      "ok": true
+    },
+    {
+      "name": "T02.1 review notes",
+      "ok": true
+    },
+    {
+      "name": "T02.1 prior-film comparison",
+      "ok": true
+    },
+    {
+      "name": "T02.1 gallery exact source",
+      "ok": true
+    },
+    {
+      "name": "T02.2 gallery no status badge",
+      "ok": true
+    },
+    {
+      "name": "T02.2 review notes",
+      "ok": true
+    },
+    {
+      "name": "T02.2 prior-film comparison",
+      "ok": true
+    },
+    {
+      "name": "T02.2 gallery exact source",
+      "ok": true
+    },
+    {
+      "name": "T02.3 gallery no status badge",
+      "ok": true
+    },
+    {
+      "name": "T02.3 review notes",
+      "ok": true
+    },
+    {
+      "name": "T02.3 prior-film comparison",
+      "ok": true
+    },
+    {
+      "name": "T02.3 gallery exact source",
+      "ok": true
+    },
+    {
+      "name": "T02.4 gallery no status badge",
+      "ok": true
+    },
+    {
+      "name": "T02.4 review notes",
+      "ok": true
+    },
+    {
+      "name": "T02.4 prior-film comparison",
+      "ok": true
+    },
+    {
+      "name": "T02.4 gallery exact source",
+      "ok": true
+    },
+    {
+      "name": "T02.5 gallery no status badge",
+      "ok": true
+    },
+    {
+      "name": "T02.5 review notes",
+      "ok": true
+    },
+    {
+      "name": "T02.5 prior-film comparison",
+      "ok": true
+    },
+    {
+      "name": "T02.5 gallery exact source",
+      "ok": true
+    },
+    {
+      "name": "T02.6 gallery no status badge",
+      "ok": true
+    },
+    {
+      "name": "T02.6 review notes",
+      "ok": true
+    },
+    {
+      "name": "T02.6 prior-film comparison",
+      "ok": true
+    },
+    {
+      "name": "T02.6 gallery exact source",
+      "ok": true
+    },
+    {
+      "name": "All earlier latest deliveries preserved",
+      "ok": true
+    },
+    {
+      "name": "Original inventory preserved",
+      "ok": true
+    },
+    {
+      "name": "Children and coffee retained",
+      "ok": true
+    },
+    {
+      "name": "Preview has ten films and old reference",
+      "ok": true
+    },
+    {
+      "name": "U05 correct repository-relative preview",
+      "ok": true
+    },
+    {
+      "name": "T01.1 correct repository-relative preview",
+      "ok": true
+    },
+    {
+      "name": "T01.2 correct repository-relative preview",
+      "ok": true
+    },
+    {
+      "name": "T01.3 correct repository-relative preview",
+      "ok": true
+    },
+    {
+      "name": "T02.1 correct repository-relative preview",
+      "ok": true
+    },
+    {
+      "name": "T02.2 correct repository-relative preview",
+      "ok": true
+    },
+    {
+      "name": "T02.3 correct repository-relative preview",
+      "ok": true
+    },
+    {
+      "name": "T02.4 correct repository-relative preview",
+      "ok": true
+    },
+    {
+      "name": "T02.5 correct repository-relative preview",
+      "ok": true
+    },
+    {
+      "name": "T02.6 correct repository-relative preview",
+      "ok": true
+    },
+    {
+      "name": "T02.2 full-preview chapter 0",
+      "ok": true
+    },
+    {
+      "name": "T02.2 full-preview chapter 4",
+      "ok": true
+    },
+    {
+      "name": "T02.2 full-preview chapter 10",
+      "ok": true
+    },
+    {
+      "name": "T02.2 full-preview chapter 16",
+      "ok": true
+    },
+    {
+      "name": "T02.2 full-preview chapter 20",
+      "ok": true
+    },
+    {
+      "name": "Existing T02.2 skip preserved",
+      "ok": true
+    },
+    {
+      "name": "Park source is clickable",
+      "ok": true
+    },
+    {
+      "name": "Attribution page reachable",
+      "ok": true
+    },
+    {
+      "name": "Park authorship and license explicit",
+      "ok": true
+    },
+    {
+      "name": "No browser errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

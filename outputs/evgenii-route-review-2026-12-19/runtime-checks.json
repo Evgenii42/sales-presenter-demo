@@ -1,0 +1,109 @@
+{
+  "checks": [
+    {
+      "name": "Automatic play waits two seconds after the complete file download",
+      "ok": true
+    },
+    {
+      "name": "Three private speed buttons replace the select only here",
+      "ok": true
+    },
+    {
+      "name": "A client opened after automatic start joins playback",
+      "ok": true
+    },
+    {
+      "name": "Client follows the private speed button",
+      "ok": true
+    },
+    {
+      "name": "Client follows pause and seek",
+      "ok": true
+    },
+    {
+      "name": "Late paused client gets the current position after media readiness",
+      "ok": true
+    },
+    {
+      "name": "The video holds its final frame without loop or controls",
+      "ok": true
+    },
+    {
+      "name": "Client has no private controls",
+      "ok": true
+    },
+    {
+      "name": "Editing suppresses automatic play",
+      "ok": true
+    },
+    {
+      "name": "Leaving editing does not restart the same paused movie",
+      "ok": true
+    },
+    {
+      "name": "Navigation cancels the pending automatic start",
+      "ok": true
+    },
+    {
+      "name": "Final keeps manual playback and its existing speed select",
+      "ok": true
+    },
+    {
+      "name": "No transport selection stays at the branch prompt",
+      "ok": true
+    },
+    {
+      "name": "Both selected transport stories run once and rejoin before infrastructure",
+      "ok": true
+    },
+    {
+      "name": "Back returns from infrastructure to the route conclusion",
+      "ok": true
+    },
+    {
+      "name": "Legacy transport controls are hidden while the two live modes remain",
+      "ok": true
+    },
+    {
+      "name": "Budget, important address and both modes survive reload",
+      "ok": true
+    },
+    {
+      "name": "New city film automatically plays after loading",
+      "ok": true
+    },
+    {
+      "name": "A shared film is not automatically repeated in the second branch",
+      "ok": true
+    },
+    {
+      "name": "Shared film can still be replayed manually for the client",
+      "ok": true
+    },
+    {
+      "name": "Geographic pullback film has the reviewed 18-second duration",
+      "ok": true
+    },
+    {
+      "name": "Play stays available before the file is fully buffered",
+      "ok": true
+    },
+    {
+      "name": "Manual play can start during loading",
+      "ok": true
+    },
+    {
+      "name": "The delayed source can be fully downloaded after manual pause",
+      "ok": true
+    },
+    {
+      "name": "Manual play/pause cancels a later automatic start after full loading",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,1627 @@
+Composition {
+	CurrentTime = 549,
+	RenderRange = { 0, 549 },
+	GlobalRange = { 0, 549 },
+	CurrentID = 173,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 21.2.0.0006",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	Tools = {
+		BKLCaption = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/metro-label-spacing/bkl-caption.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 550,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 550
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 379.5 } },
+		},
+		ThinGeographicNetwork = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/metro-paths-v2/network-quality.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 550,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 550
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 16.5 } },
+		},
+		MCCCaption = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/metro-paths-v2/mcc-quality-caption.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 550,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 550
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 412.5 } },
+		},
+		LocalProjectDetail = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/metro-paths-v2/local-quality.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 550,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 550
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 49.5 } },
+		},
+		PersonalAddressCaption = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/metro-paths-v2/familiar-routes-ending.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 550,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 550
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 445.5 } },
+		},
+		OverviewLabels = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/metro-paths-v2/overview-quality.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 550,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 550
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 82.5 } },
+		},
+		AllElevenTroitskayaStationDots = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/metro-paths-v2/troitskaya-dots-quality.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 550,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 550
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 346.5 } },
+		},
+		FutureStatusAndAttribution = Loader {
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Filename = "C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/metro-paths-v2/header-quality.png",
+					FormatID = "PNGFormat",
+					StartFrame = -1,
+					LengthSetManually = true,
+					TrimIn = 0,
+					TrimOut = 0,
+					ExtendFirst = 0,
+					ExtendLast = 550,
+					Loop = 0,
+					AspectMode = 0,
+					Depth = 0,
+					TimeCode = 0,
+					GlobalStart = 0,
+					GlobalEnd = 550
+				}
+			},
+			Inputs = {
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				["Clip1.PNGFormat.PostMultiply"] = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 115.5 } },
+		},
+		Route_to_bkl = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "PersistentSourceLegend",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Ink_to_bkl",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 148.5 } },
+		},
+		Right = AudioDisplay {
+			CtrlWZoom = false,
+		},
+		QualityFit_PersonalAddressCaption = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "PersonalAddressCaption",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 935, 577.5 } },
+		},
+		RouteProbe = PolylineMask {
+			DrawMode = "ClickAppend",
+			DrawMode2 = "InsertAndModify",
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 1536, },
+				MaskHeight = Input { Value = 746, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Polyline = Input {
+					SourceOp = "RouteProbePolyline",
+					Source = "Value",
+				},
+				Polyline2 = Input {
+					Value = Polyline {
+					},
+					Disabled = true,
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 115.5 } },
+		},
+		CameraPullback = Transform {
+			Inputs = {
+				Center = Input { Expression = "Point(0.5+(0.07289349791667138)*(1-(min(max((time-75)/175,0),1)*min(max((time-75)/175,0),1)*(3-2*min(max((time-75)/175,0),1)))),0.5+(0.27673185789489796)*(1-(min(max((time-75)/175,0),1)*min(max((time-75)/175,0),1)*(3-2*min(max((time-75)/175,0),1)))))", },
+				Pivot = Input { Value = { 0.427106502083329, 0.223268142105102 }, },
+				Size = Input { Expression = "16^(1-(min(max((time-75)/175,0),1)*min(max((time-75)/175,0),1)*(3-2*min(max((time-75)/175,0),1))))", },
+				Input = Input {
+					SourceOp = "ThinGeographicNetwork",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 16.5 } },
+		},
+		Ink_bkl_1 = Background {
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "Draw_bkl_1",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 549, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 0.0862745098039216, },
+				TopLeftGreen = Input { Value = 0.552941176470588, },
+				TopLeftBlue = Input { Value = 0.607843137254902, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 247.5 } },
+		},
+		RetinaDownsample = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "CameraPullback",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 16.5 } },
+		},
+		StationDotsAboveRoutes = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "StationDotsAboveRoutesBlend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Route_mcc_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "QualityFit_AllElevenTroitskayaStationDots",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 346.5 } },
+		},
+		Draw_mcc_0 = PolylineMask {
+			DrawMode = "ClickAppend",
+			DrawMode2 = "InsertAndModify",
+			Inputs = {
+				BorderWidth = Input { Value = 0.001953125, },
+				Solid = Input { Value = 0, },
+				WriteLength = Input {
+					Value = 0,
+					Expression = "min(max((time-445)/25,0),1)",
+				},
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 932, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Polyline = Input {
+					SourceOp = "Draw_mcc_0Polyline",
+					Source = "Value",
+				},
+				Polyline2 = Input {
+					Value = Polyline {
+					},
+					Disabled = true,
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 247.5 } },
+		},
+		MovingHeadMask_to_bkl_8 = EllipseMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 1536, },
+				MaskHeight = Input { Value = 746, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Center = Input {
+					Value = { 0.457343893229167, 0.440726152815013 },
+					Expression = "Point((iif((min(max((time-275)/55,0),1)*149.88399545401447)<=17.3594365008372,665.9308+(-1.2313500000000204)*((min(max((time-275)/55,0),1)*149.88399545401447)-0)/17.3594365008372,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=51.7231693267818,664.69945+(8.352200000000039)*((min(max((time-275)/55,0),1)*149.88399545401447)-17.3594365008372)/34.363732825944595,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=76.75591345308567,673.05165+(1.331829999999968)*((min(max((time-275)/55,0),1)*149.88399545401447)-51.7231693267818)/25.032744126303868,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=86.93122567544523,674.38348+(3.36200000000008)*((min(max((time-275)/55,0),1)*149.88399545401447)-76.75591345308567)/10.175312222359565,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=119.34463275865849,677.74548+(15.673299999999927)*((min(max((time-275)/55,0),1)*149.88399545401447)-86.93122567544523)/32.41340708321326,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=149.88399545401447,693.41878+(9.061440000000061)*((min(max((time-275)/55,0),1)*149.88399545401447)-119.34463275865849)/30.539362695355976,702.48022)))))))/1536,1-(iif((min(max((time-275)/55,0),1)*149.88399545401447)<=17.3594365008372,560.00459+(-17.315709999999967)*((min(max((time-275)/55,0),1)*149.88399545401447)-0)/17.3594365008372,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=51.7231693267818,542.68888+(-33.33327000000003)*((min(max((time-275)/55,0),1)*149.88399545401447)-17.3594365008372)/34.363732825944595,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=76.75591345308567,509.35561+(-24.99729000000002)*((min(max((time-275)/55,0),1)*149.88399545401447)-51.7231693267818)/25.032744126303868,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=86.93122567544523,484.35832+(-9.603849999999966)*((min(max((time-275)/55,0),1)*149.88399545401447)-76.75591345308567)/10.175312222359565,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=119.34463275865849,474.75447+(-28.37211000000002)*((min(max((time-275)/55,0),1)*149.88399545401447)-86.93122567544523)/32.41340708321326,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=149.88399545401447,446.38236+(-29.16406999999998)*((min(max((time-275)/55,0),1)*149.88399545401447)-119.34463275865849)/30.539362695355976,417.21829)))))))/746)",
+				},
+				Width = Input { Value = 0.00520833333333333, },
+				Height = Input { Value = 0.00520833333333333, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 478.5 } },
+		},
+		QualityFit_BKLCaption = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "BKLCaption",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 715, 577.5 } },
+		},
+		PersonalAddressCaptionReveal = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "PersonalAddressCaptionRevealBlend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "MCCCaptionReveal",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "QualityFit_PersonalAddressCaption",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 445.5 } },
+		},
+		MovingHead_to_bkl_12 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "MovingHead_to_bkl_12Blend",
+					Source = "Value",
+					Expression = "iif(time<275,0,iif(time>334,0,min(1,(334-time)/4)))",
+				},
+				Background = Input {
+					SourceOp = "StationDotsAboveRoutes",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Background1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 478.5 } },
+		},
+		QualityTimelineBackground = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "MediaIn1",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 1045, 577.5 } },
+		},
+		PersonalAddressCaptionRevealBlend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 158.333333333333, 0 }, Flags = { Linear = true } },
+				[475] = { 0, LH = { 316.666666666667, 0 }, RH = { 480, 0.333333333333333 }, Flags = { Linear = true } },
+				[490] = { 1, LH = { 485, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		PersistentSourceLegend = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "OverviewOnly",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "QualityFit_FutureStatusAndAttribution",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 115.5 } },
+		},
+		Draw_mcc_0Polyline = BezierSpline {
+			SplineColor = { Red = 173, Green = 255, Blue = 47 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+						Points = {
+							{ Linear = true, X = 0.0178191536458333, Y = -0.012382600536193, RX = -0.00453151692708335, RY = -0.0045692761394102 },
+							{ Linear = true, X = 0.00422460286458326, Y = -0.0260904289544236, LX = 0.00453151692708335, LY = 0.0045692761394102 }
+						}
+					} }
+			}
+		},
+		Ink_to_mcc = Background {
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "Draw_to_mcc",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 549, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 0.137254901960784, },
+				TopLeftGreen = Input { Value = 0.592156862745098, },
+				TopLeftBlue = Input { Value = 0.458823529411765, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 181.5 } },
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "TimelineMediaBridge",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 49.5 } },
+		},
+		MCCCaptionReveal = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "MCCCaptionRevealBlend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "BKLCaptionReveal",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "QualityFit_MCCCaption",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 412.5 } },
+		},
+		LocalToNetwork = Merge {
+			Inputs = {
+				Blend = Input { Expression = "1-min(max((time-140)/90,0),1)", },
+				Background = Input {
+					SourceOp = "RetinaDownsample",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Transform1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 49.5 } },
+		},
+		MovingHead_to_bkl_8Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 91.3333333333333, 0 }, Flags = { Linear = true } },
+				[274] = { 0, LH = { 182.666666666667, 0 }, RH = { 274.333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+				[275] = { 1, LH = { 274.666666666667, 0.666666666666667 }, RH = { 293.333333333333, 1 }, Flags = { Linear = true } },
+				[330] = { 1, LH = { 311.666666666667, 1 }, RH = { 331.333333333333, 0.666666666666667 }, Flags = { Linear = true } },
+				[334] = { 0, LH = { 332.666666666667, 0.333333333333333 }, RH = { 405.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[549] = { 1, LH = { 477.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Route_to_mcc = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Route_to_bkl",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Ink_to_mcc",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 181.5 } },
+		},
+		Route_bkl_1 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Route_bkl_1Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Route_bkl_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Ink_bkl_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 247.5 } },
+		},
+		Route_bkl_0Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 123.333333333333, 1 }, Flags = { Linear = true } },
+				[370] = { 1, LH = { 246.666666666667, 1 }, RH = { 375, 0.783333333333333 }, Flags = { Linear = true } },
+				[385] = { 0.35, LH = { 380, 0.566666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Ink_to_bkl = Background {
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "Draw_to_bkl",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 549, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 0.137254901960784, },
+				TopLeftGreen = Input { Value = 0.592156862745098, },
+				TopLeftBlue = Input { Value = 0.458823529411765, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 148.5 } },
+		},
+		QualityFit_OverviewLabels = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "OverviewLabels",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 385, 577.5 } },
+		},
+		Ink_bkl_0 = Background {
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "Draw_bkl_0",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 549, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 0.0862745098039216, },
+				TopLeftGreen = Input { Value = 0.552941176470588, },
+				TopLeftBlue = Input { Value = 0.607843137254902, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 214.5 } },
+		},
+		Draw_mcc_1Polyline = BezierSpline {
+			SplineColor = { Red = 173, Green = 255, Blue = 47 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+						Points = {
+							{ Linear = true, X = 0.0178191536458333, Y = -0.012382600536193, RX = 0.00246123480902779, RY = 0.00484738159070597 },
+							{ Linear = true, X = 0.0252028580729167, Y = 0.0021595442359249, LX = -0.00246123480902779, LY = -0.00484738159070597 }
+						}
+					} }
+			}
+		},
+		MovingHead_to_bkl_12Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 91.3333333333333, 0 }, Flags = { Linear = true } },
+				[274] = { 0, LH = { 182.666666666667, 0 }, RH = { 274.333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+				[275] = { 1, LH = { 274.666666666667, 0.666666666666667 }, RH = { 293.333333333333, 1 }, Flags = { Linear = true } },
+				[330] = { 1, LH = { 311.666666666667, 1 }, RH = { 331.333333333333, 0.666666666666667 }, Flags = { Linear = true } },
+				[334] = { 0, LH = { 332.666666666667, 0.333333333333333 }, RH = { 405.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[549] = { 1, LH = { 477.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		MovingHeadMask_to_mcc_8 = EllipseMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 1536, },
+				MaskHeight = Input { Value = 746, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Center = Input {
+					Value = { 0.517819153645833, 0.487617399463807 },
+					Expression = "Point((iif((min(max((time-375)/70,0),1)*254.17595035786852)<=17.3594365008372,665.9308+(-1.2313500000000204)*((min(max((time-375)/70,0),1)*254.17595035786852)-0)/17.3594365008372,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=51.7231693267818,664.69945+(8.352200000000039)*((min(max((time-375)/70,0),1)*254.17595035786852)-17.3594365008372)/34.363732825944595,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=76.75591345308567,673.05165+(1.331829999999968)*((min(max((time-375)/70,0),1)*254.17595035786852)-51.7231693267818)/25.032744126303868,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=86.93122567544523,674.38348+(3.36200000000008)*((min(max((time-375)/70,0),1)*254.17595035786852)-76.75591345308567)/10.175312222359565,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=119.34463275865849,677.74548+(15.673299999999927)*((min(max((time-375)/70,0),1)*254.17595035786852)-86.93122567544523)/32.41340708321326,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=149.88399545401447,693.41878+(9.061440000000061)*((min(max((time-375)/70,0),1)*254.17595035786852)-119.34463275865849)/30.539362695355976,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=176.66581419943202,702.48022+(17.262179999999944)*((min(max((time-375)/70,0),1)*254.17595035786852)-149.88399545401447)/26.781818745417553,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=199.531506003399,719.7424+(22.794880000000035)*((min(max((time-375)/70,0),1)*254.17595035786852)-176.66581419943202)/22.865691803966968,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=221.94870261891936,742.53728+(22.283699999999953)*((min(max((time-375)/70,0),1)*254.17595035786852)-199.531506003399)/22.417196615520368,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=254.17595035786852,764.82098+(30.549240000000054)*((min(max((time-375)/70,0),1)*254.17595035786852)-221.94870261891936)/32.22724773894916,795.37022)))))))))))/1536,1-(iif((min(max((time-375)/70,0),1)*254.17595035786852)<=17.3594365008372,560.00459+(-17.315709999999967)*((min(max((time-375)/70,0),1)*254.17595035786852)-0)/17.3594365008372,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=51.7231693267818,542.68888+(-33.33327000000003)*((min(max((time-375)/70,0),1)*254.17595035786852)-17.3594365008372)/34.363732825944595,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=76.75591345308567,509.35561+(-24.99729000000002)*((min(max((time-375)/70,0),1)*254.17595035786852)-51.7231693267818)/25.032744126303868,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=86.93122567544523,484.35832+(-9.603849999999966)*((min(max((time-375)/70,0),1)*254.17595035786852)-76.75591345308567)/10.175312222359565,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=119.34463275865849,474.75447+(-28.37211000000002)*((min(max((time-375)/70,0),1)*254.17595035786852)-86.93122567544523)/32.41340708321326,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=149.88399545401447,446.38236+(-29.16406999999998)*((min(max((time-375)/70,0),1)*254.17595035786852)-119.34463275865849)/30.539362695355976,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=176.66581419943202,417.21829+(-20.476400000000012)*((min(max((time-375)/70,0),1)*254.17595035786852)-149.88399545401447)/26.781818745417553,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=199.531506003399,396.74189+(-1.7981399999999894)*((min(max((time-375)/70,0),1)*254.17595035786852)-176.66581419943202)/22.865691803966968,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=221.94870261891936,394.94375+(-2.442830000000015)*((min(max((time-375)/70,0),1)*254.17595035786852)-199.531506003399)/22.417196615520368,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=254.17595035786852,392.50092+(-10.263500000000022)*((min(max((time-375)/70,0),1)*254.17595035786852)-221.94870261891936)/32.22724773894916,382.23742)))))))))))/746)",
+				},
+				Width = Input { Value = 0.00520833333333333, },
+				Height = Input { Value = 0.00520833333333333, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 544.5 } },
+		},
+		Left = AudioDisplay {
+			CtrlWZoom = false,
+		},
+		MovingHeadMask_to_mcc_12 = EllipseMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 1536, },
+				MaskHeight = Input { Value = 746, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Center = Input {
+					Value = { 0.517819153645833, 0.487617399463807 },
+					Expression = "Point((iif((min(max((time-375)/70,0),1)*254.17595035786852)<=17.3594365008372,665.9308+(-1.2313500000000204)*((min(max((time-375)/70,0),1)*254.17595035786852)-0)/17.3594365008372,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=51.7231693267818,664.69945+(8.352200000000039)*((min(max((time-375)/70,0),1)*254.17595035786852)-17.3594365008372)/34.363732825944595,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=76.75591345308567,673.05165+(1.331829999999968)*((min(max((time-375)/70,0),1)*254.17595035786852)-51.7231693267818)/25.032744126303868,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=86.93122567544523,674.38348+(3.36200000000008)*((min(max((time-375)/70,0),1)*254.17595035786852)-76.75591345308567)/10.175312222359565,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=119.34463275865849,677.74548+(15.673299999999927)*((min(max((time-375)/70,0),1)*254.17595035786852)-86.93122567544523)/32.41340708321326,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=149.88399545401447,693.41878+(9.061440000000061)*((min(max((time-375)/70,0),1)*254.17595035786852)-119.34463275865849)/30.539362695355976,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=176.66581419943202,702.48022+(17.262179999999944)*((min(max((time-375)/70,0),1)*254.17595035786852)-149.88399545401447)/26.781818745417553,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=199.531506003399,719.7424+(22.794880000000035)*((min(max((time-375)/70,0),1)*254.17595035786852)-176.66581419943202)/22.865691803966968,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=221.94870261891936,742.53728+(22.283699999999953)*((min(max((time-375)/70,0),1)*254.17595035786852)-199.531506003399)/22.417196615520368,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=254.17595035786852,764.82098+(30.549240000000054)*((min(max((time-375)/70,0),1)*254.17595035786852)-221.94870261891936)/32.22724773894916,795.37022)))))))))))/1536,1-(iif((min(max((time-375)/70,0),1)*254.17595035786852)<=17.3594365008372,560.00459+(-17.315709999999967)*((min(max((time-375)/70,0),1)*254.17595035786852)-0)/17.3594365008372,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=51.7231693267818,542.68888+(-33.33327000000003)*((min(max((time-375)/70,0),1)*254.17595035786852)-17.3594365008372)/34.363732825944595,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=76.75591345308567,509.35561+(-24.99729000000002)*((min(max((time-375)/70,0),1)*254.17595035786852)-51.7231693267818)/25.032744126303868,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=86.93122567544523,484.35832+(-9.603849999999966)*((min(max((time-375)/70,0),1)*254.17595035786852)-76.75591345308567)/10.175312222359565,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=119.34463275865849,474.75447+(-28.37211000000002)*((min(max((time-375)/70,0),1)*254.17595035786852)-86.93122567544523)/32.41340708321326,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=149.88399545401447,446.38236+(-29.16406999999998)*((min(max((time-375)/70,0),1)*254.17595035786852)-119.34463275865849)/30.539362695355976,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=176.66581419943202,417.21829+(-20.476400000000012)*((min(max((time-375)/70,0),1)*254.17595035786852)-149.88399545401447)/26.781818745417553,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=199.531506003399,396.74189+(-1.7981399999999894)*((min(max((time-375)/70,0),1)*254.17595035786852)-176.66581419943202)/22.865691803966968,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=221.94870261891936,394.94375+(-2.442830000000015)*((min(max((time-375)/70,0),1)*254.17595035786852)-199.531506003399)/22.417196615520368,iif((min(max((time-375)/70,0),1)*254.17595035786852)<=254.17595035786852,392.50092+(-10.263500000000022)*((min(max((time-375)/70,0),1)*254.17595035786852)-221.94870261891936)/32.22724773894916,382.23742)))))))))))/746)",
+				},
+				Width = Input { Value = 0.0078125, },
+				Height = Input { Value = 0.0078125, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 511.5 } },
+		},
+		QualityFit_LocalProjectDetail = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "LocalProjectDetail",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 577.5 } },
+		},
+		MovingHead_to_mcc_8 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "MovingHead_to_mcc_8Blend",
+					Source = "Value",
+					Expression = "iif(time<375,0,iif(time>449,0,min(1,(449-time)/4)))",
+				},
+				Background = Input {
+					SourceOp = "MovingHead_to_mcc_12",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Background4",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 577.5 } },
+		},
+		Ink_mcc_1 = Background {
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "Draw_mcc_1",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 549, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 0.835294117647059, },
+				TopLeftGreen = Input { Value = 0.333333333333333, },
+				TopLeftBlue = Input { Value = 0.305882352941176, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 313.5 } },
+		},
+		Draw_to_mcc = PolylineMask {
+			DrawMode = "ClickAppend",
+			DrawMode2 = "InsertAndModify",
+			Inputs = {
+				BorderWidth = Input { Value = 0.001953125, },
+				Solid = Input { Value = 0, },
+				WriteLength = Input {
+					Value = 0,
+					Expression = "min(max((time-375)/70,0),1)",
+				},
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 932, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Polyline = Input {
+					SourceOp = "Draw_to_mccPolyline",
+					Source = "Value",
+				},
+				Polyline2 = Input {
+					Value = Polyline {
+					},
+					Disabled = true,
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 148.5 } },
+		},
+		Background2 = Background {
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "MovingHeadMask_to_bkl_8",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 549, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftGreen = Input { Value = 0.482, },
+				TopLeftBlue = Input { Value = 0.988, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 511.5 } },
+		},
+		OverviewOnlyBlend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 81.6666666666667, 0 }, Flags = { Linear = true } },
+				[245] = { 0, LH = { 163.333333333333, 0 }, RH = { 250, 0.333333333333333 }, Flags = { Linear = true } },
+				[260] = { 1, LH = { 255, 0.666666666666667 }, RH = { 261.666666666667, 1 }, Flags = { Linear = true } },
+				[265] = { 1, LH = { 263.333333333333, 1 }, RH = { 268.333333333333, 0.666666666666667 }, Flags = { Linear = true } },
+				[275] = { 0, LH = { 271.666666666667, 0.333333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		Background4 = Background {
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "MovingHeadMask_to_mcc_8",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 549, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftGreen = Input { Value = 0.482, },
+				TopLeftBlue = Input { Value = 0.988, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 577.5 } },
+		},
+		Route_mcc_0 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Route_bkl_1",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Ink_mcc_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 280.5 } },
+		},
+		MovingHead_to_bkl_8 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "MovingHead_to_bkl_8Blend",
+					Source = "Value",
+					Expression = "iif(time<275,0,iif(time>334,0,min(1,(334-time)/4)))",
+				},
+				Background = Input {
+					SourceOp = "MovingHead_to_bkl_12",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Background2",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 511.5 } },
+		},
+		Draw_to_bklPolyline = BezierSpline {
+			SplineColor = { Red = 173, Green = 255, Blue = 47 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+						Points = {
+							{ Linear = true, X = -0.0664513020833333, Y = -0.250676394101877, RX = -0.00026722005208335, RY = 0.00773713583556745 },
+							{ Linear = true, X = -0.0672529622395834, Y = -0.227464986595174, LX = 0.00026722005208335, LY = -0.00773713583556745, RX = 0.00181254340277779, RY = 0.0148942225201073 },
+							{ Linear = true, X = -0.06181533203125, Y = -0.182782319034853, LX = -0.00181254340277779, LY = -0.0148942225201073, RX = 0.000289025607638882, RY = 0.0111694772117962 },
+							{ Linear = true, X = -0.0609482552083334, Y = -0.149273887399464, LX = -0.000289025607638882, LY = -0.0111694772117962, RX = 0.000729600694444462, RY = 0.00429126452189454 },
+							{ Linear = true, X = -0.058759453125, Y = -0.13640009383378, LX = -0.000729600694444462, LY = -0.00429126452189454, RX = 0.00340132378472221, RY = 0.0126774396782842 },
+							{ Linear = true, X = -0.0485554817708334, Y = -0.0983677747989277, LX = -0.00340132378472221, LY = -0.0126774396782842, RX = 0.00196645833333335, RY = 0.013031309204647 },
+							{ Linear = true, X = -0.0426561067708333, Y = -0.0592738471849866, LX = -0.00196645833333335, LY = -0.013031309204647 }
+						}
+					} }
+			}
+		},
+		BKLCaptionRevealBlend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 88.3333333333333, 0 }, Flags = { Linear = true } },
+				[265] = { 0, LH = { 176.666666666667, 0 }, RH = { 268.333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+				[275] = { 1, LH = { 271.666666666667, 0.666666666666667 }, RH = { 305, 1 }, Flags = { Linear = true } },
+				[365] = { 1, LH = { 335, 1 }, RH = { 368.333333333333, 0.666666666666667 }, Flags = { Linear = true } },
+				[375] = { 0, LH = { 371.666666666667, 0.333333333333333 }, Flags = { Linear = true } }
+			}
+		},
+		MediaIn1 = Loader {
+			ExtentSet = true,
+			CustomData = { MediaProps = { MEDIA_AUDIO_TRACKS_NUM = 1, MEDIA_ID = "fa9ba24d-7f77-49ef-afef-24eea030701c", MEDIA_MARK_OUT = 549, MEDIA_AUDIO_TRACKS_DESC = { { MEDIA_AUDIO_BIT_DEPTH = 32, MEDIA_AUDIO_TRACK_ID = "Timeline Audio", MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [Metro connections and personal address 22s]", MEDIA_AUDIO_START_TIME = 0, MEDIA_AUDIO_FRAME_RATE = 25, MEDIA_AUDIO_SAMPLE_RATE = 48000, MEDIA_AUDIO_NUM_CHANNELS = 2 } }, MEDIA_MARK_IN = 0, MEDIA_NUM_LAYERS = 1, MEDIA_FORMAT_TYPE = "QuickTime", MEDIA_NAME = "neutral-22.mp4", MEDIA_HEIGHT = 746, MEDIA_WIDTH = 1536, MEDIA_START_FRAME = 0, MEDIA_SRC_FRAME_RATE = 25, MEDIA_PATH = "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\outputs\\metro-paths-v2-2026-12-19\\neutral-22.mp4", MEDIA_HAS_AUDIO = true, MEDIA_NUM_FRAMES = 550, MEDIA_PAR = 1, MEDIA_IS_SOURCE_RES = true }, },
+			Inputs = {
+				GlobalOut = Input { Value = 549, },
+				AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+				Layer = Input { Value = "0", },
+				ClipTimeEnd = Input { Value = 549, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				DeepOutputMode = Input {
+					Value = 0,
+					Disabled = true,
+				},
+				LeftAudio = Input {
+					SourceOp = "Left",
+					Source = "Data",
+				},
+				RightAudio = Input {
+					SourceOp = "Right",
+					Source = "Data",
+				},
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 49.5 } },
+			Version = 1,
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Multiframe = true,
+					Filename = "C:\\Users\\ZEA\\Documents\\ChatGPT\\sales-presenter-demo\\outputs\\metro-paths-v2-2026-12-19\\neutral-22.mp4",
+					Length = 550,
+					LengthSetManually = true,
+					GlobalEnd = 549,
+					TrimOut = 549,
+				}
+			}
+		},
+		Ink_mcc_0 = Background {
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "Draw_mcc_0",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 549, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 0.835294117647059, },
+				TopLeftGreen = Input { Value = 0.333333333333333, },
+				TopLeftBlue = Input { Value = 0.305882352941176, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 280.5 } },
+		},
+		RouteProbePolyline = BezierSpline {
+			SplineColor = { Red = 173, Green = 255, Blue = 47 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+					} }
+			}
+		},
+		TimelineMediaBridge = Merge {
+			CtrlWZoom = false,
+			Inputs = {
+				Background = Input {
+					SourceOp = "QualityTimelineBackground",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "PersonalAddressCaptionReveal",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 445.5 } },
+		},
+		QualityFit_FutureStatusAndAttribution = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "FutureStatusAndAttribution",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 495, 577.5 } },
+		},
+		MCCCaptionRevealBlend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 121.666666666667, 0 }, Flags = { Linear = true } },
+				[365] = { 0, LH = { 243.333333333333, 0 }, RH = { 368.333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+				[375] = { 1, LH = { 371.666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		OverviewOnly = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "OverviewOnlyBlend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "LocalToNetwork",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "QualityFit_OverviewLabels",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 82.5 } },
+		},
+		QualityFit_MCCCaption = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "MCCCaption",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 825, 577.5 } },
+		},
+		Draw_mcc_1 = PolylineMask {
+			DrawMode = "ClickAppend",
+			DrawMode2 = "InsertAndModify",
+			Inputs = {
+				BorderWidth = Input { Value = 0.001953125, },
+				Solid = Input { Value = 0, },
+				WriteLength = Input {
+					Value = 0,
+					Expression = "min(max((time-445)/25,0),1)",
+				},
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 932, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Polyline = Input {
+					SourceOp = "Draw_mcc_1Polyline",
+					Source = "Value",
+				},
+				Polyline2 = Input {
+					Value = Polyline {
+					},
+					Disabled = true,
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 280.5 } },
+		},
+		BKLCaptionReveal = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "BKLCaptionRevealBlend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "MovingHead_to_mcc_8",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "QualityFit_BKLCaption",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 379.5 } },
+		},
+		Route_bkl_0 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "Route_bkl_0Blend",
+					Source = "Value",
+				},
+				Background = Input {
+					SourceOp = "Route_to_mcc",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Ink_bkl_0",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 214.5 } },
+		},
+		MovingHead_to_mcc_8Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 124.666666666667, 0 }, Flags = { Linear = true } },
+				[374] = { 0, LH = { 249.333333333333, 0 }, RH = { 374.333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+				[375] = { 1, LH = { 374.666666666667, 0.666666666666667 }, RH = { 398.333333333333, 1 }, Flags = { Linear = true } },
+				[445] = { 1, LH = { 421.666666666667, 1 }, RH = { 446.333333333333, 0.666666666666667 }, Flags = { Linear = true } },
+				[449] = { 0, LH = { 447.666666666667, 0.333333333333333 }, RH = { 482.333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+				[549] = { 1, LH = { 515.666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Draw_bkl_0Polyline = BezierSpline {
+			SplineColor = { Red = 173, Green = 255, Blue = 47 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+						Points = {
+							{ Linear = true, X = -0.0426561067708333, Y = -0.0592738471849866, RX = -0.00237036892361112, RY = 0.00400728328865059 },
+							{ Linear = true, X = -0.0497672135416667, Y = -0.0472519973190348, LX = 0.00237036892361112, LY = -0.00400728328865059 }
+						}
+					} }
+			}
+		},
+		Draw_bkl_1Polyline = BezierSpline {
+			SplineColor = { Red = 173, Green = 255, Blue = 47 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+						Points = {
+							{ Linear = true, X = -0.0426561067708333, Y = -0.0592738471849866, RX = 0.00329212890624999, RY = -0.00721074620196601 },
+							{ Linear = true, X = -0.0327797200520833, Y = -0.0809060857908847, LX = -0.00329212890624999, LY = 0.00721074620196601 }
+						}
+					} }
+			}
+		},
+		Route_bkl_1Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 1, RH = { 123.333333333333, 1 }, Flags = { Linear = true } },
+				[370] = { 1, LH = { 246.666666666667, 1 }, RH = { 375, 0.783333333333333 }, Flags = { Linear = true } },
+				[385] = { 0.35, LH = { 380, 0.566666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		MovingHead_to_mcc_12 = Merge {
+			Inputs = {
+				Blend = Input {
+					SourceOp = "MovingHead_to_mcc_12Blend",
+					Source = "Value",
+					Expression = "iif(time<375,0,iif(time>449,0,min(1,(449-time)/4)))",
+				},
+				Background = Input {
+					SourceOp = "MovingHead_to_bkl_8",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Background3",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 544.5 } },
+		},
+		StationDotsAboveRoutesBlend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 80, 0 }, Flags = { Linear = true } },
+				[240] = { 0, LH = { 160, 0 }, RH = { 246.666666666667, 0.333333333333333 }, Flags = { Linear = true } },
+				[260] = { 1, LH = { 253.333333333333, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Background1 = Background {
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "MovingHeadMask_to_bkl_12",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 549, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 1, },
+				TopLeftGreen = Input { Value = 1, },
+				TopLeftBlue = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 478.5 } },
+		},
+		MovingHeadMask_to_bkl_12 = EllipseMask {
+			Inputs = {
+				Filter = Input { Value = FuID { "Fast Gaussian" }, },
+				MaskWidth = Input { Value = 1536, },
+				MaskHeight = Input { Value = 746, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				UseFrameFormatSettings = Input { Value = 1, },
+				ClippingMode = Input { Value = FuID { "None" }, },
+				Center = Input {
+					Value = { 0.457343893229167, 0.440726152815013 },
+					Expression = "Point((iif((min(max((time-275)/55,0),1)*149.88399545401447)<=17.3594365008372,665.9308+(-1.2313500000000204)*((min(max((time-275)/55,0),1)*149.88399545401447)-0)/17.3594365008372,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=51.7231693267818,664.69945+(8.352200000000039)*((min(max((time-275)/55,0),1)*149.88399545401447)-17.3594365008372)/34.363732825944595,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=76.75591345308567,673.05165+(1.331829999999968)*((min(max((time-275)/55,0),1)*149.88399545401447)-51.7231693267818)/25.032744126303868,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=86.93122567544523,674.38348+(3.36200000000008)*((min(max((time-275)/55,0),1)*149.88399545401447)-76.75591345308567)/10.175312222359565,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=119.34463275865849,677.74548+(15.673299999999927)*((min(max((time-275)/55,0),1)*149.88399545401447)-86.93122567544523)/32.41340708321326,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=149.88399545401447,693.41878+(9.061440000000061)*((min(max((time-275)/55,0),1)*149.88399545401447)-119.34463275865849)/30.539362695355976,702.48022)))))))/1536,1-(iif((min(max((time-275)/55,0),1)*149.88399545401447)<=17.3594365008372,560.00459+(-17.315709999999967)*((min(max((time-275)/55,0),1)*149.88399545401447)-0)/17.3594365008372,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=51.7231693267818,542.68888+(-33.33327000000003)*((min(max((time-275)/55,0),1)*149.88399545401447)-17.3594365008372)/34.363732825944595,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=76.75591345308567,509.35561+(-24.99729000000002)*((min(max((time-275)/55,0),1)*149.88399545401447)-51.7231693267818)/25.032744126303868,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=86.93122567544523,484.35832+(-9.603849999999966)*((min(max((time-275)/55,0),1)*149.88399545401447)-76.75591345308567)/10.175312222359565,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=119.34463275865849,474.75447+(-28.37211000000002)*((min(max((time-275)/55,0),1)*149.88399545401447)-86.93122567544523)/32.41340708321326,iif((min(max((time-275)/55,0),1)*149.88399545401447)<=149.88399545401447,446.38236+(-29.16406999999998)*((min(max((time-275)/55,0),1)*149.88399545401447)-119.34463275865849)/30.539362695355976,417.21829)))))))/746)",
+				},
+				Width = Input { Value = 0.0078125, },
+				Height = Input { Value = 0.0078125, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 385, 445.5 } },
+		},
+		Background3 = Background {
+			Inputs = {
+				EffectMask = Input {
+					SourceOp = "MovingHeadMask_to_mcc_12",
+					Source = "Mask",
+				},
+				GlobalOut = Input { Value = 549, },
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				TopLeftRed = Input { Value = 1, },
+				TopLeftGreen = Input { Value = 1, },
+				TopLeftBlue = Input { Value = 1, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 55, 544.5 } },
+		},
+		QualityFit_AllElevenTroitskayaStationDots = BetterResize {
+			Inputs = {
+				Width = Input { Value = 1920, },
+				Height = Input { Value = 932, },
+				HiQOnly = Input { Value = 0, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Input = Input {
+					SourceOp = "AllElevenTroitskayaStationDots",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 605, 577.5 } },
+		},
+		Route_mcc_1 = Merge {
+			Inputs = {
+				Background = Input {
+					SourceOp = "Route_mcc_0",
+					Source = "Output",
+				},
+				Foreground = Input {
+					SourceOp = "Ink_mcc_1",
+					Source = "Output",
+				},
+				PerformDepthMerge = Input { Value = 0, }
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 313.5 } },
+		},
+		Draw_bkl_1 = PolylineMask {
+			DrawMode = "ClickAppend",
+			DrawMode2 = "InsertAndModify",
+			Inputs = {
+				BorderWidth = Input { Value = 0.001953125, },
+				Solid = Input { Value = 0, },
+				WriteLength = Input {
+					Value = 0,
+					Expression = "min(max((time-330)/25,0),1)",
+				},
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 932, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Polyline = Input {
+					SourceOp = "Draw_bkl_1Polyline",
+					Source = "Value",
+				},
+				Polyline2 = Input {
+					Value = Polyline {
+					},
+					Disabled = true,
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 214.5 } },
+		},
+		MovingHead_to_mcc_12Blend = BezierSpline {
+			SplineColor = { Red = 205, Green = 205, Blue = 205 },
+			CtrlWZoom = false,
+			KeyFrames = {
+				[0] = { 0, RH = { 124.666666666667, 0 }, Flags = { Linear = true } },
+				[374] = { 0, LH = { 249.333333333333, 0 }, RH = { 374.333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+				[375] = { 1, LH = { 374.666666666667, 0.666666666666667 }, RH = { 398.333333333333, 1 }, Flags = { Linear = true } },
+				[445] = { 1, LH = { 421.666666666667, 1 }, RH = { 446.333333333333, 0.666666666666667 }, Flags = { Linear = true } },
+				[449] = { 0, LH = { 447.666666666667, 0.333333333333333 }, RH = { 482.333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+				[549] = { 1, LH = { 515.666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+			}
+		},
+		Draw_bkl_0 = PolylineMask {
+			DrawMode = "ClickAppend",
+			DrawMode2 = "InsertAndModify",
+			Inputs = {
+				BorderWidth = Input { Value = 0.001953125, },
+				Solid = Input { Value = 0, },
+				WriteLength = Input {
+					Value = 0,
+					Expression = "min(max((time-330)/25,0),1)",
+				},
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 932, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Polyline = Input {
+					SourceOp = "Draw_bkl_0Polyline",
+					Source = "Value",
+				},
+				Polyline2 = Input {
+					Value = Polyline {
+					},
+					Disabled = true,
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 275, 181.5 } },
+		},
+		Draw_to_mccPolyline = BezierSpline {
+			SplineColor = { Red = 173, Green = 255, Blue = 47 },
+			CtrlWZoom = false,
+			NameSet = true,
+			KeyFrames = {
+				[0] = { 0, Flags = { Linear = true, LockedY = true }, Value = Polyline {
+						Points = {
+							{ Linear = true, X = -0.0664513020833333, Y = -0.250676394101877, RX = -0.00026722005208335, RY = 0.00773713583556745 },
+							{ Linear = true, X = -0.0672529622395834, Y = -0.227464986595174, LX = 0.00026722005208335, LY = -0.00773713583556745, RX = 0.00181254340277779, RY = 0.0148942225201073 },
+							{ Linear = true, X = -0.06181533203125, Y = -0.182782319034853, LX = -0.00181254340277779, LY = -0.0148942225201073, RX = 0.000289025607638882, RY = 0.0111694772117962 },
+							{ Linear = true, X = -0.0609482552083334, Y = -0.149273887399464, LX = -0.000289025607638882, LY = -0.0111694772117962, RX = 0.000729600694444462, RY = 0.00429126452189454 },
+							{ Linear = true, X = -0.058759453125, Y = -0.13640009383378, LX = -0.000729600694444462, LY = -0.00429126452189454, RX = 0.00340132378472221, RY = 0.0126774396782842 },
+							{ Linear = true, X = -0.0485554817708334, Y = -0.0983677747989277, LX = -0.00340132378472221, LY = -0.0126774396782842, RX = 0.00196645833333335, RY = 0.013031309204647 },
+							{ Linear = true, X = -0.0426561067708333, Y = -0.0592738471849866, LX = -0.00196645833333335, LY = -0.013031309204647, RX = 0.00374613281249999, RY = 0.00914941912421807 },
+							{ Linear = true, X = -0.0314177083333333, Y = -0.0318255898123324, LX = -0.00374613281249999, LY = -0.00914941912421807, RX = 0.00494680555555556, RY = 0.000803458445040187 },
+							{ Linear = true, X = -0.0165772916666667, Y = -0.0294152144772118, LX = -0.00494680555555556, LY = -0.000803458445040187, RX = 0.00483587239583333, RY = 0.00109152368185883 },
+							{ Linear = true, X = -0.00206967447916667, Y = -0.0261406434316354, LX = -0.00483587239583333, LY = -0.00109152368185883, RX = 0.00662960937499999, RY = 0.00458601429848079 },
+							{ Linear = true, X = 0.0178191536458333, Y = -0.012382600536193, LX = -0.00662960937499999, LY = -0.00458601429848079 }
+						}
+					} }
+			}
+		},
+		Draw_to_bkl = PolylineMask {
+			DrawMode = "ClickAppend",
+			DrawMode2 = "InsertAndModify",
+			Inputs = {
+				BorderWidth = Input { Value = 0.001953125, },
+				Solid = Input { Value = 0, },
+				WriteLength = Input {
+					Value = 0,
+					Expression = "min(max((time-275)/55,0),1)",
+				},
+				MaskWidth = Input { Value = 1920, },
+				MaskHeight = Input { Value = 932, },
+				PixelAspect = Input { Value = { 1, 1 }, },
+				Polyline = Input {
+					SourceOp = "Draw_to_bklPolyline",
+					Source = "Value",
+				},
+				Polyline2 = Input {
+					Value = Polyline {
+					},
+					Disabled = true,
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 385, 115.5 } },
+		},
+		Transform1 = Transform {
+			Inputs = {
+				Center = Input { Expression = "Point(0.5+(-0.07289349791667138)*(min(max((time-75)/175,0),1)*min(max((time-75)/175,0),1)*(3-2*min(max((time-75)/175,0),1))),0.5+(-0.27673185789489796)*(min(max((time-75)/175,0),1)*min(max((time-75)/175,0),1)*(3-2*min(max((time-75)/175,0),1))))", },
+				Size = Input { Expression = "(16^(1-(min(max((time-75)/175,0),1)*min(max((time-75)/175,0),1)*(3-2*min(max((time-75)/175,0),1)))))/16", },
+				Input = Input {
+					SourceOp = "QualityFit_LocalProjectDetail",
+					Source = "Output",
+				}
+			},
+			ViewInfo = OperatorInfo { Pos = { 165, 49.5 } },
+		}
+	},
+	Frames = {
+		{
+			FrameTypeID = "ChildFrame",
+			Mode = 3,
+			LayoutPreset = 0,
+			PresetName = "Default",
+			Left = 0,
+			Top = 0,
+			Width = 3400,
+			Height = 1281,
+			ZoneInfo = {
+				AuxRight = { Expanded = true },
+				Right = { Expanded = true, },
+				Left = { Expanded = false, },
+				AuxLeft = { Expanded = true },
+				["!Left"] = {
+				},
+				["!Right"] = {
+				}
+			},
+			ViewInfo = {
+				Keyframes = { Show = false, },
+				LayoutStrip = { Show = true, },
+				Inspector = { Show = true, RatioX = 100, RatioY = 1, },
+				Effects = { Show = false, },
+				Viewer2 = { Show = true, RatioX = 1, RatioY = 0.01, },
+				Comments = { Show = false },
+				Clips = { Show = false, },
+				ActionStrip = { Show = true, RatioX = 100, },
+				Time = { Show = true, RatioX = 100, },
+				MediaPool = { Show = false, },
+				Nodes = { Show = true, RatioX = 1, RatioY = 100, },
+				Metadata = { Show = false, },
+				Viewer1 = { Show = true, RatioX = 1, RatioY = 0.01, },
+				Spline = { Show = false, },
+				OuterColumns = {
+					RatioX = 100,
+					RatioY = 1,
+				},
+				OuterLeft = {
+				},
+				CenterSplit = {
+					RatioX = 1,
+					RatioY = 100,
+				},
+				OuterRight = {
+					PixelX = 420,
+					RatioY = 100,
+				},
+				InnerColumns = {
+					RatioX = 100,
+					RatioY = 2.00234192037471,
+				},
+				MainSplit = {
+					RatioX = 100,
+					RatioY = 0.997658079625293,
+				},
+				InnerLeft = {
+				},
+				InnerRight = {
+				},
+				ViewerSplit = {
+					RatioX = 100,
+					RatioY = 1,
+				}
+			},
+			Views = ordered() {
+				MediaPool = "MediaPoolView",
+				Effects = MultiView {
+					Active = "EffectView",
+					ViewList = ordered() {
+						EffectView = "EffectView"
+					},
+				},
+				Nodes = MultiView {
+					Active = "FlowView",
+					ViewList = ordered() {
+						FlowView = "FlowView"
+					},
+					FlowView = FlowView {
+						Flags = {
+							Navigator = true,
+							AutoHideNavigator = true,
+							AutoSnap = true,
+							RemoveRouters = true
+						},
+						NavigatorSize = { 200, 140 },
+						Direction = "Horizontal",
+						PipeStyle = "Direct",
+						RootScale = 1,
+						RootOffset = { 26, -186.152 }
+					}
+				},
+				Keyframes = MultiView {
+					Active = "TimelineView",
+					ViewList = ordered() {
+						TimelineView = "TimelineView"
+					},
+					TimelineView = TimelineView {
+						TreeControlState = {
+						},
+						DisplayMode = "All Tools",
+						ShowCurrentTimeTools = false,
+						Filter = "Show All",
+						ShowSelectedTools = false,
+						ShowAnimatedToolsOnly = false,
+						ShowEditBoxes = false,
+						KeyFrameView = {
+							Position = { Left = 232, Bottom = 324 },
+							ScaleX = 1.91276595744681,
+							OffsetX = -43.9936170212766,
+							OffsetY = 0,
+							AutoScaling = "scroll",
+							AutoSnapTo = "frame",
+							AutoSnapToGuidelines = false,
+							GuidelinesGrabEnabled = true,
+							GuidelinesSnapTo = "none"
+						},
+						Spreadsheet = { LeftPos = 232, Visible = false }
+					}
+				},
+				Spline = MultiView {
+					Active = "SplineView",
+					ViewList = ordered() {
+						SplineView = "SplineEditorView"
+					},
+					SplineView = SplineEditorView {
+						LeftPos = 264,
+						ScaleX = 0.2,
+						ScaleY = 0.00334448160535117,
+						OffsetX = -3.4,
+						OffsetY = 0,
+						AutoScaling = "scroll",
+						AutoSnapTo = "frame",
+						AutoSnapToGuidelines = false,
+						GuidelinesSnapTo = "frame",
+						ShowKeyMarkers = false,
+						IndependentHandles = false,
+						ShowNonSplineModifiers = false,
+						GuidelinesGrabEnabled = true,
+						ShowOneToolOnly = false,
+						ShowSelectedTools = false,
+						ShowAllInputs = false,
+						Filter = "Show All"
+					}
+				},
+				Inspector = MultiView {
+					Active = "Tools",
+					ViewList = ordered() {
+						Tools = "ControlView",
+						Modifiers = "ModifierView"
+					},
+				},
+				Viewer1 = MultiView {
+					Active = "LeftView",
+					ViewList = ordered() {
+						LeftView = "PreviewContainer"
+					},
+				},
+				Viewer2 = MultiView {
+					Active = "RightView",
+					ViewList = ordered() {
+						RightView = "PreviewContainer"
+					},
+				},
+				Time = "TimeView",
+				ActionStrip = "ActionStripView",
+				LayoutStrip = "LayoutStripView",
+				Clips = "ClipsView",
+				Metadata = "MetadataView"
+			},
+			Layout = {
+				{ ID = "LayoutStrip", FixedY = 36, Resolve = false, Flat = true },
+				{
+					{
+						{ ID = "MediaPool", Fusion = false, RatioX = 1 },
+						{ ID = "Effects", RatioX = 1 },
+						Zone = "Left",
+						Rows = 2,
+						PaneID = "OuterLeft",
+						PixelX = 420
+					},
+					{
+						{
+							{
+								{ ID = "MediaPool", Fusion = false, RatioX = 1 },
+								{ ID = "Effects", RatioX = 1 },
+								PaneID = "InnerLeft",
+								MaxViews = 1,
+								PixelX = 420,
+								Rows = 2,
+								Zone = "!Left"
+							},
+							{
+								{
+									{ ID = "Viewer1", RatioY = 0.01, RatioX = 1 },
+									{ ID = "Viewer2", RatioX = 1 },
+									RatioY = 1,
+									Columns = 2,
+									PaneID = "ViewerSplit"
+								},
+								{ ID = "Time", FixedY = 83, Photo = false, Flat = true },
+								RatioX = 1,
+								Rows = 2
+							},
+							{
+								{ ID = "Inspector", RatioY = 1 },
+								{ ID = "Metadata", RatioY = 1, Fusion = false },
+								PaneID = "InnerRight",
+								MaxViews = 1,
+								PixelX = 420,
+								Rows = 2,
+								Zone = "!Right"
+							},
+							RatioY = 2,
+							Columns = 3,
+							PaneID = "InnerColumns"
+						},
+						{ ID = "ActionStrip", FixedY = 50, Flat = true },
+						{
+							{ ID = "Nodes", RatioX = 1 },
+							{ ID = "Spline", Photo = false, RatioX = 1 },
+							{ ID = "Keyframes", Photo = false, RatioX = 1 },
+							RatioY = 1,
+							Columns = 3,
+							PaneID = "MainSplit"
+						},
+						{ Fusion = false, ID = "Clips", LARGE_FixedY = 160, MEDIUM_FixedY = 138, SMALL_FixedY = 110 },
+						RatioX = 1,
+						Rows = 4,
+						PaneID = "CenterSplit"
+					},
+					{
+						{ ID = "Inspector", RatioY = 1 },
+						{ ID = "Metadata", RatioY = 1, Fusion = false },
+						Zone = "Right",
+						Rows = 2,
+						PaneID = "OuterRight",
+						PixelX = 420
+					},
+					RatioY = 1,
+					Columns = 3,
+					PaneID = "OuterColumns"
+				},
+				RatioX = 1,
+				Rows = 2,
+				RatioY = 1
+			},
+			TopBar = {
+				Left = { "Left", "MediaPool", "Effects", "Clips", "Nodes", "Console" },
+				Right = { "Spline", "Keyframes", "Metadata", "Inspector", "Right" }
+			}
+		}
+	},
+	Prefs = {
+		Comp = {
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			Views = {
+				RightView = {
+					Viewer = {
+						Layer = ":Default"
+					},
+				},
+				LeftView = {
+				},
+			},
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "C:\\Users\\ZEA\\Videos\\CacheClip\\8466f67a-e45b-4aee-a59d-be9e292c44d1\\a2f71054-06fc-4403-9dd7-1759ab3ffa71\\d0e879cb-0aa5-453c-b9f2-f8341d5b40a3\\Fusion",
+				},
+			},
+			FrameFormat = {
+				Width = 1536,
+				Height = 746,
+				Rate = 25,
+				GuideRatio = 1.77777777777778,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			Unsorted = {
+				GlobalEnd = 549
+			},
+			SpellCheck = {
+			},
+		}
+	},
+}

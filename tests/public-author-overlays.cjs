@@ -1,0 +1,12 @@
+/* Public runtime + real author snapshots. Force API 403, leave raw/Pages real; no writes. */
+const{chromium}=require('playwright'),fs=require('fs'),path=require('path');
+(async()=>{const browser=await chromium.launch(require('./browser-options.cjs')()),checks=[],errors=[],out=path.resolve('outputs/publication-read-fallback-2026-12-09');try{
+ const release=require('../package.json').version,registry=JSON.parse(fs.readFileSync('workspace-registry.json','utf8'));
+ for(const w of registry.workspaces){const c=await browser.newContext({viewport:{width:1600,height:1100}});c.setDefaultTimeout(25000);await c.route('https://api.github.com/**',r=>r.fulfill({status:403,json:{message:'QA forced anonymous API failure'}}));
+  const p=await c.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto('https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace='+w.id+'&v='+release);await p.waitForSelector('#editor-entry:not([disabled])');await p.evaluate(()=>PresenterSlideController.open('U01'));await p.waitForSelector('[data-scene=U01]');
+  const state=await p.evaluate(()=>({version:showRelease,title:document.querySelector('#stage h1').textContent,arrows:document.querySelectorAll('[data-object]').length,header:document.querySelector('.slide-meta')?.textContent,source:PresenterWorkspace.publicationSource}));
+  checks.push({name:w.id+': actual public overlays survive API failure',ok:state.version===release&&state.arrows===4&&state.header?.includes('Московская регистрация')&&state.title==='Эко Бунино – Москва с лесом по соседству',state});
+  const client=await c.newPage();client.on('pageerror',e=>errors.push(e.message));await client.goto(new URL(await p.locator('#client-link').getAttribute('href'),p.url()).href);await client.waitForFunction(()=>document.querySelectorAll('[data-object]').length===4);checks.push({name:w.id+': public client overlays are present',ok:(await client.locator('.slide-meta').innerText()).includes('Новомосковская')});
+  if(w.id==='marial'){await p.screenshot({path:path.join(out,'public-maria-manager.png'),fullPage:true});await client.screenshot({path:path.join(out,'public-maria-client.png'),fullPage:true});}await c.close();
+ }checks.push({name:'No runtime exceptions',ok:!errors.length});
+ }finally{await browser.close();fs.writeFileSync(path.join(out,'public-checks.json'),JSON.stringify({checks,errors},null,2));}if(checks.some(x=>!x.ok)||errors.length)throw Error('Public overlays check failed');console.log(JSON.stringify({passed:checks.length,errors}));})().catch(e=>{console.error(e);process.exit(1)});

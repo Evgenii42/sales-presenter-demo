@@ -1,0 +1,402 @@
+{
+  "width": 1536,
+  "height": 746,
+  "fps": 25,
+  "frames": 750,
+  "seconds": 30,
+  "transitionFrames": 8,
+  "scenes": [
+    {
+      "id": "city",
+      "title": "Из «Эко Бунино» - на учебу, работу и встречи",
+      "start": 0,
+      "frames": 125,
+      "base": "content/meeting-2026-12-16/route-motion-v4/layers/city-life-base.png",
+      "photos": [
+        {
+          "id": "project-home",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/city-life-project-home.png",
+          "pivot": [
+            0.1728515625,
+            0.47587131367292224
+          ],
+          "start": 0,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "mgu",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/city-life-mgu.png",
+          "pivot": [
+            0.3671875,
+            0.6876675603217158
+          ],
+          "start": 0,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "rudn",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/city-life-rudn.png",
+          "pivot": [
+            0.6881510416666666,
+            0.6876675603217158
+          ],
+          "start": 0,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "kremlin",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/city-life-kremlin.png",
+          "pivot": [
+            0.3671875,
+            0.47587131367292224
+          ],
+          "start": 0,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "vdnh",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/city-life-vdnh.png",
+          "pivot": [
+            0.6881510416666666,
+            0.47587131367292224
+          ],
+          "start": 0,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "city",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/city-life-city.png",
+          "pivot": [
+            0.3671875,
+            0.26407506702412864
+          ],
+          "start": 0,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "gallery",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/city-life-gallery.png",
+          "pivot": [
+            0.6881510416666666,
+            0.26407506702412864
+          ],
+          "start": 0,
+          "fadeFrames": 0,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        }
+      ]
+    },
+    {
+      "id": "stadiums",
+      "title": "Вечер, который хочется провести на матче",
+      "start": 125,
+      "frames": 125,
+      "base": "content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-base.png",
+      "photos": [
+        {
+          "id": "luzhniki",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-luzhniki.png",
+          "pivot": [
+            0.09114583333333333,
+            0.631367292225201
+          ],
+          "start": 125,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "spartak",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-spartak.png",
+          "pivot": [
+            0.408203125,
+            0.631367292225201
+          ],
+          "start": 127,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "dynamo",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-dynamo.png",
+          "pivot": [
+            0.7252604166666666,
+            0.631367292225201
+          ],
+          "start": 129,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "cska",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-cska.png",
+          "pivot": [
+            0.09114583333333333,
+            0.29892761394101874
+          ],
+          "start": 131,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "lokomotiv",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-lokomotiv.png",
+          "pivot": [
+            0.408203125,
+            0.29892761394101874
+          ],
+          "start": 133,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "torpedo",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stadiums-life-torpedo.png",
+          "pivot": [
+            0.7252604166666666,
+            0.29892761394101874
+          ],
+          "start": 133,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        }
+      ]
+    },
+    {
+      "id": "airports",
+      "title": "В отпуск - или навстречу близким",
+      "start": 250,
+      "frames": 200,
+      "base": "content/meeting-2026-12-16/route-motion-v4/layers/airports-life-base.png",
+      "photos": [
+        {
+          "id": "vnukovo",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/airports-life-vnukovo.png",
+          "pivot": [
+            0.1025390625,
+            0.631367292225201
+          ],
+          "start": 250,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "sheremetyevo",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/airports-life-sheremetyevo.png",
+          "pivot": [
+            0.5784505208333334,
+            0.631367292225201
+          ],
+          "start": 252,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "domodedovo",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/airports-life-domodedovo.png",
+          "pivot": [
+            0.1025390625,
+            0.29892761394101874
+          ],
+          "start": 254,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "zhukovsky",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/airports-life-zhukovsky.png",
+          "pivot": [
+            0.5784505208333334,
+            0.29892761394101874
+          ],
+          "start": 256,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        }
+      ]
+    },
+    {
+      "id": "stations-a",
+      "title": "К родным или на выходные в другой город",
+      "start": 450,
+      "frames": 100,
+      "base": "content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-base.png",
+      "photos": [
+        {
+          "id": "leningradsky",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-leningradsky.png",
+          "pivot": [
+            0.1201171875,
+            0.6112600536193029
+          ],
+          "start": 450,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "yaroslavsky",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-yaroslavsky.png",
+          "pivot": [
+            0.3095703125,
+            0.6112600536193029
+          ],
+          "start": 452,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "kazansky",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-kazansky.png",
+          "pivot": [
+            0.4990234375,
+            0.6112600536193029
+          ],
+          "start": 454,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "kievsky",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-kievsky.png",
+          "pivot": [
+            0.6884765625,
+            0.6112600536193029
+          ],
+          "start": 456,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "belorussky",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stations-a-life-belorussky.png",
+          "pivot": [
+            0.8779296875,
+            0.6112600536193029
+          ],
+          "start": 458,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        }
+      ]
+    },
+    {
+      "id": "stations-b",
+      "title": "К родным или на выходные в другой город",
+      "start": 550,
+      "frames": 100,
+      "base": "content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-base.png",
+      "photos": [
+        {
+          "id": "paveletsky",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-paveletsky.png",
+          "pivot": [
+            0.1201171875,
+            0.6112600536193029
+          ],
+          "start": 550,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "kursky",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-kursky.png",
+          "pivot": [
+            0.3095703125,
+            0.6112600536193029
+          ],
+          "start": 552,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "rizhsky",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-rizhsky.png",
+          "pivot": [
+            0.4990234375,
+            0.6112600536193029
+          ],
+          "start": 554,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "savyolovsky",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-savyolovsky.png",
+          "pivot": [
+            0.6884765625,
+            0.6112600536193029
+          ],
+          "start": 556,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        },
+        {
+          "id": "vostochny",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/stations-b-life-vostochny.png",
+          "pivot": [
+            0.8779296875,
+            0.6112600536193029
+          ],
+          "start": 558,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        }
+      ]
+    },
+    {
+      "id": "personal",
+      "title": "Квартира, от которой начинается ваш день",
+      "start": 650,
+      "frames": 100,
+      "base": "content/meeting-2026-12-16/route-motion-v4/layers/personal-life-base.png",
+      "photos": [
+        {
+          "id": "project-life",
+          "path": "content/meeting-2026-12-16/route-motion-v4/layers/personal-life-project-life.png",
+          "pivot": [
+            0.7486979166666666,
+            0.4691689008042895
+          ],
+          "start": 650,
+          "fadeFrames": 8,
+          "zoomFrom": 1,
+          "zoomTo": 1.05
+        }
+      ]
+    }
+  ],
+  "projectEvidence": "outputs/route-life-frame-2026-12-18/provenance.json",
+  "animation": "Native Fusion photo zoom, reveal, chapter crossfades and page translation"
+}

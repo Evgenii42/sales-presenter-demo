@@ -1,0 +1,1 @@
+{"errors":["Initial module had a use-strict directive with a default factory parameter, which Node rejects as a syntax error."],"correction":"Factory receives an ordinary parameter and defaults it inside its body. Syntax checks precede browser acceptance."}

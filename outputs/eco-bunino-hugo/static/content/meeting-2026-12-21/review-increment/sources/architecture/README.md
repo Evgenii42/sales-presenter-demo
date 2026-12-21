@@ -1,0 +1,1 @@
+Use build.py with FFMPEG_BIN and FFPROBE_BIN set to your installed binaries. Fonts and source assets are included. The four mastered movies retain their exact chapters; software-version differences can change encoded bytes. All schemes are illustrative, not specifications for a particular lot.

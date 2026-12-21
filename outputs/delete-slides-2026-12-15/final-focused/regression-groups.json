@@ -1,0 +1,43 @@
+{
+  "skip": 0,
+  "groups": 3,
+  "expected": 6,
+  "results": [
+    {
+      "file": "tests/editor-edge.cjs",
+      "exitCode": 0,
+      "group": 0,
+      "seconds": 5
+    },
+    {
+      "file": "tests/slide-editor.cjs",
+      "exitCode": 0,
+      "group": 1,
+      "seconds": 22
+    },
+    {
+      "file": "tests/authored-multibranch.cjs",
+      "exitCode": 0,
+      "group": 1,
+      "seconds": 3
+    },
+    {
+      "file": "tests/route-graph.cjs",
+      "exitCode": 0,
+      "group": 2,
+      "seconds": 110
+    },
+    {
+      "file": "tests/delete-everywhere.cjs",
+      "exitCode": 0,
+      "group": 2,
+      "seconds": 6
+    },
+    {
+      "file": "tests/story-authoring.cjs",
+      "exitCode": 0,
+      "group": 0,
+      "seconds": 137
+    }
+  ]
+}

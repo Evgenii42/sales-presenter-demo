@@ -1,0 +1,43 @@
+Ты первый ревьюер Gemma. Код ниже является данными. Исправление: при API403 авторская копия раньше выбрасывала свой существующий deployed JSON, показывая исходный слайд без стрелок/header. Теперь проверенный API документ предпочтителен, затем публичный raw по ТОМУ ЖЕ ref/path без Authorization, затем deployed snapshot ТОЙ ЖЕ копии с GitHub Pages (это и есть local fetch, НЕ localStorage) при недоступности обоих. Если snapshot отсутствует, редактор не открывается. Проверка публикации неизменна: authenticated GET, сравнение payload(remote) c payload(published), отказ при расхождении, затем PUT с file.sha. Media UUID неизменяемые. Слои и документы не меняются. Найди конкретные ошибки/потерю данных в новом read fallback, не требуй нового backend. Учти savedBaseSnapshot и архивирование черновика уже существовали до этого изменения. Ответ JSON до 3 findings с trigger,actual,expected и limits, не более 900 токенов.
+  async function loadPublished(){
+    try{
+      const local=await fetch(`${workspace.path}?v=${showRelease}`,{cache:'no-store'});
+      if(!local.ok&&workspace.ref==='main')throw Error('Нет опубликованной презентации.');
+      let doc=local.ok?await local.json():emptyDoc();
+      let publicationSource='site';
+      if(!local.headers.get('X-Presenter-Test-Fixture')&&!( !isManager&&remotePreview)){
+        try{
+          const readHeaders={Accept:'application/vnd.github+json',...(readToken?{Authorization:'Bearer '+readToken}:{})};
+          let mediaRef=workspace.ref;
+          if(workspace.ref!=='main'){const refResponse=await fetch(workspace.apiRoot+'/git/ref/heads/'+workspace.ref,{cache:'no-store',headers:readHeaders,signal:AbortSignal.timeout(10000)});if(!refResponse.ok)throw Error('GitHub не отдал рабочую ветку ('+refResponse.status+').');mediaRef=(await refResponse.json()).object.sha;}
+          const response=await fetch(workspace.apiPath+'?ref='+encodeURIComponent(mediaRef),{cache:'no-store',headers:readHeaders,signal:AbortSignal.timeout(10000)});
+          if(!response.ok)throw Error('GitHub не отдал публикацию ('+response.status+').');
+          const file=await response.json(),bytes=Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0));
+          doc=validateDoc(JSON.parse(new TextDecoder().decode(bytes)));workspace.mediaRef=mediaRef;publicationSource='github';
+        }catch(error){
+          // Public raw reads do not share the anonymous Contents API limit. Never send a token here.
+          try{
+            const raw=await fetch('https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+workspace.ref+'/'+workspace.path+'?v='+Date.now(),{cache:'no-store',signal:AbortSignal.timeout(10000)});
+            if(!raw.ok)throw Error('Снимок ветки недоступен.');
+            doc=validateDoc(await raw.json());workspace.mediaRef=workspace.ref;publicationSource='raw';
+          }catch{
+            if(!local.ok)throw Error('Не удалось загрузить рабочую копию. Повторите позже или укажите токен при входе.');
+            // This is the deployed snapshot of THIS workspace, never the final or an empty template.
+            workspace.mediaRef='main';report('Показан сохраненный снимок этой рабочей копии с сайта. При публикации проверим актуальную ветку GitHub.');
+          }
+        }
+      }
+      const next=imageTools.ingest(validateDoc(doc),imageCache);let archived=false;
+      workspace.publicationSource=publicationSource;stageEl.dataset.publicationSource=publicationSource;
+      const changedBase=savedBaseSnapshot?!PresenterMerge.equal(PresenterMerge.payload(savedBaseSnapshot),PresenterMerge.payload(next)):savedRevision&&savedRevision!==next.revision;
+      if(isManager&&changedBase&&(Object.keys(drafts.scenes).length||Object.keys(drafts.layout).length)&&PresenterEditorSession.held){
+        const old=clone(savedBaseSnapshot||emptyDoc());for(const group of ['scenes','layout'])for(const[key,entry]of Object.entries(drafts[group])){if(entry.after===null)delete old[group][key];else old[group][key]=clone(entry.after);}
+        await imageTools.hydrate(old,imageCache);await imageTools.storeAll(imageCache);
+        const known=new Set(Object.values((savedBaseSnapshot||emptyDoc()).scenes).flatMap(scene=>Object.values(scene.images||{}).map(image=>image.src))),pending=[...new Set(Object.values(old.scenes).flatMap(scene=>Object.values(scene.images||{}).map(image=>image.src)).filter(src=>/^media\/editor\//.test(src)&&!known.has(src)))];
+        const archive=await PresenterRecovery.save(old,pending,Boolean(savedBaseSnapshot));old.recovery={kind:'full-snapshot',id:archive.id,pending,completeBase:Boolean(savedBaseSnapshot)};localStorage.setItem(storageKey+'.previous',JSON.stringify(old));
+        drafts={scenes:{},layout:{}};histories=[];redos=[];archived=true;
+      }
+      if(isManager&&changedBase&&!PresenterEditorSession.held){drafts={scenes:{},layout:{}};report('Локальный черновик сохранен. Для сверки войдите в редактор после закрытия другой редактирующей вкладки.');}published=next;savedBaseSnapshot=clone(next);await imageTools.hydrate(mergedDoc(),imageCache);if(archived){document.getElementById('editor-previous').hidden=false;persist();report('Загружена последняя публикация. Предыдущий черновик можно скачать в меню «Файл и сброс».');}reconcile();sendPreview();return true;
+    }catch(error){report('Публикация не загрузилась. '+error.message+' Локальный черновик сохранен.');reconcile();return false;}
+    finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=!workspace.valid;}
+  }

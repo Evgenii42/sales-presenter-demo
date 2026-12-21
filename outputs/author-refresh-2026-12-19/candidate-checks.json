@@ -1,0 +1,129 @@
+{
+  "checks": [
+    {
+      "name": "nikitas prepared content equals final: workspaces/nikitas/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas prepared content equals final: workspaces/nikitas/base.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas prepared content equals final: presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas deployed snapshot/baseline: workspaces/nikitas/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas deployed snapshot/baseline: workspaces/nikitas/base.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas deployed snapshot/baseline: team/accepted/nikitas.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas retains prior history and frozen main",
+      "ok": true
+    },
+    {
+      "name": "nikitas every referenced media blob equals main",
+      "ok": true
+    },
+    {
+      "name": "nikitas accepted receipt references the prepared head",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz prepared content equals final: workspaces/evgeniiz/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz prepared content equals final: workspaces/evgeniiz/base.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz prepared content equals final: presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz deployed snapshot/baseline: workspaces/evgeniiz/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz deployed snapshot/baseline: workspaces/evgeniiz/base.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz deployed snapshot/baseline: team/accepted/evgeniiz.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz retains prior history and frozen main",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz every referenced media blob equals main",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz accepted receipt references the prepared head",
+      "ok": true
+    },
+    {
+      "name": "zhanna prepared content equals final: workspaces/zhanna/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna prepared content equals final: workspaces/zhanna/base.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna prepared content equals final: presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna deployed snapshot/baseline: workspaces/zhanna/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna deployed snapshot/baseline: workspaces/zhanna/base.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna deployed snapshot/baseline: team/accepted/zhanna.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna retains prior history and frozen main",
+      "ok": true
+    },
+    {
+      "name": "zhanna every referenced media blob equals main",
+      "ok": true
+    },
+    {
+      "name": "zhanna accepted receipt references the prepared head",
+      "ok": true
+    },
+    {
+      "name": "Final presentation is unchanged",
+      "ok": true
+    },
+    {
+      "name": "Maria fallback remains exact: workspaces/marial/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Maria fallback remains exact: workspaces/marial/base.json",
+      "ok": true
+    },
+    {
+      "name": "Registry preserves all existing authors and adds only Zhanna",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
