@@ -118,3 +118,8 @@ body:not(.editor-on) .scene-frame.video-captions-below .frame-note>span{display:
 /* Choice inputs stay beside their label instead of inheriting the full-width text-field rule. */
 .editor-dialog input:is([type=checkbox],[type=radio]){width:16px;height:16px;flex:0 0 16px;padding:0;margin:0;accent-color:#007bfc}
 .editor-dialog label:has(> input:is([type=checkbox],[type=radio])){display:flex;align-items:center;gap:8px}
+/* Videos use their own intrinsic ratio; fixed photo templates must not pillarbox them.
+   Keep the complete frame in manager/client/editor views, without cropping or dark fill. */
+#stage .scene-frame:has(>video),#stage .company-evidence-visual:has(>video){height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;background:#fff}
+#stage .scene-frame>video,#stage .company-evidence-visual>video{display:block;width:100%;height:auto!important;min-height:0;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;background:#fff}
+#stage .scene-frame.video-captions-below:has(>video)::before{display:none}

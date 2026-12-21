@@ -1,0 +1,14 @@
+{
+  "model": "gemma4-local-review",
+  "messages": [
+    {
+      "role": "user",
+      "content": "First model review, local Gemma only. User asks remove dark vertical video side bands EVERYWHERE, preserve complete frame/no cropping/correct proportions. Actual publicT01.2: {\"src\": \"media/editor/main-photo-t01-2-4132152a.webm\", \"currentSrc\": \"https://evgenii42.github.io/sales-presenter-demo/media/editor/main-photo-t01-2-4132152a.webm\", \"width\": 1920, \"height\": 1080, \"videoRect\": {\"x\": 838.719970703125, \"y\": 269.3550109863281, \"width\": 706.56005859375, \"height\": 343.4666442871094, \"top\": 269.3550109863281, \"right\": 1545.280029296875, \"bottom\": 612.8216552734375, \"left\": 838.719970703125}, \"frameRect\": {\"x\": 838.719970703125, \"y\": 269.3550109863281, \"width\": 706.56005859375, \"height\": 343.4666442871094, \"top\": 269.3550109863281, \"right\": 1545.280029296875, \"bottom\": 612.8216552734375, \"left\": 838.719970703125}, \"videoBackground\": \"rgb(21, 40, 58)\", \"frameBackground\": \"rgb(237, 246, 255)\", \"fit\": \"contain\", \"inline\": \"object-fit: contain;\"}\nCause CSS intrinsic1920x1080 placed in ~706x343ratio2.057 fixed-heighttemplate;object-fitcontain causesdarkpillarboxes fromdesign.css video background#15283a. Proposed CSSonly override ineditor.css loadedafterdesign: .scene-frame:has(>video)includingpresentation-canvas selectors height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;background:#fff. Direct video width:100%;height:auto!important;aspect-ratio:auto!important;object-fit:contain!important;background:#fff. Replaced video intrinsicratio establishesnaturalparentheight. Caption-below grid pseudo currentlyforces16/9; disableonlyvideo-captions-below::before,videoitselfestablishesgridrowheight,keepnotesrowunchanged. Company-evidence-visual>video preservecompleteintrinsicvideo viawidth100,heightauto,objectfitcontain,whitebackground;donotalterimage rules ormediaJSON. Checkbothmanager/clientactualT01.2(16:9),legacy1536x746,captionbelow,on/offeditor andimagecontrol unchanged. No media reencoding/cropping/Git/authordata. ReviewconcreteCSSregressionrisks."
+    }
+  ],
+  "temperature": 0.1,
+  "max_tokens": 800,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  }
+}
