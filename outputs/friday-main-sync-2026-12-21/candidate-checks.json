@@ -1,0 +1,549 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "exact allowed paths 210867508",
+      "ok": true
+    },
+    {
+      "name": "exact allowed paths 98ceff48f",
+      "ok": true
+    },
+    {
+      "name": "main exact Friday ",
+      "ok": true
+    },
+    {
+      "name": "archive exact Evgenii ",
+      "ok": true
+    },
+    {
+      "name": "editor-1 main snapshot presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 main snapshot base.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 main accepted ",
+      "ok": true
+    },
+    {
+      "name": "editor-2 main snapshot presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 main snapshot base.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 main accepted ",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz main snapshot presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz main snapshot base.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz main accepted ",
+      "ok": true
+    },
+    {
+      "name": "friday-789 main snapshot presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 main snapshot base.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 main accepted ",
+      "ok": true
+    },
+    {
+      "name": "marial main snapshot presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "marial main snapshot base.json",
+      "ok": true
+    },
+    {
+      "name": "marial main accepted ",
+      "ok": true
+    },
+    {
+      "name": "nikitas main snapshot presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas main snapshot base.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas main accepted ",
+      "ok": true
+    },
+    {
+      "name": "zhanna main snapshot presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna main snapshot base.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna main accepted ",
+      "ok": true
+    },
+    {
+      "name": "main exact Friday outputs/eco-bunino-hugo/static/",
+      "ok": true
+    },
+    {
+      "name": "archive exact Evgenii outputs/eco-bunino-hugo/static/",
+      "ok": true
+    },
+    {
+      "name": "editor-1 main snapshot outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 main snapshot outputs/eco-bunino-hugo/static/base.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 main accepted outputs/eco-bunino-hugo/static/",
+      "ok": true
+    },
+    {
+      "name": "editor-2 main snapshot outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 main snapshot outputs/eco-bunino-hugo/static/base.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 main accepted outputs/eco-bunino-hugo/static/",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz main snapshot outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz main snapshot outputs/eco-bunino-hugo/static/base.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz main accepted outputs/eco-bunino-hugo/static/",
+      "ok": true
+    },
+    {
+      "name": "friday-789 main snapshot outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 main snapshot outputs/eco-bunino-hugo/static/base.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 main accepted outputs/eco-bunino-hugo/static/",
+      "ok": true
+    },
+    {
+      "name": "marial main snapshot outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "marial main snapshot outputs/eco-bunino-hugo/static/base.json",
+      "ok": true
+    },
+    {
+      "name": "marial main accepted outputs/eco-bunino-hugo/static/",
+      "ok": true
+    },
+    {
+      "name": "nikitas main snapshot outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas main snapshot outputs/eco-bunino-hugo/static/base.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas main accepted outputs/eco-bunino-hugo/static/",
+      "ok": true
+    },
+    {
+      "name": "zhanna main snapshot outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna main snapshot outputs/eco-bunino-hugo/static/base.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna main accepted outputs/eco-bunino-hugo/static/",
+      "ok": true
+    },
+    {
+      "name": "archive every preexisting file exact except additive registry",
+      "ok": true
+    },
+    {
+      "name": "archive parent preserves old Evgenii history",
+      "ok": true
+    },
+    {
+      "name": "editor-1 guarded changes against frozen current runtime",
+      "ok": true
+    },
+    {
+      "name": "editor-1 retains prior history",
+      "ok": true
+    },
+    {
+      "name": "editor-1 exact source presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 exact source workspaces/editor-1/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 exact source workspaces/editor-1/base.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 exact source team/accepted/editor-1.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 exact source outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 exact source outputs/eco-bunino-hugo/static/workspaces/editor-1/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 exact source outputs/eco-bunino-hugo/static/workspaces/editor-1/base.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 exact source outputs/eco-bunino-hugo/static/team/accepted/editor-1.json",
+      "ok": true
+    },
+    {
+      "name": "editor-1 every source media blob preserved",
+      "ok": true
+    },
+    {
+      "name": "editor-1 accepted receipt pins refreshed head",
+      "ok": true
+    },
+    {
+      "name": "editor-2 guarded changes against frozen current runtime",
+      "ok": true
+    },
+    {
+      "name": "editor-2 retains prior history",
+      "ok": true
+    },
+    {
+      "name": "editor-2 exact source presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 exact source workspaces/editor-2/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 exact source workspaces/editor-2/base.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 exact source team/accepted/editor-2.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 exact source outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 exact source outputs/eco-bunino-hugo/static/workspaces/editor-2/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 exact source outputs/eco-bunino-hugo/static/workspaces/editor-2/base.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 exact source outputs/eco-bunino-hugo/static/team/accepted/editor-2.json",
+      "ok": true
+    },
+    {
+      "name": "editor-2 every source media blob preserved",
+      "ok": true
+    },
+    {
+      "name": "editor-2 accepted receipt pins refreshed head",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz guarded changes against frozen current runtime",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz retains prior history",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz exact source presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz exact source workspaces/evgeniiz/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz exact source workspaces/evgeniiz/base.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz exact source team/accepted/evgeniiz.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz exact source outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz exact source outputs/eco-bunino-hugo/static/workspaces/evgeniiz/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz exact source outputs/eco-bunino-hugo/static/workspaces/evgeniiz/base.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz exact source outputs/eco-bunino-hugo/static/team/accepted/evgeniiz.json",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz every source media blob preserved",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz accepted receipt pins refreshed head",
+      "ok": true
+    },
+    {
+      "name": "friday-789 guarded changes against frozen current runtime",
+      "ok": true
+    },
+    {
+      "name": "friday-789 retains prior history",
+      "ok": true
+    },
+    {
+      "name": "friday-789 exact source presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 exact source workspaces/friday-789/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 exact source workspaces/friday-789/base.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 exact source team/accepted/friday-789.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 exact source outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 exact source outputs/eco-bunino-hugo/static/workspaces/friday-789/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 exact source outputs/eco-bunino-hugo/static/workspaces/friday-789/base.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 exact source outputs/eco-bunino-hugo/static/team/accepted/friday-789.json",
+      "ok": true
+    },
+    {
+      "name": "friday-789 every source media blob preserved",
+      "ok": true
+    },
+    {
+      "name": "friday-789 accepted receipt pins refreshed head",
+      "ok": true
+    },
+    {
+      "name": "marial guarded changes against frozen current runtime",
+      "ok": true
+    },
+    {
+      "name": "marial retains prior history",
+      "ok": true
+    },
+    {
+      "name": "marial exact source presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "marial exact source workspaces/marial/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "marial exact source workspaces/marial/base.json",
+      "ok": true
+    },
+    {
+      "name": "marial exact source team/accepted/marial.json",
+      "ok": true
+    },
+    {
+      "name": "marial exact source outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "marial exact source outputs/eco-bunino-hugo/static/workspaces/marial/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "marial exact source outputs/eco-bunino-hugo/static/workspaces/marial/base.json",
+      "ok": true
+    },
+    {
+      "name": "marial exact source outputs/eco-bunino-hugo/static/team/accepted/marial.json",
+      "ok": true
+    },
+    {
+      "name": "marial every source media blob preserved",
+      "ok": true
+    },
+    {
+      "name": "marial accepted receipt pins refreshed head",
+      "ok": true
+    },
+    {
+      "name": "nikitas guarded changes against frozen current runtime",
+      "ok": true
+    },
+    {
+      "name": "nikitas retains prior history",
+      "ok": true
+    },
+    {
+      "name": "nikitas exact source presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas exact source workspaces/nikitas/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas exact source workspaces/nikitas/base.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas exact source team/accepted/nikitas.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas exact source outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas exact source outputs/eco-bunino-hugo/static/workspaces/nikitas/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas exact source outputs/eco-bunino-hugo/static/workspaces/nikitas/base.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas exact source outputs/eco-bunino-hugo/static/team/accepted/nikitas.json",
+      "ok": true
+    },
+    {
+      "name": "nikitas every source media blob preserved",
+      "ok": true
+    },
+    {
+      "name": "nikitas accepted receipt pins refreshed head",
+      "ok": true
+    },
+    {
+      "name": "zhanna guarded changes against frozen current runtime",
+      "ok": true
+    },
+    {
+      "name": "zhanna retains prior history",
+      "ok": true
+    },
+    {
+      "name": "zhanna exact source presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna exact source workspaces/zhanna/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna exact source workspaces/zhanna/base.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna exact source team/accepted/zhanna.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna exact source outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna exact source outputs/eco-bunino-hugo/static/workspaces/zhanna/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna exact source outputs/eco-bunino-hugo/static/workspaces/zhanna/base.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna exact source outputs/eco-bunino-hugo/static/team/accepted/zhanna.json",
+      "ok": true
+    },
+    {
+      "name": "zhanna every source media blob preserved",
+      "ok": true
+    },
+    {
+      "name": "zhanna accepted receipt pins refreshed head",
+      "ok": true
+    },
+    {
+      "name": "archive accepted snapshot creates no pending old edits",
+      "ok": true
+    },
+    {
+      "name": "shared runtime remains exact",
+      "ok": true
+    }
+  ]
+}

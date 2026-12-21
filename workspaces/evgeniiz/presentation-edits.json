@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "d12e66cb-8fd1-4e54-a695-090440318aee",
+  "revision": "3d25054a-3c4a-4d42-9215-430a6bed9dd3",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -31,8 +31,9 @@
         "nav-detail-U01": "От запроса к проверке",
         "nav-title-B06": "Окружение и благоустройство",
         "stage-10-visibility": "hidden",
-        "apartment-stories-enabled": "yes",
-        "apartment-family-min-rooms": "2"
+        "apartment-stories-enabled": "no",
+        "apartment-family-min-rooms": "2",
+        "meeting-closing-enabled": "yes"
       },
       "objects": [],
       "images": {}
@@ -232,7 +233,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-current-64d6b92d.webm",
+          "src": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -262,7 +263,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-t02-1-r02-40438b3c.webm",
+          "src": "media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -282,18 +283,13 @@
         "manager-cue-title": "Больше маршрутов для привычных направлений",
         "manager-archive-route-proof": "В брендовых материалах рассматриваются связи с Южным Бутовом, Калужским шоссе и трассой Солнцево — Бутово — Варшавское шоссе.\nЭтот кадр объясняет развитие района. Для решения о сегодняшней дороге используем действующий маршрут; сроки и открытие конкретного участка сверяются отдельно.",
         "context": "",
-        "manager-cue-action-display": "collapsed",
-        "video-autostart-delay-ms": "2000",
-        "route-review": "v1"
+        "manager-cue-action-display": "collapsed"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-t02-2-current-1537d33d.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false
+          "src": "media/editor/af1befc8-3570-5fcd-9582-55c12e5c98d7.webp",
+          "fit": "contain"
         }
       },
       "positions": {},
@@ -322,21 +318,10 @@
         "manager-cue-proof": "• До Красной площади на машине без пробок — от 50 минут, до аэропорта Внуково — от 15 минут.\n• Главное здание МГУ — Ленинские горы, 1.\n• Большая спортивная арена «Лужники» — улица Лужники, 24, строение 1.",
         "title": "Жить у леса, встречаться в центре",
         "manager-cue-title": "Жить у леса, встречаться в центре",
-        "manager-cue-action-display": "collapsed",
-        "video-autostart-delay-ms": "2000",
-        "route-review": "v1",
-        "video-caption-placement": "below"
+        "manager-cue-action-display": "collapsed"
       },
       "objects": [],
-      "images": {
-        "hero": {
-          "src": "media/editor/route-t02-3-current-133f2d21.webm",
-          "kind": "video",
-          "fit": "contain",
-          "muted": true,
-          "loop": false
-        }
-      },
+      "images": {},
       "positions": {
         "caption:102e72ed-7a8f-4f2d-a6d3-b954b6caa767": {
           "x": 29.131265495941836,
@@ -393,21 +378,10 @@
         "manager-cue-action": "",
         "manager-cue-proof": "• Музей-усадьба «Остафьево» объединяет усадебный дом и парк с прудом.\n• Аквапарк «Мореон» — Ясенево, Голубинская улица, 16. В комплексе также работают термы.\n• В Южном Бутове есть прогулочные маршруты вдоль Черневских прудов.\n• Еще одно направление для прогулок на юго-западе Москвы — Битцевский лес.",
         "manager-cue-title": "Выходные — повод выбрать новое направление",
-        "manager-cue-action-display": "collapsed",
-        "video-autostart-delay-ms": "2000",
-        "route-review": "v1",
-        "video-caption-placement": "below"
+        "manager-cue-action-display": "collapsed"
       },
       "objects": [],
-      "images": {
-        "hero": {
-          "src": "media/editor/route-t02-4-current-c80aca59.webm",
-          "kind": "video",
-          "fit": "contain",
-          "muted": true,
-          "loop": false
-        }
-      },
+      "images": {},
       "positions": {
         "caption:4eca1c0a-b01f-41f9-b534-9af31ecae019": {
           "x": 36.86838299204469,
@@ -450,21 +424,10 @@
         "manager-cue-action": "",
         "manager-cue-proof": "• У жилых домов есть наземные парковки.\n• Отдельный многоуровневый паркинг рассчитан по проекту на 499 машиномест. ",
         "manager-cue-title": "Парковка без лишних кругов",
-        "manager-cue-action-display": "collapsed",
-        "video-autostart-delay-ms": "2000",
-        "route-review": "v1",
-        "video-caption-placement": "below"
+        "manager-cue-action-display": "collapsed"
       },
       "objects": [],
-      "images": {
-        "hero": {
-          "src": "media/editor/route-t02-5-current-b588bbce.webm",
-          "kind": "video",
-          "fit": "contain",
-          "muted": true,
-          "loop": false
-        }
-      },
+      "images": {},
       "positions": {
         "caption:39fdc357-60fe-42e5-ac25-1c13caf7081b": {
           "x": 38.16797432504597,
@@ -500,7 +463,7 @@
         "title": "Когда удобнее оставить машину и поехать на метро",
         "manager-cue": "Даже если вы каждый день за рулем, в центр иногда проще поехать на метро. От «Новомосковской» до «Охотного Ряда» можно добраться без пересадок и не искать парковку в центре.",
         "manager-cue-action": "",
-        "manager-cue-proof": "Главы: 0:00 - Другой способ попасть в галерею; 0:03 - В город · Третьяковская галерея; 0:12 - Аэропорты · где заканчивается расчет; 0:18 - К родным · вокзалы; 0:33 - Сравнить полные маршруты; 0:37 - Следующая семейная поездка; 0:44.12 - Все 26 направлений по времени. Все минуты относятся только к метро от Новомосковской, не к дороге от квартиры. Для аэропортов, кроме Внуково, показан участок до станции пересадки, дальнейший транспорт считается отдельно. Расчет исходных маршрутов: nametro.info, 18.12.2026. Личный адрес и время выезда проверяем на карте. Повторный показ этого ролика запускается кнопкой «Воспроизвести». Фото и лицензии: content/meeting-2026-12-16/route-film-v3/photo-credits.html.",
+        "manager-cue-proof": "• От «Новомосковской» по Сокольнической линии без пересадок доступны «Университет», «Спортивная» и «Охотный Ряд».\n• На «Парке культуры» есть переход на Кольцевую линию.\n• По Троицкой линии до «Новаторской» можно доехать без пересадки и перейти на Большую кольцевую.\n• До площади трех вокзалов можно доехать по Сокольнической линии без пересадки до «Комсомольской».",
         "manager-cue-title": "Когда удобнее оставить машину и поехать на метро",
         "manager-cue-action-display": "collapsed",
         "manager-archive-route-preproduction": "Полные исходные поля этого кадра сохранены в outputs/route-video-production-2026-12-18/before.json.",
@@ -509,13 +472,12 @@
         "manager-archive-route-film-v3": "Прежняя редакция на 44 секунды сохранена в outputs/route-motion-2026-12-18/before-apply.json и по прежнему адресу WebM.",
         "manager-archive-route-film-v4": "30-секундная версия теперь начинается видом Эко Бунино и заканчивается жизнью во дворе. Назначения, минуты и управление сохранены. Происхождение фото: outputs/route-life-frame-2026-12-18/provenance.json.",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "video-autostart-once": "meeting"
+        "video-autostart-delay-ms": "2000"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-t02-6-current-1fd577f7.webm",
+          "src": "media/editor/82586fe9-c493-5340-8c88-204a4b0737ee.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -584,7 +546,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-t01-1-r02-88f44fb9.webm",
+          "src": "media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -597,9 +559,9 @@
     "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]": {
       "fields": {
         "intro": "Учеба, работа, встречи и отдых - посмотрим поездки, которые важны именно вам.",
-        "manager-cue": "На метро можно добраться до университета, центра или вокзалов. Посмотрим несколько примеров поездок: на учебу, на матч, к рейсу или к близким. А куда вы ездите чаще всего? Ваш маршрут сравним от конкретного корпуса.",
+        "manager-cue": "От «Новомосковской» можно без пересадок доехать до «Охотного Ряда», а еще до МГУ и площади трех вокзалов. Это удобно и в будни, когда вы ездите на работу или учебу, и в поездках с багажом.",
         "manager-cue-action": "",
-        "manager-cue-proof": "Главы: 0:00 - Выбрать место до поезда; 0:06.6 - Город · ВДНХ, учеба, работа и встречи; 0:15.6 - Аэропорты · участок в метро и пересадка; 0:21.6 - Ленинградский, Ярославский, Казанский и другие вокзалы; 0:36.6 - Пешая часть считается отдельно; 0:41.08 - Встреча в саду; 0:53.48 - Все 26 направлений по времени. Все минуты относятся только к метро от Новомосковской, не к дороге от квартиры. Для аэропортов, кроме Внуково, показан участок до станции пересадки, дальнейший транспорт считается отдельно. Расчет исходных маршрутов: nametro.info, 18.12.2026. Личный адрес и время выезда проверяем на карте. Повторный показ этого ролика запускается кнопкой «Воспроизвести». Фото и лицензии: content/meeting-2026-12-16/route-film-v3/photo-credits.html.",
+        "manager-cue-proof": "• От «Новомосковской» по Сокольнической линии можно доехать до МГУ (станция «Университет») и «Лужников» («Спортивная»).\n• До «Охотного Ряда» — без пересадок через «Парк культуры» и «Кропоткинскую».\n• От «Бунинской аллеи» до «Боровицкой» — одна пересадка с «Улицы Старокачаловской» на «Бульвар Дмитрия Донского».\n• Станция «Аэропорт Внуково» находится у терминала А. До Шереметьева от «Белорусской» идет аэроэкспресс.",
         "title": "От дома к метро и любимым местам",
         "manager-cue-title": "От дома к метро и любимым местам",
         "manager-cue-action-display": "collapsed",
@@ -609,13 +571,12 @@
         "manager-archive-route-film-v3": "Прежняя редакция на 44 секунды сохранена в outputs/route-motion-2026-12-18/before-apply.json и по прежнему адресу WebM.",
         "manager-archive-route-film-v4": "30-секундная версия теперь начинается видом Эко Бунино и заканчивается жизнью во дворе. Назначения, минуты и управление сохранены. Происхождение фото: outputs/route-life-frame-2026-12-18/provenance.json.",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "video-autostart-once": "meeting"
+        "video-autostart-delay-ms": "2000"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-t01-2-current-1ce5b142.webm",
+          "src": "media/editor/82586fe9-c493-5340-8c88-204a4b0737ee.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -628,10 +589,10 @@
     "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]": {
       "fields": {
         "title": "Впереди — новые маршруты",
-        "intro": "Строящаяся станция Сосенки продолжит Троицкую линию и даст еще один вариант поездок по городу.",
-        "manager-cue": "В районе строят Сосенки. Будущая станция продолжит Троицкую линию: можно будет доехать до Новаторской с пересадкой на БКЛ или до ЗИЛа и пересесть на МЦК. Пока Сосенки строятся, сравним ваш обычный путь через действующую Новомосковскую.",
+        "intro": "Действующая линия и строящееся продолжение показаны отдельно.",
+        "manager-cue": "Сейчас от «Новомосковской» можно уехать по двум линиям метро. Ближе к кварталу строят станцию «Сосенки». Когда этот участок откроется, от нее можно будет доехать без пересадок и до Троицка, и до Большой кольцевой линии.",
         "manager-cue-action": "",
-        "manager-cue-proof": "Сосенки строятся у пересечения Калужского шоссе и проектируемого проезда 7032. Действующая Троицкая линия связывает Новомосковскую с ЗИЛом; на Новаторской есть пересадка на БКЛ. Карта в ролике показывает станцию относительно одного из корпусов Эко Бунино, затем отдаляет географическую схему до метро и МЦК Москвы. Соединения станций схематичны: это не план тоннелей, будущих выходов или пешего маршрута. Минуты подхода и срок открытия не обещаем. Статус: transport.mos.ru/mostrans/all_news/132122 и /129069. Координаты: открытые данные HH, ориентир корпуса на Куприна; подложка OpenStreetMap. В новой редакции зеленая линия тоньше, 11 станций отмечены точками. Прорисованы выходы на БКЛ через Новаторскую и на МЦК через ЗИЛ. Ориентиры nametro.info: примерно 17 минут до Новаторской и 29 минут до ЗИЛа от действующей Новомосковской по линии 16, без подхода и пешего перехода. Калькуляторы дают разные оценки; время уточняем для реальной поездки. Будущие минуты от Сосенок не рассчитаны. В финале Илья приглашает Веру к себе. Расчетные минуты относятся к действующей станции, не к будущим Сосенкам.",
+        "manager-cue-proof": "• «Сосенки» строятся на пересечении Калужского шоссе и проектируемого проезда № 7032. Это следующая станция после «Новомосковской» в сторону Троицка.\n• Завершение строительства участка из шести станций до «Троицка» город планирует в 2029 году.\n• После открытия от «Сосенок» можно будет доехать без пересадки до «Новаторской» и перейти на Большую кольцевую линию.",
         "manager-cue-title": "Впереди — новые маршруты",
         "manager-cue-action-display": "collapsed",
         "manager-archive-route-preproduction": "Полные исходные поля этого кадра сохранены в outputs/route-video-production-2026-12-18/before.json.",
@@ -642,7 +603,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-t01-3-current-ab24aff1.webm",
+          "src": "media/editor/8879f5c1-4955-5fa5-9c87-3e007af9d094.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -719,19 +680,18 @@
         "title": "Школа № 338 в Эко Бунино",
         "manager-cue": "В центре квартала уже работает школа «Альфа». Здесь есть классы с первого по одиннадцатый, так что ребенок может учиться рядом с домом до самого выпуска. А после уроков останется больше времени на прогулки и занятия.",
         "manager-cue-action": "",
-        "manager-cue-proof": "• Площадка «Альфа» школы № 338 открылась в сентябре 2026 года на проспекте Куприна, 30, строение 3. Корпус рассчитан на 825 учеников с 1-го по 11-й класс.\n• Для естественных наук оборудованы семь лабораторных комплексов. Есть класс робототехники и ИТ-полигон с 3D-печатью.\n• Есть мастерская живописи, хореографический класс, два спортзала и актовый зал на 295 мест.\n• Вся школа № 338 заняла 153-е место в рейтинге RAEX за 2026 год по числу выпускников, поступивших в ведущие вузы России. Отдельного места у «Альфы» в этом рейтинге нет.\n\nСтатусы школ, вместимость и сроки 2027/2029 переданы по исходным материалам и требуют актуального подтверждения. Наличие оборудования не гарантирует запись в робокласс. Уточните возраст, условия зачисления и доступность занятий. Анимационная история иллюстрирует возможный опыт ребенка.",
+        "manager-cue-proof": "• Площадка «Альфа» школы № 338 открылась в сентябре 2026 года на проспекте Куприна, 30, строение 3. Корпус рассчитан на 825 учеников с 1-го по 11-й класс.\n• Для естественных наук оборудованы семь лабораторных комплексов. Есть класс робототехники и ИТ-полигон с 3D-печатью.\n• Есть мастерская живописи, хореографический класс, два спортзала и актовый зал на 295 мест.\n• Вся школа № 338 заняла 153-е место в рейтинге RAEX за 2026 год по числу выпускников, поступивших в ведущие вузы России. Отдельного места у «Альфы» в этом рейтинге нет.",
         "context": "",
         "manager-cue-title": "Школа № 338 в Эко Бунино",
         "manager-archive-meeting-school": "Исходная запись до видео: outputs/stage-five-transcript-2026-12-18/two-video-patch.json; подробности сохранены без удаления.",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-context-url": "content/meeting-2026-12-20/block5-friends-r02/manager-context.html#E01.1"
+        "video-autostart-delay-ms": "2000"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block5-friends-r02-e01-1-60613092.webm",
+          "src": "media/editor/053841e6-0841-5017-80a4-e40e1628976f.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -1513,8 +1473,7 @@
         "transport-1": "mt",
         "choice-2": "Личный автомобиль",
         "next-2": "T02.1",
-        "transport-2": "auto",
-        "route-review": "v1"
+        "transport-2": "auto"
       },
       "objects": [],
       "images": {}
@@ -1548,7 +1507,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-current-64d6b92d.webm",
+          "src": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -1575,7 +1534,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-current-64d6b92d.webm",
+          "src": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -1602,7 +1561,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-current-64d6b92d.webm",
+          "src": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -1797,7 +1756,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-current-64d6b92d.webm",
+          "src": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -1824,7 +1783,7 @@
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/route-u05-current-64d6b92d.webm",
+          "src": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -2193,22 +2152,21 @@
     "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]": {
       "fields": {
         "intro": "",
-        "title": "Маленькими шагами - к большим открытиям",
+        "title": "Маленькими шагами — к большим открытиям",
         "manager-cue": "В квартале уже работают три детских сада. Один из них находится в одном здании со школой. Если дети разного возраста ходят сюда вместе, утром можно проводить обоих за одну прогулку.",
         "manager-cue-action": "",
-        "manager-cue-proof": "• В квартале работают три детских сада. Дошкольный блок «Альфы» на проспекте Куприна, 30, строение 3, открыт в сентябре 2026 года.\n• В этом блоке 200 мест в восьми группах для детей от 3 до 7 лет.\n• В кабинетах развивающих игр есть подвижная перегородка. Для музыки и физкультуры оборудованы отдельные залы.\n• Есть кабинеты логопеда и психолога, а также зона ожидания для родителей.\n\nВремя 5 минут нужно проверить от выбранного корпуса. Статусы садов, количество мест и срок 2029 переданы по исходным материалам; их актуальность нужно подтвердить. Сдача здания не равна началу занятий. Анимационная история иллюстрирует возможный опыт ребенка.",
+        "manager-cue-proof": "• В квартале работают три детских сада. Дошкольный блок «Альфы» на проспекте Куприна, 30, строение 3, открыт в сентябре 2026 года.\n• В этом блоке 200 мест в восьми группах для детей от 3 до 7 лет.\n• В кабинетах развивающих игр есть подвижная перегородка. Для музыки и физкультуры оборудованы отдельные залы.\n• Есть кабинеты логопеда и психолога, а также зона ожидания для родителей.",
         "context": "",
         "manager-cue-title": "Маленькими шагами — к большим открытиям",
         "manager-archive-meeting-school": "Исходная запись до видео: outputs/stage-five-transcript-2026-12-18/two-video-patch.json; подробности сохранены без удаления.",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-context-url": "content/meeting-2026-12-20/block5-friends-r02/manager-context.html#E01.3"
+        "video-autostart-delay-ms": "2000"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block5-friends-r02-e01-3-b7cf5dc3.webm",
+          "src": "media/editor/f566f716-0519-5d43-86cb-3d63d6d4a822.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -2302,22 +2260,10 @@
         "manager-cue-proof": "• В школьном корпусе «Альфа» оборудованы хореографический класс и мастерская акварели, живописи и рисунка.\n• Для технического творчества есть класс робототехники и оборудование для 3D-печати.\n• На «Самолет Арене» работает школа фигурного катания.",
         "context": "",
         "manager-archive-stage-five-completion": "Полная исходная запись, включая уникальные тексты и позиции, сохранена в outputs/infrastructure-films-2026-12-18/stage-five-completion-proposal.json и before-completion-apply.json.",
-        "manager-cue-action-display": "collapsed",
-        "video-autostart-delay-ms": "2000",
-        "route-review": "v1",
-        "manager-context-url": "content/meeting-2026-12-20/block5-friends-r02/manager-context.html#E01.4",
-        "video-caption-placement": "below"
+        "manager-cue-action-display": "collapsed"
       },
       "objects": [],
-      "images": {
-        "hero": {
-          "src": "media/editor/block5-friends-r02-e01-4-5e2bb8cf.webm",
-          "kind": "video",
-          "fit": "contain",
-          "muted": true,
-          "loop": false
-        }
-      },
+      "images": {},
       "positions": {
         "caption:92b16253-1a4b-4dec-882f-90df57fa9a6b": {
           "x": 44.63944622182164,
@@ -2331,11 +2277,11 @@
       "captions": [
         {
           "id": "caption-0",
-          "text": "Творчество и технологии"
+          "text": "Творчество и языки"
         },
         {
           "id": "92b16253-1a4b-4dec-882f-90df57fa9a6b",
-          "text": "Занятия по интересам"
+          "text": "Плавание и движение"
         },
         {
           "id": "ad1b83f1-d2b4-4f75-9a5a-47fd98e15222",
@@ -2586,13 +2532,12 @@
         "manager-map-query": "Эко Бунино лес экотропа проспект Куприна",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-context-url": "content/meeting-2026-12-20/block5-friends-r02/manager-context.html#E02.1"
+        "video-autostart-delay-ms": "2000"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block5-friends-r02-e02-1-b0c13640.webm",
+          "src": "media/editor/friday-trim-e02-1-4d5c3b0f.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -2631,13 +2576,12 @@
         "manager-map-query": "XFIT Point Эко Бунино проспект Куприна 38 корпус 1",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-context-url": "content/meeting-2026-12-20/block5-friends-r02/manager-context.html#E02.3"
+        "video-autostart-delay-ms": "2000"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block5-friends-r02-e02-3-ba6245b0.webm",
+          "src": "media/editor/friday-trim-e02-3-8cde1e7c.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -2890,13 +2834,12 @@
         "manager-map-query": "Эко Бунино кафе пекарни супермаркеты",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-context-url": "content/meeting-2026-12-20/block5-friends-r02/manager-context.html#E03.1"
+        "video-autostart-delay-ms": "2000"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block5-friends-r02-e03-1-a4d4ca00.webm",
+          "src": "media/editor/friday-trim-e03-1-7540d0e6.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -2927,13 +2870,12 @@
         "manager-map-query": "МЕГА Теплый Стан",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-context-url": "content/meeting-2026-12-20/block5-friends-r02/manager-context.html#E03.2"
+        "video-autostart-delay-ms": "2000"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block5-friends-r02-e03-2-830bf032.webm",
+          "src": "media/editor/friday-trim-e03-2-05ce1f78.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -3178,13 +3120,12 @@
         "manager-map-query": "Горздрав проспект Куприна 34/2 Москва",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-context-url": "content/meeting-2026-12-20/block5-friends-r02/manager-context.html#E04.1"
+        "video-autostart-delay-ms": "2000"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block5-friends-r02-e04-1-0bc923af.webm",
+          "src": "media/editor/friday-trim-e04-1-e8b1ac34.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -3207,13 +3148,12 @@
         "manager-map-query": "Поликлиника Троицкая филиал 2 Фитаревская 27с1 Москва",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-context-url": "content/meeting-2026-12-20/block5-friends-r02/manager-context.html#E04.2"
+        "video-autostart-delay-ms": "2000"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block5-friends-r02-e04-2-bafb6f73.webm",
+          "src": "media/editor/friday-trim-e04-2-68aa99ad.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -3478,33 +3418,47 @@
     "[\"eko-bunino\",\"U07R\",\"brand\",\"\",0,\"media/brand/photo-39a172dcfdb8f624d9ac.webp\"]": {
       "fields": {
         "intro": "",
-        "title": "У выходного может быть свой маршрут",
-        "manager-cue": "Для выходного можно выбрать кино, покупки или прогулку в квартале. В «Бутово Молл» работает кинотеатр. Теперь вернемся домой и посмотрим места для отдыха во дворе.",
-        "manager-cue-action": "00-04 с: Выбрать кино или покупки. «Бутово Молл» · Чечерский проезд, 51.\n04-08 с: Или остаться на прогулку у дома. Бульвар между домами Эко Бунино.\n08-12 с: Вернуться в свой привычный квартал. Дальше - места для вашего отдыха во дворе.",
-        "manager-cue-proof": "Кинотеатр «Синема Парк» подтвержден официальной страницей ТРЦ «Бутово Молл», Чечерский проезд, 51: https://butovomall.ru/shops/sinema-park/. Время дороги не обещается. Бульвар и вид квартала - исходные фотографии проекта. Аквапарк, космические развлечения и строительные игры не подписываются на фото торгового центра. Точный путь к ТРЦ выбираем отдельно.",
-        "context": "",
-        "manager-archive-stage-five-completion": "Полная исходная запись, включая уникальные тексты и позиции, сохранена в outputs/infrastructure-films-2026-12-18/stage-five-completion-proposal.json и before-completion-apply.json.",
-        "manager-cue-action-display": "collapsed",
+        "title": "Все важное — на своем месте",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-order": "",
-        "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-context-url": "content/meeting-2026-12-20/block5-friends-r02/manager-context.html#U07R"
+        "slide-meta-order": "e277d4fe-5c5a-47f5-a4a7-58772a865e2e",
+        "slide-meta-e277d4fe-5c5a-47f5-a4a7-58772a865e2e-icon": "check",
+        "slide-meta-e277d4fe-5c5a-47f5-a4a7-58772a865e2e-text": "От прогулки по району — к чувству дома",
+        "slide-meta-e277d4fe-5c5a-47f5-a4a7-58772a865e2e-detail": "",
+        "manager-cue": "Школа, сад, магазины и места для занятий спортом находятся в самом квартале. При выборе корпуса можно сразу учесть, куда вы ходите каждый день, и сократить привычную дорогу. Теперь посмотрим, как устроены дворы.",
+        "manager-cue-action": "",
+        "manager-cue-proof": "• Образование — площадка «Альфа» на проспекте Куприна, 30, строение 3, со школьным и дошкольным отделениями.\n• Аптека «Горздрав» — проспект Куприна, 34/2.\n• Фитнес-клуб — проспект Куприна, 38, корпус 1. В квартале также есть крытая ледовая арена.",
+        "context": "",
+        "manager-archive-stage-five-completion": "Полная исходная запись, включая уникальные тексты и позиции, сохранена в outputs/infrastructure-films-2026-12-18/stage-five-completion-proposal.json и before-completion-apply.json.",
+        "manager-cue-action-display": "collapsed"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block5-friends-r02-u07r-b02f7ff2.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false,
-          "autoplay": false
+          "src": "media/editor/25b3eec2-d9ed-45ab-9f66-667c49cc63e6.webp",
+          "fit": "cover"
         }
       },
-      "positions": {},
-      "captions": []
+      "positions": {
+        "caption:2fd3d729-c45e-42d7-a94e-d563bee445aa": {
+          "x": 19.18147859664853,
+          "y": 90.63456531418754
+        },
+        "caption:4e1a002e-0297-42ce-9c1f-1e8fbed1707a": {
+          "x": 51.64082965256953,
+          "y": 90.64754538059138
+        }
+      },
+      "captions": [
+        {
+          "id": "2fd3d729-c45e-42d7-a94e-d563bee445aa",
+          "text": "Вашим привычкам здесь найдется место"
+        },
+        {
+          "id": "4e1a002e-0297-42ce-9c1f-1e8fbed1707a",
+          "text": "Все рядом, чтобы жить по-своему"
+        }
+      ]
     },
     "[\"eko-bunino\",\"U07\",\"brand\",\"\",4,\"media/brand/photo-67739d66044e753ae118.webp\"]": {
       "fields": {
@@ -5406,9 +5360,9 @@
         "title": "Спорт внутри проекта",
         "intro": "",
         "context": "",
-        "manager-cue": "Можно начать с короткой разминки во дворе. Здесь есть уличные тренажеры и площадки для активных игр. Затем посмотрим прогулку у дома и тренировку после работы.",
+        "manager-cue": "На такую площадку можно выйти прямо из дома, даже если до ужина осталось всего полчаса. Ребенок успеет размяться и поиграть с друзьями, а вам не придется везти его на тренировку.",
         "manager-cue-action": "",
-        "manager-cue-proof": "В кадре - дворовая площадка по исходному фото проекта. Дворовые тренажеры и места для активных игр показаны в брендовых материалах. Отдельная спортивная зона школы «Альфа» не означает свободный доступ всем жителям; ее условия уточняются отдельно. Два следующих фильма показывают прогулку и занятия после работы. Исходная детская редакция этого кадра сохранена в before.json.",
+        "manager-cue-proof": "• В квартале есть дворовые тренажеры и площадки для активных игр.\n• Отдельная спортивная зона на территории «Альфы» включает футбольное поле, беговые дорожки и площадки для баскетбола и волейбола.",
         "manager-archive-stage-five-completion": "Полная исходная запись, включая уникальные тексты и позиции, сохранена в outputs/infrastructure-films-2026-12-18/stage-five-completion-proposal.json и before-completion-apply.json.",
         "manager-cue-action-display": "collapsed"
       },
@@ -5787,134 +5741,309 @@
     },
     "[\"eko-bunino\",\"B06\",\"brand\",\"\",0,\"media/brand/photo-f3936e37bf6f58086246.webp\"]": {
       "fields": {
-        "intro": "Игровые площадки, места для движения и спокойного отдыха. Посмотрим то, что подходит вашим привычкам.",
-        "title": "Двор для вашего обычного дня",
-        "manager-cue-action": "Покажите только выбранные истории. Если выбрано несколько, они пройдут по очереди. В конце сопоставьте место отдыха и путь к нему с выбранным подъездом.",
+        "intro": "Для спокойного отдыха — перголы, скамейки и настольные игры. Для движения — уличные тренажеры, турники и поляны для йоги. Детей ждут площадки для разных возрастов и уникальный игровой парк, а собак — площадка с оборудованием для дрессировки.",
+        "title": "Двор, где всем хорошо",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-icon": "family",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-text": "Прогулки с близкими",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-detail": "",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-icon": "park",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-text": "Движение и отдых у дома",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-detail": "",
-        "slide-meta-order": "38190a64-089c-5258-a0ca-a88aea05984d,00925c64-849e-5e11-a1a5-06af6a4f6bf4",
-        "context": "",
-        "manager-cue": "После обычного дня можно выйти с ребенком, размяться на площадке, присесть под перголой или пройтись с питомцем. Посмотрим подходящие вам варианты, затем свяжем их с выбранным корпусом.",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Использованы переданные фотографии дворов и бульвара Эко Бунино. Зоны и путь к ним нужно сверять с конкретным корпусом на просмотре. Фотографии не подтверждают абсолютную тишину, свободное место или доступность каждого объекта в любое время. Полное исходное оформление сохранено в phase-two/before.json."
+        "slide-meta-order": "b0701630-64e2-49a7-871a-bd2b48e71553,33aeade2-181f-45e2-8993-62dadaf303e0,d967cb0d-22d0-4749-87fa-3704bd2eaf43",
+        "slide-meta-b0701630-64e2-49a7-871a-bd2b48e71553-icon": "heart",
+        "slide-meta-b0701630-64e2-49a7-871a-bd2b48e71553-text": "Продумано для разных поколений",
+        "slide-meta-b0701630-64e2-49a7-871a-bd2b48e71553-detail": "",
+        "slide-meta-33aeade2-181f-45e2-8993-62dadaf303e0-icon": "star",
+        "slide-meta-33aeade2-181f-45e2-8993-62dadaf303e0-text": "От тихого отдыха до активных игр",
+        "slide-meta-33aeade2-181f-45e2-8993-62dadaf303e0-detail": "",
+        "slide-meta-d967cb0d-22d0-4749-87fa-3704bd2eaf43-icon": "sun",
+        "slide-meta-d967cb0d-22d0-4749-87fa-3704bd2eaf43-text": "Счастье детства — в шаге от подъезда",
+        "slide-meta-d967cb0d-22d0-4749-87fa-3704bd2eaf43-detail": "",
+        "manager-cue-action": "Для спокойного отдыха — перголы, скамейки и настольные игры. Для движения — уличные тренажеры, турники и поляны для йоги. Детей ждут площадки для разных возрастов и уникальный игровой парк, а собак — площадка с оборудованием для дрессировки."
       },
-      "objects": [],
+      "objects": [
+        {
+          "id": "d733275b-9f00-4157-851b-faed23e9cada",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 129.22919991385393,
+          "y": 542.4464268451534,
+          "w": -10.94595775778717,
+          "h": 46.58913201400287
+        },
+        {
+          "id": "a6167145-9b72-4db9-8170-4be3fad5eeeb",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 265.05019630671245,
+          "y": 672.6911482509071,
+          "w": -43.316695847597146,
+          "h": 26.450336089946404
+        },
+        {
+          "id": "9e6b1500-8741-4f13-aaf4-6537aeb36b59",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 548.2494595595557,
+          "y": 557.1249100599039,
+          "w": 79.55139162851208,
+          "h": 35.668506595390795
+        },
+        {
+          "id": "6c3d1018-992f-4ec9-90cc-5a0b3d33e09c",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 812.2385092764721,
+          "y": 514.3420796810319,
+          "w": -10.628767201054643,
+          "h": 89.45500897400484
+        }
+      ],
       "images": {
         "hero": {
-          "src": "media/brand/photo-186880ad16c9ba94884e.webp",
+          "src": "media/editor/6a794390-e13c-4857-a011-37b9a530d0ea.webp",
           "fit": "cover"
         }
       },
-      "positions": {},
-      "captions": []
+      "positions": {
+        "caption:94d55a9e-8817-416f-a6ea-a04098f0a42c": {
+          "x": 49.02625082789454,
+          "y": 55.10675345101046
+        },
+        "caption:33ff4bb0-4a0a-49e6-ac00-590cb3c72bb9": {
+          "x": 80.66236382605179,
+          "y": 45.51210046880199
+        },
+        "caption:0531b6f5-fc4b-4908-bf7f-8392ecac9f14": {
+          "x": 14.445217410240716,
+          "y": 48.27908221624827
+        },
+        "caption:d804ce16-cb17-4cee-91d8-4f4d5da5a4a5": {
+          "x": 35.090848755242085,
+          "y": 74.55167202817077
+        }
+      },
+      "captions": [
+        {
+          "id": "94d55a9e-8817-416f-a6ea-a04098f0a42c",
+          "text": "Выше качели — \nгромче смех"
+        },
+        {
+          "id": "33ff4bb0-4a0a-49e6-ac00-590cb3c72bb9",
+          "text": "Детям — приключения. \nРодителям — передышка"
+        },
+        {
+          "id": "0531b6f5-fc4b-4908-bf7f-8392ecac9f14",
+          "text": "Покорять вершины, \nне покидая двора"
+        },
+        {
+          "id": "d804ce16-cb17-4cee-91d8-4f4d5da5a4a5",
+          "text": "Маленьким непоседам — \nбольшой простор"
+        }
+      ]
     },
     "[\"eko-bunino\",\"B06\",\"brand\",\"\",5,\"media/brand/photo-39a172dcfdb8f624d9ac.webp\"]": {
       "fields": {
-        "intro": "Игровые площадки, места для движения и спокойного отдыха. Посмотрим то, что подходит вашим привычкам.",
-        "title": "Двор для вашего обычного дня",
+        "intro": "Дворы Эко Бунино зонированы: места для спокойного отдыха расположены вдали от шумных площадок. А на аллее вас ждет пергола с качелями — для чтения, неспешных бесед и минут наедине с собой.",
+        "title": "Здесь можно никуда не спешить",
         "context": "",
-        "manager-cue": "После обычного дня можно выйти с ребенком, размяться на площадке, присесть под перголой или пройтись с питомцем. Посмотрим подходящие вам варианты, затем свяжем их с выбранным корпусом.",
-        "manager-cue-action": "Покажите только выбранные истории. Если выбрано несколько, они пройдут по очереди. В конце сопоставьте место отдыха и путь к нему с выбранным подъездом.",
+        "manager-cue": "«После работы можно выйти на короткую прогулку, задержаться у игровой площадки или посидеть под перголой. В выходные — выбрать лесной маршрут, тренировку или новое направление за пределами квартала.»",
+        "manager-cue-action": "Свяжите двор и окружение с привычками клиента. Покажите тихие и активные зоны на фотографиях; доступ, ограждения и правила пользования уточняйте для нужного двора.",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-icon": "family",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-text": "Прогулки с близкими",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-detail": "",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-icon": "park",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-text": "Движение и отдых у дома",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-detail": "",
-        "slide-meta-order": "38190a64-089c-5258-a0ca-a88aea05984d,00925c64-849e-5e11-a1a5-06af6a4f6bf4",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Использованы переданные фотографии дворов и бульвара Эко Бунино. Зоны и путь к ним нужно сверять с конкретным корпусом на просмотре. Фотографии не подтверждают абсолютную тишину, свободное место или доступность каждого объекта в любое время. Полное исходное оформление сохранено в phase-two/before.json."
+        "slide-meta-order": "ebf806c0-b781-48ac-bfad-a3ba543262f7",
+        "slide-meta-ebf806c0-b781-48ac-bfad-a3ba543262f7-icon": "heart",
+        "slide-meta-ebf806c0-b781-48ac-bfad-a3ba543262f7-text": "С заботой о личном пространстве",
+        "slide-meta-ebf806c0-b781-48ac-bfad-a3ba543262f7-detail": ""
       },
       "objects": [],
-      "images": {
-        "hero": {
-          "src": "media/brand/photo-186880ad16c9ba94884e.webp",
-          "fit": "cover"
+      "images": {},
+      "positions": {
+        "caption:8150c17a-9121-4e68-98ec-2b24fdad06c3": {
+          "x": 77.03503539344702,
+          "y": 90.26267095925705
         }
       },
-      "positions": {},
-      "captions": []
+      "captions": [
+        {
+          "id": "caption-0",
+          "text": "Выбрать тихий уголок для отдыха"
+        },
+        {
+          "id": "caption-1",
+          "text": "Сделать паузу вдали от шумных игр"
+        },
+        {
+          "id": "8150c17a-9121-4e68-98ec-2b24fdad06c3",
+          "text": "Побыть наедине со своими мыслями"
+        }
+      ]
     },
     "[\"eko-bunino\",\"B06\",\"brand\",\"\",4,\"media/environment-dog-training.webp\"]": {
       "fields": {
-        "intro": "Игровые площадки, места для движения и спокойного отдыха. Посмотрим то, что подходит вашим привычкам.",
-        "title": "Двор для вашего обычного дня",
-        "manager-cue-action": "Покажите только выбранные истории. Если выбрано несколько, они пройдут по очереди. В конце сопоставьте место отдыха и путь к нему с выбранным подъездом.",
+        "intro": "Здесь продумали комфорт не только жителей, но и их четвероногих друзей — чтобы время вместе приносило еще больше радости.",
+        "title": "Позаботились о вас. И о вашем питомце",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-icon": "family",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-text": "Прогулки с близкими",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-detail": "",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-icon": "park",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-text": "Движение и отдых у дома",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-detail": "",
-        "slide-meta-order": "38190a64-089c-5258-a0ca-a88aea05984d,00925c64-849e-5e11-a1a5-06af6a4f6bf4",
-        "context": "",
-        "manager-cue": "После обычного дня можно выйти с ребенком, размяться на площадке, присесть под перголой или пройтись с питомцем. Посмотрим подходящие вам варианты, затем свяжем их с выбранным корпусом.",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Использованы переданные фотографии дворов и бульвара Эко Бунино. Зоны и путь к ним нужно сверять с конкретным корпусом на просмотре. Фотографии не подтверждают абсолютную тишину, свободное место или доступность каждого объекта в любое время. Полное исходное оформление сохранено в phase-two/before.json."
+        "slide-meta-order": "22490bfb-a03c-43b7-8209-9579dd9b83af",
+        "slide-meta-22490bfb-a03c-43b7-8209-9579dd9b83af-icon": "heart",
+        "slide-meta-22490bfb-a03c-43b7-8209-9579dd9b83af-text": "Счастье — гулять вместе",
+        "slide-meta-22490bfb-a03c-43b7-8209-9579dd9b83af-detail": "",
+        "manager-cue-action": "Здесь продумали комфорт не только жителей, но и их четвероногих друзей — чтобы время вместе приносило еще больше радости."
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/brand/photo-186880ad16c9ba94884e.webp",
+          "src": "media/editor/ff6cf40b-abc7-4e3a-b2db-4d84bf5160f2.webp",
           "fit": "cover"
         }
       },
-      "positions": {},
-      "captions": []
+      "positions": {
+        "caption:ea0835fa-b2fe-4e49-a0d3-f7bde8385326": {
+          "x": 45.48871297478731,
+          "y": 89.54075763084792
+        },
+        "caption:43175099-9ad5-48a3-8b17-1466793507f7": {
+          "x": 77.9505440094039,
+          "y": 89.39589085188311
+        },
+        "caption:2f9807f3-6c8b-4afc-8c98-9932a0652b0d": {
+          "x": 14.639551949096504,
+          "y": 89.87343887695873
+        }
+      },
+      "captions": [
+        {
+          "id": "ea0835fa-b2fe-4e49-a0d3-f7bde8385326",
+          "text": "Виляющий хвост — тоже знак комфорта"
+        },
+        {
+          "id": "43175099-9ad5-48a3-8b17-1466793507f7",
+          "text": "Вместе интереснее — каждый день"
+        },
+        {
+          "id": "2f9807f3-6c8b-4afc-8c98-9932a0652b0d",
+          "text": "Хорошо вам — весело питомцу"
+        }
+      ]
     },
     "[\"eko-bunino\",\"B06\",\"brand\",\"\",3,\"media/brand/photo-c560fa0d8451f8f213c7.webp\"]": {
       "fields": {
-        "title": "Двор для вашего обычного дня",
-        "intro": "Игровые площадки, места для движения и спокойного отдыха. Посмотрим то, что подходит вашим привычкам.",
-        "manager-cue-action": "Покажите только выбранные истории. Если выбрано несколько, они пройдут по очереди. В конце сопоставьте место отдыха и путь к нему с выбранным подъездом.",
+        "title": "Здесь можно никуда не спешить",
+        "intro": "Дворы Эко Бунино зонированы: места для спокойного отдыха расположены вдали от шумных площадок. А на аллее вас ждет пергола с качелями — для чтения, неспешных бесед и минут наедине с собой.",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-icon": "family",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-text": "Прогулки с близкими",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-detail": "",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-icon": "park",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-text": "Движение и отдых у дома",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-detail": "",
-        "slide-meta-order": "38190a64-089c-5258-a0ca-a88aea05984d,00925c64-849e-5e11-a1a5-06af6a4f6bf4",
-        "context": "",
-        "manager-cue": "После обычного дня можно выйти с ребенком, размяться на площадке, присесть под перголой или пройтись с питомцем. Посмотрим подходящие вам варианты, затем свяжем их с выбранным корпусом.",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Использованы переданные фотографии дворов и бульвара Эко Бунино. Зоны и путь к ним нужно сверять с конкретным корпусом на просмотре. Фотографии не подтверждают абсолютную тишину, свободное место или доступность каждого объекта в любое время. Полное исходное оформление сохранено в phase-two/before.json."
+        "slide-meta-order": "0b496397-f5c3-4ec8-9c0d-0f783916f8b5,b30096f6-d987-47a3-9257-bfdae1b36c74,ff85bb4d-a0d8-457e-a439-6e8ce23baf37",
+        "slide-meta-0b496397-f5c3-4ec8-9c0d-0f783916f8b5-icon": "heart",
+        "slide-meta-0b496397-f5c3-4ec8-9c0d-0f783916f8b5-text": "С заботой о личном пространстве",
+        "slide-meta-0b496397-f5c3-4ec8-9c0d-0f783916f8b5-detail": "",
+        "slide-meta-b30096f6-d987-47a3-9257-bfdae1b36c74-icon": "quiet",
+        "slide-meta-b30096f6-d987-47a3-9257-bfdae1b36c74-text": "Сделать паузу вдали от шумных игр",
+        "slide-meta-b30096f6-d987-47a3-9257-bfdae1b36c74-detail": "",
+        "slide-meta-ff85bb4d-a0d8-457e-a439-6e8ce23baf37-icon": "idea",
+        "slide-meta-ff85bb4d-a0d8-457e-a439-6e8ce23baf37-text": "Побыть наедине со своими мыслями",
+        "slide-meta-ff85bb4d-a0d8-457e-a439-6e8ce23baf37-detail": "",
+        "manager-cue-action": "Дворы Эко Бунино зонированы: места для спокойного отдыха расположены вдали от шумных площадок. А на аллее вас ждет пергола с качелями — для чтения, неспешных бесед и минут наедине с собой."
       },
-      "objects": [],
+      "objects": [
+        {
+          "id": "598a2036-a897-4e9b-91cb-db00bc7f0c0b",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 264.1389943437354,
+          "y": 701.2868543533817,
+          "w": -65.53733612196697,
+          "h": 30.000577433259537
+        },
+        {
+          "id": "d7d40374-8c19-48cb-b882-ae5ba1ae19aa",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 551.4040638237863,
+          "y": 393.01102464991214,
+          "w": -52.40564707324131,
+          "h": 52.969877664167825
+        },
+        {
+          "id": "0c7511c0-57b0-47eb-84e8-8d6313280038",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 215.02059485844921,
+          "y": 541.1315226439262,
+          "w": 64.23973838987945,
+          "h": 60.658606967132414
+        },
+        {
+          "id": "00bef652-f1bf-4364-9c2d-7fad129c06ff",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 778.5644063535431,
+          "y": 678.4559650910236,
+          "w": -13.275866574513202,
+          "h": 42.15306047196839
+        }
+      ],
       "images": {
         "hero": {
-          "src": "media/brand/photo-186880ad16c9ba94884e.webp",
+          "src": "media/editor/0c7ba074-64db-4e4d-ae9d-90cdf42154af.webp",
           "fit": "cover"
         }
       },
-      "positions": {},
-      "captions": []
+      "positions": {
+        "caption:48042216-d790-4159-b604-fcce1020c0b6": {
+          "x": 76.75180422189928,
+          "y": 74.63461231967824
+        },
+        "caption:0da51e18-de28-44ea-a495-c8a844822dfb": {
+          "x": 35.138441741004044,
+          "y": 85.1572054874383
+        },
+        "caption:791a91c6-56b0-4cc8-af60-162428c4978a": {
+          "x": 11.792539700140724,
+          "y": 54.3218809670454
+        },
+        "caption:af8f418a-5ca3-4b9e-9766-4725a41a4f19": {
+          "x": 58.04773578662122,
+          "y": 22.16112837635585
+        }
+      },
+      "captions": [
+        {
+          "id": "48042216-d790-4159-b604-fcce1020c0b6",
+          "text": "Прогулка без повода — \nпрямо у дома"
+        },
+        {
+          "id": "0da51e18-de28-44ea-a495-c8a844822dfb",
+          "text": "Встречать маленькие \nчудеса по пути домой"
+        },
+        {
+          "id": "791a91c6-56b0-4cc8-af60-162428c4978a",
+          "text": "Качаться, общаться \nи отпускать заботы"
+        },
+        {
+          "id": "af8f418a-5ca3-4b9e-9766-4725a41a4f19",
+          "text": "Ловить лето \nв кружевной тени"
+        }
+      ]
     },
     "$screen:B06": {
       "fields": {
         "needsMode": "question",
         "question": "Что хотите рассмотреть подробнее?",
-        "choice-1": "Прогулки с детьми",
+        "choice-1": "Для детей",
         "next-1": "S61.1",
-        "choice-2": "Спорт во дворе",
+        "choice-2": "Активные выходные",
         "next-2": "S62.1",
-        "choice-3": "Спокойные прогулки и встречи",
+        "choice-3": "Серебряный возраст (для родителей)",
         "next-3": "S63.1",
-        "choice-4": "Прогулки с собакой",
+        "choice-4": "Есть собака",
         "next-4": "S64.1",
         "choice-5": "",
-        "next-5": "",
+        "next-5": "S65.1",
         "transport-1": "",
         "transport-2": "",
         "transport-3": "",
@@ -5925,90 +6054,255 @@
     },
     "[\"eko-bunino\",\"B06\",\"brand\",\"\",2,\"media/brand/photo-af02854b67ebb783991f.webp\"]": {
       "fields": {
-        "intro": "Игровые площадки, места для движения и спокойного отдыха. Посмотрим то, что подходит вашим привычкам.",
-        "title": "Двор для вашего обычного дня",
-        "manager-cue-action": "Покажите только выбранные истории. Если выбрано несколько, они пройдут по очереди. В конце сопоставьте место отдыха и путь к нему с выбранным подъездом.",
+        "intro": "В квартале есть пространство и для пробежек, и для йоги, и для силовых тренировок. Выбирайте занятие под настроение — от спокойной практики до интенсивной нагрузки.",
+        "title": "От легкой разминки до личных рекордов",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-icon": "family",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-text": "Прогулки с близкими",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-detail": "",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-icon": "park",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-text": "Движение и отдых у дома",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-detail": "",
-        "slide-meta-order": "38190a64-089c-5258-a0ca-a88aea05984d,00925c64-849e-5e11-a1a5-06af6a4f6bf4",
-        "context": "",
-        "manager-cue": "После обычного дня можно выйти с ребенком, размяться на площадке, присесть под перголой или пройтись с питомцем. Посмотрим подходящие вам варианты, затем свяжем их с выбранным корпусом.",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Использованы переданные фотографии дворов и бульвара Эко Бунино. Зоны и путь к ним нужно сверять с конкретным корпусом на просмотре. Фотографии не подтверждают абсолютную тишину, свободное место или доступность каждого объекта в любое время. Полное исходное оформление сохранено в phase-two/before.json."
+        "slide-meta-order": "a07e6a73-ae81-49b2-b9b9-e7013c1ce19f,f1faaf74-5192-4029-be5d-2ffeedbbf8db,2c9f0c89-de93-4230-9770-2bd9292069de",
+        "slide-meta-a07e6a73-ae81-49b2-b9b9-e7013c1ce19f-icon": "sport",
+        "slide-meta-a07e6a73-ae81-49b2-b9b9-e7013c1ce19f-text": "Тренировка начинается за порогом",
+        "slide-meta-a07e6a73-ae81-49b2-b9b9-e7013c1ce19f-detail": "",
+        "slide-meta-f1faaf74-5192-4029-be5d-2ffeedbbf8db-icon": "plus",
+        "slide-meta-f1faaf74-5192-4029-be5d-2ffeedbbf8db-text": "Сегодня — йога. Завтра — пробежка",
+        "slide-meta-f1faaf74-5192-4029-be5d-2ffeedbbf8db-detail": "",
+        "slide-meta-2c9f0c89-de93-4230-9770-2bd9292069de-icon": "bolt",
+        "slide-meta-2c9f0c89-de93-4230-9770-2bd9292069de-text": "Больше движения, меньше сборов",
+        "slide-meta-2c9f0c89-de93-4230-9770-2bd9292069de-detail": "",
+        "manager-cue-action": "В квартале есть пространство и для пробежек, и для йоги, и для силовых тренировок. Выбирайте занятие под настроение — от спокойной практики до интенсивной нагрузки."
       },
-      "objects": [],
+      "objects": [
+        {
+          "id": "4829d50a-3ac5-4400-b683-a76109b5d4a5",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 134.765616904094,
+          "y": 523.3941570242162,
+          "w": 58.90516993574187,
+          "h": 40.54749323678584
+        },
+        {
+          "id": "300f1266-84a7-40cf-9468-52ec014cc236",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 500.71701285793205,
+          "y": 448.45153810270136,
+          "w": -8.616048941061194,
+          "h": 64.27805379472062
+        },
+        {
+          "id": "a83f04d1-5fcd-49db-805d-430a3b8c9496",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 705.1434431215156,
+          "y": 484.5837214427354,
+          "w": -114.78261182994618,
+          "h": 6.885945685373258
+        }
+      ],
       "images": {
         "hero": {
-          "src": "media/brand/photo-186880ad16c9ba94884e.webp",
+          "src": "media/editor/27fa6271-30f1-4fc3-afac-abf99614d79d.webp",
           "fit": "cover"
         }
       },
-      "positions": {},
-      "captions": []
+      "positions": {
+        "caption:67650dac-7112-479c-bc29-bb0a66ea5764": {
+          "x": 12.25049116737262,
+          "y": 46.21147915847723
+        },
+        "caption:b8113e51-90d4-466f-8d67-5491d50ac55f": {
+          "x": 80.03773522092456,
+          "y": 41.90064349632892
+        },
+        "caption:3c3716ec-2635-4523-9ae9-75cd75c94d0c": {
+          "x": 48.75002315351355,
+          "y": 31.089722558430587
+        }
+      },
+      "captions": [
+        {
+          "id": "67650dac-7112-479c-bc29-bb0a66ea5764",
+          "text": "Укреплять руки, плечи \nи мышцы корпуса"
+        },
+        {
+          "id": "b8113e51-90d4-466f-8d67-5491d50ac55f",
+          "text": "Подтягиваться \nк новым результатам"
+        },
+        {
+          "id": "3c3716ec-2635-4523-9ae9-75cd75c94d0c",
+          "text": "Крепкий хват — \nуверенный прогресс"
+        }
+      ]
     },
     "[\"eko-bunino\",\"B06\",\"brand\",\"\",1,\"media/brand/photo-7ff7458bfc8c28af85a9.webp\"]": {
       "fields": {
-        "intro": "Игровые площадки, места для движения и спокойного отдыха. Посмотрим то, что подходит вашим привычкам.",
-        "title": "Двор для вашего обычного дня",
-        "manager-cue-action": "Покажите только выбранные истории. Если выбрано несколько, они пройдут по очереди. В конце сопоставьте место отдыха и путь к нему с выбранным подъездом.",
+        "intro": "От первых игр малышей до увлечений ребят постарше — здесь предусмотрены площадки для разных возрастов и в каждом дворе найдется занятие по душе. ",
+        "title": "Дворы, которые не повторяются",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-icon": "family",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-text": "Прогулки с близкими",
-        "slide-meta-38190a64-089c-5258-a0ca-a88aea05984d-detail": "",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-icon": "park",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-text": "Движение и отдых у дома",
-        "slide-meta-00925c64-849e-5e11-a1a5-06af6a4f6bf4-detail": "",
-        "slide-meta-order": "38190a64-089c-5258-a0ca-a88aea05984d,00925c64-849e-5e11-a1a5-06af6a4f6bf4",
-        "context": "",
-        "manager-cue": "После обычного дня можно выйти с ребенком, размяться на площадке, присесть под перголой или пройтись с питомцем. Посмотрим подходящие вам варианты, затем свяжем их с выбранным корпусом.",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Использованы переданные фотографии дворов и бульвара Эко Бунино. Зоны и путь к ним нужно сверять с конкретным корпусом на просмотре. Фотографии не подтверждают абсолютную тишину, свободное место или доступность каждого объекта в любое время. Полное исходное оформление сохранено в phase-two/before.json."
+        "slide-meta-order": "973e4bf2-271c-4d42-ad8b-527822a36030,c72e9c50-c08d-4ba9-98d2-8a830ab07591",
+        "slide-meta-973e4bf2-271c-4d42-ad8b-527822a36030-icon": "bolt",
+        "slide-meta-973e4bf2-271c-4d42-ad8b-527822a36030-text": "Место для тысячи затей",
+        "slide-meta-973e4bf2-271c-4d42-ad8b-527822a36030-detail": "",
+        "slide-meta-c72e9c50-c08d-4ba9-98d2-8a830ab07591-icon": "sun",
+        "slide-meta-c72e9c50-c08d-4ba9-98d2-8a830ab07591-text": "Здесь интересно расти",
+        "slide-meta-c72e9c50-c08d-4ba9-98d2-8a830ab07591-detail": "",
+        "manager-cue-action": "От первых игр малышей до увлечений ребят постарше — здесь предусмотрены площадки для разных возрастов. Сегодня можно отправиться на любимую площадку, а завтра — исследовать соседний двор: каждый из них уникален, и в каждом найдется занятие по душе. Ребенок растет, а интерес к прогулкам остается."
       },
-      "objects": [],
+      "objects": [
+        {
+          "id": "6a1d081a-952e-473f-848a-082fb1e89048",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 444.8134293655071,
+          "y": 341.9124578906167,
+          "w": -64.41275142082446,
+          "h": 14.04179275941948
+        },
+        {
+          "id": "9fdf7f70-918d-4921-b415-ff546dbe7a8d",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 211.44111979369663,
+          "y": 479.46510980082525,
+          "w": -45.312112804496195,
+          "h": 152.8610736668591
+        },
+        {
+          "id": "6bb8f7b6-0bd2-4f76-983b-e26c121573aa",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 566.2462386292308,
+          "y": 683.7134780301483,
+          "w": -62.60764879796483,
+          "h": 45.36419494233337
+        }
+      ],
       "images": {
         "hero": {
-          "src": "media/brand/photo-186880ad16c9ba94884e.webp",
+          "src": "media/editor/c774d267-2aaa-4dc1-a2ae-c939be200e13.webp",
           "fit": "cover"
         }
       },
-      "positions": {},
-      "captions": []
+      "positions": {
+        "caption:1714ed9c-cd6f-4b55-83c7-29a1ad1a5b27": {
+          "x": 53.633275941822355,
+          "y": 17.341222517218007
+        },
+        "caption:d6246b02-8edb-4b2a-97f4-b6162e0a51e7": {
+          "x": 20.424133570492064,
+          "y": 39.4699077045685
+        },
+        "caption:d8eac5af-7ffe-448c-b2fb-944ec8db78a5": {
+          "x": 65.03264395102569,
+          "y": 80.07374292684695
+        }
+      },
+      "captions": [
+        {
+          "id": "1714ed9c-cd6f-4b55-83c7-29a1ad1a5b27",
+          "text": "Целый мир \nдетских приключений"
+        },
+        {
+          "id": "d6246b02-8edb-4b2a-97f4-b6162e0a51e7",
+          "text": "С ветерком навстречу \nрадости!"
+        },
+        {
+          "id": "d8eac5af-7ffe-448c-b2fb-944ec8db78a5",
+          "text": "Взлетать от счастья \nближе к облакам"
+        }
+      ]
     },
     "[\"eko-bunino\",\"S61.1\",\"brand\",\"\",0,\"media/brand/photo-7ff7458bfc8c28af85a9.webp\"]": {
       "fields": {
-        "intro": "",
-        "title": "Семейный вечер: играть, гулять, быть рядом",
-        "manager-cue-action": "Глава 1 · 0–2,6 с. Статичная рисованная интерлюдия. Я на качели! А я возьму мяч.\nГлава 2 · 2,6–6,8 с. Выйти всей семьей после обычного дня. Качели, пергола и места для короткой паузы.\nГлава 3 · 6,8–12,8 с. Дать ребенку место для своих открытий. Канатная паутина, горка и дорожки для прогулки.\nГлава 4 · 12,8–17 с. Поменять экран на игру с мячом. Площадка и места, где можно перевести дух.\nГлава 5 · 17–19,4 с. Статичная рисованная интерлюдия. А слона по дороге домой увидим?\nГлава 6 · 19,4–23,6 с. Пройти домой через зеленую аллею. Детские занятия и отдых взрослых вдоль одного пути.\nГлава 7 · 23,6–26,8 с. Придумать приключение в «Зоополисе». Горка-слон, тоннель и скамейки рядом.\nГлава 8 · 26,8–30 с. Продумать и вечерний путь домой. Освещение вдоль дорожек: проверим путь от своего подъезда.",
+        "intro": "Простор, обилие зелени и всесезонное ландшафтное озеленение превращают территорию между домами в настоящий парк — для ежедневных прогулок и маленьких пауз среди привычных дел.",
+        "title": "Выйти во двор — оказаться в парке",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-order": "",
-        "context": "",
-        "manager-cue": "После ужина можно выйти на качели, дать ребенку полазать и пройти домой через парк. Посмотрите, как рядом с площадками расположены места для взрослых: можно оставаться рядом и отдыхать вместе.",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "В кадрах квартала: качели под перголой, канатная паутина, горка, площадка для игры с мячом, аллея и игровой парк «Зоополис» с горкой-слоном и тоннелем. Скамьи расположены рядом с детскими занятиями. На просмотре пройдите от выбранного подъезда до подходящей площадки, проверьте доступ и вечернее освещение. Не обещайте отсутствие других посетителей или полную безопасность ребенка.",
-        "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "slide-meta-order": "221226c3-00b8-45c7-bf2e-9734276f91d4,5cb90ce1-e161-45b5-8cee-e0796b675387,2783ef7d-f976-4c54-bc8b-a32a7bb47d0a",
+        "slide-meta-221226c3-00b8-45c7-bf2e-9734276f91d4-icon": "park",
+        "slide-meta-221226c3-00b8-45c7-bf2e-9734276f91d4-text": "Всесезонное озеленение и живые изгороди",
+        "slide-meta-221226c3-00b8-45c7-bf2e-9734276f91d4-detail": "",
+        "slide-meta-5cb90ce1-e161-45b5-8cee-e0796b675387-icon": "playground",
+        "slide-meta-5cb90ce1-e161-45b5-8cee-e0796b675387-text": "Игровые площадки 0+",
+        "slide-meta-5cb90ce1-e161-45b5-8cee-e0796b675387-detail": "",
+        "slide-meta-2783ef7d-f976-4c54-bc8b-a32a7bb47d0a-icon": "quiet",
+        "slide-meta-2783ef7d-f976-4c54-bc8b-a32a7bb47d0a-text": "Тихие уголки вдали от шумных площадок",
+        "slide-meta-2783ef7d-f976-4c54-bc8b-a32a7bb47d0a-detail": "",
+        "manager-cue-action": "Для шумных игр — площадки по возрастам, для неспешных разговоров и чтения — отдельные тихие уголки. Продуманное зонирование помогает каждому найти во дворе подходящее занятие, не мешая другим. А простор, обилие зелени и всесезонное ландшафтное озеленение превращают территорию между домами в настоящий парк — для ежедневных прогулок и маленьких пауз среди привычных дел."
       },
-      "objects": [],
+      "objects": [
+        {
+          "id": "4b29d954-690c-407c-b87a-fb50e60fa201",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 322.96919196606785,
+          "y": 539.8443006364093,
+          "w": 65.42776120236846,
+          "h": 101.15073581649813
+        },
+        {
+          "id": "75bb3f8d-0446-4b7b-a2b2-a2fec1d7a773",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 424.1645137657998,
+          "y": 769.4542563643633,
+          "w": 92.20441129162339,
+          "h": -38.40904377268498
+        },
+        {
+          "id": "4311fb9b-5273-406c-9893-7ce5aaa043a7",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 809.2223154369976,
+          "y": 532.4393138189727,
+          "w": -19.429363375123785,
+          "h": 154.1759778680862
+        }
+      ],
       "images": {
         "hero": {
-          "src": "media/editor/block6-environment-r02-s61-1-38b5dc59.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false,
-          "autoplay": false
+          "src": "media/editor/50e29ac0-2cdf-45c4-bb90-aff1f47e45f5.webp",
+          "fit": "cover"
         }
       },
-      "positions": {},
-      "captions": []
+      "positions": {
+        "caption:4345418d-1d27-4fdc-8789-d2853e4e9ba4": {
+          "x": 83.90996480916249,
+          "y": 38.39514161907964
+        },
+        "caption:e7a86916-a568-4200-a104-127ec112f769": {
+          "x": 28.457326447520117,
+          "y": 38.18549885601705
+        },
+        "caption:11ff8013-7fc1-41e8-800d-f7a54ee092ed": {
+          "x": 30.510473648297875,
+          "y": 87.3916251780638
+        }
+      },
+      "captions": [
+        {
+          "id": "4345418d-1d27-4fdc-8789-d2853e4e9ba4",
+          "text": "Отдыхать в легкой тени \nажурной перголы"
+        },
+        {
+          "id": "e7a86916-a568-4200-a104-127ec112f769",
+          "text": "Качели — для беззаботных минут \nи хорошего настроения"
+        },
+        {
+          "id": "11ff8013-7fc1-41e8-800d-f7a54ee092ed",
+          "text": "Присесть с книгой или сделать \nпаузу на свежем воздухе"
+        }
+      ]
     },
     "[\"eko-bunino\",\"S61.2\",\"brand\",\"\",0,\"media/brand/photo-7437391e59a835b701f2.webp\"]": {
       "fields": {
@@ -6474,61 +6768,204 @@
     },
     "[\"eko-bunino\",\"S62.1\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]": {
       "fields": {
-        "intro": "",
-        "title": "Движение в своем ритме",
-        "manager-cue-action": "Глава 1 · 0–3 с. Статичная рисованная интерлюдия. Плечи затекли. Выйду размяться.\nГлава 2 · 3–11 с. Начать с короткой силовой разминки. Турники, кольца и рукоход рядом с домами.\nГлава 3 · 11–19 с. Выделить время для спокойной практики. Зеленое пространство для занятий на свежем воздухе.\nГлава 4 · 19–22 с. Статичная рисованная интерлюдия. Мы во дворе. Сыграем?\nГлава 5 · 22–30 с. Собраться на игру с друзьями или семьей. Игровая площадка во дворе и места для паузы.\nГлава 6 · 30-35 с. Другой вечер: самостоятельная тренировка в XFIT Point Эко Бунино.\nГлава 7 · 35-40 с. Выходной: подруги выбрали сеанс и катаются на Самолет Арене.",
+        "intro": "Утро можно начать с разминки, а выходной посвятить активному отдыху. Спортивные пространства квартала помогают поддерживать форму, находить единомышленников и проводить больше времени на свежем воздухе",
+        "title": "Заряжайтесь энергией во дворе",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-order": "",
-        "context": "",
-        "manager-cue": "Для силовой разминки есть турники, для спокойной практики - зеленое пространство, для игры с мячом - площадка. Можно менять занятие по настроению и не планировать отдельную поездку ради каждой короткой тренировки.",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "На снимках показаны разные занятия: кольца, турники и рукоход для силовой разминки, спокойная практика на зеленом пространстве и игра с мячом на площадке. Для конкретного корпуса проверьте путь и условия доступа. Дворовые занятия дополняют рассказ о фитнес-клубе и арене из блока инфраструктуры. XFIT Point: Куприна, 38к1, помещение 8Н; зал и самостоятельные тренировки подтверждены оператором. На Самолет Арене есть массовое катание; сеанс и прокат уточняются на выбранный день. Для обоих мест проверяем путь от конкретного подъезда. Интерьеры новых сцен - иллюстрации.",
-        "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "slide-meta-order": "2d27d5d7-a9d1-45ff-9096-3673e9084bf4,6b64b51c-6da3-4127-a33b-43dbba1221b8,263a008d-f4ef-4d02-9e2c-c5476b8ba0f9,320964cd-a452-4533-85a2-0898d47e4eb7,0016d3a4-a13f-4168-9390-240ade4bc85d",
+        "slide-meta-2d27d5d7-a9d1-45ff-9096-3673e9084bf4-icon": "sport",
+        "slide-meta-2d27d5d7-a9d1-45ff-9096-3673e9084bf4-text": "Тренажеры и турники",
+        "slide-meta-2d27d5d7-a9d1-45ff-9096-3673e9084bf4-detail": "",
+        "slide-meta-6b64b51c-6da3-4127-a33b-43dbba1221b8-icon": "quiet",
+        "slide-meta-6b64b51c-6da3-4127-a33b-43dbba1221b8-text": "Поляны для йоги",
+        "slide-meta-6b64b51c-6da3-4127-a33b-43dbba1221b8-detail": "",
+        "slide-meta-263a008d-f4ef-4d02-9e2c-c5476b8ba0f9-icon": "star",
+        "slide-meta-263a008d-f4ef-4d02-9e2c-c5476b8ba0f9-text": "Настольный теннис",
+        "slide-meta-263a008d-f4ef-4d02-9e2c-c5476b8ba0f9-detail": "",
+        "slide-meta-320964cd-a452-4533-85a2-0898d47e4eb7-icon": "family",
+        "slide-meta-320964cd-a452-4533-85a2-0898d47e4eb7-text": "Площадки для игр с мячом",
+        "slide-meta-320964cd-a452-4533-85a2-0898d47e4eb7-detail": "",
+        "slide-meta-0016d3a4-a13f-4168-9390-240ade4bc85d-icon": "bike",
+        "slide-meta-0016d3a4-a13f-4168-9390-240ade4bc85d-text": "Велодорожки",
+        "slide-meta-0016d3a4-a13f-4168-9390-240ade4bc85d-detail": "",
+        "manager-cue-action": "Утро можно начать с разминки, а выходной посвятить активному отдыху. Спортивные пространства квартала помогают поддерживать форму, находить единомышленников и проводить больше времени на свежем воздухе: Устроить дружеский турнир по настольному теннису. Потренироваться на уличных тренажерах и турниках. Заняться йогой на зеленой поляне. Прокатиться по велодорожкам на велосипеде или самокате — в одиночку, вдвоем или с друзьями. Завершить тренировку прогулкой среди зелени и восстановиться на свежем воздухе."
       },
-      "objects": [],
+      "objects": [
+        {
+          "id": "af379909-f5d2-495a-88bc-71b51dc2e0c7",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 118.84836906934308,
+          "y": 420.67907529512837,
+          "w": 77.19120666058396,
+          "h": 33.11201098957787
+        },
+        {
+          "id": "fd8464b9-1633-4994-bf58-35361f57bc41",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 126.94599680656935,
+          "y": 565.9750243183705,
+          "w": 23.56580748175182,
+          "h": 40.682181417316656
+        },
+        {
+          "id": "91a1fd00-e765-4917-9000-8627c2a2d3e4",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 708.9487340328468,
+          "y": 392.1947052110947,
+          "w": -115.80463047445255,
+          "h": 103.19382603416892
+        }
+      ],
       "images": {
         "hero": {
-          "src": "media/editor/block6-sport-r03-s62-1-47d9b76c.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false,
-          "autoplay": false
+          "src": "media/editor/b53803a3-87c1-4f28-bdfe-14f3304d34a8.webp",
+          "fit": "cover"
         }
       },
-      "positions": {},
-      "captions": []
+      "positions": {
+        "caption:42720712-8c3f-4051-ac89-af370cf04c6a": {
+          "x": 70.35023438112724,
+          "y": 21.578517512554086
+        },
+        "caption:dd8dfb14-c5aa-416d-8c44-b768616b3b2c": {
+          "x": 12.679107849660088,
+          "y": 27.961077598458765
+        },
+        "caption:049b2030-72f5-4e7e-90de-9e32462e0ae9": {
+          "x": 12.220539778119507,
+          "y": 56.30721241406899
+        }
+      },
+      "captions": [
+        {
+          "id": "42720712-8c3f-4051-ac89-af370cf04c6a",
+          "text": "Поймать утренний дзен\nрядом с домом"
+        },
+        {
+          "id": "dd8dfb14-c5aa-416d-8c44-b768616b3b2c",
+          "text": "Летний луг — \nпрямо за порогом"
+        },
+        {
+          "id": "049b2030-72f5-4e7e-90de-9e32462e0ae9",
+          "text": "Присесть, выдохнуть, \nпочувствовать момент"
+        }
+      ]
     },
     "[\"eko-bunino\",\"S63.1\",\"brand\",\"\",0,\"media/brand/photo-c560fa0d8451f8f213c7.webp\"]": {
       "fields": {
-        "intro": "",
-        "title": "Прогулка, разговор и время для себя",
-        "manager-cue-action": "Глава 1 · 0–3 с. Статичная рисованная интерлюдия. Я задержусь. Бери книгу, встретимся у перголы!\nГлава 2 · 3–11 с. Выйти на прогулку без большого плана. Пергола с качелями, дорожки и скульптуры на аллее.\nГлава 3 · 11–19 с. Сделать паузу с книгой или близким человеком. Лежаки, тень перголы и скамьи вдоль прогулочного пути.\nГлава 4 · 19–22 с. Статичная рисованная интерлюдия. Я успела почитать. Присядем? Столько новостей.\nГлава 5 · 22–30 с. Остаться на разговор или партию в шахматы. Беседка с местами для общения во дворе.",
+        "intro": "В центре квартала, вдоль школы, проходит уютная аллея — часть игрового парка «Зоополис». Здесь приятно неспешно пройтись, встретить соседей и полюбоваться растениями. Ровные дорожки, многоуровневое освещение и места для отдыха делают ежедневные прогулки комфортнее.",
+        "title": "Аллея для спокойных прогулок и встреч",
+        "manager-cue-action": "В центре квартала, вдоль школы, проходит уютная аллея — часть игрового парка «Зоополис». Здесь приятно неспешно пройтись, встретить соседей и полюбоваться растениями. Ровные дорожки, многоуровневое освещение и места для отдыха делают ежедневные прогулки комфортнее.\nПо пути можно устроиться с книгой на деревянном лежаке или отдохнуть вдвоем на подвесных качелях под просторной перголой. А милые скульптуры животных вдоль дорожек подарят улыбку и станут героями памятных фотографий с внуками.\n\n\nЗеленая аллея в центре квартала\nДеревянные лежаки для отдыха и чтения\nПросторная пергола с качелями для двоих\nСкульптуры животных для фотографий с близкими",
         "context": "",
-        "manager-cue": "Можно пройтись по аллее, присесть в тени перголы или устроиться на лежаке. А рядом с беседкой есть место для разговора и партии в шахматы. Выберите, какой такой короткий отдых хотелось бы сохранить в обычной неделе.",
+        "manager-cue": "«Пройти по аллее, сделать паузу и вернуться домой. Для короткой прогулки не нужна большая программа: можно выбрать знакомый круг и менять его длину по самочувствию и погоде.»",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-order": "",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "На аллее показаны пергола с качелями, скульптуры животных, деревянные лежаки, скамьи и беседка со столом для шахмат. Это несколько вариантов короткого отдыха без отдельной поездки. На просмотре выберите удобное место и путь от подъезда; шум и доступность мест зависят от времени и соседних занятий.",
-        "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "slide-meta-order": "a39200d4-cffb-4132-bcd9-fadd1947a526,8b628e63-f585-47fb-886c-7265161ad2e7,79f360eb-8036-47e6-9a45-ffa6c1d7e96a,cb1b2bde-9ef3-40f5-9ad4-230a422bff52",
+        "slide-meta-a39200d4-cffb-4132-bcd9-fadd1947a526-icon": "park",
+        "slide-meta-a39200d4-cffb-4132-bcd9-fadd1947a526-text": "Зеленая аллея в центре квартала",
+        "slide-meta-a39200d4-cffb-4132-bcd9-fadd1947a526-detail": "",
+        "slide-meta-8b628e63-f585-47fb-886c-7265161ad2e7-icon": "sun",
+        "slide-meta-8b628e63-f585-47fb-886c-7265161ad2e7-text": "Деревянные лежаки для отдыха",
+        "slide-meta-8b628e63-f585-47fb-886c-7265161ad2e7-detail": "",
+        "slide-meta-79f360eb-8036-47e6-9a45-ffa6c1d7e96a-icon": "family",
+        "slide-meta-79f360eb-8036-47e6-9a45-ffa6c1d7e96a-text": "Просторная пергола с качелями",
+        "slide-meta-79f360eb-8036-47e6-9a45-ffa6c1d7e96a-detail": "",
+        "slide-meta-cb1b2bde-9ef3-40f5-9ad4-230a422bff52-icon": "heart",
+        "slide-meta-cb1b2bde-9ef3-40f5-9ad4-230a422bff52-text": "Скульптуры животных для фотосессий",
+        "slide-meta-cb1b2bde-9ef3-40f5-9ad4-230a422bff52-detail": "",
+        "overlay-layer-caption:d57e97fd-0f26-4c01-9ce9-2f0c8f58d106": "19",
+        "overlay-layer-object:3911bcb8-f73d-4e53-99ea-cbacb9d6aa9d": "18"
       },
-      "objects": [],
+      "objects": [
+        {
+          "id": "ecdee643-f353-4c0e-bd85-a4b8e27aacf8",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 239.7787595866791,
+          "y": 573.0352508947512,
+          "w": 46.2233147674732,
+          "h": 30.111306208099563
+        },
+        {
+          "id": "bd1565e3-365b-4491-90ae-4b3a868edb98",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 612.0508982710411,
+          "y": 616.8007991503297,
+          "w": -15.04059949015209,
+          "h": 70.66571999331302
+        },
+        {
+          "id": "bd4db082-2a97-405b-9350-487efaf7e6a0",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 845.8145714818656,
+          "y": 550.7303233128838,
+          "w": 9.694496833951689,
+          "h": 91.27511321044028
+        },
+        {
+          "id": "3911bcb8-f73d-4e53-99ea-cbacb9d6aa9d",
+          "kind": "arrow",
+          "color": "#ffffff",
+          "stroke": 3,
+          "x": 424.27985578642983,
+          "y": 334.37321782361295,
+          "w": 56.00431811689731,
+          "h": 46.0424086882295
+        }
+      ],
       "images": {
         "hero": {
-          "src": "media/editor/block6-environment-r02-s63-1-6d551ac7.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false,
-          "autoplay": false
+          "src": "media/editor/bfe6f016-92cf-48ac-b8f2-46ab9aecb22f.webp",
+          "fit": "cover"
         }
       },
-      "positions": {},
-      "captions": []
+      "positions": {
+        "caption:835c1532-92dd-49fe-944a-b1cc680aa8d6": {
+          "x": 12.436765877177745,
+          "y": 54.76308472600131
+        },
+        "caption:d57e97fd-0f26-4c01-9ce9-2f0c8f58d106": {
+          "x": 34.23838488348401,
+          "y": 9.757505085202183
+        },
+        "caption:41933137-f6e1-4461-a515-7dc38f52a15d": {
+          "x": 63.82049493951802,
+          "y": 60.749766014016174
+        },
+        "caption:19e6d75f-1c7d-408d-92f1-769f2f4a4ba8": {
+          "x": 88.02017184162295,
+          "y": 47.38767305002186
+        }
+      },
+      "captions": [
+        {
+          "id": "835c1532-92dd-49fe-944a-b1cc680aa8d6",
+          "text": "Отдыхать на лежаке \nи наблюдать за кварталом"
+        },
+        {
+          "id": "d57e97fd-0f26-4c01-9ce9-2f0c8f58d106",
+          "text": "Кружевная прохлада \nв летний день"
+        },
+        {
+          "id": "41933137-f6e1-4461-a515-7dc38f52a15d",
+          "text": "Присесть на минутку. \nОстаться на разговор"
+        },
+        {
+          "id": "19e6d75f-1c7d-408d-92f1-769f2f4a4ba8",
+          "text": "Идти по ровным \nдорожкам без спешки"
+        }
+      ]
     },
     "[\"eko-bunino\",\"S63.2\",\"brand\",\"\",0,\"media/brand/photo-67739d66044e753ae118.webp\"]": {
       "fields": {
@@ -6601,30 +7038,21 @@
     },
     "[\"eko-bunino\",\"S64.1\",\"brand\",\"\",0,\"media/environment-dog-training.webp\"]": {
       "fields": {
-        "intro": "",
-        "title": "Прогулка с питомцем и привычные дела",
-        "manager-cue-action": "Глава 1 · 0–3 с. Статичная рисованная интерлюдия. После прогулки забрать корм. Запомнила!\nГлава 2 · 3–10 с. Чередовать прогулку и занятия с собакой. Сценарий занятий на оборудованной площадке.\nГлава 3 · 10–17 с. Менять знакомый круг на лесную прогулку. Спокойный шаг или совместная пробежка.\nГлава 4 · 17–20 с. Статичная рисованная интерлюдия. Как раз нагулялись. Заберу по дороге домой.\nГлава 5 · 20–27 с. Забрать корм по пути домой. Пункт выдачи «Мокрый нос» - Куприна, 34к2.",
+        "intro": "В квартале предусмотрено комфортное и безопасное пространство для собак всех пород: и для миниатюрных терьеров, и для мощных лабрадоров. ",
+        "title": "Площадка  для собак — место встречи хвостатых друзей",
+        "manager-cue-action": "В квартале предусмотрено комфортное и безопасное пространство для собак всех пород: и для миниатюрных терьеров, и для мощных лабрадоров. Зоны выгула позволяют свободно бегать, а площадка для дрессировки — развивать навыки с помощью специальных снарядов. Здесь ваш четвероногий друг сможет завести новых друзей,  а вы — пообщаться и обменяться опытом с другими хозяевами.\nЗона выгула для собак разных пород и размеров\nСпециальные снаряды для занятий с питомцами\nНовые друзья для собак, новые знакомства для владельцев",
         "slide-meta-title": "",
         "slide-meta-location": "",
-        "slide-meta-order": "",
-        "context": "",
-        "manager-cue": "С питомцем можно чередовать прогулку и занятия. Еще один маршрут ведет в лес. А корм и лакомства можно заказать с получением в квартале: на Куприна, 34к2 указан пункт выдачи «Мокрый нос».",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Кадры площадки, лесной прогулки и покупки показывают сценарий и обозначены как иллюстрации. Оснащение площадки и путь от выбранного подъезда нужно проверить на месте. Пункт выдачи «Мокрый нос», Куприна, 34к2: https://mokryinos.ru/shop/prospekt-kuprina-34k2. Ассортимент и режим уточняйте у оператора; ветеринарные услуги по этому адресу не обещаются.",
-        "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "slide-meta-order": "51ce0979-54bc-49ca-aa0a-61933d24b4f6,3708cc7f-1062-41e6-8699-7f00eae8f252",
+        "slide-meta-51ce0979-54bc-49ca-aa0a-61933d24b4f6-icon": "pet",
+        "slide-meta-51ce0979-54bc-49ca-aa0a-61933d24b4f6-text": "Зона выгула для собак разных пород и размеров",
+        "slide-meta-51ce0979-54bc-49ca-aa0a-61933d24b4f6-detail": "",
+        "slide-meta-3708cc7f-1062-41e6-8699-7f00eae8f252-icon": "sport",
+        "slide-meta-3708cc7f-1062-41e6-8699-7f00eae8f252-text": "Специальные снаряды для занятий с питомцами",
+        "slide-meta-3708cc7f-1062-41e6-8699-7f00eae8f252-detail": ""
       },
       "objects": [],
-      "images": {
-        "hero": {
-          "src": "media/editor/block6-environment-r02-s64-1-9d45a671.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false,
-          "autoplay": false
-        }
-      },
+      "images": {},
       "positions": {},
       "captions": []
     },
@@ -6733,33 +7161,6 @@
         }
       ]
     },
-    "[\"eko-bunino\",\"B06R\",\"brand\",\"\",0,\"media/brand/photo-e13e7d72e0b86d7933a0.webp\"]": {
-      "fields": {
-        "title": "У дома есть место для вашего отдыха",
-        "intro": "Прогулка, движение и спокойная пауза складываются в привычный день. Теперь посмотрим, как устроен сам дом.",
-        "context": "",
-        "manager-cue": "Мы посмотрели места для отдыха у дома. Из них можно собрать свой привычный маршрут: выйти на прогулку, добавить движение или сделать спокойную паузу. Дальше посмотрим, как устроен сам дом и путь до квартиры.",
-        "manager-cue-action": "Коротко свяжите итог с уже выбранными интересами. Не открывайте новый опрос и не повторяйте все ролики. Затем переходите к архитектуре и технологиям.",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Во встрече 18 декабря, 01:06:04 и 01:06:47: короткие видео по выбранным направлениям, затем резюмирующий слайд. Итог не добавляет новых характеристик. Фото перголы с лавочками из исходного набора проекта. Пройдите от выбранного подъезда до места, которое запомнилось клиенту. На маршруте уточните режим доступа и посмотрите, как освещена дорожка вечером. По выбранному интересу проверьте одну деталь: покрытие площадки, вход на лесную тропу, парковку проката, расписание арены или адрес нужного сервиса."
-      },
-      "objects": [],
-      "images": {},
-      "captions": [
-        {
-          "id": "summary-walk",
-          "text": "Выбрать свой маршрут"
-        },
-        {
-          "id": "summary-pause",
-          "text": "Найти место для отдыха"
-        },
-        {
-          "id": "summary-home",
-          "text": "Вернуться домой"
-        }
-      ]
-    },
     "[\"eko-bunino\",\"B07\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]": {
       "fields": {
         "route-review": "v1",
@@ -6769,19 +7170,19 @@
         "manager-cue": "Мы посмотрели, как можно проводить время у дома. Теперь приблизимся к самому дому: рассмотрим ритм окон, оттенки и детали фасада. Затем перейдем к тому, что скрывается внутри.",
         "manager-cue-action": "Свяжите увиденное с выбранным корпусом или планировкой. Не повторяйте весь текст титров; при вопросе используйте главу и остановите кадр.",
         "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Реальные фасады из переданного набора. Анимация бытовых ситуаций и условные схемы, не отзывы жителей. Нет подтвержденных измерений тишины и экономии для всех корпусов. Состав конструкций, примыкания и параметры нужно сверять по выбранному корпусу. Источники и ограничения: content/meeting-2026-12-19/ARCHITECTURE_CLAIM_LEDGER.md."
-      },
-      "images": {
-        "hero": {
-          "src": "media/editor/block7-evening-r02-b07-15cb3b0c.webm",
-          "kind": "video",
-          "fit": "contain",
-          "muted": true,
-          "loop": false,
-          "autoplay": false
-        }
+        "manager-cue-proof": "Реальные фасады из переданного набора. Анимация бытовых ситуаций и условные схемы, не отзывы жителей. Нет подтвержденных измерений тишины и экономии для всех корпусов. Состав конструкций, примыкания и параметры нужно сверять по выбранному корпусу. Источники и ограничения: content/meeting-2026-12-19/ARCHITECTURE_CLAIM_LEDGER.md.",
+        "title": "Фасады и материалы"
       },
       "objects": [],
+      "images": {
+        "hero": {
+          "src": "media/editor/clean-copy-r05-b07-7c620999.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
       "captions": []
     },
     "[\"eko-bunino\",\"B07C\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]": {
@@ -6793,19 +7194,19 @@
         "manager-cue": "Уютный вечер начинается с понятных вещей: стены, окна и того, как они соединены. На условной схеме разберем роли каркаса, заполнения и утепления. Состав и характеристики проверим по выбранному корпусу.",
         "manager-cue-action": "Свяжите увиденное с выбранным корпусом или планировкой. Не повторяйте весь текст титров; при вопросе используйте главу и остановите кадр.",
         "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Реальные фасады из переданного набора. Анимация бытовых ситуаций и условные схемы, не отзывы жителей. Нет подтвержденных измерений тишины и экономии для всех корпусов. Состав конструкций, примыкания и параметры нужно сверять по выбранному корпусу. Источники и ограничения: content/meeting-2026-12-19/ARCHITECTURE_CLAIM_LEDGER.md."
-      },
-      "images": {
-        "hero": {
-          "src": "media/editor/block7-evening-r02-b07c-b25f0143.webm",
-          "kind": "video",
-          "fit": "contain",
-          "muted": true,
-          "loop": false,
-          "autoplay": false
-        }
+        "manager-cue-proof": "Реальные фасады из переданного набора. Анимация бытовых ситуаций и условные схемы, не отзывы жителей. Нет подтвержденных измерений тишины и экономии для всех корпусов. Состав конструкций, примыкания и параметры нужно сверять по выбранному корпусу. Источники и ограничения: content/meeting-2026-12-19/ARCHITECTURE_CLAIM_LEDGER.md.",
+        "title": "Конструкция дома"
       },
       "objects": [],
+      "images": {
+        "hero": {
+          "src": "media/editor/clean-copy-r05-b07c-e2f85e0d.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
       "captions": []
     },
     "[\"eko-bunino\",\"S71.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]": {
@@ -6819,31 +7220,31 @@
         "manager-cue-action-display": "collapsed",
         "manager-cue-proof": "Реальные фасады из переданного набора. Анимация бытовых ситуаций и условные схемы, не отзывы жителей. Нет подтвержденных измерений тишины и экономии для всех корпусов. Состав конструкций, примыкания и параметры нужно сверять по выбранному корпусу. Источники и ограничения: content/meeting-2026-12-19/ARCHITECTURE_CLAIM_LEDGER.md."
       },
+      "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block7-evening-r02-s71-1-8af16b20.webm",
-          "kind": "video",
+          "src": "media/editor/review-brand-r03-s71-1-05e0e490.webm",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
-          "loop": false,
-          "autoplay": false
+          "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"S73.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]": {
       "fields": {
         "video-autostart-delay-ms": "2000",
         "route-review": "v1",
-        "video-caption-placement": "below"
+        "video-caption-placement": "below",
+        "title": "Планировка и размещение мебели"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/block7-evening-r02-s73-1-1773629b.webm",
-          "kind": "video",
+          "src": "media/editor/clean-copy-r05-s73-1-ef04defe.webm",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6936,21 +7337,79 @@
       "captions": [],
       "objects": []
     },
-    "[\"eko-bunino\",\"C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12\",\"brand\",\"\",0,\"media/editor/apartment-studio-r03-362fe27e.webm\"]": {
+    "$slide:C-739c4453-fb56-4517-9e55-b37bc71ec3b9": {
       "fields": {
-        "title": "Студия: Воскресные сырники",
-        "intro": "",
-        "context": "",
-        "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-cue": "Посмотрим, как можно устроить жизнь в этой планировке: воскресные сырники. После ролика сравним показанные места с вашими привычками и задачами.",
-        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к соответствующей главе. После ролика продолжим разбор планировок.",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Иллюстративный вариант обустройства по архивному плану 333994, 23,5 м². Мебель и виды из окон иллюстративные."
+        "title": "От ваших пожеланий — к вашей квартире",
+        "stage": "9",
+        "position": "after",
+        "after": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+        "role": "meeting-closing",
+        "needsMode": "none",
+        "context": ""
       },
       "images": {
         "hero": {
-          "src": "media/editor/apartment-studio-r03-362fe27e.webm",
+          "src": "media/ui/brand-full.svg",
+          "fit": "contain"
+        }
+      },
+      "objects": []
+    },
+    "[\"eko-bunino\",\"C-739c4453-fb56-4517-9e55-b37bc71ec3b9\",\"brand\",\"\",0,\"\"]": {
+      "fields": {
+        "title": "От ваших пожеланий — к вашей квартире",
+        "intro": "",
+        "context": "",
+        "manager-cue": "Подведем итог: что для вас важно в квартире и рядом с домом. Сверим пожелания и перейдем к подходящим вариантам в каталоге.",
+        "manager-cue-action": "Подтвердите выбранные потребности. При необходимости нажмите «Дополнить потребности»; сохраненные ответы появятся в итоговой карточке. Затем откройте подбор.",
+        "manager-cue-action-display": "collapsed",
+        "manager-cue-proof": "Показаны примеры по официальным архивным планам Эко Бунино от 19.12.2026, без отделки. Текущие наличие, цена и соответствие бюджету уточняются в каталоге."
+      },
+      "images": {
+        "hero": {
+          "src": "media/ui/brand-full.svg",
+          "fit": "contain"
+        }
+      },
+      "captions": [],
+      "objects": []
+    },
+    "$slide:C-1457d240-17db-4c24-9f62-4adbb125f71e": {
+      "fields": {
+        "title": "От привычек — к выбору квартиры",
+        "stage": "9",
+        "position": "first",
+        "after": "",
+        "needsMode": "none",
+        "context": "",
+        "detached": "no"
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/selection-summary-7d146123.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "objects": []
+    },
+    "[\"eko-bunino\",\"C-1457d240-17db-4c24-9f62-4adbb125f71e\",\"brand\",\"\",0,\"media/editor/selection-summary-7d146123.webm\"]": {
+      "fields": {
+        "title": "От привычек — к выбору квартиры",
+        "intro": "",
+        "context": "",
+        "manager-cue": "Сначала сравним расположение дома и планировку с вашим обычным днем. Затем проверим мебель и хранение, бюджет, способ оплаты и срок переезда. Оставим два варианта и договоримся о следующем шаге.",
+        "manager-cue-action": "Можно поставить ролик на паузу в нужной главе. После просмотра нажмите «Далее»: на итоговом экране собраны сохраненные параметры и пожелания.",
+        "manager-cue-action-display": "collapsed",
+        "manager-cue-proof": "Сжатое содержание прежних экранов 9-го блока: генплан, образ жизни, мебель и хранение, переезд и оплата, сравнение вариантов, вопросы и следующий шаг. Планы — официальные архивные примеры от 19.12.2026, без подтверждения текущего наличия или цены. Иллюстрация хранения не является фотографией конкретного предлагаемого лота.",
+        "video-autostart-delay-ms": "2000",
+        "route-review": "v1"
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/selection-summary-7d146123.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -6960,45 +7419,44 @@
       "captions": [],
       "objects": []
     },
-    "$slide:C-1e63c31d-ddf1-533d-9071-313536ec2b13": {
+    "[\"eko-bunino\",\"U15\",\"brand\",\"\",0,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]": {
       "fields": {
-        "title": "Двухкомнатная: Второй билет",
-        "stage": "9",
-        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
-        "detached": "yes",
-        "role": "apartment-film",
-        "apartment-variant": "2-solo",
-        "needsMode": "none",
-        "context": ""
-      },
-      "images": {
-        "hero": {
-          "src": "media/editor/apartment-2-solo-r03-4e573f78.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false
-        }
-      },
-      "objects": []
-    },
-    "[\"eko-bunino\",\"C-169cf45e-42cf-5c6b-85ec-62f30efc6a52\",\"brand\",\"\",0,\"media/editor/apartment-3-solo-r03-3adcb3ad.webm\"]": {
-      "fields": {
-        "title": "Трехкомнатная: Синяя заплатка",
+        "title": "Как вы хотите зарабатывать на квартире?",
         "intro": "",
         "context": "",
-        "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-cue": "Посмотрим, как можно устроить жизнь в этой планировке: синяя заплатка. После ролика сравним показанные места с вашими привычками и задачами.",
-        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к соответствующей главе. После ролика продолжим разбор планировок.",
+        "manager-cue-title": "Инвестиции",
+        "manager-cue": "Студию в «Эко Бунино» предлагают за 40 тысяч рублей в месяц. А цена метра в однокомнатных квартирах за год выросла на 21,6%. Что для вас важнее — получать доход каждый месяц или продать квартиру дороже через несколько лет?",
+        "manager-cue-action": "Если рассматриваете оба варианта, можно сначала сдавать квартиру, а через несколько лет вернуться к продаже. Для сравнения посчитаем, сколько останется после расходов на обустройство, содержание и продажу.",
         "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Иллюстративный вариант обустройства по архивному плану 334720, 78,8 м². Мебель и виды из окон иллюстративные."
+        "manager-cue-proof": "• Декабрь 2026 года, медианы объявлений в ЖК\n• Студия — 9,46 млн ₽ при покупке, 40 000 ₽ в месяц при сдаче\n• Однокомнатная — 11,97 млн ₽ при покупке, 47 000 ₽ в месяц при сдаче\n• Двухкомнатная — 18,32 млн ₽ при покупке, 60 000 ₽ в месяц при сдаче\n• Трехкомнатная — 22,40 млн ₽ при покупке, 85 500 ₽ в месяц при сдаче\n• В квартале работают 3 детских сада, школа № 338 и ледовая арена «Самолет Арена»\n• Автобус № 971 идет до метро «Ольховая» и «Коммунарка» без пересадок\n• «Сосенки» строят на Троицкой линии. Завершение участка запланировано на 2029 год\n• У «Новомосковской» планируют создать около 10 000 рабочих мест к 2040 году"
       },
       "images": {
         "hero": {
-          "src": "media/editor/apartment-3-solo-r03-3adcb3ad.webm",
-          "fit": "contain",
+          "src": "media/editor/investment-goals-e5288e1d.webp",
+          "fit": "contain"
+        }
+      },
+      "captions": [],
+      "objects": []
+    },
+    "[\"eko-bunino\",\"S83.1\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]": {
+      "fields": {
+        "title": "Сколько может стоить квартира через три года?",
+        "intro": "",
+        "context": "",
+        "manager-cue-title": "Перепродажа",
+        "manager-cue": "За год метр в однокомнатных квартирах «Эко Бунино» подорожал с 280 до 340 тысяч рублей. Для квартиры площадью 40 метров разница в ценах предложения составила 2,42 миллиона рублей. Посмотрим, что изменится рядом с домом за ближайшие три года.",
+        "manager-cue-action": "Покупателю, который ездит на работу без машины, важен путь до метро. «Сосенки» станут следующей станцией после «Новомосковской». Время пешком от конкретного корпуса можно будет уточнить, когда откроют выходы.",
+        "manager-cue-action-display": "collapsed",
+        "manager-cue-proof": "• Однокомнатные в ЖК, 18 ноября 2025 года — 279 871 ₽/м², год спустя — 340 293 ₽/м²\n• Рост цены предложения за год — 60 422 ₽/м², или 21,6%\n• Разница для 30 м² — 1,81 млн ₽, для 35 м² — 2,11 млн ₽, для 40 м² — 2,42 млн ₽\n• Расчет для 40 м² — с 11,19 до 13,61 млн ₽. Состав квартир в продаже менялся\n• «Сосенки» — Калужское шоссе, выходы к улицам Старые Сосенки и Летовского Ополчения\n• Завершение участка Троицкой линии — по плану в 2029 году\n• Вторичный рынок Москвы — 467 000 ₽/м² рядом с метро и 399 000 ₽/м² в 20 минутах ходьбы и дальше\n• Разница между локациями — 17%. Рост цены после открытия метро не гарантирован\n• Оптимистичный расчет для 40 м² к концу 2029 года — 16,69 млн ₽ при росте в темпе зарплат\n• Разница со стартовой ценой — 3,08 млн ₽ до расходов и налогов",
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000"
+      },
+      "images": {
+        "hero": {
+          "src": "media/editor/investment-resale-cad1d6e6.webm",
           "kind": "video",
+          "fit": "contain",
           "muted": true,
           "loop": false
         }
@@ -7006,111 +7464,24 @@
       "captions": [],
       "objects": []
     },
-    "$slide:C-0cfe55be-9a96-50ed-aefd-705ff582c08f": {
+    "[\"eko-bunino\",\"S82.1\",\"brand\",\"\",0,\"media/deck/horizon-rent.webp\"]": {
       "fields": {
-        "title": "Трехкомнатная: Луна на прищепке",
-        "stage": "9",
-        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
-        "detached": "yes",
-        "role": "apartment-film",
-        "apartment-variant": "3-family",
-        "needsMode": "none",
-        "context": ""
-      },
-      "images": {
-        "hero": {
-          "src": "media/editor/apartment-3-family-r03-b97fa3ec.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false
-        }
-      },
-      "objects": []
-    },
-    "$slide:C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12": {
-      "fields": {
-        "title": "Студия: Воскресные сырники",
-        "stage": "9",
-        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
-        "detached": "yes",
-        "role": "apartment-film",
-        "apartment-variant": "studio",
-        "needsMode": "none",
-        "context": ""
-      },
-      "images": {
-        "hero": {
-          "src": "media/editor/apartment-studio-r03-362fe27e.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false
-        }
-      },
-      "objects": []
-    },
-    "$slide:C-2c8734f8-a950-56f5-8128-d915f78c1214": {
-      "fields": {
-        "title": "Двухкомнатная: Мост к ужину",
-        "stage": "9",
-        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
-        "detached": "yes",
-        "role": "apartment-film",
-        "apartment-variant": "2-family",
-        "needsMode": "none",
-        "context": ""
-      },
-      "images": {
-        "hero": {
-          "src": "media/editor/apartment-2-family-r03-e727a85b.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false
-        }
-      },
-      "objects": []
-    },
-    "$slide:C-169cf45e-42cf-5c6b-85ec-62f30efc6a52": {
-      "fields": {
-        "title": "Трехкомнатная: Синяя заплатка",
-        "stage": "9",
-        "after": "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
-        "detached": "yes",
-        "role": "apartment-film",
-        "apartment-variant": "3-solo",
-        "needsMode": "none",
-        "context": ""
-      },
-      "images": {
-        "hero": {
-          "src": "media/editor/apartment-3-solo-r03-3adcb3ad.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false
-        }
-      },
-      "objects": []
-    },
-    "[\"eko-bunino\",\"C-2c8734f8-a950-56f5-8128-d915f78c1214\",\"brand\",\"\",0,\"media/editor/apartment-2-family-r03-e727a85b.webm\"]": {
-      "fields": {
-        "title": "Двухкомнатная: Мост к ужину",
+        "title": "Сколько может приносить студия?",
         "intro": "",
         "context": "",
-        "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-cue": "Посмотрим, как можно устроить жизнь в этой планировке: мост к ужину. После ролика сравним показанные места с вашими привычками и задачами.",
-        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к соответствующей главе. После ролика продолжим разбор планировок.",
+        "manager-cue-title": "Аренда",
+        "manager-cue": "При ставке 40 тысяч рублей в месяц студия принесет 480 тысяч за полный год. Если месяц уйдет на поиск жильцов, получится 440 тысяч до расходов и налогов. Покажу, где рядом с кварталом появятся новые рабочие места.",
+        "manager-cue-action": "В базе проекта для студии указан ориентир 45 тысяч рублей в месяц. В расчете берем 40 тысяч по объявлениям в самом квартале. Для вашей квартиры сравним студии такой же площади, с похожей мебелью и отделкой.",
         "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Иллюстративный вариант обустройства по архивному плану 334093, 53,8 м². Мебель и виды из окон иллюстративные."
+        "manager-cue-proof": "• Декабрь 2026 года — 40 000 ₽/мес. по 20 объявлениям о сдаче студий в ЖК, медиана\n• За 10 месяцев — 400 000 ₽, за 11 — 440 000 ₽, за 12 — 480 000 ₽ до расходов и налогов\n• При покупке за 9,46 млн ₽ и сдаче 11 месяцев валовая доходность — 4,65% годовых\n• У «Новомосковской» — офисный центр на ул. Эдварда Грига, 8 этажей, 3 682 м²\n• Разрешение на ввод центра получено в июне 2026 года. В проекте на 132 га предусмотрены новые офисы\n• План кампуса СТАНКИН — 11 500 студентов и общежития. План колледжа — более 16 000 студентов\n• Студии в Москве за три года к ноябрю 2026 года — рост на 17,5%, в среднем на 5,5% в год\n• За последний год ставки снизились на 3,4%. Минимальная индексация не гарантирована\n• При повторении роста на 17,5% ставка составит 47 000 ₽/мес.\n• При дополнительном росте спроса на жилье и повышении ставки еще на 10% — 51 700 ₽/мес.\n• Оптимистичный расчет на три года при сдаче 11 месяцев в году — 1,39 млн ₽ до расходов и налогов\n\nУточнение расчетного периода: Итог 1,39 млн в модели ролика суммирует уровни 40 000 / 42 209 / 44 540 при 11 месяцах (2026–2028 на диаграмме). При подстановке 2027–2029, включая 51 700, получается около 1,52 млн; это другой сценарий.",
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000"
       },
       "images": {
         "hero": {
-          "src": "media/editor/apartment-2-family-r03-e727a85b.webm",
-          "fit": "contain",
+          "src": "media/editor/investment-rent-19ba9eef.webm",
           "kind": "video",
+          "fit": "contain",
           "muted": true,
           "loop": false
         }
@@ -7118,49 +7489,30 @@
       "captions": [],
       "objects": []
     },
-    "[\"eko-bunino\",\"C-1e63c31d-ddf1-533d-9071-313536ec2b13\",\"brand\",\"\",0,\"media/editor/apartment-2-solo-r03-4e573f78.webm\"]": {
+    "$screen:U15": {
       "fields": {
-        "title": "Двухкомнатная: Второй билет",
-        "intro": "",
-        "context": "",
-        "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-cue": "Посмотрим, как можно устроить жизнь в этой планировке: второй билет. После ролика сравним показанные места с вашими привычками и задачами.",
-        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к соответствующей главе. После ролика продолжим разбор планировок.",
-        "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Иллюстративный вариант обустройства по архивному плану 334093, 53,8 м². Мебель и виды из окон иллюстративные."
-      },
-      "images": {
-        "hero": {
-          "src": "media/editor/apartment-2-solo-r03-4e573f78.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false
-        }
-      },
-      "captions": [],
-      "objects": []
+        "needsMode": "question",
+        "question": "Как вы хотите зарабатывать на квартире?",
+        "choice-2": "Аренда",
+        "choice-3": "Перепродажа",
+        "infer-known-needs": "yes"
+      }
     },
-    "[\"eko-bunino\",\"C-0cfe55be-9a96-50ed-aefd-705ff582c08f\",\"brand\",\"\",0,\"media/editor/apartment-3-family-r03-b97fa3ec.webm\"]": {
+    "[\"eko-bunino\",\"U15\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]": {
       "fields": {
-        "title": "Трехкомнатная: Луна на прищепке",
+        "title": "Как вы хотите зарабатывать на квартире?",
         "intro": "",
         "context": "",
-        "route-review": "v1",
-        "video-autostart-delay-ms": "2000",
-        "manager-cue": "Посмотрим, как можно устроить жизнь в этой планировке: луна на прищепке. После ролика сравним показанные места с вашими привычками и задачами.",
-        "manager-cue-action": "Можно поставить на паузу в нужной комнате или перейти к соответствующей главе. После ролика продолжим разбор планировок.",
+        "manager-cue-title": "Инвестиции",
+        "manager-cue": "Студию в «Эко Бунино» предлагают за 40 тысяч рублей в месяц. А цена метра в однокомнатных квартирах за год выросла на 21,6%. Что для вас важнее — получать доход каждый месяц или продать квартиру дороже через несколько лет?",
+        "manager-cue-action": "Если рассматриваете оба варианта, можно сначала сдавать квартиру, а через несколько лет вернуться к продаже. Для сравнения посчитаем, сколько останется после расходов на обустройство, содержание и продажу.",
         "manager-cue-action-display": "collapsed",
-        "manager-cue-proof": "Иллюстративный вариант обустройства по архивному плану 334720, 78,8 м². Мебель и виды из окон иллюстративные."
+        "manager-cue-proof": "• Декабрь 2026 года, медианы объявлений в ЖК\n• Студия — 9,46 млн ₽ при покупке, 40 000 ₽ в месяц при сдаче\n• Однокомнатная — 11,97 млн ₽ при покупке, 47 000 ₽ в месяц при сдаче\n• Двухкомнатная — 18,32 млн ₽ при покупке, 60 000 ₽ в месяц при сдаче\n• Трехкомнатная — 22,40 млн ₽ при покупке, 85 500 ₽ в месяц при сдаче\n• В квартале работают 3 детских сада, школа № 338 и ледовая арена «Самолет Арена»\n• Автобус № 971 идет до метро «Ольховая» и «Коммунарка» без пересадок\n• «Сосенки» строят на Троицкой линии. Завершение участка запланировано на 2029 год\n• У «Новомосковской» планируют создать около 10 000 рабочих мест к 2040 году"
       },
       "images": {
         "hero": {
-          "src": "media/editor/apartment-3-family-r03-b97fa3ec.webm",
-          "fit": "contain",
-          "kind": "video",
-          "muted": true,
-          "loop": false
+          "src": "media/editor/investment-goals-e5288e1d.webp",
+          "fit": "contain"
         }
       },
       "captions": [],
@@ -7191,6 +7543,8 @@
       "E01.2|C-5b13a512-770a-4f41-bf8b-c169ac14d5ea|any",
       "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea|E01.4|any",
       "E01.4|C-4e28ec96-567a-4999-a830-e39d87927cce|any",
+      "C-4e28ec96-567a-4999-a830-e39d87927cce|C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d|any",
+      "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d|E01.5|any",
       "E01.5|C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb|any",
       "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb|E01.6|any",
       "E01.7|E01.8|any",
@@ -7234,87 +7588,113 @@
       "U07|C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65|answer1",
       "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65|E01.3|any",
       "U07|C-f9506daf-e28b-57df-9c15-0d336f3ba34a|answer2",
+      "C-f9506daf-e28b-57df-9c15-0d336f3ba34a|E02.1|any",
       "U07|C-714bba27-6e70-51c0-9ee5-5127d06ad08a|answer3",
       "C-714bba27-6e70-51c0-9ee5-5127d06ad08a|E03.1|any",
       "U07|C-28478cb9-c68b-5efe-b2ea-617bc1c3b184|answer4",
-      "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184|E04.1|any",
-      "C-4e28ec96-567a-4999-a830-e39d87927cce|E01.5|any",
-      "C-f9506daf-e28b-57df-9c15-0d336f3ba34a|C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d|any",
-      "C-f2516e4d-a8d7-4da4-ab08-5c7ac9ed431d|E02.1|any"
+      "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184|E04.1|any"
     ],
     "skipped-slides": [
-      "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
-      "C-26802937-401a-4334-ad13-ceb792967849",
-      "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184",
-      "C-2f02afe5-ab06-495c-b426-e67fdc190aa3",
-      "C-37b672ba-1e3c-4c7f-a868-d5c5ad8afdfb",
-      "C-4e28ec96-567a-4999-a830-e39d87927cce",
-      "C-57f8efe1-5313-473d-b2dd-935606ae79e5",
-      "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea",
-      "C-714bba27-6e70-51c0-9ee5-5127d06ad08a",
-      "C-790df492-b65b-504d-aaa4-b4586c612ae8",
-      "C-8db79db0-270e-424c-beaf-d1e64ae5c145",
-      "C-9801a55d-1994-5211-9bf4-36ab9405d2b1",
-      "C-a36d4532-2166-49eb-ab1d-61593be5818d",
-      "C-ab341196-326b-438c-a086-362e16604eb8",
-      "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65",
-      "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066",
-      "C-f9506daf-e28b-57df-9c15-0d336f3ba34a",
-      "E01.10",
-      "E01.11",
-      "E01.2",
-      "E01.5",
-      "E01.6",
       "E01.7",
       "E01.8",
       "E01.9",
       "E02.2",
-      "E02.4",
       "E02.5",
+      "E03.3",
+      "E04.4",
+      "E04.6",
+      "U02",
+      "U03",
+      "U04",
+      "C-57f8efe1-5313-473d-b2dd-935606ae79e5",
+      "C-790df492-b65b-504d-aaa4-b4586c612ae8",
+      "C-9801a55d-1994-5211-9bf4-36ab9405d2b1",
+      "U06",
+      "T02.2",
+      "E01.2",
+      "C-5b13a512-770a-4f41-bf8b-c169ac14d5ea",
+      "C-2f02afe5-ab06-495c-b426-e67fdc190aa3",
+      "C-26802937-401a-4334-ad13-ceb792967849",
+      "E02.4",
+      "C-a36d4532-2166-49eb-ab1d-61593be5818d",
       "E02.6",
       "E02.7",
       "E02.8",
-      "E03.3",
+      "C-12af9bea-2c36-4ccb-a6fa-49ddf3b79c53",
       "E03.4",
       "E03.5",
       "E03.6",
       "E03.7",
       "E04.3",
-      "E04.4",
+      "C-ab341196-326b-438c-a086-362e16604eb8",
       "E04.5",
-      "E04.6",
+      "C-d19a4ab8-0445-43f6-ac9b-0eae4f0fd066",
       "E04.7",
       "E04.8",
-      "S61.2",
-      "S61.3",
-      "S61.4",
-      "S61.5",
-      "S61.6",
+      "C-4e28ec96-567a-4999-a830-e39d87927cce",
+      "E01.10",
+      "E01.11",
+      "S65.2",
+      "S65.1",
       "S62.2",
       "S62.3",
       "S62.4",
-      "S63.2",
-      "S64.2",
-      "S64.3",
-      "S65.1",
-      "S65.2",
-      "T02.2",
-      "U02",
-      "U03",
-      "U04",
-      "U06"
+      "B06R",
+      "S81.1",
+      "S81.2",
+      "S82.2",
+      "S82.3",
+      "S83.2",
+      "S83.3",
+      "U15R"
     ],
     "story-links-six": [
+      "S61.1|S61.2|any",
+      "S61.2|S61.3|any",
+      "S61.3|S61.4|any",
+      "S61.4|S61.5|any",
+      "S61.5|S61.6|any",
+      "S61.6|B06R|any",
+      "S62.1|S62.2|any",
+      "S62.2|S62.3|any",
+      "S62.3|S62.4|any",
+      "S62.4|B06R|any",
+      "S63.1|S63.2|any",
+      "S63.2|B06R|any",
+      "S64.1|S64.2|any",
+      "S64.2|S64.3|any",
+      "S64.3|B06R|any",
+      "S65.1|S65.2|any",
+      "S65.2|B06R|any",
+      "B06R|B07|any",
+      "B06|S65.1|detail",
       "B06|S61.1|answer1",
       "B06|S62.1|answer2",
       "B06|S63.1|answer3",
-      "B06|S64.1|answer4",
-      "S61.1|B06R|any",
-      "S62.1|B06R|any",
-      "S63.1|B06R|any",
-      "S64.1|B06R|any",
-      "B06R|B07|any"
+      "B06|S64.1|answer4"
+    ],
+    "story-links-eight": [
+      "U15|S82.1|answer2",
+      "U15|S83.1|answer3",
+      "S82.1|U15R|any",
+      "S83.1|U15R|any",
+      "U15R|C-1457d240-17db-4c24-9f62-4adbb125f71e|any"
+    ],
+    "hidden-slides": [
+      "B09",
+      "P03",
+      "U09",
+      "U10",
+      "U11",
+      "U13",
+      "U14",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "C-50d5b9e8-55e7-48d3-9146-2a091dee94ca",
+      "C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d"
     ]
   },
-  "updatedAt": "2026-12-21T07:36:54.691959+00:00"
+  "updatedAt": "2026-12-21T12:58:16.192061+00:00"
 }
