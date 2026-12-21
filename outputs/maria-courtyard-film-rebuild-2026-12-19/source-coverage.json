@@ -1,0 +1,175 @@
+[
+  {
+    "scene": "B06",
+    "answer": 0,
+    "title": "Двор, где всем хорошо",
+    "usedIn": [],
+    "decision": "intentionally omitted",
+    "reason": "Общий кадр площадки повторяет детские занятия, подробно показанные в S61.2 и S61.5. Нейтральный экран выбора не заменяется."
+  },
+  {
+    "scene": "B06",
+    "answer": 5,
+    "title": "Здесь можно никуда не спешить",
+    "usedIn": [],
+    "decision": "intentionally omitted",
+    "reason": "Неактивный пятый вариант входа: отдых уже раскрыт в действующей спокойной истории."
+  },
+  {
+    "scene": "B06",
+    "answer": 4,
+    "title": "Позаботились о вас. И о вашем питомце",
+    "usedIn": [],
+    "decision": "intentionally omitted",
+    "reason": "Общее фото собаки не добавляет конкретики о квартале; вместо него показаны занятия, прогулка и получение заказа."
+  },
+  {
+    "scene": "B06",
+    "answer": 3,
+    "title": "Здесь можно никуда не спешить",
+    "usedIn": [
+      "calm/B06-a3"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "B06",
+    "answer": 2,
+    "title": "От легкой разминки до личных рекордов",
+    "usedIn": [
+      "active/B06-a2"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "B06",
+    "answer": 1,
+    "title": "Дворы, которые не повторяются",
+    "usedIn": [],
+    "decision": "intentionally omitted",
+    "reason": "Дополнительный ракурс детской башни; те же занятия раскрыты на канатной паутине, горке и в Зоополисе. Исходник сохранен для ручного выбора."
+  },
+  {
+    "scene": "S61.1",
+    "answer": 0,
+    "title": "Выйти во двор — оказаться в парке",
+    "usedIn": [
+      "family/S61-1-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S61.2",
+    "answer": 0,
+    "title": "У каждого — свое любимое место",
+    "usedIn": [
+      "family/S61-2-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S61.3",
+    "answer": 0,
+    "title": "Папа, мама, я – спортивная семья",
+    "usedIn": [
+      "family/S61-3-a0",
+      "active/S61-3-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S61.4",
+    "answer": 0,
+    "title": "После ужина — на семейную прогулку",
+    "usedIn": [
+      "family/S61-4-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S61.5",
+    "answer": 0,
+    "title": "Ваш семейный парк приключений",
+    "usedIn": [
+      "family/S61-5-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S61.6",
+    "answer": 0,
+    "title": "Безопасность на каждом шагу",
+    "usedIn": [
+      "family/S61-6-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S62.1",
+    "answer": 0,
+    "title": "Заряжайтесь энергией во дворе",
+    "usedIn": [
+      "active/S62-1-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S63.1",
+    "answer": 0,
+    "title": "Аллея для спокойных прогулок и встреч",
+    "usedIn": [
+      "calm/S63-1-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S63.2",
+    "answer": 0,
+    "title": "За теплыми разговорами — в беседку во дворе",
+    "usedIn": [
+      "calm/S63-2-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S64.1",
+    "answer": 0,
+    "title": "Площадка  для собак — место встречи хвостатых друзей",
+    "usedIn": [
+      "pet/S64-1-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S64.2",
+    "answer": 0,
+    "title": "На прогулку — с лучшим компаньоном",
+    "usedIn": [
+      "pet/S64-2-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  },
+  {
+    "scene": "S64.3",
+    "answer": 0,
+    "title": "Все для любимого хвостика",
+    "usedIn": [
+      "pet/S64-3-a0"
+    ],
+    "decision": "included",
+    "reason": null
+  }
+]

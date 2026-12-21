@@ -1,0 +1,110 @@
+{
+  "main": "725069c5634a480c88d22f8071d23badb813511e",
+  "updates": [
+    {
+      "workspace": "final",
+      "ref": "refs/heads/main",
+      "before": "4e56641153e1f6dd026fe60de3d7997b945cf53f",
+      "after": "725069c5634a480c88d22f8071d23badb813511e",
+      "changed": [
+        "index.html",
+        "manager.js",
+        "openspec/changes/need-selection-stays/design.md",
+        "openspec/changes/need-selection-stays/proposal.md",
+        "openspec/changes/need-selection-stays/specs/need-selection/spec.md",
+        "openspec/changes/need-selection-stays/tasks.md",
+        "outputs/eco-bunino-hugo/static/index.html",
+        "outputs/eco-bunino-hugo/static/manager.js",
+        "outputs/eco-bunino-hugo/static/route-graph.js",
+        "outputs/needs-stay-on-slide-2026-12-20/REPORT.md",
+        "outputs/needs-stay-on-slide-2026-12-20/baseline-checks.json",
+        "outputs/needs-stay-on-slide-2026-12-20/full-suite.log",
+        "outputs/needs-stay-on-slide-2026-12-20/gemma-adjudication.md",
+        "outputs/needs-stay-on-slide-2026-12-20/gemma-request.json",
+        "outputs/needs-stay-on-slide-2026-12-20/gemma-response.json",
+        "outputs/needs-stay-on-slide-2026-12-20/local-checks.json",
+        "outputs/needs-stay-on-slide-2026-12-20/local-workspaces.json",
+        "outputs/needs-stay-on-slide-2026-12-20/refs-before.json",
+        "outputs/needs-stay-on-slide-2026-12-20/walking-checks.json",
+        "route-graph.js",
+        "tests/needs-stay-on-slide.cjs",
+        "tests/needs-stay-workspaces.cjs",
+        "tests/walking-need-stays.cjs",
+        "tools/publish-needs-stay.py"
+      ],
+      "allContentMediaAndGraphsExact": true
+    },
+    {
+      "workspace": "evgeniiz",
+      "ref": "refs/heads/codex/edit/evgeniiz",
+      "before": "411d1959440f4146cead722783fc98cdb4a62963",
+      "after": "e69d436f4741091cedee7264a256c8043a7bcbb4",
+      "changed": [
+        "index.html",
+        "manager.js",
+        "outputs/eco-bunino-hugo/static/index.html",
+        "outputs/eco-bunino-hugo/static/manager.js",
+        "outputs/eco-bunino-hugo/static/route-graph.js",
+        "route-graph.js"
+      ],
+      "allContentMediaAndGraphsExact": true
+    },
+    {
+      "workspace": "nikitas",
+      "ref": "refs/heads/codex/edit/nikitas",
+      "before": "8dca76b4592190f507ecc5d534d70db293ad7511",
+      "after": "9ceb61408db4affb4e308dff5f6bace8eec9f533",
+      "changed": [
+        "index.html",
+        "manager.js",
+        "outputs/eco-bunino-hugo/static/index.html",
+        "outputs/eco-bunino-hugo/static/manager.js",
+        "outputs/eco-bunino-hugo/static/route-graph.js",
+        "route-graph.js"
+      ],
+      "allContentMediaAndGraphsExact": true
+    },
+    {
+      "workspace": "marial",
+      "ref": "refs/heads/codex/edit/marial",
+      "before": "5871ceb248451f0497ca66e227f7fd051a192355",
+      "after": "6616ab380b54e0b595feffcc8cc93bef68beb5c1",
+      "changed": [
+        "index.html",
+        "manager.js",
+        "outputs/eco-bunino-hugo/static/index.html",
+        "outputs/eco-bunino-hugo/static/manager.js",
+        "outputs/eco-bunino-hugo/static/route-graph.js",
+        "route-graph.js"
+      ],
+      "allContentMediaAndGraphsExact": true
+    },
+    {
+      "workspace": "zhanna",
+      "ref": "refs/heads/codex/edit/zhanna",
+      "before": "78375ce2b32e55e9e62a68afcccbeae707e35d85",
+      "after": "6cf6212a7b07527d4743606df33d450c2192eeed",
+      "changed": [
+        "index.html",
+        "manager.js",
+        "outputs/eco-bunino-hugo/static/index.html",
+        "outputs/eco-bunino-hugo/static/manager.js",
+        "outputs/eco-bunino-hugo/static/route-graph.js",
+        "route-graph.js"
+      ],
+      "allContentMediaAndGraphsExact": true
+    }
+  ],
+  "refsAfter": {
+    "refs/heads/codex/edit/editor-1": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/editor-2": "834f240c3983a861e5c2f54adc3a9400f0f6cc9c",
+    "refs/heads/codex/edit/evgeniiz": "e69d436f4741091cedee7264a256c8043a7bcbb4",
+    "refs/heads/codex/edit/marial": "6616ab380b54e0b595feffcc8cc93bef68beb5c1",
+    "refs/heads/codex/edit/nikitas": "9ceb61408db4affb4e308dff5f6bace8eec9f533",
+    "refs/heads/codex/edit/zhanna": "6cf6212a7b07527d4743606df33d450c2192eeed",
+    "refs/heads/main": "725069c5634a480c88d22f8071d23badb813511e"
+  },
+  "atomic": true,
+  "force": false,
+  "inactiveRefsUnchanged": true
+}

@@ -1,0 +1,68 @@
+{
+  "checks": [
+    {
+      "name": "Only one summary record is added",
+      "ok": true
+    },
+    {
+      "name": "All existing scene content is exact",
+      "ok": true
+    },
+    {
+      "name": "Only summary visibility changes",
+      "ok": true
+    },
+    {
+      "name": "No graph transition changes",
+      "ok": true
+    },
+    {
+      "name": "Fallback and canonical match candidate",
+      "ok": true
+    },
+    {
+      "name": "Preserved presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved workspace-registry.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved team-state.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved workspaces/evgeniiz/base.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved team/accepted/evgeniiz.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved workspaces/nikitas/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved workspaces/marial/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved workspaces/zhanna/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "All existing media byte-identical",
+      "ok": true
+    },
+    {
+      "name": "Linear stage-seven source unchanged",
+      "ok": true
+    }
+  ]
+}

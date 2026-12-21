@@ -1,0 +1,68 @@
+{
+  "checkedAt": "2026-12-18T23:47:33.040Z",
+  "base": "https://evgenii42.github.io/sales-presenter-demo/",
+  "revision": "7411a394-8b43-47f9-b6b2-833d2ed90042",
+  "checks": [
+    {
+      "name": "Deployed author snapshot matches the candidate",
+      "ok": true
+    },
+    {
+      "name": "Deployed runtime matches editor.js",
+      "ok": true
+    },
+    {
+      "name": "Deployed runtime matches media-controls.js",
+      "ok": true
+    },
+    {
+      "name": "Deployed runtime matches media-playback.js",
+      "ok": true
+    },
+    {
+      "name": "Deployed runtime matches manager.js",
+      "ok": true
+    },
+    {
+      "name": "Deployed WebM hash media/editor/75c0742d-0085-56dd-b191-498f45657153.webm",
+      "ok": true
+    },
+    {
+      "name": "Deployed WebM hash media/editor/4be79e03-f744-57f4-b380-375b46323642.webm",
+      "ok": true
+    },
+    {
+      "name": "Public future metro film auto-plays with the new 18-second source",
+      "ok": true
+    },
+    {
+      "name": "Public late client follows playback without controls",
+      "ok": true
+    },
+    {
+      "name": "Public manager seek reaches the full-network view in both windows",
+      "ok": true
+    },
+    {
+      "name": "Public city film has the reviewed 30-second source",
+      "ok": true
+    },
+    {
+      "name": "Public client follows the speed button",
+      "ok": true
+    },
+    {
+      "name": "Public common film is not automatically repeated",
+      "ok": true
+    },
+    {
+      "name": "Public needs show only the two agreed travel modes",
+      "ok": true
+    },
+    {
+      "name": "No public runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,164 @@
+{
+  "S62.1": {
+    "title": "Движение в своем ритме",
+    "frames": 1000,
+    "sha256": "47d9b76cf7f3ad14a2a58c630bfc0d93b8e91db4c219a4c866b204e495fc09e2",
+    "bytes": 9144713,
+    "seconds": 40,
+    "shots": [
+      {
+        "frame": 0,
+        "count": 75,
+        "chapter": "Плечи затекли. Выйду размяться."
+      },
+      {
+        "frame": 75,
+        "count": 200,
+        "chapter": "Начать с короткой силовой разминки"
+      },
+      {
+        "frame": 275,
+        "count": 200,
+        "chapter": "Выделить время для спокойной практики"
+      },
+      {
+        "frame": 475,
+        "count": 75,
+        "chapter": "Мы во дворе. Сыграем?"
+      },
+      {
+        "frame": 550,
+        "count": 200,
+        "chapter": "Собраться на игру с друзьями или семьей"
+      },
+      {
+        "frame": 750,
+        "count": 125,
+        "chapter": "Будний вечер в XFIT Point"
+      },
+      {
+        "frame": 875,
+        "count": 125,
+        "chapter": "Выходной на льду"
+      }
+    ],
+    "edl": [
+      {
+        "startFrame": 0,
+        "count": 75,
+        "chapter": "Плечи затекли. Выйду размяться.",
+        "source": "../r02/S62.1.webm",
+        "sourceStartFrame": 0,
+        "sourceEndFrame": 75,
+        "sourcePTS": 0,
+        "timebase": "1/25"
+      },
+      {
+        "startFrame": 75,
+        "count": 200,
+        "chapter": "Начать с короткой силовой разминки",
+        "source": "../r02/S62.1.webm",
+        "sourceStartFrame": 75,
+        "sourceEndFrame": 275,
+        "sourcePTS": 75,
+        "timebase": "1/25"
+      },
+      {
+        "startFrame": 275,
+        "count": 200,
+        "chapter": "Выделить время для спокойной практики",
+        "source": "../r02/S62.1.webm",
+        "sourceStartFrame": 275,
+        "sourceEndFrame": 475,
+        "sourcePTS": 275,
+        "timebase": "1/25"
+      },
+      {
+        "startFrame": 475,
+        "count": 75,
+        "chapter": "Мы во дворе. Сыграем?",
+        "source": "sport-atlas.png",
+        "panel": 0,
+        "crop": [
+          2,
+          2,
+          834,
+          468
+        ],
+        "still": "sport-0.png",
+        "holdFrames": 75,
+        "caption": [
+          "Сообщение от подруги",
+          "Мы во дворе. Сыграем?"
+        ]
+      },
+      {
+        "startFrame": 550,
+        "count": 200,
+        "chapter": "Собраться на игру с друзьями или семьей",
+        "source": "../r02/S62.1.webm",
+        "sourceStartFrame": 550,
+        "sourceEndFrame": 750,
+        "sourcePTS": 550,
+        "timebase": "1/25"
+      },
+      {
+        "startFrame": 750,
+        "count": 125,
+        "chapter": "Будний вечер в XFIT Point",
+        "source": "sport-atlas.png",
+        "panel": 1,
+        "crop": [
+          838,
+          2,
+          1670,
+          468
+        ],
+        "still": "sport-1.png",
+        "holdFrames": 125,
+        "caption": [
+          "Другой вечер",
+          "XFIT Point Эко Бунино · Куприна, 38к1"
+        ]
+      },
+      {
+        "startFrame": 875,
+        "count": 50,
+        "chapter": "Выходной на льду",
+        "source": "sport-atlas.png",
+        "panel": 2,
+        "crop": [
+          2,
+          472,
+          834,
+          938
+        ],
+        "still": "sport-2.png",
+        "holdFrames": 50,
+        "caption": [
+          "В выходной",
+          "Самолет Арена · массовое катание"
+        ]
+      },
+      {
+        "startFrame": 925,
+        "count": 75,
+        "chapter": "Выходной на льду",
+        "source": "sport-atlas.png",
+        "panel": 3,
+        "crop": [
+          838,
+          472,
+          1670,
+          938
+        ],
+        "still": "sport-3.png",
+        "holdFrames": 75,
+        "caption": [
+          "Еще круг?",
+          "Самолет Арена · массовое катание"
+        ]
+      }
+    ]
+  }
+}

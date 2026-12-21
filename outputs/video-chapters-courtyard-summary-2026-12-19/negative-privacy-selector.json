@@ -1,0 +1,19 @@
+{
+  "checks": [
+    {
+      "name": "Native family film has six meaningful chapters",
+      "ok": true
+    },
+    {
+      "name": "Timeline has five internal division marks",
+      "ok": true
+    },
+    {
+      "name": "Client has no chapter module or controls",
+      "ok": false
+    }
+  ],
+  "errors": [
+    "Client has no chapter module or controls"
+  ]
+}

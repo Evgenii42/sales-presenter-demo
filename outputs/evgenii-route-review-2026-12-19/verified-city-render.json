@@ -1,0 +1,25 @@
+{
+  "calls": [
+    {
+      "request": {
+        "name": "run_script",
+        "arguments": {
+          "script": "pm=resolve.GetProjectManager();p=pm.GetCurrentProject();assert p.GetName()=='Samolet Evgenii Routes 2026-12-19' and not p.IsRenderingInProgress()\nt=p.GetTimelineByIndex(1);assert p.SetCurrentTimeline(t)\nitem=t.GetItemListInTrack('video',1)[0];item.LoadFusionCompByName(item.GetFusionCompNameList()[0]);resolve.OpenPage('fusion');comp=item.GetFusionCompByIndex(1)\nassert comp.FindTool('Base_city').SetInput('Clip','C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/city-clean-base-verified.png',1)\nassert comp.FindTool('Base_stadiums').SetInput('Clip','C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stadiums-clean-base-verified.png',1)\nassert comp.FindTool('Base_airports').SetInput('Clip','C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/airports-clean-base-verified.png',1)\nassert comp.FindTool('Base_stations_a').SetInput('Clip','C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-a-clean-base-verified.png',1)\nassert comp.FindTool('Base_stations_b').SetInput('Clip','C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/stations-b-clean-base-verified.png',1)\nassert comp.FindTool('Base_personal').SetInput('Clip','C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/layers/personal-clean-base-verified.png',1)\ncomp.StartUndo('Verify destination line badges');bridge=comp.FindTool('TimelineMediaBridge');bridge.SetInput('Blend',.999);bridge.SetInput('Blend',1);comp.EndUndo(True);resolve.OpenPage('edit')\nassert item.ExportFusionComp('C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/clean-city-final.comp',1)\nassert pm.SaveProject() and pm.ExportProject(p.GetName(),'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/content/meeting-2026-12-19/evgenii-routes/Evgenii-routes-final-verified.drp')\nassert p.SetCurrentRenderMode(1) and p.SetCurrentRenderFormatAndCodec('mp4','H264')\nassert p.SetRenderSettings({'TargetDir':'C:/Users/ZEA/Documents/ChatGPT/sales-presenter-demo/outputs/evgenii-route-review-2026-12-19','CustomName':'clean-city-native-r3','SelectAllFrames':True,'ExportVideo':True,'ExportAudio':False,'FormatWidth':1536,'FormatHeight':746,'FrameRate':25,'NetworkOptimization':True})\njob=p.AddRenderJob();assert job and p.StartRendering([job],False);result={'job':job,'timeline':t.GetName(),'correctedBadges':['city:8A','kievsky:5']}\n",
+          "timeout": 60
+        }
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"result\": {\"job\": \"f062b3a8-6d3a-41ff-92c8-64c9b477a82e\", \"timeline\": \"01 Clean destination stories 30s\", \"correctedBadges\": [\"city:8A\", \"kievsky:5\"]}}"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "This review evaluates the proposed **MAIN increment** against the constraints of data scope, privacy, semantic integrity, and technical stability.\n\n### 1. Data Scope & Semantic Integrity Review\n\n**A. Content Preservation vs. Replacement**\n*   **The \"Evgeniiz\" Boundary:** The instruction to keep all illustrated experimental films in `evgeniiz` and treat `MAIN` as a replacement layer for hand-drawn sequences is sound. It prevents \"scope creep\" where experimental art is accidentally overwritten by production assets.\n*   **Semantic Continuity:** Replacing character animation with \"real source photos + concise text\" is a high-risk area for meaning loss. \n    *   *Risk:* A character's movement might convey a specific emotion or \"life-scenario\" that a static photo cannot.\n    *   *Mitigation:* The requirement to use \"corresponding real project photos\" is critical. The text must act as a bridge (e.g., \"Visualizing [Character Action] in [Real Room Context]\").\n*   **Stage 7 Integrity:** The instruction to preserve structural/thermal/sound demonstrations while acknowledging the absence of audio tracks is a vital technical safeguard. It prevents the \"hallucination\" of technical guarantees or audio presence where none exists.\n\n**B. Information Hierarchy**\n*   **Stage 9 Sanitization:** The logic of \"Manager's structured needs $\\rightarrow$ Private Modal $\\rightarrow$ Sanitized Customer View\" is a robust privacy pattern. \n*   **Unverified Data Handling:** The decision to label price/availability as \"unverified\" due to 401/403 errors is the correct approach to prevent misinformation. The \"unmatched examples\" label is a necessary legal/UX safeguard.\n\n### 2. Privacy & Security Review\n\n**A. Data Leakage (The \"Sanitization\" Layer)**\n*   **The Risk:** The primary risk is the \"freeform private notes/addresses/contact\" leaking into the customer view. \n*   **The Fix:** The instruction to use a \"private modal\" for editing and a \"sanitized subset\" for the customer view is the correct architectural approach. \n*   **Technical Implementation:** The requirement for `textContent` and escaped rendering is mandatory to prevent XSS when rendering user-provided \"life-scenario\" text.\n\n**B. Workspace Isolation**\n*   **The \"Author Workspace\" Rule:** Keeping studio/one-room/family films in the author workspace only ensures that the \"MAIN\" increment does not pollute the experimental/private repository. This maintains a clean separation between \"Production/Main\" and \"Experimental/Evgeniiz.\"\n\n### 3. Technical & UI/UX Risk Assessment\n\n**A. Asset Management & EDL**\n*   **The \"Blind Cut\" Risk:** The instruction *not* to blindly cut a top-level art row is critical. Since nested EDLs may already contain characters, a top-level cut would cause massive synchronization errors.\n*   **Immutable Assets:** Creating \"new immutable main-only assets\" with full decoded/chapter tests is the correct way to handle the transition from hand-drawn to photo-realism without breaking the existing timeline.\n\n**B. UI State & Role Management**\n*   **Opt-in Architecture:** Using a `main-only` role/global flag to trigger the new UI is the safest way to deploy. It allows for A/B testing or staged rollouts without affecting the original private state or old records.\n*   **External Linkage:** The SEO path `/flats/mkdjekobunino/` with existing parameters is a safe way to handle the 401/403 error. It provides a \"best effort\" navigation without inventing non-existent filters (like the \"children filter\" mentioned).\n\n---\n\n### 4. Suggested Acceptance Checks (QA Checklist)\n\nBefore approving this increment, the following checks must be performed:\n\n| Category | Acceptance Check |\n| :--- | :--- |\n| **Data Integrity** | Verify that no `evgeniiz` files have been modified or moved during the `MAIN` build. |\n| **Semantic Check** | Manually review 5 \"replaced\" intervals: Does the photo + text combo convey the same \"life-scenario\" as the original animation? |\n| **Privacy Check** | Inspect the \"Customer View\" of Stage 9. Confirm zero presence of strings matching \"address,\" \"phone,\" or \"private_note\" keys. |\n| **Technical Check** | Run a chapter test on all new \"immutable main-only assets\" to ensure no decoding errors in the photo-realism layer. |\n| **Error Handling** | Confirm that the \"unverified\" label appears on all price/availability fields when the external site returns 401/403. |\n| **UI Isolation** | Toggle the `main-only` global flag. Ensure the original layout/records remain untouched and accessible via the old role. |\n| **Rendering** | Verify that all \"life-scenario\" text is rendered via `textContent` to prevent injection of HTML/Script. |"
+      }
+    }
+  ],
+  "created": 1797838990,
+  "model": "gemma4-local-review",
+  "system_fingerprint": "b12849-84250b88e",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 1081,
+    "prompt_tokens": 464,
+    "total_tokens": 1545,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-38BqtRmOCbMCGVoGHbDtbO8mPNGN6BEc",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 464,
+    "prompt_ms": 2131.481,
+    "prompt_per_token_ms": 4.593709051724138,
+    "prompt_per_second": 217.6890152903075,
+    "predicted_n": 1081,
+    "predicted_ms": 70551.088,
+    "predicted_per_token_ms": 65.32508148148149,
+    "predicted_per_second": 15.308055915452359
+  }
+}

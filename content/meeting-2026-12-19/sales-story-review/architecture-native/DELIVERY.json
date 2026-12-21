@@ -1,0 +1,183 @@
+{
+  "status": "Готово к ручному просмотру",
+  "workspace": "evgeniiz",
+  "engine": "Unreal Engine 5.8, Paper2D / Sequencer",
+  "project": "C:\\Users\\ZEA\\Documents\\ChatGPT\\Самолет\\outputs\\ArchitectureStage7\\Unreal\\Samolet.uproject",
+  "render": "1920x1080, VP9, 25 fps, без звука. Пиксельный композит по ключам, считанным обратно из Sequencer; растворения по 9 кадров выполняются при композите.",
+  "sources": [
+    "Фотографии Эко Бунино из architecture-films/story-plan.json, три оригинала в refs/",
+    "База знаний Эко Бунино, строки 203–204, 408, 422–423",
+    "ARCHITECTURE_CLAIM_LEDGER.md",
+    "CoFo Sans Regular и Medium из комплекта Самолета video-kit/kit/fonts"
+  ],
+  "facts": "Схемы иллюстративные, характеристики выбранного корпуса уточняются отдельно. Нет измерений звукоизоляции или экономии.",
+  "fontHashes": {
+    "CoFoSans-Medium.otf": "115f86a5fdb85d003a0425ac197035cd68aa28b8a68c718aab93dea226590586",
+    "CoFoSans-Regular.otf": "052bad1dcead839289b2dcde6bf539f798bdfe9865356923613bfed3d265cccb"
+  },
+  "registeredSprites": 70,
+  "nativeKeyExportSha256": "de5d3eb6eaa2b222974f4b45d1a2430f0b194efb134da029bc38c0ca3d738c15",
+  "files": [
+    {
+      "name": "character",
+      "path": "C:\\Users\\ZEA\\Documents\\ChatGPT\\Самолет\\outputs\\ArchitectureStage7\\character.webm",
+      "durationSeconds": 23.0,
+      "frames": 575,
+      "bytes": 17049414,
+      "sha256": "74c2ac5badbf22f8a5522a4995ccf37e5a72e0056fda7f7824ba50085a82764c",
+      "chapters": [
+        {
+          "seconds": 0.0,
+          "title": "От двора — к своей двери"
+        },
+        {
+          "seconds": 5.0,
+          "title": "Одно окно. Потом еще одно."
+        },
+        {
+          "seconds": 9.0,
+          "title": "Когда в окнах загорается свет"
+        },
+        {
+          "seconds": 16.0,
+          "title": "Детали, которые узнаешь каждый день"
+        }
+      ],
+      "nativeSequence": "/Game/Film/CharacterCut",
+      "map": "/Game/Film/Character",
+      "changedFramesPerChapter": [
+        124,
+        99,
+        148,
+        174
+      ]
+    },
+    {
+      "name": "warmth",
+      "path": "C:\\Users\\ZEA\\Documents\\ChatGPT\\Самолет\\outputs\\ArchitectureStage7\\warmth.webm",
+      "durationSeconds": 29.0,
+      "frames": 725,
+      "bytes": 7513753,
+      "sha256": "1c330bf17117da0a622baebe9822d8d9bfc419414a557f03a052ff4d939b0cbc",
+      "chapters": [
+        {
+          "seconds": 0.0,
+          "title": "За окном вечереет"
+        },
+        {
+          "seconds": 3.0,
+          "title": "Чай уже на столе"
+        },
+        {
+          "seconds": 7.0,
+          "title": "Что держит этаж?"
+        },
+        {
+          "seconds": 11.0,
+          "title": "Что закрывает дом снаружи?"
+        },
+        {
+          "seconds": 15.0,
+          "title": "Как сохранить тепло?"
+        },
+        {
+          "seconds": 20.0,
+          "title": "А у окна?"
+        },
+        {
+          "seconds": 24.0,
+          "title": "Можно допить чай"
+        }
+      ],
+      "nativeSequence": "/Game/Film/WarmthCut",
+      "map": "/Game/Film/Warmth",
+      "changedFramesPerChapter": [
+        74,
+        99,
+        99,
+        99,
+        124,
+        99,
+        120
+      ]
+    },
+    {
+      "name": "sound",
+      "path": "C:\\Users\\ZEA\\Documents\\ChatGPT\\Самолет\\outputs\\ArchitectureStage7\\sound.webm",
+      "durationSeconds": 29.0,
+      "frames": 725,
+      "bytes": 6887242,
+      "sha256": "c5777659f1e1fc5826b584538d4a223eddb9be9162c3b2d3e958615d2f462403",
+      "chapters": [
+        {
+          "seconds": 0.0,
+          "title": "За этим фасадом - свой вечер"
+        },
+        {
+          "seconds": 3.0,
+          "title": "Еще один звонок"
+        },
+        {
+          "seconds": 8.0,
+          "title": "Голос за стеной"
+        },
+        {
+          "seconds": 13.0,
+          "title": "Почему слышен шаг?"
+        },
+        {
+          "seconds": 18.0,
+          "title": "А через стык?"
+        },
+        {
+          "seconds": 24.0,
+          "title": "Где устроить спальню?"
+        }
+      ],
+      "nativeSequence": "/Game/Film/SoundCut",
+      "map": "/Game/Film/Sound",
+      "changedFramesPerChapter": [
+        74,
+        97,
+        118,
+        124,
+        149,
+        54
+      ]
+    }
+  ],
+  "qa": "Полное декодирование трех WebM. Листы выборок для каждой главы — qa/. Первая локальная Gemma проверяла титры промежуточной редакции. Приемка в плеере evgeniiz остается основному чату.",
+  "revision": "Светлый фасад и локальная подложка под титры",
+  "visualFrameChecks": [
+    {
+      "film": "character",
+      "frame": 45,
+      "mean_error": 2.25
+    },
+    {
+      "film": "character",
+      "frame": 490,
+      "mean_error": 2.16
+    },
+    {
+      "film": "warmth",
+      "frame": 31,
+      "mean_error": 2.34
+    },
+    {
+      "film": "warmth",
+      "frame": 117,
+      "mean_error": 1.8
+    },
+    {
+      "film": "sound",
+      "frame": 36,
+      "mean_error": 2.33
+    },
+    {
+      "film": "sound",
+      "frame": 111,
+      "mean_error": 1.84
+    }
+  ]
+}

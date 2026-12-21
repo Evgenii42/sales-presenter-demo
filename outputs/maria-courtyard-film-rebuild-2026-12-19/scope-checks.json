@@ -1,0 +1,89 @@
+{
+  "checks": [
+    {
+      "name": "Exactly four existing film records change",
+      "ok": true
+    },
+    {
+      "name": "All other scenes, slides and authored arrows remain exact",
+      "ok": true
+    },
+    {
+      "name": "Entire graph, visibility and block order remain exact",
+      "ok": true
+    },
+    {
+      "name": "Author fallback matches candidate",
+      "ok": true
+    },
+    {
+      "name": "Preserved presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved workspace-registry.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved team-state.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved workspaces/evgeniiz/base.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved team/accepted/evgeniiz.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved workspaces/nikitas/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved workspaces/zhanna/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Preserved workspaces/marial/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Every earlier video remains byte-identical",
+      "ok": true
+    },
+    {
+      "name": "New delivery exact family",
+      "ok": true
+    },
+    {
+      "name": "New delivery exact active",
+      "ok": true
+    },
+    {
+      "name": "New delivery exact calm",
+      "ok": true
+    },
+    {
+      "name": "New delivery exact pet",
+      "ok": true
+    },
+    {
+      "name": "Fifteen authored photo compositions exported",
+      "ok": true
+    },
+    {
+      "name": "Forty-two source arrows retained",
+      "ok": true
+    },
+    {
+      "name": "Every source photo matches frozen author override",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
