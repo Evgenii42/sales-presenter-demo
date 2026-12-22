@@ -94,7 +94,17 @@
       if(isManager){if(data?.type==='editor-ready'||data?.type==='media-ready'&&data.key===currentKey)sendPreview();return;}
       if(data?.type==='media-playback'){PresenterMediaPlayback.apply(stageEl,currentKey,data.state);return;}
       if(data?.type==='editor-preview'){
-        try{const doc=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;remotePreview=doc;remotePreviewMediaRef=doc&&(/^[a-f0-9]{40}$/i.test(data.mediaRef)||data.mediaRef===workspace.ref)?data.mediaRef:undefined;imageTools.hydrate(remotePreview||emptyDoc(),imageCache).then(reconcile);reconcile();}catch(_){/* Ignore invalid preview messages. */}
+        try{
+          const doc=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;
+          const mediaRef=doc&&(/^[a-f0-9]{40}$/i.test(data.mediaRef)||data.mediaRef===workspace.ref)?data.mediaRef:undefined;
+          if(equal(remotePreview,doc)&&remotePreviewMediaRef===mediaRef)return;
+          remotePreview=doc;remotePreviewMediaRef=mediaRef;
+          imageTools.hydrate(doc||emptyDoc(),imageCache).then(()=>{
+            if(remotePreview!==doc)return;
+            reconcile();
+            if(doc)PresenterPublication.finish(true);
+          }).catch(error=>{report('Не удалось загрузить медиа показа. '+error.message);showStartupError();});
+        }catch(_){/* Ignore invalid preview messages. */}
       }
     };
     if(!isManager)channel.postMessage({type:'editor-ready'});
@@ -330,9 +340,8 @@
     }finally{reconciling=false;}
   }
   function schedule(){if(queued||reconciling)return;queued=true;requestAnimationFrame(()=>{queued=false;reconcile();});}
-  addEventListener('presenter:frame',schedule);
+  addEventListener('presenter:frame',()=>{if(isManager)schedule();else reconcile();});
   document.addEventListener('presenter:scene',reconcile);
-  addEventListener('presenter:frame',()=>{if(!isManager)reconcile();});
   new ResizeObserver(()=>renderObjects()).observe(stageEl);
   function chooseTool(value){tool=value;document.body.dataset.editorTool=value;selected=undefined;selectedBlock=undefined;document.querySelectorAll('.editor-selected,.editor-selected-block').forEach(n=>n.classList.remove('editor-selected','editor-selected-block'));toolbar?.querySelectorAll('[data-tool]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tool===tool)));renderObjects();}
   function selectNative(target){
@@ -720,9 +729,16 @@
     const cueObserver=new MutationObserver(()=>schedule());
     document.querySelectorAll('#cue,#cue-action,#cue-title,#cue-proof').forEach(node=>cueObserver.observe(node,{childList:true,characterData:true,subtree:true}));
   }
-  async function loadPublished(){
+  let publicationRequest;
+  function loadPublished(){
+    if(publicationRequest)return publicationRequest;
+    publicationRequest=readPublished().finally(()=>{publicationRequest=undefined;});
+    return publicationRequest;
+  }
+  async function readPublished(){
     try{
-      const local=await fetch(`${workspace.path}?v=${showRelease}`,{cache:'no-store'});
+      if(!workspace.valid)throw Error(workspace.error||'Рабочая копия отсутствует в реестре.');
+      const local=await fetch(`${workspace.path}?v=${showRelease}`,{cache:'no-store',signal:AbortSignal.timeout(10000)});
       if(!local.ok&&workspace.ref==='main')throw Error('Нет опубликованной презентации.');
       let doc=local.ok?await local.json():emptyDoc();
       let publicationSource='site';
@@ -760,7 +776,7 @@
       }
       if(isManager&&changedBase&&!PresenterEditorSession.held){drafts={scenes:{},layout:{}};report('Локальный черновик сохранен. Для сверки войдите в редактор после закрытия другой редактирующей вкладки.');}published=next;publicationApplied=true;savedBaseSnapshot=clone(next);await imageTools.hydrate(mergedDoc(),imageCache);if(archived){document.getElementById('editor-previous').hidden=false;persist();report('Загружена последняя публикация. Предыдущий черновик можно скачать в меню «Файл и сброс».');}reconcile();sendPreview();return true;
     }catch(error){report('Публикация не загрузилась. '+error.message+' Локальный черновик сохранен.');reconcile();return false;}
-    finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=!workspace.valid;}
+    finally{publicationReady=true;const entry=document.getElementById('editor-entry');if(entry)entry.disabled=!workspace.valid;PresenterPublication.finish(publicationApplied);}
   }
   if(isManager)window.PresenterMediaChapterEditor={enabled:()=>enabled,save:(target,text)=>{if(!enabled)throw Error('Войдите в редактор.');const media=imageTools.targets(stageEl).find(t=>t.id===target)?.node;if(media?.tagName!=='VIDEO')throw Error('Видео больше нет на слайде.');PresenterVideoChapters.parse(text,Number.isFinite(media.duration)?media.duration:Infinity);const value=record();value.fields['media-chapters-'+target]=text;change('scenes',currentKey,value);}};
   if(isManager)window.PresenterGraphEditor={

@@ -1,0 +1,16 @@
+const fs=require('fs'),{chromium}=require('playwright');
+const base=process.env.PROTOTYPE_URL||'http://127.0.0.1:1357/',out=process.env.BOOTSTRAP_RESULTS||'outputs/bootstrap-loading.json';
+(async()=>{const b=await chromium.launch(require('./browser-options.cjs')()),results=[];try{
+for(const id of ['final','nikitas','evgeniiz','evgeniiz-archive-2026-12-21'])for(const mode of ['cold','cached','slow','raw','site']){
+const c=await b.newContext(),registry=JSON.parse(fs.readFileSync('workspace-registry.json')),w=registry.workspaces.find(w=>w.id===id),doc=JSON.parse(fs.readFileSync(w.path));let requests=0;
+await c.route('**/*',async r=>{const u=new URL(r.request().url()),h={'access-control-allow-origin':'*'};
+if(process.env.BOOTSTRAP_BASELINE==='1'&&['startup.js','editor.js','show.js'].includes(u.pathname.split('/').at(-1)))return r.fulfill({contentType:'text/javascript',body:require('child_process').execFileSync('git',['show','48915f9:outputs/eco-bunino-hugo/static/'+u.pathname.split('/').at(-1)])});
+if(u.pathname.endsWith('/workspace-registry.json'))return r.fulfill({json:registry,headers:{...h,'X-Presenter-Test-Fixture':'1'}});
+if(u.host==='api.github.com'){requests++;if(mode==='slow')await new Promise(r=>setTimeout(r,700));if(['raw','site'].includes(mode))return r.fulfill({status:403,headers:h,json:{}});return r.fulfill({json:u.pathname.includes('/git/ref/')?{object:{sha:'a'.repeat(40)}}:{content:Buffer.from(JSON.stringify(doc)).toString('base64')},headers:h});}
+if(u.host==='raw.githubusercontent.com'){if(u.pathname.includes('/presentation-edits.json'))return r.fulfill({status:mode==='site'?503:200,json:doc,headers:h});const p=u.pathname.match(/media\/.+$/)?.[0];if(p&&fs.existsSync(p))return r.fulfill({body:fs.readFileSync(p),headers:h});return r.fulfill({status:404,headers:h});}
+return r.continue();});
+await c.addInitScript(()=>{window.visibleFrames=[];function sample(){const s=document.querySelector('#stage'),h=s?.querySelector('h1');if(h&&getComputedStyle(s).visibility!=='hidden'&&s.getBoundingClientRect().width){const title=h.textContent;if(window.visibleFrames.at(-1)?.title!==title)window.visibleFrames.push({title,ms:Math.round(performance.now())});}requestAnimationFrame(sample)}requestAnimationFrame(sample)});
+const p=await c.newPage();await p.goto(base+'?demo=1&workspace='+id);await p.waitForSelector('#editor-entry:not([disabled])');if(mode==='cached'){await p.reload();await p.waitForSelector('#editor-entry:not([disabled])');}await p.waitForTimeout(100);const correct=await p.locator('#stage h1').textContent(),frames=await p.evaluate(()=>visibleFrames);
+const q=await c.newPage();await p.evaluate(()=>PresenterSlideController.open('U01'));await q.goto(new URL(await p.locator('#client-link').getAttribute('href'),base).href);await q.waitForSelector('#stage [data-scene="U01"]');await q.waitForTimeout(mode==='slow'?1800:250);const clientFrames=await q.evaluate(()=>visibleFrames);
+results.push({id,mode,requests,correct,frames,clientFrames,ok:frames.length===1&&frames[0].title===correct&&clientFrames.length===1});console.log(JSON.stringify(results.at(-1)));await c.close();}
+}finally{fs.mkdirSync(require('path').dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify(results,null,2));await b.close();if(results.some(r=>!r.ok))process.exitCode=1;}})();

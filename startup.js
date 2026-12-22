@@ -5,6 +5,21 @@ recoveryUrl.searchParams.set("reload", String(Date.now()));
 startupNotice.querySelector("a").href = recoveryUrl.href;
 let startupReady = false;
 let startupFailed = false;
+const startupStage = document.getElementById('stage');
+startupStage.style.visibility = 'hidden';
+let resolvePublication;
+window.PresenterPublication = {
+  loaded: false,
+  ready: new Promise(resolve => { resolvePublication = resolve; }),
+  finish(ok) {
+    if (this.loaded) return;
+    this.loaded = true;
+    if (!ok) showStartupError();
+    resolvePublication(ok);
+    dispatchEvent(new Event('presenter:publication'));
+    if (startupReady) showStartupReady();
+  }
+};
 
 function showStartupError() {
   startupFailed = true;
@@ -20,6 +35,8 @@ function showStartupReady() {
     return;
   }
   startupReady = true;
+  if (!PresenterPublication.loaded) return;
+  startupStage.style.visibility = '';
   startupNotice.hidden = true;
 }
 

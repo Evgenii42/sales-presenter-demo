@@ -359,6 +359,7 @@ function currentPosition() {
 
 function applyPublicState(state) {
   if (!state) return;
+  if (!PresenterPublication.loaded) { pendingCustomState=state; return; }
   const { scene, project } = state;
   pendingCustomState=undefined;
   if (Object.hasOwn(projectScenes, scene)) {
@@ -445,6 +446,15 @@ function showCompanyPreview() {
 }
 
 PresenterWorkspace.ready.then(() => {
+addEventListener('presenter:publication',()=>{
+  if (!manager && pendingCustomState) {
+    const state=pendingCustomState;
+    pendingCustomState=undefined;
+    applyPublicState(state);
+  }
+});
+
+
 if (location.protocol === "file:") {
   if (manager) byId("workspace").hidden = false;
   showClientMessage("Откройте панель через локальный сервер Hugo.");

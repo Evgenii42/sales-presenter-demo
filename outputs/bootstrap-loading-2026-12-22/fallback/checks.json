@@ -1,0 +1,153 @@
+{
+  "checks": [
+    {
+      "name": "final: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "final: every saved object survives fallback",
+      "ok": true
+    },
+    {
+      "name": "final: saved header labels survive fallback",
+      "ok": true
+    },
+    {
+      "name": "final: client uses the same saved objects and header",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz: every saved object survives fallback",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz: saved header labels survive fallback",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz: client uses the same saved objects and header",
+      "ok": true
+    },
+    {
+      "name": "nikitas: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "nikitas: every saved object survives fallback",
+      "ok": true
+    },
+    {
+      "name": "nikitas: saved header labels survive fallback",
+      "ok": true
+    },
+    {
+      "name": "nikitas: client uses the same saved objects and header",
+      "ok": true
+    },
+    {
+      "name": "Maria fixture retains the approved arrows and filled header",
+      "ok": true
+    },
+    {
+      "name": "marial: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "marial: every saved object survives fallback",
+      "ok": true
+    },
+    {
+      "name": "marial: saved header labels survive fallback",
+      "ok": true
+    },
+    {
+      "name": "marial: client uses the same saved objects and header",
+      "ok": true
+    },
+    {
+      "name": "Site fallback still opens editor with all saved objects",
+      "ok": true
+    },
+    {
+      "name": "zhanna: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "zhanna: every saved object survives fallback",
+      "ok": true
+    },
+    {
+      "name": "zhanna: saved header labels survive fallback",
+      "ok": true
+    },
+    {
+      "name": "zhanna: client uses the same saved objects and header",
+      "ok": true
+    },
+    {
+      "name": "friday-789: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "friday-789: every saved object survives fallback",
+      "ok": true
+    },
+    {
+      "name": "friday-789: saved header labels survive fallback",
+      "ok": true
+    },
+    {
+      "name": "friday-789: client uses the same saved objects and header",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21: actual approved title applied after API 403",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21: every saved object survives fallback",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21: saved header labels survive fallback",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21: client uses the same saved objects and header",
+      "ok": true
+    },
+    {
+      "name": "raw: correct safe source applied",
+      "ok": true
+    },
+    {
+      "name": "raw: explicit source recorded",
+      "ok": true
+    },
+    {
+      "name": "invalid: correct safe source applied",
+      "ok": true
+    },
+    {
+      "name": "invalid: explicit source recorded",
+      "ok": true
+    },
+    {
+      "name": "Stale deployed snapshot cannot overwrite a newer author publication",
+      "ok": true
+    },
+    {
+      "name": "No snapshot available does not enable editing an empty replacement",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
