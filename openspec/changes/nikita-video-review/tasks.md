@@ -1,0 +1,5 @@
+- [x] Inventory40active distinct files and verify source/poster/duration.
+- [x] Build responsive review UI, chapters, timestamps, version notes and export.
+- [x] Obtain first textual Gemma review and apply dispositions.
+- [x] Verify23browser checks including quota failure and old-version note retention.
+- [ ] Verify actual deployed page.
