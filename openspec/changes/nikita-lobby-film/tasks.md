@@ -1,1 +1,2 @@
 - [x] Integrate the approved film and its six chapter offsets.
+- [x] Verify the three-film sequence in both windows and its exit to stage eight.
