@@ -1,2 +1,3 @@
 - [x] Integrate the approved film and its six chapter offsets.
 - [x] Verify the three-film sequence in both windows and its exit to stage eight.
+- [x] Review the wall, joint and partition chapters and verify the acoustic r04 in both players.
