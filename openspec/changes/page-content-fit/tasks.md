@@ -1,0 +1,7 @@
+- [x] Read fresh main and project/brand instructions; isolate changes from the dirty checkout.
+- [x] Follow owner clarification: page content coverage; abandon browser fullscreen work.
+- [x] Implement content-height fit, compact heading/logo, no client outer padding and wider initial manager preview.
+- [x] Verify before/after screenshots and coverage at1366,1920,2560 for client and manager.
+- [x] Verify coordinate fallback, playback, navigation, privacy and saved split.
+- [x] Run OpenSpec/regressions and record full-suite blocker.
+- [x] Commit exact paths and coordinate integration without author data changes.

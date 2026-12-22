@@ -1,0 +1,7 @@
+# Content-aware shared composition
+
+The existing shared slide always scales a 1200x1000 canvas, even when a short wide movie ends far above its bottom. The logo consumes a separate 58px top row. A new small page-content-fit module measures visible top-level HTML blocks after editor reconciliation, fonts and media metadata; it sets the canvas height to the last block bottom plus24px. ResizeObserver and a requestAnimationFrame queue coalesce measurement. show.js scales against that measured height using min(width ratio,height ratio). Canvas width stays1200, no media DOM replacement or changes to playback.
+
+CSS places the official180x28 logo next to the heading, reserving210px so long titles wrap without overlap. Frame geometry, media fit and annotations within frames stay as authored. Whole-slide drawings and editor mode retain the legacy1200x1000 composition and header. This deliberate fallback preserves their original coordinate space. External client margins become0. The manager initial split becomes40/60, retaining saved user preferences, accessible divider and double-click reset.
+
+This reduces CSS blank space; white areas baked into movies are unchanged. Extra side space on ultrawide displays remains where preserving full media/aspect and text requires it. No crop/zoom workaround, content changes, JSON/media/ref updates, browser fullscreen or window sizing are included. The abandoned fullscreen experiment is local outside the worktree and is not shipped. Gemma and Together stay off by explicit owner instruction.

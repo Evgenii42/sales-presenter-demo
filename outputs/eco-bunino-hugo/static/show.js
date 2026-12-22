@@ -286,8 +286,9 @@ function renderScene(id, project = demoProject, living = "", approximate = false
 
 function sizeSharedSlide(){
   const surface=stage.querySelector('.presentation-surface'),slide=surface?.querySelector('.presentation-canvas');if(!slide)return;
-  const scale=Math.min(stage.clientWidth/1200,stage.clientHeight/1000);if(!Number.isFinite(scale)||scale<=0)return;
-  surface.style.width=`${1200*scale}px`;surface.style.height=`${1000*scale}px`;slide.style.transform=`scale(${scale})`;
+  const height=slide.offsetHeight;
+  const scale=Math.min(stage.clientWidth/1200,stage.clientHeight/height);if(!Number.isFinite(scale)||scale<=0)return;
+  surface.style.width=`${1200*scale}px`;surface.style.height=`${height*scale}px`;slide.style.transform=`scale(${scale})`;
 }
 new ResizeObserver(sizeSharedSlide).observe(stage);
 

@@ -1,0 +1,129 @@
+{
+  "checks": [
+    {
+      "name": "chrome needs do not navigate client",
+      "ok": true
+    },
+    {
+      "name": "chrome video survives 1920",
+      "ok": true
+    },
+    {
+      "name": "chrome whole canvas fits 1920",
+      "ok": true
+    },
+    {
+      "name": "chrome video survives 2560",
+      "ok": true
+    },
+    {
+      "name": "chrome whole canvas fits 2560",
+      "ok": true
+    },
+    {
+      "name": "chrome playback advances across resize",
+      "ok": true
+    },
+    {
+      "name": "chrome root annotations retain original geometry",
+      "ok": true
+    },
+    {
+      "name": "chrome editor retains original geometry",
+      "ok": true
+    },
+    {
+      "name": "chrome late text is included without clipping",
+      "ok": true
+    },
+    {
+      "name": "chrome saved panel split retained",
+      "ok": true
+    },
+    {
+      "name": "chrome manager has no horizontal page overflow 1000",
+      "ok": true
+    },
+    {
+      "name": "chrome manager has no horizontal page overflow 900",
+      "ok": true
+    },
+    {
+      "name": "chrome manager has no horizontal page overflow 680",
+      "ok": true
+    },
+    {
+      "name": "chrome manager has no horizontal page overflow 390",
+      "ok": true
+    },
+    {
+      "name": "chrome client has no manager controls",
+      "ok": true
+    },
+    {
+      "name": "msedge needs do not navigate client",
+      "ok": true
+    },
+    {
+      "name": "msedge video survives 1920",
+      "ok": true
+    },
+    {
+      "name": "msedge whole canvas fits 1920",
+      "ok": true
+    },
+    {
+      "name": "msedge video survives 2560",
+      "ok": true
+    },
+    {
+      "name": "msedge whole canvas fits 2560",
+      "ok": true
+    },
+    {
+      "name": "msedge playback advances across resize",
+      "ok": true
+    },
+    {
+      "name": "msedge root annotations retain original geometry",
+      "ok": true
+    },
+    {
+      "name": "msedge editor retains original geometry",
+      "ok": true
+    },
+    {
+      "name": "msedge late text is included without clipping",
+      "ok": true
+    },
+    {
+      "name": "msedge saved panel split retained",
+      "ok": true
+    },
+    {
+      "name": "msedge manager has no horizontal page overflow 1000",
+      "ok": true
+    },
+    {
+      "name": "msedge manager has no horizontal page overflow 900",
+      "ok": true
+    },
+    {
+      "name": "msedge manager has no horizontal page overflow 680",
+      "ok": true
+    },
+    {
+      "name": "msedge manager has no horizontal page overflow 390",
+      "ok": true
+    },
+    {
+      "name": "msedge client has no manager controls",
+      "ok": true
+    },
+    {
+      "name": "No runtime errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

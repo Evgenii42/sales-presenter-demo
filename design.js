@@ -49,7 +49,7 @@
   const panel = document.querySelector('.panel');
   if (!divider || !panel) return;
   const storageKey = 'samolet.presenter.manager-width';
-  let ratio = 50;
+  let ratio = 40;
   function apply(value) {
     const width = panel.getBoundingClientRect().width - 8;
     if (width <= 0) return;

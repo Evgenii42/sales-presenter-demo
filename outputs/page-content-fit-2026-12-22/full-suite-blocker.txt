@@ -1,0 +1,17 @@
+<anonymous_script>:15
+    if(!activeAuthoringDoc.layout?.['story-links-nine']){
+    ^
+
+ReferenceError: activeAuthoringDoc is not defined
+    at Object.nextFor (eval at verifyBrandData (C:\Users\ZEA\Documents\Codex\2026-12-22\samolet-client-fullscreen\work\repo\tests\brand-data-checks.cjs:46:18), <anonymous>:15:5)
+    at verifyBrandData (C:\Users\ZEA\Documents\Codex\2026-12-22\samolet-client-fullscreen\work\repo\tests\brand-data-checks.cjs:50:57)
+    at Object.<anonymous> (C:\Users\ZEA\Documents\Codex\2026-12-22\samolet-client-fullscreen\work\repo\tests\brand-data.cjs:5:14)
+    at Module._compile (node:internal/modules/cjs/loader:1941:14)
+    at Object..js (node:internal/modules/cjs/loader:2072:10)
+    at Module.load (node:internal/modules/cjs/loader:1663:32)
+    at Module._load (node:internal/modules/cjs/loader:1453:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+
+Node.js v24.24.0

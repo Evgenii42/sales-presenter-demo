@@ -1,0 +1,10 @@
+/* Keep photo/video and frame annotation geometry intact; remove page-level waste. */
+body[data-role=client]{padding:0;gap:0;background:#fff}
+body[data-role=client] .client-panel,
+body[data-role=client].shared-slide .client-panel{padding:0;border-radius:0;min-width:0;min-height:0}
+.eco-story.presentation-canvas{height:var(--content-height,1000px)!important}
+.presentation-canvas.content-fit .scene-heading{padding-top:0!important;min-height:36px}
+.presentation-canvas.content-fit .scene-heading h1{padding-right:210px}
+.presentation-canvas.content-fit .slide-brand{width:180px;height:28px;top:0;right:0}
+.client-preview .stage.shared-slide-viewport{padding:0}
+.presentation-canvas.content-fit>.annotation-layer:not(:has([data-object])){display:none}

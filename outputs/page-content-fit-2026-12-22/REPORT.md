@@ -1,0 +1,1 @@
+См. [передачу](../../docs/handoff/PAGE_CONTENT_FIT_2026_12_22.md), comparison.json, before/after geometry.json и acceptance.json. Снимки before/after сохраняют полный viewport; точные ограничения полного тестового набора — full-suite-blocker.txt.
