@@ -13,3 +13,7 @@ The common cover uses three horizontal rows to fill the existing frame without l
 Initial local Gemma slot timeouts and a length-limited response with empty content were retained. One short retry against the same existing local model returnedHTTP200, nonempty text, finish_reason stop. Accepted: distinguish renders, furniture and dated plans, state availability needs checking. Rejected its incorrect assumption choices occur at the end and its suggestion to claim prices/availability current. Movie footers were revised and rebuilt. Full raw responses/dispositions remain local. This was text review, not model visual review.
 
 Candidate browser: all seven selections, same common image/title in both windows, explicit Next, each common ending once, silent autoplay/contain/no loop/no controls, exact manager chapters/client seek, closing budget/family/rooms/catalog and private note separation, Back/Next. Additional final checks assert viewing/comparison does not commit a finish criterion and manually saved White box survives. Public delivery and final receipts are recorded after actual deployment.
+
+## Actual public completion
+
+Pages51138592809success; hosting35cab39020974be015e3b198213e457797a02858; author066a4ab1294fc824fd173544a7ccc532c8a03e51. Five public assets exact full SHA256/bytes.47core+10integration/gallery checks passed withoutfixtures. Other author refs unchanged. Evidence: outputs/stage9-finishes-2026-12-22/.

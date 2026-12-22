@@ -2,5 +2,5 @@
 - [x] Render three finish films and the four-format layout film.
 - [x] Verify full decoding and frame counts.
 - [x] Verify all seven finish selections and both windows.
-- [ ] Publish immutable hosting assets before author activation.
-- [ ] Verify actual Pages flow and closing projection.
+- [x] Publish immutable hosting assets before author activation.
+- [x] Verify actual Pages flow and closing projection.

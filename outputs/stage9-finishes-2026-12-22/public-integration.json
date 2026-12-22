@@ -1,0 +1,45 @@
+{
+  "checks": [
+    {
+      "name": "Stage7 remains exactly three new films",
+      "ok": true
+    },
+    {
+      "name": "Stage7 explicitly exits into stage8",
+      "ok": true
+    },
+    {
+      "name": "Both investment branches merge directly into common finish choice",
+      "ok": true
+    },
+    {
+      "name": "Review gallery has no horizontal overflow at 1366",
+      "ok": true
+    },
+    {
+      "name": "Review gallery has no horizontal overflow at 390",
+      "ok": true
+    },
+    {
+      "name": "Gallery duration 01-finished-r02",
+      "ok": true
+    },
+    {
+      "name": "Gallery duration 02-prefinish-r01",
+      "ok": true
+    },
+    {
+      "name": "Gallery duration 03-without-finish-r01",
+      "ok": true
+    },
+    {
+      "name": "Gallery duration 04-layouts-r03",
+      "ok": true
+    },
+    {
+      "name": "Zero integration/gallery JavaScript errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
