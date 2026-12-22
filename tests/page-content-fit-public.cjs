@@ -1,0 +1,17 @@
+const fs=require('fs'),{chromium}=require('playwright');
+(async()=>{const out='outputs/page-content-fit-2026-12-22',base='https://evgenii42.github.io/sales-presenter-demo/';
+ const browser=await chromium.launch(require('./browser-options.cjs')()),rows=[];try{for(const id of ['final','nikitas']){const c=await browser.newContext({viewport:{width:1366,height:768}}),p=await c.newPage();c.setDefaultTimeout(45000);await c.setExtraHTTPHeaders({'Cache-Control':'no-cache'});
+ await p.goto(base+'?demo=1&workspace='+id+'&v=0.47-page1&verify='+Date.now(),{waitUntil:'domcontentloaded'});
+ await p.waitForSelector('script[src^="page-content-fit.js"]',{state:'attached'});
+ await p.waitForSelector('#editor-entry:not([disabled])');
+ await p.evaluate(()=>PresenterSlideController.open('E03.1'));
+ const q=await c.newPage();
+ await q.goto(new URL(await p.locator('#client-link').getAttribute('href'),base).href,{waitUntil:'domcontentloaded'});
+ await q.waitForSelector('.content-fit');
+ await q.waitForSelector('[data-scene="E03.1"] video');
+ await q.waitForFunction(()=>document.querySelector('#stage video').readyState>=2);
+ await q.waitForTimeout(300);
+ const g=await q.locator('.presentation-canvas').evaluate(s=>{const r=s.getBoundingClientRect(),v=s.querySelector('video').getBoundingClientRect();return{height:s.offsetHeight,box:r.toJSON(),coverage:v.width*v.height/(innerWidth*innerHeight),fit:getComputedStyle(s.querySelector('video')).objectFit,controls:s.querySelector('video').controls,viewport:[innerWidth,innerHeight],full:r.x>=-1&&r.right<=innerWidth+1&&r.bottom<=innerHeight+1}});if(!g.full||g.fit!=='contain'||g.controls)throw Error('Public layout failed '+id);rows.push({id,...g});
+ await p.screenshot({path:out+'/public-'+id+'-manager.png'});
+ await q.screenshot({path:out+'/public-'+id+'-client.png'});
+ await c.close();}console.log(JSON.stringify(rows));}finally{await browser.close();fs.writeFileSync(out+'/public.json',JSON.stringify(rows,null,2));}})().catch(e=>{console.error(e);process.exit(1)});
