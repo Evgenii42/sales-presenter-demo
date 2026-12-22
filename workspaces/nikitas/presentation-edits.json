@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "f4484eb9-0de7-4e7e-9362-d1e71f0f656b",
+  "revision": "9a7778f8-a146-4192-966f-660896462d31",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -699,12 +699,13 @@
         "manager-archive-meeting-school": "Исходная запись до видео: outputs/stage-five-transcript-2026-12-18/two-video-patch.json; подробности сохранены без удаления.",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "video-autostart-delay-ms": "2000",
+        "media-chapters-hero": "00:00 Школа\n00:05 Учебные пространства\n00:14 Расположение"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/053841e6-0841-5017-80a4-e40e1628976f.webm",
+          "src": "media/stage5/E01.1-sketch-r02-bb10af8d38ec.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -2174,12 +2175,13 @@
         "manager-archive-meeting-school": "Исходная запись до видео: outputs/stage-five-transcript-2026-12-18/two-video-patch.json; подробности сохранены без удаления.",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "video-autostart-delay-ms": "2000",
+        "media-chapters-hero": "00:00 Детский сад\n00:05 Здание\n00:11 Расположение"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/f566f716-0519-5d43-86cb-3d63d6d4a822.webm",
+          "src": "media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -2545,12 +2547,13 @@
         "manager-map-query": "Эко Бунино лес экотропа проспект Куприна",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "video-autostart-delay-ms": "2000",
+        "media-chapters-hero": "00:00 Закончить работу - выйти навстречу лесу\n00:05 Прогулки в своем темпе\n00:09 Время на прогулку и разговор"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/friday-trim-e02-1-4d5c3b0f.webm",
+          "src": "media/stage5/E02.1-sketch-r02-77a958b424ad.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -2589,12 +2592,13 @@
         "manager-map-query": "XFIT Point Эко Бунино проспект Куприна 38 корпус 1",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "video-autostart-delay-ms": "2000",
+        "media-chapters-hero": "00:00 Тренировка - часть вашего обычного вечера\n00:05 Сделать короткую тренировку во дворе\n00:10 В выходной - на коньки с друзьями"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/friday-trim-e02-3-8cde1e7c.webm",
+          "src": "media/stage5/E02.3-sketch-r02-ef1276a46419.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -2847,12 +2851,13 @@
         "manager-map-query": "Эко Бунино кафе пекарни супермаркеты",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "video-autostart-delay-ms": "2000",
+        "media-chapters-hero": "00:00 Кофе перед первым созвоном\n00:05 Купить нужное - между своими делами\n00:09 На обеде - выйти из-за экрана"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/friday-trim-e03-1-7540d0e6.webm",
+          "src": "media/stage5/E03.1-sketch-r02-fdd24c2006d2.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -2883,12 +2888,13 @@
         "manager-map-query": "МЕГА Теплый Стан",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "video-autostart-delay-ms": "2000",
+        "media-chapters-hero": "00:00 Выходной, в котором есть ваши планы\n00:04 Шопинг в своем ритме\n00:09 А небольшой заказ - забрать по пути домой"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/friday-trim-e03-2-05ce1f78.webm",
+          "src": "media/stage5/E03.2-sketch-r02-f062556f704d.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -3124,21 +3130,22 @@
       "fields": {
         "intro": "",
         "title": "Аптечные дела рядом с домом",
-        "manager-cue": "На первых этажах домов работают аптеки. Например, на проспекте Куприна можно зайти в «Горздрав» по пути из магазина, без отдельной поездки.",
+        "manager-cue": "На проспекте Куприна, 34/2 работает «Горздрав» № 2473. Перед выходом можно проверить наличие товара и оформить бронирование. Дождемся подтверждения готовности и посмотрим путь от выбранного корпуса. В ролике вход и интерьер другого филиала сети — это пример посещения, а не фотография аптеки на Куприна.",
         "manager-cue-action": "",
-        "manager-cue-proof": "• Аптека № 2473 сети «Горздрав» находится на проспекте Куприна, 34/2.\n• На сайте сети для этой аптеки доступны проверка наличия и бронирование товаров с самовывозом.\n• Заказ доступен и в мобильном приложении сети.",
+        "manager-cue-proof": "• Аптека № 2473, проспект Куприна, 34/2: https://gorzdrav.org/apteki/5699/ — адрес подтвержден 23.12.2026.\n• Наличие, бронирование и часы уточняются на сайте выбранной аптеки.\n• Реальные фото входа и зала: «Горздрав» № 2773, Скандинавский бульвар, 7; публикация 366blog от 17.02.2023, «Новые аптеки-57». Это другой филиал сети, явно подписанный в ролике.\n• Финальный кадр — исходное фото Эко Бунино. Контуры шагов и пакета иллюстрируют бытовую ситуацию; лекарства и лечение не рекомендуются.",
         "context": "",
         "manager-cue-title": "Аптечные дела рядом с домом",
         "manager-archive-infrastructure-stories": "Полная исходная запись, тексты и позиции сохранены: outputs/infrastructure-films-2026-12-18/six-target-after-records-proposal.json; перед применением существует отдельный before-story-apply.json.",
         "manager-map-query": "Горздрав проспект Куприна 34/2 Москва",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "video-autostart-delay-ms": "2000",
+        "media-chapters-hero": "00:00 Зайти в аптеку по дороге домой\n00:06 Подойти к стойке\n00:12 Забрать готовый заказ\n00:18 Вернуться домой"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/friday-trim-e04-1-e8b1ac34.webm",
+          "src": "media/stage5/E04.1-health-r04-dcc0ee0f6b44.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -3152,21 +3159,22 @@
       "fields": {
         "intro": "",
         "title": "Плановый прием: знать адрес и путь",
-        "manager-cue": "В Коммунарке на Фитаревской улице работает филиал поликлиники «Троицкая». Если вы уже прикреплены к этому филиалу, после переезда можно продолжить ходить к знакомым врачам.",
+        "manager-cue": "В Коммунарке работает филиал № 2 поликлиники «Троицкая» на Фитаревской улице, 27, строение 1. В нем есть взрослое и детское отделения. Уточним прикрепление, запись, нужный вход и кабинет, затем посмотрим путь от дома.",
         "manager-cue-action": "",
-        "manager-cue-proof": "• Филиал № 2 поликлиники «Троицкая» находится в Коммунарке на Фитаревской улице, 27, строение 1.\n• В филиале есть терапевтическое и педиатрическое отделения. После прикрепления запись к врачу доступна через городскую систему ЕМИАС.",
+        "manager-cue-proof": "• Филиал № 2 поликлиники «Троицкая», Фитаревская улица, 27с1: https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/ — проверено 23.12.2026.\n• На официальной странице описаны взрослое и детское отделения.\n• Фото фасада и ресепшена — сохраненные фотографии с официального сайта поликлиники.\n• Прикрепление, запись, конкретная услуга и путь проверяются отдельно. Время ожидания или приема не обещается.",
         "context": "",
         "manager-cue-title": "Плановый прием: знать адрес и путь",
         "manager-archive-infrastructure-stories": "Полная исходная запись, тексты и позиции сохранены: outputs/infrastructure-films-2026-12-18/six-target-after-records-proposal.json; перед применением существует отдельный before-story-apply.json.",
         "manager-map-query": "Поликлиника Троицкая филиал 2 Фитаревская 27с1 Москва",
         "manager-cue-action-display": "collapsed",
         "route-review": "v1",
-        "video-autostart-delay-ms": "2000"
+        "video-autostart-delay-ms": "2000",
+        "media-chapters-hero": "00:00 Поликлиника в Коммунарке\n00:09 Взрослое и детское отделения"
       },
       "objects": [],
       "images": {
         "hero": {
-          "src": "media/editor/friday-trim-e04-2-68aa99ad.webm",
+          "src": "media/stage5/E04.2-health-r03-394d156d58a0.webm",
           "fit": "contain",
           "kind": "video",
           "muted": true,
@@ -7528,5 +7536,5 @@
       "C-739c4453-fb56-4517-9e55-b37bc71ec3b9|U12|any"
     ]
   },
-  "updatedAt": "2026-12-22T23:15:38.171872+00:00"
+  "updatedAt": "2026-12-22T23:43:10.600601+00:00"
 }
