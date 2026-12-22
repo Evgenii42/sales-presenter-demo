@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "02a84d4c-acf8-47cb-b45e-583de3284131",
+  "revision": "da4d3e8a-4178-4b0d-9869-9ba3e9e6a1c0",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -6946,6 +6946,29 @@
       },
       "positions": {},
       "captions": []
+    },
+    "[\"eko-bunino\",\"S76.2\",\"brand\",\"\",0,\"media/deck/lobby.webp\"]": {
+      "fields": {
+        "title": "Возвращение домой",
+        "intro": "",
+        "context": "",
+        "route-review": "v1",
+        "video-autostart-delay-ms": "2000",
+        "manager-cue": "Пройдем от входа к лифтам. В лобби можно присесть, а коляску или велосипед оставить на первом этаже.",
+        "manager-cue-proof": "Авторские визуализации МОП Эко Бунино от 28.11.2024. Устройство выбранного подъезда уточняется по корпусу.",
+        "media-chapters-hero": "00:00 Возвращаетесь с прогулки\n00:05 Гостям легко найти дорогу\n00:10 Курьер уже в пути\n00:15 Пора подниматься домой\n00:19 С коляской домой налегке\n00:24 После велопрогулки"
+      },
+      "images": {
+        "hero": {
+          "src": "media/stage7/lobby-9040041a55e4.webm",
+          "fit": "contain",
+          "kind": "video",
+          "muted": true,
+          "loop": false
+        }
+      },
+      "objects": [],
+      "captions": []
     }
   },
   "layout": {
@@ -7119,5 +7142,5 @@
       "C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d"
     ]
   },
-  "updatedAt": "2026-12-22T17:50:13.311536+00:00"
+  "updatedAt": "2026-12-22T18:14:33.257793+00:00"
 }
