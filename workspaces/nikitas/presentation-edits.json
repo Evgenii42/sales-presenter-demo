@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "ca0478b3-3844-4c37-a629-4b2cefab67f5",
+  "revision": "764df193-3e98-4030-ab4b-788e0ca83291",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -102,7 +102,8 @@
         "manager-archive-cue": "«Начнем с компании и карты проектов: покажу масштаб и то, как устроен квартал в Новой Москве».",
         "manager-archive-bz-title": "К слайду «Карта проектов + о компании»",
         "manager-cue-action-display": "collapsed",
-        "manager-archive-nikita-action": ""
+        "manager-archive-nikita-action": "",
+        "context": ""
       },
       "objects": [],
       "images": {}
@@ -297,8 +298,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-routes-owner-auto-e8aff57a54d6.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -589,8 +590,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-routes-owner-metro-225bf07b81e6.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -5768,8 +5769,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-b06-5edb195ef451.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6168,8 +6169,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s61-1-ed807b6c00a2.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6193,8 +6194,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s61-2-80e0561851f8.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6218,8 +6219,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s61-3-e7dd372ca4f6.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6243,8 +6244,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s61-4-d51fa9a36537.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6268,8 +6269,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s61-5-ec0920ede296.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6293,8 +6294,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s61-6-f51b28f02605.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6320,8 +6321,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s62-1-558de8099b35.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6347,8 +6348,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s63-1-9ee0b0caa2be.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6372,8 +6373,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s63-2-88d3352b5f84.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6399,8 +6400,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s64-1-8fc82d460529.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6424,8 +6425,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s64-2-ecbce9da991d.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6449,8 +6450,8 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s64-3-cd70c7bc4132.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
@@ -6598,6 +6599,7 @@
         "apartment-variant": "1",
         "needsMode": "none"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/apartment-one-room-r04-4c564964.webm",
@@ -6606,8 +6608,7 @@
           "muted": true,
           "loop": false
         }
-      },
-      "objects": []
+      }
     },
     "[\"eko-bunino\",\"C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d\",\"brand\",\"\",0,\"media/editor/apartment-one-room-r04-4c564964.webm\"]": {
       "fields": {
@@ -6622,6 +6623,7 @@
         "video-autostart-delay-ms": "2000",
         "route-review": "v1"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/apartment-one-room-r04-4c564964.webm",
@@ -6631,8 +6633,7 @@
           "loop": false
         }
       },
-      "captions": [],
-      "objects": []
+      "captions": []
     },
     "$slide:C-739c4453-fb56-4517-9e55-b37bc71ec3b9": {
       "fields": {
@@ -6644,13 +6645,13 @@
         "needsMode": "none",
         "context": ""
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/ui/brand-full.svg",
           "fit": "contain"
         }
-      },
-      "objects": []
+      }
     },
     "[\"eko-bunino\",\"C-739c4453-fb56-4517-9e55-b37bc71ec3b9\",\"brand\",\"\",0,\"\"]": {
       "fields": {
@@ -6662,14 +6663,14 @@
         "manager-cue-action-display": "collapsed",
         "manager-cue-proof": "Показаны примеры по официальным архивным планам Эко Бунино от 19.12.2026, без отделки. Текущие наличие, цена и соответствие бюджету уточняются в каталоге."
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/ui/brand-full.svg",
           "fit": "contain"
         }
       },
-      "captions": [],
-      "objects": []
+      "captions": []
     },
     "$slide:C-1457d240-17db-4c24-9f62-4adbb125f71e": {
       "fields": {
@@ -6681,6 +6682,7 @@
         "context": "",
         "detached": "no"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/selection-summary-7d146123.webm",
@@ -6689,8 +6691,7 @@
           "muted": true,
           "loop": false
         }
-      },
-      "objects": []
+      }
     },
     "[\"eko-bunino\",\"C-1457d240-17db-4c24-9f62-4adbb125f71e\",\"brand\",\"\",0,\"media/editor/selection-summary-7d146123.webm\"]": {
       "fields": {
@@ -6704,6 +6705,7 @@
         "video-autostart-delay-ms": "2000",
         "route-review": "v1"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/selection-summary-7d146123.webm",
@@ -6713,8 +6715,7 @@
           "loop": false
         }
       },
-      "captions": [],
-      "objects": []
+      "captions": []
     },
     "[\"eko-bunino\",\"U15\",\"brand\",\"\",0,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]": {
       "fields": {
@@ -6727,14 +6728,14 @@
         "manager-cue-action-display": "collapsed",
         "manager-cue-proof": "• Декабрь 2026 года, медианы объявлений в ЖК\n• Студия — 9,46 млн ₽ при покупке, 40 000 ₽ в месяц при сдаче\n• Однокомнатная — 11,97 млн ₽ при покупке, 47 000 ₽ в месяц при сдаче\n• Двухкомнатная — 18,32 млн ₽ при покупке, 60 000 ₽ в месяц при сдаче\n• Трехкомнатная — 22,40 млн ₽ при покупке, 85 500 ₽ в месяц при сдаче\n• В квартале работают 3 детских сада, школа № 338 и ледовая арена «Самолет Арена»\n• Автобус № 971 идет до метро «Ольховая» и «Коммунарка» без пересадок\n• «Сосенки» строят на Троицкой линии. Завершение участка запланировано на 2029 год\n• У «Новомосковской» планируют создать около 10 000 рабочих мест к 2040 году"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/investment-goals-e5288e1d.webp",
           "fit": "contain"
         }
       },
-      "captions": [],
-      "objects": []
+      "captions": []
     },
     "[\"eko-bunino\",\"S83.1\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]": {
       "fields": {
@@ -6749,17 +6750,17 @@
         "route-review": "v1",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/investment-resale-cad1d6e6.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
       },
-      "captions": [],
-      "objects": []
+      "captions": []
     },
     "[\"eko-bunino\",\"S82.1\",\"brand\",\"\",0,\"media/deck/horizon-rent.webp\"]": {
       "fields": {
@@ -6774,17 +6775,17 @@
         "route-review": "v1",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/investment-rent-19ba9eef.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
       },
-      "captions": [],
-      "objects": []
+      "captions": []
     },
     "$screen:U15": {
       "fields": {
@@ -6793,7 +6794,9 @@
         "choice-2": "Аренда",
         "choice-3": "Перепродажа",
         "infer-known-needs": "yes"
-      }
+      },
+      "objects": [],
+      "images": {}
     },
     "[\"eko-bunino\",\"U15\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]": {
       "fields": {
@@ -6806,14 +6809,14 @@
         "manager-cue-action-display": "collapsed",
         "manager-cue-proof": "• Декабрь 2026 года, медианы объявлений в ЖК\n• Студия — 9,46 млн ₽ при покупке, 40 000 ₽ в месяц при сдаче\n• Однокомнатная — 11,97 млн ₽ при покупке, 47 000 ₽ в месяц при сдаче\n• Двухкомнатная — 18,32 млн ₽ при покупке, 60 000 ₽ в месяц при сдаче\n• Трехкомнатная — 22,40 млн ₽ при покупке, 85 500 ₽ в месяц при сдаче\n• В квартале работают 3 детских сада, школа № 338 и ледовая арена «Самолет Арена»\n• Автобус № 971 идет до метро «Ольховая» и «Коммунарка» без пересадок\n• «Сосенки» строят на Троицкой линии. Завершение участка запланировано на 2029 год\n• У «Новомосковской» планируют создать около 10 000 рабочих мест к 2040 году"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/editor/investment-goals-e5288e1d.webp",
           "fit": "contain"
         }
       },
-      "captions": [],
-      "objects": []
+      "captions": []
     },
     "[\"eko-bunino\",\"S65.1\",\"brand\",\"\",0,\"media/brand/photo-39a172dcfdb8f624d9ac.webp\"]": {
       "fields": {
@@ -6833,14 +6836,14 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s65-1-236cfbd628cc.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
       },
-      "captions": [],
-      "positions": {}
+      "positions": {},
+      "captions": []
     },
     "[\"eko-bunino\",\"S62.2\",\"brand\",\"\",0,\"media/brand/photo-186880ad16c9ba94884e.webp\"]": {
       "fields": {
@@ -6858,14 +6861,14 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s62-2-fa128dd01721.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
       },
-      "captions": [],
-      "positions": {}
+      "positions": {},
+      "captions": []
     },
     "[\"eko-bunino\",\"S62.3\",\"brand\",\"\",0,\"media/deck/woods.webp\"]": {
       "fields": {
@@ -6883,14 +6886,14 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s62-3-71eafe95f345.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
       },
-      "captions": [],
-      "positions": {}
+      "positions": {},
+      "captions": []
     },
     "[\"eko-bunino\",\"S62.4\",\"brand\",\"\",0,\"media/brand/photo-895978c89817e4486ab5.webp\"]": {
       "fields": {
@@ -6908,14 +6911,14 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s62-4-15a24a533516.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
       },
-      "captions": [],
-      "positions": {}
+      "positions": {},
+      "captions": []
     },
     "[\"eko-bunino\",\"S65.2\",\"brand\",\"\",0,\"media/brand/photo-5ab33855ab7f6af1c664.webp\"]": {
       "fields": {
@@ -6933,14 +6936,14 @@
       "images": {
         "hero": {
           "src": "media/editor/nikita-b6-r02-s65-2-bfdcf4c89066.webm",
-          "kind": "video",
           "fit": "contain",
+          "kind": "video",
           "muted": true,
           "loop": false
         }
       },
-      "captions": [],
-      "positions": {}
+      "positions": {},
+      "captions": []
     }
   },
   "layout": {
@@ -7114,5 +7117,5 @@
       "C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d"
     ]
   },
-  "updatedAt": "2026-12-22T14:10:00.265808+00:00"
+  "updatedAt": "2026-12-22T15:56:18.380Z"
 }
