@@ -1,7 +1,7 @@
 {
   "workspace": "nikitas",
-  "authorCommit": "066a4ab1294fc824fd173544a7ccc532c8a03e51",
-  "createdAt": "2026-12-22T22:29:49.291217+00:00",
+  "authorCommit": "08e197a0864627c6956131495a45d8a296223f71",
+  "createdAt": "2026-12-22T23:15:38.171872+00:00",
   "stages": {
     "4": "Маршруты",
     "5": "Инфраструктура",
@@ -1096,6 +1096,136 @@
       "story": ""
     },
     {
+      "id": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3-771b84d5e895",
+      "stage": 9,
+      "scene": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3",
+      "title": "Чистовая отделка",
+      "source": "media/stage9/01-finished-r03-771b84d5e895.webm",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage9/01-finished-r03-771b84d5e895.webm",
+      "sha256": "771b84d5e895cdc274a23e685527c8575e4b411a192a6f5cf9ccedbb7f0c17f8",
+      "blob": "e0b1fb63a4156d194eb694014487dd2e5391c886",
+      "bytes": 1142758,
+      "duration": 24.0,
+      "poster": "posters/C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3-771b84d5e895.webp",
+      "chapters": [
+        [
+          0.0,
+          "Готовые стены и пол"
+        ],
+        [
+          6.0,
+          "Место для ужина"
+        ],
+        [
+          12.0,
+          "Отделка и сантехника"
+        ],
+        [
+          18.0,
+          "Сон и место для работы"
+        ]
+      ],
+      "status": "updated",
+      "notesVersion": "771b84d5e895",
+      "code": "9.1",
+      "story": "Отделка"
+    },
+    {
+      "id": "C-8b625ad7-d90d-5367-a3a1-b5c55dc96031-8fd6f380fa1a",
+      "stage": 9,
+      "scene": "C-8b625ad7-d90d-5367-a3a1-b5c55dc96031",
+      "title": "Предчистовая отделка",
+      "source": "media/stage9/02-prefinish-r02-8fd6f380fa1a.webm",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage9/02-prefinish-r02-8fd6f380fa1a.webm",
+      "sha256": "8fd6f380fa1a16b856ce448ddb2fbd3d4b9dee2bfa1228269c7c65ba654eabc0",
+      "blob": "98e008bcea7a7a2a2c69f505f4fbcb3697498feb",
+      "bytes": 1016223,
+      "duration": 18.0,
+      "poster": "posters/C-8b625ad7-d90d-5367-a3a1-b5c55dc96031-8fd6f380fa1a.webp",
+      "chapters": [
+        [
+          0.0,
+          "Основа под финишную отделку"
+        ],
+        [
+          6.0,
+          "Покрытия выбираете вы"
+        ],
+        [
+          12.0,
+          "Планируем сантехнику"
+        ]
+      ],
+      "status": "updated",
+      "notesVersion": "8fd6f380fa1a",
+      "code": "9.2",
+      "story": "Отделка"
+    },
+    {
+      "id": "C-3398c474-79c1-5899-86b0-cb361f12b130-657b9f81636a",
+      "stage": 9,
+      "scene": "C-3398c474-79c1-5899-86b0-cb361f12b130",
+      "title": "Без отделки",
+      "source": "media/stage9/03-without-finish-r02-657b9f81636a.webm",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage9/03-without-finish-r02-657b9f81636a.webm",
+      "sha256": "657b9f81636a6933a6a5df73b3633813353ebf867c67e8618dbd8a9e10294a5f",
+      "blob": "af0a9978d01b405ef6ef858e6093b9478546c0f5",
+      "bytes": 1145968,
+      "duration": 16.0,
+      "poster": "posters/C-3398c474-79c1-5899-86b0-cb361f12b130-657b9f81636a.webp",
+      "chapters": [
+        [
+          0.0,
+          "Сначала — проект ремонта"
+        ],
+        [
+          8.0,
+          "Затем — материалы и обустройство"
+        ]
+      ],
+      "status": "updated",
+      "notesVersion": "657b9f81636a",
+      "code": "9.3",
+      "story": "Отделка"
+    },
+    {
+      "id": "C-611a4a8c-f423-5f57-b22a-dd9e4225a110-f055189651e7",
+      "stage": 9,
+      "scene": "C-611a4a8c-f423-5f57-b22a-dd9e4225a110",
+      "title": "От студии до трехкомнатной",
+      "source": "media/stage9/04-layouts-r04-f055189651e7.webm",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage9/04-layouts-r04-f055189651e7.webm",
+      "sha256": "f055189651e74d6fa27c44664d6544f3386503af4d21710676f6331af76369b2",
+      "blob": "2014388699abbcb8f2eab5efde63a449d40e40ea",
+      "bytes": 2100143,
+      "duration": 72.0,
+      "poster": "posters/C-611a4a8c-f423-5f57-b22a-dd9e4225a110-f055189651e7.webp",
+      "chapters": [
+        [
+          0.0,
+          "Студия · 23,5 м²"
+        ],
+        [
+          18.0,
+          "1-комнатная · 32,8 м²"
+        ],
+        [
+          36.0,
+          "2-комнатная · 53,8 м²"
+        ],
+        [
+          54.0,
+          "3-комнатная · 78,8 м²"
+        ]
+      ],
+      "status": "updated",
+      "notesVersion": "f055189651e7",
+      "code": "9.4",
+      "story": "Планировки"
+    }
+  ],
+  "previous": [
+    {
       "id": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3-957fceddcaaf",
       "stage": 9,
       "scene": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3",
@@ -1223,6 +1353,5 @@
       "code": "9.4",
       "story": "Планировки"
     }
-  ],
-  "previous": []
+  ]
 }
