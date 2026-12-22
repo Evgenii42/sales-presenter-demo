@@ -1,0 +1,826 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "editor-1 no previous edits pending",
+      "ok": true
+    },
+    {
+      "name": "editor-1 next author edit merges cleanly",
+      "ok": true
+    },
+    {
+      "name": "editor-2 no previous edits pending",
+      "ok": true
+    },
+    {
+      "name": "editor-2 next author edit merges cleanly",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz no previous edits pending",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz next author edit merges cleanly",
+      "ok": true
+    },
+    {
+      "name": "friday-789 no previous edits pending",
+      "ok": true
+    },
+    {
+      "name": "friday-789 next author edit merges cleanly",
+      "ok": true
+    },
+    {
+      "name": "marial no previous edits pending",
+      "ok": true
+    },
+    {
+      "name": "marial next author edit merges cleanly",
+      "ok": true
+    },
+    {
+      "name": "nikitas no previous edits pending",
+      "ok": true
+    },
+    {
+      "name": "nikitas next author edit merges cleanly",
+      "ok": true
+    },
+    {
+      "name": "zhanna no previous edits pending",
+      "ok": true
+    },
+    {
+      "name": "zhanna next author edit merges cleanly",
+      "ok": true
+    },
+    {
+      "name": "archive has no old differences pending",
+      "ok": true
+    },
+    {
+      "name": "final browser received exact published document",
+      "ok": true
+    },
+    {
+      "name": "final correct isolated workspace",
+      "ok": true
+    },
+    {
+      "name": "final graph/document validates in actual app",
+      "ok": true
+    },
+    {
+      "name": "final client URL stays isolated",
+      "ok": true
+    },
+    {
+      "name": "final P01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "final P01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "final P02 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "final P02 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "final U01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "final U01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "final U05 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "final U05 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "final U07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "final U07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "final B06 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "final B06 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "final B07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "final B07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "final U15 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "final U15 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "final C-739c4453-fb56-4517-9e55-b37bc71ec3b9 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "final C-739c4453-fb56-4517-9e55-b37bc71ec3b9 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "final compact linear architecture retained",
+      "ok": true
+    },
+    {
+      "name": "final actual automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "final actual immutable published snapshot",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz browser received exact published document",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz correct isolated workspace",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz graph/document validates in actual app",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz client URL stays isolated",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz P01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz P01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz P02 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz P02 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz U01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz U01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz U05 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz U05 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz U07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz U07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz B06 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz B06 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz B07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz B07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz U15 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz U15 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz C-739c4453-fb56-4517-9e55-b37bc71ec3b9 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz C-739c4453-fb56-4517-9e55-b37bc71ec3b9 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz compact linear architecture retained",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz actual automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz actual immutable published snapshot",
+      "ok": true
+    },
+    {
+      "name": "friday-789 browser received exact published document",
+      "ok": true
+    },
+    {
+      "name": "friday-789 correct isolated workspace",
+      "ok": true
+    },
+    {
+      "name": "friday-789 graph/document validates in actual app",
+      "ok": true
+    },
+    {
+      "name": "friday-789 client URL stays isolated",
+      "ok": true
+    },
+    {
+      "name": "friday-789 P01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "friday-789 P01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "friday-789 P02 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "friday-789 P02 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "friday-789 U01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "friday-789 U01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "friday-789 U05 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "friday-789 U05 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "friday-789 U07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "friday-789 U07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "friday-789 B06 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "friday-789 B06 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "friday-789 B07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "friday-789 B07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "friday-789 U15 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "friday-789 U15 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "friday-789 C-739c4453-fb56-4517-9e55-b37bc71ec3b9 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "friday-789 C-739c4453-fb56-4517-9e55-b37bc71ec3b9 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "friday-789 compact linear architecture retained",
+      "ok": true
+    },
+    {
+      "name": "friday-789 actual automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "friday-789 actual immutable published snapshot",
+      "ok": true
+    },
+    {
+      "name": "marial browser received exact published document",
+      "ok": true
+    },
+    {
+      "name": "marial correct isolated workspace",
+      "ok": true
+    },
+    {
+      "name": "marial graph/document validates in actual app",
+      "ok": true
+    },
+    {
+      "name": "marial client URL stays isolated",
+      "ok": true
+    },
+    {
+      "name": "marial P01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "marial P01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "marial P02 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "marial P02 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "marial U01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "marial U01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "marial U05 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "marial U05 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "marial U07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "marial U07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "marial B06 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "marial B06 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "marial B07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "marial B07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "marial U15 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "marial U15 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "marial C-739c4453-fb56-4517-9e55-b37bc71ec3b9 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "marial C-739c4453-fb56-4517-9e55-b37bc71ec3b9 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "marial compact linear architecture retained",
+      "ok": true
+    },
+    {
+      "name": "marial actual automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "marial actual immutable published snapshot",
+      "ok": true
+    },
+    {
+      "name": "nikitas browser received exact published document",
+      "ok": true
+    },
+    {
+      "name": "nikitas correct isolated workspace",
+      "ok": true
+    },
+    {
+      "name": "nikitas graph/document validates in actual app",
+      "ok": true
+    },
+    {
+      "name": "nikitas client URL stays isolated",
+      "ok": true
+    },
+    {
+      "name": "nikitas P01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "nikitas P01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "nikitas P02 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "nikitas P02 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "nikitas U01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "nikitas U01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "nikitas U05 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "nikitas U05 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "nikitas U07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "nikitas U07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "nikitas B06 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "nikitas B06 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "nikitas B07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "nikitas B07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "nikitas U15 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "nikitas U15 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "nikitas C-739c4453-fb56-4517-9e55-b37bc71ec3b9 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "nikitas C-739c4453-fb56-4517-9e55-b37bc71ec3b9 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "nikitas compact linear architecture retained",
+      "ok": true
+    },
+    {
+      "name": "nikitas actual automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "nikitas actual immutable published snapshot",
+      "ok": true
+    },
+    {
+      "name": "zhanna browser received exact published document",
+      "ok": true
+    },
+    {
+      "name": "zhanna correct isolated workspace",
+      "ok": true
+    },
+    {
+      "name": "zhanna graph/document validates in actual app",
+      "ok": true
+    },
+    {
+      "name": "zhanna client URL stays isolated",
+      "ok": true
+    },
+    {
+      "name": "zhanna P01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "zhanna P01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "zhanna P02 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "zhanna P02 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "zhanna U01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "zhanna U01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "zhanna U05 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "zhanna U05 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "zhanna U07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "zhanna U07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "zhanna B06 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "zhanna B06 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "zhanna B07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "zhanna B07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "zhanna U15 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "zhanna U15 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "zhanna C-739c4453-fb56-4517-9e55-b37bc71ec3b9 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "zhanna C-739c4453-fb56-4517-9e55-b37bc71ec3b9 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "zhanna compact linear architecture retained",
+      "ok": true
+    },
+    {
+      "name": "zhanna actual automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "zhanna actual immutable published snapshot",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 browser received exact published document",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 correct isolated workspace",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 graph/document validates in actual app",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 client URL stays isolated",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 P01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 P01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 U01 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 U01 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 U05 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 U05 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 U07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 U07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 B06 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 B06 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 B07 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 B07 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-50d5b9e8-55e7-48d3-9146-2a091dee94ca two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-50d5b9e8-55e7-48d3-9146-2a091dee94ca manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d preserved apartment movie loads",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-1e63c31d-ddf1-533d-9071-313536ec2b13 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-1e63c31d-ddf1-533d-9071-313536ec2b13 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-1e63c31d-ddf1-533d-9071-313536ec2b13 preserved apartment movie loads",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-0cfe55be-9a96-50ed-aefd-705ff582c08f two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-0cfe55be-9a96-50ed-aefd-705ff582c08f manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-0cfe55be-9a96-50ed-aefd-705ff582c08f preserved apartment movie loads",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12 preserved apartment movie loads",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-2c8734f8-a950-56f5-8128-d915f78c1214 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-2c8734f8-a950-56f5-8128-d915f78c1214 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-2c8734f8-a950-56f5-8128-d915f78c1214 preserved apartment movie loads",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-169cf45e-42cf-5c6b-85ec-62f30efc6a52 two-window content matches",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-169cf45e-42cf-5c6b-85ec-62f30efc6a52 manager controls private",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 C-169cf45e-42cf-5c6b-85ec-62f30efc6a52 preserved apartment movie loads",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 compact linear architecture retained",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 actual automatic playback in both windows",
+      "ok": true
+    },
+    {
+      "name": "evgeniiz-archive-2026-12-21 actual immutable published snapshot",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

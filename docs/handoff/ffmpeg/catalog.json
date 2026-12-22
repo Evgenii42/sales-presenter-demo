@@ -1,0 +1,4008 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-22T11:08:13.541623+00:00",
+  "frozenMain": "751be5358ee1debbb477d67e5ad54a6d6956ad90",
+  "refs": {
+    "refs/heads/codex/edit/editor-1": "1a3f1e17e9c744081dab7f6c0473d680b6c19ff7",
+    "refs/heads/codex/edit/editor-2": "b12593576a2016183f7138bd06330f1cb10ec065",
+    "refs/heads/codex/edit/evgeniiz": "42b9d874b42c84fdb651f9d03348477fb8077aac",
+    "refs/heads/codex/edit/evgeniiz-archive-2026-12-21": "98ceff48fd25855687dd2a0527ffe5e68ec04501",
+    "refs/heads/codex/edit/friday-789": "862b4ff16df5d94dfa530e4f44b8526116f4ee2e",
+    "refs/heads/codex/edit/marial": "ae8c9e994bdaa9d7611416672df43ef9bc4d8b4e",
+    "refs/heads/codex/edit/nikitas": "a64991c5184a4cb33045860d57b68b34b7c501f6",
+    "refs/heads/codex/edit/zhanna": "43daa926843e96716a89801d4ce648b62b8b5dd8",
+    "refs/heads/main": "751be5358ee1debbb477d67e5ad54a6d6956ad90"
+  },
+  "stories": [
+    {
+      "id": "current-agreed",
+      "ref": "main",
+      "commit": "751be5358ee1debbb477d67e5ad54a6d6956ad90",
+      "path": "presentation-edits.json",
+      "active": true,
+      "revision": "3d25054a-3c4a-4d42-9215-430a6bed9dd3",
+      "sha256": "0d991d86b94c6610f45206fe6b0d4c9309727c6978de20ce39ab9041115227be",
+      "records": 192,
+      "purpose": "Active agreed story; active author copies share this content"
+    },
+    {
+      "id": "evgenii-archive",
+      "ref": "codex/edit/evgeniiz-archive-2026-12-21",
+      "commit": "98ceff48fd25855687dd2a0527ffe5e68ec04501",
+      "path": "workspaces/evgeniiz-archive-2026-12-21/presentation-edits.json",
+      "active": false,
+      "revision": "d12e66cb-8fd1-4e54-a695-090440318aee",
+      "sha256": "06159d4bc99d148cc062422cf38b038ba301fabc3addc24db63e5e9bd9b068ba",
+      "records": 194,
+      "purpose": "Historical/archived content; do not promote automatically"
+    },
+    {
+      "id": "previous-main-clean-r05",
+      "ref": "main-history",
+      "commit": "d43faf1b01d0a56f801ece55b3301eaacb14dbff",
+      "path": "presentation-edits.json",
+      "active": false,
+      "revision": "a299bf8b-86a1-498c-92a9-0c64d003a43f",
+      "sha256": "a2831fbfb542f93523b058ae95e27b525dc7919b9e5d7f26aca47bfcc9d06a32",
+      "records": 193,
+      "purpose": "Historical/archived content; do not promote automatically"
+    }
+  ],
+  "assets": [
+    {
+      "path": "media/brand/photo-186880ad16c9ba94884e.webp",
+      "gitBlob": "fd76a9dfa94f7b5c241043c2069aaa86ec036610"
+    },
+    {
+      "path": "media/brand/photo-1d55156778eb43020c2f.webp",
+      "gitBlob": "5d42d2de437251e5ab4b0f4a2423cd617471c5c4"
+    },
+    {
+      "path": "media/brand/photo-2ceb3a36b74732bf55f8.webp",
+      "gitBlob": "5f1a1616ce8ed386cd2a077ad78073e9fa38e7bd"
+    },
+    {
+      "path": "media/brand/photo-6afd65bee4b0aac14d4c.webp",
+      "gitBlob": "21b41080c2bbf40c75cfa79898c0b23dd0bf1397"
+    },
+    {
+      "path": "media/brand/photo-d14cbcb0c8ef556a6d8a.webp",
+      "gitBlob": "056c1949bb9c8097010b93826da96a87f9d742c2"
+    },
+    {
+      "path": "media/brand/photo-f1b11753561f15b9fb0b.webp",
+      "gitBlob": "75ba23eb8d62e7a9ea894d9fbf9b1eaf7ad0b548"
+    },
+    {
+      "path": "media/deck/dining.webp",
+      "gitBlob": "8b5fc2f3387253741432bccac67ddd3ef4098e2a"
+    },
+    {
+      "path": "media/editor/053841e6-0841-5017-80a4-e40e1628976f.webm",
+      "gitBlob": "07639ab124cfe85f461a56fd8c97c48283b40151"
+    },
+    {
+      "path": "media/editor/0b6accfb-5fef-42bb-99d4-ee4f0cc3cc23.webp",
+      "gitBlob": "8a990b2da9a892e7d2596cab4bf79aba1fcf58cd"
+    },
+    {
+      "path": "media/editor/0c7ba074-64db-4e4d-ae9d-90cdf42154af.webp",
+      "gitBlob": "0bedb32e66e8578307af502369391852317b20fc"
+    },
+    {
+      "path": "media/editor/100db9b4-2b89-4dd7-a6c8-e7a4565872ca.webp",
+      "gitBlob": "ffc20b1d8bef32cf53227cbef31594ebe66a0628"
+    },
+    {
+      "path": "media/editor/167ab428-a224-47ec-8550-4b6d72169687.webp",
+      "gitBlob": "69b392a6d49b5139ea5fd43f6295dd3b99ca40de"
+    },
+    {
+      "path": "media/editor/1a7f0a36-bf4b-4558-bd8c-e644893c1115.webp",
+      "gitBlob": "fdccaafef0e1e9e23e9a098011cf3b726da2fedc"
+    },
+    {
+      "path": "media/editor/1e46dcde-5374-4404-98f6-30b7e6f4aef2.webp",
+      "gitBlob": "91e4349be4c7c8a706af610cbb71d2b41662d0be"
+    },
+    {
+      "path": "media/editor/1ebe8e63-f745-4e16-8de9-2353325beab4.webp",
+      "gitBlob": "c75856cc3928a35c5f5c40c84ee453cfee51a6c6"
+    },
+    {
+      "path": "media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+      "gitBlob": "26f1efad9d3562a1a67fab8e372a2f1f5d7af000"
+    },
+    {
+      "path": "media/editor/249f53ae-85ba-4104-99b2-52a2b6d3a5f2.webp",
+      "gitBlob": "f4eb43ca890a1a764b02e0467d7a6b057a4ebcac"
+    },
+    {
+      "path": "media/editor/25ac12e9-cf54-46bd-a506-4dc74e94d866.webp",
+      "gitBlob": "f2f21f290a4fd73f8ca2e0847fde20aea9996ece"
+    },
+    {
+      "path": "media/editor/25b3eec2-d9ed-45ab-9f66-667c49cc63e6.webp",
+      "gitBlob": "e4f7fb5de9fe811b49a29952e9a0f04183b545f8"
+    },
+    {
+      "path": "media/editor/27fa6271-30f1-4fc3-afac-abf99614d79d.webp",
+      "gitBlob": "c6bc12829e626d1ec4cd1200332cf5cd635aa61a"
+    },
+    {
+      "path": "media/editor/2b4545f3-e554-4a55-bbf1-a707661a379f.webp",
+      "gitBlob": "c231fc7a5c90319054b2ceb829d33ae792dc0e87"
+    },
+    {
+      "path": "media/editor/3046bcdc-4b89-4ce8-b4ab-f6768a56ded8.webp",
+      "gitBlob": "8b7c0c7172ec24f6e2fa1d0dfc2edb4489423796"
+    },
+    {
+      "path": "media/editor/357f7f09-457b-4d29-a2d8-e51421580000.webp",
+      "gitBlob": "29309c471397f1aaea10e277fa3e3439eb941fd0"
+    },
+    {
+      "path": "media/editor/459fc0e6-0ee1-5066-a104-68fdd2b86fb9.webp",
+      "gitBlob": "6db728c4b67cfc3cac8078d5dcf91bd2739a84c8"
+    },
+    {
+      "path": "media/editor/4824f991-f9fc-454b-9fd7-0009ceb3957b.webp",
+      "gitBlob": "720bd0266c3892df57aa0865f80022d6bcefaed3"
+    },
+    {
+      "path": "media/editor/4b7b06b5-4a13-4ced-b0cb-2db3bd30d1b4.webp",
+      "gitBlob": "40128bb97f7ddae9f98864164b8f9fe21b4bcbfc"
+    },
+    {
+      "path": "media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+      "gitBlob": "7a85ad58cd0037fd5ae602d90ae3eef02b698248"
+    },
+    {
+      "path": "media/editor/4dc805ef-7556-4b27-97aa-2ad5e357826a.webp",
+      "gitBlob": "534b1e7c81539d2811487856638da24c68496fb7"
+    },
+    {
+      "path": "media/editor/50e29ac0-2cdf-45c4-bb90-aff1f47e45f5.webp",
+      "gitBlob": "0441737d954f4af88a7c4b7fbb74849a162f113e"
+    },
+    {
+      "path": "media/editor/523a7a4c-1175-550c-8299-83f28a1ab017.webp",
+      "gitBlob": "fe854c5403ec2c5f05c54a24418b83c451283c6d"
+    },
+    {
+      "path": "media/editor/53256c1c-9f51-491f-bc5e-b86f2cdd9e35.webp",
+      "gitBlob": "ad538534d76a44911602da7bb52fd2bb45280be4"
+    },
+    {
+      "path": "media/editor/5552262c-8a69-49ea-acda-11ed3d911476.webp",
+      "gitBlob": "9387fd924e07814cda87bd2a8037b6eff1ad897e"
+    },
+    {
+      "path": "media/editor/566698ff-e3bf-43dc-81aa-e96ccc6e82c0.webp",
+      "gitBlob": "c75856cc3928a35c5f5c40c84ee453cfee51a6c6"
+    },
+    {
+      "path": "media/editor/5878454a-4f2c-409d-a7a5-ec5719932c7e.webp",
+      "gitBlob": "0dcdb64be1286b3eafb0d0c5f85b0f97a5077e68"
+    },
+    {
+      "path": "media/editor/5de20fd0-34d4-5631-8fe2-0ffec5353bf6.webp",
+      "gitBlob": "cd1c67b666b4d5fb996601e920c5e28799de9080"
+    },
+    {
+      "path": "media/editor/5e941123-21c0-41c5-8c3b-dd80bc10be17.webp",
+      "gitBlob": "249ae78c739a76176f40861b5a352f3c37499997"
+    },
+    {
+      "path": "media/editor/6a794390-e13c-4857-a011-37b9a530d0ea.webp",
+      "gitBlob": "721c5c83e832c8acc2af236d61f034cf6f0887e3"
+    },
+    {
+      "path": "media/editor/6b765773-bb73-4cc2-bf5d-7cfa25969c04.webp",
+      "gitBlob": "c7f5d81eecb73687ae4db28456478e07dee75733"
+    },
+    {
+      "path": "media/editor/714299c4-ec42-4d67-9c11-d5470a04a362.webp",
+      "gitBlob": "de934d9015adce6bd46a726b6f1ee0ac9c0240f1"
+    },
+    {
+      "path": "media/editor/81927db0-4a51-4424-897d-dc4dec28eb19.webp",
+      "gitBlob": "0917cd068cd3edd8fa889436ee1d8326459ac4b3"
+    },
+    {
+      "path": "media/editor/82586fe9-c493-5340-8c88-204a4b0737ee.webm",
+      "gitBlob": "24dff52767e81d9bb97229c47c8224a897b617da"
+    },
+    {
+      "path": "media/editor/8879f5c1-4955-5fa5-9c87-3e007af9d094.webm",
+      "gitBlob": "34c991aa35fb23ca06f7efdc6361e9cf1d203fc9"
+    },
+    {
+      "path": "media/editor/8e95bb55-f3d8-4c23-a105-847c6fb6d1a3.webp",
+      "gitBlob": "29309c471397f1aaea10e277fa3e3439eb941fd0"
+    },
+    {
+      "path": "media/editor/9288885e-f998-58c4-9c1f-11b7bfd562d4.webp",
+      "gitBlob": "9010f75725d5a97f5f90d62359dedaaeb0be3788"
+    },
+    {
+      "path": "media/editor/93ba7437-27c1-538e-9538-c283717bc7f6.webp",
+      "gitBlob": "5e334d997eb1addf432c5086f7ccaf0131fa00cb"
+    },
+    {
+      "path": "media/editor/af1befc8-3570-5fcd-9582-55c12e5c98d7.webp",
+      "gitBlob": "4d201891a692a311a5792960525ca2291a23d71d"
+    },
+    {
+      "path": "media/editor/apartment-2-family-r03-e727a85b.webm",
+      "gitBlob": "020ce9b0bbdca05e253b38e328134b3584f34330"
+    },
+    {
+      "path": "media/editor/apartment-2-solo-r03-4e573f78.webm",
+      "gitBlob": "09339436d4f1896adf39cb74a666512f84ae0ea6"
+    },
+    {
+      "path": "media/editor/apartment-3-family-r03-b97fa3ec.webm",
+      "gitBlob": "badafb9a51a029b2d058d5460aa509737968d179"
+    },
+    {
+      "path": "media/editor/apartment-3-solo-r03-3adcb3ad.webm",
+      "gitBlob": "34cf1552c6ed9ed53d63bd375c6ced6416ba6c5f"
+    },
+    {
+      "path": "media/editor/apartment-one-room-r04-4c564964.webm",
+      "gitBlob": "878a00802cb2e4fc6962c33928cd26c4ea429b1c"
+    },
+    {
+      "path": "media/editor/apartment-studio-r03-362fe27e.webm",
+      "gitBlob": "89fa4c0876add1afa1aa37b5492fcd238ce9ec57"
+    },
+    {
+      "path": "media/editor/apartment-welcome-plan-3ceba204.webp",
+      "gitBlob": "50db24889cf0c0150035e989d52fdccaded0df8b"
+    },
+    {
+      "path": "media/editor/b2e68388-2122-5dfb-8e5e-5c2cb60008e9.webp",
+      "gitBlob": "9b7909f582837d00fd8fe7980a706fb512f64857"
+    },
+    {
+      "path": "media/editor/b53803a3-87c1-4f28-bdfe-14f3304d34a8.webp",
+      "gitBlob": "0f92b9256112af2f5e308228b6bcb6c82fb33946"
+    },
+    {
+      "path": "media/editor/b8f4f19c-e779-4470-b17a-b277f83640d4.webp",
+      "gitBlob": "271d7e630aa63fae20a957d212ab96119b33af3e"
+    },
+    {
+      "path": "media/editor/b946cb0e-48dc-4b20-b63b-7b637a84d1bf.webp",
+      "gitBlob": "984ebdcbfb1c3aec95f3adb4e40adf7db4641c03"
+    },
+    {
+      "path": "media/editor/bda4e3f8-e86a-5831-bec8-756db1ad2d0b.webp",
+      "gitBlob": "1fe75ce309444149a08d8665b1e39cbc38963199"
+    },
+    {
+      "path": "media/editor/bfe6f016-92cf-48ac-b8f2-46ab9aecb22f.webp",
+      "gitBlob": "9fbf127d56d9af205ecb8b110a574b64303ca560"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e01-1-60613092.webm",
+      "gitBlob": "38e8219341269c9a92d9455161e5dff3d222dd56"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e01-3-b7cf5dc3.webm",
+      "gitBlob": "665a906c235f08f8e1a3868f020ccc72ce0d4f70"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e01-4-5e2bb8cf.webm",
+      "gitBlob": "d04113d7188aeeccb1168930e8819890e3052b85"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e02-1-b0c13640.webm",
+      "gitBlob": "15919edc129d4e39d6a4e9542d7a5605e21d0612"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e02-3-ba6245b0.webm",
+      "gitBlob": "272e946401b4e0379d5fa0c63244a75b85ec77ee"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e03-1-a4d4ca00.webm",
+      "gitBlob": "07918cb40fc6c4949bcec1154cc3fc9ab582d0da"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e03-2-830bf032.webm",
+      "gitBlob": "4b3a40082eb8593ec3c4986ec947319ec3ddc3ea"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e04-1-0bc923af.webm",
+      "gitBlob": "0d8ef1f7b1ba06e6dec1f7b53acd60b2321763c3"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e04-2-bafb6f73.webm",
+      "gitBlob": "8bfbdeb0c98d85d5a4b06335bd57579da435c13d"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-u07r-b02f7ff2.webm",
+      "gitBlob": "9af760b4f309bd76ee013af80ef5707c2396208f"
+    },
+    {
+      "path": "media/editor/block6-environment-r02-s61-1-38b5dc59.webm",
+      "gitBlob": "71559ad9a68d703a6451139af496d8a3e2bdbdc9"
+    },
+    {
+      "path": "media/editor/block6-environment-r02-s63-1-6d551ac7.webm",
+      "gitBlob": "a1d0855d1f1c30c31277a68a7da43e16d1726666"
+    },
+    {
+      "path": "media/editor/block6-environment-r02-s64-1-9d45a671.webm",
+      "gitBlob": "8d20df5544d7d0be12bd4982a07581bfbce32a72"
+    },
+    {
+      "path": "media/editor/block6-sport-r03-s62-1-47d9b76c.webm",
+      "gitBlob": "75304024333eed92eeab753faa112501eeb811db"
+    },
+    {
+      "path": "media/editor/block7-evening-r02-b07-15cb3b0c.webm",
+      "gitBlob": "cf7c6ed554d3c36c3a55fd636551d7832d148077"
+    },
+    {
+      "path": "media/editor/block7-evening-r02-b07c-b25f0143.webm",
+      "gitBlob": "9f55eb380817dd8ceed8325dc2cfeb4fa3df4ed9"
+    },
+    {
+      "path": "media/editor/block7-evening-r02-s71-1-8af16b20.webm",
+      "gitBlob": "dbfe73adf557cbbef57312b10bffde00a63b0d26"
+    },
+    {
+      "path": "media/editor/block7-evening-r02-s73-1-1773629b.webm",
+      "gitBlob": "4ca5c6e8610bdcf2526a43a6e2edb2b8399cc4cd"
+    },
+    {
+      "path": "media/editor/c037345c-4a3f-4b14-bb41-44d3a6942735.webp",
+      "gitBlob": "6bcb6bbe1ebb282f5b54765743bb1739fc037403"
+    },
+    {
+      "path": "media/editor/c23d80b6-3c29-5668-b890-6c034834c2db.webp",
+      "gitBlob": "20e57055d5e745c0e82e16cffbe5ade9e1ad510f"
+    },
+    {
+      "path": "media/editor/c774d267-2aaa-4dc1-a2ae-c939be200e13.webp",
+      "gitBlob": "dbd7b11fe94df4e2f913601871ab922fdb365a01"
+    },
+    {
+      "path": "media/editor/ce99541a-5e3c-41cc-adf5-9cf8c395002e.webp",
+      "gitBlob": "05c2824d96d35c1362deaed3b8afbf1cf67d07aa"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-b07-7c620999.webm",
+      "gitBlob": "5d81621bdee0ca0bb128748800b547f08cc93f14"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-b07c-e2f85e0d.webm",
+      "gitBlob": "45a315e57fe8a66ea86ca8db213d53c2ebee40b8"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e01-1-a0dd7f3d.webm",
+      "gitBlob": "391ac80c89c166cd5b288f37d6b3bdc861b9be09"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e01-3-b5122395.webm",
+      "gitBlob": "c30715df129d0f84e821c6bfa29c25fdcfb5336c"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e01-4-be648bd7.webm",
+      "gitBlob": "0a88bfb9fcce9f472c95bf63d8277cebd53794e5"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e02-1-4fe10605.webm",
+      "gitBlob": "63ffe8f907b75c67fc585776b42e8e0041fe23e4"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e02-3-40ae7d9d.webm",
+      "gitBlob": "e8d69ac896bbe331729186e6e1cc351778b35f6e"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e03-1-5d67739c.webm",
+      "gitBlob": "04721795059d3b5d9c21e94e9fe355d39512fe84"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e03-2-96fefdb5.webm",
+      "gitBlob": "b4c2827ff23ab153c16a0789def6f8e095a0868d"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e04-1-4d672a7f.webm",
+      "gitBlob": "adce2ddcab2da48ff36d40e64660a331d1164bba"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e04-2-1c37fc8b.webm",
+      "gitBlob": "4e24705a6e99c83849178356472ec60d2a6584c6"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-s61-1-1807705a.webm",
+      "gitBlob": "ca53460abdcca8971a9242272674990d7a9254b4"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-s62-1-06b3eec7.webm",
+      "gitBlob": "e3b2e460aae55be61671b5472e7f81e7f9f616ae"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-s63-1-f48cb9ff.webm",
+      "gitBlob": "b221448d63397d01af103f23e180fe2f3b1815bb"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-s64-1-eff07714.webm",
+      "gitBlob": "77ec4e7e3624c6b449d0f802d3b02b9d5dc3cef1"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-s73-1-ef04defe.webm",
+      "gitBlob": "af47fe5de8f301d47fd5f301de3418c5eb86c255"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t01-1-f0679964.webm",
+      "gitBlob": "85625411c47ec30018d0d4c16cd5c66c52ef2d79"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t01-2-5effa295.webm",
+      "gitBlob": "33a73546bcd62c6ed310d6f06c8f41becafab9c0"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t01-3-37b8afe9.webm",
+      "gitBlob": "8a639155b3d2a6bd3ff80e3c5d689df5b76dccfc"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t02-1-96055d3d.webm",
+      "gitBlob": "b50093012a635a26ef44ab8eef89c211fae50634"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t02-3-a9490d12.webm",
+      "gitBlob": "a3366d8482a71fd1a2bc8e3b1cb020d057a5ad8b"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t02-4-a08ecb2e.webm",
+      "gitBlob": "a151713f140c1639c14522c2717104dc408ad719"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t02-5-8fd5d84f.webm",
+      "gitBlob": "de875fe613c9d79d7c29b6f9de91265603b69ef0"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t02-6-b61b5757.webm",
+      "gitBlob": "8fe9b200fb3bdb93d5a10aede5331359e28213e0"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-u05-ad02a522.webm",
+      "gitBlob": "40da301cf393a01d19d89187b50132394a2f662b"
+    },
+    {
+      "path": "media/editor/d3bdb7af-8978-5608-9cd2-0c4f6aa121af.webp",
+      "gitBlob": "e13b333cbf34d7f9db423b5fc76dfe2a4f75746d"
+    },
+    {
+      "path": "media/editor/d526f3d3-ec9d-4596-8ee7-af92821d7750.webp",
+      "gitBlob": "29309c471397f1aaea10e277fa3e3439eb941fd0"
+    },
+    {
+      "path": "media/editor/d6a33843-d664-412b-82b4-c9d84999d8d6.webp",
+      "gitBlob": "c77d8f0ea3188b7109a84d78a41ff71e4fe6c934"
+    },
+    {
+      "path": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+      "gitBlob": "2d3ba9e2cde2c03684e3bea95e0c5697028eac19"
+    },
+    {
+      "path": "media/editor/ea09b149-41b9-59f2-93a1-adf0fb4366b6.webp",
+      "gitBlob": "8898d94f01214ea22d11223e258ecaf00a1d2048"
+    },
+    {
+      "path": "media/editor/ee6aae40-11f5-4911-ae57-85a69bd6d30d.webp",
+      "gitBlob": "98629c5fbe452f5c708d65b7c3668ebf166ee80e"
+    },
+    {
+      "path": "media/editor/efc13f38-57cb-4a78-9bf9-3f08ff2785d4.webp",
+      "gitBlob": "29309c471397f1aaea10e277fa3e3439eb941fd0"
+    },
+    {
+      "path": "media/editor/f566f716-0519-5d43-86cb-3d63d6d4a822.webm",
+      "gitBlob": "93001c5e2549779eb9df9ab4a02a836243cef699"
+    },
+    {
+      "path": "media/editor/fadc8dee-29ac-4c12-99b5-0aee22dca9e0.webp",
+      "gitBlob": "a6c2ea6e063b51bdd4883f5e7fbc5d863df745de"
+    },
+    {
+      "path": "media/editor/fc3beba3-a76d-4dea-9e26-5d50612ce8a5.webp",
+      "gitBlob": "ebabc3da5c5bb633301037a2f8006acccfb6b991"
+    },
+    {
+      "path": "media/editor/fc56db37-8fb7-426f-87f8-5e99c35ad3b4.webp",
+      "gitBlob": "0d1a1f3c1abb047dd3f8ee031ad8b2ff17afd2dc"
+    },
+    {
+      "path": "media/editor/ff6cf40b-abc7-4e3a-b2db-4d84bf5160f2.webp",
+      "gitBlob": "507b7cab2bc2ea2bd22aa587826828c3b4948ff7"
+    },
+    {
+      "path": "media/editor/friday-trim-e02-1-4d5c3b0f.webm",
+      "gitBlob": "8c02829c72a40d031ebb4a003b5597b500655ed2"
+    },
+    {
+      "path": "media/editor/friday-trim-e02-3-8cde1e7c.webm",
+      "gitBlob": "390caaba402eae70fa9cde6c846afc88a33203e0"
+    },
+    {
+      "path": "media/editor/friday-trim-e03-1-7540d0e6.webm",
+      "gitBlob": "2afe052ba41be88d9099cd03418c83a44743f6b7"
+    },
+    {
+      "path": "media/editor/friday-trim-e03-2-05ce1f78.webm",
+      "gitBlob": "b514ff5b8fe6843349e50c2dc1bb2a7d2b671735"
+    },
+    {
+      "path": "media/editor/friday-trim-e04-1-e8b1ac34.webm",
+      "gitBlob": "5fe45943d86f49270b986b825ccafc553b1e04ba"
+    },
+    {
+      "path": "media/editor/friday-trim-e04-2-68aa99ad.webm",
+      "gitBlob": "2216faaae33e89d63ae66b36d3c0497f00f4acec"
+    },
+    {
+      "path": "media/editor/investment-goals-e5288e1d.webp",
+      "gitBlob": "20cd77d6b5bf345b4ab5ffdd9c9134d4eb2fcc31"
+    },
+    {
+      "path": "media/editor/investment-rent-19ba9eef.webm",
+      "gitBlob": "0c0c7672772b2b7d9a919afbe6104f617630127b"
+    },
+    {
+      "path": "media/editor/investment-resale-cad1d6e6.webm",
+      "gitBlob": "fa99ba15170ba5e5d18b2def1e102e8bc0184517"
+    },
+    {
+      "path": "media/editor/review-brand-r03-s71-1-05e0e490.webm",
+      "gitBlob": "1ac0e86ad50a9ac4bde4465071b7058f67acce12"
+    },
+    {
+      "path": "media/editor/review-brand-r03-t02-2-b4fcb2fb.webm",
+      "gitBlob": "4138aac3064c88be3032a098e2f097c7a97a43c3"
+    },
+    {
+      "path": "media/editor/route-t01-1-r02-88f44fb9.webm",
+      "gitBlob": "84b9046b7fb7687e0b2b6cef408ddb20f0745516"
+    },
+    {
+      "path": "media/editor/route-t01-2-current-1ce5b142.webm",
+      "gitBlob": "9e58827a4587e458a3174985f4754bb27e33e9f1"
+    },
+    {
+      "path": "media/editor/route-t01-3-current-ab24aff1.webm",
+      "gitBlob": "7e70a30f7b874f75d124c8fe7bd5d14af48e62c6"
+    },
+    {
+      "path": "media/editor/route-t02-1-r02-40438b3c.webm",
+      "gitBlob": "f0649bd509e7486c36f4b04cd54708b74b54afed"
+    },
+    {
+      "path": "media/editor/route-t02-2-current-1537d33d.webm",
+      "gitBlob": "ecc02924e95e56be6ae4f35071896d4698d0f9f1"
+    },
+    {
+      "path": "media/editor/route-t02-3-current-133f2d21.webm",
+      "gitBlob": "425a966f47d350242e99491708847200ed07dc60"
+    },
+    {
+      "path": "media/editor/route-t02-4-current-c80aca59.webm",
+      "gitBlob": "97feca35dcca158a594d7c2946608fb443ad5b57"
+    },
+    {
+      "path": "media/editor/route-t02-5-current-b588bbce.webm",
+      "gitBlob": "856e9bfa049461eca02c72b7ff9f0076c0e027d6"
+    },
+    {
+      "path": "media/editor/route-t02-6-current-1fd577f7.webm",
+      "gitBlob": "98cf0f7b177bf184bf3f685210f211c8e2ffb2fb"
+    },
+    {
+      "path": "media/editor/route-u05-current-64d6b92d.webm",
+      "gitBlob": "5a9bd3ba631309aa7b847be0a35b1d1764ec4c61"
+    },
+    {
+      "path": "media/editor/selection-summary-7d146123.webm",
+      "gitBlob": "f3b8ddcad9d2ed378b8852f951c19cbc8cb417b8"
+    },
+    {
+      "path": "media/infrastructure-market.webp",
+      "gitBlob": "a510c9b54dac663d5da0f08ac557e4ff95bc4a60"
+    },
+    {
+      "path": "media/ui/brand-full.svg",
+      "gitBlob": "4690e91073c7cf37146c6f9f88e69d09454ca29a"
+    }
+  ],
+  "videos": [
+    {
+      "path": "media/editor/053841e6-0841-5017-80a4-e40e1628976f.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "E01.1",
+          "recordKey": "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]",
+          "target": "hero",
+          "title": "Школа № 338 в Эко Бунино",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Школа"
+        ],
+        [
+          5,
+          "Учебные пространства"
+        ],
+        [
+          14,
+          "Расположение"
+        ]
+      ],
+      "gitBlob": "07639ab124cfe85f461a56fd8c97c48283b40151"
+    },
+    {
+      "path": "media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "T01.1",
+          "recordKey": "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]",
+          "target": "hero",
+          "title": "Удобные маршруты начинаются у дома",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Остановки"
+        ],
+        [
+          4,
+          "К метро"
+        ],
+        [
+          8,
+          "Варианты поездок"
+        ]
+      ],
+      "gitBlob": "26f1efad9d3562a1a67fab8e372a2f1f5d7af000"
+    },
+    {
+      "path": "media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "T02.1",
+          "recordKey": "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+          "target": "hero",
+          "title": "Свобода выбирать свой путь",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Выезд"
+        ],
+        [
+          4,
+          "Основные дороги"
+        ],
+        [
+          9,
+          "Перспективы"
+        ]
+      ],
+      "gitBlob": "7a85ad58cd0037fd5ae602d90ae3eef02b698248"
+    },
+    {
+      "path": "media/editor/82586fe9-c493-5340-8c88-204a4b0737ee.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "T02.6",
+          "recordKey": "[\"eko-bunino\",\"T02.6\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+          "target": "hero",
+          "title": "Когда удобнее оставить машину и поехать на метро",
+          "authoredChapters": null
+        },
+        {
+          "story": "current-agreed",
+          "scene": "T01.2",
+          "recordKey": "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+          "target": "hero",
+          "title": "От дома к метро и любимым местам",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Город"
+        ],
+        [
+          5.0,
+          "Стадионы"
+        ],
+        [
+          10.0,
+          "Аэропорты"
+        ],
+        [
+          18.0,
+          "Вокзалы"
+        ],
+        [
+          22.0,
+          "Ваши маршруты"
+        ]
+      ],
+      "gitBlob": "24dff52767e81d9bb97229c47c8224a897b617da"
+    },
+    {
+      "path": "media/editor/8879f5c1-4955-5fa5-9c87-3e007af9d094.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "T01.3",
+          "recordKey": "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]",
+          "target": "hero",
+          "title": "Впереди — новые маршруты",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Сегодня"
+        ],
+        [
+          5,
+          "Пересадки"
+        ],
+        [
+          9,
+          "Будущие станции"
+        ]
+      ],
+      "gitBlob": "34c991aa35fb23ca06f7efdc6361e9cf1d203fc9"
+    },
+    {
+      "path": "media/editor/apartment-2-family-r03-e727a85b.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "C-2c8734f8-a950-56f5-8128-d915f78c1214",
+          "recordKey": "$slide:C-2c8734f8-a950-56f5-8128-d915f78c1214",
+          "target": "hero",
+          "title": "Двухкомнатная: Мост к ужину",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "C-2c8734f8-a950-56f5-8128-d915f78c1214",
+          "recordKey": "[\"eko-bunino\",\"C-2c8734f8-a950-56f5-8128-d915f78c1214\",\"brand\",\"\",0,\"media/editor/apartment-2-family-r03-e727a85b.webm\"]",
+          "target": "hero",
+          "title": "Двухкомнатная: Мост к ужину",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "С порога"
+        ],
+        [
+          3.0,
+          "Дом"
+        ],
+        [
+          8.8,
+          "У входа"
+        ],
+        [
+          13.4,
+          "Ванная"
+        ],
+        [
+          18.6,
+          "На кухне"
+        ],
+        [
+          23.6,
+          "За кухней"
+        ],
+        [
+          28.2,
+          "Своя комната"
+        ],
+        [
+          34.4,
+          "К столу"
+        ],
+        [
+          38.6,
+          "На память"
+        ],
+        [
+          40.2,
+          "Вместе"
+        ]
+      ],
+      "gitBlob": "020ce9b0bbdca05e253b38e328134b3584f34330"
+    },
+    {
+      "path": "media/editor/apartment-2-solo-r03-4e573f78.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "C-1e63c31d-ddf1-533d-9071-313536ec2b13",
+          "recordKey": "$slide:C-1e63c31d-ddf1-533d-9071-313536ec2b13",
+          "target": "hero",
+          "title": "Двухкомнатная: Второй билет",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "C-1e63c31d-ddf1-533d-9071-313536ec2b13",
+          "recordKey": "[\"eko-bunino\",\"C-1e63c31d-ddf1-533d-9071-313536ec2b13\",\"brand\",\"\",0,\"media/editor/apartment-2-solo-r03-4e573f78.webm\"]",
+          "target": "hero",
+          "title": "Двухкомнатная: Второй билет",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "С порога"
+        ],
+        [
+          3.0,
+          "Дом"
+        ],
+        [
+          8.8,
+          "У входа"
+        ],
+        [
+          13.4,
+          "Ванная"
+        ],
+        [
+          18.6,
+          "На кухне"
+        ],
+        [
+          23.6,
+          "За кухней"
+        ],
+        [
+          28.2,
+          "Своя комната"
+        ],
+        [
+          34.4,
+          "К столу"
+        ],
+        [
+          38.6,
+          "На память"
+        ],
+        [
+          40.2,
+          "Вместе"
+        ]
+      ],
+      "gitBlob": "09339436d4f1896adf39cb74a666512f84ae0ea6"
+    },
+    {
+      "path": "media/editor/apartment-3-family-r03-b97fa3ec.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "C-0cfe55be-9a96-50ed-aefd-705ff582c08f",
+          "recordKey": "$slide:C-0cfe55be-9a96-50ed-aefd-705ff582c08f",
+          "target": "hero",
+          "title": "Трехкомнатная: Луна на прищепке",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "C-0cfe55be-9a96-50ed-aefd-705ff582c08f",
+          "recordKey": "[\"eko-bunino\",\"C-0cfe55be-9a96-50ed-aefd-705ff582c08f\",\"brand\",\"\",0,\"media/editor/apartment-3-family-r03-b97fa3ec.webm\"]",
+          "target": "hero",
+          "title": "Трехкомнатная: Луна на прищепке",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "У порога"
+        ],
+        [
+          2.6,
+          "Наша квартира"
+        ],
+        [
+          7.6,
+          "Прихожая"
+        ],
+        [
+          11.0,
+          "Кладовая"
+        ],
+        [
+          14.6,
+          "Малый санузел"
+        ],
+        [
+          18.2,
+          "Второй санузел"
+        ],
+        [
+          21.8,
+          "Спальня"
+        ],
+        [
+          25.6,
+          "Детская"
+        ],
+        [
+          30.2,
+          "Обед"
+        ],
+        [
+          34.4,
+          "Последняя репетиция"
+        ],
+        [
+          38.2,
+          "В гостиной"
+        ],
+        [
+          42.6,
+          "На бис"
+        ]
+      ],
+      "gitBlob": "badafb9a51a029b2d058d5460aa509737968d179"
+    },
+    {
+      "path": "media/editor/apartment-3-solo-r03-3adcb3ad.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "C-169cf45e-42cf-5c6b-85ec-62f30efc6a52",
+          "recordKey": "[\"eko-bunino\",\"C-169cf45e-42cf-5c6b-85ec-62f30efc6a52\",\"brand\",\"\",0,\"media/editor/apartment-3-solo-r03-3adcb3ad.webm\"]",
+          "target": "hero",
+          "title": "Трехкомнатная: Синяя заплатка",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "C-169cf45e-42cf-5c6b-85ec-62f30efc6a52",
+          "recordKey": "$slide:C-169cf45e-42cf-5c6b-85ec-62f30efc6a52",
+          "target": "hero",
+          "title": "Трехкомнатная: Синяя заплатка",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "У порога"
+        ],
+        [
+          2.6,
+          "Наша квартира"
+        ],
+        [
+          7.6,
+          "Прихожая"
+        ],
+        [
+          11.0,
+          "Кладовая"
+        ],
+        [
+          14.6,
+          "Малый санузел"
+        ],
+        [
+          18.2,
+          "Второй санузел"
+        ],
+        [
+          21.8,
+          "Спальня"
+        ],
+        [
+          25.6,
+          "Мастерская"
+        ],
+        [
+          30.2,
+          "Обед"
+        ],
+        [
+          34.4,
+          "После обеда"
+        ],
+        [
+          38.2,
+          "В гостиной"
+        ],
+        [
+          42.6,
+          "Еще посидим"
+        ]
+      ],
+      "gitBlob": "34cf1552c6ed9ed53d63bd375c6ced6416ba6c5f"
+    },
+    {
+      "path": "media/editor/apartment-one-room-r04-4c564964.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d",
+          "recordKey": "$slide:C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d",
+          "target": "hero",
+          "title": "Однокомнатная: в гостях",
+          "authoredChapters": null
+        },
+        {
+          "story": "current-agreed",
+          "scene": "C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d",
+          "recordKey": "[\"eko-bunino\",\"C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d\",\"brand\",\"\",0,\"media/editor/apartment-one-room-r04-4c564964.webm\"]",
+          "target": "hero",
+          "title": "Однокомнатная: в гостях",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d",
+          "recordKey": "$slide:C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d",
+          "target": "hero",
+          "title": "Однокомнатная: в гостях",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d",
+          "recordKey": "[\"eko-bunino\",\"C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d\",\"brand\",\"\",0,\"media/editor/apartment-one-room-r04-4c564964.webm\"]",
+          "target": "hero",
+          "title": "Однокомнатная: в гостях",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d",
+          "recordKey": "$slide:C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d",
+          "target": "hero",
+          "title": "Однокомнатная: в гостях",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d",
+          "recordKey": "[\"eko-bunino\",\"C-c8a396b9-7ad1-4ad6-bb91-671f7e13af8d\",\"brand\",\"\",0,\"media/editor/apartment-one-room-r04-4c564964.webm\"]",
+          "target": "hero",
+          "title": "Однокомнатная: в гостях",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "На лавочке"
+        ],
+        [
+          3.4,
+          "Планировка"
+        ],
+        [
+          6.08,
+          "Коридор"
+        ],
+        [
+          8.8,
+          "Санузел"
+        ],
+        [
+          11.4,
+          "Кладовая"
+        ],
+        [
+          15.64,
+          "Кухня"
+        ],
+        [
+          19.76,
+          "Жилая комната"
+        ],
+        [
+          24.24,
+          "У кресла"
+        ],
+        [
+          29.36,
+          "Вечер дома"
+        ]
+      ],
+      "gitBlob": "878a00802cb2e4fc6962c33928cd26c4ea429b1c"
+    },
+    {
+      "path": "media/editor/apartment-studio-r03-362fe27e.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12",
+          "recordKey": "[\"eko-bunino\",\"C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12\",\"brand\",\"\",0,\"media/editor/apartment-studio-r03-362fe27e.webm\"]",
+          "target": "hero",
+          "title": "Студия: Воскресные сырники",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12",
+          "recordKey": "$slide:C-469cff1e-c7d3-5e7a-9065-fb03e0d9db12",
+          "target": "hero",
+          "title": "Студия: Воскресные сырники",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Первый завтрак"
+        ],
+        [
+          3.0,
+          "Студия 23,5 м²"
+        ],
+        [
+          8.0,
+          "С порога"
+        ],
+        [
+          13.0,
+          "Перед завтраком"
+        ],
+        [
+          18.8,
+          "Утро в комнате"
+        ],
+        [
+          24.8,
+          "Плита освоена"
+        ],
+        [
+          31.4,
+          "Первый"
+        ],
+        [
+          33.4,
+          "Еще одно воскресенье"
+        ]
+      ],
+      "gitBlob": "89fa4c0876add1afa1aa37b5492fcd238ce9ec57"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e01-1-60613092.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "E01.1",
+          "recordKey": "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]",
+          "target": "hero",
+          "title": "Школа № 338 в Эко Бунино",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Тим, зачем твоему роботу фонарь?"
+        ],
+        [
+          3.52,
+          "Школа на 825 мест уже открыта"
+        ],
+        [
+          5.8,
+          "Кабинет 3D-моделирования"
+        ],
+        [
+          8.24,
+          "Идея робота-фонарщика"
+        ],
+        [
+          10.48,
+          "Медицинская лаборатория"
+        ],
+        [
+          12.76,
+          "ИТ-полигон и робокласс"
+        ],
+        [
+          14.56,
+          "У робота отлетело колесо"
+        ],
+        [
+          16.64,
+          "Ребята закрепляют колесо"
+        ],
+        [
+          18.88,
+          "Концертный зал и репетиция"
+        ],
+        [
+          20.96,
+          "Успел к реплике!"
+        ],
+        [
+          22.88,
+          "Чтобы на сцене было видно, куда ехать!"
+        ],
+        [
+          25.08,
+          "Так вот что ты придумал."
+        ],
+        [
+          27.88,
+          "3 школы на 1 850 мест. Одна открыта, план сдачи двух школ - 2027 и 2029 годы"
+        ],
+        [
+          33.4,
+          "Покажешь, как он едет? Узнаем, как попасть в робокласс."
+        ]
+      ],
+      "gitBlob": "38e8219341269c9a92d9455161e5dff3d222dd56"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e01-3-b7cf5dc3.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "E01.3",
+          "recordKey": "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]",
+          "target": "hero",
+          "title": "Маленькими шагами - к большим открытиям",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Это мои Маша и Тим. У каждого уже есть вопрос!"
+        ],
+        [
+          3.8,
+          "До садика - 5 минут пешком"
+        ],
+        [
+          6.4,
+          "А если я сяду одна?"
+        ],
+        [
+          8.68,
+          "Садись напротив!"
+        ],
+        [
+          10.8,
+          "Теперь я наверху!"
+        ],
+        [
+          12.96,
+          "Завтра еще покачаемся?"
+        ],
+        [
+          15.24,
+          "В «Эко Бунино» открыты 3 детских сада"
+        ],
+        [
+          18.12,
+          "В саду есть скалодром и музыкальный зал"
+        ],
+        [
+          21.16,
+          "4 сада на 800 мест. Три открыты, план сдачи четвертого - 2029 год"
+        ],
+        [
+          26.44,
+          "Покажу тебе! Когда я внизу, она наверху."
+        ],
+        [
+          29.84,
+          "Как идти от выбранного дома?"
+        ]
+      ],
+      "gitBlob": "665a906c235f08f8e1a3868f020ccc72ce0d4f70"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e01-4-5e2bb8cf.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "E01.4",
+          "recordKey": "[\"eko-bunino\",\"E01.4\",\"brand\",\"\",0,\"media/infrastructure-clubs.webp\"]",
+          "target": "hero",
+          "title": "За порогом — мир увлечений",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Это для Леры из нашего класса. Она все время рисует коньки."
+        ],
+        [
+          3.6,
+          "В школьном корпусе «Альфа» есть мастерская живописи, класс хореографии, робототехника и 3D-печать."
+        ],
+        [
+          9.92,
+          "После звонка"
+        ],
+        [
+          12.12,
+          "Лера рисует фигуристку"
+        ],
+        [
+          14.84,
+          "Кабинет 3D-моделирования"
+        ],
+        [
+          17.4,
+          "ИТ-полигон"
+        ],
+        [
+          19.64,
+          "Дуга на бумаге"
+        ],
+        [
+          22.36,
+          "Самолет Арена"
+        ],
+        [
+          25.04,
+          "Первый раз у бортика"
+        ],
+        [
+          27.92,
+          "Первый самостоятельный след"
+        ],
+        [
+          31.36,
+          "А ты, Тим, начал бы с модели? Давай посмотрим оба занятия."
+        ],
+        [
+          34.36,
+          "В «Самолет Арене» есть фигурное катание, массовые сеансы и прокат коньков."
+        ],
+        [
+          40.04,
+          "Выбрать занятие"
+        ],
+        [
+          43.24,
+          "Проверить расписание и дорогу"
+        ]
+      ],
+      "gitBlob": "d04113d7188aeeccb1168930e8819890e3052b85"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e02-1-b0c13640.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "E02.1",
+          "recordKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+          "target": "hero",
+          "title": "Прогулка, которая начинается у дома",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Весь день за ноутбуком. Пойдем, пока светло?"
+        ],
+        [
+          3.2,
+          "После рабочего дня"
+        ],
+        [
+          8.2,
+          "Прогулка в своем темпе"
+        ],
+        [
+          12.2,
+          "Давай немного пройдемся. До ужина как раз успеем."
+        ],
+        [
+          16.0,
+          "Около 2,2 км в одну сторону. Туда и обратно - около 4,4 км."
+        ],
+        [
+          21.8,
+          "Время поговорить"
+        ],
+        [
+          27.8,
+          "Свой вечерний маршрут"
+        ]
+      ],
+      "gitBlob": "15919edc129d4e39d6a4e9542d7a5605e21d0612"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e02-3-ba6245b0.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "E02.3",
+          "recordKey": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+          "target": "hero",
+          "title": "Тренировка и встречи после работы",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Я уже переобулась. Думала, одна сегодня буду."
+        ],
+        [
+          3.52,
+          "Время для тренировки"
+        ],
+        [
+          9.52,
+          "Разминка в хорошую погоду"
+        ],
+        [
+          12.52,
+          "Я успела! В следующий раз давай выберем день для льда."
+        ],
+        [
+          15.52,
+          "Проспект Куприна, 38, корпус 1. В зале есть тренажеры, свободные веса и зона растяжки."
+        ],
+        [
+          21.52,
+          "Встреча на льду"
+        ],
+        [
+          27.52,
+          "Место для своих занятий"
+        ]
+      ],
+      "gitBlob": "272e946401b4e0379d5fa0c63244a75b85ec77ee"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e03-1-a4d4ca00.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "E03.1",
+          "recordKey": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+          "target": "hero",
+          "title": "Кофе и покупки между делами",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Пауза"
+        ],
+        [
+          1.6,
+          "Встреча за кофе"
+        ],
+        [
+          4.68,
+          "Без сахара"
+        ],
+        [
+          6.6,
+          "Задержка"
+        ],
+        [
+          8.64,
+          "Маша и Тим сегодня с папой. Уже бегу!"
+        ],
+        [
+          11.92,
+          "Аллея"
+        ],
+        [
+          13.88,
+          "Фото двора"
+        ],
+        [
+          15.56,
+          "Белые уши"
+        ],
+        [
+          17.08,
+          "У качелей"
+        ],
+        [
+          19.6,
+          "Планы на ужин"
+        ],
+        [
+          22.0,
+          "За заказом"
+        ],
+        [
+          24.96,
+          "К ужину"
+        ],
+        [
+          27.48,
+          "За столом"
+        ],
+        [
+          30.68,
+          "Ваш маршрут"
+        ]
+      ],
+      "gitBlob": "07918cb40fc6c4949bcec1154cc3fc9ab582d0da"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e03-2-830bf032.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "E03.2",
+          "recordKey": "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+          "target": "hero",
+          "title": "Покупки в своем ритме",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "В субботу повторим? Я с Машей и Тимом."
+        ],
+        [
+          3.4,
+          "За повседневным - у дома"
+        ],
+        [
+          7.4,
+          "Сегодня беру продукты к ужину. За вещами поедем отдельно."
+        ],
+        [
+          10.8,
+          "До «Глобуса» в материалах проекта - от 10 минут на машине без пробок."
+        ],
+        [
+          16.8,
+          "Сегодня - выбрать что-то вместе"
+        ],
+        [
+          21.8,
+          "Одежда и вещи для дома - в одном плане"
+        ],
+        [
+          26.8,
+          "Четыре тарелки есть. Осталось выбрать, что приготовить вместе."
+        ],
+        [
+          30.2,
+          "Покупки сделаны. Вечер еще впереди"
+        ]
+      ],
+      "gitBlob": "4b3a40082eb8593ec3c4986ec947319ec3ddc3ea"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e04-1-0bc923af.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "E04.1",
+          "recordKey": "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+          "target": "hero",
+          "title": "Аптечные дела рядом с домом",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Аптека по дороге. Сначала проверю, есть ли мой заказ."
+        ],
+        [
+          3.52,
+          "Одно дело по пути"
+        ],
+        [
+          7.52,
+          "Аптека на Куприна"
+        ],
+        [
+          12.52,
+          "Наличие и часы"
+        ],
+        [
+          17.52,
+          "Вот адрес. Сверю часы, прежде чем выходить."
+        ],
+        [
+          20.32,
+          "Путь от корпуса"
+        ]
+      ],
+      "gitBlob": "0d8ef1f7b1ba06e6dec1f7b53acd60b2321763c3"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-e04-2-bafb6f73.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "E04.2",
+          "recordKey": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+          "target": "hero",
+          "title": "Плановый прием: знать адрес и путь",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "В записи написано «Коммунарка». Какой именно адрес?"
+        ],
+        [
+          3.28,
+          "Запланированный визит"
+        ],
+        [
+          7.28,
+          "Филиал на Фитаревской"
+        ],
+        [
+          13.28,
+          "Для взрослой профильной консультации - ул. Сосенский Стан, 8с1, корпус 5."
+        ],
+        [
+          19.28,
+          "У меня запись в поликлинику на Фитаревской, 27с1. Теперь понятно."
+        ],
+        [
+          23.28,
+          "Перед выходом"
+        ],
+        [
+          28.28,
+          "Свой маршрут"
+        ]
+      ],
+      "gitBlob": "8bfbdeb0c98d85d5a4b06335bd57579da435c13d"
+    },
+    {
+      "path": "media/editor/block5-friends-r02-u07r-b02f7ff2.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "U07R",
+          "recordKey": "[\"eko-bunino\",\"U07R\",\"brand\",\"\",0,\"media/brand/photo-39a172dcfdb8f624d9ac.webp\"]",
+          "target": "hero",
+          "title": "У выходного может быть свой маршрут",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "В выходной встретимся все вместе? Можно в кино или просто на прогулку."
+        ],
+        [
+          3.8,
+          "Кино и покупки · «Бутово Молл»"
+        ],
+        [
+          7.8,
+          "Прогулка по бульвару"
+        ],
+        [
+          11.8,
+          "Давай начнем с прогулки у дома. Дети уже придумали, во что играть."
+        ],
+        [
+          15.08,
+          "В своем дворе"
+        ]
+      ],
+      "gitBlob": "9af760b4f309bd76ee013af80ef5707c2396208f"
+    },
+    {
+      "path": "media/editor/block6-environment-r02-s61-1-38b5dc59.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "S61.1",
+          "recordKey": "[\"eko-bunino\",\"S61.1\",\"brand\",\"\",0,\"media/brand/photo-7ff7458bfc8c28af85a9.webp\"]",
+          "target": "hero",
+          "title": "Семейный вечер: играть, гулять, быть рядом",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Я на качели! А я возьму мяч."
+        ],
+        [
+          2.6,
+          "Выйти всей семьей после обычного дня"
+        ],
+        [
+          6.8,
+          "Дать ребенку место для своих открытий"
+        ],
+        [
+          12.8,
+          "Поменять экран на игру с мячом"
+        ],
+        [
+          17.0,
+          "А слона по дороге домой увидим?"
+        ],
+        [
+          19.4,
+          "Пройти домой через зеленую аллею"
+        ],
+        [
+          23.6,
+          "Придумать приключение в «Зоополисе»"
+        ],
+        [
+          26.8,
+          "Продумать и вечерний путь домой"
+        ]
+      ],
+      "gitBlob": "71559ad9a68d703a6451139af496d8a3e2bdbdc9"
+    },
+    {
+      "path": "media/editor/block6-environment-r02-s63-1-6d551ac7.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "S63.1",
+          "recordKey": "[\"eko-bunino\",\"S63.1\",\"brand\",\"\",0,\"media/brand/photo-c560fa0d8451f8f213c7.webp\"]",
+          "target": "hero",
+          "title": "Прогулка, разговор и время для себя",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Я задержусь. Бери книгу, встретимся у перголы!"
+        ],
+        [
+          3.0,
+          "Выйти на прогулку без большого плана"
+        ],
+        [
+          11.0,
+          "Сделать паузу с книгой или близким человеком"
+        ],
+        [
+          19.0,
+          "Я успела почитать. Присядем? Столько новостей."
+        ],
+        [
+          22.0,
+          "Остаться на разговор или партию в шахматы"
+        ]
+      ],
+      "gitBlob": "a1d0855d1f1c30c31277a68a7da43e16d1726666"
+    },
+    {
+      "path": "media/editor/block6-environment-r02-s64-1-9d45a671.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "S64.1",
+          "recordKey": "[\"eko-bunino\",\"S64.1\",\"brand\",\"\",0,\"media/environment-dog-training.webp\"]",
+          "target": "hero",
+          "title": "Прогулка с питомцем и привычные дела",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "После прогулки забрать корм. Запомнила!"
+        ],
+        [
+          3.0,
+          "Чередовать прогулку и занятия с собакой"
+        ],
+        [
+          10.0,
+          "Менять знакомый круг на лесную прогулку"
+        ],
+        [
+          17.0,
+          "Как раз нагулялись. Заберу по дороге домой."
+        ],
+        [
+          20.0,
+          "Забрать корм по пути домой"
+        ]
+      ],
+      "gitBlob": "8d20df5544d7d0be12bd4982a07581bfbce32a72"
+    },
+    {
+      "path": "media/editor/block6-sport-r03-s62-1-47d9b76c.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "S62.1",
+          "recordKey": "[\"eko-bunino\",\"S62.1\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+          "target": "hero",
+          "title": "Движение в своем ритме",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Плечи затекли. Выйду размяться."
+        ],
+        [
+          3.0,
+          "Начать с короткой силовой разминки"
+        ],
+        [
+          11.0,
+          "Выделить время для спокойной практики"
+        ],
+        [
+          19.0,
+          "Мы во дворе. Сыграем?"
+        ],
+        [
+          22.0,
+          "Собраться на игру с друзьями или семьей"
+        ],
+        [
+          30.0,
+          "Будний вечер в XFIT Point"
+        ],
+        [
+          35.0,
+          "Выходной на льду"
+        ]
+      ],
+      "gitBlob": "75304024333eed92eeab753faa112501eeb811db"
+    },
+    {
+      "path": "media/editor/block7-evening-r02-b07-15cb3b0c.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "B07",
+          "recordKey": "[\"eko-bunino\",\"B07\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]",
+          "target": "hero",
+          "title": "",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "От двора к дому"
+        ],
+        [
+          3.0,
+          "Возвращение"
+        ],
+        [
+          5.0,
+          "Ритм окон"
+        ],
+        [
+          8.0,
+          "Когда в окнах загорается свет"
+        ],
+        [
+          12.0,
+          "Взгляд из окна"
+        ],
+        [
+          14.52,
+          "Фактура и цвет"
+        ],
+        [
+          18.0,
+          "Встреча дома"
+        ],
+        [
+          21.0,
+          "От окна к устройству дома"
+        ]
+      ],
+      "gitBlob": "cf7c6ed554d3c36c3a55fd636551d7832d148077"
+    },
+    {
+      "path": "media/editor/block7-evening-r02-b07c-b25f0143.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "B07C",
+          "recordKey": "[\"eko-bunino\",\"B07C\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]",
+          "target": "hero",
+          "title": "",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Вечер за столом"
+        ],
+        [
+          2.64,
+          "Окно у стола"
+        ],
+        [
+          5.64,
+          "Каркас"
+        ],
+        [
+          9.44,
+          "Наружная стена"
+        ],
+        [
+          13.04,
+          "Утепление"
+        ],
+        [
+          16.64,
+          "Фасад и окно"
+        ],
+        [
+          20.44,
+          "От тепла к тишине"
+        ]
+      ],
+      "gitBlob": "9f55eb380817dd8ceed8325dc2cfeb4fa3df4ed9"
+    },
+    {
+      "path": "media/editor/block7-evening-r02-s71-1-8af16b20.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "S71.1",
+          "recordKey": "[\"eko-bunino\",\"S71.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]",
+          "target": "hero",
+          "title": "",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Звонок и сказка"
+        ],
+        [
+          3.8,
+          "Работа и отдых"
+        ],
+        [
+          6.4,
+          "Как голос передается через стену"
+        ],
+        [
+          11.4,
+          "Снижение передачи звука"
+        ],
+        [
+          15.8,
+          "Шаг и перекрытие"
+        ],
+        [
+          19.0,
+          "Передача через стык"
+        ],
+        [
+          22.2,
+          "Решения в комплексе"
+        ],
+        [
+          25.88,
+          "Последняя страница"
+        ]
+      ],
+      "gitBlob": "dbfe73adf557cbbef57312b10bffde00a63b0d26"
+    },
+    {
+      "path": "media/editor/block7-evening-r02-s73-1-1773629b.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "S73.1",
+          "recordKey": "[\"eko-bunino\",\"S73.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]",
+          "target": "hero",
+          "title": "",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Вечер на плане"
+        ],
+        [
+          3.0,
+          "Спальня и маршрут"
+        ],
+        [
+          9.0,
+          "Рабочее место"
+        ],
+        [
+          15.0,
+          "Соседство зон"
+        ],
+        [
+          21.0,
+          "План из материалов проекта"
+        ],
+        [
+          26.0,
+          "Проверим на вашем плане"
+        ]
+      ],
+      "gitBlob": "4ca5c6e8610bdcf2526a43a6e2edb2b8399cc4cd"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-b07-7c620999.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "B07",
+          "recordKey": "[\"eko-bunino\",\"B07\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]",
+          "target": "hero",
+          "title": "Фасады и материалы",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "B07",
+          "recordKey": "[\"eko-bunino\",\"B07\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]",
+          "target": "hero",
+          "title": "Фасады и материалы",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Оконные проемы и рамы"
+        ],
+        [
+          3.0,
+          "Материалы фасада"
+        ]
+      ],
+      "gitBlob": "5d81621bdee0ca0bb128748800b547f08cc93f14"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-b07c-e2f85e0d.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "B07C",
+          "recordKey": "[\"eko-bunino\",\"B07C\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]",
+          "target": "hero",
+          "title": "Конструкция дома",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "B07C",
+          "recordKey": "[\"eko-bunino\",\"B07C\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]",
+          "target": "hero",
+          "title": "Конструкция дома",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Каркас"
+        ],
+        [
+          3.8,
+          "Стена"
+        ],
+        [
+          7.4,
+          "Утепление"
+        ],
+        [
+          11.0,
+          "Окна"
+        ]
+      ],
+      "gitBlob": "45a315e57fe8a66ea86ca8db213d53c2ebee40b8"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e01-1-a0dd7f3d.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "E01.1",
+          "recordKey": "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]",
+          "target": "hero",
+          "title": "Школа № 338 в Эко Бунино",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Школа на 825 мест уже открыта"
+        ],
+        [
+          2.28,
+          "Кабинет 3D-моделирования"
+        ],
+        [
+          4.72,
+          "Медицинская лаборатория"
+        ],
+        [
+          7.0,
+          "ИТ-полигон и робокласс"
+        ],
+        [
+          8.8,
+          "Концертный зал"
+        ],
+        [
+          10.88,
+          "3 школы на 1 850 мест. Одна открыта, план сдачи двух школ - 2027 и 2029 годы"
+        ]
+      ],
+      "gitBlob": "391ac80c89c166cd5b288f37d6b3bdc861b9be09"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e01-3-b5122395.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "E01.3",
+          "recordKey": "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]",
+          "target": "hero",
+          "title": "Детские сады в Эко Бунино",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "До садика - 5 минут пешком"
+        ],
+        [
+          2.6,
+          "В «Эко Бунино» открыты 3 детских сада"
+        ],
+        [
+          5.48,
+          "В саду есть скалодром и музыкальный зал"
+        ],
+        [
+          8.52,
+          "4 сада на 800 мест. Три открыты, план сдачи четвертого - 2029 год"
+        ]
+      ],
+      "gitBlob": "c30715df129d0f84e821c6bfa29c25fdcfb5336c"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e01-4-be648bd7.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "E01.4",
+          "recordKey": "[\"eko-bunino\",\"E01.4\",\"brand\",\"\",0,\"media/infrastructure-clubs.webp\"]",
+          "target": "hero",
+          "title": "Кружки и спортивные занятия",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "«Альфа»: живопись, хореография, робототехника и 3D-печать"
+        ],
+        [
+          6.32,
+          "3D-моделирование"
+        ],
+        [
+          8.88,
+          "ИТ-полигон"
+        ],
+        [
+          11.12,
+          "Самолет Арена · фигурное катание, массовые сеансы и прокат"
+        ]
+      ],
+      "gitBlob": "0a88bfb9fcce9f472c95bf63d8277cebd53794e5"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e02-1-4fe10605.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "E02.1",
+          "recordKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+          "target": "hero",
+          "title": "Лес и прогулочные дорожки",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Лес у границы квартала"
+        ],
+        [
+          5.0,
+          "Дворы и прогулочные дорожки"
+        ],
+        [
+          9.0,
+          "Экотропа до «Новомосковской» · около 2,2 км в одну сторону"
+        ],
+        [
+          14.8,
+          "Места для отдыха во дворе"
+        ]
+      ],
+      "gitBlob": "63ffe8f907b75c67fc585776b42e8e0041fe23e4"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e02-3-40ae7d9d.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "E02.3",
+          "recordKey": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+          "target": "hero",
+          "title": "Фитнес и катание на льду",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "XFIT Point · Куприна, 38к1 · тренажеры и свободные веса"
+        ],
+        [
+          6.0,
+          "Спортивные площадки во дворе"
+        ],
+        [
+          9.0,
+          "Самолет Арена · массовое катание и прокат"
+        ]
+      ],
+      "gitBlob": "e8d69ac896bbe331729186e6e1cc351778b35f6e"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e03-1-5d67739c.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "E03.1",
+          "recordKey": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+          "target": "hero",
+          "title": "Кофейни и пункты выдачи",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "French Bakery · проспект Куприна, 40к1"
+        ],
+        [
+          1.92,
+          "Пункты выдачи на первых этажах"
+        ]
+      ],
+      "gitBlob": "04721795059d3b5d9c21e94e9fe355d39512fe84"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e03-2-96fefdb5.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "E03.2",
+          "recordKey": "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+          "target": "hero",
+          "title": "Магазины и торговые центры",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "МЕГА Теплый Стан · магазины для дома и одежды"
+        ],
+        [
+          5.0,
+          "Пункты выдачи на первых этажах квартала"
+        ]
+      ],
+      "gitBlob": "b4c2827ff23ab153c16a0789def6f8e095a0868d"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e04-1-4d672a7f.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "E04.1",
+          "recordKey": "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+          "target": "hero",
+          "title": "Аптеки рядом с кварталом",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Горздрав № 2473 · проспект Куприна, 34/2"
+        ]
+      ],
+      "gitBlob": "adce2ddcab2da48ff36d40e64660a331d1164bba"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-e04-2-1c37fc8b.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "E04.2",
+          "recordKey": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+          "target": "hero",
+          "title": "Медицинские учреждения",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Поликлиника Троицкая · филиал № 2"
+        ],
+        [
+          4.0,
+          "Филиал № 2 · Фитаревская, 27с1"
+        ],
+        [
+          10.0,
+          "ММКЦ «Коммунарка» · Сосенский Стан, 8с1, корпус 5"
+        ]
+      ],
+      "gitBlob": "4e24705a6e99c83849178356472ec60d2a6584c6"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-s61-1-1807705a.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "S61.1",
+          "recordKey": "[\"eko-bunino\",\"S61.1\",\"brand\",\"\",0,\"media/brand/photo-7ff7458bfc8c28af85a9.webp\"]",
+          "target": "hero",
+          "title": "Детские площадки",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Качели и пергола"
+        ],
+        [
+          4.2,
+          "Канатная паутина и горка"
+        ],
+        [
+          10.2,
+          "Площадка для игры с мячом"
+        ],
+        [
+          14.4,
+          "Зеленая аллея"
+        ],
+        [
+          18.6,
+          "Игровой парк «Зоополис»"
+        ],
+        [
+          21.8,
+          "Освещение прогулочных дорожек"
+        ]
+      ],
+      "gitBlob": "ca53460abdcca8971a9242272674990d7a9254b4"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-s62-1-06b3eec7.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "S62.1",
+          "recordKey": "[\"eko-bunino\",\"S62.1\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+          "target": "hero",
+          "title": "Спортивные площадки, фитнес и ледовая арена",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Турники, кольца и рукоход"
+        ],
+        [
+          8.0,
+          "Площадка для занятий на свежем воздухе"
+        ],
+        [
+          16.0,
+          "Игровая площадка во дворе"
+        ],
+        [
+          24.0,
+          "XFIT Point Эко Бунино: Куприна,38к1"
+        ],
+        [
+          29.0,
+          "Самолет Арена · массовое катание"
+        ]
+      ],
+      "gitBlob": "e3b2e460aae55be61671b5472e7f81e7f9f616ae"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-s63-1-f48cb9ff.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "S63.1",
+          "recordKey": "[\"eko-bunino\",\"S63.1\",\"brand\",\"\",0,\"media/brand/photo-c560fa0d8451f8f213c7.webp\"]",
+          "target": "hero",
+          "title": "Места для прогулок и отдыха",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Аллея, качели и пергола"
+        ],
+        [
+          8.0,
+          "Лежаки и скамьи"
+        ],
+        [
+          16.0,
+          "Беседка и шахматные столы"
+        ]
+      ],
+      "gitBlob": "b221448d63397d01af103f23e180fe2f3b1815bb"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-s64-1-eff07714.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "S64.1",
+          "recordKey": "[\"eko-bunino\",\"S64.1\",\"brand\",\"\",0,\"media/environment-dog-training.webp\"]",
+          "target": "hero",
+          "title": "Прогулка с собакой",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Прогулочная дорожка во дворе"
+        ],
+        [
+          6.0,
+          "Лесная дорожка"
+        ],
+        [
+          13.0,
+          "Мокрый нос · Куприна, 34к2"
+        ]
+      ],
+      "gitBlob": "77ec4e7e3624c6b449d0f802d3b02b9d5dc3cef1"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-s73-1-ef04defe.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "S73.1",
+          "recordKey": "[\"eko-bunino\",\"S73.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]",
+          "target": "hero",
+          "title": "Планировка и размещение мебели",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "S73.1",
+          "recordKey": "[\"eko-bunino\",\"S73.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]",
+          "target": "hero",
+          "title": "Планировка и размещение мебели",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Спальня и маршрут"
+        ],
+        [
+          6.0,
+          "Рабочее место"
+        ],
+        [
+          12.0,
+          "Соседство зон"
+        ],
+        [
+          18.0,
+          "План из материалов проекта"
+        ]
+      ],
+      "gitBlob": "af47fe5de8f301d47fd5f301de3418c5eb86c255"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t01-1-f0679964.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "T01.1",
+          "recordKey": "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]",
+          "target": "hero",
+          "title": "Общественный транспорт у квартала",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Остановки у квартала"
+        ],
+        [
+          4.0,
+          "Автобусы № 971 и 917"
+        ],
+        [
+          8.0,
+          "Экотропа до «Новомосковской»"
+        ]
+      ],
+      "gitBlob": "85625411c47ec30018d0d4c16cd5c66c52ef2d79"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t01-2-5effa295.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "T01.2",
+          "recordKey": "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+          "target": "hero",
+          "title": "Поездки на метро",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Учеба, работа и встречи · время в метро"
+        ],
+        [
+          4.0,
+          "Стадионы · время в метро"
+        ],
+        [
+          9.0,
+          "Аэропорты · время до станции пересадки, без пути до терминала"
+        ],
+        [
+          15.0,
+          "Вокзалы Москвы · время в метро"
+        ],
+        [
+          19.0,
+          "Вокзалы Москвы · время в метро"
+        ],
+        [
+          23.0,
+          "Направления от «Новомосковской» · время в метро"
+        ],
+        [
+          30.0,
+          "До метро по экотропе — около 25 минут, в зависимости от корпуса"
+        ],
+        [
+          34.48,
+          "Все 26 направлений по времени"
+        ]
+      ],
+      "gitBlob": "33a73546bcd62c6ed310d6f06c8f41becafab9c0"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t01-3-37b8afe9.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "T01.3",
+          "recordKey": "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]",
+          "target": "hero",
+          "title": "Троицкая линия: действующие и будущие станции",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "«Новомосковская» — действующая станция"
+        ],
+        [
+          5.0,
+          "«Сосенки» — строящаяся станция"
+        ],
+        [
+          11.0,
+          "Пересадка на БКЛ — «Новаторская»"
+        ],
+        [
+          15.0,
+          "Пересадка на МЦК — «ЗИЛ»"
+        ],
+        [
+          19.0,
+          "17 и 29 минут — от действующей «Новомосковской»"
+        ],
+        [
+          22.0,
+          "Парк «Правый берег Десны»"
+        ],
+        [
+          25.52,
+          "Парк «Правый берег Десны»"
+        ]
+      ],
+      "gitBlob": "8a639155b3d2a6bd3ff80e3c5d689df5b76dccfc"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t02-1-96055d3d.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "T02.1",
+          "recordKey": "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+          "target": "hero",
+          "title": "Выезды из квартала",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Выезд на проспект Куприна"
+        ],
+        [
+          4.0,
+          "Калужское шоссе · ориентир до МКАД — 10 минут без пробок"
+        ],
+        [
+          9.0,
+          "Пунктир — проектируемые дороги"
+        ]
+      ],
+      "gitBlob": "b50093012a635a26ef44ab8eef89c211fae50634"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t02-3-a9490d12.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "T02.3",
+          "recordKey": "[\"eko-bunino\",\"T02.3\",\"brand\",\"\",0,\"media/routes-city.webp\"]",
+          "target": "hero",
+          "title": "Поездки на автомобиле",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Выезд из квартала через проспект Куприна"
+        ],
+        [
+          4.0,
+          "МГУ"
+        ],
+        [
+          8.0,
+          "Калужское шоссе · полный путь считают до нужного адреса"
+        ],
+        [
+          11.0,
+          "Кремль и Москва-река"
+        ],
+        [
+          14.0,
+          "Аэропорт Внуково"
+        ],
+        [
+          17.0,
+          "Внуково · путь до терминала считают отдельно"
+        ]
+      ],
+      "gitBlob": "a3366d8482a71fd1a2bc8e3b1cb020d057a5ad8b"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t02-4-a08ecb2e.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "T02.4",
+          "recordKey": "[\"eko-bunino\",\"T02.4\",\"brand\",\"\",0,\"media/brand/photo-d14cbcb0c8ef556a6d8a.webp\"]",
+          "target": "hero",
+          "title": "Парки поблизости",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Ландшафтный парк «Южное Бутово»"
+        ],
+        [
+          5.0,
+          "Выходной на машине"
+        ]
+      ],
+      "gitBlob": "a151713f140c1639c14522c2717104dc408ad719"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t02-5-8fd5d84f.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "T02.5",
+          "recordKey": "[\"eko-bunino\",\"T02.5\",\"brand\",\"\",0,\"media/brand/photo-9ad1267ecd18a400ac2b.webp\"]",
+          "target": "hero",
+          "title": "Парковка у дома",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Наземная парковка у квартала"
+        ],
+        [
+          5.0,
+          "Парковка у выбранного дома"
+        ]
+      ],
+      "gitBlob": "de875fe613c9d79d7c29b6f9de91265603b69ef0"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-t02-6-b61b5757.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "T02.6",
+          "recordKey": "[\"eko-bunino\",\"T02.6\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+          "target": "hero",
+          "title": "Автомобиль и метро: маршруты",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Время в метро от «Новомосковской»"
+        ],
+        [
+          4.0,
+          "Парки и стадионы · время в метро"
+        ],
+        [
+          9.0,
+          "Аэропорты · время до станции пересадки, без пути до терминала"
+        ],
+        [
+          15.0,
+          "Вокзалы Москвы · время в метро"
+        ],
+        [
+          19.0,
+          "Вокзалы Москвы · время в метро"
+        ],
+        [
+          23.0,
+          "Время в метро; полный путь от квартиры — отдельно"
+        ],
+        [
+          30.0,
+          "Время в метро; полный путь от квартиры — отдельно"
+        ],
+        [
+          34.0,
+          "Все 26 направлений по времени"
+        ]
+      ],
+      "gitBlob": "8fe9b200fb3bdb93d5a10aede5331359e28213e0"
+    },
+    {
+      "path": "media/editor/clean-copy-r05-u05-ad02a522.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Транспорт и маршруты",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Транспорт и маршруты",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Транспорт и маршруты",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",3,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Транспорт и маршруты",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+          "target": "hero",
+          "title": "Транспорт и маршруты",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+          "target": "hero",
+          "title": "Транспорт и маршруты",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Эко Бунино и транспортные ориентиры"
+        ],
+        [
+          3.0,
+          "Выезды из квартала"
+        ],
+        [
+          7.0,
+          "Действующие станции и строящиеся «Сосенки»"
+        ],
+        [
+          11.0,
+          "Южный участок Троицкой линии строится"
+        ],
+        [
+          17.6,
+          "Троицк · парк «Правый берег Десны»"
+        ],
+        [
+          20.72,
+          "Троицк · «Физическая кунсткамера»"
+        ]
+      ],
+      "gitBlob": "40da301cf393a01d19d89187b50132394a2f662b"
+    },
+    {
+      "path": "media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        },
+        {
+          "story": "current-agreed",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        },
+        {
+          "story": "current-agreed",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        },
+        {
+          "story": "current-agreed",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",3,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        },
+        {
+          "story": "current-agreed",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        },
+        {
+          "story": "current-agreed",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Квартал"
+        ],
+        [
+          3,
+          "В город"
+        ],
+        [
+          7,
+          "Маршруты"
+        ]
+      ],
+      "gitBlob": "2d3ba9e2cde2c03684e3bea95e0c5697028eac19"
+    },
+    {
+      "path": "media/editor/f566f716-0519-5d43-86cb-3d63d6d4a822.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "E01.3",
+          "recordKey": "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]",
+          "target": "hero",
+          "title": "Маленькими шагами — к большим открытиям",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Детский сад"
+        ],
+        [
+          5,
+          "Здание"
+        ],
+        [
+          11,
+          "Расположение"
+        ]
+      ],
+      "gitBlob": "93001c5e2549779eb9df9ab4a02a836243cef699"
+    },
+    {
+      "path": "media/editor/friday-trim-e02-1-4d5c3b0f.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "E02.1",
+          "recordKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+          "target": "hero",
+          "title": "Прогулка, которая начинается у дома",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Закончить работу - выйти навстречу лесу"
+        ],
+        [
+          5.0,
+          "Прогулки в своем темпе"
+        ],
+        [
+          9.0,
+          "Время на прогулку и разговор"
+        ]
+      ],
+      "gitBlob": "8c02829c72a40d031ebb4a003b5597b500655ed2"
+    },
+    {
+      "path": "media/editor/friday-trim-e02-3-8cde1e7c.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "E02.3",
+          "recordKey": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+          "target": "hero",
+          "title": "Тренировка и встречи после работы",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Тренировка - часть вашего обычного вечера"
+        ],
+        [
+          5.0,
+          "Сделать короткую тренировку во дворе"
+        ],
+        [
+          10.0,
+          "В выходной - на коньки с друзьями"
+        ]
+      ],
+      "gitBlob": "390caaba402eae70fa9cde6c846afc88a33203e0"
+    },
+    {
+      "path": "media/editor/friday-trim-e03-1-7540d0e6.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "E03.1",
+          "recordKey": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+          "target": "hero",
+          "title": "Кофе и покупки между делами",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Кофе перед первым созвоном"
+        ],
+        [
+          5.0,
+          "Купить нужное - между своими делами"
+        ],
+        [
+          9.0,
+          "На обеде - выйти из-за экрана"
+        ]
+      ],
+      "gitBlob": "2afe052ba41be88d9099cd03418c83a44743f6b7"
+    },
+    {
+      "path": "media/editor/friday-trim-e03-2-05ce1f78.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "E03.2",
+          "recordKey": "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+          "target": "hero",
+          "title": "Покупки в своем ритме",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Выходной, в котором есть ваши планы"
+        ],
+        [
+          4.0,
+          "Шопинг в своем ритме"
+        ],
+        [
+          9.0,
+          "А небольшой заказ - забрать по пути домой"
+        ]
+      ],
+      "gitBlob": "b514ff5b8fe6843349e50c2dc1bb2a7d2b671735"
+    },
+    {
+      "path": "media/editor/friday-trim-e04-1-e8b1ac34.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "E04.1",
+          "recordKey": "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+          "target": "hero",
+          "title": "Аптечные дела рядом с домом",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Аптека на проспекте Куприна"
+        ]
+      ],
+      "gitBlob": "5fe45943d86f49270b986b825ccafc553b1e04ba"
+    },
+    {
+      "path": "media/editor/friday-trim-e04-2-68aa99ad.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "E04.2",
+          "recordKey": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+          "target": "hero",
+          "title": "Плановый прием: знать адрес и путь",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Поликлиника Троицкая · филиал № 2"
+        ]
+      ],
+      "gitBlob": "2216faaae33e89d63ae66b36d3c0497f00f4acec"
+    },
+    {
+      "path": "media/editor/investment-rent-19ba9eef.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "S82.1",
+          "recordKey": "[\"eko-bunino\",\"S82.1\",\"brand\",\"\",0,\"media/deck/horizon-rent.webp\"]",
+          "target": "hero",
+          "title": "Сколько может приносить студия?",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "S82.1",
+          "recordKey": "[\"eko-bunino\",\"S82.1\",\"brand\",\"\",0,\"media/deck/horizon-rent.webp\"]",
+          "target": "hero",
+          "title": "Сколько может приносить студия?",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Доход от аренды: пример"
+        ],
+        [
+          2.2,
+          "Годовой доход и потенциальный арендатор"
+        ],
+        [
+          17,
+          "Планы рабочих мест"
+        ],
+        [
+          23,
+          "Офисный центр"
+        ],
+        [
+          29,
+          "Кампус СТАНКИН и колледж"
+        ],
+        [
+          35.5,
+          "Будущая станция"
+        ],
+        [
+          41.5,
+          "Строительство метро"
+        ],
+        [
+          46.5,
+          "Аренда у метро: сравнение локаций"
+        ],
+        [
+          52,
+          "Историческая индексация"
+        ],
+        [
+          58.5,
+          "Оптимистичный сценарий аренды"
+        ]
+      ],
+      "gitBlob": "0c0c7672772b2b7d9a919afbe6104f617630127b"
+    },
+    {
+      "path": "media/editor/investment-resale-cad1d6e6.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "S83.1",
+          "recordKey": "[\"eko-bunino\",\"S83.1\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]",
+          "target": "hero",
+          "title": "Сколько может стоить квартира через три года?",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "S83.1",
+          "recordKey": "[\"eko-bunino\",\"S83.1\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]",
+          "target": "hero",
+          "title": "Сколько может стоить квартира через три года?",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Рост стоимости: пример"
+        ],
+        [
+          2.2,
+          "Исторические цены предложения"
+        ],
+        [
+          10,
+          "Где строят «Сосенки»"
+        ],
+        [
+          16,
+          "Строительство станции"
+        ],
+        [
+          21,
+          "Метро и планы района"
+        ],
+        [
+          33.5,
+          "Оптимистичный сценарий цены"
+        ]
+      ],
+      "gitBlob": "fa99ba15170ba5e5d18b2def1e102e8bc0184517"
+    },
+    {
+      "path": "media/editor/review-brand-r03-s71-1-05e0e490.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "S71.1",
+          "recordKey": "[\"eko-bunino\",\"S71.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]",
+          "target": "hero",
+          "title": "",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "S71.1",
+          "recordKey": "[\"eko-bunino\",\"S71.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]",
+          "target": "hero",
+          "title": "",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Тишина в деталях"
+        ],
+        [
+          3.8,
+          "Стена, пол и примыкания"
+        ],
+        [
+          6.4,
+          "Воздушный шум"
+        ],
+        [
+          11.4,
+          "Звукоизоляция"
+        ],
+        [
+          15.8,
+          "Ударный шум"
+        ],
+        [
+          19,
+          "Передача через стык"
+        ],
+        [
+          22.2,
+          "Решения в комплексе"
+        ],
+        [
+          25.88,
+          "Что уточнить по квартире"
+        ]
+      ],
+      "gitBlob": "1ac0e86ad50a9ac4bde4465071b7058f67acce12"
+    },
+    {
+      "path": "media/editor/review-brand-r03-t02-2-b4fcb2fb.webm",
+      "records": [
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "T02.2",
+          "recordKey": "[\"eko-bunino\",\"T02.2\",\"brand\",\"\",0,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+          "target": "hero",
+          "title": "Больше маршрутов для привычных направлений",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Сплошная линия — действующая дорога"
+        ],
+        [
+          4.0,
+          "Пунктир показывает дороги в проекте. Сегодня едем по сплошной линии."
+        ],
+        [
+          10.0,
+          "На будущее смотрим связи с Южным Бутовом и Калужским шоссе."
+        ],
+        [
+          16.0,
+          "Проверим, какие направления доступны сейчас"
+        ],
+        [
+          20.0,
+          "Как читать схему"
+        ]
+      ],
+      "gitBlob": "4138aac3064c88be3032a098e2f097c7a97a43c3"
+    },
+    {
+      "path": "media/editor/route-t01-1-r02-88f44fb9.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "T01.1",
+          "recordKey": "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]",
+          "target": "hero",
+          "title": "Удобные маршруты начинаются у дома",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Когда мы в последний раз были в том саду?"
+        ],
+        [
+          3.24,
+          "Вера, у тебя сегодня есть час на прогулку?"
+        ],
+        [
+          6.12,
+          "Остановки у дома"
+        ],
+        [
+          10.12,
+          "Автобусы 971 и 917"
+        ],
+        [
+          14.12,
+          "Пеший маршрут и ориентиры"
+        ],
+        [
+          20.12,
+          "Снимок взял. Теперь решим, где встретимся."
+        ]
+      ],
+      "gitBlob": "84b9046b7fb7687e0b2b6cef408ddb20f0745516"
+    },
+    {
+      "path": "media/editor/route-t01-2-current-1ce5b142.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "T01.2",
+          "recordKey": "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+          "target": "hero",
+          "title": "От дома к метро и любимым местам",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Выбрать место до поезда"
+        ],
+        [
+          3.6,
+          "Три часа на встречу"
+        ],
+        [
+          6.6,
+          "Город · ВДНХ, учеба, работа и встречи"
+        ],
+        [
+          10.6,
+          "Стадионы и прогулка у Воробьевых гор"
+        ],
+        [
+          15.6,
+          "Аэропорты · участок в метро и пересадка"
+        ],
+        [
+          21.6,
+          "Ленинградский, Ярославский, Казанский и другие вокзалы"
+        ],
+        [
+          25.6,
+          "Другие вокзалы Москвы"
+        ],
+        [
+          29.6,
+          "Популярные направления · выбираем сад"
+        ],
+        [
+          36.6,
+          "Пешая часть считается отдельно"
+        ],
+        [
+          41.08,
+          "Встреча в саду"
+        ],
+        [
+          43.88,
+          "Тот же ракурс"
+        ],
+        [
+          47.08,
+          "Две фотографии"
+        ],
+        [
+          49.88,
+          "Следующая прогулка · после продления"
+        ],
+        [
+          56.88,
+          "Вера, встань у деревянной сцены."
+        ],
+        [
+          60.0,
+          "А второй снимок сделаем у воды."
+        ],
+        [
+          63.68,
+          "Мысль героя"
+        ],
+        [
+          67.28,
+          "Все 26 направлений по времени"
+        ]
+      ],
+      "gitBlob": "9e58827a4587e458a3174985f4754bb27e33e9f1"
+    },
+    {
+      "path": "media/editor/route-t01-3-current-ab24aff1.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "T01.3",
+          "recordKey": "[\"eko-bunino\",\"T01.3\",\"brand\",\"\",0,\"media/routes-future-metro.webp\"]",
+          "target": "hero",
+          "title": "Впереди — новые маршруты",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Вера - На чай после работы? Я же на другом конце БКЛ."
+        ],
+        [
+          3.28,
+          "Илья · сегодня - Доезжай до «Новомосковской». Я тебя там встречу."
+        ],
+        [
+          8.28,
+          "После открытия «Сосенок» - Поезд пойдет дальше. Можно будет выйти на одну станцию позже."
+        ],
+        [
+          14.28,
+          "Вера · с Большой кольцевой - Значит, на «Новаторской» пересяду и доеду прямо до «Сосенок»?"
+        ],
+        [
+          18.28,
+          "Илья · с Московского центрального кольца - Да. А когда поедешь с МЦК, сможешь пересесть на «ЗИЛе»."
+        ],
+        [
+          22.28,
+          "Ориентиры на схеме - 17 и 29 минут - от действующей «Новомосковской»."
+        ],
+        [
+          25.28,
+          "Прогноз города · до БКЛ"
+        ],
+        [
+          32.48,
+          "В другую сторону · Троицк"
+        ],
+        [
+          39.88,
+          "В следующий раз встретимся здесь?"
+        ],
+        [
+          43.4,
+          "Прогуляемся от реки до сцены."
+        ],
+        [
+          46.52,
+          "Вера - Тогда присылай адрес. В следующий раз чай у тебя!"
+        ]
+      ],
+      "gitBlob": "7e70a30f7b874f75d124c8fe7bd5d14af48e62c6"
+    },
+    {
+      "path": "media/editor/route-t02-1-r02-40438b3c.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "T02.1",
+          "recordKey": "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+          "target": "hero",
+          "title": "Свобода выбирать свой путь",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Пап, а в музее она правда вот такая маленькая?"
+        ],
+        [
+          3.2,
+          "Возьми альбом. Сравним."
+        ],
+        [
+          5.88,
+          "Выезд из квартала"
+        ],
+        [
+          9.88,
+          "Сегодняшняя поездка"
+        ],
+        [
+          14.88,
+          "Перспектива"
+        ],
+        [
+          18.88,
+          "Дальше до галереи - пешком."
+        ],
+        [
+          21.44,
+          "Пап. Она же во всю стену!"
+        ]
+      ],
+      "gitBlob": "f0649bd509e7486c36f4b04cd54708b74b54afed"
+    },
+    {
+      "path": "media/editor/route-t02-2-current-1537d33d.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "T02.2",
+          "recordKey": "[\"eko-bunino\",\"T02.2\",\"brand\",\"\",0,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+          "target": "hero",
+          "title": "Больше маршрутов для привычных направлений",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Пап, а по синей линии к бабушке быстрее?"
+        ],
+        [
+          4.0,
+          "Пунктир показывает дороги в проекте. Сегодня едем по сплошной линии."
+        ],
+        [
+          10.0,
+          "На будущее смотрим связи с Южным Бутовом и Калужским шоссе."
+        ],
+        [
+          16.0,
+          "Тогда карандашом. Дорисую, когда откроют."
+        ],
+        [
+          20.0,
+          "Как читать схему"
+        ]
+      ],
+      "gitBlob": "ecc02924e95e56be6ae4f35071896d4698d0f9f1"
+    },
+    {
+      "path": "media/editor/route-t02-3-current-133f2d21.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "T02.3",
+          "recordKey": "[\"eko-bunino\",\"T02.3\",\"brand\",\"\",0,\"media/routes-city.webp\"]",
+          "target": "hero",
+          "title": "Жить у леса, встречаться в центре",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Смотри, какой фонтан! Хочу дорисовать его с натуры."
+        ],
+        [
+          4.0,
+          "Пап, а если встретить бабушку у фонтана в ГУМе?"
+        ],
+        [
+          9.0,
+          "Хорошая идея. Посмотрим дорогу к тому часу, когда она приедет."
+        ],
+        [
+          13.0,
+          "А в альбоме уже есть место для целого разворота!"
+        ],
+        [
+          17.0,
+          "На машине из квартала"
+        ]
+      ],
+      "gitBlob": "425a966f47d350242e99491708847200ed07dc60"
+    },
+    {
+      "path": "media/editor/route-t02-4-current-c80aca59.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "T02.4",
+          "recordKey": "[\"eko-bunino\",\"T02.4\",\"brand\",\"\",0,\"media/brand/photo-d14cbcb0c8ef556a6d8a.webp\"]",
+          "target": "hero",
+          "title": "Выходные — повод выбрать новое направление",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Фонтан уже есть. А как нарисовать воду, если она все время движется?"
+        ],
+        [
+          4.0,
+          "Поедем к прудам в Южном Бутове. Там можно посидеть у воды."
+        ],
+        [
+          9.0,
+          "Если рисовать отражение, оно чуть-чуть другое каждую минуту!"
+        ],
+        [
+          13.0,
+          "Идея следующего рисунка · Троицк"
+        ],
+        [
+          20.2,
+          "Пап, смотри, как деревья отражаются в реке!"
+        ],
+        [
+          23.88,
+          "А после рисунка - на качели?"
+        ],
+        [
+          27.2,
+          "Покажу бабушке, как в воде поместилось целое дерево."
+        ],
+        [
+          31.2,
+          "Выходной на машине"
+        ]
+      ],
+      "gitBlob": "97feca35dcca158a594d7c2946608fb443ad5b57"
+    },
+    {
+      "path": "media/editor/route-t02-5-current-b588bbce.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "T02.5",
+          "recordKey": "[\"eko-bunino\",\"T02.5\",\"brand\",\"\",0,\"media/brand/photo-9ad1267ecd18a400ac2b.webp\"]",
+          "target": "hero",
+          "title": "Парковка без лишних кругов",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Пап, листок! Он выпал, когда я доставала альбом."
+        ],
+        [
+          4.0,
+          "Поставили машину на свободное место. Теперь можно собрать вещи."
+        ],
+        [
+          9.0,
+          "Держи рисунок, а сумки возьму я."
+        ],
+        [
+          13.0,
+          "Дома вклею его рядом с фонтаном."
+        ],
+        [
+          17.0,
+          "Парковка у выбранного дома"
+        ]
+      ],
+      "gitBlob": "856e9bfa049461eca02c72b7ff9f0076c0e027d6"
+    },
+    {
+      "path": "media/editor/route-t02-6-current-1fd577f7.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "T02.6",
+          "recordKey": "[\"eko-bunino\",\"T02.6\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+          "target": "hero",
+          "title": "Когда удобнее оставить машину и поехать на метро",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "Другой способ попасть в галерею"
+        ],
+        [
+          3.0,
+          "В город · Третьяковская галерея"
+        ],
+        [
+          7.0,
+          "Парки и стадионы"
+        ],
+        [
+          12.0,
+          "Аэропорты · где заканчивается расчет"
+        ],
+        [
+          18.0,
+          "К родным · вокзалы"
+        ],
+        [
+          22.0,
+          "Другие вокзалы · Павелецкий"
+        ],
+        [
+          26.0,
+          "Выбрать свой маршрут"
+        ],
+        [
+          33.0,
+          "Сравнить полные маршруты"
+        ],
+        [
+          37.0,
+          "Следующая семейная поездка"
+        ],
+        [
+          40.52,
+          "Две стороны будущей линии"
+        ],
+        [
+          47.52,
+          "Сначала прокатимся с горки…"
+        ],
+        [
+          50.72,
+          "…а потом возьмем альбом и спустимся к воде."
+        ],
+        [
+          54.16,
+          "Мысль героя"
+        ],
+        [
+          57.76,
+          "Все 26 направлений по времени"
+        ]
+      ],
+      "gitBlob": "98cf0f7b177bf184bf3f685210f211c8e2ffb2fb"
+    },
+    {
+      "path": "media/editor/route-u05-current-64d6b92d.webm",
+      "records": [
+        {
+          "story": "evgenii-archive",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",3,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",1,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        },
+        {
+          "story": "evgenii-archive",
+          "scene": "U05",
+          "recordKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",2,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+          "target": "hero",
+          "title": "Дорога в будни",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0.0,
+          "У Ильи - старый снимок. У папы с дочкой - альбом."
+        ],
+        [
+          3.0,
+          "Квартал"
+        ],
+        [
+          6.0,
+          "Выезд в город"
+        ],
+        [
+          10.0,
+          "Действующие маршруты"
+        ],
+        [
+          14.0,
+          "После продления · два направления"
+        ],
+        [
+          20.6,
+          "Пройти по деревянной набережной"
+        ],
+        [
+          23.72,
+          "А потом задержаться у горок"
+        ],
+        [
+          26.84,
+          "Прогуляться в саду или увидеть картину вживую?"
+        ]
+      ],
+      "gitBlob": "5a9bd3ba631309aa7b847be0a35b1d1764ec4c61"
+    },
+    {
+      "path": "media/editor/selection-summary-7d146123.webm",
+      "records": [
+        {
+          "story": "current-agreed",
+          "scene": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+          "recordKey": "$slide:C-1457d240-17db-4c24-9f62-4adbb125f71e",
+          "target": "hero",
+          "title": "От привычек — к выбору квартиры",
+          "authoredChapters": null
+        },
+        {
+          "story": "current-agreed",
+          "scene": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+          "recordKey": "[\"eko-bunino\",\"C-1457d240-17db-4c24-9f62-4adbb125f71e\",\"brand\",\"\",0,\"media/editor/selection-summary-7d146123.webm\"]",
+          "target": "hero",
+          "title": "От привычек — к выбору квартиры",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+          "recordKey": "$slide:C-1457d240-17db-4c24-9f62-4adbb125f71e",
+          "target": "hero",
+          "title": "От привычек — к выбору квартиры",
+          "authoredChapters": null
+        },
+        {
+          "story": "previous-main-clean-r05",
+          "scene": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+          "recordKey": "[\"eko-bunino\",\"C-1457d240-17db-4c24-9f62-4adbb125f71e\",\"brand\",\"\",0,\"media/editor/selection-summary-7d146123.webm\"]",
+          "target": "hero",
+          "title": "От привычек — к выбору квартиры",
+          "authoredChapters": null
+        }
+      ],
+      "chapters": [
+        [
+          0,
+          "Сначала — дом и ваши маршруты"
+        ],
+        [
+          5,
+          "Планировка под ваш обычный день"
+        ],
+        [
+          10,
+          "Мебель, проходы и хранение"
+        ],
+        [
+          15,
+          "Бюджет и срок переезда"
+        ],
+        [
+          20,
+          "Оставим два варианта для сравнения"
+        ],
+        [
+          25,
+          "От выбора — к следующему шагу"
+        ]
+      ],
+      "gitBlob": "f3b8ddcad9d2ed378b8852f951c19cbc8cb417b8"
+    }
+  ],
+  "limits": [
+    "References are published Git masters, not a claim that external studio source layers were imported.",
+    "Current agreed content is Friday plus 7–9. Clean r05 and illustrated Evgenii are historical alternatives.",
+    "Read original authored JSON for manager text, arrow positions, questions and graph; catalog is only an index."
+  ]
+}

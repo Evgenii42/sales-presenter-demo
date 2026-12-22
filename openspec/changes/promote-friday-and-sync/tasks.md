@@ -4,5 +4,5 @@
 - [x] Complete first Gemma review and disposition.
 - [x] Prepare archive and synchronized commits with exact path and ancestry guards.
 - [x] Validate data, future merges and actual local manager/client rendering.
-- [ ] Publish all requested refs atomically without force.
-- [ ] Verify actual deployed main, editors and archive, then provide links.
+- [x] Publish all requested refs atomically without force.
+- [x] Verify actual deployed main, editors and archive, then provide links.

@@ -1,0 +1,129 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "30fps source is converted to exact25fps frame intervals",
+      "ok": true
+    },
+    {
+      "name": "Both encoded chapter names and frame-derived times survive",
+      "ok": true
+    },
+    {
+      "name": "Existing audible source is retained",
+      "ok": true
+    },
+    {
+      "name": "Still receives silence rather than repeated source audio",
+      "ok": true
+    },
+    {
+      "name": "White contain border replaces cropping",
+      "ok": true
+    },
+    {
+      "name": "Both extreme source corners remain visible",
+      "ok": true
+    },
+    {
+      "name": "overwrite-existing",
+      "ok": true
+    },
+    {
+      "name": "outside-outputs",
+      "ok": true
+    },
+    {
+      "name": "modified-input",
+      "ok": true
+    },
+    {
+      "name": "unrequested-audio-loss",
+      "ok": true
+    },
+    {
+      "name": "outside-source",
+      "ok": true
+    }
+  ],
+  "fixtureDirectory": "outputs/local-video/acceptance-94f1c940",
+  "delivery": {
+    "schemaVersion": 1,
+    "output": "outputs/local-video/acceptance-94f1c940/mixed.webm",
+    "sha256": "c2d9db354bde5a4eff4022b541e687756a2faf118fc6a8314e8a9127bdf0afc5",
+    "bytes": 12738,
+    "frames": 18,
+    "fullDecodedFrames": 18,
+    "fps": 25,
+    "width": 1920,
+    "height": 1080,
+    "audioPolicy": "preserve",
+    "codec": "vp9",
+    "chapters": [
+      [
+        0.0,
+        "Звук; #1 = проверка"
+      ],
+      [
+        0.32,
+        "Кадр целиком"
+      ]
+    ],
+    "edl": [
+      {
+        "source": "outputs/local-video/acceptance-94f1c940/tone.webm",
+        "sha256": "21ac5d1340c89f65e83aa5f3b909e12dd59bf9618efe077ef57be93a90e2ff6d",
+        "gitBlob": "25a56bee0b656dec848a1e06f03af0aa06c3f15b",
+        "inFrame": 0,
+        "outFrame": 10,
+        "sourceFps": "30",
+        "startFrame": 0,
+        "endFrame": 8,
+        "title": "Звук; #1 = проверка",
+        "still": false,
+        "sourceHasAudio": true
+      },
+      {
+        "source": "outputs/local-video/acceptance-94f1c940/corners.png",
+        "sha256": "f2e544ab9187afe2c531e29d09a32be1e28fda2db9c5e243858b65f9ba042c92",
+        "gitBlob": "19ad022b947e16d0cfee91343eb05ef11ec0f63e",
+        "inFrame": 0,
+        "outFrame": 10,
+        "sourceFps": "25",
+        "startFrame": 8,
+        "endFrame": 18,
+        "title": "Кадр целиком",
+        "still": true,
+        "sourceHasAudio": false
+      }
+    ],
+    "samples": [
+      {
+        "frame": 0,
+        "file": "00-head.jpg"
+      },
+      {
+        "frame": 4,
+        "file": "00-mid.jpg"
+      },
+      {
+        "frame": 7,
+        "file": "00-tail.jpg"
+      },
+      {
+        "frame": 8,
+        "file": "01-head.jpg"
+      },
+      {
+        "frame": 13,
+        "file": "01-mid.jpg"
+      },
+      {
+        "frame": 17,
+        "file": "01-tail.jpg"
+      }
+    ],
+    "limits": "Montage from existing Git media. No reconstruction of original image/layer/actor production is claimed."
+  },
+  "limits": "Technical montage validation; no client/artistic approval or publication is implied."
+}

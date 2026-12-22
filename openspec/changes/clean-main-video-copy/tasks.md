@@ -4,5 +4,5 @@
 - [x] Render immutable derivatives; retain factual qualifications and technical animation.
 - [x] Inspect actual decoded boundary sheets and exact frame/chapter metadata.
 - [x] Complete first Gemma disposition and both-window chapter/autoplay checks.
-- [ ] Publish guarded current-main release while preserving Friday and authors.
-- [ ] Verify actual public assets, navigation, chapters and automatic playback.
+- [x] Publish guarded current-main and explicit Friday duplicate cuts while preserving all other authors.
+- [x] Verify actual public assets, navigation, chapters and automatic playback.
