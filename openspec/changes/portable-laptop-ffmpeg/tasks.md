@@ -5,5 +5,5 @@
 - [x] Complete first Gemma review and disposition.
 - [x] Verify actual Git-input montage, mixed audio/still behavior and negative guards.
 - [x] Save current release receipts, laptop guide and new-chat prompt.
-- [ ] Validate specs, inspect the exact handoff diff and publish a dedicated branch.
-- [ ] Verify remote branch and unchanged main/author refs; provide Git links and prompt.
+- [x] Validate specs, inspect the exact handoff diff and publish a dedicated branch.
+- [x] Verify remote branch and unchanged main/author refs; provide Git links and prompt.
