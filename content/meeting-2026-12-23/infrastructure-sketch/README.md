@@ -1,0 +1,3 @@
+# Infrastructure movie revision
+
+Nikita only. Six restrained white contour overlays plus two photo-led health stories. See release.json for immutable hashes/durations, plans.json and renderer.js for composition, sources.json for photograph provenance. Gorzdrav exterior/interior are the same example branch at Skandinavsky7, not the local branch on Kuprina. The accepted dog films are the visual reference. User-supplied project photos and archived official clinic photos remain separate from this source. Originals and rejected drafts are retained privately in video studio19. Current page: /video-review/nikita/.

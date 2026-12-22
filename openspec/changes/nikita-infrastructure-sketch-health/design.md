@@ -1,0 +1,7 @@
+# Design
+
+Six existing films keep their actual scene order, photographs and baked text; an alpha overlay adds selected white children, book, play trail, birds, cup steam or bag. Explicit25fps conversion preserves duration within one frame and avoids the rejected30fps shortening. Only limited contour moments appear, with no new slogans or arbitrary factual arrows.
+
+The pharmacy story is24s: real Gorzdrav exterior, actual interior aisle, counter detail/package, and return to Eko Bunino. Exterior/interior are one branch: Skandinavsky7, in366blog's17Feb2023 post. Every such photo explicitly says it is another branch, not Kuprina. Kuprina34/2 is a separately verified official address. Source-coordinate footsteps follow clear pavement/aisle; the package sits at the real counter. The separate blue drawn-counter concept and large body silhouettes were rejected after the user's correction. Reference S64.1/2/3 was actually inspected: photo scenes plus short white object/heart/paw contours.
+
+Clinic18s uses full official exterior and reception photographs, with a calendar and short floor footsteps. Attachment/booking are checked separately; no service speed, medical outcome or walking-time promise. Eight existing stage5 records change only media, chapters and health manager copy. All scene keys and every graph are preserved. Assets deploy and pass full HTTPS hashes before the author ref advances. Review page archives the old8 entries under their original hashes; current40 entries remain, with12 previous versions including the earlier block9 revision.
