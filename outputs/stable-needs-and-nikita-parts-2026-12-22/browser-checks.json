@@ -1,0 +1,209 @@
+{
+  "checks": [
+    {
+      "name": "U05 answer 0 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U05 answer 0 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U05 answer 1 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U05 answer 1 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U07 answer 0 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U07 answer 0 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U07 answer 1 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U07 answer 1 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "Full-download opening waits before automatic playback",
+      "ok": true
+    },
+    {
+      "name": "Opening starts two seconds after full download",
+      "ok": true
+    },
+    {
+      "name": "B06 answer 0 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "B06 answer 0 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "B06 answer 1 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "B06 answer 1 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U15 answer 0 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U15 answer 0 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U15 answer 1 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U15 answer 1 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U01 answer 0 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U01 answer 0 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U01 answer 1 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "U01 answer 1 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "C-22011da3-ab2e-403f-b854-d548a013ab38 answer 0 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "C-22011da3-ab2e-403f-b854-d548a013ab38 answer 0 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "C-22011da3-ab2e-403f-b854-d548a013ab38 answer 1 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "C-22011da3-ab2e-403f-b854-d548a013ab38 answer 1 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "C-183f44b0-a1ad-4bcd-b049-608e721403da answer 0 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "C-183f44b0-a1ad-4bcd-b049-608e721403da answer 0 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "C-183f44b0-a1ad-4bcd-b049-608e721403da answer 1 preserves manager visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "C-183f44b0-a1ad-4bcd-b049-608e721403da answer 1 preserves client visual and DOM",
+      "ok": true
+    },
+    {
+      "name": "Opening does not loop",
+      "ok": true
+    },
+    {
+      "name": "Answer changes keep the same running video and clock",
+      "ok": true
+    },
+    {
+      "name": "Two chosen needs persist",
+      "ok": true
+    },
+    {
+      "name": "Graph need selection preserves both windows and running media",
+      "ok": true
+    },
+    {
+      "name": "Needs dialog keeps the opening and video",
+      "ok": true
+    },
+    {
+      "name": "Opening stops on its final frame",
+      "ok": true
+    },
+    {
+      "name": "S61.1 is a separate contained nonlooping clip",
+      "ok": true
+    },
+    {
+      "name": "S61.2 is a separate contained nonlooping clip",
+      "ok": true
+    },
+    {
+      "name": "S61.3 is a separate contained nonlooping clip",
+      "ok": true
+    },
+    {
+      "name": "S61.4 is a separate contained nonlooping clip",
+      "ok": true
+    },
+    {
+      "name": "S61.5 is a separate contained nonlooping clip",
+      "ok": true
+    },
+    {
+      "name": "S61.6 is a separate contained nonlooping clip",
+      "ok": true
+    },
+    {
+      "name": "S65.1 is a separate contained nonlooping clip",
+      "ok": true
+    },
+    {
+      "name": "S65.2 is a separate contained nonlooping clip",
+      "ok": true
+    },
+    {
+      "name": "Children, quiet and one common continuation follow the saved route",
+      "ok": true
+    },
+    {
+      "name": "Client has no media controls",
+      "ok": true
+    },
+    {
+      "name": "Back returns to the preceding episode",
+      "ok": true
+    },
+    {
+      "name": "Selections survive the full story",
+      "ok": true
+    },
+    {
+      "name": "Explicit editor preview retains the answer-specific frame",
+      "ok": true
+    },
+    {
+      "name": "Leaving the editor restores the common presentation frame",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

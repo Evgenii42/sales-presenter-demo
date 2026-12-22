@@ -1,0 +1,11 @@
+{
+  "checks": [
+    {
+      "name": "U05 answer 0 preserves manager visual and DOM",
+      "ok": false
+    }
+  ],
+  "errors": [
+    "AssertionError [ERR_ASSERTION]: U05 answer 0 preserves manager visual and DOM\n    at check (/workspace/scratch/9e638df50ec2/repo/tests/stable-needs-and-nikita-parts.cjs:6:53)\n    at /workspace/scratch/9e638df50ec2/repo/tests/stable-needs-and-nikita-parts.cjs:38:200"
+  ]
+}
