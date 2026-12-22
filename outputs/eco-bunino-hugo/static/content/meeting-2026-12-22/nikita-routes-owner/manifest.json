@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "workspace": "nikitas",
+  "sourceArchiveSha256": "63117f7feb7bf6b3ca724b5475c93d8eb87ca93a030b53ae0b88ed1f33d5ab8c",
+  "movies": [
+    {
+      "scene": "T02.2",
+      "src": "media/editor/nikita-routes-owner-auto-e8aff57a54d6.webm",
+      "sha256": "e8aff57a54d6a1f2d3ea4b99f8c88db085054e96b0d3fbfce435a4ef3c89163d",
+      "bytes": 10132215,
+      "frames": 715,
+      "fps": 25,
+      "width": 1280,
+      "height": 622,
+      "hasAudio": false,
+      "originalName": "На машине — версия 2.webm",
+      "chapters": [
+        [
+          0,
+          "В Москву и во Внуково"
+        ],
+        [
+          5.52,
+          "Велосипеды и пруды"
+        ],
+        [
+          9.92,
+          "Парковка у дома"
+        ],
+        [
+          13.92,
+          "В центр на метро"
+        ],
+        [
+          18.96,
+          "Школа и сад пешком"
+        ],
+        [
+          23.68,
+          "По пути к подъезду"
+        ]
+      ]
+    },
+    {
+      "scene": "T01.2",
+      "src": "media/editor/nikita-routes-owner-metro-225bf07b81e6.webm",
+      "sha256": "225bf07b81e62c0b7ca06576180bd89ee2bf71c80d88ae860920ee69218456e7",
+      "bytes": 7836802,
+      "frames": 1083,
+      "fps": 25,
+      "width": 1280,
+      "height": 622,
+      "hasAudio": false,
+      "originalName": "Метро — МГУ и площадь трех вокзалов.webm",
+      "chapters": [
+        [
+          0,
+          "Путь до метро"
+        ],
+        [
+          3.8,
+          "Две линии"
+        ],
+        [
+          7.44,
+          "МГУ"
+        ],
+        [
+          11.28,
+          "Центр Москвы"
+        ],
+        [
+          15.88,
+          "Три вокзала"
+        ],
+        [
+          20.2,
+          "Строящиеся Сосенки"
+        ],
+        [
+          23.32,
+          "Схема Троицкой линии"
+        ],
+        [
+          29.88,
+          "После открытия участка"
+        ],
+        [
+          35.08,
+          "Школа и сад пешком"
+        ],
+        [
+          39.04,
+          "По пути домой"
+        ]
+      ]
+    }
+  ],
+  "screens": {
+    "U05": "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+    "T02.1": "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+    "T02.2": "[\"eko-bunino\",\"T02.2\",\"brand\",\"\",0,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+    "T01.1": "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]",
+    "T01.2": "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]"
+  },
+  "retainedMaps": [
+    "T01.1",
+    "T02.1"
+  ],
+  "skippedOldScreens": [
+    "T01.3",
+    "T02.3",
+    "T02.4",
+    "T02.5",
+    "T02.6",
+    "U06",
+    "C-22011da3-ab2e-403f-b854-d548a013ab38",
+    "C-183f44b0-a1ad-4bcd-b049-608e721403da"
+  ],
+  "routeLinks": [
+    "U05|T01.1|answer1",
+    "U05|T02.1|answer2",
+    "T01.1|T01.2|any",
+    "T01.2|U07|any",
+    "T02.1|T02.2|any",
+    "T02.2|U07|any"
+  ]
+}

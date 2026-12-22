@@ -791,7 +791,7 @@
     },
     remove:removeAuthoredNode
   };
-  if(isManager)PresenterEditorSession.acquire().then(()=>loadPublished()).catch(error=>{report(error.message);publicationReady=true;}).finally(()=>{if(!enabled)PresenterEditorSession.close();});else loadPublished();
+  if(isManager)PresenterEditorSession.acquire().then(()=>loadPublished()).catch(error=>{report(error.message);publicationReady=true;PresenterPublication.finish(false);}).finally(()=>{if(!enabled)PresenterEditorSession.close();});else loadPublished();
   reconcile();
   addEventListener('pagehide',()=>{if(isManager){readToken='';enabled=false;if(toolbar)toolbar.hidden=true;document.body.classList.remove('editor-on');PresenterEditorSession.close();}channel?.close();channel=undefined;channelSession=undefined;});
   addEventListener('pageshow',()=>{connectPreview();sendPreview();});

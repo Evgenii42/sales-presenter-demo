@@ -1,0 +1,5 @@
+- [x] Inventory archive and preserve original movie bytes/source copy.
+- [x] Prepare scoped five-screen update with maps and other blocks retained.
+- [ ] Verify routes, media, chapter seek, needs stability and both windows.
+- [ ] Publish guarded main hosting and Nikita author update.
+- [ ] Verify actual deployed/runtime media and provide the updated link.
