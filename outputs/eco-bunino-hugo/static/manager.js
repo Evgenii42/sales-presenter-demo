@@ -264,6 +264,11 @@ function startManager(session, send) {
   const get = (id) => byId(id).value;
   const multipleChoices=new Map(),graphChoices=new Map();let travelChoices=[];
   const selectedChoices=id=>multipleChoices.has(sceneKey(id))?multipleChoices.get(sceneKey(id)):inferredChoices(id);
+  function displayedAccent(id=currentScene){
+    // Answers plan future stories. Their separate frames are editor previews only.
+    if(!document.body.classList.contains('editor-on')&&(['P04','U15'].includes(id)||meetingChoiceGroups().some(group=>group.scene===id&&group.kind==='answers')))return 0;
+    return accents.get(sceneKey(id))||0;
+  }
   function inferredChoices(id){
     if(hasAuthoredScreenType(id)){
       const fields=activeAuthoringDoc.scenes?.[(publicStory.scenes[id]?.custom?'$slide:':'$screen:')+id]?.fields||{};
@@ -515,7 +520,7 @@ function startManager(session, send) {
     updateMeetingClosing();
     persistMeeting();
     const living = currentLiving;
-    const accent = living || isProjectOverview(currentScene) ? 0 : accents.get(sceneKey());
+    const accent = living || isProjectOverview(currentScene) ? 0 : displayedAccent();
     send({
       scene: currentScene, position: currentPosition(), point: currentPoint(),
       ...(edition() && { edition: edition() }),
@@ -622,8 +627,7 @@ function startManager(session, send) {
     if (!choices) return;
     byId("visual-controls").querySelector("legend").textContent = isTransportStory(id) ? "Способ поездки" : "Сегмент и потребность";
     const selected = accents.get(sceneKey(id)) || 0;
-    byId("visual-guide").textContent = id === "U05" ? "Как клиент обычно ездит в будни? Выбор сразу меняет историю."
-      : "Выберите, что важнее клиенту. История подстроится.";
+    byId("visual-guide").textContent = "Сохраните одну или несколько потребностей. Выбранные истории начнутся по кнопке «Далее».";
     if (id === "U05") showTravelCue();
     for (const [index, title] of [id === "U05" ? "Пока не уточнили" : "Общий сценарий", ...choices.map(({ control }) => control)].entries()) {
       const button = document.createElement("button");
@@ -632,7 +636,7 @@ function startManager(session, send) {
       button.setAttribute("aria-pressed", String(selectedChoices(id).includes(index)||index===0&&!selectedChoices(id).length));
       button.addEventListener("click", () => {
         if(routeGraph.handles(id)){toggleChoice(id,index);return;}
-        multipleChoices.set(sceneKey(id),index?[index]:[]);accents.set(sceneKey(id),index);syncChoiceNeeds();applyVisualAccent(index);showKnownNeeds();publish();
+        toggleChoice(id,index);
       });
       options.append(button);
     }
@@ -732,7 +736,7 @@ function startManager(session, send) {
     byId("intake-children").hidden = purpose !== "self" || (!intakeEditing && Boolean(intakeDraft.children));
     const accent = visualContexts.P04.findIndex((option) => topic ? option.topic === topic : option.purpose === artworkPurpose) + 1;
     accents.set("P04", accent);
-    applyVisualAccent(accent);
+    applyVisualAccent(displayedAccent());
     showIntakePreview();
     publish();
   }
@@ -1095,7 +1099,7 @@ function startManager(session, send) {
     if (transportStory && id === "U06"&&!hasAuthoredScreenType(id)) accents.set(sceneKey(), 0);
     if(publicStory.scenes[id]?.custom&&!visualContexts[id]?.[(accents.get(sceneKey())||0)-1])accents.set(sceneKey(),0);
     if (id === "U15" && !followingStory) accents.set("U15", { sale: 1, rent: 2 }[answers.future] || 0);
-    applyVisualAccent(accents.get(sceneKey()));
+    applyVisualAccent(displayedAccent());
     if (id === "U20") {
       const rooms = get("room-count");
       const price = byId("price-limit");
@@ -1517,7 +1521,7 @@ function startManager(session, send) {
     if (currentScene === "U15") {
       const index = { sale: 1, rent: 2 }[value] || 0;
       accents.set("U15", index);
-      applyVisualAccent(index);
+      applyVisualAccent(displayedAccent());
       showBranches(currentScene);
       publish();
     }
@@ -1805,7 +1809,11 @@ function startManager(session, send) {
         show(true);
       }
     },
-    refreshTitles(doc,ready=false){choiceNeedsReady=ready;showAuthoredNeeds(doc);showInfrastructureControls(currentScene);showFollowingControls(currentScene);showGraphTravelChoices(currentScene);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);},
+    refreshTitles(doc,ready=false){
+      choiceNeedsReady=ready;showAuthoredNeeds(doc);
+      if(!document.body.classList.contains('editor-on')&&currentAccent!==displayedAccent()){applyVisualAccent(displayedAccent());publish();}
+      showInfrastructureControls(currentScene);showFollowingControls(currentScene);showGraphTravelChoices(currentScene);if(routeGraph.visible()){routeGraph.render();return;}for(const button of byId('stage-outline').querySelectorAll('[data-stage-scene]'))button.textContent=slideTitle(button.dataset.stageScene,doc);
+    },
     selectChoice(index,preview=false){routeGraph.clearChoice(currentScene);if(!publicStory.scenes[currentScene]?.custom&&!hasAuthoredScreenType(currentScene))return;const valid=index===0||visualContexts[currentScene]?.[index-1];if(!valid)return;const def=activeAuthoringDoc.scenes?.[(publicStory.scenes[currentScene]?.custom?'$slide:':'$screen:')+currentScene]?.fields||{},travel=def['transport-'+index];if(['auto','mt','pd'].includes(travel))byId('lead-transport').value=travel;if(preview){multipleChoices.set(sceneKey(),index?[index]:[]);accents.set(sceneKey(),index);show(true);}else toggleChoice(currentScene,index);},
     stage(){return stageForScene(currentScene)?.number||1;},
     after(){const stage=stageForScene(currentScene)||storyStages[0];return stage.scenes.includes(currentScene)?currentScene:stage.scenes.at(-1)||'';},

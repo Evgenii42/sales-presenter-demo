@@ -1,0 +1,7 @@
+- [x] Verify remote heads and restore the handoff code without replacing other work.
+- [x] Separate meeting answers from the displayed frame and keep editor previews.
+- [x] Render and validate all 18 native-size WebM clips, including the opening.
+- [x] Restore Nikita's separate episode records without unrelated content changes.
+- [x] Verify manager/client frame stability, full-download autoplay, end-stop and ordered branches.
+- [x] Validate OpenSpec and run relevant existing tests; record full-suite limitations.
+- [ ] Publish with current-head checks and verify the actual delivered version.
