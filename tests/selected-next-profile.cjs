@@ -4,7 +4,7 @@ const fs=require('node:fs'),cp=require('node:child_process'),{chromium}=require(
  try{for(const workspace of ['final','nikitas','evgeniiz','evgeniiz-archive-2026-12-21']){
   const c=await browser.newContext(),p=await c.newPage(),requests=[];let phase='startup';
   await c.route('http://127.0.0.1:1419/media/**',async r=>r.fulfill({response:await r.fetch({url:r.request().url().replace('http://127.0.0.1:1419','https://evgenii42.github.io/sales-presenter-demo')})}));
-  if((process.env.PROFILE_TAG||'before').startsWith('before'))for(const file of ['editor.js','editor-images.js','manager.js','media-controls.js'])await c.route('**/'+file+'*',r=>r.fulfill({body:cp.execFileSync('git',['show','HEAD:outputs/eco-bunino-hugo/static/'+file]),contentType:'text/javascript'}));
+  if((process.env.PROFILE_TAG||'before').startsWith('before'))for(const file of ['editor.js','editor-images.js','manager.js','media-controls.js'])await c.route('**/'+file+'*',r=>r.fulfill({body:cp.execFileSync('git',['show','67e939601919fa967fcf92f16f64d363031d5354:outputs/eco-bunino-hugo/static/'+file]),contentType:'text/javascript'}));
   c.on('requestfinished',async r=>{if(/\/media\//.test(r.url()))try{requests.push({window:r.frame().page()===p?'manager':'client',phase,url:r.url(),type:r.resourceType(),bytes:(await r.sizes()).responseBodySize});}catch{}});
   await p.goto((process.env.PROTOTYPE_URL||'http://127.0.0.1:1419/')+'?demo=1&workspace='+workspace);
   await p.waitForSelector('#editor-entry:not([disabled])',{timeout:60000});
