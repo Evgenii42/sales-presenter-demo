@@ -6,7 +6,7 @@ try{const c=browser.contexts()[0],p=c.pages()[0],cdp=await browser.newBrowserCDP
  assert(await node.evaluate((v,t)=>v.isConnected&&v.currentTime>=t-.1,time));checks.push('Opening client preserves current manager player and time');
  const count=c.pages().length;await p.locator('#client-link').click();await p.waitForTimeout(500);assert.equal(c.pages().length,count);assert(!q.isClosed());checks.push('Repeated explicit click reuses existing client window');
  for(const id of ['U05','T01.1','T01.2']){await p.evaluate(id=>PresenterSlideController.open(id),id);await q.waitForSelector('#stage [data-scene="'+id+'"]');assert.equal(await p.title(),'Самолет — Управление презентацией');assert.equal(await q.title(),'Самолет — Экран для показа клиенту');}checks.push('Distinct role titles survive three navigation changes');
- assert((await p.locator('#client-link').getAttribute('href')).includes('v=0.49-background1'));checks.push('Usable client href pins current HTML version');
+ assert((await p.locator('#client-link').getAttribute('href')).includes('v=0.51-card-label1'));checks.push('Usable client href pins current HTML version');
  await q.evaluate(()=>document.dispatchEvent(new Event('resume')));await p.waitForTimeout(400);assert.equal(c.pages().length,count);checks.push('Background recovery creates no popup');passed=true;console.log(checks);
 }finally{await browser.contexts()[0]?.unrouteAll({behavior:'ignoreErrors'});await browser.close();native.kill();fs.writeFileSync('work/client-window.json',JSON.stringify({passed,checks},null,2));}
 })().catch(e=>{console.error(e);process.exitCode=1});

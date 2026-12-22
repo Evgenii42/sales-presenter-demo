@@ -57,6 +57,7 @@ summary{min-height:44px}
 .eco-story h2,.company-evidence h2{font-weight:500;letter-spacing:normal}
 .presentation-canvas .scene-label{letter-spacing:normal!important;text-transform:none!important;color:var(--samolet-black)}
 .presentation-canvas[data-scene=P01] .company-evidence article,.presentation-canvas[data-scene=P01] .company-evidence article:first-child{background:var(--samolet-surface);color:var(--samolet-black);border:0}
+.presentation-canvas[data-scene=P01] .company-evidence article .scene-label{color:var(--samolet-black)}
 .presentation-canvas[data-scene=P01] .company-evidence article:first-child .source-link,.company-evidence .source-link,.cue-sources a,.eco-story .source-link,.scene-links .source-link,.source-link{color:var(--samolet-black);font-weight:400;text-decoration:underline;text-underline-offset:3px}
 .eco-story .source-link{background:var(--samolet-surface)}
 .scene-frame{background:var(--samolet-surface);box-shadow:none}
