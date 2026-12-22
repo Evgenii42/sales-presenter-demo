@@ -10,4 +10,4 @@ First Gemma review was nonempty, finish_reason=stop. Its four points were addres
 
 Only the four definitions and four new frame records change in Nikita. Older frame records remain archived. Every graph and all other scene records are unchanged, including stage7/acoustics and final budget/needs summary. Hosting precedes author activation. Review page keeps40 current entries and archives the previous four under their original hash IDs; browser notes stay local and version-specific.
 
-Validation receipts are in the private work directory until final public evidence is recorded. Do not describe deployment as complete before live hashes and author/browser checks pass.
+Published and verified: hosting `f0b20db3fe900f90e65cc5bd8144b748d65dae8e`, Nikita `08e197a0864627c6956131495a45d8a296223f71`. Public47core+10integration+23review checks and8full asset hashes passed. Evidence: outputs/stage9-story-sketch-2026-12-23/REPORT.md.

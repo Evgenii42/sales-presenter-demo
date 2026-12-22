@@ -1,0 +1,194 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "Author graph validates",
+      "ok": true
+    },
+    {
+      "name": "Three finish choices available",
+      "ok": true
+    },
+    {
+      "name": "Selected route 1 has each common ending once",
+      "ok": true
+    },
+    {
+      "name": "Choice 1 retains manager image and heading",
+      "ok": true
+    },
+    {
+      "name": "Choice 1 retains client image and heading",
+      "ok": true
+    },
+    {
+      "name": "Selected route 2 has each common ending once",
+      "ok": true
+    },
+    {
+      "name": "Choice 2 retains manager image and heading",
+      "ok": true
+    },
+    {
+      "name": "Choice 2 retains client image and heading",
+      "ok": true
+    },
+    {
+      "name": "Selected route 3 has each common ending once",
+      "ok": true
+    },
+    {
+      "name": "Choice 3 retains manager image and heading",
+      "ok": true
+    },
+    {
+      "name": "Choice 3 retains client image and heading",
+      "ok": true
+    },
+    {
+      "name": "Selected route 4 has each common ending once",
+      "ok": true
+    },
+    {
+      "name": "Choice 4 retains manager image and heading",
+      "ok": true
+    },
+    {
+      "name": "Choice 4 retains client image and heading",
+      "ok": true
+    },
+    {
+      "name": "Selected route 5 has each common ending once",
+      "ok": true
+    },
+    {
+      "name": "Choice 5 retains manager image and heading",
+      "ok": true
+    },
+    {
+      "name": "Choice 5 retains client image and heading",
+      "ok": true
+    },
+    {
+      "name": "Selected route 6 has each common ending once",
+      "ok": true
+    },
+    {
+      "name": "Choice 6 retains manager image and heading",
+      "ok": true
+    },
+    {
+      "name": "Choice 6 retains client image and heading",
+      "ok": true
+    },
+    {
+      "name": "Selected route 7 has each common ending once",
+      "ok": true
+    },
+    {
+      "name": "Choice 7 retains manager image and heading",
+      "ok": true
+    },
+    {
+      "name": "Choice 7 retains client image and heading",
+      "ok": true
+    },
+    {
+      "name": "Comparing finish films does not set a purchase criterion",
+      "ok": true
+    },
+    {
+      "name": "01-finished-r03 manager autoplay/full-frame/no controls",
+      "ok": true
+    },
+    {
+      "name": "01-finished-r03 client autoplay/full-frame/no controls",
+      "ok": true
+    },
+    {
+      "name": "01-finished-r03 has exact chapters",
+      "ok": true
+    },
+    {
+      "name": "01-finished-r03 chapter seeks client",
+      "ok": true
+    },
+    {
+      "name": "02-prefinish-r02 manager autoplay/full-frame/no controls",
+      "ok": true
+    },
+    {
+      "name": "02-prefinish-r02 client autoplay/full-frame/no controls",
+      "ok": true
+    },
+    {
+      "name": "02-prefinish-r02 has exact chapters",
+      "ok": true
+    },
+    {
+      "name": "02-prefinish-r02 chapter seeks client",
+      "ok": true
+    },
+    {
+      "name": "03-without-finish-r02 manager autoplay/full-frame/no controls",
+      "ok": true
+    },
+    {
+      "name": "03-without-finish-r02 client autoplay/full-frame/no controls",
+      "ok": true
+    },
+    {
+      "name": "03-without-finish-r02 has exact chapters",
+      "ok": true
+    },
+    {
+      "name": "03-without-finish-r02 chapter seeks client",
+      "ok": true
+    },
+    {
+      "name": "04-layouts-r04 manager autoplay/full-frame/no controls",
+      "ok": true
+    },
+    {
+      "name": "04-layouts-r04 client autoplay/full-frame/no controls",
+      "ok": true
+    },
+    {
+      "name": "04-layouts-r04 has exact chapters",
+      "ok": true
+    },
+    {
+      "name": "04-layouts-r04 chapter seeks client",
+      "ok": true
+    },
+    {
+      "name": "Explicitly saved finish preference survives comparison",
+      "ok": true
+    },
+    {
+      "name": "Closing retains budget, family and rooms",
+      "ok": true
+    },
+    {
+      "name": "Private note and manager controls stay private",
+      "ok": true
+    },
+    {
+      "name": "Closing can still edit needs on manager",
+      "ok": true
+    },
+    {
+      "name": "Catalog retains project/budget/rooms",
+      "ok": true
+    },
+    {
+      "name": "Back/Next preserves single common finish",
+      "ok": true
+    },
+    {
+      "name": "Zero JavaScript errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
