@@ -1,0 +1,56 @@
+/* One selected successor, never a library scan. Completed blobs are leased to DOM nodes. */
+(()=>{
+ 'use strict';
+ const MAX_FILE=8*1024*1024,MAX_BYTES=16*1024*1024,entries=new Map(),leases=new Map(),failed=new Set();
+ let desired,job,timer,scope='',disposed=false;
+ const stats={requests:0,bytes:0,hits:0,errors:0,cancelled:0,peakBytes:0};
+ const retained=()=>[...entries.values()].reduce((n,e)=>n+e.size,0);
+ const allowed=()=>{const c=navigator.connection;return !c?.saveData&&!['slow-2g','2g','3g'].includes(c?.effectiveType)&&!disposed;};
+ const key=d=>JSON.stringify([d.workspace,d.ref,d.revision,d.path]);
+ function valid(d){return d&&typeof d.workspace==='string'&&typeof d.revision==='string'&&d.revision.length>0&&typeof d.ref==='string'&&/^(main|codex\/edit\/[a-z0-9-]+|[a-f0-9]{40})$/.test(d.ref)&&/^media\/(?:[A-Za-z0-9_-]+\/)*[A-Za-z0-9_.-]+\.(webm|webp|png|jpg|jpeg)$/i.test(d.path)&&!d.path.split('/').includes('..');}
+ function url(d){return /^media\/editor\//.test(d.path)&&d.ref!=='main'?'https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+d.ref+'/'+d.path:d.path+'?publication='+encodeURIComponent(d.workspace+':'+d.revision);}
+ function drop(k){const e=entries.get(k);if(!e||e.users)return;URL.revokeObjectURL(e.url);entries.delete(k);}
+ function sweep(){for(const[node,k]of leases)if(!node.isConnected){leases.delete(node);const e=entries.get(k);if(e)e.users--;}
+  for(const[k,e]of entries)if(!e.users&&k!==(desired&&key(desired)))drop(k);
+ }
+ function cancel(){clearTimeout(timer);timer=undefined;if(job){job.controller.abort();job=undefined;stats.cancelled++;}}
+ function plan(d){
+  d=valid(d)&&allowed()&&(d.ref==='main'||/^[a-f0-9]{40}$/i.test(d.ref))?d:undefined;
+  const nextScope=d?JSON.stringify([d.workspace,d.ref,d.revision]):scope;
+  if(d&&nextScope!==scope){scope=nextScope;cancel();desired=undefined;failed.clear();for(const k of entries.keys())drop(k);}
+  if((d&&key(d))===(desired&&key(desired))){sweep();return;}
+  cancel();desired=d;sweep();if(!d||entries.has(key(d))||failed.has(key(d)))return;
+  timer=setTimeout(()=>warm(d),250);
+ }
+ async function warm(d){
+  timer=undefined;sweep();if(!allowed()||desired!==d||entries.size>=2||retained()+MAX_FILE>MAX_BYTES)return;
+  const current={controller:new AbortController()};job=current;
+  try{
+   stats.requests++;
+   const response=await fetch(url(d),{cache:'force-cache',credentials:'omit',priority:'low',signal:current.controller.signal});
+   if(!response.ok||!response.body)throw Error('Prefetch HTTP '+response.status);
+   const type=response.headers.get('Content-Type')||'';if(type&&!/^(video\/|image\/|application\/octet-stream)/i.test(type)){await response.body.cancel();throw Error('Prefetch media type');}
+   if(Number(response.headers.get('Content-Length'))>MAX_FILE){await response.body.cancel();return;}
+   const reader=response.body.getReader(),chunks=[];let size=0;
+   try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;stats.bytes+=value.byteLength;if(size>MAX_FILE){await reader.cancel();return;}chunks.push(value);}}
+   finally{reader.releaseLock();}
+   if(job!==current||desired!==d||!size||!allowed())return;
+   const blob=new Blob(chunks,{type:response.headers.get('Content-Type')||(/\.webm$/i.test(d.path)?'video/webm':'image/webp')});
+   entries.set(key(d),{url:URL.createObjectURL(blob),size,users:0});stats.peakBytes=Math.max(stats.peakBytes,retained());
+  }catch(error){if(error.name!=='AbortError')stats.errors++;}
+  finally{if(job===current)job=undefined;}
+ }
+ function acquire(d,node){
+  if(!valid(d))return;const k=key(d),old=leases.get(node);
+  if(old===k)return entries.get(k)?.url;
+  if(old){const e=entries.get(old);if(e)e.users--;leases.delete(node);}
+  const e=entries.get(k);if(!e||failed.has(k))return;e.users++;leases.set(node,k);stats.hits++;
+  node.addEventListener?.('error',()=>{if(leases.get(node)!==k)return;leases.delete(node);e.users--;if(failed.size>=32)failed.delete(failed.values().next().value);failed.add(k);drop(k);if(node.getAttribute('src')===e.url)node.setAttribute('src',url(d));},{once:true});
+  return e.url;
+ }
+ function dispose(){disposed=true;cancel();desired=undefined;leases.clear();for(const e of entries.values())URL.revokeObjectURL(e.url);entries.clear();}
+ navigator.connection?.addEventListener('change',()=>{if(!allowed())plan();});
+ addEventListener('pagehide',dispose);
+ addEventListener('pageshow',()=>{disposed=false;});
+ window.PresenterSelectedNextMedia={plan,acquire,sweep,dispose,url,valid,snapshot:()=>({...stats,entries:entries.size,retainedBytes:retained(),inflight:!!job,desired:desired?.path,limits:{files:2,bytes:MAX_BYTES,fileBytes:MAX_FILE,concurrency:1}})};
+})();

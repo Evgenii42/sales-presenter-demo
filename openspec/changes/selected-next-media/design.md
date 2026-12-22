@@ -1,0 +1,11 @@
+# Design
+
+The existing manager navigation projection supplies the next target, including graph branches and merges. The editor resolves exactly one common brand record with a published hero. Ambiguous answer records and baseline-only media are skipped. Draft cache entries and modified draft images are excluded. The descriptor contains no answers and is sent only on the existing workspace/session channel; clients validate workspace, ref and revision and wait for their current media.
+
+The per-window cache retains at most two files and 16 MiB, one speculative request, 8 MiB per file. A 250 ms debounce collapses selection changes. Content-Length rejects known oversized files before reading; streaming enforces the limit for missing or incorrect lengths. A completed entry becomes a Blob URL with DOM leases. Detached nodes release leases on reconciliation; route changes evict unleased entries. Page hide revokes all URLs. Cache keys include workspace/ref/revision/path; author commit refs are preserved when supplied by existing publication loading. Mutable author branch fallback disables speculation. Static main URLs include workspace and publication revision to avoid cross-publication HTTP reuse. Failed consumed blobs are invalidated and restore the ordinary URL.
+
+Retained-byte limits exclude browser decoder/GPU allocations and HTTP cache; transient chunk-to-Blob construction can add up to 16 MiB while retaining another 8 MiB. No claim is made that JavaScript controls total browser memory. A cache miss or aborted in-flight prefetch follows the existing media path. Only completed blobs are consumed; a partially fetched file is never installed. Current-file downloads and player state are outside the speculative AbortController.
+
+Manager starts speculation after the existing full-download confirmation; client waits for a complete buffered range or an already warmed Blob. The existing 2000 ms delay starts when the new current file is confirmed ready, including a consumed Blob. The cache never plays media. Save-Data and slow-2g/2g/3g disable speculative requests; connection changes cancel speculation.
+
+Measurements distinguish public-network observations from controlled tests. API rate limiting/raw fallback, missing sparse-worktree media and historical test failures are recorded, not treated as passing checks.

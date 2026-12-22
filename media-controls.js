@@ -16,7 +16,7 @@
       try{
         if(!/^(data:|blob:)/.test(src)){const response=await fetch(src,{cache:'force-cache',credentials:'omit',signal:job.download.signal});if(!response.ok)throw Error('HTTP '+response.status);const bytes=await response.arrayBuffer();if(!bytes.byteLength||bytes.byteLength>20*1024*1024)throw Error('Invalid video size');}
         if(automatic!==job||job.manual||job.download.signal.aborted)return;
-        job.complete=true;job.readyAt=performance.now();job.video.dataset.autoReadyAt=String(job.readyAt);update();
+        job.complete=true;job.readyAt=performance.now();job.video.dataset.autoReadyAt=String(job.readyAt);job.video.dispatchEvent(new Event('presenter:full-media-ready'));update();
       }catch(error){if(error.name!=='AbortError'&&automatic===job){job.downloadError=true;update();}}
       finally{job.loading=false;}
     })();
