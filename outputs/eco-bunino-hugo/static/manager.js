@@ -250,7 +250,19 @@ function startManager(session, send) {
   chapterList.addEventListener("scroll",updateChapterScroll,options);
   const chapterObserver = new ResizeObserver(ensureActiveChapter);chapterObserver.observe(chapterList);
   events.signal.addEventListener("abort",()=>chapterObserver.disconnect(),{once:true});
-  byId("client-link").href = `client.html?v=${showRelease}&workspace=${PresenterWorkspace.id}#${session}`;
+  byId("client-link").href = `client.html?v=0.49-background1&workspace=${PresenterWorkspace.id}#${session}`;
+  let clientWindow;
+  byId('client-link').addEventListener('click',event=>{
+    if(event.button||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    const message=byId('client-window-status');
+    if(clientWindow&&!clientWindow.closed){event.preventDefault();clientWindow.focus();return;}
+    const opened=window.open('','samolet-client-'+PresenterWorkspace.id+'-'+session,'popup=yes,width=1100,height=760,resizable=yes,scrollbars=yes');
+    if(!opened){if(message){message.hidden=false;message.textContent='Отдельное окно заблокировано браузером. Разрешите всплывающие окна; ссылка откроется обычным способом.';}return;}
+    event.preventDefault();clientWindow=opened;
+    try{if(opened.location.href!==byId('client-link').href)opened.location.href=byId('client-link').href;}catch{opened.location=byId('client-link').href;}
+    if(message){message.hidden=true;message.textContent='';}
+    opened.focus();
+  },options);
   byId("workspace").hidden = false;
   byId("show-actions").hidden = false;
   byId("lead-topic").replaceChildren(new Option("Пока неизвестно или другое", ""),
@@ -1862,6 +1874,7 @@ function startLocalManager() {
   function connectionStatus() {
     for (const [id, seen] of viewers) if (Date.now() - seen > 5000) viewers.delete(id);
     byId("status").textContent = viewers.size ? "Клиентский экран подключён" : "Клиентский экран закрыт";
+    document.dispatchEvent(new Event('presenter:connection-status'));
   }
   channel.onmessage = ({ data }) => {
     if (typeof data?.viewer !== "string") return;

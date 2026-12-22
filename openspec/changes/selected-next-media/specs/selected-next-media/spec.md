@@ -12,7 +12,11 @@ The runtime SHALL fetch at most one uniquely resolved published successor from t
 - **THEN** speculative media requests do not start
 
 ### Requirement: Scoped ownership and fallback
-Cache entries SHALL be scoped by workspace, source ref, publication revision and path, and SHALL release unleased object URLs on eviction or page hide.
+Cache entries SHALL be scoped by workspace, source ref, publication revision and path, and SHALL release unleased object URLs on eviction or page hide. A non-persisted page hide SHALL release all entries; persisted BFCache suspension SHALL preserve connected player leases and stop speculation.
+
+#### Scenario: Browser retains the page in BFCache
+- **WHEN** pagehide is persisted and pageshow later restores the page
+- **THEN** the connected current player's Blob URL remains valid, speculative work stops while suspended, and the next route is recalculated on restoration
 
 #### Scenario: Completed successor is opened
 - **WHEN** explicit Next opens a cached target

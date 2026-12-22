@@ -249,10 +249,10 @@ function renderScene(id, project = demoProject, living = "", approximate = false
     U20: externalLink("https://samolet.ru/lp/how-to-buy/", "Как купить онлайн")
   }[id] || "";
   const clientMode = byId("client-mode");
+  document.title = manager?'Самолет — Управление презентацией':'Самолет — Экран для показа клиенту';
   if (clientMode) {
     clientMode.hidden = phase < 0;
     clientMode.textContent = phase < 0 ? "" : place.name;
-    document.title = phase < 0 ? "Самолёт" : `Самолёт · ${place.name}`;
   }
   const transportStory=isTransportStory(id, edition, project),infrastructureStory=isInfrastructureStory(id,edition,project)||isFollowingStory(id,edition,project);
   const sharedSlide=(id === "P01" || id === "P02" || scene.custom || isProjectOverview(id, edition, project) || transportStory || infrastructureStory) && edition === "brand";
@@ -422,8 +422,11 @@ function startLocalClient(channel) {
     };
   });
   const requestState = () => channel.postMessage({ type: "viewer-ready", viewer });
+  const resume=()=>{requestState();document.dispatchEvent(new Event('presenter:client-resume'));};
   addEventListener("pagehide", () => channel.postMessage({ type: "viewer-leave", viewer }));
-  addEventListener("pageshow", requestState);
+  addEventListener("pageshow", resume);
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')resume();});
+  document.addEventListener('resume',resume);
   requestState();
   setInterval(requestState, 1500);
 }

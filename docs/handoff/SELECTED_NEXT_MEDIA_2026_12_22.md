@@ -45,3 +45,5 @@ Local `gemma4-local-review` at existing localhost:8094 returned a nonempty HTTP 
 ## Release status and boundaries
 
 Review branch only. Main/Pages and all author refs, JSON, media, graphs, accepted snapshots and baselines are untouched. Do not copy this sparse worktree over the dirty root checkout. Coordinator should review/cherry-pick the commit with fresh main guards and explicit path allowlist. No general performance claim, total-memory guarantee, image-decode speedup or exhaustive user-device coverage is made.
+
+Later coordinated release: coordinator published main639693d and confirmed 19 real Pages checks for final/nikitas with zero errors (`work/prefetch-public-coordinator.json` in its workspace). EffectiveType=3g in a targeted live diagnostic correctly disabled speculation; the public smoke does not establish a cache-hit speedup. Current follow-up is [background client recovery](BACKGROUND_CLIENT_RECOVERY_2026_12_22.md), with corrected persisted/non-persisted pagehide specification.

@@ -26,6 +26,30 @@
   let draftGeneration=0;
   let publicationReady=false,publicationApplied=false;
   let nextMedia;
+  const clientId=crypto.randomUUID(),clientStatuses=new Map();
+  function reportClientStatus(){
+    if(isManager)return;connectPreview();
+    const video=stageEl.querySelector('video[data-editor-media-src]');
+    channel?.postMessage({type:'client-status',id:clientId,visibility:document.visibilityState,key:currentKey,media:video?PresenterMediaPlayback.state(stageEl,currentKey,video):null});
+  }
+  function renderClientStatus(){
+    if(!isManager)return;
+    const label=document.getElementById('client-playback-status');if(!label)return;
+    const current=PresenterMediaPlayback.state(stageEl,currentKey),now=Date.now();
+    const statuses=[...clientStatuses.values()].filter(item=>now-item.received<15000);
+    const set=text=>{if(label.textContent!==text)label.textContent=text;};
+    if(!statuses.length){set('Статус клиентского окна пока неизвестен');return;}
+    for(const s of statuses){const mismatch=current&&!current.paused&&s.key===currentKey&&s.media?.src===current.src&&s.media?.paused;s.mismatchSince=mismatch?(s.mismatchSince||now):0;}
+    const hidden=statuses.filter(s=>s.visibility==='hidden').length,updating=statuses.some(s=>s.key!==currentKey),paused=statuses.some(s=>s.mismatchSince&&now-s.mismatchSince>=1500),ended=stageEl.querySelector('video[data-editor-media-src]')?.ended;
+    set((statuses.length>1?'Клиентских окон: '+statuses.length+'. ':'Клиент: ')+(hidden===statuses.length?'окно скрыто':hidden?'часть окон скрыта':'окно видно')+(updating?'; обновляет слайд':paused?'; видео приостановлено при воспроизведении у менеджера':ended?'; ролик завершен':current?.paused?'; видео на паузе у менеджера':''));
+  }
+  function receiveClientStatus(data){
+    if(!/^[a-f0-9-]{36}$/i.test(data.id||'')||!['visible','hidden'].includes(data.visibility)||typeof data.key!=='string'||data.key.length>2000)return;
+    const m=data.media;if(m&&(!(typeof m.src==='string'&&m.src.length<=300)||typeof m.paused!=='boolean'||!Number.isFinite(m.time)||m.time<0||m.time>86400))return;
+    if(!clientStatuses.has(data.id)&&clientStatuses.size>=8)clientStatuses.delete(clientStatuses.keys().next().value);
+    const old=clientStatuses.get(data.id),mismatchSince=old?.key===data.key&&old?.media?.src===m?.src?old?.mismatchSince:0;
+    clientStatuses.set(data.id,{visibility:data.visibility,key:data.key,media:m?{src:m.src,paused:m.paused,time:m.time}:null,received:Date.now(),mismatchSince});renderClientStatus();
+  }
   function mediaDescriptor(path,ref=remotePreviewMediaRef||workspace.mediaRef||workspace.ref){return{workspace:workspace.id,ref,revision:String(mergedDoc().revision||''),path};}
   function refreshNextMedia(){
     const pool=window.PresenterSelectedNextMedia;if(!pool)return;
@@ -109,10 +133,10 @@
   }
   function connectPreview() {
     const id=sessionId();if(!id||channelSession===id||!window.BroadcastChannel)return;
-    channel?.close();channelSession=id;channel=new BroadcastChannel(`samolet-editor:${workspace.id}:${id}`);
+    channel?.close();clientStatuses.clear();channelSession=id;channel=new BroadcastChannel(`samolet-editor:${workspace.id}:${id}`);
     channel.onmessage=({data})=>{
-      if(isManager){if(data?.type==='editor-ready'||data?.type==='media-ready'&&data.key===currentKey)sendPreview();return;}
-      if(data?.type==='media-playback'){PresenterMediaPlayback.apply(stageEl,currentKey,data.state);return;}
+      if(isManager){if(data?.type==='client-status')receiveClientStatus(data);if(data?.type==='editor-ready'||data?.type==='media-ready'&&data.key===currentKey)sendPreview();return;}
+      if(data?.type==='media-playback'){PresenterMediaPlayback.apply(stageEl,currentKey,data.state);reportClientStatus();return;}
       if(data?.type==='selected-next-media'){const d=data.descriptor;nextMedia=d&&d.workspace===workspace.id&&d.ref===(remotePreviewMediaRef||workspace.mediaRef||workspace.ref)&&d.revision===String(mergedDoc().revision||'')?d:undefined;refreshNextMedia();return;}
       if(data?.type==='editor-preview'){
         try{
@@ -352,19 +376,24 @@
       }
       const routeReview=value.fields['route-review']==='v1';
       if(routeReview)for(const video of stageEl.querySelectorAll('video[data-editor-media-src]'))video.preload='auto';
-      PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,review:routeReview,request:()=>{connectPreview();channel?.postMessage({type:'media-ready',key:currentKey});},send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});}});
+      PresenterMediaPlayback.bind(stageEl,{manager:isManager,key:()=>currentKey,review:routeReview,request:()=>{connectPreview();channel?.postMessage({type:'media-ready',key:currentKey});},send:state=>{connectPreview();channel?.postMessage({type:'media-playback',state});renderClientStatus();}});
       document.dispatchEvent(new CustomEvent('presenter:media-policy',{detail:{key:currentKey,review:routeReview,delay:Number(value.fields['video-autostart-delay-ms'])||0,once:value.fields['video-autostart-once']==='meeting',editing:enabled,chapterOverrides:Object.fromEntries(Object.entries(value.fields).filter(([k])=>k.startsWith('media-chapters-')).map(([k,v])=>[k.slice(15),v]))}}));
       renderCaptions(value);applyCaptionPositions(value);renderObjects(value);applyOrders();PresenterLayers.captions(placementNodes,value);
       if(enabled&&selected?.field)fields.get(selected.field)?.node.classList.add('editor-selected');
       if(enabled&&selected?.caption)[...stageEl.querySelectorAll('[data-editor-caption]')].find(n=>n.dataset.editorCaption===selected.caption)?.classList.add('editor-selected');
       if(isManager){window.PresenterSlideController?.refreshTitles(doc,publicationApplied);window.PresenterMeetingUI?.refresh();renderManagerSupplement(value);const remove=toolbar?.querySelector('#editor-delete-slide');if(remove)remove.disabled=!window.PresenterSlideController?.canDelete();}
       refreshNextMedia();
+      if(isManager)renderClientStatus();else reportClientStatus();
     }finally{reconciling=false;}
   }
   function schedule(){if(queued||reconciling)return;queued=true;requestAnimationFrame(()=>{queued=false;reconcile();});}
   addEventListener('presenter:frame',()=>{if(isManager)schedule();else reconcile();});
   document.addEventListener('presenter:scene',reconcile);
   document.addEventListener('presenter:next-route',refreshNextMedia);
+  document.addEventListener('presenter:client-resume',()=>{if(isManager)return;connectPreview();channel?.postMessage({type:'editor-ready'});reportClientStatus();});
+  document.addEventListener('visibilitychange',reportClientStatus);
+  document.addEventListener('presenter:connection-status',renderClientStatus);
+  for(const name of ['play','pause','seeked','ratechange','ended','loadedmetadata'])stageEl.addEventListener(name,reportClientStatus,true);
   addEventListener('pageshow',event=>{if(event.persisted){connectPreview();refreshNextMedia();}});
   for(const name of ['load','loadeddata','progress','canplaythrough','presenter:full-media-ready'])stageEl.addEventListener(name,refreshNextMedia,true);
   new ResizeObserver(()=>renderObjects()).observe(stageEl);

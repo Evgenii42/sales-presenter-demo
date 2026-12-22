@@ -1,0 +1,9 @@
+# Design
+
+The client emits a resume event on pageshow, visible visibilitychange and document resume. The existing public scene channel requests viewer-ready and the editor channel requests editor-ready unconditionally, rather than a key-gated media-ready that cannot recover an obsolete scene. Existing manager handlers publish authoritative current scene, editor document and current video state. No new polling or focus/fullscreen commands are introduced. Hidden updates continue through the existing direct handlers.
+
+Client status on the existing workspace/session editor channel reports visibility, current scene key and native media paused/time/source. Event-driven updates follow media state messages, media events and visibility changes. The manager validates and bounds statuses, displays stale/unknown state conservatively and distinguishes hidden visibility from paused-while-manager-playing mismatch. It never asserts that screen capture is paused based solely on hidden visibility. No private manager answers enter telemetry.
+
+Tests must use native headed Chrome/Edge with isolated profiles and CDP noDefaults to avoid Playwright's per-page focus emulation. Check real document visibility and focus, hidden scene changes and pause/seek/rate, paused/playing restore and first presented video callback. Uncaptured tests cannot establish Kontur Talk capture behavior. Native minimized playback may differ from background-tab playback.
+
+The existing client anchor keeps its usable href with the current client HTML version. A plain explicit click synchronously opens a named ordinary popup (1100x760, resizable, scrollbars), with target name scoped to workspace/session and retained handle reuse. Modified clicks keep normal browser behavior. A blocked popup allows the original anchor fallback and displays a quiet hint. Recovery never opens or focuses a window. HTML and renderScene preserve distinct manager/client role titles; no private needs appear in titles.
