@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "checks": [
+    "Actual published bottom-position manager",
+    "New popup outer bottom aligns with available bottom",
+    "Popup is within available screen width",
+    "Popup is within available screen height",
+    "Repeated click reuses one window",
+    "Manual placement survives repeated click",
+    "Navigation and background recovery do not move popup",
+    "Role titles stay distinct",
+    "Blocked popup keeps usable fallback and private hint",
+    "No runtime exceptions"
+  ],
+  "errors": [],
+  "geometry": {
+    "area": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    },
+    "first": {
+      "x": 538,
+      "y": 239,
+      "width": 1382,
+      "height": 841
+    },
+    "moved": {
+      "x": 30,
+      "y": 20,
+      "width": 1382,
+      "height": 841
+    },
+    "reused": {
+      "x": 30,
+      "y": 20,
+      "width": 1382,
+      "height": 841
+    }
+  },
+  "scope": "Actual Pages UI, headless Chrome 1920x1080, no response fixtures; not physical-monitor or real-call validation"
+}

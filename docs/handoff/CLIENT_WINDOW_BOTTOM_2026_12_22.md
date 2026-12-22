@@ -22,3 +22,6 @@ The existing local `gemma4-local-review` returned a nonempty response. It review
 4. Default anchor action after popup blocking: intentional existing fallback, explicitly covered by the browser probe; popup-only behavior is not a requirement.
 
 Raw review and probes are retained locally under this worktree's work directory. Final delivery must be checked on Pages after deployment.
+
+## Actual delivery
+Published main ac7ef794dda98f497340b9ca3c3f408db1542f7a; Pages run 51096774107 build/deploy success. Public manager v0.50-bottom1 verified with 10 headless functional checks and no response fixtures/errors. See outputs/client-window-bottom-2026-12-22/public.json. Owner confirmed web-Толк works and accepted that route for the pilot; desktop capture remains a compatibility finding, not a positioning fix. Follow-up evidence is branch-only so another documentation push does not restart Pages.
