@@ -6,6 +6,7 @@ const descriptor=(path='media/editor/a.webm',workspace='final',ref='main',revisi
  let calls=0;const h=harness(async()=>{calls++;return new Response(new Uint8Array(1024),{headers:{'Content-Type':'video/webm'}})}),p=h.pool;
  p.plan(descriptor());await sleep(300);assert.equal(calls,1);assert.equal(p.snapshot().retainedBytes,1024);
  const node={isConnected:true},src=p.acquire(descriptor(),node);assert.match(src,/^blob:/);assert.equal(p.acquire(descriptor(),node),src);
+ h.events.pagehide({persisted:true});assert.equal(h.revoked.length,0);assert.equal(p.acquire(descriptor(),node),src,'BFCache preserves current player URL');p.plan(descriptor('media/editor/paused.webm'));await sleep(300);assert.equal(calls,1,'no speculation while page is frozen');h.events.pageshow({persisted:true});assert.equal(p.acquire(descriptor(),node),src);
  assert.equal(p.acquire(descriptor('media/editor/a.webm','nikitas'),{isConnected:true}),undefined);
  assert.equal(p.acquire(descriptor('media/editor/a.webm','final','main','rev2'),{isConnected:true}),undefined);
  p.plan(descriptor('media/editor/b.webm'));await sleep(300);assert.equal(p.snapshot().entries,2);assert.equal(h.revoked.length,0);

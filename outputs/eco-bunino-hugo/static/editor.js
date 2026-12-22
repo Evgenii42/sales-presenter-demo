@@ -365,6 +365,7 @@
   addEventListener('presenter:frame',()=>{if(isManager)schedule();else reconcile();});
   document.addEventListener('presenter:scene',reconcile);
   document.addEventListener('presenter:next-route',refreshNextMedia);
+  addEventListener('pageshow',event=>{if(event.persisted){connectPreview();refreshNextMedia();}});
   for(const name of ['load','loadeddata','progress','canplaythrough','presenter:full-media-ready'])stageEl.addEventListener(name,refreshNextMedia,true);
   new ResizeObserver(()=>renderObjects()).observe(stageEl);
   function chooseTool(value){tool=value;document.body.dataset.editorTool=value;selected=undefined;selectedBlock=undefined;document.querySelectorAll('.editor-selected,.editor-selected-block').forEach(n=>n.classList.remove('editor-selected','editor-selected-block'));toolbar?.querySelectorAll('[data-tool]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tool===tool)));renderObjects();}
