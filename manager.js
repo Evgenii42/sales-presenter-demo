@@ -256,10 +256,19 @@ function startManager(session, send) {
     if(event.button||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
     const message=byId('client-window-status');
     if(clientWindow&&!clientWindow.closed){event.preventDefault();clientWindow.focus();return;}
-    const opened=window.open('','samolet-client-'+PresenterWorkspace.id+'-'+session,'popup=yes,width=1100,height=760,resizable=yes,scrollbars=yes');
+    const areaLeft=Number.isFinite(screen.availLeft)?screen.availLeft:0,areaTop=Number.isFinite(screen.availTop)?screen.availTop:0;
+    const areaWidth=Math.max(100,screen.availWidth||1100),areaHeight=Math.max(100,screen.availHeight||760);
+    const width=Math.min(1100,areaWidth),height=Math.min(760,Math.max(100,areaHeight-80));
+    const left=areaLeft+Math.max(0,areaWidth-width),top=areaTop+Math.max(0,areaHeight-height-80);
+    const opened=window.open('','samolet-client-'+PresenterWorkspace.id+'-'+session,`popup=yes,width=${width},height=${height},left=${left},top=${top},resizable=yes,scrollbars=yes`);
     if(!opened){if(message){message.hidden=false;message.textContent='Отдельное окно заблокировано браузером. Разрешите всплывающие окна; ссылка откроется обычным способом.';}return;}
     event.preventDefault();clientWindow=opened;
-    try{if(opened.location.href!==byId('client-link').href)opened.location.href=byId('client-link').href;}catch{opened.location=byId('client-link').href;}
+    try{if(opened.location.href!==byId('client-link').href){
+      // Align a newly created window by its outer bounds, including browser chrome.
+      // Reusing an existing client keeps the position chosen by the manager.
+      if(opened.location.href==='about:blank'&&opened.outerWidth>0&&opened.outerHeight>0)opened.moveTo(areaLeft+Math.max(0,areaWidth-opened.outerWidth),areaTop+Math.max(0,areaHeight-opened.outerHeight));
+      opened.location.href=byId('client-link').href;
+    }}catch{opened.location=byId('client-link').href;}
     if(message){message.hidden=true;message.textContent='';}
     opened.focus();
   },options);
