@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "revision": "7d6a3039-bf96-4975-acb3-4941b6dc5f47",
+  "revision": "82419497-9a4b-4f03-a0c0-b2379b340802",
   "scenes": {
     "[\"eko-bunino\",\"P01\",\"gemini\",\"\",0,\"media/company.webp\"]": {
       "fields": {
@@ -227,7 +227,7 @@
         "title": "Как вы обычно добираетесь до работы?",
         "intro": "Сравним дорогу от дома до нужного вам адреса на машине и общественном транспорте.",
         "context": "",
-        "manager-cue": "«У всех свой привычный маршрут. Кто-то утром сразу едет на работу, а кому-то сначала нужно отвести ребенка в сад. Давайте возьмем вашу обычную поездку. Куда вы чаще всего ездите и как добираетесь?»",
+        "manager-cue": "У всех свой привычный маршрут. Кто-то утром сразу едет на работу, а кому-то сначала нужно отвести ребенка в сад. Давайте возьмем вашу обычную поездку. Куда вы чаще всего ездите и как добираетесь?",
         "manager-cue-action": "На этом этапе выяви потребности по транспортной инфраструктуре и важным маршрутам. Выбери ветку, которая подходит пот потребности.\nЕсли клиент просит показать маршрут до важной для него точки - используй карту\nСделай акцент на развитии транспортной инфраструктуры и текущих преимуществах.",
         "manager-cue-proof": "• Основной выезд из квартала проходит через проспект Куприна и Калужское шоссе.\n• К метро можно пройти по экотропе или подъехать на автобусе. Время в автобусе и метро считается отдельно от подхода и ожидания.",
         "manager-cue-title": "Дорога в будни",
@@ -3159,7 +3159,7 @@
       "fields": {
         "intro": "",
         "title": "Плановый прием: знать адрес и путь",
-        "manager-cue": "В Коммунарке работает филиал № 2 поликлиники «Троицкая» на Фитаревской, 27с1. Покажем путь внутри: стойка информации, затем нужный кабинет. Взрослое и детское отделения находятся в одном здании; вход, прикрепление и запись уточним отдельно.",
+        "manager-cue": "В Коммунарке работает филиал № 2 поликлиники «Троицкая» на Фитаревской, 27с1. Взрослое и детское отделения находятся в одном здании",
         "manager-cue-action": "",
         "manager-cue-proof": "Конкретный объект: филиал № 2 в Коммунарке, Фитаревская, 27с1. «Троицкая городская больница» — прежнее название организации (переименование по приказу 21.03.2024 № 245); не здание больницы в Троицке и не ММКЦ «Коммунарка». Официальные адрес/история: https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/ и https://pt.mos.ru/poliklinika/obshchaya-informatsiya/ . Фасад — официальная галерея. Стойка Health.ru совпадает с официальным фото; коридор — профиль поликлиники на Фитаревской Health.ru, отделка и навигация сопоставлены с фотобанком Агентства Москва /photobank/894655. Это атрибуция профиля и визуальная сверка, без независимой геолокации снимка. Неподтвержденное фото кабинета УЗИ исключено. Белые люди — условная история. Фото не обещают доступность, время ожидания или результат лечения.",
         "context": "",
@@ -6664,13 +6664,13 @@
         "choice-3": "Посмотреть без отделки",
         "next-3": "C-3398c474-79c1-5899-86b0-cb361f12b130"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/finish-choice-e045de81ca01.webp",
           "fit": "contain"
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-1457d240-17db-4c24-9f62-4adbb125f71e\",\"brand\",\"\",0,\"media/editor/selection-summary-7d146123.webm\"]": {
@@ -6936,6 +6936,7 @@
         "manager-cue-proof": "Авторские визуализации МОП Эко Бунино от 28.11.2024. Устройство выбранного подъезда уточняется по корпусу.",
         "media-chapters-hero": "00:00 Возвращаетесь с прогулки\n00:05 Гостям легко найти дорогу\n00:10 Курьер уже в пути\n00:15 Пора подниматься домой\n00:19 С коляской домой налегке\n00:24 После велопрогулки"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage7/lobby-9040041a55e4.webm",
@@ -6945,7 +6946,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "$slide:C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3": {
@@ -6965,6 +6965,7 @@
         "media-chapters-hero": "00:00 Занести первые вещи\n00:06 Поужинать вдвоем\n00:12 Умыться перед сном\n00:18 Почитать перед сном",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/01-finished-life-r02-5afcc140bb57.webm",
@@ -6974,7 +6975,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3\",\"brand\",\"\",0,\"media/stage9/01-finished-r02-957fceddcaaf.webm\"]": {
@@ -6994,6 +6994,7 @@
         "media-chapters-hero": "00:00 Чистовая отделка\n00:06 Кухня: вариант обустройства\n00:12 Санузел\n00:18 Спальня: вариант обустройства",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/01-finished-r02-957fceddcaaf.webm",
@@ -7003,7 +7004,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "$slide:C-8b625ad7-d90d-5367-a3a1-b5c55dc96031": {
@@ -7023,6 +7023,7 @@
         "media-chapters-hero": "00:00 Основа под финишную отделку\n00:06 Покрытия выбираете вы\n00:12 Планируем сантехнику",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/02-prefinish-r02-8fd6f380fa1a.webm",
@@ -7032,7 +7033,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-8b625ad7-d90d-5367-a3a1-b5c55dc96031\",\"brand\",\"\",0,\"media/stage9/02-prefinish-r01-209bcb49393d.webm\"]": {
@@ -7052,6 +7052,7 @@
         "media-chapters-hero": "00:00 Предчистовая отделка\n00:06 Стены и пол\n00:12 Санузел: пример исполнения",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/02-prefinish-r01-209bcb49393d.webm",
@@ -7061,7 +7062,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "$slide:C-3398c474-79c1-5899-86b0-cb361f12b130": {
@@ -7081,6 +7081,7 @@
         "media-chapters-hero": "00:00 Сначала — проект ремонта\n00:08 Затем — материалы и обустройство",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/03-without-finish-r02-657b9f81636a.webm",
@@ -7090,7 +7091,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-3398c474-79c1-5899-86b0-cb361f12b130\",\"brand\",\"\",0,\"media/stage9/03-without-finish-r01-8a39c0802298.webm\"]": {
@@ -7110,6 +7110,7 @@
         "media-chapters-hero": "00:00 Без отделки\n00:08 Стены и перекрытия без финиша",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/03-without-finish-r01-8a39c0802298.webm",
@@ -7119,7 +7120,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "$slide:C-611a4a8c-f423-5f57-b22a-dd9e4225a110": {
@@ -7139,6 +7139,7 @@
         "media-chapters-hero": "00:00 Студия · 23,5 м²\n00:18 1-комнатная · 32,8 м²\n00:36 2-комнатная · 53,8 м²\n00:54 3-комнатная · 78,8 м²",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/04-layouts-r04-f055189651e7.webm",
@@ -7148,7 +7149,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-611a4a8c-f423-5f57-b22a-dd9e4225a110\",\"brand\",\"\",0,\"media/stage9/04-layouts-r03-54587a4350fe.webm\"]": {
@@ -7168,6 +7168,7 @@
         "media-chapters-hero": "00:00 Студия · 23,5 м²\n00:18 1-комнатная · 32,8 м²\n00:36 2-комнатная · 53,8 м²\n00:54 3-комнатная · 78,8 м²",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/04-layouts-r03-54587a4350fe.webm",
@@ -7177,7 +7178,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-1457d240-17db-4c24-9f62-4adbb125f71e\",\"brand\",\"\",0,\"media/stage9/finish-choice-e045de81ca01.webp\"]": {
@@ -7201,13 +7201,13 @@
         "choice-3": "Посмотреть без отделки",
         "next-3": "C-3398c474-79c1-5899-86b0-cb361f12b130"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/finish-choice-e045de81ca01.webp",
           "fit": "contain"
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3\",\"brand\",\"\",0,\"media/stage9/01-finished-r03-771b84d5e895.webm\"]": {
@@ -7227,6 +7227,7 @@
         "media-chapters-hero": "00:00 Готовые стены и пол\n00:06 Место для ужина\n00:12 Отделка и сантехника\n00:18 Сон и место для работы",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/01-finished-r03-771b84d5e895.webm",
@@ -7236,7 +7237,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-8b625ad7-d90d-5367-a3a1-b5c55dc96031\",\"brand\",\"\",0,\"media/stage9/02-prefinish-r02-8fd6f380fa1a.webm\"]": {
@@ -7256,6 +7256,7 @@
         "media-chapters-hero": "00:00 Основа под финишную отделку\n00:06 Покрытия выбираете вы\n00:12 Планируем сантехнику",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/02-prefinish-r02-8fd6f380fa1a.webm",
@@ -7265,7 +7266,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-3398c474-79c1-5899-86b0-cb361f12b130\",\"brand\",\"\",0,\"media/stage9/03-without-finish-r02-657b9f81636a.webm\"]": {
@@ -7285,6 +7285,7 @@
         "media-chapters-hero": "00:00 Сначала — проект ремонта\n00:08 Затем — материалы и обустройство",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/03-without-finish-r02-657b9f81636a.webm",
@@ -7294,7 +7295,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-611a4a8c-f423-5f57-b22a-dd9e4225a110\",\"brand\",\"\",0,\"media/stage9/04-layouts-r04-f055189651e7.webm\"]": {
@@ -7314,6 +7314,7 @@
         "media-chapters-hero": "00:00 Студия · 23,5 м²\n00:18 1-комнатная · 32,8 м²\n00:36 2-комнатная · 53,8 м²\n00:54 3-комнатная · 78,8 м²",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/04-layouts-r04-f055189651e7.webm",
@@ -7323,7 +7324,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     },
     "[\"eko-bunino\",\"C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3\",\"brand\",\"\",0,\"media/stage9/01-finished-life-r02-5afcc140bb57.webm\"]": {
@@ -7343,6 +7343,7 @@
         "media-chapters-hero": "00:00 Занести первые вещи\n00:06 Поужинать вдвоем\n00:12 Умыться перед сном\n00:18 Почитать перед сном",
         "video-autostart-delay-ms": "2000"
       },
+      "objects": [],
       "images": {
         "hero": {
           "src": "media/stage9/01-finished-life-r02-5afcc140bb57.webm",
@@ -7352,7 +7353,6 @@
           "loop": false
         }
       },
-      "objects": [],
       "captions": []
     }
   },
@@ -7568,5 +7568,5 @@
       "C-739c4453-fb56-4517-9e55-b37bc71ec3b9|U12|any"
     ]
   },
-  "updatedAt": "2026-12-23T01:06:54.903379+00:00"
+  "updatedAt": "2026-12-23T08:01:06.062Z"
 }
