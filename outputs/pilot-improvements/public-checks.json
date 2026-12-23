@@ -1,0 +1,116 @@
+{
+  "live": true,
+  "passed": true,
+  "checks": [
+    {
+      "name": "New autoplay module actually loaded",
+      "ok": true
+    },
+    {
+      "name": "Actual Pages module matches reviewed source bytes",
+      "ok": true
+    },
+    {
+      "name": "U05 starts in both windows without a two-second hold",
+      "ok": true
+    },
+    {
+      "name": "U05 client keeps private controls and no loop",
+      "ok": true
+    },
+    {
+      "name": "E01.1 starts in both windows without a two-second hold",
+      "ok": true
+    },
+    {
+      "name": "E01.1 client keeps private controls and no loop",
+      "ok": true
+    },
+    {
+      "name": "S71.1 starts in both windows without a two-second hold",
+      "ok": true
+    },
+    {
+      "name": "S71.1 client keeps private controls and no loop",
+      "ok": true
+    },
+    {
+      "name": "Need choice keeps both video nodes and current playback",
+      "ok": true
+    },
+    {
+      "name": "Manager manual pause is retained in both windows",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "timings": [
+    {
+      "scene": "U05",
+      "events": [
+        {
+          "scene": "U05",
+          "event": "loadeddata",
+          "time": 10014
+        },
+        {
+          "scene": "U05",
+          "event": "canplay",
+          "time": 10014.200000000186
+        },
+        {
+          "scene": "U05",
+          "event": "play",
+          "time": 10014.700000000186
+        }
+      ],
+      "readyToPlayMs": 0.7000000001862645
+    },
+    {
+      "scene": "E01.1",
+      "events": [
+        {
+          "scene": "E01.1",
+          "event": "loadeddata",
+          "time": 15575.5
+        },
+        {
+          "scene": "E01.1",
+          "event": "canplay",
+          "time": 15575.899999999907
+        },
+        {
+          "scene": "E01.1",
+          "event": "play",
+          "time": 15583
+        }
+      ],
+      "readyToPlayMs": 7.5
+    },
+    {
+      "scene": "S71.1",
+      "events": [
+        {
+          "scene": "S71.1",
+          "event": "loadeddata",
+          "time": 19881.80000000028
+        },
+        {
+          "scene": "S71.1",
+          "event": "canplay",
+          "time": 19882.200000000186
+        },
+        {
+          "scene": "S71.1",
+          "event": "play",
+          "time": 19889.200000000186
+        }
+      ],
+      "readyToPlayMs": 7.399999999906868
+    }
+  ]
+}
