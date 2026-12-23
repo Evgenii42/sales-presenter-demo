@@ -8,31 +8,26 @@
   const speeds=document.createElement('span');speeds.className='manager-media-speeds';speeds.hidden=true;speeds.setAttribute('aria-label','Скорость видео');rate.after(speeds);
   for(const value of [0.5,0.75,1,1.5]){const button=document.createElement('button');button.type='button';button.className='secondary';button.dataset.mediaSpeed=String(value);button.textContent=String(value).replace('.',',')+'×';button.onclick=()=>{if(active)active.playbackRate=value;update();};speeds.append(button);}
   const chapters=window.PresenterVideoChapters?.bind({panel,seek,jump:time=>{if(!active||!Number.isFinite(active.duration)||active.seeking)return;cancelAutomatic(true);active.currentTime=Math.min(time,active.duration);update();}});
-  function cancelAutomatic(manual=false){if(!automatic)return;clearTimeout(automatic.timer);automatic.timer=undefined;automatic.download?.abort();if(manual)automatic.manual=true;}
-  function downloadCompleteFile(job){
-    if(job.loading||job.complete||job.downloadError)return;
-    job.loading=true;job.download=new AbortController();const src=job.video.getAttribute('src')||job.video.currentSrc;
-    (async()=>{
-      try{
-        if(!/^(data:|blob:)/.test(src)){const response=await fetch(src,{cache:'force-cache',credentials:'omit',signal:job.download.signal});if(!response.ok)throw Error('HTTP '+response.status);const bytes=await response.arrayBuffer();if(!bytes.byteLength||bytes.byteLength>20*1024*1024)throw Error('Invalid video size');}
-        if(automatic!==job||job.manual||job.download.signal.aborted)return;
-        job.complete=true;job.readyAt=performance.now();job.video.dataset.autoReadyAt=String(job.readyAt);job.video.dispatchEvent(new Event('presenter:full-media-ready'));update();
-      }catch(error){if(error.name!=='AbortError'&&automatic===job){job.downloadError=true;update();}}
-      finally{job.loading=false;}
-    })();
+  function cancelAutomatic(manual=false){if(automatic&&manual)automatic.manual=true;}
+  function markComplete(job){
+    const video=job.video,buffer=video.buffered;
+    const complete=/^(data:|blob:)/.test(job.src)||Number.isFinite(video.duration)&&video.duration>0&&buffer.length===1&&buffer.start(0)<=.05&&buffer.end(0)>=video.duration-.05;
+    if(!complete||video.readyState<2||video.dataset.autoReadyAt)return;
+    video.dataset.autoReadyAt=String(performance.now());video.dispatchEvent(new Event('presenter:full-media-ready'));
   }
   function maybeAutomatic(){
-    if(!policy.review||policy.delay!==2000||!active){cancelAutomatic();automatic=undefined;return;}
-    if(!automatic||automatic.video!==active||automatic.key!==policy.key){cancelAutomatic();automatic={video:active,key:policy.key,manual:false,started:false};}
+    if(!policy.review||!active){automatic=undefined;return;}
+    const src=active.getAttribute('src')||active.currentSrc;
+    if(!automatic||automatic.video!==active||automatic.key!==policy.key||automatic.src!==src){
+      delete active.dataset.autoReadyAt;automatic={video:active,key:policy.key,src,manual:false,started:false};
+    }
     if(policy.editing){cancelAutomatic(true);return;}
-    if(automatic.manual||automatic.started||active.error||!active.paused)return;
+    markComplete(automatic);
+    if(automatic.manual||automatic.started||active.error||active.ended||!active.paused)return;
     if(policy.once&&shown.has(active.dataset.editorMediaSrc)){status.textContent='Этот ролик уже показан. Можно повторить его или перейти дальше.';return;}
-    if(!automatic.complete){downloadCompleteFile(automatic);status.textContent=automatic.downloadError?'Полная загрузка не подтверждена. Нажмите «Воспроизвести», чтобы начать.':'Видео загружается. Можно нажать «Воспроизвести», чтобы начать раньше.';return;}
-    if(active.readyState<2){status.textContent='Файл загружен. Подготавливаем видео…';return;}
-    if(automatic.timer){status.textContent='Видео загружено. Автозапуск через 2 секунды.';return;}
-    const job=automatic;
-    status.textContent='Видео загружено. Автозапуск через 2 секунды.';
-    job.timer=setTimeout(()=>{job.timer=undefined;if(automatic!==job||active!==job.video||!active.isConnected||policy.editing||job.manual||policy.key!==job.key)return;job.started=true;start(active);},Math.max(0,2000-(performance.now()-job.readyAt)));
+    if(active.readyState<3&&!(active.readyState>=2&&/^(data:|blob:)/.test(src))){status.textContent='Видео загружается…';return;}
+    if(!active.isConnected)return;
+    automatic.started=true;start(active);
   }
   const clock=value=>{const seconds=Math.max(0,Math.floor(value||0));return Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');};
   function update(){
@@ -60,7 +55,7 @@
     for(const video of videos){
       if(bound.has(video))continue;bound.add(video);
       video.addEventListener('play',()=>{if(video===active&&policy.once)shown.add(video.dataset.editorMediaSrc);});
-      for(const event of ['loadedmetadata','loadeddata','progress','canplaythrough','durationchange','play','pause','timeupdate','seeking','seeked','ended','ratechange','error'])video.addEventListener(event,()=>{if(video===active)update();});
+      for(const event of ['loadedmetadata','loadeddata','progress','canplay','canplaythrough','durationchange','play','pause','timeupdate','seeking','seeked','ended','ratechange','error'])video.addEventListener(event,()=>{if(video===active)update();});
     }
     update();
   }

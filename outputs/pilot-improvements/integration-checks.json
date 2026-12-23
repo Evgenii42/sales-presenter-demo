@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "New autoplay module actually loaded",
+      "ok": true
+    },
+    {
+      "name": "U05 starts in both windows without a two-second hold",
+      "ok": true
+    },
+    {
+      "name": "U05 client keeps private controls and no loop",
+      "ok": true
+    },
+    {
+      "name": "E01.1 starts in both windows without a two-second hold",
+      "ok": true
+    },
+    {
+      "name": "E01.1 client keeps private controls and no loop",
+      "ok": true
+    },
+    {
+      "name": "S71.1 starts in both windows without a two-second hold",
+      "ok": true
+    },
+    {
+      "name": "S71.1 client keeps private controls and no loop",
+      "ok": true
+    },
+    {
+      "name": "Need choice keeps both video nodes and current playback",
+      "ok": true
+    },
+    {
+      "name": "Manager manual pause is retained in both windows",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

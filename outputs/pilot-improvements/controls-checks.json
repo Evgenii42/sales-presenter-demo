@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "name": "Panel is hidden without any video",
+      "ok": true
+    },
+    {
+      "name": "Unknown metadata produces a safe zero timeline",
+      "ok": true
+    },
+    {
+      "name": "Three video targets are selectable",
+      "ok": true
+    },
+    {
+      "name": "Selecting the third target controls only that video",
+      "ok": true
+    },
+    {
+      "name": "Speed is applied only to the selected video",
+      "ok": true
+    },
+    {
+      "name": "Slow speed 0.5 applies only to the selected video",
+      "ok": true
+    },
+    {
+      "name": "Slow speed 0.75 applies only to the selected video",
+      "ok": true
+    },
+    {
+      "name": "Replacing the active media node preserves the selected target",
+      "ok": true
+    },
+    {
+      "name": "The controls bind the replacement node",
+      "ok": true
+    },
+    {
+      "name": "Removing the selected target safely chooses an existing one",
+      "ok": true
+    },
+    {
+      "name": "Removing every video hides the complete panel",
+      "ok": true
+    }
+  ]
+}

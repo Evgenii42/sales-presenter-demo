@@ -1,0 +1,73 @@
+{
+  "checks": [
+    {
+      "name": "Not-ready player waits",
+      "ok": true
+    },
+    {
+      "name": "Partial first frame alone does not force a network movie",
+      "ok": true
+    },
+    {
+      "name": "Native canplay starts in the same event, without two seconds",
+      "ok": true
+    },
+    {
+      "name": "Partial playback readiness does not claim full buffering",
+      "ok": true
+    },
+    {
+      "name": "Manual pause survives recurring readiness and reconcile",
+      "ok": true
+    },
+    {
+      "name": "Full native buffering still releases the selected-next gate",
+      "ok": true
+    },
+    {
+      "name": "Editor visit prevents an automatic restart on exit",
+      "ok": true
+    },
+    {
+      "name": "Manual Play remains available after editing",
+      "ok": true
+    },
+    {
+      "name": "Rejected autoplay does not retry on events",
+      "ok": true
+    },
+    {
+      "name": "Ended movie holds its last frame",
+      "ok": true
+    },
+    {
+      "name": "Once-per-meeting movie is not replayed on Back",
+      "ok": true
+    },
+    {
+      "name": "Same DOM with a different source owns a new attempt",
+      "ok": true
+    },
+    {
+      "name": "Manual seek while loading prevents a later automatic start",
+      "ok": true
+    },
+    {
+      "name": "No duplicate confirmation fetch",
+      "ok": true
+    },
+    {
+      "name": "Real VP9 Blob decodes and plays without the artificial delay",
+      "ok": true
+    },
+    {
+      "name": "Real native pause is retained",
+      "ok": true
+    },
+    {
+      "name": "No browser exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
