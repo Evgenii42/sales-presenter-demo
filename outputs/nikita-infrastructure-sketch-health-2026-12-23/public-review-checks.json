@@ -1,0 +1,97 @@
+{
+  "checks": [
+    {
+      "name": "Official CoFo font loads",
+      "ok": true
+    },
+    {
+      "name": "40 current plus12 archived clips",
+      "ok": true
+    },
+    {
+      "name": "No video requests before user action",
+      "ok": true
+    },
+    {
+      "name": "No eager video src",
+      "ok": true
+    },
+    {
+      "name": "Story grouping present",
+      "ok": true
+    },
+    {
+      "name": "No horizontal overflow 1366",
+      "ok": true
+    },
+    {
+      "name": "No horizontal overflow 390",
+      "ok": true
+    },
+    {
+      "name": "Stage7 has exactly3 films",
+      "ok": true
+    },
+    {
+      "name": "Search finds school",
+      "ok": true
+    },
+    {
+      "name": "Explicit Watch plays correct file",
+      "ok": true
+    },
+    {
+      "name": "Playback speed works",
+      "ok": true
+    },
+    {
+      "name": "Timestamp inserted",
+      "ok": true
+    },
+    {
+      "name": "Notes and reviewed survive reload",
+      "ok": true
+    },
+    {
+      "name": "Copy includes version and note",
+      "ok": true
+    },
+    {
+      "name": "TXT export includes timestamp, version and note",
+      "ok": true
+    },
+    {
+      "name": "Deep link seeks and stays paused",
+      "ok": true
+    },
+    {
+      "name": "Only one video plays at a time",
+      "ok": true
+    },
+    {
+      "name": "Same-page time link pauses prior playback",
+      "ok": true
+    },
+    {
+      "name": "New version starts with separate notes",
+      "ok": true
+    },
+    {
+      "name": "Old version retains prior note",
+      "ok": true
+    },
+    {
+      "name": "Storage failure is visible",
+      "ok": true
+    },
+    {
+      "name": "Export works after storage failure",
+      "ok": true
+    },
+    {
+      "name": "No page JavaScript errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

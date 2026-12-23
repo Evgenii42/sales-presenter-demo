@@ -5,4 +5,4 @@
 - [x] Render and fully decode8 silent25fps movies; inspect contact sheets.
 - [x] Obtain nonempty first Gemma review and record dispositions; preserve initial timeouts.
 - [x] Pass candidate presentation/review checks and strict OpenSpec validation.
-- [ ] Deploy assets, verify full HTTPS hashes, advance Nikita, verify actual public behavior.
+- [x] Deploy assets, verify full HTTPS hashes, advance Nikita, verify actual public behavior.

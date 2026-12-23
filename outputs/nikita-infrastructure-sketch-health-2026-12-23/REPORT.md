@@ -1,0 +1,5 @@
+# Infrastructure and health: actual public verification
+
+Hosting46b011b4cb59465b70e54170d5e432feb9bc1341, Nikita authorc5316552045207c881e27e015840414ad3916991, Pages51202252189. Actual deployed36manager/client checks,23review checks and16full HTTPS movie/poster hashes passed.37private candidate checks included all-graph and unrelated-record preservation. No media/document fixtures in actual public core checks. Exact paused seek tolerance0.5s, then resume; this supersedes the earlier broad while-playing check.
+
+Six white contour revisions are an experiment per the owner's next steering. Pharmacy real same-branch photo narrative and clinic2official-photo story were live at this SHA. A later scoped release will revise clinic and clean finish; this report describes46b011b only and does not claim the later release verified. Routes, acoustics, other authors and graph behavior remained unchanged. Source provenance and rejected drafts documented in handoff. Gemma review text and contact-sheet review were separate. Negative mock Range/first30fps encode failures retained privately, not production failures.
