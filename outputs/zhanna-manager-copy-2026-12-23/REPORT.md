@@ -1,0 +1,16 @@
+# Zhanna manager copy: actual publication verified
+
+Content releasef196b0d8229b43dcf83edf0c890d6c9bdbe5a07d, parent5aad3f3, frozen sourceZhanna6384f09c1a9be543d07ae17db816e7d85c509253. Both main/Nikita atomically updated to the same content release; source and all other author refs unchanged.25allowlisted paths, no force push. Intermediate immutable content snapshot is pinned by Nikita accepted receipt.
+
+Imported49new manager fields in34exact frame records:33cue,9additional text/action,7reference/proof. Four explicitly blank action fields are intentional source values. All49Git snapshot values copied verbatim; five hidden-frame edits retained without reactivating them.29active frames carry44visible field updates.37other main/source differences are inherited stale source, so newer acoustics/wall/floor, clinic provenance and block9 scripts remain. No client content, captions, objects, images, positions, graph, hidden/skipped list, chapters, media bytes or runtime changes.
+
+Partial accepted snapshot for Zhanna incorporates only these49manager edits. Her remaining9deltas are precisely7manager panel-label additions and2empty U15 objects/images containers, NOT9substantive client content edits. Earlier planning text misclassified them and is corrected in this evidence update. They remain outside the script/additional/proof import and pending; her branch and full-source receipt unchanged. Nikita accepted/base equals current primary and has zero pending previous edits.
+
+Actual Pages51215854974 completed/success. Six complete HTTPS document/acceptance hashes passed. Actual public browser, NO document/media fixtures:207checks passed across both final and Nikita, with44exact active author text values per workspace, correct frame keys, document validation and no manager nodes on client. Zero page errors. Candidate192checks included before/after client signature equality for all29active frames and exact empty action values. Build and strict OpenSpec123/123 passed. Data scope reverses only49fields and metadata to recover the exact previous document; baseline comparisons58pending→9remaining, Nikita0pending.
+
+First Gemma HTTP200/nonempty/stop, text-only; model concerns/dispositions and classification correction saved separately. No independent factual/legal/video approval claimed. Together off, no model process started. One local publication attempt stopped before push because evidence allowlist mixed absolute Windows and relative paths; normalized workspace-relative paths, rechecked staged allowlist and fresh heads, then atomic update succeeded. No partial ref publication or product failure.
+
+Final documentation/evidence update changes only documentation and audit files; application code, all six published data files and every imported manager value are identical to the already verified content release. Main and Nikita are kept on one common final metadata commit. This does not claim the later metadata-only Pages run has completed; delivered manager content was already verified in the successful content deployment above.
+
+Primary: https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=final
+Nikita: https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=nikitas

@@ -5,5 +5,5 @@
 - [x] Verify remaining9Zhanna changes stay pending and Nikita baseline has no stale edits.
 - [x] Complete first Gemma dispositions and candidate browser checks.
 - [x] Build and strict-validate specifications.
-- [ ] Publish guarded common main/Nikita commit without changing source Zhanna.
-- [ ] Verify actual deployed fields, document hashes and client privacy.
+- [x] Publish guarded common main/Nikita commit without changing source Zhanna.
+- [x] Verify actual deployed fields, document hashes and client privacy.

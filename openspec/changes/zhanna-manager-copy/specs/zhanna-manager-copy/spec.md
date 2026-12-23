@@ -16,7 +16,7 @@ The primary presentation SHALL import the49new published manager text edits from
 
 #### Scenario: Continue team editing
 - **WHEN** subsequent changes are compared
-- **THEN** the49imported manager edits are accepted and Zhanna's other9client changes remain pending
+- **THEN** the49imported manager edits are accepted and Zhanna's other9non-script changes remain pending
 - **AND** main and Nikita share one release commit and exact document
 
 #### Scenario: Guard the source
