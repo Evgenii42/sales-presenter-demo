@@ -1,0 +1,83 @@
+{
+  "checks": [
+    {
+      "name": "Lookahead chooses child movie after the static intro",
+      "ok": true
+    },
+    {
+      "name": "Only manager downloads the speculative file",
+      "ok": true
+    },
+    {
+      "name": "Warm transfer never changes current scene",
+      "ok": true
+    },
+    {
+      "name": "Late client receives an already completed desired file",
+      "ok": true
+    },
+    {
+      "name": "Static prologue keeps the already loaded video",
+      "ok": true
+    },
+    {
+      "name": "Both windows consume the transferred Blob on explicit Next",
+      "ok": true
+    },
+    {
+      "name": "No repeated download through the prologue",
+      "ok": true
+    },
+    {
+      "name": "Each pool stays within its retained caps",
+      "ok": true
+    },
+    {
+      "name": "A late client can still show the actual current movie",
+      "ok": true
+    },
+    {
+      "name": "Route change replaces the selected warm target",
+      "ok": true
+    },
+    {
+      "name": "Warm packets and choice changes preserve both current movies",
+      "ok": true
+    },
+    {
+      "name": "Editing clears speculative intent in both windows",
+      "ok": true
+    },
+    {
+      "name": "Manual pause survives editor exit",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "window": "manager",
+      "url": "http://127.0.0.1:1442/media/editor/e5a4c774-1688-5194-84b8-07f7da9f095c.webm?publication=final%3A20545f77-5826-432c-875e-fbdacb178778"
+    },
+    {
+      "window": "manager",
+      "url": "http://127.0.0.1:1442/media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm?publication=final%3A20545f77-5826-432c-875e-fbdacb178778"
+    },
+    {
+      "window": "manager",
+      "url": "http://127.0.0.1:1442/media/stage5/E01.1-sketch-r02-bb10af8d38ec.webm?publication=final%3A20545f77-5826-432c-875e-fbdacb178778"
+    },
+    {
+      "window": "manager",
+      "url": "http://127.0.0.1:1442/media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm?publication=final%3A20545f77-5826-432c-875e-fbdacb178778"
+    },
+    {
+      "window": "manager",
+      "url": "http://127.0.0.1:1442/media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm?publication=final%3A20545f77-5826-432c-875e-fbdacb178778"
+    }
+  ]
+}

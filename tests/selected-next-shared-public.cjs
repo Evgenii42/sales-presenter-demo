@@ -1,0 +1,24 @@
+/* Actual Pages smoke. No document/media fixtures or connection override. */
+const fs=require('node:fs'),cp=require('node:child_process'),assert=require('node:assert/strict'),{chromium}=require('playwright');
+(async()=>{
+ const checks=[],errors=[],requests=[],out='test-results/selected-next-shared-public';fs.mkdirSync(out,{recursive:true});const b=await chromium.launch(require('./browser-options.cjs')()),c=await b.newContext({viewport:{width:1366,height:900}});c.setDefaultTimeout(60000);
+ const check=(name,value)=>{checks.push({name,ok:!!value});assert.ok(value,name);console.log(name,true)};let manager,connection;
+ try{
+  await c.route('https://api.github.com/**',r=>r.request().method()==='GET'?r.continue():r.abort());c.on('page',p=>{p.on('pageerror',e=>errors.push(e.message));p.on('request',r=>{if(r.resourceType()==='fetch'&&/\/media\//.test(r.url()))requests.push({window:p===manager?'manager':'client',url:r.url()})})});
+  manager=await c.newPage();await manager.goto('https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=final&verify=prefetch2');await manager.waitForSelector('#editor-entry:not([disabled])');
+  for(const name of['editor.js','manager.js','selected-next-media.js']){const response=await c.request.get(new URL(name+'?v=0.53-prefetch2&verify='+Date.now(),manager.url()).href);check('Actual Pages '+name+' equals reviewed Git bytes',response.ok()&&Buffer.compare(await response.body(),cp.execFileSync('git',['show','HEAD:'+name],{maxBuffer:8*1024*1024}))===0)}
+  check('Client link refreshes the matching runtime version',(await manager.locator('#client-link').getAttribute('href')).includes('v=0.53-prefetch2'));
+  const client=await c.newPage();await client.goto(new URL(await manager.locator('#client-link').getAttribute('href'),manager.url()).href);await client.waitForSelector('#stage [data-scene]');
+  connection=await manager.evaluate(()=>({saveData:navigator.connection?.saveData,effectiveType:navigator.connection?.effectiveType}));
+  await manager.evaluate(()=>PresenterSlideController.open('U01'));await manager.locator('#authored-answers [data-answer="2"]').click();await manager.evaluate(()=>PresenterSlideController.open('U07'));for(const p of[manager,client])await p.waitForSelector('#stage [data-scene="U07"]');
+  const allowed=!connection.saveData&&!['slow-2g','2g','3g'].includes(connection.effectiveType);
+  if(allowed){await manager.waitForFunction(()=>PresenterSelectedNextMedia.snapshot().desired?.includes('E01.3-sketch-r02-')&&PresenterSelectedNextMedia.snapshot().entries===1);await client.waitForFunction(()=>PresenterSelectedNextMedia.snapshot().received>=1);check('Selected video behind the intro warmed in both windows',true);check('Client uses zero speculative downloads',await client.evaluate(()=>PresenterSelectedNextMedia.snapshot().requests===0));
+   const late=await c.newPage();await late.goto(client.url());await late.waitForSelector('#stage [data-scene="U07"]');await late.waitForFunction(()=>PresenterSelectedNextMedia.snapshot().received>=1);check('Late client receives completed warm data',await late.evaluate(()=>PresenterSelectedNextMedia.snapshot().requests===0));await late.close();
+  }else check('Saver/slow connection deliberately skips speculative downloads',await manager.evaluate(()=>PresenterSelectedNextMedia.snapshot().requests===0));
+  await manager.locator('#next').click();for(const p of[manager,client])await p.waitForSelector('#stage [data-scene="C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65"]');await manager.locator('#next').click();
+  for(const p of[manager,client]){await p.waitForSelector('#stage [data-scene="E01.3"]');await p.waitForFunction(()=>{const v=document.querySelector('#stage video');return v&&!v.paused&&v.currentTime>.1});if(allowed)check('Explicit Next consumes warm Blob in '+(p===manager?'manager':'client'),await p.locator('#stage video').getAttribute('src').then(s=>s.startsWith('blob:')))}
+  if(allowed)check('Exactly one speculative request for the selected movie',requests.filter(r=>r.url.includes('E01.3-sketch-r02-')).length===1);
+  await manager.locator('[data-media-play]').click();await client.waitForFunction(()=>document.querySelector('#stage video')?.paused);check('Manual pause stays authoritative',await manager.locator('#stage video').evaluate(v=>v.paused));
+  check('Pool caps and private controls retained',(await Promise.all([manager,client].map(p=>p.evaluate(()=>{const s=PresenterSelectedNextMedia.snapshot(),v=document.querySelector('#stage video');return s.entries<=2&&s.retainedBytes<=16*1024*1024&&!v.controls&&!v.loop})))).every(Boolean));check('No runtime exceptions',errors.length===0);
+ }finally{await c.close();await b.close();fs.writeFileSync(out+'/checks.json',JSON.stringify({checks,errors,requests,connection},null,2))}
+})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,0 +1,119 @@
+{
+  "live": true,
+  "passed": true,
+  "checks": [
+    {
+      "name": "Initial household answer fills known children",
+      "ok": true
+    },
+    {
+      "name": "U07 preselects the matching child story",
+      "ok": true
+    },
+    {
+      "name": "B06 preselects the matching child story",
+      "ok": true
+    },
+    {
+      "name": "Modal uses the same derived answers",
+      "ok": true
+    },
+    {
+      "name": "Next follows the suggested infrastructure branch",
+      "ok": true
+    },
+    {
+      "name": "Explicit empty selection overrides a suggestion",
+      "ok": true
+    },
+    {
+      "name": "Explicit opt-out survives reload",
+      "ok": true
+    },
+    {
+      "name": "Reset removes opt-outs so fresh needs can suggest again",
+      "ok": true
+    },
+    {
+      "name": "Removing the source clears owned household",
+      "ok": true
+    },
+    {
+      "name": "U07 drops the suggestion without feedback",
+      "ok": true
+    },
+    {
+      "name": "B06 drops the suggestion without feedback",
+      "ok": true
+    },
+    {
+      "name": "A positive manual fork choice also overrides new suggestions",
+      "ok": true
+    },
+    {
+      "name": "Manual story survives removal of an unrelated source",
+      "ok": true
+    },
+    {
+      "name": "Conflicting household answers stay unset",
+      "ok": true
+    },
+    {
+      "name": "Resolving an automatic conflict restores the sole value",
+      "ok": true
+    },
+    {
+      "name": "Global manual edit preserves both live video nodes and clocks",
+      "ok": true
+    },
+    {
+      "name": "Manual household no overrides conflicting earlier household yes",
+      "ok": true
+    },
+    {
+      "name": "Explicit interest in children still links the child story",
+      "ok": true
+    },
+    {
+      "name": "Child interest does not rewrite a manual household fact",
+      "ok": true
+    },
+    {
+      "name": "Removing child interest drops its linked suggestion",
+      "ok": true
+    },
+    {
+      "name": "Recognized sport intent links active weekends",
+      "ok": true
+    },
+    {
+      "name": "Owned topic is removed when its source is deselected",
+      "ok": true
+    },
+    {
+      "name": "Editor-only answer preview never becomes linked meeting intent",
+      "ok": true
+    },
+    {
+      "name": "A real answer after preview can link again",
+      "ok": true
+    },
+    {
+      "name": "Owned defaults can still be removed after reload",
+      "ok": true
+    },
+    {
+      "name": "Known finish preselects the exact finish movie",
+      "ok": true
+    },
+    {
+      "name": "Client never exposes needs controls",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

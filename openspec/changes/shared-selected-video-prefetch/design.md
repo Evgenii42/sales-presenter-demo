@@ -1,0 +1,9 @@
+# Design
+
+The selected navigation sequence is authoritative. Scan at most 12 metadata records, not 12 downloads. Prefer its first video; an unresolved frame, non-common preview, unknown fork or changed draft stops lookup. Fall back to the immediate eligible image only if no earlier unresolved/video target blocks it. Cross-stage Next does not scan the previous stage. Render helpers determine the original hero path; its exact published common key selects the override, ignoring archived frames.
+
+Manager is the only speculative downloader. Native current-file buffering keeps priority; speculation waits, while an already completed desired asset is retained even if a new static prologue is still loading. Limits remain 8 MiB/file, 16 MiB and two entries per window, concurrency one, low-priority fetch, 250 ms debounce. Save-Data, slow connection, editing and BFCache protections remain. Large files keep normal playback until a separate delivery derivative is prepared.
+
+Completed Blob packets include the existing workspace/ref/revision/path/from descriptor. Receiver compares scalar identity, validates Blob type and size, desired key and pool caps. Duplicate packets are ignored; failed/stale/suspended entries are rejected. No native video src is changed by a warm packet. A late-ready request gets document/state and the completed desired packet. No new polling or timeupdate Blob broadcasts.
+
+Scene and editor channels can arrive in either order. The client preserves its previous desired file until the corresponding current scene is attached. It acquires a current DOM lease before updating desired/sweeping, preventing early URL revocation. In-flight incomplete files can still fall back to ordinary native loading; the active movie never waits for speculative completion. Browser process memory, decoder memory and transient Blob clones are outside the retained-pool cap.

@@ -250,7 +250,7 @@ function startManager(session, send) {
   chapterList.addEventListener("scroll",updateChapterScroll,options);
   const chapterObserver = new ResizeObserver(ensureActiveChapter);chapterObserver.observe(chapterList);
   events.signal.addEventListener("abort",()=>chapterObserver.disconnect(),{once:true});
-  byId("client-link").href = `client.html?v=0.51-card-label1&workspace=${PresenterWorkspace.id}#${session}`;
+  byId("client-link").href = `client.html?v=0.53-prefetch2&workspace=${PresenterWorkspace.id}#${session}`;
   let clientWindow;
   byId('client-link').addEventListener('click',event=>{
     if(event.button||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
@@ -1817,6 +1817,7 @@ function startManager(session, send) {
     return brandContent.scenes[id]?.title||'Новый слайд';
   };
   window.PresenterSlideController={
+    commonMedia(id){return Boolean(publicStory.scenes[id]&&displayedAccent(id)===0&&(hasAuthoredScreenType(id)||!isLivingScene(id)||!selectedLiving()));},
     navigation(){
       const stage=stageForScene(currentScene);if(!stage||!publicStory.scenes[currentScene])return null;
       const graph=routeGraph.handles(currentScene),hidden=new Set(activeAuthoringDoc.layout?.['hidden-slides']||[]);

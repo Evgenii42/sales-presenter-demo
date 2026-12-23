@@ -1,0 +1,10 @@
+Based on the provided diff and test requirements, here are the findings:
+
+1.  **Race Condition Mitigation (Channel Order):** The patch correctly addresses the scene/editor channel race condition. By checking `nextMedia.from !== stageEl.querySelector('[data-scene]')?.dataset.scene`, the manager holds the "desired" asset until the client's current scene is attached, preventing premature sweeping.
+2.  **Priority & Buffering Logic:** Current-file priority is correctly implemented. The `plan` function now accepts a `fetch` flag; if `isManager` is true and the client is still buffering (not `ready`), `canFetch` is set to `false`, which prevents the `warm` timer from triggering a network request.
+3.  **Blob Adoption & Identity:** The `adopt` function correctly validates the incoming `Blob` (type, size, and instance) and ensures it matches the `desired` key. This allows the client to "hand over" a pre-warmed Blob to the manager, preventing duplicate downloads.
+4.  **Resource Cap Enforcement:** The `retained` calculation and `MAX_BYTES` check are correctly applied in `adopt`. The logic ensures that the total size of entries (including the newly adopted Blob) does not exceed `16MiB`.
+5.  **Lookahead Scope:** The `select` function correctly implements the lookahead scan. It iterates through up to 12 metadata rows but returns immediately if a `video` is found, ensuring only the necessary metadata is scanned, not 12 full downloads.
+6.  **Memory Management (Cleanup):** The `sweep` and `drop` logic remains intact to clean up old entries when the `scope` (workspace/revision) changes, and `dispose` is called on `pagehide` to prevent leaks.
+7.  **Native Fallback Safety:** The `plan` logic ensures that `isManager` (the source of truth for prefetching) does not block the `ready` state of the current media, ensuring native playback/loading is never delayed by the prefetcher.
+8.  **No DOM/Source Mutation:** The `adopt` and `warm` functions update the `entries` Map and `stats` but do not directly manipulate the DOM or the `src` of active elements, adhering to the requirement of no source/DOM changes on Blob arrival.

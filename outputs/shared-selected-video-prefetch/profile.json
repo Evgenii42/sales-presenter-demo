@@ -1,0 +1,134 @@
+{
+  "rows": [
+    {
+      "before": true,
+      "baseline": "b547c1a7cc5d20b66787f018f296ff873662fd39",
+      "latencyMs": 1500,
+      "readyBothMs": 3495,
+      "firstPresentedBothMs": 3487.10009765625,
+      "sources": [
+        "media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm",
+        "media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm"
+      ],
+      "pools": [
+        {
+          "requests": 2,
+          "bytes": 81586,
+          "hits": 1,
+          "errors": 0,
+          "cancelled": 1,
+          "peakBytes": 81586,
+          "entries": 0,
+          "retainedBytes": 0,
+          "inflight": false,
+          "limits": {
+            "files": 2,
+            "bytes": 16777216,
+            "fileBytes": 8388608,
+            "concurrency": 1
+          }
+        },
+        {
+          "requests": 3,
+          "bytes": 81586,
+          "hits": 0,
+          "errors": 0,
+          "cancelled": 2,
+          "peakBytes": 81586,
+          "entries": 0,
+          "retainedBytes": 0,
+          "inflight": false,
+          "limits": {
+            "files": 2,
+            "bytes": 16777216,
+            "fileBytes": 8388608,
+            "concurrency": 1
+          }
+        }
+      ],
+      "targetRequests": [
+        {
+          "path": "media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm",
+          "kind": "fetch",
+          "bytes": 3768478
+        },
+        {
+          "path": "media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm",
+          "kind": "fetch",
+          "bytes": 3768478
+        },
+        {
+          "path": "media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm",
+          "kind": "media",
+          "bytes": 3768478
+        },
+        {
+          "path": "media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm",
+          "kind": "media",
+          "bytes": 3768478
+        }
+      ],
+      "totalBytes": 33817119
+    },
+    {
+      "before": false,
+      "baseline": "b547c1a7cc5d20b66787f018f296ff873662fd39",
+      "latencyMs": 1500,
+      "readyBothMs": 2488,
+      "firstPresentedBothMs": 2482.300048828125,
+      "sources": [
+        "blob:http://127.0.0.1:1442/4f647ca0-0aba-4b61-a353-e44abf71875e",
+        "blob:http://127.0.0.1:1442/410a1222-7c2f-4ed3-bf14-82fe405c4378"
+      ],
+      "pools": [
+        {
+          "requests": 3,
+          "bytes": 3768478,
+          "hits": 1,
+          "received": 0,
+          "errors": 0,
+          "cancelled": 1,
+          "peakBytes": 3768478,
+          "entries": 1,
+          "retainedBytes": 3768478,
+          "inflight": true,
+          "desired": "media/stage5/E01.1-sketch-r02-bb10af8d38ec.webm",
+          "limits": {
+            "files": 2,
+            "bytes": 16777216,
+            "fileBytes": 8388608,
+            "concurrency": 1
+          }
+        },
+        {
+          "requests": 0,
+          "bytes": 0,
+          "hits": 1,
+          "received": 1,
+          "errors": 0,
+          "cancelled": 0,
+          "peakBytes": 3768478,
+          "entries": 1,
+          "retainedBytes": 3768478,
+          "inflight": false,
+          "desired": "media/stage5/E01.1-sketch-r02-bb10af8d38ec.webm",
+          "limits": {
+            "files": 2,
+            "bytes": 16777216,
+            "fileBytes": 8388608,
+            "concurrency": 1
+          }
+        }
+      ],
+      "targetRequests": [
+        {
+          "path": "media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm",
+          "kind": "fetch",
+          "bytes": 3768478
+        }
+      ],
+      "totalBytes": 28009416
+    }
+  ],
+  "errors": []
+}

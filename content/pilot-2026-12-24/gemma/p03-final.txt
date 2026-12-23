@@ -1,0 +1,31 @@
+Based on the provided code and the specific logic requirements for the "warm packet" and "descriptor matching," here are the 4 concrete bugs identified:
+
+### 1. The "Warm Request" Signature Mismatch (Logic Bug)
+The `EDITOR` logic attempts to implement a "warm packet once per descriptor + from" requirement. However, the `signature` used to prevent duplicate requests in the `EDITOR` includes the `from` field:
+`const signature=planned && JSON.stringify([..., planned.from]);`
+But the `CHANNEL` logic for `selected-next-warm-request` uses `sameNext(data.descriptor)`, which is defined as:
+`const sameNext=d=>nextMedia && ['workspace','ref','revision','path','from'].every(...)`
+**The Bug:** If the `Manager` receives a `selected-next-warm-request` for a descriptor where the `from` field has changed (e.g., the scene changed), but the `nextMedia` in the Editor hasn't updated yet due to the asynchronous nature of `refreshNextMedia`, `sameNext` will return `false`. The Manager will fail to send the warm media, and the client will miss the packet because the `warmRequest` signature in the Editor was already updated to the new `from` value.
+
+### 2. Memory Leak on Channel Reconnect (Resource Bug)
+The prompt states: *"Request state resets on channel reconnect."*
+In `CHANNEL.connectPreview()`, when a new channel is opened:
+`channel?.close(); ... channel = new BroadcastChannel(...)`
+**The Bug:** While the channel is closed, the `warmRequest` variable (which is scoped in the `EDITOR` closure) is reset to `undefined`, but the `Manager`'s `desired` state and the `POOL`'s `entries` are **not** cleared. If the client reconnects, the `Manager` still holds the old `desired` blob in memory. If the client then sends a `selected-next-warm-request` for the same media, the `Manager` will attempt to `sendWarmMedia()`, but if the `Manager`'s `desired` has since changed, the `packet(d)` function in the `POOL` will return `undefined` because `key(d) !== key(desired)`, causing the client to never receive the "warm" data it expected upon reconnection.
+
+### 3. Race Condition in `adopt` vs `plan` (Concurrency Bug)
+The `POOL.adopt` function is designed to allow the client to "hand over" a blob it already downloaded.
+**The Bug:** In `CHANNEL.onmessage`, when `selected-next-ready` is received, it calls `pool.adopt(nextMedia, data.blob)`. However, `nextMedia` is updated in `refreshNextMedia` via `selected-next-media`. If a `selected-next-media` message arrives *after* a `selected-next-ready` message (due to the race between scene and editor channels mentioned in the prompt), `nextMedia` will be updated to a *new* descriptor. The `adopt` call will then fail the `key(d) === key(desired)` check because `nextMedia` no longer matches the descriptor that was actually sent in the `ready` packet. The client's downloaded blob is discarded, and a redundant network fetch is triggered.
+
+### 4. `sweep()` Inconsistency in `plan()` (State Bug)
+The `plan()` function is called to initiate a new prefetch.
+```javascript
+if(d && nextScope !== scope) {
+  scope = nextScope;
+  cancel();
+  desired = undefined;
+  failed.clear();
+  for(const k of entries.keys()) drop(k); // <--- Problem here
+}
+```
+**The Bug:** The `sweep()` function is called *after* the `nextScope` check. If `nextScope !== scope`, the code iterates through `entries.keys()` and calls `drop(k)`. However, `drop(k)` only calls `URL.revokeObjectURL` if `e.users === 0`. If a previous scene's video is still being played by a DOM node (meaning `e.users > 0`), `drop(k)` does nothing. But the `entries` map is not cleared of these "active" entries until `sweep()` is called. This creates a state where `entries.size` can exceed the `MAX_BYTES` limit or the `entries.size >= 2` limit in `warm()`, causing the prefetch to be blocked by "ghost" entries that are technically still valid but logically belong to a

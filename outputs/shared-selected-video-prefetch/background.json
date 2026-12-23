@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "Hidden client accepts scene without waiting for visibility",
+    "Hidden client accepts pause, seek and speed",
+    "Visibility status stays manager-only",
+    "Visible resume explicitly requests both scene and editor state",
+    "Stale scene recovers without replay or forced play",
+    "Editor reply before scene still recovers key-matched playback",
+    "Stable status does not mutate live region repeatedly",
+    "BFCache and document resume request editor state unconditionally",
+    "Authoritative play resumes connected player",
+    "Explicit popup preserves playing manager DOM and clock",
+    "Explicit popup reuses handle",
+    "Blocked popup retains anchor fallback and quiet hint",
+    "No runtime page errors"
+  ],
+  "errors": []
+}

@@ -25,7 +25,7 @@
   let savedRevision,savedBaseSnapshot,readToken='';
   let draftGeneration=0;
   let publicationReady=false,publicationApplied=false;
-  let nextMedia;
+  let nextMedia,warmRequest;
   const clientId=crypto.randomUUID(),clientStatuses=new Map();
   function reportClientStatus(){
     if(isManager)return;connectPreview();
@@ -51,23 +51,44 @@
     clientStatuses.set(data.id,{visibility:data.visibility,key:data.key,media:m?{src:m.src,paused:m.paused,time:m.time}:null,received:Date.now(),mismatchSince});renderClientStatus();
   }
   function mediaDescriptor(path,ref=remotePreviewMediaRef||workspace.mediaRef||workspace.ref){return{workspace:workspace.id,ref,revision:String(mergedDoc().revision||''),path};}
+  function nextHero(doc,id){
+    try{
+      const scene=projectScenes[id]||publicStory.scenes[id];
+      if(!scene||scene.meetingClosing||isCompanyOverview(id,'brand')||!window.PresenterSlideController?.commonMedia(id))return;
+      const frame=brandFrameFor(id,projectScenes[id]||frameFor(scene));
+      const src=artworkUrl(frame.artwork||'authored-placeholder');
+      const key=JSON.stringify([demoProject,id,'brand','',0,src]),image=doc.scenes[key]?.images?.hero;
+      const path=image?.src||src,video=image?.kind==='video'||/\.webm$/i.test(path);
+      return{path,video,eligible:Boolean(image&&equal(image,published.scenes[key]?.images?.hero)&&!imageCache.has(path)&&!image.dataUrl)};
+    }catch{return undefined;}
+  }
+  function sendWarmMedia(){
+    if(!isManager||enabled)return;const packet=window.PresenterSelectedNextMedia?.packet(nextMedia);
+    if(packet)channel?.postMessage({type:'selected-next-ready',...packet});
+  }
+  const sameNext=d=>nextMedia&&['workspace','ref','revision','path','from'].every(k=>d?.[k]===nextMedia[k]);
   function refreshNextMedia(){
     const pool=window.PresenterSelectedNextMedia;if(!pool)return;
     pool.sweep();
     if(isManager){
-      const doc=mergedDoc(),nav=window.PresenterSlideController?.navigation(),id=nav?.next?.id;
-      // Only a unique common-frame hero of the actual Next target is eligible.
-      // Ambiguous legacy answer frames and editor previews keep the ordinary load path.
-      const records=Object.entries(doc.scenes).filter(([k])=>{try{const p=JSON.parse(k);return p[0]===demoProject&&p[1]===id&&p[2]==='brand'&&!p[3]&&p[4]===0;}catch{return false;}});
-      const image=records.length===1?records[0][1].images?.hero:undefined;
-      const path=image?.src;
-      const publishedImage=records.length===1?published.scenes[records[0][0]]?.images?.hero:undefined;
-      nextMedia=!enabled&&publicationApplied&&id&&path&&equal(image,publishedImage)&&!imageCache.has(path)&&!image?.dataUrl?{...mediaDescriptor(path),from:nav.current}:undefined;
+      const doc=mergedDoc(),nav=window.PresenterSlideController?.navigation();
+      const selected=currentEdition==='brand'&&currentProject===demoProject&&!currentLiving?pool.select(nav,id=>nextHero(doc,id)):undefined;
+      nextMedia=!enabled&&publicationApplied&&selected?.eligible?{...mediaDescriptor(selected.path),from:nav.current}:undefined;
       channel?.postMessage({type:'selected-next-media',descriptor:nextMedia||null});
     }
     const current=stageEl.querySelector('.scene-frame>video,.scene-frame>img');
     const ready=current?.tagName==='VIDEO'?current.readyState>=2&&(current.dataset.autoReadyAt||current.getAttribute('src')?.startsWith('blob:')||current.buffered.length&&current.buffered.end(current.buffered.length-1)>=current.duration-.1):current?.complete&&current.naturalWidth>0;
-    pool.plan(ready&&!enabled&&nextMedia?.from===stageEl.querySelector('[data-scene]')?.dataset.scene?nextMedia:undefined);
+    // Scene and editor channels can arrive in either order. Keep the prior warm file
+    // until the client has attached its current node and can safely sweep it.
+    if(!isManager&&!enabled&&nextMedia&&nextMedia.from!==stageEl.querySelector('[data-scene]')?.dataset.scene)return;
+    // Keep an already completed successor across static prologues; pause only its network work.
+    const planned=!enabled&&nextMedia&&(!isManager||nextMedia.from===stageEl.querySelector('[data-scene]')?.dataset.scene)?nextMedia:undefined;
+    pool.plan(planned,{fetch:isManager&&Boolean(ready)});
+    if(!isManager){
+      const signature=planned&&JSON.stringify([planned.workspace,planned.ref,planned.revision,planned.path,planned.from]);
+      if(signature&&signature!==warmRequest&&!pool.packet(planned)){warmRequest=signature;channel?.postMessage({type:'selected-next-warm-request',descriptor:planned});}
+      if(!signature)warmRequest=undefined;
+    }
   }
   const orderDefaults = new WeakMap();
   const textBounds = new Map();
@@ -133,11 +154,15 @@
   }
   function connectPreview() {
     const id=sessionId();if(!id||channelSession===id||!window.BroadcastChannel)return;
-    channel?.close();clientStatuses.clear();channelSession=id;channel=new BroadcastChannel(`samolet-editor:${workspace.id}:${id}`);
+    channel?.close();clientStatuses.clear();warmRequest=undefined;channelSession=id;channel=new BroadcastChannel(`samolet-editor:${workspace.id}:${id}`);
     channel.onmessage=({data})=>{
-      if(isManager){if(data?.type==='client-status')receiveClientStatus(data);if(data?.type==='editor-ready'||data?.type==='media-ready'&&data.key===currentKey)sendPreview();return;}
+      if(isManager){if(data?.type==='client-status')receiveClientStatus(data);if(data?.type==='selected-next-warm-request'&&sameNext(data.descriptor))sendWarmMedia();if(data?.type==='editor-ready'||data?.type==='media-ready'&&data.key===currentKey)sendPreview();return;}
       if(data?.type==='media-playback'){PresenterMediaPlayback.apply(stageEl,currentKey,data.state);reportClientStatus();return;}
       if(data?.type==='selected-next-media'){const d=data.descriptor;nextMedia=d&&d.workspace===workspace.id&&d.ref===(remotePreviewMediaRef||workspace.mediaRef||workspace.ref)&&d.revision===String(mergedDoc().revision||'')?d:undefined;refreshNextMedia();return;}
+      if(data?.type==='selected-next-ready'){
+        const d=data.descriptor;
+        if(sameNext(d))window.PresenterSelectedNextMedia?.adopt(nextMedia,data.blob);return;
+      }
       if(data?.type==='editor-preview'){
         try{
           const doc=data.doc?imageTools.ingest(validateDoc(data.doc),imageCache):undefined;
@@ -154,7 +179,7 @@
     };
     if(!isManager)channel.postMessage({type:'editor-ready'});
   }
-  function sendPreview(){connectPreview();if(isManager){channel?.postMessage({type:'editor-preview',doc:previewEnabled?imageTools.withData(mergedDoc(),imageCache,true):null,mediaRef:workspace.mediaRef||workspace.ref});sendMediaState();refreshNextMedia();}}
+  function sendPreview(){connectPreview();if(isManager){channel?.postMessage({type:'editor-preview',doc:previewEnabled?imageTools.withData(mergedDoc(),imageCache,true):null,mediaRef:workspace.mediaRef||workspace.ref});sendMediaState();refreshNextMedia();sendWarmMedia();}}
   function sendMediaState(){if(!isManager)return;for(const video of stageEl.querySelectorAll('video[data-editor-media-src]')){const state=PresenterMediaPlayback.state(stageEl,currentKey,video);if(state)channel?.postMessage({type:'media-playback',state});}}
   function getKey() {
     const story=stageEl.querySelector('[data-scene]');if(!story)return '';
@@ -390,6 +415,7 @@
   addEventListener('presenter:frame',()=>{if(isManager)schedule();else reconcile();});
   document.addEventListener('presenter:scene',reconcile);
   document.addEventListener('presenter:next-route',refreshNextMedia);
+  addEventListener('presenter:selected-next-ready',sendWarmMedia);
   document.addEventListener('presenter:client-resume',()=>{if(isManager)return;connectPreview();channel?.postMessage({type:'editor-ready'});reportClientStatus();});
   document.addEventListener('visibilitychange',reportClientStatus);
   document.addEventListener('presenter:connection-status',renderClientStatus);

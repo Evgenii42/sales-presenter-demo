@@ -1,0 +1,19 @@
+Here is a review of the proposed design, focusing on correctness and performance pitfalls:
+
+### 1. Race Condition in "Late Client" Adoption
+Change B states the client "adopts a matching desired Blob" from a `BroadcastChannel`. If a late client requests a state that is currently being downloaded by the manager, there is a potential race. If the manager hasn't finished the Blob, the late client might fall back to a slow native load, missing the "warm" benefit. Ensure the manager can signal "In-Progress" or that the late client's request triggers a "join" mechanism rather than a redundant download.
+
+### 2. Memory Pressure & Blob Lifecycle
+The design allows up to 12 future frames + 1 video + current buffer. While the 16 MiB cap is per-entry, the *cumulative* memory footprint of 13+ large Blobs in a single tab could trigger OOM (Out of Memory) on mobile devices or low-end hardware. Since you are not revoking "connected leased current URLs," ensure the manager has a strict eviction policy for *speculative* Blobs that are no longer in the "selected stage itinerary" to prevent memory leaks.
+
+### 3. Identity Ambiguity (Change A)
+Using `frameFor/brandFrameFor` to resolve the hero is a strong correctness improvement to prevent "archived version" ambiguity. However, ensure the "exact JSON frame key" is strictly immutable for the duration of the prefetch. If a user triggers a "Next" action while a prefetch is resolving a different frame key due to a rapid state change, the manager must be able to instantly abort the previous speculative task to avoid "ghost" downloads.
+
+### 4. BroadcastChannel Overhead & Throttling
+Broadcasting on "completed warm" is correct, but ensure the `BroadcastChannel` payload is lightweight (metadata/keys only). Sending large Blobs via `postMessage` is inefficient; sending the `Blob` object itself is better, but if the manager is the *only* downloader, ensure the "Late Client" doesn't trigger a "double-download" if it requests the state exactly as the manager finishes but before the broadcast is processed.
+
+### 5. The "Unresolved Fork" Deadlock
+The design stops at "unresolved forks." If the user's navigation path is non-deterministic (e.g., a branching narrative or interactive element), the prefetcher may frequently hit a "stop" point. This is a correct performance choice (avoiding wasted bandwidth), but it creates a "performance cliff" where the user experiences a sudden jump from instant transitions to slow native loads. Ensure the "first frame" measurement accounts for this variance.
+
+### 6. Priority Inversion Risk
+You specify "Current file native-ready/full-buffer priority remains." Ensure the speculative downloader (Manager) uses `fetch` with `priority: 'low'` or `importance: 'low'`. If the speculative prefetcher competes for the same TCP/HTTP2 streams as the "current" video/image loading, it may cause jitter in the current playback, defeating the purpose of the "warm" data.
