@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "Katya registered and isolated",
+      "ok": true
+    },
+    {
+      "name": "Exact source document validates",
+      "ok": true
+    },
+    {
+      "name": "Client uses Katya session",
+      "ok": true
+    },
+    {
+      "name": "Ordinary editor opens",
+      "ok": true
+    },
+    {
+      "name": "Quoted comment saved as normal manager text",
+      "ok": true
+    },
+    {
+      "name": "Client stage unaffected by manager comment",
+      "ok": true
+    },
+    {
+      "name": "Draft scoped only to Katya",
+      "ok": true
+    },
+    {
+      "name": "Comment survives reload in local draft",
+      "ok": true
+    },
+    {
+      "name": "Main does not receive Katya local comment",
+      "ok": true
+    },
+    {
+      "name": "No extra comment fields or different UI",
+      "ok": true
+    },
+    {
+      "name": "No browser JavaScript errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
