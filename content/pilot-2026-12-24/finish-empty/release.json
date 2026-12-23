@@ -1,0 +1,86 @@
+[
+  {
+    "source": "01-finished-empty-r01.webm",
+    "path": "media/editor/b93915ce-3aa2-4c28-a282-1e5c5732b16a.webm",
+    "sha256": "6b419c74fd6faa8b7a8884f3a2651b47dfeebde149f591432a09f56400a17a87",
+    "bytes": 1301690,
+    "probe": {
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "nb_read_frames": "570"
+        }
+      ],
+      "format": {
+        "duration": "22.800000"
+      }
+    },
+    "fullDecode": true
+  },
+  {
+    "source": "02-prefinish-empty-r01.webm",
+    "path": "media/editor/7309c47d-cc59-4f20-8ea1-35aee299aa6f.webm",
+    "sha256": "c89ef14f07419bf078c28839bec5f030453ebdea6b079f26fc7fbc62f63872aa",
+    "bytes": 2277109,
+    "probe": {
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "nb_read_frames": "570"
+        }
+      ],
+      "format": {
+        "duration": "22.800000"
+      }
+    },
+    "fullDecode": true
+  },
+  {
+    "source": "03-without-finish-empty-r01.webm",
+    "path": "media/editor/711f7426-ff54-43a8-977e-5a0396b76a26.webm",
+    "sha256": "454854c47176d9ebb363cd1a4485f5f2800b6b10a514142c8d04a9dca78c76d1",
+    "bytes": 3029722,
+    "probe": {
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "nb_read_frames": "380"
+        }
+      ],
+      "format": {
+        "duration": "15.200000"
+      }
+    },
+    "fullDecode": true
+  },
+  {
+    "source": "04-layouts-r05.webm",
+    "path": "media/editor/779c2ef0-2a7f-4e8d-a76d-cda25b38f5c2.webm",
+    "sha256": "3c8bfba39de4591592982212c5a47f8af7fa9dbd317a150b2f0b3eaf73b31fff",
+    "bytes": 1882719,
+    "probe": {
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "width": 1280,
+          "height": 720,
+          "avg_frame_rate": "25/1",
+          "nb_read_frames": "1800"
+        }
+      ],
+      "format": {
+        "duration": "72.000000"
+      }
+    },
+    "fullDecode": true
+  }
+]

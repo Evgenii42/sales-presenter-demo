@@ -1,0 +1,72 @@
+{
+  "forcedEligibility": true,
+  "checks": [
+    {
+      "name": "Actual Pages editor.js equals reviewed Git bytes",
+      "ok": true
+    },
+    {
+      "name": "Actual Pages manager.js equals reviewed Git bytes",
+      "ok": true
+    },
+    {
+      "name": "Actual Pages selected-next-media.js equals reviewed Git bytes",
+      "ok": true
+    },
+    {
+      "name": "Client link refreshes the matching runtime version",
+      "ok": true
+    },
+    {
+      "name": "Selected video behind the intro warmed in both windows",
+      "ok": true
+    },
+    {
+      "name": "Client uses zero speculative downloads",
+      "ok": true
+    },
+    {
+      "name": "Late client receives completed warm data",
+      "ok": true
+    },
+    {
+      "name": "Explicit Next consumes warm Blob in manager",
+      "ok": true
+    },
+    {
+      "name": "Explicit Next consumes warm Blob in client",
+      "ok": true
+    },
+    {
+      "name": "Exactly one speculative request for the selected movie",
+      "ok": true
+    },
+    {
+      "name": "Manual pause stays authoritative",
+      "ok": true
+    },
+    {
+      "name": "Pool caps and private controls retained",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "requests": [
+    {
+      "window": "manager",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm?publication=final%3A20545f77-5826-432c-875e-fbdacb178778"
+    },
+    {
+      "window": "manager",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage5/E01.1-sketch-r02-bb10af8d38ec.webm?publication=final%3A20545f77-5826-432c-875e-fbdacb178778"
+    }
+  ],
+  "connection": {
+    "saveData": false,
+    "effectiveType": "4g"
+  }
+}

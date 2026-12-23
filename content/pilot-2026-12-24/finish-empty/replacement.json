@@ -1,0 +1,230 @@
+{
+  "base": "23ab8366fbfb99ed46c3219b1cb3ea616345091c",
+  "revision": "08f12915-e05b-4640-a55d-6a65ca8a5e78",
+  "changes": [
+    {
+      "scene": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3",
+      "definitionKey": "$slide:C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3",
+      "beforeDefinition": {
+        "fields": {
+          "title": "Чистовая отделка",
+          "intro": "",
+          "context": "",
+          "route-review": "v1",
+          "stage": "9",
+          "after": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+          "position": "after",
+          "detached": "yes",
+          "needsMode": "none",
+          "role": "finish-film",
+          "manager-cue": "Представим первый вечер после переезда. Пара заносит вещи, ужинает и устраивается с книгой в спальне. В ролике — пример чистовой отделки «Оптимум 3.5» в Пригороде; мебель — вариант обустройства.",
+          "manager-cue-proof": "Визуализация чистовой отделки «Оптимум 3.5» на примере проекта Пригород. На изображениях рассматриваем покрытия и санузел; мебель и техника показывают вариант обустройства.",
+          "media-chapters-hero": "00:00 Занести первые вещи\n00:06 Поужинать вдвоем\n00:12 Умыться перед сном\n00:18 Почитать перед сном",
+          "video-autostart-delay-ms": "2000"
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/stage9/01-finished-life-r02-5afcc140bb57.webm",
+            "fit": "contain",
+            "kind": "video",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "captions": []
+      },
+      "retainedPriorFrameKey": "[\"eko-bunino\",\"C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3\",\"brand\",\"\",0,\"media/stage9/01-finished-life-r02-5afcc140bb57.webm\"]",
+      "newFrameKey": "[\"eko-bunino\",\"C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3\",\"brand\",\"\",0,\"media/editor/b93915ce-3aa2-4c28-a282-1e5c5732b16a.webm\"]",
+      "media": {
+        "source": "01-finished-empty-r01.webm",
+        "path": "media/editor/b93915ce-3aa2-4c28-a282-1e5c5732b16a.webm",
+        "sha256": "6b419c74fd6faa8b7a8884f3a2651b47dfeebde149f591432a09f56400a17a87",
+        "bytes": 1301690,
+        "probe": {
+          "streams": [
+            {
+              "codec_name": "vp9",
+              "width": 1920,
+              "height": 1080,
+              "avg_frame_rate": "25/1",
+              "nb_read_frames": "570"
+            }
+          ],
+          "format": {
+            "duration": "22.800000"
+          }
+        },
+        "fullDecode": true
+      }
+    },
+    {
+      "scene": "C-8b625ad7-d90d-5367-a3a1-b5c55dc96031",
+      "definitionKey": "$slide:C-8b625ad7-d90d-5367-a3a1-b5c55dc96031",
+      "beforeDefinition": {
+        "fields": {
+          "title": "Предчистовая отделка",
+          "intro": "",
+          "context": "",
+          "route-review": "v1",
+          "stage": "9",
+          "after": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+          "position": "after",
+          "detached": "yes",
+          "needsMode": "none",
+          "role": "finish-film",
+          "manager-cue": "Предчистовая отделка оставляет выбор финишных покрытий и цвета. Посмотрим подготовленные поверхности и электрические точки, выберем покрытия и определим оставшиеся работы до переезда.",
+          "manager-cue-proof": "На исходных рендерах предчистовой отделки показаны подготовленные поверхности и электрические точки. Финишные покрытия, мебель и обустройство выбираются под свой ремонт.",
+          "media-chapters-hero": "00:00 Основа под финишную отделку\n00:06 Покрытия выбираете вы\n00:12 Планируем сантехнику",
+          "video-autostart-delay-ms": "2000"
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/stage9/02-prefinish-r02-8fd6f380fa1a.webm",
+            "fit": "contain",
+            "kind": "video",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "captions": []
+      },
+      "retainedPriorFrameKey": "[\"eko-bunino\",\"C-8b625ad7-d90d-5367-a3a1-b5c55dc96031\",\"brand\",\"\",0,\"media/stage9/02-prefinish-r02-8fd6f380fa1a.webm\"]",
+      "newFrameKey": "[\"eko-bunino\",\"C-8b625ad7-d90d-5367-a3a1-b5c55dc96031\",\"brand\",\"\",0,\"media/editor/7309c47d-cc59-4f20-8ea1-35aee299aa6f.webm\"]",
+      "media": {
+        "source": "02-prefinish-empty-r01.webm",
+        "path": "media/editor/7309c47d-cc59-4f20-8ea1-35aee299aa6f.webm",
+        "sha256": "c89ef14f07419bf078c28839bec5f030453ebdea6b079f26fc7fbc62f63872aa",
+        "bytes": 2277109,
+        "probe": {
+          "streams": [
+            {
+              "codec_name": "vp9",
+              "width": 1920,
+              "height": 1080,
+              "avg_frame_rate": "25/1",
+              "nb_read_frames": "570"
+            }
+          ],
+          "format": {
+            "duration": "22.800000"
+          }
+        },
+        "fullDecode": true
+      }
+    },
+    {
+      "scene": "C-3398c474-79c1-5899-86b0-cb361f12b130",
+      "definitionKey": "$slide:C-3398c474-79c1-5899-86b0-cb361f12b130",
+      "beforeDefinition": {
+        "fields": {
+          "title": "Без отделки",
+          "intro": "",
+          "context": "",
+          "route-review": "v1",
+          "stage": "9",
+          "after": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+          "position": "after",
+          "detached": "yes",
+          "needsMode": "none",
+          "role": "finish-film",
+          "manager-cue": "Без отделки можно подготовить ремонт под свою расстановку мебели, хранение и рабочее место. Вместе с ценой квартиры сравним бюджет ремонта и время до переезда.",
+          "manager-cue-proof": "Рендеры показывают пример помещения без отделки. При сравнении учитываем цену квартиры, бюджет ремонта и время до переезда; расстановка мебели иллюстрирует возможное использование комнаты.",
+          "media-chapters-hero": "00:00 Сначала — проект ремонта\n00:08 Затем — материалы и обустройство",
+          "video-autostart-delay-ms": "2000"
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/stage9/03-without-finish-r02-657b9f81636a.webm",
+            "fit": "contain",
+            "kind": "video",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "captions": []
+      },
+      "retainedPriorFrameKey": "[\"eko-bunino\",\"C-3398c474-79c1-5899-86b0-cb361f12b130\",\"brand\",\"\",0,\"media/stage9/03-without-finish-r02-657b9f81636a.webm\"]",
+      "newFrameKey": "[\"eko-bunino\",\"C-3398c474-79c1-5899-86b0-cb361f12b130\",\"brand\",\"\",0,\"media/editor/711f7426-ff54-43a8-977e-5a0396b76a26.webm\"]",
+      "media": {
+        "source": "03-without-finish-empty-r01.webm",
+        "path": "media/editor/711f7426-ff54-43a8-977e-5a0396b76a26.webm",
+        "sha256": "454854c47176d9ebb363cd1a4485f5f2800b6b10a514142c8d04a9dca78c76d1",
+        "bytes": 3029722,
+        "probe": {
+          "streams": [
+            {
+              "codec_name": "vp9",
+              "width": 1920,
+              "height": 1080,
+              "avg_frame_rate": "25/1",
+              "nb_read_frames": "380"
+            }
+          ],
+          "format": {
+            "duration": "15.200000"
+          }
+        },
+        "fullDecode": true
+      }
+    },
+    {
+      "scene": "C-611a4a8c-f423-5f57-b22a-dd9e4225a110",
+      "definitionKey": "$slide:C-611a4a8c-f423-5f57-b22a-dd9e4225a110",
+      "beforeDefinition": {
+        "fields": {
+          "title": "От студии до трехкомнатной",
+          "intro": "",
+          "context": "",
+          "route-review": "v1",
+          "stage": "9",
+          "after": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+          "position": "after",
+          "detached": "no",
+          "needsMode": "none",
+          "role": "layout-film",
+          "manager-cue": "Покажем четыре варианта жизни на официальных планах Эко Бунино. В студии кухня отделена нишей, а диван раскладывается на ночь. В однокомнатной гости остаются на отдельной кухне, хранение вынесено в гардеробную. В двухкомнатной семья собирается в кухне-гостиной, а две комнаты остаются для личных дел. В трехкомнатной можно устроить две детские или детскую и кабинет. Какие комнаты вам нужны изолированными, а какие занятия можно объединить в гостиной?",
+          "manager-cue-proof": "Четыре официальных архивных плана Эко Бунино: студия 23,5 м², однокомнатная 32,8 м², двухкомнатная 53,8 м² и трехкомнатная 78,8 м². Номера примеров: 333994, 322558, 334093 и 334720. Мебель и функциональные зоны нарисованы схематично. Предложения для покупки подбираем в актуальном каталоге.",
+          "media-chapters-hero": "00:00 Студия · 23,5 м²\n00:18 1-комнатная · 32,8 м²\n00:36 2-комнатная · 53,8 м²\n00:54 3-комнатная · 78,8 м²",
+          "video-autostart-delay-ms": "2000"
+        },
+        "objects": [],
+        "images": {
+          "hero": {
+            "src": "media/stage9/04-layouts-r04-f055189651e7.webm",
+            "fit": "contain",
+            "kind": "video",
+            "muted": true,
+            "loop": false
+          }
+        },
+        "captions": []
+      },
+      "retainedPriorFrameKey": "[\"eko-bunino\",\"C-611a4a8c-f423-5f57-b22a-dd9e4225a110\",\"brand\",\"\",0,\"media/stage9/04-layouts-r04-f055189651e7.webm\"]",
+      "newFrameKey": "[\"eko-bunino\",\"C-611a4a8c-f423-5f57-b22a-dd9e4225a110\",\"brand\",\"\",0,\"media/editor/779c2ef0-2a7f-4e8d-a76d-cda25b38f5c2.webm\"]",
+      "media": {
+        "source": "04-layouts-r05.webm",
+        "path": "media/editor/779c2ef0-2a7f-4e8d-a76d-cda25b38f5c2.webm",
+        "sha256": "3c8bfba39de4591592982212c5a47f8af7fa9dbd317a150b2f0b3eaf73b31fff",
+        "bytes": 1882719,
+        "probe": {
+          "streams": [
+            {
+              "codec_name": "vp9",
+              "width": 1280,
+              "height": 720,
+              "avg_frame_rate": "25/1",
+              "nb_read_frames": "1800"
+            }
+          ],
+          "format": {
+            "duration": "72.000000"
+          }
+        },
+        "fullDecode": true
+      }
+    }
+  ]
+}
