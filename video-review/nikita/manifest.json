@@ -1,7 +1,7 @@
 {
   "workspace": "nikitas",
-  "authorCommit": "c5316552045207c881e27e015840414ad3916991",
-  "createdAt": "2026-12-22T23:43:10.600601+00:00",
+  "authorCommit": "6b88f74e519583ed4bbe4a4425780a459749de5a",
+  "createdAt": "2026-12-23T00:29:08.838717+00:00",
   "stages": {
     "4": "Маршруты",
     "5": "Инфраструктура",
@@ -232,7 +232,7 @@
           "Расположение"
         ]
       ],
-      "status": "updated",
+      "status": "experiment",
       "notesVersion": "bb10af8d38ec",
       "code": "5.1",
       "story": "Дети и образование"
@@ -263,7 +263,7 @@
           "Расположение"
         ]
       ],
-      "status": "updated",
+      "status": "experiment",
       "notesVersion": "6e0f7dad8f2f",
       "code": "5.2",
       "story": "Дети и образование"
@@ -294,7 +294,7 @@
           "Время на прогулку и разговор"
         ]
       ],
-      "status": "updated",
+      "status": "experiment",
       "notesVersion": "77a958b424ad",
       "code": "5.3",
       "story": "Спорт и прогулки"
@@ -325,7 +325,7 @@
           "В выходной - на коньки с друзьями"
         ]
       ],
-      "status": "updated",
+      "status": "experiment",
       "notesVersion": "ef1276a46419",
       "code": "5.4",
       "story": "Спорт и прогулки"
@@ -356,7 +356,7 @@
           "На обеде - выйти из-за экрана"
         ]
       ],
-      "status": "updated",
+      "status": "experiment",
       "notesVersion": "fdd24c2006d2",
       "code": "5.5",
       "story": "Магазины и сервисы"
@@ -387,7 +387,7 @@
           "А небольшой заказ - забрать по пути домой"
         ]
       ],
-      "status": "updated",
+      "status": "experiment",
       "notesVersion": "f062556f704d",
       "code": "5.6",
       "story": "Магазины и сервисы"
@@ -428,29 +428,33 @@
       "story": "Здоровье"
     },
     {
-      "id": "E04.2-394d156d58a0",
+      "id": "E04.2-66b1e5d33942",
       "stage": 5,
       "scene": "E04.2",
       "title": "Плановый прием: знать адрес и путь",
-      "source": "media/stage5/E04.2-health-r03-394d156d58a0.webm",
-      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage5/E04.2-health-r03-394d156d58a0.webm",
-      "sha256": "394d156d58a0d9f3bb03a3479975d874bca28e8a68b54dc4402526136a24b06b",
-      "blob": "0e54fb6f568629c8178b46ef0febf4e2982dea47",
-      "bytes": 615447,
-      "duration": 18.0,
-      "poster": "posters/E04.2-394d156d58a0.webp",
+      "source": "media/stage5/E04.2-health-r04-66b1e5d33942.webm",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage5/E04.2-health-r04-66b1e5d33942.webm",
+      "sha256": "66b1e5d3394237b609ef862f91872c36cbcd462a6ddbee7341eed0be2e5776c1",
+      "blob": "80881cb44019e41cc2ae6c3d660ac7f46410420f",
+      "bytes": 972911,
+      "duration": 24,
+      "poster": "posters/E04.2-66b1e5d33942.webp",
       "chapters": [
         [
           0,
           "Поликлиника в Коммунарке"
         ],
         [
-          9,
-          "Взрослое и детское отделения"
+          8,
+          "Сначала — к стойке информации"
+        ],
+        [
+          16,
+          "Дальше — к своему кабинету"
         ]
       ],
       "status": "updated",
-      "notesVersion": "394d156d58a0",
+      "notesVersion": "66b1e5d33942",
       "code": "5.8",
       "story": "Здоровье"
     },
@@ -1112,37 +1116,37 @@
       "story": ""
     },
     {
-      "id": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3-771b84d5e895",
+      "id": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3-5afcc140bb57",
       "stage": 9,
       "scene": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3",
       "title": "Чистовая отделка",
-      "source": "media/stage9/01-finished-r03-771b84d5e895.webm",
-      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage9/01-finished-r03-771b84d5e895.webm",
-      "sha256": "771b84d5e895cdc274a23e685527c8575e4b411a192a6f5cf9ccedbb7f0c17f8",
-      "blob": "e0b1fb63a4156d194eb694014487dd2e5391c886",
-      "bytes": 1142758,
-      "duration": 24.0,
-      "poster": "posters/C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3-771b84d5e895.webp",
+      "source": "media/stage9/01-finished-life-r02-5afcc140bb57.webm",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage9/01-finished-life-r02-5afcc140bb57.webm",
+      "sha256": "5afcc140bb570a0a4ecec943eb6116d7c0ed3c4072ec9b95ce8e76b7bf0bf666",
+      "blob": "4ac4029597044fb601ec740615e08cd842f2daf6",
+      "bytes": 1192594,
+      "duration": 24,
+      "poster": "posters/C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3-5afcc140bb57.webp",
       "chapters": [
         [
-          0.0,
-          "Готовые стены и пол"
+          0,
+          "Занести первые вещи"
         ],
         [
-          6.0,
-          "Место для ужина"
+          6,
+          "Поужинать вдвоем"
         ],
         [
-          12.0,
-          "Отделка и сантехника"
+          12,
+          "Умыться перед сном"
         ],
         [
-          18.0,
-          "Сон и место для работы"
+          18,
+          "Почитать перед сном"
         ]
       ],
       "status": "updated",
-      "notesVersion": "771b84d5e895",
+      "notesVersion": "5afcc140bb57",
       "code": "9.1",
       "story": "Отделка"
     },
@@ -1172,7 +1176,7 @@
           "Планируем сантехнику"
         ]
       ],
-      "status": "updated",
+      "status": "pilot",
       "notesVersion": "8fd6f380fa1a",
       "code": "9.2",
       "story": "Отделка"
@@ -1199,7 +1203,7 @@
           "Затем — материалы и обустройство"
         ]
       ],
-      "status": "updated",
+      "status": "pilot",
       "notesVersion": "657b9f81636a",
       "code": "9.3",
       "story": "Отделка"
@@ -1234,7 +1238,7 @@
           "3-комнатная · 78,8 м²"
         ]
       ],
-      "status": "updated",
+      "status": "pilot",
       "notesVersion": "f055189651e7",
       "code": "9.4",
       "story": "Планировки"
@@ -1598,6 +1602,68 @@
       ],
       "status": "superseded",
       "notesVersion": "68aa99adad2d",
+      "code": "5.8",
+      "story": "Здоровье"
+    },
+    {
+      "id": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3-771b84d5e895",
+      "stage": 9,
+      "scene": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3",
+      "title": "Чистовая отделка",
+      "source": "media/stage9/01-finished-r03-771b84d5e895.webm",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage9/01-finished-r03-771b84d5e895.webm",
+      "sha256": "771b84d5e895cdc274a23e685527c8575e4b411a192a6f5cf9ccedbb7f0c17f8",
+      "blob": "e0b1fb63a4156d194eb694014487dd2e5391c886",
+      "bytes": 1142758,
+      "duration": 24.0,
+      "poster": "posters/C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3-771b84d5e895.webp",
+      "chapters": [
+        [
+          0.0,
+          "Готовые стены и пол"
+        ],
+        [
+          6.0,
+          "Место для ужина"
+        ],
+        [
+          12.0,
+          "Отделка и сантехника"
+        ],
+        [
+          18.0,
+          "Сон и место для работы"
+        ]
+      ],
+      "status": "superseded",
+      "notesVersion": "771b84d5e895",
+      "code": "9.1",
+      "story": "Отделка"
+    },
+    {
+      "id": "E04.2-394d156d58a0",
+      "stage": 5,
+      "scene": "E04.2",
+      "title": "Плановый прием: знать адрес и путь",
+      "source": "media/stage5/E04.2-health-r03-394d156d58a0.webm",
+      "url": "https://evgenii42.github.io/sales-presenter-demo/media/stage5/E04.2-health-r03-394d156d58a0.webm",
+      "sha256": "394d156d58a0d9f3bb03a3479975d874bca28e8a68b54dc4402526136a24b06b",
+      "blob": "0e54fb6f568629c8178b46ef0febf4e2982dea47",
+      "bytes": 615447,
+      "duration": 18.0,
+      "poster": "posters/E04.2-394d156d58a0.webp",
+      "chapters": [
+        [
+          0,
+          "Поликлиника в Коммунарке"
+        ],
+        [
+          9,
+          "Взрослое и детское отделения"
+        ]
+      ],
+      "status": "superseded",
+      "notesVersion": "394d156d58a0",
       "code": "5.8",
       "story": "Здоровье"
     }

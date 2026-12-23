@@ -1,0 +1,31 @@
+{
+  "target": {
+    "name": "Поликлиника «Троицкая», филиал № 2",
+    "address": "Москва, Коммунарка, Фитаревская, 27с1",
+    "official": "https://pt.mos.ru/poliklinika/struktura/gbuz-troitskaya-gorodskaya-bolnitsa-dzm-filial-2/"
+  },
+  "history": "https://pt.mos.ru/poliklinika/obshchaya-informatsiya/",
+  "photos": [
+    {
+      "file": "clinic-exterior-official.jpg",
+      "provenance": "Existing official branch gallery 1k.jpg, pinned project source"
+    },
+    {
+      "file": "health-05.webp",
+      "source": "https://health.ru/institutions/klinika-moskva-poliklinika-na-fitarevskoi",
+      "verification": "Pixel composition, receptionist, desk, plants, blinds and kiosks match existing official 2k.jpg photo; higher resolution mirror, not a new location"
+    },
+    {
+      "file": "health-04.webp",
+      "source": "https://health.ru/institutions/klinika-moskva-poliklinika-na-fitarevskoi",
+      "verification": "Current clinic-specific first-five gallery explicitly attributes address27s1. Corridor layout materials, green seats, purple wayfinding match independent photo report https://www.mskagency.ru/photobank/894655. This is profile attribution plus visual corroboration, not EXIF/geolocation proof."
+    }
+  ],
+  "excluded": [
+    "health-01 logo and health-02 old licence are organisation-level, not building proof",
+    "health-03 ultrasound room exact shot not independently confirmed",
+    "Mskagency photographs retain visible watermarks and are research corroboration only, not published movie images",
+    "Official new-opening photos could not download due TLS timeout; no claim used"
+  ],
+  "notes": "No patient visit, availability, access, waiting time, treatment or equipment promise. Contour figures are illustrative. No watermark removal."
+}

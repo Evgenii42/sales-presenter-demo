@@ -1,0 +1,94 @@
+{
+  "id": "E04.2-health-r04",
+  "seconds": 24,
+  "frames": 600,
+  "scenes": [
+    {
+      "src": "inputs/clinic-exterior-official.jpg",
+      "frames": 200,
+      "start": 0,
+      "title": "Поликлиника в Коммунарке",
+      "sub": "Филиал № 2 · Фитаревская улица, 27с1",
+      "source": "Фото: pt.mos.ru · поликлиника «Троицкая», филиал № 2",
+      "art": [
+        {
+          "kind": "calendar",
+          "x": 0.78,
+          "y": 0.22,
+          "start": 1.2,
+          "end": 8,
+          "scale": 0.65
+        }
+      ]
+    },
+    {
+      "src": "inputs/health-05.webp",
+      "mode": "source",
+      "frames": 200,
+      "start": 8,
+      "title": "Сначала — к стойке информации",
+      "sub": "Уточнить вход, этаж и кабинет",
+      "source": "Фото: Health.ru · тот же интерьер, что в официальной галерее филиала № 2",
+      "sourceArt": [
+        {
+          "kind": "steps",
+          "from": [
+            0.77,
+            0.96
+          ],
+          "to": [
+            0.57,
+            0.82
+          ],
+          "start": 1,
+          "size": 0.85
+        }
+      ]
+    },
+    {
+      "src": "inputs/health-04.webp",
+      "mode": "source",
+      "frames": 200,
+      "start": 16,
+      "title": "Дальше — к своему кабинету",
+      "sub": "Взрослое и детское отделения",
+      "source": "Фото: Health.ru · поликлиника на Фитаревской, 27с1; запись уточняется отдельно",
+      "sourceArt": [
+        {
+          "kind": "walk",
+          "from": [
+            0.43,
+            0.97
+          ],
+          "to": [
+            0.64,
+            0.82
+          ],
+          "start": 0.5,
+          "seconds": 5,
+          "scale": [
+            0.72,
+            0.44
+          ]
+        },
+        {
+          "kind": "walk",
+          "from": [
+            0.52,
+            0.98
+          ],
+          "to": [
+            0.68,
+            0.84
+          ],
+          "start": 0.5,
+          "seconds": 5,
+          "scale": [
+            0.46,
+            0.28
+          ]
+        }
+      ]
+    }
+  ]
+}
