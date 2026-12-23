@@ -1,0 +1,22 @@
+### Autoplay Module: Bug Review
+**Real Bugs**
+* **Race Condition on `active` assignment:** In `refresh()`, `active` is assigned via `videos.find(...)` or `videos[0]`. If `active` was previously set to a video that is no longer in the DOM, `active.dataset.editorImageTarget` will throw a `TypeError` before the fallback `videos[0]` can execute.
+* **Incomplete `markComplete` logic:** The `complete` check relies on `video.duration > 0`. If a video is extremely short (e.g., < 0.05s), the buffer check `buffer.end(0) >= video.duration - 0.05` may fail or behave inconsistently due to floating-point precision, preventing the `presenter:full-media-ready` event from firing.
+* **Memory Leak in `refresh`:** Every time `refresh()` is called (triggered by `MutationObserver` on any stage change), new event listeners are added to every video in the stage. While `bound.has(video)` prevents duplicates, the `MutationObserver` will trigger frequently during DOM manipulations, potentially causing performance degradation.
+
+**Design Choices**
+* **`WeakSet` for `bound`:** Used to prevent duplicate listeners; efficient for memory but relies on the video object reference remaining stable.
+* **`requestAnimationFrame` for `schedule`:** Used to debounce `refresh()` calls; prevents layout thrashing during rapid DOM changes.
+
+***
+
+### Next Increment: Linked-Needs Plan Review
+**Real Bugs (Logic/Requirement Gaps)**
+* **Inferred Value Feedback Loop:** The plan states "Do not copy inferred values into explicit answers, so no feedback loop." However, it also requires "removing a source answer drops only its derived tags." If an inferred value is used to satisfy a requirement, and the source is removed, the system must ensure the "derived tag" is purged without triggering a validation error on the now-empty requirement.
+* **Semantic Match Ambiguity:** The plan allows "exact semantic match" for "other recognized topics/transport." Without a defined schema for these topics, this creates a high risk of non-deterministic behavior where different users trigger different "inferred" paths for the same intent.
+* **Provenance Complexity:** The requirement to "Add provenance for automatically populated needs" while allowing "manually edited values to survive" creates a conflict: if a user manually edits an *inferred* value, the system must decide if that value is now "explicit" (losing its link to the source) or "hybrid" (retaining provenance but allowing edits).
+
+**Design Choices**
+* **Authoritative `multipleChoices` Map:** Using `[]` as an explicit "no selection" is a robust way to distinguish between "unanswered" and "answered as none."
+* **Semantic vs. Slot-based Inference:** Moving from slot numbers to semantic intent (e.g., "household children") is a significant UX improvement but increases the complexity of the matching engine.
+* **Copy Cleanup Policy:** Replacing internal paths with "concise sourced project facts" is a design choice to improve professional presentation at the cost of potential factual nuance.

@@ -291,13 +291,12 @@ function startManager(session, send) {
     return accents.get(sceneKey(id))||0;
   }
   function inferredChoices(id){
-    if(hasAuthoredScreenType(id)){
+    if(hasAuthoredScreenType(id)||publicStory.scenes[id]?.custom){
       const fields=activeAuthoringDoc.scenes?.[(publicStory.scenes[id]?.custom?'$slide:':'$screen:')+id]?.fields||{};
       if(id==='U05'&&travelChoices.length)return Object.keys(fields).filter(k=>k.startsWith('transport-')&&travelChoices.includes(fields[k])).map(k=>Number(k.slice(10))).sort((a,b)=>a-b);
       if(fields['infer-known-needs']==='yes'){
-        const known=new Set([get('lead-topic'),...additionalNeeds].filter(topic=>topic&&!autofillBlockedTopics.has(topic)));
-        const inferred=Object.keys(fields).filter(k=>/^choice-\d+$/.test(k)&&fields[k]).map(k=>Number(k.slice(7))).sort((a,b)=>a-b).filter(index=>PresenterNeedAutofill.propose({question:fields.question,label:fields['choice-'+index]}).topics.some(topic=>known.has(topic)));
-        if(inferred.length)return inferred;
+        const group=meetingChoiceGroups().find(g=>g.scene===id&&g.kind==='answers');
+        return PresenterNeedAutofill.defaults({options:group?.options||[],sources:explicitNeedSources(),topics:[get('lead-topic'),...additionalNeeds].filter(Boolean),blockedTopics:[...autofillBlockedTopics],children:get('lead-children'),purpose:get('lead-purpose'),finish:needsExtra.finish});
       }
       return [accents.get(sceneKey(id))||0].filter(Boolean);
     }
@@ -343,7 +342,7 @@ function startManager(session, send) {
   let order = managerStory.main;
   let answers = {};
   let additionalNeeds = new Set();
-  let autofillSeen=new Set(),autofillBlockedFields=new Set(),autofillBlockedTopics=new Set();
+  let autofillSeen=new Set(),autofillBlockedFields=new Set(),autofillBlockedTopics=new Set(),autofillOwnedFields=new Map(),autofillOwnedTopics=new Set(),autofillPreviewKeys=new Set();
   let needsExtra = {};
   let intakeDraft;
   let intakeEditing;
@@ -471,15 +470,15 @@ function startManager(session, send) {
   byId("needs-form").addEventListener("submit",event=>{
     event.preventDefault();if(!event.currentTarget.reportValidity())return;
     const changedChoices=[...byId('needs-choice-groups').querySelectorAll('[data-choice-group][data-dirty=true]')];const transportGroup=changedChoices.find(g=>g.dataset.choiceScene==='U05'&&g.dataset.kind==='answers');
-    if(resettingNeeds){multipleChoices.clear();graphChoices.clear();accents.clear();routeGraph.clearChoice();autofillSeen.clear();autofillBlockedFields.clear();autofillBlockedTopics.clear();}
-    else{const before=JSON.parse(needsDialog.dataset.beforeAutofill||'{}');for(const key of [...Object.keys(needsBindings),...extraFields]){const value=byId('needs-'+key).value;if(before.fields?.[key]!==value){if(!value)autofillBlockedFields.add(key);else autofillBlockedFields.delete(key);}}needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>{if(input.checked)autofillBlockedTopics.delete(input.value);else if(before.topics?.includes(input.value))autofillBlockedTopics.add(input.value);});}
+    if(resettingNeeds){multipleChoices.clear();graphChoices.clear();accents.clear();routeGraph.clearChoice();autofillSeen.clear();autofillBlockedFields.clear();autofillBlockedTopics.clear();autofillOwnedFields.clear();autofillOwnedTopics.clear();autofillPreviewKeys.clear();}
+    else{const before=JSON.parse(needsDialog.dataset.beforeAutofill||'{}');for(const key of [...Object.keys(needsBindings),...extraFields]){const value=byId('needs-'+key).value;if(before.fields?.[key]!==value){autofillOwnedFields.delete(key);if(!value)autofillBlockedFields.add(key);else autofillBlockedFields.delete(key);}}needsDialog.querySelectorAll('input[name="topics"]').forEach(input=>{if(input.checked!==before.topics?.includes(input.value))autofillOwnedTopics.delete(input.value);if(input.checked)autofillBlockedTopics.delete(input.value);else if(before.topics?.includes(input.value))autofillBlockedTopics.add(input.value);});}
     for(const[key,target]of Object.entries(needsBindings))byId(target).value=byId("needs-"+key).value;
     travelChoices=[...needsDialog.querySelectorAll('input[name="travel-modes"]:checked')].map(input=>input.value);byId('lead-transport').value=travelChoices[0]||'';
     if(!transportGroup&&hasTransportAnswers('U05')&&needsDialog.dataset.travelBefore!==JSON.stringify([...travelChoices].sort())){multipleChoices.delete('U05');accents.delete('U05');routeGraph.clearChoice('U05');}
     additionalNeeds=new Set([...needsDialog.querySelectorAll('input[name="topics"]:checked')].map(input=>input.value));
     needsExtra=Object.fromEntries(extraFields.map(key=>[key,byId("needs-"+key).value]));needsExtra.preferences=[...needsDialog.querySelectorAll('input[name="preferences"]:checked')].map(input=>input.value);
     if(needsExtra.finish)additionalNeeds.add("finish");if(needsExtra["plan-feature"]==="Место для работы")additionalNeeds.add("work");
-    for(const group of changedChoices){const values=[...group.querySelectorAll('input:checked')].map(input=>group.dataset.kind==='answers'?Number(input.value):input.value);setMeetingChoice(group.dataset.choiceScene,group.dataset.kind,values);}
+    if(!resettingNeeds)for(const group of changedChoices){const values=[...group.querySelectorAll('input:checked')].map(input=>group.dataset.kind==='answers'?Number(input.value):input.value);setMeetingChoice(group.dataset.choiceScene,group.dataset.kind,values);}
     syncChoiceNeeds(true);confirmIntake();intakeDraft={...intakeDraft,purpose:get("lead-purpose"),children:get("lead-children"),topic:get("lead-topic"),userSaved:true};needsDialog.close();show(true);
   },options);
 
@@ -1349,7 +1348,7 @@ function startManager(session, send) {
 
   function restart(restore=false) {
     if(!restore)try{sessionStorage.removeItem(meetingStorageKey);}catch(_){}
-    multipleChoices.clear();graphChoices.clear();travelChoices=[];autofillSeen.clear();autofillBlockedFields.clear();autofillBlockedTopics.clear();
+    multipleChoices.clear();graphChoices.clear();travelChoices=[];autofillSeen.clear();autofillBlockedFields.clear();autofillBlockedTopics.clear();autofillOwnedFields.clear();autofillOwnedTopics.clear();autofillPreviewKeys.clear();
     routeGraph.clearChoice();
     const sample = sampleInputs[get("practice")] || sampleInputs.none;
     order = get("route-mode") === "short" ? managerStory.short : managerStory.main;
@@ -1599,7 +1598,7 @@ function startManager(session, send) {
     byId('needs-title').textContent=overview?'Потребности клиента':'Потребности по текущему слайду';
     const purpose=get('lead-purpose'),children=get('lead-children');
     const labels=[purpose&&byId('lead-purpose').selectedOptions[0].textContent,
-      purpose==='self'&&children&&({yes:'С детьми',no:'Без детей'})[children],
+      children&&({yes:'С детьми',no:'Без детей'})[children],
       ...criteriaFor({...meetingRequest(),topic:get('lead-topic')}),...additionalNeeds,...explicitChoiceLabels(),...travelChoices.map(v=>({mt:'Общественный транспорт',auto:'На машине',pd:'Пешком'})[v])].map(value=>intakeTopics[value]?.label||value).filter(Boolean);
     if(get('work')==='yes')labels.push('Место для работы дома');
     const displayed=reviewedTransportNeeds()?labels.filter(label=>!['Дорога до важных мест','Поездки на машине','Время ежедневной дороги','Пешком'].includes(label)).map(label=>label==='На машине'?'Личный автомобиль':label==='На метро'?'Общественный транспорт':label):labels;
@@ -1657,15 +1656,39 @@ function startManager(session, send) {
   }
   function syncChoiceNeeds(fromNeeds=false){
     if(!choiceNeedsReady)return; // Do not interpret restored slots against the initial empty publication.
-    const selected=meetingChoiceGroups().flatMap(group=>{const values=(group.kind==='answers'?multipleChoices:graphChoices).get(sceneKey(group.scene,demoProject))||[];return group.options.filter(o=>values.includes(o.value)).map(option=>({key:JSON.stringify([group.id,option.value]),proposal:PresenterNeedAutofill.propose({question:group.title,...option})}));});
-    const fresh=selected.filter(x=>!autofillSeen.has(x.key));autofillSeen=new Set(selected.map(x=>x.key)); // Previewed answers must not become new client answers on exit.
-    if((!fromNeeds&&document.body.classList.contains('editor-on'))||!fresh.length)return;
-    const candidates={};for(const{proposal}of fresh){for(const topic of proposal.topics)if(!autofillBlockedTopics.has(topic))additionalNeeds.add(topic);for(const[k,v]of Object.entries({...proposal.fields,...proposal.extra})){(candidates[k]||=new Set()).add(v);}}
+    const raw=explicitNeedSources(true),keys=new Set(raw.map(x=>x.key)),fresh=raw.filter(x=>!autofillSeen.has(x.key));autofillSeen=keys;
+    for(const key of autofillPreviewKeys)if(!keys.has(key))autofillPreviewKeys.delete(key);
+    if(!fromNeeds&&document.body.classList.contains('editor-on')){for(const x of fresh)autofillPreviewKeys.add(x.key);return;}
+    const selected=raw.filter(x=>!autofillPreviewKeys.has(x.key)).map(x=>({...x,proposal:PresenterNeedAutofill.propose(x)}));
+    const desiredTopics=new Set(selected.flatMap(x=>x.proposal.topics).filter(t=>!autofillBlockedTopics.has(t)));
+    for(const topic of autofillOwnedTopics)if(!desiredTopics.has(topic)){additionalNeeds.delete(topic);autofillOwnedTopics.delete(topic);}
+    for(const {proposal,key}of selected)if(fresh.some(x=>x.key===key))for(const topic of proposal.topics)if(!autofillBlockedTopics.has(topic)&&!additionalNeeds.has(topic)){additionalNeeds.add(topic);autofillOwnedTopics.add(topic);}
+    const candidates={};for(const {proposal}of selected)for(const[k,v]of Object.entries({...proposal.fields,...proposal.extra}))(candidates[k]||=new Set()).add(v);
     const primary=[...additionalNeeds].filter(topic=>Object.values(needsGroups).some(group=>Object.hasOwn(group,topic)));if(primary.length===1)candidates.topic=new Set(primary);
-    for(const[key,values]of Object.entries(candidates)){if(values.size!==1||autofillBlockedFields.has(key))continue;const value=[...values][0],id=needsBindings[key];
-      if(id){const input=byId(id);if(input.value)continue;const mirror=({rooms:'room-count',budget:'price-limit'})[key],existing=mirror&&get(mirror);const next=existing||value;if(input.tagName==='SELECT'&&![...input.options].some(o=>o.value===next))continue;input.value=next;if(mirror&&!existing)byId(mirror).value=next;if(key==='children'&&!get('children')){byId('children').value=next;answers.children=next;syncSchoolControl();}if(key==='purpose'&&!answers.purpose)answers.purpose=next;
-      }else if(extraFields.includes(key)&&!needsExtra[key]){const input=byId('needs-'+key);if(input.tagName==='SELECT'&&![...input.options].some(o=>o.value===value))continue;needsExtra[key]=value;}
+    const currentValue=key=>needsBindings[key]?get(needsBindings[key]):needsExtra[key]||'';
+    for(const[key,previous]of autofillOwnedFields){
+      if(currentValue(key)!==previous){autofillOwnedFields.delete(key);continue;}
+      const values=candidates[key],next=values?.size===1?[...values][0]:'';
+      if(next!==previous){writeAutofillField(key,next,previous);if(values)autofillOwnedFields.set(key,next);else autofillOwnedFields.delete(key);}
     }
+    const freshCandidates={};for(const {proposal,key}of selected)if(fresh.some(x=>x.key===key))for(const[k,v]of Object.entries({...proposal.fields,...proposal.extra}))(freshCandidates[k]||=new Set()).add(v);
+    if(candidates.topic)freshCandidates.topic=candidates.topic;
+    for(const[key,values]of Object.entries(freshCandidates)){if(values.size!==1||candidates[key]?.size!==1||autofillBlockedFields.has(key)||currentValue(key))continue;const value=[...values][0],id=needsBindings[key];
+      if(id){const mirror=({rooms:'room-count',budget:'price-limit'})[key];if(mirror&&get(mirror))continue;}
+      const input=byId(id||'needs-'+key);if(!input||input.tagName==='SELECT'&&![...input.options].some(o=>o.value===value))continue;
+      writeAutofillField(key,value,'');autofillOwnedFields.set(key,value);
+    }
+  }
+  function explicitNeedSources(includePreview=false){
+    return meetingChoiceGroups().filter(group=>!stageHidden(group.stage)).flatMap(group=>{
+      const values=(group.kind==='answers'?multipleChoices:graphChoices).get(sceneKey(group.scene,demoProject))||[];
+      return group.options.filter(o=>values.includes(o.value)).map(option=>({key:JSON.stringify([group.id,option.value]),question:group.title,...option}));
+    }).filter(x=>includePreview||!autofillPreviewKeys.has(x.key));
+  }
+  function writeAutofillField(key,value,previous){
+    const id=needsBindings[key];if(id)byId(id).value=value;else needsExtra[key]=value;
+    const mirror=({rooms:'room-count',budget:'price-limit',children:'children'})[key];if(mirror&&(!get(mirror)||get(mirror)===previous))byId(mirror).value=value;
+    if(key==='children'){answers.children=value;syncSchoolControl();}if(key==='purpose')answers.purpose=value;
   }
   function explicitChoiceLabels(){
     return [...new Set(meetingChoiceGroups().flatMap(group=>{const values=group.kind==='answers'?(multipleChoices.get(sceneKey(group.scene))||[]):(graphChoices.get(sceneKey(group.scene))||[]);return group.options.filter(o=>values.includes(o.value)).map(o=>o.label);}))];
@@ -1738,7 +1761,7 @@ function startManager(session, send) {
   const meetingFields=[...new Set([...Object.values(needsBindings),'children','school','work','future','priority','room-count','price-limit','lead-route-limit'])];
   function persistMeeting(){
     if(!route?.length)return;
-    try{sessionStorage.setItem(meetingStorageKey,JSON.stringify({version:1,fields:Object.fromEntries(meetingFields.map(id=>[id,get(id)])),answers,additionalNeeds:[...additionalNeeds],needsExtra,autofill:{seen:[...autofillSeen],fields:[...autofillBlockedFields],topics:[...autofillBlockedTopics]},choices:[...multipleChoices],graphChoices:[...graphChoices],travelChoices,accents:[...accents],route:route.filter(s=>!s.lifePreview).map(s=>({id:s.id,project:s.project})),confirmedTopic,intakeDraft}));}catch{/* The live meeting remains usable when browser storage is unavailable. */}
+    try{sessionStorage.setItem(meetingStorageKey,JSON.stringify({version:1,fields:Object.fromEntries(meetingFields.map(id=>[id,get(id)])),answers,additionalNeeds:[...additionalNeeds],needsExtra,autofill:{seen:[...autofillSeen],fields:[...autofillBlockedFields],topics:[...autofillBlockedTopics],ownedFields:[...autofillOwnedFields],ownedTopics:[...autofillOwnedTopics],preview:[...autofillPreviewKeys]},choices:[...multipleChoices],graphChoices:[...graphChoices],travelChoices,accents:[...accents],route:route.filter(s=>!s.lifePreview).map(s=>({id:s.id,project:s.project})),confirmedTopic,intakeDraft}));}catch{/* The live meeting remains usable when browser storage is unavailable. */}
   }
   function restoreMeeting(){
     try{
@@ -1748,7 +1771,7 @@ function startManager(session, send) {
       additionalNeeds=new Set((saved.additionalNeeds||[]).filter(v=>typeof v==='string'&&v.length<80));needsExtra=saved.needsExtra||{};
       for(const[key,values]of saved.choices||[])if(typeof key==='string'&&Array.isArray(values))multipleChoices.set(key,values.filter(n=>Number.isInteger(n)&&n>0&&n<=20));
       for(const[key,values]of saved.graphChoices||[])if(typeof key==='string'&&Array.isArray(values))graphChoices.set(key,values.filter(v=>typeof v==='string'&&v.length<100));
-      const safeAutofill=key=>(saved.autofill?.[key]||[]).filter(v=>typeof v==='string'&&v.length<1600).slice(0,1000);autofillSeen=new Set(safeAutofill('seen'));autofillBlockedFields=new Set(safeAutofill('fields'));autofillBlockedTopics=new Set(safeAutofill('topics'));
+      const safeAutofill=key=>(saved.autofill?.[key]||[]).filter(v=>typeof v==='string'&&v.length<1600).slice(0,1000);autofillSeen=new Set(safeAutofill('seen'));autofillBlockedFields=new Set(safeAutofill('fields'));autofillBlockedTopics=new Set(safeAutofill('topics'));autofillOwnedTopics=new Set(safeAutofill('ownedTopics'));autofillPreviewKeys=new Set(safeAutofill('preview'));autofillOwnedFields=new Map((saved.autofill?.ownedFields||[]).filter(pair=>Array.isArray(pair)&&pair.length===2&&[...Object.keys(needsBindings),...extraFields].includes(pair[0])&&typeof pair[1]==='string'&&pair[1].length<=1200).slice(0,100));
       travelChoices=(saved.travelChoices||[]).filter(v=>['mt','auto','pd'].includes(v));
       for(const[key,value]of saved.accents||[])if(typeof key==='string'&&Number.isInteger(value)&&value>=0&&value<=20)accents.set(key,value);
       // Reload returns to the opening slide; the private request and all branch selections survive.

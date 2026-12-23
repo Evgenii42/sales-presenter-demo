@@ -42,5 +42,30 @@
   if(/вид|окна/.test(q)){const view={'на парк или лес':'На парк или лес','во двор':'Во двор','на город':'На город'}[a];if(view)extra.view=view;}
   return{topics:[...topics],fields,extra};
  }
- return{propose};
+ // A small deterministic vocabulary for suggested stories, separate from household facts.
+ function signals(option){
+  const p=propose(option),a=norm(option.label),values=new Set(p.topics);
+  if(p.fields.children==='yes'||/^(для детей|с детьми|семья с детьми)$/.test(a)||p.topics.includes('school')&&p.topics.includes('daycare'))values.add('family');
+  if(/^(для родителей|родители)$/.test(a))values.add('parents');
+  if(/^(есть собака|с собакой|для собаки)$/.test(a))values.add('dog');
+  if(/^(тишина и уединение|тишина|уединение)$/.test(a))values.add('quiet');
+  if(p.fields.purpose)values.add('purpose:'+p.fields.purpose);
+  if(/предчист|white box/.test(a))values.add('finish:prefinish');
+  else if(/без отделк/.test(a))values.add('finish:none');
+  else if(/чистов|готовая отделка/.test(a))values.add('finish:finished');
+  return [...values];
+ }
+ function defaults({options=[],sources=[],topics=[],blockedTopics=[],children='',purpose='',finish=''}){
+  const blocked=new Set(blockedTopics),known=new Set(topics.filter(t=>!blocked.has(t)));
+  for(const source of sources){const p=propose(source);for(const s of signals(source)){
+   if(p.fields.children&&children&&p.fields.children!==children&&s==='family')continue;
+   if(p.fields.purpose&&purpose&&p.fields.purpose!==purpose&&(s==='parents'||s.startsWith('purpose:')))continue;
+   if(!blocked.has(s))known.add(s);
+  }}
+  if(children==='yes'||known.has('school')||known.has('daycare'))known.add('family');
+  if(purpose){known.add('purpose:'+purpose);if(purpose==='relative'){known.add('parents');if(!blocked.has('health'))known.add('health');}}
+  if(finish)for(const s of signals({label:finish}))if(s.startsWith('finish:'))known.add(s);
+  return options.filter(o=>signals(o).some(s=>known.has(s)&&!blocked.has(s))).map(o=>o.value);
+ }
+ return{propose,defaults};
 });

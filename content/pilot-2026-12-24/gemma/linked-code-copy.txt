@@ -1,0 +1,15 @@
+Based on the provided code diff and manager copy, here are the actionable findings:
+
+1.  **Bug (Logic/State):** In `syncChoiceNeeds`, the `autofillPreviewKeys` set is modified during iteration (`for (const key of autofillPreviewKeys) if (!keys.has(key)) autofillPreviewKeys.delete(key);`). In JavaScript, deleting elements from a Set while iterating over it can lead to skipped elements.
+    *   **Fix:** Use `for (const key of [...autofillPreviewKeys])` to iterate over a shallow copy.
+
+2.  **Bug (Data Integrity):** In `restoreMeeting`, the `autofillOwnedFields` Map is restored using `Array.isArray(pair)` and `includes` checks, but the `save` logic in `persistMeeting` does not explicitly ensure the `Map` is converted to an array of entries (e.g., `[...autofillOwnedFields]`) before stringifying, which will result in an empty object `{}` in `sessionStorage`.
+    *   **Fix:** Update `persistMeeting` to save `autofill: { ..., ownedFields: [...autofillOwnedFields] }`.
+
+3.  **Bug (UI/UX):** In `startManager`, the `resettingNeeds` block clears `autofillOwnedFields` and `autofillOwnedTopics`, but the `else` block (standard submission) only deletes from `autofillOwnedFields` if the value changes. If a user manually changes a field that was previously autofilled, the `autofillOwnedFields` entry is deleted, but the `autofillOwnedTopics` entry is not explicitly cleaned up for that specific field's topic.
+    *   **Fix:** Ensure `autofillOwnedTopics` is pruned when a field's value is manually changed or cleared.
+
+4.  **Misleading Assertion (Manager Copy):** In scene `S71.1`, the text states: *"Результатов акустических испытаний квартир в исходных материалах нет"* (There are no acoustic test results in the source materials). However, the code in `B07` and `S71.1` implies the manager should discuss soundproofing based on wall/floor construction. While not a "fact" error, the copy creates a discrepancy between the "proof" (construction specs) and the "result" (lack of testing).
+    *   **Fix:** Maintain the discrepancy as requested (it is a necessary material distinction between construction specs and empirical testing results).
+
+**No other concrete bugs demonstrated.**

@@ -1,0 +1,74 @@
+{
+  "live": false,
+  "checks": [
+    {
+      "name": "Every client field, object, image and graph is unchanged",
+      "ok": true
+    },
+    {
+      "name": "All 51 copy changes match their exact receipts",
+      "ok": true
+    },
+    {
+      "name": "E01.1 school/daycare facts preserved verbatim",
+      "ok": true
+    },
+    {
+      "name": "E01.3 school/daycare facts preserved verbatim",
+      "ok": true
+    },
+    {
+      "name": "B07 useful reference is rendered",
+      "ok": true
+    },
+    {
+      "name": "B07 manager reference stays off the client stage",
+      "ok": true
+    },
+    {
+      "name": "S71.1 useful reference is rendered",
+      "ok": true
+    },
+    {
+      "name": "S71.1 manager reference stays off the client stage",
+      "ok": true
+    },
+    {
+      "name": "S76.2 useful reference is rendered",
+      "ok": true
+    },
+    {
+      "name": "S76.2 manager reference stays off the client stage",
+      "ok": true
+    },
+    {
+      "name": "E04.1 useful reference is rendered",
+      "ok": true
+    },
+    {
+      "name": "E04.1 manager reference stays off the client stage",
+      "ok": true
+    },
+    {
+      "name": "E04.2 useful reference is rendered",
+      "ok": true
+    },
+    {
+      "name": "E04.2 manager reference stays off the client stage",
+      "ok": true
+    },
+    {
+      "name": "C-611a4a8c-f423-5f57-b22a-dd9e4225a110 useful reference is rendered",
+      "ok": true
+    },
+    {
+      "name": "C-611a4a8c-f423-5f57-b22a-dd9e4225a110 manager reference stays off the client stage",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

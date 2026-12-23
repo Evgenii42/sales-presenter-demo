@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict'),{defaults,propose}=require('../outputs/eco-bunino-hugo/static/need-autofill.js');
+const options=[{value:1,label:'Школа и детские сады'},{value:2,label:'Спорт и прогулки'},{value:3,label:'Магазины и сервисы'},{value:4,label:'Поликлиники и аптеки'}];
+const choose=x=>defaults({options,...x});
+assert.deepEqual(choose({children:'yes'}),[1]);
+assert.deepEqual(choose({children:'no'}),[]);
+assert.deepEqual(choose({sources:[{label:'Для детей'}]}),[1]);
+assert.deepEqual(choose({sources:[{question:'Кто будет жить в квартире?',label:'С детьми'}],children:'no'}),[]);
+assert.deepEqual(choose({purpose:'relative'}),[4]);
+assert.deepEqual(choose({sources:[{label:'Активные выходные'}]}),[2]);
+assert.deepEqual(choose({topics:['sport','shops']}),[2,3]);
+assert.deepEqual(choose({topics:['sport'],blockedTopics:['sport']}),[]);
+assert.deepEqual(defaults({options:[{value:2,label:'Для детей'},{value:7,label:'Есть собака'}],children:'yes'}),[2]);
+assert.deepEqual(defaults({options:[{value:1,label:'Школа'},{value:2,label:'Детский сад'}],children:'yes'}),[],'no age-specific choice from generic household');
+assert.deepEqual(defaults({options:[{value:1,label:'Посмотреть чистовую'},{value:2,label:'Посмотреть предчистовую'},{value:3,label:'Посмотреть без отделки'}],finish:'White box'}),[2]);
+assert.deepEqual(propose({question:'Как проводите свободное время?',label:'Для детей'}).fields,{},'interest does not invent household');
+console.log('12 linked need vocabulary checks passed');
