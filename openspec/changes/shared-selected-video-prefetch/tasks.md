@@ -6,4 +6,4 @@
 - [x] Verify explicit Next through a static prologue uses one speculative download in both windows.
 - [x] Check route changes, late warm client, editor suppression and controlled latency; compare network requests.
 - [x] Review final code with Gemma; run integration/build/spec checks.
-- [ ] Publish guarded runtime without author data changes and verify actual Pages.
+- [x] Publish guarded runtime without author data changes and verify actual Pages.

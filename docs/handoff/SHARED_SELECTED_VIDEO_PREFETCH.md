@@ -34,3 +34,7 @@
 - Сцена и editor канал могут переставляться, но descriptor и Blob отправляются по одному editor каналу. Guard + одноразовый late-request покрывают пропущенный пакет; cold fallback сохраняется.
 
 Ревью модели дополняет реальные проверки, не заменяет их. После публикации нужен `tests/selected-next-shared-public.cjs` без fixtures и подмены connection; он сверяет реальные Git bytes трех runtime модулей, новый client URL и оба окна. Если реальное соединение определено как медленное, фиксируется намеренный skip, а не выдается успешный prefetch.
+
+## Actual Pages verification
+
+main `6020b46`, Pages run `51455868067`: success. Actual HTTPS checks: 8/8 with observed 3g eligibility intentionally skipping speculation; 13/13 with only the eligibility indicator forced to 4g. No document/media fixtures in either public run. Eligible run proves one manager speculative request, Blob adoption in both windows and late client, explicit Next, manual pause and caps. It is not a physical 4g or overall performance benchmark. See outputs/shared-selected-video-prefetch/public-*.json.
