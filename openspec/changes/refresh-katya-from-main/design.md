@@ -1,0 +1,9 @@
+# Design
+
+Seven changes in seven existing records: six manager cues (U05,E04.2,S61.4,S61.5,S61.6,S62.1) and one client title S61.1 «Качели и отдых в тени».210records, no graph, image, geometry, movie or runtime change. Source current root main JSON e883a1d is authoritative; its static canonical mirror was stale after three normal UI publications, so mirror it byte-exactly as part of this metadata release without changing root main content.
+
+Katya current/base/accepted source/canonical become exact new main bytes. Initial content commit contains those Katya files; accepted receipt pins it. Final main/cache commit is its child, both main and Katya advance atomically. Old Katya57df6b4 is already ancestor of e883a1d, retaining history without force. Preserve all other author refs, documents and receipts, including Nikita57df6b4. Fresh source/target checks before push; concurrent changes stop release.
+
+Katya published document equals her old base, zero published author edits to merge. This says nothing about unpublished drafts on her computer. Existing unchanged recovery archives a complete old draft before replacing a changed base. A controlled browser test verifies synthetic quoted note is in that downloadable archive and new source loads; no claim that unpublished notes automatically merge into new text. No local user drafts are accessed or published. Comments remain ordinary quoted text, no special UI/build. Existing export works without GitHub credentials; remote Publish still needs them.
+
+Candidate browser verifies all seven visible values, copied editor quote/reload/export/privacy, exact scope and recovery. Public tests after delivery use no content fixtures and compare full document/caches hashes. First Gemma review text-only, source values copied verbatim; source cue/title keys are existing supported fields (not schema additions as review wording suggested). Together disabled.

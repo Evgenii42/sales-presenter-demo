@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "Old baseline has local quoted draft",
+      "ok": true
+    },
+    {
+      "name": "Changed baseline preserves complete old draft before reset",
+      "ok": true
+    },
+    {
+      "name": "New main title loads after preserving old draft",
+      "ok": true
+    },
+    {
+      "name": "Archived feedback can be downloaded",
+      "ok": true
+    }
+  ]
+}
