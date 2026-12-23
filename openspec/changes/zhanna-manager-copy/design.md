@@ -1,0 +1,9 @@
+# Design
+
+Freeze source codex/edit/zhanna6384f09 and current main/Nikita5aad3f3. Source has58pending changes against team/accepted/zhanna.49are manager copy:33manager-cue,9manager-cue-action,7manager-cue-proof in34existing exact frame keys. All contexts are brand/common/index0, no guessing by screen title or image. Four deliberate empty actions are copied as empty strings. Five affected screens are hidden and remain hidden;29active frames are checked in the actual app. Newer acoustic wall/floor information, clinic/source details and block9 scripts are preserved because the37other main/source differences are inherited stale source, not Zhanna's new edits. No source-only screens reintroduced.
+
+Apply only those49field values and new revision/updatedAt to final and Nikita documents. All other fields, every object/caption/image/position, all graphs/hidden/skipped lists and media bytes remain identical. Browser compares client signatures before/after, exact manager text source with active frame identity, privacy, and empty values.
+
+Update Nikita base/accepted to the resulting exact document, with a receipt pinned to an intermediate immutable content commit containing that document. Main and Nikita atomically fast-forward to the common final release commit. Keep Zhanna branch and receipt unchanged. Partially update team/accepted/zhanna with only the49imported manager fields; her9other pending client edits remain pending rather than being silently accepted. No full-source merge or user draft import.
+
+First Gemma review text-only; model concerns about semantic/partial-state mismatch addressed with exact frame matching, explicit empty values, before/after client comparison and atomic guarded common SHA. Fresh main/Nikita/source guards before push. Prior main remains ancestor; no force. Real public checks after Pages delivery use no content fixtures and compare exact deployed JSON hashes and all visible imported manager fields.

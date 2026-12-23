@@ -1,0 +1,3 @@
+# First Gemma review dispositions
+
+HTTP200/nonempty/stop. Text-only. Exact frame identity and before/after client signatures check semantics/binding without changing media or navigation. Four empty actions are explicit values in the source Git snapshot, not missing fields; they are preserved, not filled. Atomic non-forced update covers both targets; intermediate content commit is unreachable from target refs until the final guarded push. Final source/main/Nikita heads checked before push. Other37differences are intentionally not imported, and partial acceptance leaves9client edits pending. No independent factual/legal/video approval is claimed.
