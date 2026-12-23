@@ -1,0 +1,18 @@
+# Nikita promoted as primary: merge and actual site verified
+
+Main and codex/edit/nikitas are identical Git head5aad3f3912f91d8ae7e376f4db66ad6a7ca3420b. Actual two-parent merge: previous main4a92b9034d69e68a6371dd9680583db59ea9bbf2 and Nikita6b88f74e519583ed4bbe4a4425780a459749de5a. Atomic non-forced push updated both refs together and created codex/archive/main-before-nikita-2026-12-23 at exact old main. Both histories retained as parents.105changed paths against old main, exact allowlist only. Registry, other author refs/documents/accepted snapshots and existing tested root/canonical runtime retained.
+
+Exact frozen Nikita document210records, SHA256858129c258fb70a940ca6786b548a4e4cb9591d2b8506cec041b6fbcc83928d4, now equals final root/canonical, Nikita cache, baseline and accepted snapshot. No graph, scene, movie or text re-authoring. Nikita accepted receipt pins source6b88f74, allowing zero pending previous edits and a clean next edit. No new auto-sync pipeline, local draft import or collection of private meeting values. Old final192records preserved as previous-final.json and complete old main in archive branch.
+
+102referenced media verified.23root files missing from main copied from original author blobs;60canonical media mirrors repaired.204exact Git media blobs match plan; all107complete public hashes passed (four current documents,102media,one archived document). No movie re-encoding or existing other-author asset overwrite.
+
+Pages51212538585 completed/success. Actual public browser with NO document/media fixtures passed52checks: final and Nikita receive the exact source document; real app validates it; representative stages and two-window content match; clinic, acoustics, newly hosted dog episode, clean-finish story and layouts autoplay whole-frame with private controls; paused chapter seeking reaches18s in both windows; need selection keeps scene/title/same media DOM; private synthetic budget stays in meeting state and projects to closing, editing stays manager-only. Zero page errors. Native hidden-window/capture/Tolk interoperability not claimed. Local candidate52browser and218data checks also passed.19merge unit tests, build and strict OpenSpec122/122 passed.
+
+A normal Git merge-tree probe showed HTML/AGENTS conflicts and an automatic change from the older author manager.js. Resolved shared code to current main (the code already used to show Nikita) and content to exact author document, rather than replacing newer fixes with stale author runtime. Merge commit has both old heads as parents. First staging attempt refused ignored canonical media/editor paths: no refs changed; retry explicitly added only allowlisted media, no ignore-rule changes or forced push. Both negative probes retained in private work; they are not production failures.
+
+First Gemma review HTTP200/nonempty/stop, text-only; independent data/media/browser verification listed above. Gemma findings/dispositions preserved. Together disabled, no model process started. Final evidence commit goes to codex/promote-nikita-main ONLY so main and Nikita remain identical and the delivered deployment is not restarted.
+
+Primary: https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=final
+Nikita: https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=nikitas
+
+Recheck from checkout: create ignored work directory, copy this folder's plan.json to work/plan.json, set PROMOTE_LIVE=1 and run node tests/promote-nikita-main.cjs with repository npm dependencies. This verifies the frozen release; a later intentional source change will require a new plan rather than silently accepting a new snapshot.

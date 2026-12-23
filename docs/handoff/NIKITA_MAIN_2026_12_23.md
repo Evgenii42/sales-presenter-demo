@@ -10,3 +10,5 @@ Primary link: https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace
 Nikita link: https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=nikitas
 
 Evidence and actual public receipt follow in outputs/promote-nikita-main-2026-12-23 on the review branch after Pages delivery. First Gemma review is text-only; browser/media checks are separate. Together disabled. No unrelated process/model started.
+
+Verified actual public release5aad3f3, Pages51212538585 success.52public browser,107full HTTPS hashes,204Git media blobs,218candidate data and52candidate browser checks. Both refs remain identical, other author refs unchanged. Evidence: outputs/promote-nikita-main-2026-12-23/REPORT.md on codex/promote-nikita-main. Evidence-only follow-up is not pushed to main or Nikita.
