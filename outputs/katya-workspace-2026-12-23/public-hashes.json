@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "path": "presentation-edits.json",
+      "sha256": "cf9c72359c0d3f8263c39434719671f4ae0997d606268e7c1d646b3b2661cb86",
+      "passed": true
+    },
+    {
+      "path": "workspaces/katya/presentation-edits.json",
+      "sha256": "cf9c72359c0d3f8263c39434719671f4ae0997d606268e7c1d646b3b2661cb86",
+      "passed": true
+    },
+    {
+      "path": "workspaces/katya/base.json",
+      "sha256": "cf9c72359c0d3f8263c39434719671f4ae0997d606268e7c1d646b3b2661cb86",
+      "passed": true
+    },
+    {
+      "path": "team/accepted/katya.json",
+      "sha256": "cf9c72359c0d3f8263c39434719671f4ae0997d606268e7c1d646b3b2661cb86",
+      "passed": true
+    },
+    {
+      "path": "workspace-registry.json",
+      "sha256": "b9e1b207398a295543a108789ae451f8125f45b27f9ac6c49f2c59e0a1667601",
+      "passed": true
+    },
+    {
+      "path": "team-state.json",
+      "sha256": "87605eabfc1f374ca97fa568b0d27f796eb4258a92a71d6f2c22f4cad81cf009",
+      "passed": true
+    }
+  ]
+}
