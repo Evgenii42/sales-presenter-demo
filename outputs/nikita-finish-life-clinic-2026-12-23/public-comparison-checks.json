@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "name": "Six comparison pairs",
+      "ok": true
+    },
+    {
+      "name": "No eager movie downloads",
+      "ok": true
+    },
+    {
+      "name": "Experiment explicitly labelled",
+      "ok": true
+    },
+    {
+      "name": "Comparison no overflow 1366",
+      "ok": true
+    },
+    {
+      "name": "Comparison no overflow 390",
+      "ok": true
+    },
+    {
+      "name": "Two selected videos ready",
+      "ok": true
+    },
+    {
+      "name": "Both play",
+      "ok": true
+    },
+    {
+      "name": "Both pause",
+      "ok": true
+    },
+    {
+      "name": "Both restart",
+      "ok": true
+    },
+    {
+      "name": "Selection unloads old videos",
+      "ok": true
+    },
+    {
+      "name": "Second pair loads correct scene",
+      "ok": true
+    },
+    {
+      "name": "No comparison JavaScript errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

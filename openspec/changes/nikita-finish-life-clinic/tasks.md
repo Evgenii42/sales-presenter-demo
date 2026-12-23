@@ -6,5 +6,5 @@
 - [x] Complete first Gemma text review and preserve empty response as negative evidence.
 - [x] Pass candidate manager/client playback, chapter seeking, review and comparison checks.
 - [x] Validate strict OpenSpec and root/canonical equality.
-- [ ] Host assets, verify full HTTPS hashes, then activate guarded Nikita author commit.
-- [ ] Verify actual deployed manager/client movies and review page.
+- [x] Host assets, verify full HTTPS hashes, then activate guarded Nikita author commit.
+- [x] Verify actual deployed manager/client movies and review page.

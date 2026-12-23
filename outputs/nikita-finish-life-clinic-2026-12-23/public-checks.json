@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3 manager correct movie autoplay/contain/private controls",
+      "ok": true
+    },
+    {
+      "name": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3 client correct movie autoplay/contain/private controls",
+      "ok": true
+    },
+    {
+      "name": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3 chapters retained",
+      "ok": true
+    },
+    {
+      "name": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3 chapter seeks client",
+      "ok": true
+    },
+    {
+      "name": "E04.2 manager correct movie autoplay/contain/private controls",
+      "ok": true
+    },
+    {
+      "name": "E04.2 client correct movie autoplay/contain/private controls",
+      "ok": true
+    },
+    {
+      "name": "E04.2 chapters retained",
+      "ok": true
+    },
+    {
+      "name": "E04.2 chapter seeks client",
+      "ok": true
+    },
+    {
+      "name": "Client does not expose manager controls",
+      "ok": true
+    },
+    {
+      "name": "Accepted acoustics still uses exact r04 source",
+      "ok": true
+    },
+    {
+      "name": "New block9 planning story retained",
+      "ok": true
+    },
+    {
+      "name": "Other three block9 pilot films have unchanged SHA",
+      "ok": true
+    },
+    {
+      "name": "Pharmacy remains accepted photo-led r04",
+      "ok": true
+    },
+    {
+      "name": "Zero JavaScript errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

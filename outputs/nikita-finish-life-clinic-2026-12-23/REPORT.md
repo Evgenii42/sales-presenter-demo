@@ -1,0 +1,16 @@
+# Nikita: public release verified
+
+Hosting4a92b9034d69e68a6371dd9680583db59ea9bbf2; author6b88f74e519583ed4bbe4a4425780a459749de5a, parentc531655. Pages51209063396 completed/success. Main and all other author refs verified unchanged except the intended hosting/Nikita updates. No force. Exact45-file hosting allowlist; author commit changes only Nikita JSON source+canonical. Every graph and unrelated record preserved; one clean definition, its new active frame, and one existing clinic frame change.
+
+Two movies fully decoded: clean finish5afcc140bb57 and clinic66b1e5d33942. Each24s,600frames,25fps VP9/yuv420p/silent. Actual local final frames inspected. Four supplied finish pictures remain whole with coherent couple actions. Clinic facade, same-reception higher-resolution mirror and profile-attributed corridor; source-attribution limitations in published sources.json and manager proof. No independent EXIF/location or current-month furniture verification claimed. Unverified ultrasound room excluded. Press watermarked images used only for corroboration and not published in the movie. No patient access/treatment promises.
+
+Actual public browser checks without document/media fixtures:14manager/client playback/whole-frame/private-controls/chapter-seek/regression,23review functionality,12comparison page,7new-video deep-link/exact-source/playback/hash-identity. All passed, zero page errors. Seven complete HTTPS hashes verify both movies/posters plus comparison HTML/JSON and review JS before author activation. Review generic log says13previous in its old label; assertion dynamically checked actual manifest40current+14previous. Old hash-specific notes/export preserved. Local candidate15checks includes full graph/unrelated-record scope; strict OpenSpec121/121.
+
+Other three block9 movies remain byte-identical pilot versions. Pharmacy exact dcc0ee0f6b44, acoustics exact2f2e4a23ba24, routes and every graph unchanged. Six block5 overlays labelled experimental with original/revision comparison; no claim owner approval. Comparison has no eager WebM requests and loads only selected pair. No player/runtime behaviour changes, no native hidden-window/video-call interoperability claim.
+
+First clean-story Gemma review was nonempty. Initial clinic review returned HTTP200 but content empty at600tokens; preserved privately as negative, retry1600tokens produced nonempty finish_reason=stop. Review text is separate from actual frame inspection and not a legal approval. Current-interior recency is not established by archive photographs; source limits documented. Together remained off and no model process started. One combined candidate test initially intercepted an unrelated movie missing from sparse checkout (ENOENT); harness changed to continue unrelated remote requests, no product code change. Actual final public tests passed.
+
+Review clean: https://evgenii42.github.io/sales-presenter-demo/video-review/nikita/#video=C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3-5afcc140bb57
+Review clinic: https://evgenii42.github.io/sales-presenter-demo/video-review/nikita/#video=E04.2-66b1e5d33942
+All: https://evgenii42.github.io/sales-presenter-demo/video-review/nikita/
+Experiment: https://evgenii42.github.io/sales-presenter-demo/content/meeting-2026-12-23/infrastructure-sketch/compare.html

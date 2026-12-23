@@ -15,3 +15,5 @@ Gemma: initial clinic answer exhausted600 tokens with empty content; raw respons
 Gemma retry returned HTTP200, nonempty answer and finish_reason=stop. Dispositions: final actual six clinic frames inspected; people stay on floor and share photograph transform, no removed source objects. Source date remains archival/unknown; the movie is an attributed photograph example, not a promise of current furniture/navigation. No claim current-month on-site validation.
 
 Private candidate harness initial combined test intercepted an unrelated stage5 file absent from the sparse worktree and failed ENOENT. Fixed only test route to continue unchanged remote media; no player changes. Earlier clean-only9 checks passed.
+
+Actual public verification complete: hosting4a92b90, author6b88f74, Pages51209063396 success.14core+23review+12comparison+7new-review checks passed,7full HTTPS hashes. See outputs/nikita-finish-life-clinic-2026-12-23/REPORT.md and JSON receipts.
