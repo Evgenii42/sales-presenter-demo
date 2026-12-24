@@ -9,7 +9,7 @@ try{await fs.cp(path.join(root,'workspaces'),path.join(source,'workspaces'),{rec
 try{await fs.cp(path.join(root,'media','editor'),path.join(source,'media','editor'),{recursive:true});}catch(error){if(error.code!=='ENOENT')throw error;}
 for(const name of ['workspace-registry.json','team-state.json']){try{await fs.copyFile(path.join(root,name),path.join(source,name));}catch(e){if(e.code!=='ENOENT')throw e;}}
 try{await fs.cp(path.join(root,'team'),path.join(source,'team'),{recursive:true});}catch(e){if(e.code!=='ENOENT')throw e;}
-const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.webm':'video/webm','.png':'image/png','.jpg':'image/jpeg','.md':'text/plain; charset=utf-8'};
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.webm':'video/webm','.mp4':'video/mp4','.png':'image/png','.jpg':'image/jpeg','.md':'text/plain; charset=utf-8'};
 http.createServer(async(req,res)=>{
  try{
   const requestPath=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
