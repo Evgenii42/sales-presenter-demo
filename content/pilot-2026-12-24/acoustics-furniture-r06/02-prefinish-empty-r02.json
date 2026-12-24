@@ -1,0 +1,72 @@
+{
+  "id": "02-prefinish-empty-r02",
+  "scenes": [
+    {
+      "src": "../finish-empty/inputs/prefinish-01.jpg",
+      "title": "Начнем с проекта кухни",
+      "art": "kitchen",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/prefinish-01.jpg",
+      "camera": {
+        "cx": 0.5,
+        "cy": 0.48,
+        "focal": 0.66,
+        "eye": 1.6
+      },
+      "placement": {
+        "x": -0.9,
+        "z": 5.6,
+        "width": 2.0
+      }
+    },
+    {
+      "src": "../finish-empty/inputs/prefinish-05.jpg",
+      "title": "Спланируем спокойную спальню",
+      "art": "bed",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/prefinish-05.jpg",
+      "camera": {
+        "cx": 0.49,
+        "cy": 0.46,
+        "focal": 0.66,
+        "eye": 1.6
+      },
+      "placement": {
+        "x": -0.7,
+        "z": 3.8,
+        "nightstand": true
+      }
+    },
+    {
+      "src": "../finish-empty/inputs/prefinish-03.jpg",
+      "title": "Продумать технику в санузле",
+      "art": "bath",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/prefinish-03.jpg",
+      "camera": {
+        "cx": 0.54,
+        "cy": 0.49,
+        "focal": 0.72,
+        "eye": 1.6,
+        "viewport": [
+          0.5,
+          0,
+          0.5,
+          1
+        ]
+      },
+      "placement": {
+        "x": 0,
+        "z": 2.45
+      }
+    }
+  ],
+  "width": 1920,
+  "height": 1080,
+  "fonts": "../finish-empty/inputs/fonts",
+  "renderers": [
+    "code/finish-render.js"
+  ],
+  "frames": 570,
+  "seconds": 22.8
+}

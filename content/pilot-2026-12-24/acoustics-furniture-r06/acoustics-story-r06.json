@@ -1,0 +1,151 @@
+{
+  "width": 1600,
+  "height": 778,
+  "fps": 25,
+  "scenes": [
+    {
+      "src": "../evgenii-panel-review/acoustics/inputs/dining.webp",
+      "original": "content/pilot-2026-12-24/evgenii-panel-review/acoustics/inputs/dining.webp",
+      "title": "Вечер дома",
+      "sub": "В одной комнате звонок, в другой уже отдыхают",
+      "motif": "call",
+      "frames": 125,
+      "startFrame": 0,
+      "endFrame": 125,
+      "zoom": 0,
+      "description": "call / dining.webp",
+      "animationSpeed": 1
+    },
+    {
+      "src": "../evgenii-panel-review/acoustics/inputs/living.webp",
+      "original": "content/pilot-2026-12-24/evgenii-panel-review/acoustics/inputs/living.webp",
+      "title": "Голос и музыка — воздушный шум",
+      "sub": "Масса стены ослабляет передачу звука",
+      "motif": "air",
+      "frames": 100,
+      "startFrame": 125,
+      "endFrame": 225,
+      "zoom": 0,
+      "description": "air / living.webp",
+      "animationSpeed": 1.4
+    },
+    {
+      "src": "../finish-empty/inputs/raw-03.jpg",
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/raw-03.jpg",
+      "title": "Между соседними квартирами",
+      "sub": "Толщина и материал стены влияют на звукоизоляцию",
+      "motif": "wallcut",
+      "frames": 125,
+      "startFrame": 225,
+      "endFrame": 350,
+      "zoom": 0,
+      "description": "wallcut / raw-03.jpg",
+      "animationSpeed": 1.4
+    },
+    {
+      "src": "../finish-empty/inputs/raw-01.jpg",
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/raw-01.jpg",
+      "title": "Герметичные стыки важны",
+      "sub": "Заполнение шва перекрывает путь через щель",
+      "motif": "seam",
+      "frames": 75,
+      "startFrame": 350,
+      "endFrame": 425,
+      "zoom": 0,
+      "description": "seam / raw-01.jpg",
+      "animationSpeed": 1.4,
+      "crop": [
+        0.44,
+        0.38,
+        0.55,
+        0.6
+      ]
+    },
+    {
+      "src": "../finish-empty/inputs/prefinish-05.jpg",
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/prefinish-05.jpg",
+      "title": "Внутренние перегородки — 80 мм",
+      "sub": "Отделяют комнаты и санузлы внутри квартиры",
+      "motif": "inside",
+      "frames": 75,
+      "startFrame": 425,
+      "endFrame": 500,
+      "zoom": 0,
+      "description": "inside / prefinish-05.jpg",
+      "animationSpeed": 1.4
+    },
+    {
+      "src": "../finish-empty/inputs/clean-living.jpg",
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/clean-living.jpg",
+      "title": "Шаги — источник ударного шума",
+      "sub": "Железобетонное перекрытие — 200 мм",
+      "motif": "step",
+      "frames": 100,
+      "startFrame": 500,
+      "endFrame": 600,
+      "zoom": 0,
+      "description": "step / clean-living.jpg",
+      "animationSpeed": 1.4
+    },
+    {
+      "src": "../finish-empty/inputs/raw-01.jpg",
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/raw-01.jpg",
+      "title": "Стыки стены и пола тоже важны",
+      "sub": "Колебания передаются через соединения",
+      "motif": "flank",
+      "frames": 75,
+      "startFrame": 600,
+      "endFrame": 675,
+      "zoom": 0,
+      "description": "flank / raw-01.jpg",
+      "animationSpeed": 1.4,
+      "crop": [
+        0.02,
+        0.46,
+        0.78,
+        0.54
+      ]
+    },
+    {
+      "src": "../finish-empty/inputs/prefinish-01.jpg",
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/prefinish-01.jpg",
+      "title": "Упругий слой смягчает удар",
+      "sub": "Отделяет стяжку от перекрытия",
+      "motif": "cushion",
+      "frames": 100,
+      "startFrame": 675,
+      "endFrame": 775,
+      "zoom": 0,
+      "description": "cushion / prefinish-01.jpg",
+      "animationSpeed": 1.4,
+      "crop": [
+        0.08,
+        0.61,
+        0.84,
+        0.39
+      ]
+    },
+    {
+      "src": "../evgenii-panel-review/acoustics/inputs/quiet.webp",
+      "original": "content/pilot-2026-12-24/evgenii-panel-review/acoustics/inputs/quiet.webp",
+      "title": "Больше спокойствия дома",
+      "sub": "Меньше посторонних звуков — больше времени для себя",
+      "motif": "rest",
+      "frames": 125,
+      "startFrame": 775,
+      "endFrame": 900,
+      "zoom": 0,
+      "description": "rest / quiet.webp",
+      "animationSpeed": 1
+    }
+  ],
+  "id": "acoustics-story-r06",
+  "seconds": 36.0,
+  "frames": 900,
+  "fonts": "../evgenii-panel-review/acoustics/inputs",
+  "renderers": [
+    "../evgenii-panel-review/acoustics/sketch-r04/assets/render.js",
+    "../evgenii-panel-review/acoustics/sketch-r04/assets/technical.js",
+    "code/acoustic-story.js"
+  ]
+}

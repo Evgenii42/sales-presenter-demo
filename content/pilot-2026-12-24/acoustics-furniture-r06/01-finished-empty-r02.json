@@ -1,0 +1,65 @@
+{
+  "id": "01-finished-empty-r02",
+  "scenes": [
+    {
+      "src": "../finish-empty/inputs/clean-kitchen-2.jpg",
+      "title": "Кухню добавим под свой вкус",
+      "art": "kitchen",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/clean-kitchen-2.jpg",
+      "camera": {
+        "cx": 0.5,
+        "cy": 0.48,
+        "focal": 0.68,
+        "eye": 1.6
+      },
+      "placement": {
+        "x": -1.42,
+        "z": 6.28,
+        "width": 2.47
+      }
+    },
+    {
+      "src": "../finish-empty/inputs/clean-living.jpg",
+      "title": "Нарисуем будущую гостиную",
+      "art": "sofa",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/clean-living.jpg",
+      "camera": {
+        "cx": 0.7,
+        "cy": 0.48,
+        "focal": 0.7,
+        "eye": 1.6
+      },
+      "placement": {
+        "x": -1.82,
+        "z": 5.0
+      }
+    },
+    {
+      "src": "../finish-empty/inputs/clean-bedroom.jpg",
+      "title": "Выберем место для кровати",
+      "art": "bed",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/clean-bedroom.jpg",
+      "camera": {
+        "cx": 0.53,
+        "cy": 0.49,
+        "focal": 0.7,
+        "eye": 1.6
+      },
+      "placement": {
+        "x": -0.15,
+        "z": 4.65
+      }
+    }
+  ],
+  "width": 1920,
+  "height": 1080,
+  "fonts": "../finish-empty/inputs/fonts",
+  "renderers": [
+    "code/finish-render.js"
+  ],
+  "frames": 570,
+  "seconds": 22.8
+}

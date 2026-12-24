@@ -1,0 +1,84 @@
+{
+  "checks": [
+    {
+      "name": "Only four existing records and three new media frame keys change",
+      "ok": true
+    },
+    {
+      "name": "Main, other authors and shared runtime are exact",
+      "ok": true
+    },
+    {
+      "name": "Immutable complete silent WebM and chapters acoustics-story-r06-web",
+      "ok": true
+    },
+    {
+      "name": "Immutable complete silent WebM and chapters 01-finished-empty-r02",
+      "ok": true
+    },
+    {
+      "name": "Immutable complete silent WebM and chapters 02-prefinish-empty-r02",
+      "ok": true
+    },
+    {
+      "name": "Immutable complete silent WebM and chapters 03-without-finish-empty-r02",
+      "ok": true
+    },
+    {
+      "name": "Restored five-second introduction, nine concepts and varied sources",
+      "ok": true
+    },
+    {
+      "name": "A front solid occludes a rear edge and preserves a front edge",
+      "ok": true
+    },
+    {
+      "name": "Contour characters and book actually produce nonempty strokes",
+      "ok": true
+    },
+    {
+      "name": "Actual manager and client load acoustics-story-r06-web",
+      "ok": true
+    },
+    {
+      "name": "Actual manager and client load 01-finished-empty-r02",
+      "ok": true
+    },
+    {
+      "name": "Actual manager and client load 02-prefinish-empty-r02",
+      "ok": true
+    },
+    {
+      "name": "Actual manager and client load 03-without-finish-empty-r02",
+      "ok": true
+    },
+    {
+      "name": "Need choice still preserves the current video and title",
+      "ok": true
+    },
+    {
+      "name": "No JavaScript errors",
+      "ok": true
+    }
+  ],
+  "browser": {
+    "geometry": {
+      "behind": 0,
+      "front": 1,
+      "verticalX": [
+        960,
+        960
+      ],
+      "vY": [
+        1000.8000000000001,
+        568.8000000000001
+      ]
+    },
+    "inks": {
+      "person": 3196,
+      "book": 3831
+    },
+    "errors": []
+  },
+  "manualAcceptance": "pending"
+}
