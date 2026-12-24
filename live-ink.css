@@ -24,6 +24,9 @@
 .pointer[data-live-pointer]{width:var(--live-pointer-size,24px);height:var(--live-pointer-size,24px);z-index:110;outline:none;background:none;border:0;filter:drop-shadow(0 0 1px #000)}
 .pointer[data-live-pointer=ring]{border:3px solid var(--live-pointer-color);box-shadow:0 0 0 2px #fff}
 .pointer[data-live-pointer=dot]{background:var(--live-pointer-color);border:2px solid #fff}
+.pointer[data-live-pointer=crosshair]::before,.pointer[data-live-pointer=crosshair]::after{content:"";position:absolute;background:var(--live-pointer-color);border:1px solid #fff;box-sizing:border-box}
+.pointer[data-live-pointer=crosshair]::before{width:3px;height:100%;left:calc(50% - 1.5px);top:0}
+.pointer[data-live-pointer=crosshair]::after{height:3px;width:100%;top:calc(50% - 1.5px);left:0}
 .pointer[data-live-pointer=arrow]{background:var(--live-pointer-color);clip-path:polygon(0 0,15% 96%,41% 69%,64% 100%,80% 89%,58% 58%,96% 50%);transform:none}
 .pointer[data-live-pointer=hidden]{visibility:hidden}
 .live-pointer-sample.pointer{display:block;position:relative;left:40px;top:auto;margin:20px;transform:none}

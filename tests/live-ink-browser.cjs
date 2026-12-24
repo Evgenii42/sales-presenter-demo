@@ -1,6 +1,6 @@
 const fs=require('node:fs'),assert=require('node:assert/strict'),{isDeepStrictEqual}=require('node:util'),{execFileSync}=require('node:child_process'),{chromium}=require('playwright');
 (async()=>{
- const live=process.env.INK_PUBLIC==='1',out='outputs/evgenii-live-ink',plan=JSON.parse(fs.readFileSync(out+'/plan.json')),doc=JSON.parse(execFileSync('git',['show',plan.main+':presentation-edits.json'])),registry=JSON.parse(fs.readFileSync('workspace-registry.json'));
+ const live=process.env.INK_PUBLIC==='1',out=process.env.INK_EVIDENCE_OUT||'outputs/evgenii-live-ink',plan=JSON.parse(execFileSync('git',['show','HEAD:outputs/evgenii-live-ink/plan.json'])),doc=JSON.parse(execFileSync('git',['show',plan.main+':presentation-edits.json'])),registry=JSON.parse(fs.readFileSync('workspace-registry.json'));fs.mkdirSync(out,{recursive:true});
  const base=live?'https://evgenii42.github.io/sales-presenter-demo/':'http://127.0.0.1:1442/',checks=[],errors=[];fs.mkdirSync('work/evgenii-live-ink',{recursive:true});
  const check=(name,v)=>{checks.push({name,ok:!!v});assert.ok(v,name);console.log(name,true)};
  const b=await chromium.launch(require('./browser-options.cjs')()),c=await b.newContext({viewport:{width:1366,height:900},acceptDownloads:true});c.setDefaultTimeout(45000);c.on('page',p=>p.on('pageerror',e=>errors.push(e.message)));
@@ -8,7 +8,7 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),{isDeepStrictEq
   if(!live){await c.route('https://api.github.com/**',r=>r.abort());await c.route('**/workspace-registry.json*',r=>r.fulfill({json:registry,headers:{'X-Presenter-Test-Fixture':'1'}}));await c.route('**/workspaces/evgeniiz/presentation-edits.json*',r=>r.fulfill({json:doc,headers:{'X-Presenter-Test-Fixture':'1'}}));await c.route('https://raw.githubusercontent.com/**/media/**',r=>{const path='media/'+decodeURIComponent(new URL(r.request().url()).pathname.split('/media/')[1]);assert(!path.includes('..'));return r.fulfill({path})})}
   else await c.route('https://api.github.com/**',r=>r.request().method()==='GET'?r.continue():r.abort());
   const p=await c.newPage();await p.goto(base+'?demo=1&workspace=evgeniiz&verify='+Date.now());await p.waitForSelector('#editor-entry:not([disabled])');
-  check('Experiment is in refreshed Evgenii workspace',await p.evaluate(()=>PresenterWorkspace.id==='evgeniiz'&&PresenterLiveInk.enabled()&&new URL(document.getElementById('client-link').href).searchParams.get('v')==='0.54-ink2'));
+  check('Experiment is in refreshed Evgenii workspace',await p.evaluate(()=>PresenterWorkspace.id==='evgeniiz'&&PresenterLiveInk.enabled()&&new URL(document.getElementById('client-link').href).searchParams.get('v')==='0.54-ink3'));
   const q=await c.newPage();await q.goto(new URL(await p.locator('#client-link').getAttribute('href'),p.url()).href);
   await p.evaluate(()=>PresenterSlideController.open('U05'));for(const w of[p,q])await w.waitForSelector('#stage [data-scene="U05"]');
   for(const w of[p,q])await w.waitForFunction(()=>{const v=document.querySelector('#stage video');return v?.readyState>=3&&!v.paused&&v.currentTime>0});

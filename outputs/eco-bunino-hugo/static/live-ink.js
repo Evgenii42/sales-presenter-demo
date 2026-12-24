@@ -2,7 +2,8 @@
 ((root)=>{
  'use strict';
  const MAX_SHAPES=40,MAX_POINTS=1200,STROKE_POINTS=400,HISTORY=20;
- const types=['ring','dot','arrow','hidden'],tools=['cursor','pen','circle','rect'];
+ const pointerTypes=[['arrow','Стрелка'],['ring','Кольцо'],['dot','Точка'],['crosshair','Перекрестие'],['hidden','Скрыт']];
+ const types=pointerTypes.map(([id])=>id),tools=['cursor','pen','circle','rect'];
  const clamp=(n,a,b)=>Math.max(a,Math.min(b,n)),round=n=>Math.round(n*10000)/10000;
  const color=v=>typeof v==='string'&&/^#[a-f\d]{6}$/i.test(v);
  const prefs=f=>({type:types.includes(f?.['presenter-pointer-type'])?f['presenter-pointer-type']:'ring',color:color(f?.['presenter-pointer-color'])?f['presenter-pointer-color']:'#007bfc',size:clamp(Number(f?.['presenter-pointer-size'])||24,12,48)});
@@ -57,10 +58,10 @@
  }
  function configure(fields,save){
   if(!enabled())return;
-  const p=prefs(fields),dialog=node('dialog',{class:'live-pointer-dialog','aria-labelledby':'live-pointer-title'});
+  const p=prefs(fields),dialog=node('dialog',{class:'live-pointer-dialog','aria-labelledby':'live-pointer-title'});if(manager)p.type=manager.pointerType();
   dialog.append(node('h2',{id:'live-pointer-title'},'Указатель на экране клиента'));
   const form=node('form'),type=node('select',{'aria-label':'Тип указателя клиента'});
-  for(const[v,t]of [['ring','Кольцо'],['dot','Точка'],['arrow','Стрелка'],['hidden','Скрыт']])type.append(new Option(t,v));type.value=p.type;
+  for(const[v,t]of pointerTypes)type.append(new Option(t,v));type.value=p.type;
   const picker=node('input',{type:'color',value:p.color,'aria-label':'Цвет указателя клиента'}),size=node('input',{type:'range',min:12,max:48,step:2,value:p.size,'aria-label':'Размер указателя клиента'}),preview=node('span',{class:'live-pointer-sample pointer','aria-hidden':'true'});
   for(const[label,input]of [['Тип',type],['Цвет',picker],['Размер',size]]){const wrap=node('label',{},label);wrap.append(input);form.append(wrap)}
   const update=()=>{preview.dataset.livePointer=type.value;preview.style.setProperty('--live-pointer-color',picker.value);preview.style.setProperty('--live-pointer-size',size.value+'px')};
@@ -68,18 +69,21 @@
   form.append(node('p',{},'Настройка сохраняется с этой версией презентации. Рисунки во время показа остаются временными.'));
   const actions=node('div',{class:'live-pointer-actions'}),cancel=node('button',{type:'button',class:'secondary'},'Отмена'),submit=node('button',{type:'submit'},'Сохранить');
   cancel.onclick=()=>dialog.close();actions.append(cancel,submit);form.append(actions);dialog.append(form);document.body.append(dialog);
-  form.onsubmit=e=>{e.preventDefault();save({'presenter-pointer-type':type.value,'presenter-pointer-color':picker.value,'presenter-pointer-size':size.value});dialog.close()};
+  form.onsubmit=e=>{e.preventDefault();save({'presenter-pointer-type':type.value,'presenter-pointer-color':picker.value,'presenter-pointer-size':size.value});manager?.settings();dialog.close()};
   dialog.addEventListener('close',()=>dialog.remove(),{once:true});dialog.showModal();
  }
  function createManager(stage,notify){
   if(!enabled())return null;
-  let closed=false,tool='cursor',draft=null,pointerId=null,frame='',currentScope='',seq=0,timer=null,lastHost=null,suppressClick=false;
+  let closed=false,tool='cursor',draft=null,pointerId=null,frame='',currentScope='',seq=0,timer=null,lastHost=null,suppressClick=false,liveType=null;
   const epoch=crypto.randomUUID(),model=history(),abort=new AbortController(),signal=abort.signal;
-  const toolbar=node('details',{class:'live-ink-tools',id:'live-ink-tools'}),summary=node('summary',{},'Отметки на слайде'),body=node('div',{class:'live-ink-controls'});
+  const toolbar=node('details',{class:'live-ink-tools',id:'live-ink-tools'}),summary=node('summary',{},'Курсор и отметки на слайде'),body=node('div',{class:'live-ink-controls'});
   const status=node('span',{class:'live-ink-status',role:'status'}),buttons=new Map();
   toolbar.append(summary,body);stage.before(toolbar);
   const changed=()=>{seq++;render();if(timer===null)timer=setTimeout(()=>{timer=null;if(!closed)notify()},40)};
   const choose=value=>{cancelDraft();tool=value;render();changed()};
+  const pointerType=node('select',{'aria-label':'Вид указателя клиента',title:'Вид указателя в текущем показе. Сохранить для версии можно в редакторе.'}),pointerLabel=node('label',{},'Указатель');
+  for(const[value,label]of pointerTypes)pointerType.append(new Option(label,value));pointerLabel.append(pointerType);body.append(pointerLabel);
+  pointerType.onchange=()=>{if(!types.includes(pointerType.value))return;liveType=pointerType.value;choose('cursor')};
   for(const[value,label]of [['cursor','Курсор'],['pen','Карандаш'],['circle','Круг'],['rect','Прямоугольник']]){
    const b=node('button',{type:'button','data-ink-tool':value,'aria-pressed':value===tool},label);b.onclick=()=>choose(value);buttons.set(value,b);body.append(b);
   }
@@ -95,6 +99,7 @@
    if(closed)return;paint(stage,shapes());lastHost=host(stage);
    stage.classList.toggle('live-ink-drawing',tool!=='cursor');
    for(const[value,b]of buttons)b.setAttribute('aria-pressed',String(value===tool));
+   pointerType.value=liveType||settings.type;
    back.disabled=!model.canUndo;forward.disabled=!model.canRedo;clear.disabled=!model.value.length;
    const editing=document.body.classList.contains('editor-on');toolbar.hidden=editing||!host(stage);
   }
@@ -140,9 +145,10 @@
   let wasEditing=document.body.classList.contains('editor-on');
   const observer=new MutationObserver(()=>{const editing=document.body.classList.contains('editor-on');if(editing&&!wasEditing){choose('cursor');reset()}wasEditing=editing;render()});observer.observe(document.body,{attributes:true,attributeFilter:['class']});
   const api={
-   snapshot(state){const next=scope(state);if(next!==currentScope){currentScope=next;reset()}else if(lastHost!==host(stage))render();return{version:1,scope:currentScope,epoch,seq,frame,shapes:shapes(),pointer:settings,drawing:tool!=='cursor'}},
+   snapshot(state){const next=scope(state);if(next!==currentScope){currentScope=next;reset()}else if(lastHost!==host(stage))render();return{version:1,scope:currentScope,epoch,seq,frame,shapes:shapes(),pointer:{...settings,type:liveType||settings.type},drawing:tool!=='cursor'}},
    frame(key){if(frame!==key){frame=key;reset()}else if(lastHost!==host(stage))render()},
-   settings(){changed()},
+   pointerType(){return liveType||settings.type},
+   settings(){liveType=null;changed()},
    close(){closed=true;cancelDraft();abort.abort();observer.disconnect();clearTimeout(timer);toolbar.remove();stage.classList.remove('live-ink-drawing');stage.querySelectorAll('.live-ink-layer').forEach(n=>n.remove());if(manager===api)manager=null}
   };
   manager=api;render();return api;

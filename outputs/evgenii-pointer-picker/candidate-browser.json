@@ -1,0 +1,86 @@
+{
+  "live": false,
+  "checks": [
+    {
+      "name": "Fresh client URL uses pointer-picker release",
+      "ok": true
+    },
+    {
+      "name": "Five cursor types are visible without constructor",
+      "ok": true
+    },
+    {
+      "name": "Live arrow reaches actual client",
+      "ok": true
+    },
+    {
+      "name": "Live ring reaches actual client",
+      "ok": true
+    },
+    {
+      "name": "Live dot reaches actual client",
+      "ok": true
+    },
+    {
+      "name": "Live crosshair reaches actual client",
+      "ok": true
+    },
+    {
+      "name": "Live hidden reaches actual client",
+      "ok": true
+    },
+    {
+      "name": "Choosing cursor type exits drawing mode",
+      "ok": true
+    },
+    {
+      "name": "Routine needs reconciliation retains live cursor type",
+      "ok": true
+    },
+    {
+      "name": "Live changes retain paused video nodes and time",
+      "ok": true
+    },
+    {
+      "name": "Late client receives live crosshair selection",
+      "ok": true
+    },
+    {
+      "name": "Cursor type survives real slide transition",
+      "ok": true
+    },
+    {
+      "name": "Live choices do not write authored document",
+      "ok": true
+    },
+    {
+      "name": "Constructor opens with current live type",
+      "ok": true
+    },
+    {
+      "name": "Explicit save of original default clears live override",
+      "ok": true
+    },
+    {
+      "name": "Live type can be saved through constructor",
+      "ok": true
+    },
+    {
+      "name": "No pointer picker in final",
+      "ok": true
+    },
+    {
+      "name": "No pointer picker in katya",
+      "ok": true
+    },
+    {
+      "name": "Client has no manager picker",
+      "ok": true
+    },
+    {
+      "name": "No JavaScript exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
