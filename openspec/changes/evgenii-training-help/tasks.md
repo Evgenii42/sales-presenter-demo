@@ -1,0 +1,7 @@
+- [x] Inspect the existing manager actions and shared-runtime publication model.
+- [x] Import and completely decode the authorized narrated movie and chapters.
+- [x] Add Evgenii-only question-mark entry and private accessible dialog.
+- [x] Add lazy catalogue/playback, chapter seeking and error/close cleanup.
+- [x] Verify workspace/client gates and unchanged presentation state/media.
+- [x] Inspect desktop/mobile screenshots and validate OpenSpec/build.
+- [x] Prepare the exact author-only publication and concrete local preview; remote receipt follows push.

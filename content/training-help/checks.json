@@ -1,0 +1,77 @@
+{
+  "checks": [
+    {
+      "name": "Author documents and shared content are untouched",
+      "ok": true
+    },
+    {
+      "name": "Canonical runtime and catalogue mirrors are exact",
+      "ok": true
+    },
+    {
+      "name": "No help or catalogue/media fetch in final",
+      "ok": true
+    },
+    {
+      "name": "No help or catalogue/media fetch in katya",
+      "ok": true
+    },
+    {
+      "name": "No help or catalogue/media fetch in nikitas",
+      "ok": true
+    },
+    {
+      "name": "No startup catalogue or training media request",
+      "ok": true
+    },
+    {
+      "name": "Opening loads only catalogue/poster, no video bytes",
+      "ok": true
+    },
+    {
+      "name": "Native dialog contains keyboard focus",
+      "ok": true
+    },
+    {
+      "name": "The real narrated movie plays with native controls",
+      "ok": true
+    },
+    {
+      "name": "Chapter/player keys preserve both presentation DOMs and titles",
+      "ok": true
+    },
+    {
+      "name": "Training does not write the author draft",
+      "ok": true
+    },
+    {
+      "name": "Escape pauses/releases help media and restores focus",
+      "ok": true
+    },
+    {
+      "name": "Reopen uses cached catalogue without autoplay",
+      "ok": true
+    },
+    {
+      "name": "Narrow viewport dialog has no horizontal clipping",
+      "ok": true
+    },
+    {
+      "name": "Rapid close/reopen and interrupted catalogue recover through retry",
+      "ok": true
+    },
+    {
+      "name": "Preparing entries cannot start or fetch a fake movie",
+      "ok": true
+    },
+    {
+      "name": "Missing movie offers retry and clears failed source",
+      "ok": true
+    },
+    {
+      "name": "No JavaScript errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

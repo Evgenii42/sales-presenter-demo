@@ -1,0 +1,6 @@
+Potential failure modes and missing tests:
+
+1.  **Race Condition on Rapid Toggle:** While generation guards ignore stale requests, a rapid "Open $\to$ Close $\to$ Open" sequence may trigger a race where a previous `fetch` or `video.src` assignment completes *after* the component has unmounted or entered a "closed" state, leading to memory leaks or orphaned video elements.
+2.  **Resource Leak on Abort:** The plan states closing "aborts catalogue work," but if the `fetch` is aborted, the implementation must ensure the `URL.createObjectURL` (if used for the video blob) is explicitly revoked to prevent memory bloat in long-running sessions.
+3.  **Z-Index/Focus Trap Conflict:** Since the modal uses a "native modal dialog" containing a "separate native video," there is a risk of focus trapping failure or keyboard event interception conflicts between the video player's controls and the modal's accessibility layer.
+4.  **Missing Test: Network Interruption during Catalogue Fetch:** No test is specified for a partial/failed fetch of the repository-raw catalogue, which could leave the UI in a permanent "loading" state if the error handling doesn't explicitly reset the "preparing" state.
