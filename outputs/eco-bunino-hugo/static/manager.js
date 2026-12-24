@@ -250,7 +250,7 @@ function startManager(session, send) {
   chapterList.addEventListener("scroll",updateChapterScroll,options);
   const chapterObserver = new ResizeObserver(ensureActiveChapter);chapterObserver.observe(chapterList);
   events.signal.addEventListener("abort",()=>chapterObserver.disconnect(),{once:true});
-  const clientRelease=window.PresenterLiveInk?.enabled()?'0.54-ink3':'0.53-prefetch2';
+  const clientRelease=window.PresenterLiveInk?.enabled()?'0.54-ink4':'0.53-prefetch2';
   byId("client-link").href = `client.html?v=${clientRelease}&workspace=${PresenterWorkspace.id}#${session}`;
   let clientWindow;
   byId('client-link').addEventListener('click',event=>{
