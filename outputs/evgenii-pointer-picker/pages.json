@@ -1,0 +1,55 @@
+{
+  "delivery": "actual public bytes verified",
+  "headSha": "ab74ebe5326235dac5c72a22d850f2be04cb0268",
+  "clientVersion": "0.54-ink4",
+  "verifiedAtUtc": "2026-12-24T11:52:33.471974+00:00",
+  "checks": [
+    {
+      "path": "live-ink.js",
+      "exactGit": true,
+      "sha256": "614a1549b9193d777660b05875e5955a8e046dfc28037cb46e5a20a0e0241bec"
+    },
+    {
+      "path": "live-ink.css",
+      "exactGit": true,
+      "sha256": "44d063c24e05f0906602e10cf3a4340d993d1f9a3f500a85efce68a1f7e0af84"
+    },
+    {
+      "path": "manager.js",
+      "exactGit": true,
+      "sha256": "6361b93558643002570cd13b1f7717d9764bafd64db7c9548a5897aded024b04"
+    },
+    {
+      "path": "index.html",
+      "exactGit": true,
+      "sha256": "aba01af00f3bfe7a4800803163ae8e6380ada9717c4da77cf59df2f3e9e6ed70"
+    },
+    {
+      "path": "client.html",
+      "exactGit": true,
+      "sha256": "135a82e7e67824fb38306ddce9ca51e088a64cdd503eb5e96cae5af2a6fa780e"
+    },
+    {
+      "path": "presentation-edits.json",
+      "exactGit": true,
+      "sha256": "c545d8922d0a0e5db0be627cc399862d99abbd5fa96abb901d2bee8aced9b5fb"
+    },
+    {
+      "path": "workspaces/evgeniiz/presentation-edits.json",
+      "exactGit": true,
+      "sha256": "c545d8922d0a0e5db0be627cc399862d99abbd5fa96abb901d2bee8aced9b5fb"
+    }
+  ],
+  "ciApiError": "Anonymous status API hit HTTP403; connected GitHub tool subsequently confirmed success.",
+  "connectedCi": {
+    "source": "Connected GitHub workflow tool",
+    "release": "ab74ebe5326235dac5c72a22d850f2be04cb0268",
+    "runs": [
+      {
+        "id": 51578157231,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  }
+}
