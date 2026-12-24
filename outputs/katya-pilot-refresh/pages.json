@@ -1,0 +1,23 @@
+{
+  "run": 51479041323,
+  "conclusion": "success",
+  "headSha": "d506df6e130c9bb654d7f105e01591da851a5392",
+  "verifiedAtUtc": "2026-12-24T01:11:48.491765+00:00",
+  "sourceSha256": "c545d8922d0a0e5db0be627cc399862d99abbd5fa96abb901d2bee8aced9b5fb",
+  "fallbackSnapshots": [
+    {
+      "path": "workspaces/katya/presentation-edits.json",
+      "exactSource": true
+    },
+    {
+      "path": "workspaces/katya/base.json",
+      "exactSource": true
+    },
+    {
+      "path": "team/accepted/katya.json",
+      "exactSource": true
+    }
+  ],
+  "receiptSourceSha": "454c60f8f271696926b32d1dccd5fa9024f6dfe2",
+  "publicBrowserChecks": 24
+}

@@ -1,8 +1,8 @@
 /* Candidate fixtures are explicit; live mode reads real public document/media. No publication writes. */
 const fs=require('node:fs'),assert=require('node:assert/strict'),{execFileSync}=require('node:child_process'),{chromium}=require('playwright');
 (async()=>{
- const live=process.env.KATYA_PILOT_LIVE==='1',out='outputs/katya-pilot-refresh',doc=JSON.parse(fs.readFileSync('presentation-edits.json'));
- const plan=JSON.parse(fs.readFileSync(out+'/plan.json')),old=JSON.parse(execFileSync('git',['show',plan.katyaBefore+':workspaces/katya/presentation-edits.json'])),registry=JSON.parse(fs.readFileSync('workspace-registry.json'));
+ const live=process.env.KATYA_PILOT_LIVE==='1',out='outputs/katya-pilot-refresh';
+ const plan=JSON.parse(fs.readFileSync(out+'/plan.json')),doc=JSON.parse(execFileSync('git',['show',plan.main+':presentation-edits.json'])),old=JSON.parse(execFileSync('git',['show',plan.katyaBefore+':workspaces/katya/presentation-edits.json'])),registry=JSON.parse(fs.readFileSync('workspace-registry.json'));
  fs.mkdirSync('work/katya-pilot',{recursive:true});
  const base=live?'https://evgenii42.github.io/sales-presenter-demo/':'http://127.0.0.1:1442/';
  const checks=[],errors=[],check=(name,value)=>{checks.push({name,ok:!!value});assert.ok(value,name);console.log(name,true)};
