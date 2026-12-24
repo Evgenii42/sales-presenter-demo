@@ -8,7 +8,7 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),{isDeepStrictEq
   if(!live){await c.route('https://api.github.com/**',r=>r.abort());await c.route('**/workspace-registry.json*',r=>r.fulfill({json:registry,headers:{'X-Presenter-Test-Fixture':'1'}}));await c.route('**/workspaces/evgeniiz/presentation-edits.json*',r=>r.fulfill({json:doc,headers:{'X-Presenter-Test-Fixture':'1'}}));await c.route('https://raw.githubusercontent.com/**/media/**',r=>{const path='media/'+decodeURIComponent(new URL(r.request().url()).pathname.split('/media/')[1]);assert(!path.includes('..'));return r.fulfill({path})})}
   else await c.route('https://api.github.com/**',r=>r.request().method()==='GET'?r.continue():r.abort());
   const p=await c.newPage();await p.goto(base+'?demo=1&workspace=evgeniiz&verify='+Date.now());await p.waitForSelector('#editor-entry:not([disabled])');
-  check('Experiment is in refreshed Evgenii workspace',await p.evaluate(()=>PresenterWorkspace.id==='evgeniiz'&&PresenterLiveInk.enabled()));
+  check('Experiment is in refreshed Evgenii workspace',await p.evaluate(()=>PresenterWorkspace.id==='evgeniiz'&&PresenterLiveInk.enabled()&&new URL(document.getElementById('client-link').href).searchParams.get('v')==='0.54-ink2'));
   const q=await c.newPage();await q.goto(new URL(await p.locator('#client-link').getAttribute('href'),p.url()).href);
   await p.evaluate(()=>PresenterSlideController.open('U05'));for(const w of[p,q])await w.waitForSelector('#stage [data-scene="U05"]');
   for(const w of[p,q])await w.waitForFunction(()=>{const v=document.querySelector('#stage video');return v?.readyState>=3&&!v.paused&&v.currentTime>0});
