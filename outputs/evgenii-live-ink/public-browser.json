@@ -1,0 +1,110 @@
+{
+  "live": true,
+  "checks": [
+    {
+      "name": "Experiment is in refreshed Evgenii workspace",
+      "ok": true
+    },
+    {
+      "name": "Live pencil reaches client in the same normalized coordinates",
+      "ok": true
+    },
+    {
+      "name": "Circle, rectangle, chosen color and width reach client",
+      "ok": true
+    },
+    {
+      "name": "Drawing preserves both playing video nodes and clocks",
+      "ok": true
+    },
+    {
+      "name": "Needs selection preserves marks and both current video nodes",
+      "ok": true
+    },
+    {
+      "name": "Manager playback controls remain usable",
+      "ok": true
+    },
+    {
+      "name": "Drawing controls stay private to manager",
+      "ok": true
+    },
+    {
+      "name": "Undo and redo synchronize",
+      "ok": true
+    },
+    {
+      "name": "Live undo and redo shortcuts synchronize",
+      "ok": true
+    },
+    {
+      "name": "Clear all can be undone",
+      "ok": true
+    },
+    {
+      "name": "Escape discards the unfinished mark without toggling playback",
+      "ok": true
+    },
+    {
+      "name": "Late client receives full current drawing snapshot",
+      "ok": true
+    },
+    {
+      "name": "Circle stays circular on a larger client window",
+      "ok": true
+    },
+    {
+      "name": "Real slide transition clears drawings",
+      "ok": true
+    },
+    {
+      "name": "Live tools do not intercept constructor editing",
+      "ok": true
+    },
+    {
+      "name": "Cursor preferences export through ordinary constructor",
+      "ok": true
+    },
+    {
+      "name": "Temporary drawings never enter authored document",
+      "ok": true
+    },
+    {
+      "name": "Client pointer type ring applies",
+      "ok": true
+    },
+    {
+      "name": "Client pointer type dot applies",
+      "ok": true
+    },
+    {
+      "name": "Client pointer type hidden applies",
+      "ok": true
+    },
+    {
+      "name": "Client pointer type arrow applies",
+      "ok": true
+    },
+    {
+      "name": "Client uses configured pointer color and size",
+      "ok": true
+    },
+    {
+      "name": "Pointer preferences survive local draft reload",
+      "ok": true
+    },
+    {
+      "name": "Experiment remains absent from final",
+      "ok": true
+    },
+    {
+      "name": "Experiment remains absent from katya",
+      "ok": true
+    },
+    {
+      "name": "No JavaScript exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,103 @@
+{
+  "run": 51572008998,
+  "url": "https://github.com/Evgenii42/sales-presenter-demo/actions/runs/51572008998",
+  "headSha": "1d885d8e30f12db77df0123f084fe31c9125a9b8",
+  "conclusion": "success",
+  "verifiedAtUtc": "2026-12-24T11:14:03.365922+00:00",
+  "sourceSha256": "c545d8922d0a0e5db0be627cc399862d99abbd5fa96abb901d2bee8aced9b5fb",
+  "checks": [
+    {
+      "location": "immutable Git",
+      "path": "workspaces/evgeniiz/presentation-edits.json",
+      "exactSource": true
+    },
+    {
+      "location": "immutable Git",
+      "path": "workspaces/evgeniiz/base.json",
+      "exactSource": true
+    },
+    {
+      "location": "immutable Git",
+      "path": "team/accepted/evgeniiz.json",
+      "exactSource": true
+    },
+    {
+      "location": "immutable Git",
+      "path": "outputs/eco-bunino-hugo/static/workspaces/evgeniiz/presentation-edits.json",
+      "exactSource": true
+    },
+    {
+      "location": "immutable Git",
+      "path": "outputs/eco-bunino-hugo/static/workspaces/evgeniiz/base.json",
+      "exactSource": true
+    },
+    {
+      "location": "immutable Git",
+      "path": "outputs/eco-bunino-hugo/static/team/accepted/evgeniiz.json",
+      "exactSource": true
+    },
+    {
+      "location": "Pages",
+      "path": "workspaces/evgeniiz/presentation-edits.json",
+      "exactSource": true
+    },
+    {
+      "location": "Pages",
+      "path": "workspaces/evgeniiz/base.json",
+      "exactSource": true
+    },
+    {
+      "location": "Pages",
+      "path": "team/accepted/evgeniiz.json",
+      "exactSource": true
+    },
+    {
+      "location": "Pages",
+      "path": "presentation-edits.json",
+      "exactSource": true
+    },
+    {
+      "location": "Pages",
+      "path": "index.html",
+      "sha256": "7157a6b3ef00056de995780efe4969df22a01c563d58174890ec96055e61d0c8",
+      "exactGit": true
+    },
+    {
+      "location": "Pages",
+      "path": "client.html",
+      "sha256": "8b727d09ad915228121d73d7efa7c4cfe6d28112520e54262fd5da19d260afda",
+      "exactGit": true
+    },
+    {
+      "location": "Pages",
+      "path": "manager.js",
+      "sha256": "af79a144dfbf52853d04933ce0cedf453ed5ac948ed39538bbfd07be19719ce0",
+      "exactGit": true
+    },
+    {
+      "location": "Pages",
+      "path": "show.js",
+      "sha256": "23de17e129c43cf576dfff0f03aabe6139bedcf38417c81d8733368e389ab471",
+      "exactGit": true
+    },
+    {
+      "location": "Pages",
+      "path": "editor.js",
+      "sha256": "3b3b67799afba7b7bddf6b1d120aaf3f08edb6ec2c5015b7cbb0dfb62bffddca",
+      "exactGit": true
+    },
+    {
+      "location": "Pages",
+      "path": "live-ink.js",
+      "sha256": "7e4878f5a0b00d32e8f7ee8fc7d98213df6b46eb365281bd5a95e00c6977b563",
+      "exactGit": true
+    },
+    {
+      "location": "Pages",
+      "path": "live-ink.css",
+      "sha256": "fdc4d88a48bf6460f0326338d51bf8ddaefe4039a5c71750987ac364abd17ecf",
+      "exactGit": true
+    }
+  ],
+  "receiptSourceSha": "fb2e9c4fd959ff75ce4ae3897515fb982fb03e86"
+}
