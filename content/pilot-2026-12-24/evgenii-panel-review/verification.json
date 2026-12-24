@@ -1,0 +1,229 @@
+{
+  "checks": [
+    {
+      "name": "Main document, shared runtime, and other authors remain exact",
+      "ok": true
+    },
+    {
+      "name": "Author mirrors and prepared revision agree",
+      "ok": true
+    },
+    {
+      "name": "Only the declared records and the arena skip change",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode E02.1",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode E02.3",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode E03.1",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode E03.2",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode E04.1",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode E04.2",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode E01.3",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode S62.2",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode S62.3",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode S64.2",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode S65.1",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode S65.2",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode S71.1",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode S76.2",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode B06",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode T02.2",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode T01.2",
+      "ok": true
+    },
+    {
+      "name": "Hash, mirror, chapters and complete decode B07",
+      "ok": true
+    },
+    {
+      "name": "Acoustic explanation has all nine beats and preserved endpoints",
+      "ok": true
+    },
+    {
+      "name": "Actual graph validator accepts blocks 3–7",
+      "ok": true
+    },
+    {
+      "name": "All 18 revised movies load in actual manager DOM",
+      "ok": true
+    },
+    {
+      "name": "Selecting a need preserves current title and video node",
+      "ok": true
+    },
+    {
+      "name": "Arena has one common infrastructure frame and no courtyard duplicate",
+      "ok": true
+    },
+    {
+      "name": "Separate client receives revised acoustic movie",
+      "ok": true
+    },
+    {
+      "name": "No JavaScript errors",
+      "ok": true
+    }
+  ],
+  "movies": [
+    {
+      "scene": "E02.1",
+      "seconds": 13.76,
+      "bytes": 1240771,
+      "decode": "complete"
+    },
+    {
+      "scene": "E02.3",
+      "seconds": 10,
+      "bytes": 736815,
+      "decode": "complete"
+    },
+    {
+      "scene": "E03.1",
+      "seconds": 13.76,
+      "bytes": 1115213,
+      "decode": "complete"
+    },
+    {
+      "scene": "E03.2",
+      "seconds": 11,
+      "bytes": 757393,
+      "decode": "complete"
+    },
+    {
+      "scene": "E04.1",
+      "seconds": 21,
+      "bytes": 1837624,
+      "decode": "complete"
+    },
+    {
+      "scene": "E04.2",
+      "seconds": 14,
+      "bytes": 676709,
+      "decode": "complete"
+    },
+    {
+      "scene": "E01.3",
+      "seconds": 11,
+      "bytes": 963304,
+      "decode": "complete"
+    },
+    {
+      "scene": "S62.2",
+      "seconds": 8.96,
+      "bytes": 698225,
+      "decode": "complete"
+    },
+    {
+      "scene": "S62.3",
+      "seconds": 7,
+      "bytes": 791866,
+      "decode": "complete"
+    },
+    {
+      "scene": "S64.2",
+      "seconds": 8.96,
+      "bytes": 806787,
+      "decode": "complete"
+    },
+    {
+      "scene": "S65.1",
+      "seconds": 10,
+      "bytes": 904954,
+      "decode": "complete"
+    },
+    {
+      "scene": "S65.2",
+      "seconds": 10,
+      "bytes": 668519,
+      "decode": "complete"
+    },
+    {
+      "scene": "S71.1",
+      "seconds": 41.4,
+      "bytes": 4881777,
+      "decode": "complete"
+    },
+    {
+      "scene": "S76.2",
+      "seconds": 29,
+      "bytes": 5211185,
+      "decode": "complete"
+    },
+    {
+      "scene": "B06",
+      "seconds": 8.36,
+      "bytes": 6788388,
+      "decode": "complete"
+    },
+    {
+      "scene": "T02.2",
+      "seconds": 18.96,
+      "bytes": 5130120,
+      "decode": "complete"
+    },
+    {
+      "scene": "T01.2",
+      "seconds": 35.08,
+      "bytes": 6891398,
+      "decode": "complete"
+    },
+    {
+      "scene": "B07",
+      "seconds": 54.8,
+      "bytes": 6400322,
+      "decode": "complete"
+    }
+  ],
+  "manualAcceptance": "pending",
+  "browser": "installed Chrome, headless",
+  "mainUnchanged": true
+}

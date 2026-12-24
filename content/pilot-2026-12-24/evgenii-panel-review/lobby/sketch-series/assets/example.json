@@ -1,0 +1,14 @@
+{
+ "width":1280,"height":622,
+ "scenes":[
+  {"src":"двор.webp","labels":[
+   {"x":84,"y":38,"text":"В тени перголы","target":[509,209]},
+   {"x":28,"y":38,"text":"Качели во дворе","target":[246,197]}],
+   "art":[{"type":"kid","girl":true,"x":190,"y":290,"toX":414,"start":0.1,"duration":4.9,"scale":0.82},
+   {"type":"dog","x":254,"y":294,"toX":478,"scale":0.8,"start":0.1,"duration":4.9},
+   {"type":"rays","x":290,"y":182,"start":2.9,"scale":0.65}]},
+  {"src":"аллея.webp","labels":[{"x":22,"y":22,"text":"Прогулка по аллее"}],
+   "art":[{"type":"line","path":"442 311 Q367 263 381 217 T372 167","start":0.1,"duration":3.5,"draw":2},
+   {"type":"heart","x":325,"y":88,"scale":0.8,"start":1.1,"duration":2.5}]}
+ ]
+}

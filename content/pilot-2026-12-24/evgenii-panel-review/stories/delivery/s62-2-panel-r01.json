@@ -1,0 +1,39 @@
+{
+  "id": "s62-2-panel-r01",
+  "scene": "S62.2",
+  "frames": 224,
+  "scenes": [
+    {
+      "src": "inputs/photo-186880ad16c9ba94884e.webp",
+      "title": "Промчаться с ветерком по аллее",
+      "frames": 112,
+      "art": [
+        {
+          "kind": "trail",
+          "x": 0.55,
+          "y": 0.78,
+          "start": 0.6,
+          "end": 4.4,
+          "scale": 1.2
+        }
+      ]
+    },
+    {
+      "src": "inputs/photo-186880ad16c9ba94884e.webp",
+      "title": "Пешком или на самокате — в другую часть квартала",
+      "frames": 112,
+      "art": [
+        {
+          "kind": "trail",
+          "x": 0.67,
+          "y": 0.72,
+          "start": 0.6,
+          "end": 4.4,
+          "scale": 1.2
+        }
+      ]
+    }
+  ],
+  "seconds": 8.96,
+  "continuousPhoto": true
+}

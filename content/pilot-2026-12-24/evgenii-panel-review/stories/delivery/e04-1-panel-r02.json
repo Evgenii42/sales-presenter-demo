@@ -1,0 +1,77 @@
+{
+  "id": "e04-1-panel-r02",
+  "scene": "E04.1",
+  "frames": 525,
+  "scenes": [
+    {
+      "src": "inputs/photo-186880ad16c9ba94884e.webp",
+      "title": "Найти нужное лекарство рядом",
+      "frames": 125,
+      "art": []
+    },
+    {
+      "src": "inputs/gorzdrav-skandi-01.jpg",
+      "mode": "source",
+      "frames": 300,
+      "title": "Пример интерьера аптеки «Горздрав»",
+      "sub": "",
+      "source": "Фото филиала сети: Скандинавский б-р, 7 · 366blog, 17.02.2023 · пример, не аптека на Куприна",
+      "sourceArt": [
+        {
+          "kind": "steps",
+          "to": [
+            0.52,
+            0.66
+          ],
+          "start": 0.4,
+          "seconds": 4.5,
+          "scale": [
+            1.65,
+            0.9
+          ],
+          "from": [
+            0.53,
+            0.94
+          ],
+          "size": 1.25
+        },
+        {
+          "kind": "bag",
+          "start": 7
+        }
+      ],
+      "start": 6.0
+    },
+    {
+      "src": "inputs/photo-186880ad16c9ba94884e.webp",
+      "mode": "source",
+      "frames": 100,
+      "title": "Аптека в квартале · Куприна, 34/2",
+      "sub": "",
+      "source": "Фото Эко Бунино · адрес аптеки: gorzdrav.org/apteki/5699 · контуры — иллюстрация",
+      "sourceArt": [
+        {
+          "kind": "steps",
+          "to": [
+            0.3,
+            0.86
+          ],
+          "start": 0.5,
+          "seconds": 4,
+          "scale": [
+            1.05,
+            0.95
+          ],
+          "bag": true,
+          "from": [
+            0.22,
+            0.92
+          ],
+          "size": 1.15
+        }
+      ],
+      "start": 18.0
+    }
+  ],
+  "seconds": 21.0
+}

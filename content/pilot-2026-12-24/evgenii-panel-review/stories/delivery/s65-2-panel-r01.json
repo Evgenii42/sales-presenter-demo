@@ -1,0 +1,39 @@
+{
+  "id": "s65-2-panel-r01",
+  "scene": "S65.2",
+  "frames": 250,
+  "scenes": [
+    {
+      "src": "inputs/photo-5ab33855ab7f6af1c664.webp",
+      "title": "Посидеть рядом, поговорить по душам",
+      "frames": 125,
+      "art": [
+        {
+          "kind": "cup",
+          "x": 0.78,
+          "y": 0.67,
+          "start": 0.6,
+          "end": 4.9,
+          "scale": 0.8
+        }
+      ]
+    },
+    {
+      "src": "inputs/photo-5ab33855ab7f6af1c664.webp",
+      "title": "Место для простых радостей — в вашем дворе",
+      "frames": 125,
+      "art": [
+        {
+          "kind": "book",
+          "x": 0.77,
+          "y": 0.7,
+          "start": 0.6,
+          "end": 4.9,
+          "scale": 0.6
+        }
+      ]
+    }
+  ],
+  "seconds": 10.0,
+  "continuousPhoto": true
+}
