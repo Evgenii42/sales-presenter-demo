@@ -1,0 +1,14 @@
+{
+  "correctedTestAssumptions": [
+    "Clear label follows repository plain-e text policy.",
+    "Export intentionally omits updatedAt; property order is not content. Compare deep payload after excluding timestamp/revision and three pointer fields.",
+    "Wait for the final stroke path, not just its first streamed preview.",
+    "Reload may start at a non-media scene; inspect actual pointer settings dialog instead of assuming a frame."
+  ],
+  "runtimeGuards": [
+    "Escape cancels incomplete mark and suppresses its native click.",
+    "Constructor entry clears temporary marks/history to avoid layout drift."
+  ],
+  "gemmaFinishReason": "length",
+  "gemmaVisualReview": false
+}

@@ -1,0 +1,18 @@
+### Material Risks Assessment
+
+**1. Architectural & State Risks**
+*   **State Collision/Race Conditions:** Using "same-scope sequence/epoch dedup" to reconcile layers without replacing media is high-risk. If the "same existing transport" handles late clients via the existing mechanism, there is a risk of the ink layer being overwritten or desynchronized if the "frozen main" refresh logic conflicts with the "live ink" transient state.
+*   **Memory/Performance Leaks:** The requirement to "clear on real scene/media change" but *not* on "needs selection" creates a complex state machine. If a scene transition occurs while a user is mid-stroke or if the "clear" trigger fails to fire during a rapid media swap, the SVG overlay may persist or become misaligned with the new background.
+*   **Undo/Redo Complexity:** Implementing a 20-snapshot history for a live-ink layer—while ensuring it doesn't intercept "editor/live modes" or "text inputs"—introduces significant risk of "command hijacking," where an undo action intended for a text edit accidentally reverts an ink stroke or vice versa.
+
+**2. Data Integrity & Validation Risks**
+*   **Strict Constraint Violations:** The hard limits (Max 40 shapes, 1200 total points, 400/stroke) combined with "invalid/nonfinite/oversize packets rejected" create a high probability of "silent failures." If a user's stroke exceeds 400 points, the packet is rejected; if the client doesn't handle this rejection gracefully, the UI will desync from the "public state."
+*   **Normalization Errors:** Normalizing coordinates to a "canonical presentation canvas" while accounting for "scale/scroll" and "two windows" is mathematically complex. Any error in the transformation matrix will cause the ink to "drift" from the underlying media during window resizing or zooming.
+
+**3. Security & Implementation Risks**
+*   **DOM Injection Vulnerability:** While the plan mandates `createElementNS` to avoid SVG string injection, the complexity of the "pointer types" and "color/size" configuration increases the surface area for accidental attribute injection if input validation is not strictly applied to the "bounded validated ink snapshot."
+*   **Scope Creep/Leakage:** The experiment is gated to `evgeniiz` and "local demo transport" to avoid Firebase rule violations. However, if the "existing transport" is not strictly isolated, there is a risk of "leaking" the ink state into the global workspace state, which would trigger Firebase permission errors and crash the client.
+
+**4. Design Mistakes (Flagged)**
+*   **The "No Constructor Mutation" Constraint:** Restricting the Manager to a "temporary live ink toolbar" without constructor mutation makes it difficult to implement the "undo/redo" feature cleanly. If the toolbar cannot be part of the object's lifecycle, managing the lifecycle of the undo/redo stack becomes an external, "dirty" implementation.
+*   **The "No Private Manager Text" Constraint:** By forbidding private manager

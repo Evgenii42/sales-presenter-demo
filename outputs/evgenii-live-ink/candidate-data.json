@@ -1,0 +1,83 @@
+{
+  "checks": [
+    {
+      "name": "Exact main snapshot workspaces/evgeniiz/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Exact main snapshot workspaces/evgeniiz/base.json",
+      "ok": true
+    },
+    {
+      "name": "Exact main snapshot team/accepted/evgeniiz.json",
+      "ok": true
+    },
+    {
+      "name": "Exact main snapshot outputs/eco-bunino-hugo/static/workspaces/evgeniiz/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Exact main snapshot outputs/eco-bunino-hugo/static/workspaces/evgeniiz/base.json",
+      "ok": true
+    },
+    {
+      "name": "Exact main snapshot outputs/eco-bunino-hugo/static/team/accepted/evgeniiz.json",
+      "ok": true
+    },
+    {
+      "name": "Primary content unchanged presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Primary content unchanged outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Canonical runtime matches root index.html",
+      "ok": true
+    },
+    {
+      "name": "Canonical runtime matches root client.html",
+      "ok": true
+    },
+    {
+      "name": "Canonical runtime matches root manager.js",
+      "ok": true
+    },
+    {
+      "name": "Canonical runtime matches root show.js",
+      "ok": true
+    },
+    {
+      "name": "Canonical runtime matches root editor.js",
+      "ok": true
+    },
+    {
+      "name": "Canonical runtime matches root live-ink.js",
+      "ok": true
+    },
+    {
+      "name": "Canonical runtime matches root live-ink.css",
+      "ok": true
+    },
+    {
+      "name": "Old author will be retained as merge parent",
+      "ok": true
+    },
+    {
+      "name": "All source media inherited from main",
+      "ok": true
+    },
+    {
+      "name": "All26 candidate browser checks pass",
+      "ok": true
+    },
+    {
+      "name": "All28 linked need regression checks pass",
+      "ok": true
+    }
+  ],
+  "sourceSha256": "c545d8922d0a0e5db0be627cc399862d99abbd5fa96abb901d2bee8aced9b5fb",
+  "sourceMedia": 108,
+  "sourceRecords": 214
+}

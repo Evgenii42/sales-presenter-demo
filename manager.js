@@ -359,6 +359,7 @@ function startManager(session, send) {
   let began;
   let mouse;
   let frame = null;
+  const liveInk = window.PresenterLiveInk?.createManager(stage, schedulePublish) || null;
   const hub = byId("project-hub");
   const copyDialog = byId("copy-comparison");
   const copyEdition = byId("copy-edition");
@@ -541,7 +542,7 @@ function startManager(session, send) {
     persistMeeting();
     const living = currentLiving;
     const accent = living || isProjectOverview(currentScene) ? 0 : displayedAccent();
-    send({
+    const state = {
       scene: currentScene, position: currentPosition(), point: currentPoint(),
       ...(edition() && { edition: edition() }),
       ...(currentProject !== demoProject && { project: currentProject }),
@@ -550,12 +551,15 @@ function startManager(session, send) {
       ...(accent && { accent }),
       ...(currentScene === "U20" && catalog ? { catalog } : {}),
       ...(isMeetingClosing()?{closing:closingProjection()}: {})
-    });
+    };
+    if (liveInk) state.liveInk = liveInk.snapshot(state);
+    send(state);
   }
 
   function schedulePublish() {
     if (frame !== null) return;
-    frame = requestAnimationFrame(() => {
+    const schedule = liveInk ? callback => setTimeout(callback, 33) : requestAnimationFrame;
+    frame = schedule(() => {
       frame = null;
       publish();
     });
@@ -1882,7 +1886,8 @@ function startManager(session, send) {
       routeGraph.close();
       events.abort();
       observer.disconnect();
-      if (frame !== null) cancelAnimationFrame(frame);
+      liveInk?.close();
+      if (frame !== null) { if(liveInk)clearTimeout(frame);else cancelAnimationFrame(frame); }
       byId("workspace").hidden = true;
       byId("show-actions").hidden = true;
       byId("practice").value = "none";

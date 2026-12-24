@@ -379,6 +379,7 @@ function applyPublicState(state) {
     stage.scrollTop += rect.top - stageTop() + rect.height * state.position.offset;
   }
   const point = state.point;
+  window.PresenterLiveInk?.receive(state.liveInk, state);
   const target = anchor(point?.block);
   pointer.style.display = "none";
   if (!target || ![point.x, point.y].every((value) => Number.isFinite(value) && value >= 0 && value <= 1)) return;
