@@ -1,0 +1,43 @@
+{
+  "delivery": "actual public bytes verified",
+  "headSha": "993b3af999599f69210fd3fa6a70eb7144d34e26",
+  "clientVersion": "0.54-ink5",
+  "verifiedAtUtc": "2026-12-24T12:20:26.540Z",
+  "checks": [
+    {
+      "path": "live-ink.js",
+      "exactGit": true,
+      "sha256": "fbdf326d6d869360394e68f01815106601a5f4512572767a1179de7af83ca493"
+    },
+    {
+      "path": "live-ink.css",
+      "exactGit": true,
+      "sha256": "cc3e934e4f6627b8c1c0f547600dd0d16e3d4124f0a2ecd6e6ccf537168b1857"
+    },
+    {
+      "path": "manager.js",
+      "exactGit": true,
+      "sha256": "1cd999571c99333c6bba700434270c5f08a0eb553c3c8252280d97e31f2dbf8e"
+    },
+    {
+      "path": "index.html",
+      "exactGit": true,
+      "sha256": "077746b80b2c0eafb95d87ca214e3c54bfcfcb01ea61a801c035369c9ae737ae"
+    },
+    {
+      "path": "client.html",
+      "exactGit": true,
+      "sha256": "feff2578df68bb926c75f8e06bbbd3e6306a19c9635be532d8ea24f851517840"
+    },
+    {
+      "path": "presentation-edits.json",
+      "exactGit": true,
+      "sha256": "c545d8922d0a0e5db0be627cc399862d99abbd5fa96abb901d2bee8aced9b5fb"
+    },
+    {
+      "path": "workspaces/evgeniiz/presentation-edits.json",
+      "exactGit": true,
+      "sha256": "c545d8922d0a0e5db0be627cc399862d99abbd5fa96abb901d2bee8aced9b5fb"
+    }
+  ]
+}

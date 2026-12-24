@@ -1,0 +1,82 @@
+{
+  "live": true,
+  "checks": [
+    {
+      "name": "Fresh client uses size-control release",
+      "ok": true
+    },
+    {
+      "name": "Default cursor is reduced to16px",
+      "ok": true
+    },
+    {
+      "name": "Live 8px reaches client",
+      "ok": true
+    },
+    {
+      "name": "Live 48px reaches client",
+      "ok": true
+    },
+    {
+      "name": "Live 12px reaches client",
+      "ok": true
+    },
+    {
+      "name": "Resizing returns to cursor mode",
+      "ok": true
+    },
+    {
+      "name": "Needs retain the live size",
+      "ok": true
+    },
+    {
+      "name": "Paused video nodes and clocks are preserved",
+      "ok": true
+    },
+    {
+      "name": "Late client receives8px",
+      "ok": true
+    },
+    {
+      "name": "Live size survives slide transition",
+      "ok": true
+    },
+    {
+      "name": "Live resizing does not write authored data",
+      "ok": true
+    },
+    {
+      "name": "Constructor opens at the live8px with matching minimum",
+      "ok": true
+    },
+    {
+      "name": "Explicit default save clears live size override",
+      "ok": true
+    },
+    {
+      "name": "8px persists through normal constructor export",
+      "ok": true
+    },
+    {
+      "name": "Saved8px survives draft reload",
+      "ok": true
+    },
+    {
+      "name": "No size control in final",
+      "ok": true
+    },
+    {
+      "name": "No size control in katya",
+      "ok": true
+    },
+    {
+      "name": "Size control remains manager-only",
+      "ok": true
+    },
+    {
+      "name": "No JavaScript exceptions",
+      "ok": true
+    }
+  ],
+  "errors": []
+}

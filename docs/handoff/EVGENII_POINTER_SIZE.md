@@ -4,4 +4,8 @@ Evgenii local demo now has «Размер» beside «Указатель» in the
 
 Sender, receiver, slider, constructor and CSS fallback agree on new bounds/default. Exact Evgenii/local-transport gate remains. No main/author presentation, base, accepted, receipt, graph or media data changes. Cache release0.54-ink5 covers manager/client HTML and client URL.19candidate browser checks plus boundary/history/gate units and strict change validation pass. Gemma timed out; no successful new model review is claimed, following existing permission to proceed on failures.
 
-Actual public evidence follows in outputs/evgenii-pointer-size. Link: https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=evgeniiz&v=0.54-ink5 .
+Published release993b3af999599f69210fd3fa6a70eb7144d34e26 is the identical main/Evgenii head. Other eight author refs stay frozen. Connected GitHub confirms Pages51581802486 completed/success. Seven actual public files equal release Git blobs, including unchanged primary/Evgenii presentation snapshots. Actual public19/19 checks pass without content/media fixtures, no page exceptions. Evidence-only followup stays on codex/evgenii-pointer-size-20261224 to avoid another deployment.
+
+First cold public attempt expired while waiting45s for native video readyState>=3, before checking the size control; retained as first-public-timeout.json. Python checksum requests also encountered TLS handshake timeouts. No production playback code was changed. The repeated test allowed up to120s for actual native readiness and then completed all19checks on real public media, including paused node/clock preservation. This is functional verification, not a cold-network speed guarantee. Additional HTTP client independently confirmed the same seven deployed blobs. See pages.json, ci.json and public-browser.json.
+
+Link: https://evgenii42.github.io/sales-presenter-demo/?demo=1&workspace=evgeniiz&v=0.54-ink5 . Reload manager/client windows to load the expanded bounds.
