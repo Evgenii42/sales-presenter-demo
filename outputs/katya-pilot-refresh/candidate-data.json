@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "name": "Exact source snapshot workspaces/katya/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Exact source snapshot workspaces/katya/base.json",
+      "ok": true
+    },
+    {
+      "name": "Exact source snapshot team/accepted/katya.json",
+      "ok": true
+    },
+    {
+      "name": "Exact source snapshot outputs/eco-bunino-hugo/static/workspaces/katya/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Exact source snapshot outputs/eco-bunino-hugo/static/workspaces/katya/base.json",
+      "ok": true
+    },
+    {
+      "name": "Exact source snapshot outputs/eco-bunino-hugo/static/team/accepted/katya.json",
+      "ok": true
+    },
+    {
+      "name": "Main Git payload unchanged presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Main Git payload unchanged outputs/eco-bunino-hugo/static/presentation-edits.json",
+      "ok": true
+    },
+    {
+      "name": "Published Katya current/base/accepted equal",
+      "ok": true
+    },
+    {
+      "name": "No old record keys removed",
+      "ok": true
+    },
+    {
+      "name": "Old Katya ancestry retained",
+      "ok": true
+    },
+    {
+      "name": "Every source media exists in inherited main tree",
+      "ok": true
+    },
+    {
+      "name": "Tracked diff touches only six Katya snapshots",
+      "ok": true
+    },
+    {
+      "name": "Candidate browser fully green",
+      "ok": true
+    }
+  ],
+  "referencedMedia": 108,
+  "browserChecks": 27
+}

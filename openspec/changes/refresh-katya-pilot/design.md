@@ -1,0 +1,7 @@
+# Design
+
+Append to frozen main; old Katya must be an ancestor. Six explicit JSON paths (current/base/accepted at root and canonical static) receive exact main bytes. A second commit updates only the two mirrored team-state receipts to the first content commit. Publish both main and Katya atomically without force after a fresh ref guard. Main content, runtime, media, other authors and their receipts are unchanged. Existing media are inherited from main, not fetched from missing old author paths.
+
+No published independent Katya edits exist. This does not inspect drafts on her computer. Test the existing changed-base complete-draft archive and download, without claiming automatic note merging. Synthetic editor notes stay in disposable test browser contexts and never reach Git.
+
+Gemma produced a complete text review. Dispositions:214vs210 is main evolution, not proof of lost author work; compare current/base/accepted and record key changes. Atomic Git push is all-or-none and cannot partially advance branches on rejection. A concurrent new commit normally rejects a fast-forward and preparation must be repeated, not forced. Only explicit JSON paths are written, never entire directories; assets/configuration cannot be deleted by this copy. Recovery is asynchronous browser logic, not a synthetic production note: verify an actual saved old draft archives fully on reload; unfinished typing remains a user-session limitation. No model visual certification is claimed.

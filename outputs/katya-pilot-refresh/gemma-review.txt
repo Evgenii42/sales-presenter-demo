@@ -1,0 +1,13 @@
+### Risk Assessment: Git Refresh Plan
+
+**1. Material Errors**
+*   **The "214 vs 210" Discrepancy:** You are overwriting Katya's state with `main` (214 records), but the plan implies Katya's history is being preserved via an append-only commit. If the 4 missing records in Katya (`92731b3`) were unique user data/progress not present in `main`, they will be effectively "orphaned" in the history and lost from the current working state.
+*   **Atomic Fast-Forward Risk:** The plan requires an atomic fast-forward of both `main` and `Katya` to the final commit. If the "content commit" or "receipt commit" fails to build (e.g., due to a merge conflict in the `static` mirrors or `root` files), the fast-forward will fail, leaving the branches in an inconsistent state.
+
+**2. Race Conditions**
+*   **The "Frozen Ref" Window:** There is a race condition between the "Identify frozen refs" step and the "Atomic fast-forward" step. If an external process (e.g., a CI/CD pipeline or another developer) updates `main` or `Katya` after your check but before your atomic push, the fast-forward will be rejected.
+*   **Browser Draft Collision:** The "draft-on-base-change" recovery mechanism creates a race condition. If a user is mid-edit when the `base` is swapped for the `main` bytes, the "synthetic quoted draft" creation must be perfectly synchronous with the branch switch to prevent the user's local unsaved state from being overwritten by the "archived" version.
+
+**3. Data-Loss Risks**
+*   **Loss of "Unpublished Notes":** You explicitly state the system must *never* claim to auto-merge unpublished notes. However, by overwriting `Katya current/base/accepted` with `main` bytes, any local-only (unpushed) changes in the Katya branch are destroyed. If the "synthetic quoted draft" fails to capture the *entire* local buffer, data loss is guaranteed.
+*   **Mirror Desynchronization:** Copying bytes to `root` and `static` mirrors is a destructive operation for any files in those directories that were not part of the `main` payload. If `static` contains any user-generated assets or local configuration, they will be wiped.
