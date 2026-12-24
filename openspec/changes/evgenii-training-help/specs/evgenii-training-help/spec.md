@@ -1,13 +1,27 @@
 ## ADDED Requirements
 
 ### Requirement: Private Evgenii learning entry
-Only the Evgenii manager SHALL expose a question-mark action opening training videos in an accessible modal.
+Only the Evgenii manager SHALL expose a question-mark action beside the bottom editor pencil, opening training videos and examples in an accessible modal.
 
 #### Scenario: Open and close training
 - **WHEN** an Evgenii manager activates the question-mark action
 - **THEN** a labelled modal with close action and keyboard containment is shown
 - **AND** Escape returns focus to the trigger
 - **AND** final, other authors and client screens do not expose this entry
+
+#### Scenario: Find the entry beside the pencil
+- **WHEN** the manager looks at the bottom editor action
+- **THEN** the question mark is adjacent on the same baseline without overlap
+- **AND** there is no duplicate help entry in the header
+
+### Requirement: Training and examples sections
+The catalogue SHALL separate interface training from practical meeting examples.
+
+#### Scenario: Choose a meeting example
+- **WHEN** the manager opens Examples
+- **THEN** the supplied full-meeting and Eco Bunino dialogue movies are available with their own chapters
+- **AND** selecting the section alone does not download the movie
+- **AND** switching movies preserves the current client presentation
 
 ### Requirement: Lazy training playback and chapters
 The training catalogue SHALL support multiple ready/draft/preparing items and load movies only after explicit user activation.

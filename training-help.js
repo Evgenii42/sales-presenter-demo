@@ -5,27 +5,32 @@
   if (!W || document.body.dataset.role !== 'manager') return;
   W.ready.then(() => {
     if (!W.valid || W.id !== 'evgeniiz') return;
-    const actions = document.getElementById('show-actions');
-    if (!actions || document.getElementById('training-help-button')) return;
+    if (document.getElementById('training-help-button')) return;
     const node = (tag, cls, text) => {
       const el = document.createElement(tag);
       if (cls) el.className = cls;
       if (text !== undefined) el.textContent = text;
       return el;
     };
-    const button = node('button', 'icon-button training-help-button', '?');
+    const button = node('button', 'training-help-button', '?');
     button.id = 'training-help-button'; button.type = 'button';
-    button.title = 'Обучающие видео'; button.setAttribute('aria-label', button.title);
+    button.title = 'Обучение и примеры'; button.setAttribute('aria-label', button.title);
     button.setAttribute('aria-haspopup', 'dialog');
-    actions.insertBefore(button, document.getElementById('client-link'));
+    document.body.append(button);
     const dialog = node('dialog', 'training-help'); dialog.id = 'training-help';
     dialog.setAttribute('aria-labelledby', 'training-help-title');
     const header = node('header', 'training-help-header');
-    const heading = node('h2', '', 'Обучающие видео'); heading.id = 'training-help-title';
+    const heading = node('h2', '', 'Обучение и примеры'); heading.id = 'training-help-title';
     const close = node('button', 'training-help-close', 'Закрыть'); close.type = 'button';
     const status = node('p', 'training-help-status'); status.setAttribute('role', 'status');
     const retry = node('button', 'training-help-retry', 'Повторить загрузку'); retry.type = 'button'; retry.hidden = true;
     const body = node('div', 'training-help-body');
+    const categories = node('div', 'training-help-categories'); categories.setAttribute('role', 'group'); categories.setAttribute('aria-label', 'Разделы видео'); categories.hidden = true;
+    let category = 'training';
+    for (const [id, label] of [['training', 'Обучение'], ['examples', 'Примеры']]) {
+      const tab = node('button', '', label); tab.type = 'button'; tab.dataset.trainingCategory = id;
+      tab.addEventListener('click', () => { category = id; if (catalogue) render(catalogue); }); categories.append(tab);
+    }
     const list = node('nav', 'training-help-list'); list.setAttribute('aria-label', 'Учебные ролики');
     const player = node('section', 'training-help-player');
     const title = node('h3'), description = node('p', 'training-help-description');
@@ -35,7 +40,7 @@
     const watch = node('button', 'training-help-watch', 'Смотреть'); watch.type = 'button';
     const chapters = node('nav', 'training-help-chapters'); chapters.setAttribute('aria-label', 'Главы обучающего видео');
     header.append(heading, close); player.append(title, description, watch, video, chapters);
-    body.append(list, player); dialog.append(header, status, retry, body); document.body.append(dialog);
+    body.append(list, player); dialog.append(header, categories, status, retry, body); document.body.append(dialog);
     let catalogue = null, selected = null, controller = null, generation = 0, pendingSeek = null;
     let activeChapter = -1, playRevision = 0, opened = false;
     const timeLabel = seconds => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
@@ -52,14 +57,16 @@
       return raw.videos.map(item => {
         if (!/^[a-z0-9-]{1,60}$/.test(item.id) || ids.has(item.id) || typeof item.title !== 'string' || !item.title.trim() || item.title.length > 120 || typeof item.description !== 'string' || item.description.length > 320 || !['ready', 'draft', 'preparing'].includes(item.status)) throw Error('Invalid video item');
         ids.add(item.id);
-        if (item.status === 'preparing') return {...item, src: null, chapters: []};
+        const category = item.category || 'training';
+        if (!['training', 'examples'].includes(category)) throw Error('Invalid video category');
+        if (item.status === 'preparing') return {...item, category, src: null, chapters: []};
         if (!Number.isFinite(item.duration) || item.duration <= 0 || !Array.isArray(item.chapters) || item.chapters.length > 40) throw Error('Invalid video chapters');
         let last = -1;
         const parts = item.chapters.map(part => {
           if (!Number.isFinite(part.time) || part.time < 0 || part.time <= last || part.time >= item.duration || typeof part.title !== 'string' || !part.title.trim() || part.title.length > 120) throw Error('Invalid video chapter');
           last = part.time; return {time: part.time, title: part.title};
         });
-        return {...item, src: sourceURL(item.src), poster: item.poster ? sourceURL(item.poster) : '', chapters: parts};
+        return {...item, category, src: sourceURL(item.src), poster: item.poster ? sourceURL(item.poster) : '', chapters: parts};
       });
     };
     const clearPlayer = () => {
@@ -79,19 +86,21 @@
       }
     };
     const render = items => {
-      list.replaceChildren();
-      if (!items.length) { body.hidden = true; status.textContent = 'Обучающие видео скоро появятся.'; return; }
+      clearPlayer(); list.replaceChildren(); categories.hidden = false;
+      for (const tab of categories.children) tab.setAttribute('aria-pressed', String(tab.dataset.trainingCategory === category));
+      const visible = items.filter(item => item.category === category);
+      if (!visible.length) { body.hidden = true; status.textContent = 'В этом разделе пока нет видео.'; return; }
       body.hidden = false;
-      for (const item of items) {
+      for (const item of visible) {
         const card = node('button', 'training-help-card'); card.type = 'button'; card.dataset.video = item.id;
         card.append(node('span', 'training-help-card-title', item.title), node('span', 'training-help-card-meta', item.status === 'preparing' ? 'Готовится' : `${timeLabel(item.duration)}${item.status === 'draft' ? ' · Черновик' : ''}`));
         card.addEventListener('click', () => select(item)); list.append(card);
       }
-      select(items[0]);
+      select(visible[0]);
     };
     const loadCatalogue = async () => {
       const token = ++generation; controller?.abort(); controller = new AbortController();
-      retry.hidden = true; body.hidden = true; status.textContent = 'Загружаем список видео…';
+      retry.hidden = true; categories.hidden = true; body.hidden = true; status.textContent = 'Загружаем список видео…';
       try {
         const response = await fetch('workspaces/evgeniiz/training-videos.json?v=1', {signal: controller.signal, cache: 'no-cache'});
         if (!response.ok) throw Error('Catalogue unavailable');

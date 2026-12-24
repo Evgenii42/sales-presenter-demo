@@ -16,7 +16,9 @@ if dest.exists():assert dest.read_bytes()==data
 else:dest.write_bytes(data)
 if not (canonical/poster).exists():subprocess.run([BIN+'ffmpeg.exe','-v','error','-n','-ss','0.5','-i',str(dest),'-frames:v','1','-vf','scale=960:-2','-q:v','3',str(canonical/poster)],check=True)
 chapters=[(0,'С чего начать'),(3,'Клиентский экран и Толк'),(32,'Структура блоков'),(46,'Потребности и будущие истории'),(79,'Видео и главы'),(112,'Реплика и запрос'),(133,'Завершение встречи'),(156,'Редактор и своя версия'),(195,'Курсор и отметки'),(218,'Рисование на клиентском слайде')]
-catalogue={'schemaVersion':1,'videos':[{'id':'meeting-walkthrough','title':'Как провести встречу','description':'Клиентский экран, блоки, потребности и работа с редактором. С русской озвучкой.','status':'draft','duration':duration,'src':rel,'poster':poster,'chapters':[{'time':t,'title':title} for t,title in chapters]}]}
+catalogue={'schemaVersion':1,'videos':[{'id':'meeting-walkthrough','category':'training','title':'Как провести встречу','description':'Клиентский экран, блоки, потребности и работа с редактором. С русской озвучкой.','status':'draft','duration':duration,'src':rel,'poster':poster,'chapters':[{'time':t,'title':title} for t,title in chapters]}]}
+current=ROOT/'workspaces/evgeniiz/training-videos.json'
+if current.exists():catalogue['videos'] += [v for v in json.loads(current.read_bytes())['videos'] if v['id']!='meeting-walkthrough']
 for prefix in [ROOT,canonical]:
  p=prefix/'workspaces/evgeniiz/training-videos.json';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(catalogue,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 assert hashlib.sha256(SOURCE.read_bytes()).hexdigest()==sha,'Source changed while importing'

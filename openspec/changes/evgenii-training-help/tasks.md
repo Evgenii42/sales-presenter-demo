@@ -5,3 +5,6 @@
 - [x] Verify workspace/client gates and unchanged presentation state/media.
 - [x] Inspect desktop/mobile screenshots and validate OpenSpec/build.
 - [x] Prepare the exact author-only publication and concrete local preview; remote receipt follows push.
+- [x] Move the question mark beside the bottom pencil, following the owner's correction.
+- [x] Split Training/Examples and import both real example movies with chapters.
+- [x] Verify all three actual movies and the desktop/mobile pencil/help spacing.
