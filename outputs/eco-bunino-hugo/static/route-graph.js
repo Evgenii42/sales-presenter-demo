@@ -99,13 +99,14 @@
       const outline=document.getElementById('stage-outline'),active=context.active();
       outline.classList.toggle('route-graph-open',active);
       if(!active)return;
+      const available=id=>window.PresenterGraphEditor?.enabled()||context.available?.(id)!==false;
       const nav=outline.querySelector('nav');nav.replaceChildren();
       const head=document.createElement('div');head.className='route-graph-heading';
       const hint=document.createElement('p');hint.textContent='Выберите тему на схеме. Стрелки показывают следующий шаг.';head.append(hint);
       const clear=document.createElement('button');clear.type='button';clear.className='secondary clear-story-choice';clear.textContent='Очистить выбор';clear.onclick=()=>{let fork=selectedChoice||model().root;const seen=new Set();while(!seen.has(fork)){seen.add(fork);const outgoing=edges().filter(e=>e.from===fork);if(outgoing.length!==1||outgoing[0].mode!=='any'||outgoing[0].to===model().exit)break;fork=outgoing[0].to;}context.clearFork?.(fork);selectedBranches.clear();context.changed();document.getElementById('scene-menu').open=true;render();};head.append(clear);
       if(selectedChoice&&isChoice(selectedChoice)){
         const choices=document.createElement('div');choices.className='authored-answers';
-        for(const target of [...new Set(edges().filter(e=>e.from===selectedChoice).map(e=>e.to))]){
+        for(const target of [...new Set(edges().filter(e=>e.from===selectedChoice&&available(e.to)).map(e=>e.to))]){
           const button=document.createElement('button');button.type='button';button.className='route-choice-option';button.textContent=title(target);button.setAttribute('aria-pressed',String((context.extraTargets?.(selectedChoice)||[]).includes(target)));button.onclick=()=>api.toggle(selectedChoice,target);choices.append(button);
         }
         head.append(choices);
@@ -114,7 +115,7 @@
         const edit=document.createElement('button');edit.type='button';edit.className='secondary';edit.textContent='Изменить переходы';edit.id='edit-route-graph';edit.onclick=editGraph;head.append(edit);for(const[label,kind]of [['+ Экран','screen'],['+ Развилка','choice']]){const add=document.createElement('button');add.type='button';add.className='secondary';add.textContent=label;add.onclick=()=>window.PresenterGraphEditor.create(kind,number(),selectedChoice||context.scene());head.append(add);}
       }
       nav.append(head);
-      let data=edges();for(const id of doc.layout?.['skipped-slides']||[]){const outgoing=data.filter(e=>e.from===id),incoming=data.filter(e=>e.to===id);if(outgoing.length<=1){data=data.filter(e=>e.from!==id&&e.to!==id);if(outgoing[0])for(const e of incoming)data.push({...e,to:outgoing[0].to});}}const planned=new Set(itinerary()),upNext=next(context.scene()),used=new Set(data.flatMap(e=>[e.from,e.to]));for(const id of ids())if(/^[CN]-/.test(id)&&!skipped(id))used.add(id);const levels=new Map([[model().root,0]]);
+      let data=edges().filter(e=>available(e.from)&&available(e.to));for(const id of doc.layout?.['skipped-slides']||[]){const outgoing=data.filter(e=>e.from===id),incoming=data.filter(e=>e.to===id);if(outgoing.length<=1){data=data.filter(e=>e.from!==id&&e.to!==id);if(outgoing[0])for(const e of incoming)data.push({...e,to:outgoing[0].to});}}const planned=new Set(itinerary()),completion=context.completion?.(),target=next(context.scene()),upNext=!completion&&available(target)?target:undefined,used=new Set(data.flatMap(e=>[e.from,e.to]));for(const id of ids())if(available(id)&&/^[CN]-/.test(id)&&!skipped(id))used.add(id);const levels=new Map([[model().root,0]]);
       for(let i=0;i<ids().length;i++)for(const e of data)if(levels.has(e.from))levels.set(e.to,Math.max(levels.get(e.to)||0,levels.get(e.from)+1));
       const orphanLevel=Math.max(...levels.values(),0)+1;for(const id of used)if(!levels.has(id))levels.set(id,orphanLevel);
       const columns=[];for(const id of ids().filter(id=>used.has(id))){const level=levels.get(id)||0;(columns[level]||=[]).push(id);}
@@ -131,7 +132,7 @@
         const kinds=[...new Set(data.filter(e=>e.to===id&&e.mode!=='any').map(e=>e.mode))];if(kinds.length){const tag=document.createElement('small');tag.textContent=kinds.map(v=>conditionLabel(v,data.find(e=>e.to===id&&e.mode===v)?.from)).join(' · ');button.append(tag);}
         if(button.dataset.unconnected){const tag=document.createElement('small');tag.textContent='Пока без связей';button.append(tag);}button.onclick=()=>openNode(id);canvas.append(button);
       }
-      const preview=document.createElement('p');preview.className='graph-next-slide';preview.textContent=upNext?'Следующий слайд: '+title(upNext):'Выберите истории для продолжения';nav.append(preview);
+      const preview=document.createElement('p');preview.className='graph-next-slide';preview.textContent=completion||(upNext?'Следующий слайд: '+title(upNext):'Выберите истории для продолжения');nav.append(preview);
     }
     function editGraph(){
       if(!window.PresenterGraphEditor?.enabled())return;

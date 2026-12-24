@@ -36,7 +36,7 @@
    button.addEventListener('click',()=>window.PresenterSlideController.open(slide.id));list.append(button);
   }
   const footer=document.createElement('span');footer.className='block-navigation-next';footer.id='block-navigation-next';host.setAttribute('aria-describedby',footer.id);
-  footer.textContent=model.next?'Следующий слайд: '+model.next.title:model.needsChoice?'Выберите историю для продолжения':'Блок завершен';
+  footer.textContent=model.endLabel||(model.next?'Следующий слайд: '+model.next.title:model.needsChoice?'Выберите историю для продолжения':'Блок завершен');
   const scrollButton=(label,glyph,direction)=>{const button=document.createElement('button');button.type='button';button.className='block-navigation-scroll';button.textContent=glyph;button.title=label;button.setAttribute('aria-label',label);button.hidden=true;button.onclick=()=>list.scrollBy({left:direction*Math.max(120,list.clientWidth*.75),behavior:'smooth'});return button};
   const left=scrollButton('Прокрутить слайды влево','‹',-1),right=scrollButton('Прокрутить слайды вправо','›',1);
   host.replaceChildren(left,list,right,progress,footer);

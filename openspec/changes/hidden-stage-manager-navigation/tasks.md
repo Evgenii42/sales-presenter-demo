@@ -1,0 +1,6 @@
+- [x] Reproduce the stale hidden exit on public main.
+- [x] Attempt the first Gemma review and retain its health timeout.
+- [x] Filter only manager navigation projections; preserve authoring data.
+- [x] Verify regression fails on old runtime and passes with the fix.
+- [x] Validate specs/build and inspect main/client in browser.
+- [ ] Publish main and verify actual Pages delivery.

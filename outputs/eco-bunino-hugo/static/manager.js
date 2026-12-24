@@ -333,6 +333,7 @@ function startManager(session, send) {
     scene:()=>currentScene, mode:()=>get('lead-transport'),
     stage:()=>stageForScene(currentScene)?.number||1,
     inStage:id=>stageForScene(id)?.number===stageForScene(currentScene)?.number,
+    available:id=>!stageHidden(stageForScene(id)?.number),completion:()=>navigationCompletion(),
     answer:id=>visualContexts[id]?.[(accents.get(sceneKey(id))||0)-1]?accents.get(sceneKey(id))||0:0,
     extraTargets:id=>graphChoices.get(sceneKey(id))||[],toggleTarget:toggleGraphChoice,answers:id=>selectedChoices(id),modes:()=>travelChoices.length?travelChoices:[get('lead-transport')].filter(Boolean),
     hasMultiple:id=>selectedChoices(id).length+(graphChoices.get(sceneKey(id))||[]).length>1,clearFork:id=>clearStoryChoice(id),recordTarget:(id,target,mode)=>recordGraphChoice(id,target,mode),
@@ -1730,6 +1731,7 @@ function startManager(session, send) {
   function renderMeetingChoices(){
     const host=byId('needs-choice-groups');host.replaceChildren();
     for(const stage of storyStages){
+      if(stageHidden(stage.number)&&!document.body.classList.contains('editor-on'))continue;
       const groups=meetingChoiceGroups().filter(g=>g.stage===stage.number);if(!groups.length)continue;
       const section=document.createElement('details'),heading=document.createElement('summary');heading.textContent=stage.number+'. '+stage.title;section.append(heading);section.dataset.choiceStage=stage.number;let count=0;
       for(const group of groups){
@@ -1755,6 +1757,7 @@ function startManager(session, send) {
     document.dispatchEvent(new Event('presenter:next-route'));
   }
   function isMeetingClosing(){return Boolean(window.PresenterMeetingClosing?.enabled(activeAuthoringDoc,currentScene));}
+  function navigationCompletion(){return isMeetingClosing()?'Перейдем к актуальным предложениям Эко Бунино':currentScene==='U20'&&stageHidden(10)?'Подбор квартиры: согласуйте следующий шаг':'';}
   function closingProjection(){const goals=selectedChoices('U15').map(n=>({2:'rent',3:'resale'})[n]).filter(Boolean);return window.PresenterMeetingClosing.project({rooms:get('lead-rooms'),kids:get('lead-children'),budget:Number(get('lead-budget')),purpose:get('lead-purpose'),when:get('lead-when'),moveDate:get('lead-date'),payment:needsExtra.payment,finish:needsExtra.finish,planFeature:needsExtra['plan-feature'],view:needsExtra.view,area:Number(needsExtra.area),floor:Number(needsExtra.floor),preferences:needsExtra.preferences,investmentGoals:goals,topics:[...additionalNeeds,...meetingTopics(),get('lead-topic'),...(get('work')==='yes'?['work']:[])],transport:[...travelChoices,get('lead-transport')]});}
   function updateMeetingClosing(){
     if(!isMeetingClosing())return;
@@ -1829,8 +1832,8 @@ function startManager(session, send) {
       let ids=(graph?routeGraph.sequence():stage.scenes).filter(id=>publicStory.scenes[id]&&stageForScene(id)?.number===stage.number&&!hidden.has(id)&&!skippedSlides.has(id));
       if(stage.number===9&&!activeAuthoringDoc.layout?.['story-links-nine']){const film=activeAuthoringDoc.scenes?.['$slide:'+currentScene]?.fields.role==='apartment-film'?currentScene:apartmentFilmTarget();if(film&&!ids.includes(film))ids.splice(Math.min(1,ids.length),0,film);}
       ids=[...new Set(ids)];if(!ids.includes(currentScene))ids=[currentScene];
-      const next=nextFor(currentScene);
-      return{current:currentScene,index:ids.indexOf(currentScene),stage:stage.number,slides:ids.map(id=>({id,title:id===currentScene?byId('stage').querySelector('h1')?.textContent||slideTitle(id,activeAuthoringDoc):slideTitle(id,activeAuthoringDoc)})),next:next?{id:next,title:slideTitle(next,activeAuthoringDoc)}:null,needsChoice:!next&&graph&&!(currentScene==='U20'&&stageHidden(10))};
+      const completion=navigationCompletion(),target=completion?null:nextFor(currentScene),hiddenNext=Boolean(target&&stageHidden(stageForScene(target)?.number)),next=hiddenNext?null:target;
+      return{current:currentScene,index:ids.indexOf(currentScene),stage:stage.number,slides:ids.map(id=>({id,title:id===currentScene?byId('stage').querySelector('h1')?.textContent||slideTitle(id,activeAuthoringDoc):slideTitle(id,activeAuthoringDoc)})),next:next?{id:next,title:slideTitle(next,activeAuthoringDoc)}:null,endLabel:completion||null,needsChoice:!next&&graph&&!completion&&!hiddenNext};
     },
     chooseBranch(){routeGraph.choose();},
     apply(doc){
