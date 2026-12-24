@@ -1,13 +1,13 @@
 ## ADDED Requirements
 
-### Requirement: Private Evgenii learning entry
-Only the Evgenii manager SHALL expose a question-mark action beside the bottom editor pencil, opening training videos and examples in an accessible modal.
+### Requirement: Private manager learning entry
+Only the final and Evgenii managers SHALL expose a question-mark action beside the bottom editor pencil, opening training videos and examples in an accessible modal.
 
 #### Scenario: Open and close training
-- **WHEN** an Evgenii manager activates the question-mark action
+- **WHEN** a final or Evgenii manager activates the question-mark action
 - **THEN** a labelled modal with close action and keyboard containment is shown
 - **AND** Escape returns focus to the trigger
-- **AND** final, other authors and client screens do not expose this entry
+- **AND** other authors and client screens do not expose this entry
 
 #### Scenario: Find the entry beside the pencil
 - **WHEN** the manager looks at the bottom editor action

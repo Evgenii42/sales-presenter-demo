@@ -21,6 +21,7 @@ current=ROOT/'workspaces/evgeniiz/training-videos.json'
 if current.exists():catalogue['videos'] += [v for v in json.loads(current.read_bytes())['videos'] if v['id']!='meeting-walkthrough']
 for prefix in [ROOT,canonical]:
  p=prefix/'workspaces/evgeniiz/training-videos.json';p.parent.mkdir(parents=True,exist_ok=True);p.write_text(json.dumps(catalogue,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ (prefix/'training-videos.json').write_text(json.dumps(catalogue,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 assert hashlib.sha256(SOURCE.read_bytes()).hexdigest()==sha,'Source changed while importing'
 receipt={'source':str(SOURCE),'sha256':sha,'bytes':len(data),'duration':duration,'path':rel,'poster':poster,'audio':'existing authorized Russian speech retained; no new generation','fullDecode':True,'status':'draft'}
 (work/'media-receipt.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')

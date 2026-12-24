@@ -4,7 +4,7 @@
   const W = window.PresenterWorkspace;
   if (!W || document.body.dataset.role !== 'manager') return;
   W.ready.then(() => {
-    if (!W.valid || W.id !== 'evgeniiz') return;
+    if (!W.valid || !['final', 'evgeniiz'].includes(W.id)) return;
     if (document.getElementById('training-help-button')) return;
     const node = (tag, cls, text) => {
       const el = document.createElement(tag);
@@ -102,7 +102,7 @@
       const token = ++generation; controller?.abort(); controller = new AbortController();
       retry.hidden = true; categories.hidden = true; body.hidden = true; status.textContent = 'Загружаем список видео…';
       try {
-        const response = await fetch('workspaces/evgeniiz/training-videos.json?v=1', {signal: controller.signal, cache: 'no-cache'});
+        const response = await fetch('training-videos.json?v=3', {signal: controller.signal, cache: 'no-cache'});
         if (!response.ok) throw Error('Catalogue unavailable');
         const items = validate(await response.json());
         if (token !== generation || !dialog.open) return;

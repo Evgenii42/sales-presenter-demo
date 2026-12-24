@@ -8,3 +8,6 @@
 - [x] Move the question mark beside the bottom pencil, following the owner's correction.
 - [x] Split Training/Examples and import both real example movies with chapters.
 - [x] Verify all three actual movies and the desktop/mobile pencil/help spacing.
+- [x] Apply the owner's later approval for final/Evgenii visibility and a common catalogue.
+- [ ] Publish the bounded feature first to Evgenii, then to unchanged-content main.
+- [ ] Verify actual Pages delivery and both public manager entries.

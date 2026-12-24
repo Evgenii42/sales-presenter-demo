@@ -26,6 +26,8 @@ for id,filename,script,title,description in items:
  catalogue['videos']=[v for v in catalogue['videos'] if v['id']!=id]+[item]
  assert hashlib.sha256(src.read_bytes()).hexdigest()==sha,'Source changed during import'
  receipts.append({'id':id,'source':str(src),'sha256':sha,'bytes':len(data),'duration':duration,'path':rel,'poster':poster,'chapters':parts,'fullDecode':True,'audio':'existing supplied narration retained byte-exact'})
-for prefix in [ROOT,canonical]:(prefix/'workspaces/evgeniiz/training-videos.json').write_text(json.dumps(catalogue,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+for prefix in [ROOT,canonical]:
+ (prefix/'workspaces/evgeniiz/training-videos.json').write_text(json.dumps(catalogue,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+ (prefix/'training-videos.json').write_text(json.dumps(catalogue,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 out=ROOT/'work/training-help';out.mkdir(exist_ok=True);(out/'examples-media-receipt.json').write_text(json.dumps(receipts,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print('Imported two real example movies with',sum(len(r['chapters']) for r in receipts),'chapters')
