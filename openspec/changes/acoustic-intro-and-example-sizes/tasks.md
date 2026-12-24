@@ -1,0 +1,8 @@
+- [x] Compare r06 with the original opening and inspect the rejected figure.
+- [x] Restore laptop opening; refine adult proportions and planted-foot gait.
+- [x] Parameterize furniture dimensions and project matching rulers.
+- [x] Inspect probe frames at full size, including caption/ruler boundaries.
+- [x] Render and completely decode all four silent movies.
+- [x] Verify dimension geometry, actual character strokes and gait stance.
+- [x] Verify the author-only data scope and real manager/client playback.
+- [x] Prepare the bounded Evgenii publication and refresh the manual review gallery; public receipt follows after push.

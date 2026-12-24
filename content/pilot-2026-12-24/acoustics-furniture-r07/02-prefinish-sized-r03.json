@@ -1,0 +1,97 @@
+{
+  "id": "02-prefinish-sized-r03",
+  "scenes": [
+    {
+      "src": "../finish-empty/inputs/prefinish-01.jpg",
+      "title": "Начнем с проекта кухни",
+      "art": "kitchen",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/prefinish-01.jpg",
+      "camera": {
+        "cx": 0.5,
+        "cy": 0.48,
+        "focal": 0.66,
+        "eye": 1.6
+      },
+      "placement": {
+        "x": -0.9,
+        "z": 5.6,
+        "width": 1.8
+      },
+      "size": {
+        "width": 1.8,
+        "depth": 0.6,
+        "height": 0.9,
+        "module": 0.6,
+        "fridgeWidth": 0.6,
+        "fridgeDepth": 0.65,
+        "fridgeHeight": 2.0
+      },
+      "dimensionLabel": "Столешница 180 × 60 см · холодильник 60 см"
+    },
+    {
+      "src": "../finish-empty/inputs/prefinish-05.jpg",
+      "title": "Спланируем спокойную спальню",
+      "art": "bed",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/prefinish-05.jpg",
+      "camera": {
+        "cx": 0.49,
+        "cy": 0.46,
+        "focal": 0.66,
+        "eye": 1.6
+      },
+      "placement": {
+        "x": -0.75,
+        "z": 3.95,
+        "nightstand": true
+      },
+      "size": {
+        "frameWidth": 1.7,
+        "frameLength": 2.1,
+        "mattressWidth": 1.6,
+        "mattressLength": 2.0,
+        "sleepHeight": 0.55
+      },
+      "dimensionLabel": "Спальное место 160 × 200 см · каркас 170 × 210 см"
+    },
+    {
+      "src": "../finish-empty/inputs/prefinish-03.jpg",
+      "title": "Продумать технику в санузле",
+      "art": "bath",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/prefinish-03.jpg",
+      "camera": {
+        "cx": 0.54,
+        "cy": 0.49,
+        "focal": 0.72,
+        "eye": 1.6,
+        "viewport": [
+          0.5,
+          0,
+          0.5,
+          1
+        ]
+      },
+      "placement": {
+        "x": 0,
+        "z": 2.45
+      },
+      "size": {
+        "width": 0.6,
+        "depth": 0.6,
+        "height": 0.85
+      },
+      "dimensionLabel": "Вариант стиральной машины: 60 × 60 × 85 см"
+    }
+  ],
+  "width": 1920,
+  "height": 1080,
+  "fonts": "../finish-empty/inputs/fonts",
+  "renderers": [
+    "code/finish-render.js",
+    "code/furniture-sizes.js"
+  ],
+  "frames": 570,
+  "seconds": 22.8
+}

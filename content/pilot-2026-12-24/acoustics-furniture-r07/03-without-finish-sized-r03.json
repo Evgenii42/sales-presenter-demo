@@ -1,0 +1,63 @@
+{
+  "id": "03-without-finish-sized-r03",
+  "scenes": [
+    {
+      "src": "../finish-empty/inputs/raw-03.jpg",
+      "title": "Соберем место для встреч",
+      "art": "dining",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/raw-03.jpg",
+      "camera": {
+        "cx": 0.51,
+        "cy": 0.45,
+        "focal": 0.7,
+        "eye": 1.6
+      },
+      "placement": {
+        "x": -0.8,
+        "z": 4.35
+      },
+      "size": {
+        "width": 1.35,
+        "depth": 0.85,
+        "height": 0.795
+      },
+      "dimensionLabel": "Вариант стола: 135 × 85 см"
+    },
+    {
+      "src": "../finish-empty/inputs/raw-01.jpg",
+      "title": "Наметим зону сна",
+      "art": "bed",
+      "frames": 190,
+      "original": "content/pilot-2026-12-24/finish-empty/inputs/raw-01.jpg",
+      "camera": {
+        "cx": 0.2,
+        "cy": 0.4,
+        "focal": 0.65,
+        "eye": 1.6
+      },
+      "placement": {
+        "x": 1.2999999999999998,
+        "z": 3.45,
+        "side": true
+      },
+      "size": {
+        "frameWidth": 1.7,
+        "frameLength": 2.1,
+        "mattressWidth": 1.6,
+        "mattressLength": 2.0,
+        "sleepHeight": 0.55
+      },
+      "dimensionLabel": "Спальное место 160 × 200 см · каркас 170 × 210 см"
+    }
+  ],
+  "width": 1920,
+  "height": 1080,
+  "fonts": "../finish-empty/inputs/fonts",
+  "renderers": [
+    "code/finish-render.js",
+    "code/furniture-sizes.js"
+  ],
+  "frames": 380,
+  "seconds": 15.2
+}
