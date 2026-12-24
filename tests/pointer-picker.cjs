@@ -6,8 +6,8 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),{isDeepStrictEq
  try{
   if(!live){await c.route('https://api.github.com/**',r=>r.abort());await c.route('**/workspace-registry.json*',r=>r.fulfill({json:registry,headers:{'X-Presenter-Test-Fixture':'1'}}));await c.route('**/workspaces/evgeniiz/presentation-edits.json*',r=>r.fulfill({json:doc,headers:{'X-Presenter-Test-Fixture':'1'}}));await c.route('https://raw.githubusercontent.com/**/media/**',r=>{const path='media/'+decodeURIComponent(new URL(r.request().url()).pathname.split('/media/')[1]);assert(!path.includes('..'));return r.fulfill({path})})}
   else await c.route('https://api.github.com/**',r=>r.request().method()==='GET'?r.continue():r.abort());
-  const p=await c.newPage();await p.goto(base+'?demo=1&workspace=evgeniiz&v=0.54-ink4&verify='+Date.now());await p.waitForSelector('#editor-entry:not([disabled])');
-  const href=await p.locator('#client-link').getAttribute('href');check('Fresh client URL uses pointer-picker release',new URL(href,p.url()).searchParams.get('v')==='0.54-ink4');
+  const p=await c.newPage();await p.goto(base+'?demo=1&workspace=evgeniiz&v=0.54-ink5&verify='+Date.now());await p.waitForSelector('#editor-entry:not([disabled])');
+  const href=await p.locator('#client-link').getAttribute('href');check('Fresh client URL uses pointer-picker release',new URL(href,p.url()).searchParams.get('v')==='0.54-ink5');
   const q=await c.newPage();await q.goto(new URL(href,p.url()).href);await p.evaluate(()=>PresenterSlideController.open('U05'));for(const w of[p,q])await w.waitForSelector('#stage [data-scene="U05"]');for(const w of[p,q])await w.waitForFunction(()=>document.querySelector('#stage video')?.readyState>=3);
   if(!await p.locator('#stage video').evaluate(v=>v.paused))await p.locator('[data-media-play]').click();await q.waitForFunction(()=>document.querySelector('#stage video')?.paused);
   const handles=await Promise.all([p,q].map(w=>w.locator('#stage video').elementHandle())),clocks=await Promise.all(handles.map(h=>h.evaluate(v=>v.currentTime)));

@@ -6,13 +6,13 @@
  const types=pointerTypes.map(([id])=>id),tools=['cursor','pen','circle','rect'];
  const clamp=(n,a,b)=>Math.max(a,Math.min(b,n)),round=n=>Math.round(n*10000)/10000;
  const color=v=>typeof v==='string'&&/^#[a-f\d]{6}$/i.test(v);
- const prefs=f=>({type:types.includes(f?.['presenter-pointer-type'])?f['presenter-pointer-type']:'ring',color:color(f?.['presenter-pointer-color'])?f['presenter-pointer-color']:'#007bfc',size:clamp(Number(f?.['presenter-pointer-size'])||24,12,48)});
+ const prefs=f=>({type:types.includes(f?.['presenter-pointer-type'])?f['presenter-pointer-type']:'ring',color:color(f?.['presenter-pointer-color'])?f['presenter-pointer-color']:'#007bfc',size:clamp(Number(f?.['presenter-pointer-size'])||16,8,48)});
  const scope=s=>JSON.stringify([s.scene,s.project||'',s.living||'',s.accent||0,s.edition||'']);
  function validShape(s){
   return s&&['pen','circle','rect'].includes(s.kind)&&color(s.color)&&Number.isFinite(s.width)&&s.width>=1&&s.width<=12&&Array.isArray(s.points)&&s.points.length>0&&s.points.length<=STROKE_POINTS&&s.points.every(p=>Array.isArray(p)&&p.length===2&&p.every(n=>Number.isFinite(n)&&n>=0&&n<=1))&&(s.kind==='pen'||s.points.length===2);
  }
  function validPacket(p,s){
-  return p?.version===1&&p.scope===scope(s)&&typeof p.epoch==='string'&&p.epoch.length<=64&&Number.isSafeInteger(p.seq)&&p.seq>=0&&typeof p.frame==='string'&&p.frame.length<=4096&&Array.isArray(p.shapes)&&p.shapes.length<=MAX_SHAPES&&p.shapes.every(validShape)&&p.shapes.reduce((n,x)=>n+x.points.length,0)<=MAX_POINTS&&typeof p.drawing==='boolean'&&types.includes(p.pointer?.type)&&color(p.pointer?.color)&&Number.isFinite(p.pointer?.size)&&p.pointer.size>=12&&p.pointer.size<=48;
+  return p?.version===1&&p.scope===scope(s)&&typeof p.epoch==='string'&&p.epoch.length<=64&&Number.isSafeInteger(p.seq)&&p.seq>=0&&typeof p.frame==='string'&&p.frame.length<=4096&&Array.isArray(p.shapes)&&p.shapes.length<=MAX_SHAPES&&p.shapes.every(validShape)&&p.shapes.reduce((n,x)=>n+x.points.length,0)<=MAX_POINTS&&typeof p.drawing==='boolean'&&types.includes(p.pointer?.type)&&color(p.pointer?.color)&&Number.isFinite(p.pointer?.size)&&p.pointer.size>=8&&p.pointer.size<=48;
  }
  function history(){
   let value=[],undo=[],redo=[];
@@ -58,11 +58,11 @@
  }
  function configure(fields,save){
   if(!enabled())return;
-  const p=prefs(fields),dialog=node('dialog',{class:'live-pointer-dialog','aria-labelledby':'live-pointer-title'});if(manager)p.type=manager.pointerType();
+  const p=prefs(fields),dialog=node('dialog',{class:'live-pointer-dialog','aria-labelledby':'live-pointer-title'});if(manager){p.type=manager.pointerType();p.size=manager.pointerSize()}
   dialog.append(node('h2',{id:'live-pointer-title'},'Указатель на экране клиента'));
   const form=node('form'),type=node('select',{'aria-label':'Тип указателя клиента'});
   for(const[v,t]of pointerTypes)type.append(new Option(t,v));type.value=p.type;
-  const picker=node('input',{type:'color',value:p.color,'aria-label':'Цвет указателя клиента'}),size=node('input',{type:'range',min:12,max:48,step:2,value:p.size,'aria-label':'Размер указателя клиента'}),preview=node('span',{class:'live-pointer-sample pointer','aria-hidden':'true'});
+  const picker=node('input',{type:'color',value:p.color,'aria-label':'Цвет указателя клиента'}),size=node('input',{type:'range',min:8,max:48,step:1,value:p.size,'aria-label':'Размер указателя клиента'}),preview=node('span',{class:'live-pointer-sample pointer','aria-hidden':'true'});
   for(const[label,input]of [['Тип',type],['Цвет',picker],['Размер',size]]){const wrap=node('label',{},label);wrap.append(input);form.append(wrap)}
   const update=()=>{preview.dataset.livePointer=type.value;preview.style.setProperty('--live-pointer-color',picker.value);preview.style.setProperty('--live-pointer-size',size.value+'px')};
   for(const input of[type,picker,size])input.addEventListener('input',update);update();form.append(preview);
@@ -74,7 +74,7 @@
  }
  function createManager(stage,notify){
   if(!enabled())return null;
-  let closed=false,tool='cursor',draft=null,pointerId=null,frame='',currentScope='',seq=0,timer=null,lastHost=null,suppressClick=false,liveType=null;
+  let closed=false,tool='cursor',draft=null,pointerId=null,frame='',currentScope='',seq=0,timer=null,lastHost=null,suppressClick=false,liveType=null,liveSize=null;
   const epoch=crypto.randomUUID(),model=history(),abort=new AbortController(),signal=abort.signal;
   const toolbar=node('details',{class:'live-ink-tools',id:'live-ink-tools'}),summary=node('summary',{},'Курсор и отметки на слайде'),body=node('div',{class:'live-ink-controls'});
   const status=node('span',{class:'live-ink-status',role:'status'}),buttons=new Map();
@@ -84,6 +84,9 @@
   const pointerType=node('select',{'aria-label':'Вид указателя клиента',title:'Вид указателя в текущем показе. Сохранить для версии можно в редакторе.'}),pointerLabel=node('label',{},'Указатель');
   for(const[value,label]of pointerTypes)pointerType.append(new Option(label,value));pointerLabel.append(pointerType);body.append(pointerLabel);
   pointerType.onchange=()=>{if(!types.includes(pointerType.value))return;liveType=pointerType.value;choose('cursor')};
+  const pointerSize=node('input',{id:'live-pointer-size',type:'range',min:8,max:48,step:1,value:settings.size,'aria-label':'Размер указателя в показе'}),sizeOutput=node('output',{for:'live-pointer-size'}),sizeLabel=node('label',{},'Размер');
+  sizeLabel.append(pointerSize,sizeOutput);body.append(sizeLabel);
+  pointerSize.oninput=()=>{liveSize=clamp(Number(pointerSize.value)||16,8,48);choose('cursor')};
   for(const[value,label]of [['cursor','Курсор'],['pen','Карандаш'],['circle','Круг'],['rect','Прямоугольник']]){
    const b=node('button',{type:'button','data-ink-tool':value,'aria-pressed':value===tool},label);b.onclick=()=>choose(value);buttons.set(value,b);body.append(b);
   }
@@ -100,6 +103,7 @@
    stage.classList.toggle('live-ink-drawing',tool!=='cursor');
    for(const[value,b]of buttons)b.setAttribute('aria-pressed',String(value===tool));
    pointerType.value=liveType||settings.type;
+   pointerSize.value=liveSize||settings.size;sizeOutput.value=(liveSize||settings.size)+' px';
    back.disabled=!model.canUndo;forward.disabled=!model.canRedo;clear.disabled=!model.value.length;
    const editing=document.body.classList.contains('editor-on');toolbar.hidden=editing||!host(stage);
   }
@@ -145,10 +149,11 @@
   let wasEditing=document.body.classList.contains('editor-on');
   const observer=new MutationObserver(()=>{const editing=document.body.classList.contains('editor-on');if(editing&&!wasEditing){choose('cursor');reset()}wasEditing=editing;render()});observer.observe(document.body,{attributes:true,attributeFilter:['class']});
   const api={
-   snapshot(state){const next=scope(state);if(next!==currentScope){currentScope=next;reset()}else if(lastHost!==host(stage))render();return{version:1,scope:currentScope,epoch,seq,frame,shapes:shapes(),pointer:{...settings,type:liveType||settings.type},drawing:tool!=='cursor'}},
+   snapshot(state){const next=scope(state);if(next!==currentScope){currentScope=next;reset()}else if(lastHost!==host(stage))render();return{version:1,scope:currentScope,epoch,seq,frame,shapes:shapes(),pointer:{...settings,type:liveType||settings.type,size:liveSize||settings.size},drawing:tool!=='cursor'}},
    frame(key){if(frame!==key){frame=key;reset()}else if(lastHost!==host(stage))render()},
    pointerType(){return liveType||settings.type},
-   settings(){liveType=null;changed()},
+   pointerSize(){return liveSize||settings.size},
+   settings(){liveType=null;liveSize=null;changed()},
    close(){closed=true;cancelDraft();abort.abort();observer.disconnect();clearTimeout(timer);toolbar.remove();stage.classList.remove('live-ink-drawing');stage.querySelectorAll('.live-ink-layer').forEach(n=>n.remove());if(manager===api)manager=null}
   };
   manager=api;render();return api;
