@@ -1,0 +1,32 @@
+Input #0, matroska,webm, from 'C:\Users\ZEA\Documents\ChatGPT\sales-presenter-pilot-improvements\media\editor\e5a4c774-1688-5194-84b8-07f7da9f095c.webm':
+  Metadata:
+    ENCODER         : Lavf63.1.100
+  Duration: 00:00:11.00, start: 0.000000, bitrate: 10477 kb/s
+  Stream #0:0: Video: vp9 (Profile 0), yuv420p(tv, progressive), 1536x746, SAR 1:1 DAR 768:373, 25 fps, 25 tbr, 1k tbn
+    Metadata:
+      ENCODER         : Lavc63.1.100 libvpx-vp9
+      DURATION        : 00:00:11.000000000
+Input #1, matroska,webm, from 'C:\Users\ZEA\Documents\ChatGPT\Самолет - видеостудия\26-large-media-warm\U05-warm-r01.webm':
+  Metadata:
+    ENCODER         : Lavf63.16.100
+  Duration: 00:00:11.00, start: 0.000000, bitrate: 2762 kb/s
+  Stream #1:0: Video: vp9 (Profile 0), yuv420p(tv, progressive), 1536x746, SAR 1:1 DAR 768:373, 25 fps, 25 tbr, 1k tbn
+    Metadata:
+      ENCODER         : Lavc63.24.100 libvpx-vp9
+      DURATION        : 00:00:11.000000000
+Stream mapping:
+  Stream #0:0 (vp9) -> ssim
+  Stream #1:0 (vp9) -> ssim
+  ssim:default -> Stream #0:0 (wrapped_avframe)
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf63.16.100
+  Stream #0:0: Video: wrapped_avframe, yuv420p(tv, progressive), 1536x746 [SAR 1:1 DAR 768:373], q=2-31, 200 kb/s, 25 fps, 25 tbn
+    Metadata:
+      encoder         : Lavc63.24.100 wrapped_avframe
+frame=  113 fps=0.0 q=-0.0 size=N/A time=00:00:04.52 bitrate=N/A speed=8.79x elapsed=0:00:00.51
+frame=  184 fps=180 q=-0.0 size=N/A time=00:00:07.36 bitrate=N/A speed=7.19x elapsed=0:00:01.02
+[Parsed_ssim_0 @ 000001dafcbeea80] SSIM Y:0.947107 (12.766044) U:0.981476 (17.322689) V:0.983656 (17.866535) All:0.958927 (13.864434)
+[out#0/null @ 000001dafabd24c0] video:114KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=  275 fps=225 q=-0.0 Lsize=N/A time=00:00:11.00 bitrate=N/A speed=8.98x elapsed=0:00:01.22

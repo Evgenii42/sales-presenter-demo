@@ -5,4 +5,4 @@
 - [x] Rebuild the accepted layout movie without editorial footers.
 - [x] Obtain Gemma text review and record dispositions.
 - [x] Test selected sequence, two-window playback, private chapters and manual pause.
-- [ ] Verify actual deployed bytes and both public windows.
+- [x] Verify actual deployed bytes and both public windows.

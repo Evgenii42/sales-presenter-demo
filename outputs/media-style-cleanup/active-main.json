@@ -1,0 +1,1220 @@
+{
+  "revision": "4d4bb74c-525f-4e4b-bb40-2ab20cb3d36f",
+  "frames": [
+    {
+      "scene": "P01",
+      "title": "От первого впечатления - к своей квартире",
+      "kind": "none",
+      "frameKey": "[\"eko-bunino\",\"P01\",\"brand\",\"\",0,\"\"]",
+      "intro": "",
+      "context": "",
+      "stage": 1
+    },
+    {
+      "scene": "P02",
+      "title": "Самолет — это кварталы для жизни с заботой о будущем",
+      "kind": "image",
+      "source": "media/company-scale-reference.webp",
+      "original": "media/company-scale-reference.webp",
+      "frameKey": "[\"eko-bunino\",\"P02\",\"brand\",\"\",0,\"media/company-scale-reference.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 2,
+      "bytes": 64988,
+      "sha256": "cb26fec722924ec1d35b719e48c935336ce91d910e2db2a1544128c5fb241290"
+    },
+    {
+      "scene": "U01",
+      "title": "Эко Бунино – Москва с лесом по соседству",
+      "kind": "image",
+      "source": "media/editor/4824f991-f9fc-454b-9fd7-0009ceb3957b.webp",
+      "original": "media/brand/photo-3c4717b90f4764bb58ec.webp",
+      "frameKey": "[\"eko-bunino\",\"U01\",\"brand\",\"\",0,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 3,
+      "bytes": 172346,
+      "sha256": "873edb96871fde1b3f653ac0b6ea2ab590576f6ed632172374375d7ed0a074e4"
+    },
+    {
+      "scene": "U05",
+      "title": "Как вы обычно добираетесь до работы?",
+      "kind": "video",
+      "source": "media/editor/6f9b2929-6a1d-5c22-8c37-075d7ec7c6fb.webm",
+      "original": "media/brand/photo-75dae61d400df1bcc659.webp",
+      "frameKey": "[\"eko-bunino\",\"U05\",\"brand\",\"\",0,\"media/brand/photo-75dae61d400df1bcc659.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 4,
+      "bytes": 6824130,
+      "sha256": "5613c85e53ded1f89256b4d33f49fd701140a60589826a0ccfbeb406a5e024f3",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1536,
+            "height": 746,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "11.000000"
+        }
+      }
+    },
+    {
+      "scene": "T01.1",
+      "title": "До метро пешком или на автобусе",
+      "kind": "video",
+      "source": "media/editor/1f74d15d-7021-51cb-adb4-84fba77625aa.webm",
+      "original": "media/routes-bus.webp",
+      "frameKey": "[\"eko-bunino\",\"T01.1\",\"brand\",\"\",0,\"media/routes-bus.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 4,
+      "bytes": 5815492,
+      "sha256": "74a1b31ff22dc17f527cca3603f26afc90fc0fc210b95dd84edb5b996d38badb",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1536,
+            "height": 746,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "14.000000"
+        }
+      }
+    },
+    {
+      "scene": "T01.2",
+      "title": "От «Новомосковской» без пересадок",
+      "kind": "video",
+      "source": "media/editor/nikita-routes-owner-metro-225bf07b81e6.webm",
+      "original": "media/routes-metro.webp",
+      "frameKey": "[\"eko-bunino\",\"T01.2\",\"brand\",\"\",0,\"media/routes-metro.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 4,
+      "bytes": 7836802,
+      "sha256": "225bf07b81e62c0b7ca06576180bd89ee2bf71c80d88ae860920ee69218456e7",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "43.320000"
+        }
+      }
+    },
+    {
+      "scene": "T02.1",
+      "title": "Как выехать из квартала",
+      "kind": "video",
+      "source": "media/editor/4d03bd3b-65e1-5fea-a8f6-35f7c2372bbe.webm",
+      "original": "media/brand/photo-3284951ed38c2a53306b.webp",
+      "frameKey": "[\"eko-bunino\",\"T02.1\",\"brand\",\"\",0,\"media/brand/photo-3284951ed38c2a53306b.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 4,
+      "bytes": 7148863,
+      "sha256": "6c48139aea82ffa8bd146a07acea67188beca6e0462484ac3e87194d2dde6df6",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1536,
+            "height": 746,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "13.000000"
+        }
+      }
+    },
+    {
+      "scene": "T02.2",
+      "title": "На машине в город и за город",
+      "kind": "video",
+      "source": "media/editor/ba309566-d866-53a1-8f82-091da98bd7ef.webm",
+      "original": "media/brand/photo-36380eb4e973ec004fe9.webp",
+      "frameKey": "[\"eko-bunino\",\"T02.2\",\"brand\",\"\",0,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 4,
+      "bytes": 5632799,
+      "sha256": "a18f4109427aec6ddf327efa255a6bdb2fa7aeefc8858bd18b391dbf4c3681aa",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "28.600000"
+        }
+      }
+    },
+    {
+      "scene": "U07",
+      "title": "Жить рядом с тем, что важно",
+      "kind": "image",
+      "source": "media/editor/ce99541a-5e3c-41cc-adf5-9cf8c395002e.webp",
+      "original": "media/brand/photo-3c4717b90f4764bb58ec.webp",
+      "frameKey": "[\"eko-bunino\",\"U07\",\"brand\",\"\",0,\"media/brand/photo-3c4717b90f4764bb58ec.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 152396,
+      "sha256": "c349d11d5abd1096ff28f6af061a87cec34d86b67a74a212d71b79912472470a"
+    },
+    {
+      "scene": "C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65",
+      "title": "Для детей",
+      "kind": "image",
+      "source": "media/editor/523a7a4c-1175-550c-8299-83f28a1ab017.webp",
+      "original": "media/editor/523a7a4c-1175-550c-8299-83f28a1ab017.webp",
+      "frameKey": "[\"eko-bunino\",\"C-c3fc0128-de57-5a01-a3e4-0e5210ff5c65\",\"brand\",\"\",0,\"media/editor/523a7a4c-1175-550c-8299-83f28a1ab017.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 81586,
+      "sha256": "7c6a080d2d00a2df0dc51db9a6c4b7515a489da988c89702c37af2e858e1653d"
+    },
+    {
+      "scene": "E01.3",
+      "title": "Маленькими шагами — к большим открытиям",
+      "kind": "video",
+      "source": "media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm",
+      "original": "media/deck/daycare.webp",
+      "frameKey": "[\"eko-bunino\",\"E01.3\",\"brand\",\"\",0,\"media/deck/daycare.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 3768478,
+      "sha256": "6e0f7dad8f2f3145fe68f08afdfa8bf4361b9f407d748d90851344a9abd9057f",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "17.600000"
+        }
+      }
+    },
+    {
+      "scene": "E01.1",
+      "title": "Школа № 338 в Эко Бунино",
+      "kind": "video",
+      "source": "media/stage5/E01.1-sketch-r02-bb10af8d38ec.webm",
+      "original": "media/brand/photo-7e40464b374c568f54aa.webp",
+      "frameKey": "[\"eko-bunino\",\"E01.1\",\"brand\",\"\",0,\"media/brand/photo-7e40464b374c568f54aa.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 5579317,
+      "sha256": "bb10af8d38ec31513dff7e9ed12a11c7ef8dfc956539adbff23b142056533939",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "20.480000"
+        }
+      }
+    },
+    {
+      "scene": "E01.4",
+      "title": "После уроков: занятия и прогулки",
+      "kind": "video",
+      "source": "media/editor/3b9255d9-c366-4ad7-a87e-45d3e739bfef.webm",
+      "original": "media/infrastructure-clubs.webp",
+      "frameKey": "[\"eko-bunino\",\"E01.4\",\"brand\",\"\",0,\"media/infrastructure-clubs.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 8104479,
+      "sha256": "2185a80ba21a34b7e0064d16b7d5cf5b459c4efb8e4cb4b02e934b5edfd522ea",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1920,
+            "height": 964,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "39.160000"
+        }
+      }
+    },
+    {
+      "scene": "C-f9506daf-e28b-57df-9c15-0d336f3ba34a",
+      "title": "Спорт и прогулки",
+      "kind": "image",
+      "source": "media/editor/9288885e-f998-58c4-9c1f-11b7bfd562d4.webp",
+      "original": "media/editor/9288885e-f998-58c4-9c1f-11b7bfd562d4.webp",
+      "frameKey": "[\"eko-bunino\",\"C-f9506daf-e28b-57df-9c15-0d336f3ba34a\",\"brand\",\"\",0,\"media/editor/9288885e-f998-58c4-9c1f-11b7bfd562d4.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 151800,
+      "sha256": "984c01c95df53ac01269ee3a9add7d3611e3134e47e087caee3ebd7117d4ed20"
+    },
+    {
+      "scene": "E02.1",
+      "title": "Прогулка, которая начинается у дома",
+      "kind": "video",
+      "source": "media/editor/cf6f0642-548d-57fe-8a43-bbedbd76ea5e.webm",
+      "original": "media/deck/woods.webp",
+      "frameKey": "[\"eko-bunino\",\"E02.1\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 1129142,
+      "sha256": "910914675d33b1db8f9e109d9076c15e3fe3bbfe8c645678dbcc47b158a68826",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "13.760000"
+        }
+      }
+    },
+    {
+      "scene": "E02.3",
+      "title": "Тренировка и встречи после работы",
+      "kind": "video",
+      "source": "media/editor/772accab-c3a9-50f1-853c-64fe67d0e94d.webm",
+      "original": "media/brand/photo-af02854b67ebb783991f.webp",
+      "frameKey": "[\"eko-bunino\",\"E02.3\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 1144844,
+      "sha256": "14ceaaed1cd1879e9fc796f806896a6f6980ee4877a920f1f667ddd5a1ae7c95",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "14.760000"
+        }
+      }
+    },
+    {
+      "scene": "C-714bba27-6e70-51c0-9ee5-5127d06ad08a",
+      "title": "Магазины, сервисы и работа дома",
+      "kind": "image",
+      "source": "media/editor/5de20fd0-34d4-5631-8fe2-0ffec5353bf6.webp",
+      "original": "media/editor/5de20fd0-34d4-5631-8fe2-0ffec5353bf6.webp",
+      "frameKey": "[\"eko-bunino\",\"C-714bba27-6e70-51c0-9ee5-5127d06ad08a\",\"brand\",\"\",0,\"media/editor/5de20fd0-34d4-5631-8fe2-0ffec5353bf6.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 106636,
+      "sha256": "241a5ad03a934ab18233504a93822a632e34e7c5abdde5ddc39a96b87e7a7952"
+    },
+    {
+      "scene": "E03.1",
+      "title": "Кофе и покупки между делами",
+      "kind": "video",
+      "source": "media/editor/34553f86-05e8-50a3-9c65-66252b066a2b.webm",
+      "original": "media/deck/shops.webp",
+      "frameKey": "[\"eko-bunino\",\"E03.1\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 1064200,
+      "sha256": "16898dad5eff267171493aa24e0a3ec2e14965fe7cb8b39f633d9bb0946c293c",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "13.760000"
+        }
+      }
+    },
+    {
+      "scene": "E03.2",
+      "title": "Покупки в своем ритме",
+      "kind": "video",
+      "source": "media/editor/6390638d-05c2-542f-87e2-8f455b6443a2.webm",
+      "original": "media/infrastructure-mall.webp",
+      "frameKey": "[\"eko-bunino\",\"E03.2\",\"brand\",\"\",0,\"media/infrastructure-mall.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 947040,
+      "sha256": "840fb0b378d03215a36c0764e7cae7e48fd8f84abd33da02373ccce350ad515e",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "13.760000"
+        }
+      }
+    },
+    {
+      "scene": "C-28478cb9-c68b-5efe-b2ea-617bc1c3b184",
+      "title": "Здоровье и повседневные дела",
+      "kind": "image",
+      "source": "media/editor/459fc0e6-0ee1-5066-a104-68fdd2b86fb9.webp",
+      "original": "media/editor/bda4e3f8-e86a-5831-bec8-756db1ad2d0b.webp",
+      "frameKey": "[\"eko-bunino\",\"C-28478cb9-c68b-5efe-b2ea-617bc1c3b184\",\"brand\",\"\",0,\"media/editor/bda4e3f8-e86a-5831-bec8-756db1ad2d0b.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 269788,
+      "sha256": "7bb91477aa24005ed7f5364349602554ff33909588ece31bb4faaaf2d383fb9f"
+    },
+    {
+      "scene": "E04.1",
+      "title": "Аптечные дела рядом с домом",
+      "kind": "video",
+      "source": "media/editor/bbb8736e-c064-5002-ac3c-c366c9b8c72e.webm",
+      "original": "media/infrastructure-pharmacy.webp",
+      "frameKey": "[\"eko-bunino\",\"E04.1\",\"brand\",\"\",0,\"media/infrastructure-pharmacy.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 1579128,
+      "sha256": "9f4f16d1b72c6db331214ad2ad546db551e9e109e791c4fecbfc54f9af59601c",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "24.000000"
+        }
+      }
+    },
+    {
+      "scene": "E04.2",
+      "title": "Плановый прием: знать адрес и путь",
+      "kind": "video",
+      "source": "media/editor/53f64f7d-41cb-5107-8a46-ebfcd75554f9.webm",
+      "original": "media/infrastructure-clinic.webp",
+      "frameKey": "[\"eko-bunino\",\"E04.2\",\"brand\",\"\",0,\"media/infrastructure-clinic.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 939295,
+      "sha256": "47438730cae1f48782d12d6834a223ec94362b233472f5adcccd211612e09e30",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "24.000000"
+        }
+      }
+    },
+    {
+      "scene": "U07R",
+      "title": "Все важное — на своем месте",
+      "kind": "image",
+      "source": "media/editor/25b3eec2-d9ed-45ab-9f66-667c49cc63e6.webp",
+      "original": "media/brand/photo-39a172dcfdb8f624d9ac.webp",
+      "frameKey": "[\"eko-bunino\",\"U07R\",\"brand\",\"\",0,\"media/brand/photo-39a172dcfdb8f624d9ac.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 5,
+      "bytes": 118184,
+      "sha256": "91bcf18bfa204c0866d0bffe5f91e58afd737c097b77330b8f930247f7e66193"
+    },
+    {
+      "scene": "B06",
+      "title": "Вечер рядом с домом",
+      "kind": "video",
+      "source": "media/editor/db0d72a0-34b9-5fa2-a267-d372b06c8e84.webm",
+      "original": "media/brand/photo-f3936e37bf6f58086246.webp",
+      "frameKey": "[\"eko-bunino\",\"B06\",\"brand\",\"\",0,\"media/brand/photo-f3936e37bf6f58086246.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 6488229,
+      "sha256": "51bb08b1b86523927dbb1b2d438a7e15e0f86a27eb1144bcf54053fb53bf43fc",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1600,
+            "height": 778,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "10.040000"
+        }
+      }
+    },
+    {
+      "scene": "S61.1",
+      "title": "Качели и отдых в тени",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s61-1-ed807b6c00a2.webm",
+      "original": "media/brand/photo-7ff7458bfc8c28af85a9.webp",
+      "frameKey": "[\"eko-bunino\",\"S61.1\",\"brand\",\"\",0,\"media/brand/photo-7ff7458bfc8c28af85a9.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 2301000,
+      "sha256": "ed807b6c00a2917d25392e47a9f6937db73d81116c620e18e2c6bb8b9e3eb62c",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "7.520000"
+        }
+      }
+    },
+    {
+      "scene": "S61.2",
+      "title": "Канатная паутина и горки",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s61-2-80e0561851f8.webm",
+      "original": "media/brand/photo-7437391e59a835b701f2.webp",
+      "frameKey": "[\"eko-bunino\",\"S61.2\",\"brand\",\"\",0,\"media/brand/photo-7437391e59a835b701f2.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 1498667,
+      "sha256": "80e0561851f857169de4e003d92c70f99c837632eb9660f626e62f9348d72bb5",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "9.640000"
+        }
+      }
+    },
+    {
+      "scene": "S61.3",
+      "title": "Игры с мячом во дворе",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s61-3-e7dd372ca4f6.webm",
+      "original": "media/brand/photo-2ceb3a36b74732bf55f8.webp",
+      "frameKey": "[\"eko-bunino\",\"S61.3\",\"brand\",\"\",0,\"media/brand/photo-2ceb3a36b74732bf55f8.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 2059841,
+      "sha256": "e7dd372ca4f66b3590cfb1ea354acc54741dae9bc829ae1eb2bcd5f78a4d5e8a",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "7.120000"
+        }
+      }
+    },
+    {
+      "scene": "S61.4",
+      "title": "Прогулки и игры всей семьей",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s61-4-d51fa9a36537.webm",
+      "original": "media/brand/photo-7885bcf6ad1bbe8b6f0d.webp",
+      "frameKey": "[\"eko-bunino\",\"S61.4\",\"brand\",\"\",0,\"media/brand/photo-7885bcf6ad1bbe8b6f0d.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 1768847,
+      "sha256": "d51fa9a36537721a60fa7ca57a03f5ad67d6cde044db4863b3f8aaeef32e35cd",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "7.120000"
+        }
+      }
+    },
+    {
+      "scene": "S61.5",
+      "title": "Игровой парк «Зоополис»",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s61-5-ec0920ede296.webm",
+      "original": "media/brand/photo-a95ea575306920827b67.webp",
+      "frameKey": "[\"eko-bunino\",\"S61.5\",\"brand\",\"\",0,\"media/brand/photo-a95ea575306920827b67.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 1395572,
+      "sha256": "ec0920ede296167b7d786f09efa95460ecf414294174a8394eec22770946a1a1",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "7.120000"
+        }
+      }
+    },
+    {
+      "scene": "S61.6",
+      "title": "Двор без машин и вечернее освещение",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s61-6-f51b28f02605.webm",
+      "original": "media/brand/photo-f3936e37bf6f58086246.webp",
+      "frameKey": "[\"eko-bunino\",\"S61.6\",\"brand\",\"\",0,\"media/brand/photo-f3936e37bf6f58086246.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 1676650,
+      "sha256": "f51b28f0260559fbe09ce191e1ad4d550e067fcc3b175e0782d7d3fa86212cf4",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "7.120000"
+        }
+      }
+    },
+    {
+      "scene": "S62.1",
+      "title": "Разминка рядом с домом",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s62-1-558de8099b35.webm",
+      "original": "media/brand/photo-af02854b67ebb783991f.webp",
+      "frameKey": "[\"eko-bunino\",\"S62.1\",\"brand\",\"\",0,\"media/brand/photo-af02854b67ebb783991f.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 1414613,
+      "sha256": "558de8099b353588b914307763b0a0d2c8b916b83bc0e709bae628c18acb83d8",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "7.520000"
+        }
+      }
+    },
+    {
+      "scene": "S62.2",
+      "title": "Прогулка или поездка на самокате",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s62-2-fa128dd01721.webm",
+      "original": "media/brand/photo-186880ad16c9ba94884e.webp",
+      "frameKey": "[\"eko-bunino\",\"S62.2\",\"brand\",\"\",0,\"media/brand/photo-186880ad16c9ba94884e.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 3112111,
+      "sha256": "fa128dd01721977e83d88deee69a44bf3dde19b8d305e1e524b8f4514d98e99e",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "4.600000"
+        }
+      }
+    },
+    {
+      "scene": "S62.3",
+      "title": "Лесной маршрут выходного",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s62-3-71eafe95f345.webm",
+      "original": "media/deck/woods.webp",
+      "frameKey": "[\"eko-bunino\",\"S62.3\",\"brand\",\"\",0,\"media/deck/woods.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 2294971,
+      "sha256": "71eafe95f3456888e14ac798233dc2d0783300d0b0295e9761e7128cfdd2579b",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "4.600000"
+        }
+      }
+    },
+    {
+      "scene": "S62.4",
+      "title": "Совместное катание на льду",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s62-4-15a24a533516.webm",
+      "original": "media/brand/photo-895978c89817e4486ab5.webp",
+      "frameKey": "[\"eko-bunino\",\"S62.4\",\"brand\",\"\",0,\"media/brand/photo-895978c89817e4486ab5.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 1347935,
+      "sha256": "15a24a5335162d5ed43321f6cba90f584c182c8f8ece772758d690e6748392de",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "4.600000"
+        }
+      }
+    },
+    {
+      "scene": "S63.1",
+      "title": "Прогулка и отдых в тени",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s63-1-9ee0b0caa2be.webm",
+      "original": "media/brand/photo-c560fa0d8451f8f213c7.webp",
+      "frameKey": "[\"eko-bunino\",\"S63.1\",\"brand\",\"\",0,\"media/brand/photo-c560fa0d8451f8f213c7.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 2479954,
+      "sha256": "9ee0b0caa2be613b1a9b1492501f08e7595ea1bc78a94fdafc653d68463b96a8",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "10.040000"
+        }
+      }
+    },
+    {
+      "scene": "S63.2",
+      "title": "Разговор и партия в шахматы",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s63-2-88d3352b5f84.webm",
+      "original": "media/brand/photo-67739d66044e753ae118.webp",
+      "frameKey": "[\"eko-bunino\",\"S63.2\",\"brand\",\"\",0,\"media/brand/photo-67739d66044e753ae118.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 1033237,
+      "sha256": "88d3352b5f848dde727c3f22940065665e8c2cb0764a3008addefc12ae8ace1a",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "4.600000"
+        }
+      }
+    },
+    {
+      "scene": "S64.1",
+      "title": "Занятия с собакой",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s64-1-8fc82d460529.webm",
+      "original": "media/environment-dog-training.webp",
+      "frameKey": "[\"eko-bunino\",\"S64.1\",\"brand\",\"\",0,\"media/environment-dog-training.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 1588046,
+      "sha256": "8fc82d460529452921095376e56e3e28f03e0ad6225a6917a0a922c259cb8c16",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "5.000000"
+        }
+      }
+    },
+    {
+      "scene": "S64.2",
+      "title": "Длинная прогулка по лесу",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s64-2-ecbce9da991d.webm",
+      "original": "media/brand/photo-36380eb4e973ec004fe9.webp",
+      "frameKey": "[\"eko-bunino\",\"S64.2\",\"brand\",\"\",0,\"media/brand/photo-36380eb4e973ec004fe9.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 2482016,
+      "sha256": "ecbce9da991dbeaaebdfa6ac7731d66b1ef978b8b2c3c4b70dfffbc9e287595a",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "4.600000"
+        }
+      }
+    },
+    {
+      "scene": "S64.3",
+      "title": "Все для питомца рядом с домом",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s64-3-cd70c7bc4132.webm",
+      "original": "media/deck/shops.webp",
+      "frameKey": "[\"eko-bunino\",\"S64.3\",\"brand\",\"\",0,\"media/deck/shops.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 1253366,
+      "sha256": "cd70c7bc413205b9106c9416f9e358a5ca646d49cc9cd50832ea27cf40ed8dec",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "7.120000"
+        }
+      }
+    },
+    {
+      "scene": "S65.1",
+      "title": "Тихое место с книгой",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s65-1-236cfbd628cc.webm",
+      "original": "media/brand/photo-39a172dcfdb8f624d9ac.webp",
+      "frameKey": "[\"eko-bunino\",\"S65.1\",\"brand\",\"\",0,\"media/brand/photo-39a172dcfdb8f624d9ac.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 4678988,
+      "sha256": "236cfbd628cc020f1010528208e7e324b043c63cd7d67c65c94433627f6e7e3d",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "5.000000"
+        }
+      }
+    },
+    {
+      "scene": "S65.2",
+      "title": "Вечер в своем ритме",
+      "kind": "video",
+      "source": "media/editor/nikita-b6-r02-s65-2-bfdcf4c89066.webm",
+      "original": "media/brand/photo-5ab33855ab7f6af1c664.webp",
+      "frameKey": "[\"eko-bunino\",\"S65.2\",\"brand\",\"\",0,\"media/brand/photo-5ab33855ab7f6af1c664.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 6,
+      "bytes": 2414125,
+      "sha256": "bfdcf4c89066a824ca9693d37da4f5ade371d8fb00dcc90a9689c42de1ab300f",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "4.600000"
+        }
+      }
+    },
+    {
+      "scene": "B07",
+      "title": "Фасады и материалы",
+      "kind": "video",
+      "source": "media/editor/ea8a7274-0d7a-5942-bd02-7abe4e4a0e82.webm",
+      "original": "media/brand/photo-2fb0e3924b0fdd9e0a9c.webp",
+      "frameKey": "[\"eko-bunino\",\"B07\",\"brand\",\"\",0,\"media/brand/photo-2fb0e3924b0fdd9e0a9c.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 7,
+      "bytes": 6548146,
+      "sha256": "d5ba563ac9b14b20bf96017482abb120536c01cbda93d61f1ecf815201412402",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 622,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "48.800000"
+        }
+      }
+    },
+    {
+      "scene": "S71.1",
+      "title": "Закрыть дверь и оставить время для себя",
+      "kind": "video",
+      "source": "media/stage7/acoustics-r04-2f2e4a23ba24.webm",
+      "original": "media/brand/photo-6e87723fb9d8b7cc5f40.webp",
+      "frameKey": "[\"eko-bunino\",\"S71.1\",\"brand\",\"\",0,\"media/brand/photo-6e87723fb9d8b7cc5f40.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 7,
+      "bytes": 5310827,
+      "sha256": "2f2e4a23ba2403e4132212c23cf7f33adfcfcf111bf2d535136a73080661b514",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1920,
+            "height": 932,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "49.000000"
+        }
+      }
+    },
+    {
+      "scene": "S76.2",
+      "title": "Возвращение домой",
+      "kind": "video",
+      "source": "media/stage7/lobby-9040041a55e4.webm",
+      "original": "media/deck/lobby.webp",
+      "frameKey": "[\"eko-bunino\",\"S76.2\",\"brand\",\"\",0,\"media/deck/lobby.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 7,
+      "bytes": 5191592,
+      "sha256": "9040041a55e4bbbc4de5ecb34df76693efc71d74840498152e7a2d288158a6df",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1920,
+            "height": 932,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "29.000000"
+        }
+      }
+    },
+    {
+      "scene": "U15",
+      "title": "Как вы хотите зарабатывать на квартире?",
+      "kind": "image",
+      "source": "media/editor/investment-goals-e5288e1d.webp",
+      "original": "media/brand/photo-71450e7a5df7da1ce35a.webp",
+      "frameKey": "[\"eko-bunino\",\"U15\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 8,
+      "bytes": 77912,
+      "sha256": "e5288e1d8f418fde2ee0740eb49eb8ecece75f7412be9460af0d5a9001285e2f"
+    },
+    {
+      "scene": "S82.1",
+      "title": "Сколько может приносить студия?",
+      "kind": "video",
+      "source": "media/editor/01919528-a17f-595d-8e75-10d69d17e769.webm",
+      "original": "media/deck/horizon-rent.webp",
+      "frameKey": "[\"eko-bunino\",\"S82.1\",\"brand\",\"\",0,\"media/deck/horizon-rent.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 8,
+      "bytes": 3498578,
+      "sha256": "772b2f3765a11b7af40ae2e835c031d5d21b6efbeb2840b721fc4c55cd9cc1e9",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30/1"
+          }
+        ],
+        "format": {
+          "duration": "80.500000"
+        }
+      }
+    },
+    {
+      "scene": "S83.1",
+      "title": "Сколько может стоить квартира через три года?",
+      "kind": "video",
+      "source": "media/editor/investment-resale-cad1d6e6.webm",
+      "original": "media/brand/photo-71450e7a5df7da1ce35a.webp",
+      "frameKey": "[\"eko-bunino\",\"S83.1\",\"brand\",\"\",0,\"media/brand/photo-71450e7a5df7da1ce35a.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 8,
+      "bytes": 6424647,
+      "sha256": "cad1d6e631cb29b3c2744783d96f2c576b1d09a5f237abb7e885c235877af372",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "30/1"
+          }
+        ],
+        "format": {
+          "duration": "43.000000"
+        }
+      }
+    },
+    {
+      "scene": "C-1457d240-17db-4c24-9f62-4adbb125f71e",
+      "title": "Какую отделку рассмотрим?",
+      "kind": "image",
+      "source": "media/stage9/finish-choice-e045de81ca01.webp",
+      "original": "media/stage9/finish-choice-e045de81ca01.webp",
+      "frameKey": "[\"eko-bunino\",\"C-1457d240-17db-4c24-9f62-4adbb125f71e\",\"brand\",\"\",0,\"media/stage9/finish-choice-e045de81ca01.webp\"]",
+      "intro": "",
+      "context": "",
+      "stage": 9,
+      "bytes": 46220,
+      "sha256": "e045de81ca01d332ae9c7c02874de5c394fd91734db33200732bd311a1549d7c"
+    },
+    {
+      "scene": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3",
+      "title": "Чистовая «Оптимум 3.5» · пример Пригорода",
+      "kind": "video",
+      "source": "media/editor/b93915ce-3aa2-4c28-a282-1e5c5732b16a.webm",
+      "original": "media/editor/b93915ce-3aa2-4c28-a282-1e5c5732b16a.webm",
+      "frameKey": "[\"eko-bunino\",\"C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3\",\"brand\",\"\",0,\"media/editor/b93915ce-3aa2-4c28-a282-1e5c5732b16a.webm\"]",
+      "intro": "",
+      "context": "",
+      "stage": 9,
+      "bytes": 1301690,
+      "sha256": "6b419c74fd6faa8b7a8884f3a2651b47dfeebde149f591432a09f56400a17a87",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "22.800000"
+        }
+      }
+    },
+    {
+      "scene": "C-8b625ad7-d90d-5367-a3a1-b5c55dc96031",
+      "title": "Предчистовая отделка",
+      "kind": "video",
+      "source": "media/editor/7309c47d-cc59-4f20-8ea1-35aee299aa6f.webm",
+      "original": "media/editor/7309c47d-cc59-4f20-8ea1-35aee299aa6f.webm",
+      "frameKey": "[\"eko-bunino\",\"C-8b625ad7-d90d-5367-a3a1-b5c55dc96031\",\"brand\",\"\",0,\"media/editor/7309c47d-cc59-4f20-8ea1-35aee299aa6f.webm\"]",
+      "intro": "",
+      "context": "",
+      "stage": 9,
+      "bytes": 2277109,
+      "sha256": "c89ef14f07419bf078c28839bec5f030453ebdea6b079f26fc7fbc62f63872aa",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "22.800000"
+        }
+      }
+    },
+    {
+      "scene": "C-3398c474-79c1-5899-86b0-cb361f12b130",
+      "title": "Без отделки",
+      "kind": "video",
+      "source": "media/editor/711f7426-ff54-43a8-977e-5a0396b76a26.webm",
+      "original": "media/editor/711f7426-ff54-43a8-977e-5a0396b76a26.webm",
+      "frameKey": "[\"eko-bunino\",\"C-3398c474-79c1-5899-86b0-cb361f12b130\",\"brand\",\"\",0,\"media/editor/711f7426-ff54-43a8-977e-5a0396b76a26.webm\"]",
+      "intro": "",
+      "context": "",
+      "stage": 9,
+      "bytes": 3029722,
+      "sha256": "454854c47176d9ebb363cd1a4485f5f2800b6b10a514142c8d04a9dca78c76d1",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1920,
+            "height": 1080,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "15.200000"
+        }
+      }
+    },
+    {
+      "scene": "C-611a4a8c-f423-5f57-b22a-dd9e4225a110",
+      "title": "От студии до трехкомнатной",
+      "kind": "video",
+      "source": "media/editor/779c2ef0-2a7f-4e8d-a76d-cda25b38f5c2.webm",
+      "original": "media/editor/779c2ef0-2a7f-4e8d-a76d-cda25b38f5c2.webm",
+      "frameKey": "[\"eko-bunino\",\"C-611a4a8c-f423-5f57-b22a-dd9e4225a110\",\"brand\",\"\",0,\"media/editor/779c2ef0-2a7f-4e8d-a76d-cda25b38f5c2.webm\"]",
+      "intro": "",
+      "context": "",
+      "stage": 9,
+      "bytes": 1882719,
+      "sha256": "3c8bfba39de4591592982212c5a47f8af7fa9dbd317a150b2f0b3eaf73b31fff",
+      "probe": {
+        "streams": [
+          {
+            "codec_name": "vp9",
+            "width": 1280,
+            "height": 720,
+            "avg_frame_rate": "25/1"
+          }
+        ],
+        "format": {
+          "duration": "72.000000"
+        }
+      }
+    },
+    {
+      "scene": "C-739c4453-fb56-4517-9e55-b37bc71ec3b9",
+      "title": "От ваших пожеланий — к вашей квартире",
+      "kind": "none",
+      "frameKey": "[\"eko-bunino\",\"C-739c4453-fb56-4517-9e55-b37bc71ec3b9\",\"brand\",\"\",0,\"\"]",
+      "intro": "",
+      "context": "",
+      "stage": 9
+    }
+  ],
+  "errors": []
+}
