@@ -1,0 +1,56 @@
+{
+  "contentRelease": "1eb262c733e93aec96d9647bfb337862b6c74bcc",
+  "verifiedAtUtc": "2026-12-24T00:36:56.144572+00:00",
+  "pagesRun": {
+    "id": 51471684880,
+    "url": "https://github.com/Evgenii42/sales-presenter-demo/actions/runs/51471684880",
+    "conclusion": "success",
+    "headSha": "1eb262c733e93aec96d9647bfb337862b6c74bcc"
+  },
+  "publishedDocumentEqualsGit": true,
+  "documentSha256": "c545d8922d0a0e5db0be627cc399862d99abbd5fa96abb901d2bee8aced9b5fb",
+  "revision": "4d4bb74c-525f-4e4b-bb40-2ab20cb3d36f",
+  "newMediaFullShaVerified": 11,
+  "activeMoviesFullDecode": 41,
+  "allFit8MiBCap": true,
+  "suites": {
+    "mediaStyle": {
+      "passed": 44,
+      "evidence": "public-browser.json"
+    },
+    "finish": {
+      "passed": 21,
+      "evidence": "public-finish.json"
+    },
+    "linkedNeeds": {
+      "passed": 28,
+      "evidence": "final-linked-needs.json"
+    },
+    "gallery": {
+      "passed": 5,
+      "evidence": "public-gallery.json"
+    },
+    "selectedRentalWarm": {
+      "passed": 5,
+      "evidence": "public-warm.json"
+    }
+  },
+  "authorRefs": {
+    "refs/heads/codex/edit/editor-1": "1a3f1e17e9c744081dab7f6c0473d680b6c19ff7",
+    "refs/heads/codex/edit/editor-2": "b12593576a2016183f7138bd06330f1cb10ec065",
+    "refs/heads/codex/edit/evgeniiz": "42b9d874b42c84fdb651f9d03348477fb8077aac",
+    "refs/heads/codex/edit/evgeniiz-archive-2026-12-21": "98ceff48fd25855687dd2a0527ffe5e68ec04501",
+    "refs/heads/codex/edit/friday-789": "862b4ff16df5d94dfa530e4f44b8526116f4ee2e",
+    "refs/heads/codex/edit/katya": "92731b357ac419dd7ac0fc543bc42ff8c33a969d",
+    "refs/heads/codex/edit/marial": "ae8c9e994bdaa9d7611416672df43ef9bc4d8b4e",
+    "refs/heads/codex/edit/nikitas": "57df6b4c3f00fb9b625328906aaf59b183741193",
+    "refs/heads/codex/edit/zhanna": "6384f09c1a9be543d07ae17db816e7d85c509253"
+  },
+  "limits": [
+    "Rental warm test forces the eligibility indicator to 4g; actual documents/media are not fixtures.",
+    "All files decoded; not every second was manually viewed.",
+    "Gemma advisory text review does not certify video visuals.",
+    "OSM attribution retained; accepted embedded owner fonts preserved.",
+    "No claim about native Tolk app capture or every device/network."
+  ]
+}

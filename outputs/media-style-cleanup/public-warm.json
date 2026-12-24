@@ -1,0 +1,30 @@
+{
+  "forcedEligibility": true,
+  "documentsOrMediaFixtures": false,
+  "checks": [
+    {
+      "name": "Public rental warms with one manager request",
+      "ok": true
+    },
+    {
+      "name": "Public warm transfer keeps the current intro",
+      "ok": true
+    },
+    {
+      "name": "Both actual public windows play the warmed rental Blob",
+      "ok": true
+    },
+    {
+      "name": "Manual pause controls both public windows",
+      "ok": true
+    },
+    {
+      "name": "No runtime exceptions",
+      "ok": true
+    }
+  ],
+  "requests": [
+    "manager"
+  ],
+  "errors": []
+}

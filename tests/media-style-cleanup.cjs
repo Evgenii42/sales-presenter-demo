@@ -20,8 +20,8 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),{chromium}=requ
    // must not be mistaken for an autoplay failure on this second visit.
    if(['U05','T02.2','B06'].includes(item.scene)&&await p.locator('#stage video').evaluate(v=>v.paused))await p.locator('[data-media-play]').click();
    for(const w of[p,q])await w.waitForFunction(()=>{const v=document.querySelector('#stage .scene-frame>video');return v?.readyState>=3&&!v.paused&&v.currentTime>0});
-   const state=await p.evaluate(()=>{const v=document.querySelector('#stage .scene-frame>video');return{src:v.dataset.editorMediaSrc,duration:v.duration,w:v.videoWidth,h:v.videoHeight,loop:v.loop,muted:v.muted}}),s=item.probe.streams[0];
-   check(item.scene+' plays the new full-frame video in both windows',state.src===item.path&&Math.abs(state.duration-Number(item.probe.format.duration))<.1&&state.w===s.width&&state.h===s.height&&!state.loop&&state.muted&&await q.locator('video[controls]').count()===0);
+   const states=await Promise.all([p,q].map(w=>w.evaluate(()=>{const v=document.querySelector('#stage .scene-frame>video');return{src:v.dataset.editorMediaSrc,duration:v.duration,w:v.videoWidth,h:v.videoHeight,loop:v.loop,muted:v.muted}}))),s=item.probe.streams[0];
+   check(item.scene+' plays the new full-frame video in both windows',states.every(state=>state.src===item.path&&Math.abs(state.duration-Number(item.probe.format.duration))<.1&&state.w===s.width&&state.h===s.height&&!state.loop&&state.muted)&&await q.locator('video[controls]').count()===0);
    const frame=Object.values(doc.scenes).find(r=>r.images?.hero?.src===item.path),count=frame.fields['media-chapters-hero'].trim().split(/\r?\n/).length;
    check(item.scene+' retains every chapter without filename fallback',await p.locator('[data-media-chapter]').count()===count&&await q.locator('[data-media-chapter]').count()===0);
    const h=await p.locator('#stage video').elementHandle();await p.locator('[data-media-play]').click();await p.waitForFunction(()=>document.querySelector('#stage video').paused);await p.locator('[data-media-chapter]').last().click();await p.waitForTimeout(100);
@@ -30,9 +30,9 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),{chromium}=requ
   }
   if(!live){
    await open('U15');await p.locator('#authored-answers [data-answer="2"]').click();const rental=warm.find(r=>r.scene==='S82.1');
-   await p.waitForFunction(path=>PresenterSelectedNextMedia.snapshot().desired===path&&PresenterSelectedNextMedia.snapshot().entries>0,rental.path);await q.waitForFunction(()=>PresenterSelectedNextMedia.snapshot().received>0);
+   await p.waitForFunction(path=>PresenterSelectedNextMedia.snapshot().desired===path&&PresenterSelectedNextMedia.snapshot().entries>0,rental.path);await q.waitForFunction(path=>PresenterSelectedNextMedia.snapshot().desired===path&&PresenterSelectedNextMedia.snapshot().received>0,rental.path);
    check('The formerly oversized rental movie now warms in the bounded pool',await p.evaluate(()=>PresenterSelectedNextMedia.snapshot().retainedBytes<=16*1024*1024)&&await q.evaluate(()=>PresenterSelectedNextMedia.snapshot().requests===0));
-   await p.locator('#next').click();await p.waitForSelector('#stage [data-scene="S82.1"]');await p.waitForFunction(()=>document.querySelector('#stage video')?.getAttribute('src')?.startsWith('blob:'));check('Explicit Next consumes the newly eligible rental Blob',true);
+   await p.locator('#next').click();for(const w of[p,q]){await w.waitForSelector('#stage [data-scene="S82.1"]');await w.waitForFunction(()=>document.querySelector('#stage video')?.getAttribute('src')?.startsWith('blob:'))}check('Explicit Next consumes the newly eligible rental Blob in both windows',true);
   }
   check('No runtime exceptions',errors.length===0);
  }finally{await c.close();await b.close();fs.writeFileSync(out+'/checks.json',JSON.stringify({live,checks,errors},null,2))}
