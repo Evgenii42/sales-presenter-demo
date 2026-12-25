@@ -7,7 +7,7 @@
  const retained=()=>[...entries.values()].reduce((n,e)=>n+e.size,0);
  const allowed=()=>{const c=navigator.connection;return !c?.saveData&&!['slow-2g','2g','3g'].includes(c?.effectiveType)&&!disposed;};
  const key=d=>JSON.stringify([d.workspace,d.ref,d.revision,d.path]);
- function valid(d){return d&&typeof d.workspace==='string'&&typeof d.revision==='string'&&d.revision.length>0&&typeof d.ref==='string'&&/^(main|codex\/edit\/[a-z0-9-]+|[a-f0-9]{40})$/.test(d.ref)&&/^media\/(?:[A-Za-z0-9_-]+\/)*[A-Za-z0-9_.-]+\.(webm|webp|png|jpg|jpeg)$/i.test(d.path)&&!d.path.split('/').includes('..');}
+ function valid(d){return d&&typeof d.workspace==='string'&&typeof d.revision==='string'&&d.revision.length>0&&typeof d.ref==='string'&&/^(main|codex\/edit\/[a-z0-9-]+|[a-f0-9]{40})$/.test(d.ref)&&/^media\/(?:[A-Za-z0-9_-]+\/)*[A-Za-z0-9_.-]+\.(webm|mp4|webp|png|jpg|jpeg)$/i.test(d.path)&&!d.path.split('/').includes('..');}
  function url(d){return /^media\/editor\//.test(d.path)&&d.ref!=='main'?'https://raw.githubusercontent.com/Evgenii42/sales-presenter-demo/'+d.ref+'/'+d.path:d.path+'?publication='+encodeURIComponent(d.workspace+':'+d.revision);}
  function drop(k){const e=entries.get(k);if(!e||e.users)return;URL.revokeObjectURL(e.url);entries.delete(k);}
  function reject(k){if(failed.size>=32)failed.delete(failed.values().next().value);failed.add(k);}
@@ -37,7 +37,7 @@
    try{while(true){const {done,value}=await reader.read();if(done)break;size+=value.byteLength;stats.bytes+=value.byteLength;if(size>MAX_FILE){reject(key(d));await reader.cancel();return;}chunks.push(value);}}
    finally{reader.releaseLock();}
    if(job!==current||desired!==d||!size||!allowed())return;
-   const blob=new Blob(chunks,{type:response.headers.get('Content-Type')||(/\.webm$/i.test(d.path)?'video/webm':'image/webp')});
+   const blob=new Blob(chunks,{type:response.headers.get('Content-Type')||(/\.webm$/i.test(d.path)?'video/webm':/\.mp4$/i.test(d.path)?'video/mp4':'image/webp')});
    entries.set(key(d),{blob,url:URL.createObjectURL(blob),size,users:0});stats.peakBytes=Math.max(stats.peakBytes,retained());
    if(typeof CustomEvent==='function')window.dispatchEvent?.(new CustomEvent('presenter:selected-next-ready'));
   }catch(error){if(error.name!=='AbortError')stats.errors++;}

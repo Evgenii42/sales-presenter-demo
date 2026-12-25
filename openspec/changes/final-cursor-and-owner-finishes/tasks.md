@@ -1,0 +1,8 @@
+- [x] Inventory and fully decode the three supplied films.
+- [x] Reproduce native source decode errors; prepare and play compatible copies.
+- [x] Attempt the existing Gemma endpoint and retain its timeout.
+- [x] Promote final controls with10px default, leaving other author data intact.
+- [x] Replace only the active finish media and stale chapters.
+- [x] Verify controls, editor export, both clients and bounded MP4 prefetch.
+- [ ] Validate specs/build and publish guarded main update.
+- [ ] Traverse all published branches/choice combinations and record results.

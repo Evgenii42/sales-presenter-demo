@@ -39,8 +39,8 @@
     return {mime:match[1],base64:match[2],bytes};
   }
   function validate(image){
-    if(!image||typeof image.src!=='string'||image.src.length>300||!/^media\/(?:[A-Za-z0-9_-]+\/)*[A-Za-z0-9_.-]+\.(?:png|jpe?g|webp|svg|webm)$/i.test(image.src)||image.src.split('/').includes('..'))throw Error('Некорректный путь изображения.');
-    const out={src:image.src,fit:image.fit==='contain'?'contain':'cover'};const video=/\.webm$/i.test(image.src);if(image.kind&&image.kind!==(video?'video':'image'))throw Error('Тип медиа не соответствует файлу.');if(video){out.kind='video';out.muted=image.muted!==false;out.loop=image.loop===true;}
+    if(!image||typeof image.src!=='string'||image.src.length>300||!/^media\/(?:[A-Za-z0-9_-]+\/)*[A-Za-z0-9_.-]+\.(?:png|jpe?g|webp|svg|webm|mp4)$/i.test(image.src)||image.src.split('/').includes('..'))throw Error('Некорректный путь изображения.');
+    const out={src:image.src,fit:image.fit==='contain'?'contain':'cover'};const video=/\.(?:webm|mp4)$/i.test(image.src);if(image.kind&&image.kind!==(video?'video':'image'))throw Error('Тип медиа не соответствует файлу.');if(video){out.kind='video';out.muted=image.muted!==false;out.loop=image.loop===true;}
     if(image.dataUrl!==undefined){
       const parsed=parseData(image.dataUrl),ext={'image/png':'png','image/jpeg':'jpg','image/webp':'webp','video/webm':'webm'}[parsed.mime];
       if(!new RegExp(`^media/editor/[a-f0-9-]{36}\\.${ext}$`,'i').test(image.src))throw Error('Загружаемое изображение должно иметь отдельный путь media/editor.');
@@ -79,7 +79,7 @@
   function library(doc){
     const entries=new Map();
     if(typeof audienceArt!=='undefined')for(const [id,art]of Object.entries(audienceArt)){
-      const src=`media/${art.file||`${id}.${art.type}`}`;if(/\.(png|jpe?g|webp|svg|webm)$/i.test(src))entries.set(src,id.startsWith('brand-')?art.label:art.alt||art.label||id);
+      const src=`media/${art.file||`${id}.${art.type}`}`;if(/\.(png|jpe?g|webp|svg|webm|mp4)$/i.test(src))entries.set(src,id.startsWith('brand-')?art.label:art.alt||art.label||id);
     }
     if(typeof companyEvidence!=='undefined')for(const item of companyEvidence)entries.set(`media/${item.image}`,item.title);
     if(typeof brandContent!=='undefined')for(const item of brandContent.companyCards)entries.set(`media/${item.image}`,item.title);

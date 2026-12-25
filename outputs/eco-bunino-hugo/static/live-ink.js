@@ -25,7 +25,7 @@
  }
  if(typeof module==='object'&&module.exports)module.exports={validPacket,validShape,prefs,history,scope,MAX_SHAPES,MAX_POINTS,STROKE_POINTS};
  if(!root.document)return;
- const enabled=()=>root.PresenterWorkspace?.id==='evgeniiz'&&!root.presenterConfig;
+ const enabled=()=>['final','evgeniiz'].includes(root.PresenterWorkspace?.id)&&!root.presenterConfig;
  const svgNS='http://www.w3.org/2000/svg';
  const node=(name,attrs={},text)=>{const n=document.createElement(name);for(const[k,v]of Object.entries(attrs))n.setAttribute(k,String(v));if(text!==undefined)n.textContent=text;return n};
  const svg=(name,attrs)=>{const n=document.createElementNS(svgNS,name);for(const[k,v]of Object.entries(attrs))n.setAttribute(k,String(v));return n};

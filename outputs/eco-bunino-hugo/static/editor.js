@@ -58,7 +58,7 @@
       const frame=brandFrameFor(id,projectScenes[id]||frameFor(scene));
       const src=artworkUrl(frame.artwork||'authored-placeholder');
       const key=JSON.stringify([demoProject,id,'brand','',0,src]),image=doc.scenes[key]?.images?.hero;
-      const path=image?.src||src,video=image?.kind==='video'||/\.webm$/i.test(path);
+      const path=image?.src||src,video=image?.kind==='video'||/\.(?:webm|mp4)$/i.test(path);
       return{path,video,eligible:Boolean(image&&equal(image,published.scenes[key]?.images?.hero)&&!imageCache.has(path)&&!image.dataUrl)};
     }catch{return undefined;}
   }
@@ -754,7 +754,7 @@
     },body=>{
       if(editingKey!==currentKey)throw Error('Кадр изменился. Откройте медиа заново.');if(preparing)throw Error('Дождитесь подготовки медиа.');
       const target=body.querySelector('[aria-label="Медиа на слайде"]').value,value=record();
-      if(reset)delete value.images[target];else{const image=picked||value.images[target];if(!image)throw Error('Выберите медиа из библиотеки или файл.');if(image.dataUrl)imageCache.set(image.src,image.dataUrl);const media={src:image.src,fit:body.querySelector('[aria-label="Размещение медиа"]').value};if(/\.webm$/i.test(image.src))Object.assign(media,{kind:'video',muted:body.querySelector('[aria-label="Без звука"]').checked,loop:body.querySelector('[aria-label="Повторять видео"]').checked});value.images[target]=media;
+      if(reset)delete value.images[target];else{const image=picked||value.images[target];if(!image)throw Error('Выберите медиа из библиотеки или файл.');if(image.dataUrl)imageCache.set(image.src,image.dataUrl);const media={src:image.src,fit:body.querySelector('[aria-label="Размещение медиа"]').value};if(/\.(?:webm|mp4)$/i.test(image.src))Object.assign(media,{kind:'video',muted:body.querySelector('[aria-label="Без звука"]').checked,loop:body.querySelector('[aria-label="Повторять видео"]').checked});value.images[target]=media;
         const future=clone(drafts);future.scenes[currentKey]={before:published.scenes[currentKey]||null,after:value};imageTools.checkPending(imageTools.referenced(future,imageCache,published));}
       if(target==='hero'&&!body.querySelector('[aria-label="Сохранить рисунки"]').checked)value.objects=[];commit(value);report('Медиа изменено в черновике. Для коллег: «Опубликовать».');
     });dialog.classList.add('editor-image-dialog');dialog.querySelector('.dialog-actions .primary').textContent='Заменить';dialog.addEventListener('close',()=>dialog.querySelectorAll('video').forEach(video=>video.pause()));

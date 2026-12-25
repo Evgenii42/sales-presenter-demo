@@ -1,0 +1,90 @@
+{
+  "base": "d0e5b617b1e34a9861c2e1732d1eeda29b9de61e",
+  "pointerBeforePx": 20,
+  "pointerDefaultPx": 10,
+  "videos": [
+    {
+      "scene": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3",
+      "sourceName": "01 Чистовая.webm",
+      "src": "media/stage9/owner-finished-compatible-64ecbe9debdb.mp4",
+      "sha256": "64ecbe9debdbbcfef5e109005d54f65700fc1d6871c7249fbb0453bda53dbd17",
+      "bytes": 2801654,
+      "duration": 53.2,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 622
+        }
+      ],
+      "originalSrc": "media/stage9/owner-finished-31c9fef2da8a.webm",
+      "originalSha256": "31c9fef2da8a697ea1c765aedea26af0b7583c66ab8386252721ac486afe2021",
+      "originalBytes": 1985918,
+      "compatibilityReason": "Chrome standalone native video returns PIPELINE_ERROR_DECODE for supplied VP9. Compatible H264 CRF16, original dimensions/duration, no audio added. Originals archived unchanged.",
+      "oldSrc": "media/editor/b93915ce-3aa2-4c28-a282-1e5c5732b16a.webm",
+      "oldCommonKey": "[\"eko-bunino\",\"C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3\",\"brand\",\"\",0,\"media/editor/b93915ce-3aa2-4c28-a282-1e5c5732b16a.webm\"]",
+      "newCommonKey": "[\"eko-bunino\",\"C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3\",\"brand\",\"\",0,\"media/stage9/owner-finished-compatible-64ecbe9debdb.mp4\"]",
+      "chapter": "00:00 Чистовая отделка"
+    },
+    {
+      "scene": "C-8b625ad7-d90d-5367-a3a1-b5c55dc96031",
+      "sourceName": "02 Предчистовая.webm",
+      "src": "media/stage9/owner-prefinish-compatible-b76cf56f0496.mp4",
+      "sha256": "b76cf56f0496fa3fedfae539d0157ae21e5e84e4bf6aabb7a82a9d06d069b2a9",
+      "bytes": 2454954,
+      "duration": 32.4,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 622
+        }
+      ],
+      "originalSrc": "media/stage9/owner-prefinish-b5b9d7e97780.webm",
+      "originalSha256": "b5b9d7e97780230a816bcc0b49639d0df6a4a14aec6468d6c45ef922415125b6",
+      "originalBytes": 1688945,
+      "compatibilityReason": "Chrome standalone native video returns PIPELINE_ERROR_DECODE for supplied VP9. Compatible H264 CRF16, original dimensions/duration, no audio added. Originals archived unchanged.",
+      "oldSrc": "media/editor/7309c47d-cc59-4f20-8ea1-35aee299aa6f.webm",
+      "oldCommonKey": "[\"eko-bunino\",\"C-8b625ad7-d90d-5367-a3a1-b5c55dc96031\",\"brand\",\"\",0,\"media/editor/7309c47d-cc59-4f20-8ea1-35aee299aa6f.webm\"]",
+      "newCommonKey": "[\"eko-bunino\",\"C-8b625ad7-d90d-5367-a3a1-b5c55dc96031\",\"brand\",\"\",0,\"media/stage9/owner-prefinish-compatible-b76cf56f0496.mp4\"]",
+      "chapter": "00:00 Предчистовая отделка"
+    },
+    {
+      "scene": "C-3398c474-79c1-5899-86b0-cb361f12b130",
+      "sourceName": "03 Без отделки.webm",
+      "src": "media/stage9/owner-without-finish-compatible-71eb5e22a0a9.mp4",
+      "sha256": "71eb5e22a0a975d9cf49f040d01d81813b264ebcc1a79b1a2a9dd19871413626",
+      "bytes": 3628342,
+      "duration": 34.8,
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 622
+        }
+      ],
+      "originalSrc": "media/stage9/owner-without-finish-39939e6ed543.webm",
+      "originalSha256": "39939e6ed5437e637ae7ffe814961748f67f3e400db18faa090865aa68dc209d",
+      "originalBytes": 2803249,
+      "compatibilityReason": "Chrome standalone native video returns PIPELINE_ERROR_DECODE for supplied VP9. Compatible H264 CRF16, original dimensions/duration, no audio added. Originals archived unchanged.",
+      "oldSrc": "media/editor/711f7426-ff54-43a8-977e-5a0396b76a26.webm",
+      "oldCommonKey": "[\"eko-bunino\",\"C-3398c474-79c1-5899-86b0-cb361f12b130\",\"brand\",\"\",0,\"media/editor/711f7426-ff54-43a8-977e-5a0396b76a26.webm\"]",
+      "newCommonKey": "[\"eko-bunino\",\"C-3398c474-79c1-5899-86b0-cb361f12b130\",\"brand\",\"\",0,\"media/stage9/owner-without-finish-compatible-71eb5e22a0a9.mp4\"]",
+      "chapter": "00:00 Без отделки"
+    }
+  ],
+  "changedKeys": [
+    "$global",
+    "$slide:C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3",
+    "$slide:C-8b625ad7-d90d-5367-a3a1-b5c55dc96031",
+    "$slide:C-3398c474-79c1-5899-86b0-cb361f12b130"
+  ],
+  "addedKeys": [
+    "[\"eko-bunino\",\"C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3\",\"brand\",\"\",0,\"media/stage9/owner-finished-compatible-64ecbe9debdb.mp4\"]",
+    "[\"eko-bunino\",\"C-8b625ad7-d90d-5367-a3a1-b5c55dc96031\",\"brand\",\"\",0,\"media/stage9/owner-prefinish-compatible-b76cf56f0496.mp4\"]",
+    "[\"eko-bunino\",\"C-3398c474-79c1-5899-86b0-cb361f12b130\",\"brand\",\"\",0,\"media/stage9/owner-without-finish-compatible-71eb5e22a0a9.mp4\"]"
+  ]
+}

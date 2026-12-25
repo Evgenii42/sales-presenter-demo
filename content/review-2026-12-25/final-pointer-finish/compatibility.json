@@ -1,0 +1,18 @@
+{
+  "originals": {
+    "ffmpegCompleteDecode": "passed all three",
+    "standaloneChrome": [
+      {"file":"01 Чистовая.webm","errorCode":3,"message":"PipelineStatus::PIPELINE_ERROR_DECODE: video decode error!"},
+      {"file":"02 Предчистовая.webm","errorCode":3,"message":"PipelineStatus::PIPELINE_ERROR_DECODE: video decode error!"},
+      {"file":"03 Без отделки.webm","errorCode":3,"message":"PipelineStatus::PIPELINE_ERROR_DECODE: video decode error!"}
+    ]
+  },
+  "delivery": {
+    "ffmpegCommand":"ffmpeg -i SOURCE -map 0:v:0 -c:v libx264 -preset medium -crf 16 -threads 4 -pix_fmt yuv420p -movflags +faststart OUTPUT.mp4",
+    "ffmpegCompleteDecode":"passed all three",
+    "standaloneChrome":"all three readyState4, playing, no error",
+    "originalDimensionsAndDurationPreserved":true,
+    "audioAdded":false,
+    "originalsPreservedByteExact":true
+  }
+}

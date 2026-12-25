@@ -7,6 +7,7 @@ assert.equal(I.prefs({}).size,16);assert.equal(I.prefs({'presenter-pointer-size'
 assert.deepEqual(I.prefs({'presenter-pointer-type':'invalid','presenter-pointer-color':'bad','presenter-pointer-size':'999'}),{type:'ring',color:'#007bfc',size:48});
 console.log('Live ink: bounded history, clear undo/redo, validation and settings passed');
 const vm=require('node:vm'),fs=require('node:fs');
-for(const id of['final','katya','nikitas','evgeniiz-archive-2026-12-21']){const c={document:{addEventListener(){}},PresenterWorkspace:{id}};vm.runInNewContext(fs.readFileSync('live-ink.js','utf8'),c);assert(!c.PresenterLiveInk.enabled());assert.equal(c.PresenterLiveInk.createManager(null,null),null)}
+for(const id of['katya','nikitas','evgeniiz-archive-2026-12-21']){const c={document:{addEventListener(){}},PresenterWorkspace:{id}};vm.runInNewContext(fs.readFileSync('live-ink.js','utf8'),c);assert(!c.PresenterLiveInk.enabled());assert.equal(c.PresenterLiveInk.createManager(null,null),null)}
+for(const id of['final','evgeniiz']){const c={document:{addEventListener(){}},PresenterWorkspace:{id}};vm.runInNewContext(fs.readFileSync('live-ink.js','utf8'),c);assert(c.PresenterLiveInk.enabled())}
 const remote={document:{addEventListener(){}},PresenterWorkspace:{id:'evgeniiz'},presenterConfig:{}};vm.runInNewContext(fs.readFileSync('live-ink.js','utf8'),remote);assert(!remote.PresenterLiveInk.enabled());assert.equal(remote.PresenterLiveInk.createManager(null,null),null);
 console.log('Live ink: exact workspace and local transport gates passed');

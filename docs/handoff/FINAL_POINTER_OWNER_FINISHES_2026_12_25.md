@@ -1,0 +1,15 @@
+# Final cursor controls and owner finishing films
+
+Base main: d0e5b617b1e34a9861c2e1732d1eeda29b9de61e. Owner authorized existing Evgenii cursor controls in final, half-sized default, replacement of three attached finishing movies, and a final browser scenario sweep after publication.
+
+Live-ink is now gated to final+evgeniiz local/demo sessions; other authors and network transport remain excluded. Final's saved default is10px, half the old20px show.css cursor. Existing type/color/editor/live-size/drawing/undo/redo behavior is retained. Temporary marks and live choices do not write author content. New client links and relevant module query versions use0.55-final-ink1.
+
+The supplied VP9 files decode completely in FFmpeg but fail Chrome standalone native playback with PIPELINE_ERROR_DECODE for all3 clips. The original source bytes are archived at the receipt's originalSrc paths, not active. Delivery is H264 MP4 CRF16, preset medium, yuv420p, faststart;1280x622/25fps and durations53.2/32.4/34.8s preserved, no audio added. Delivery files are2,801,654/2,454,954/3,628,342bytes, all under8MiB. Static MP4 validation/library and bounded prefetch are supported, including video/mp4 fallback MIME. Direct computer upload/data-url parsing is unchanged.
+
+Only the global pointer-size field, three finish-film definitions and three newly keyed common records change in main. Other existing records and old movies remain exact; all graphs/layouts, other stories, all workspace documents and author refs remain untouched. Existing common records are preserved for historical media; new exact media keys prevent stale overrides. Old chapter timestamps are replaced with a single correctly labelled beginning for each new montage.
+
+Evidence: content/review-2026-12-25/final-pointer-finish/receipt.json and checks.json. Full original+delivery FFmpeg decoding passed. All delivery films play in a standalone Chrome player and both actual presentation windows.25 local functional checks passed: media/src/duration, chapters, autoplay, default10px, all5pointer types, live8/24/10px sizes,3drawing tools, undo/redo/clear, unchanged paused video nodes/clocks, late client, constructor dialog, export content preservation and client privacy. Pool caps/cancellation/leases/saver/isolation/MP4 checks and live-ink unit checks pass. Strict OpenSpec139/139 and build/diff checks passed.
+
+Initial source-playback failures are real compatibility negatives. A later late-client test initially expected a visible arrow while rectangle drawing intentionally hid the pointer; the harness now explicitly returns to cursor mode. Pool MIME test initially read packet.type instead of packet.blob.type; corrected assertion passes. No runtime workaround was added for either test error.
+
+Gemma existing endpoint health timed out. Failure retained; no model/process started or substituted. No new model review is claimed. Final public scenario receipt follows actual Pages delivery and lives in the local workspace outputs/final-pointer-finish/.

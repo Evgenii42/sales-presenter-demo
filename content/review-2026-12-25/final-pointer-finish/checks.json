@@ -1,0 +1,105 @@
+{
+  "checks": [
+    {
+      "name": "Final has cursor/drawing controls",
+      "ok": true
+    },
+    {
+      "name": "Client link requests the new cursor release",
+      "ok": true
+    },
+    {
+      "name": "Both windows use supplied 01 Чистовая.webm",
+      "ok": true
+    },
+    {
+      "name": "Autoplay and a fresh chapter for 01 Чистовая.webm",
+      "ok": true
+    },
+    {
+      "name": "Both windows use supplied 02 Предчистовая.webm",
+      "ok": true
+    },
+    {
+      "name": "Autoplay and a fresh chapter for 02 Предчистовая.webm",
+      "ok": true
+    },
+    {
+      "name": "Both windows use supplied 03 Без отделки.webm",
+      "ok": true
+    },
+    {
+      "name": "Autoplay and a fresh chapter for 03 Без отделки.webm",
+      "ok": true
+    },
+    {
+      "name": "Main default is half the old20px cursor",
+      "ok": true
+    },
+    {
+      "name": "Client pointer arrow is synchronized",
+      "ok": true
+    },
+    {
+      "name": "Client pointer ring is synchronized",
+      "ok": true
+    },
+    {
+      "name": "Client pointer dot is synchronized",
+      "ok": true
+    },
+    {
+      "name": "Client pointer crosshair is synchronized",
+      "ok": true
+    },
+    {
+      "name": "Client pointer hidden is synchronized",
+      "ok": true
+    },
+    {
+      "name": "Live size 8px reaches client",
+      "ok": true
+    },
+    {
+      "name": "Live size 24px reaches client",
+      "ok": true
+    },
+    {
+      "name": "Live size 10px reaches client",
+      "ok": true
+    },
+    {
+      "name": "Pen, circle and rectangle reach client",
+      "ok": true
+    },
+    {
+      "name": "Undo, redo and clear synchronize",
+      "ok": true
+    },
+    {
+      "name": "Both paused video nodes and clocks are preserved",
+      "ok": true
+    },
+    {
+      "name": "Late client receives the live cursor",
+      "ok": true
+    },
+    {
+      "name": "Controls remain private",
+      "ok": true
+    },
+    {
+      "name": "Constructor has cursor settings in final",
+      "ok": true
+    },
+    {
+      "name": "Live drawing and pointer choices never write authored content",
+      "ok": true
+    },
+    {
+      "name": "No JavaScript errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
