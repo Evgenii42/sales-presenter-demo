@@ -1,0 +1,62 @@
+{
+  "id": "e04-1-hybrid-r01",
+  "scene": "E04.1",
+  "frames": 375,
+  "scenes": [
+    {
+      "src": "inputs/gorzdrav-skandi-02.jpg",
+      "title": "«Горздрав»: пример филиала сети",
+      "frames": 100,
+      "art": [
+        {
+          "kind": "bag",
+          "x": 0.74,
+          "y": 0.76,
+          "scale": 0.55,
+          "start": 0.8
+        }
+      ]
+    },
+    {
+      "src": "inputs/gorzdrav-skandi-01.jpg",
+      "mode": "source",
+      "title": "Забрать заказ · пример интерьера «Горздрав»",
+      "frames": 175,
+      "sourceArt": [
+        {
+          "kind": "steps",
+          "from": [
+            0.53,
+            0.94
+          ],
+          "to": [
+            0.52,
+            0.66
+          ],
+          "start": 0.4,
+          "size": 1.1
+        },
+        {
+          "kind": "bag",
+          "start": 4.3
+        }
+      ]
+    },
+    {
+      "src": "inputs/photo-186880ad16c9ba94884e.webp",
+      "title": "Аптека в квартале · Куприна, 34/2",
+      "frames": 100,
+      "art": [
+        {
+          "kind": "trail",
+          "x": 0.28,
+          "y": 0.89,
+          "scale": 0.7,
+          "start": 0.6
+        }
+      ]
+    }
+  ],
+  "seconds": 15.0,
+  "reviewBasis": "Current full-frame captions + retained earlier scene or contour narrative"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "s64-2-hybrid-r02",
+  "scene": "S64.2",
+  "frames": 224,
+  "scenes": [
+    {
+      "src": "inputs/fc3beba3-a76d-4dea-9e26-5d50612ce8a5.webp",
+      "title": "Лесные маршруты для двоих",
+      "frames": 112,
+      "art": [
+        {
+          "kind": "paw-story",
+          "offset": 0,
+          "seconds": 8.96
+        }
+      ]
+    },
+    {
+      "src": "inputs/fc3beba3-a76d-4dea-9e26-5d50612ce8a5.webp",
+      "title": "Питомец набегался — вы перезагрузились",
+      "frames": 112,
+      "art": [
+        {
+          "kind": "paw-story",
+          "offset": 4.48,
+          "seconds": 8.96
+        }
+      ]
+    }
+  ],
+  "seconds": 8.96,
+  "continuousPhoto": true,
+  "reviewBasis": "Current full-frame captions + retained earlier scene or contour narrative"
+}

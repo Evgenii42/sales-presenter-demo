@@ -1,0 +1,43 @@
+{
+  "id": "e01-3-hybrid-r01",
+  "scene": "E01.3",
+  "frames": 350,
+  "scenes": [
+    {
+      "src": "inputs/daycare-children-from-owner-movie.jpg",
+      "title": "Играть и расти рядом с домом",
+      "frames": 100,
+      "art": [
+        {
+          "kind": "butterfly",
+          "x": 0.79,
+          "y": 0.32,
+          "scale": 0.72,
+          "start": 0.5
+        }
+      ]
+    },
+    {
+      "src": "inputs/daycare.webp",
+      "title": "Три детских сада в квартале",
+      "frames": 125,
+      "art": []
+    },
+    {
+      "src": "inputs/photo-7437391e59a835b701f2.webp",
+      "title": "Для игр и прогулок каждый день",
+      "frames": 125,
+      "art": [
+        {
+          "kind": "ball",
+          "x": 0.68,
+          "y": 0.82,
+          "scale": 0.5,
+          "start": 0.6
+        }
+      ]
+    }
+  ],
+  "seconds": 14.0,
+  "reviewBasis": "Current full-frame captions + retained earlier scene or contour narrative"
+}

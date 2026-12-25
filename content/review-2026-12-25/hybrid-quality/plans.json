@@ -1,0 +1,342 @@
+{
+  "base": "3f41b33eae7f96bd92a2d527bd53df76532819cb",
+  "sourceAuthor": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+  "movies": [
+    {
+      "id": "e01-3-hybrid-r01",
+      "scene": "E01.3",
+      "frames": 350,
+      "scenes": [
+        {
+          "src": "inputs/daycare-children-from-owner-movie.jpg",
+          "title": "Играть и расти рядом с домом",
+          "frames": 100,
+          "art": [
+            {
+              "kind": "butterfly",
+              "x": 0.79,
+              "y": 0.32,
+              "scale": 0.72,
+              "start": 0.5
+            }
+          ]
+        },
+        {
+          "src": "inputs/daycare.webp",
+          "title": "Три детских сада в квартале",
+          "frames": 125,
+          "art": []
+        },
+        {
+          "src": "inputs/photo-7437391e59a835b701f2.webp",
+          "title": "Для игр и прогулок каждый день",
+          "frames": 125,
+          "art": [
+            {
+              "kind": "ball",
+              "x": 0.68,
+              "y": 0.82,
+              "scale": 0.5,
+              "start": 0.6
+            }
+          ]
+        }
+      ],
+      "seconds": 14,
+      "reviewBasis": "Current full-frame captions + retained earlier scene or contour narrative"
+    },
+    {
+      "id": "e04-1-hybrid-r01",
+      "scene": "E04.1",
+      "frames": 375,
+      "scenes": [
+        {
+          "src": "inputs/gorzdrav-skandi-02.jpg",
+          "title": "«Горздрав»: пример филиала сети",
+          "frames": 100,
+          "art": [
+            {
+              "kind": "bag",
+              "x": 0.74,
+              "y": 0.76,
+              "scale": 0.55,
+              "start": 0.8
+            }
+          ]
+        },
+        {
+          "src": "inputs/gorzdrav-skandi-01.jpg",
+          "mode": "source",
+          "title": "Забрать заказ · пример интерьера «Горздрав»",
+          "frames": 175,
+          "sourceArt": [
+            {
+              "kind": "steps",
+              "from": [
+                0.53,
+                0.94
+              ],
+              "to": [
+                0.52,
+                0.66
+              ],
+              "start": 0.4,
+              "size": 1.1
+            },
+            {
+              "kind": "bag",
+              "start": 4.3
+            }
+          ]
+        },
+        {
+          "src": "inputs/photo-186880ad16c9ba94884e.webp",
+          "title": "Аптека в квартале · Куприна, 34/2",
+          "frames": 100,
+          "art": [
+            {
+              "kind": "trail",
+              "x": 0.28,
+              "y": 0.89,
+              "scale": 0.7,
+              "start": 0.6
+            }
+          ]
+        }
+      ],
+      "seconds": 15,
+      "reviewBasis": "Current full-frame captions + retained earlier scene or contour narrative"
+    },
+    {
+      "id": "s62-2-hybrid-r01",
+      "scene": "S62.2",
+      "frames": 224,
+      "scenes": [
+        {
+          "src": "inputs/photo-186880ad16c9ba94884e.webp",
+          "title": "Промчаться с ветерком по аллее",
+          "frames": 112,
+          "art": [
+            {
+              "kind": "scooter-story",
+              "offset": 0,
+              "seconds": 8.96
+            }
+          ]
+        },
+        {
+          "src": "inputs/photo-186880ad16c9ba94884e.webp",
+          "title": "Пешком или на самокате — в другую часть квартала",
+          "frames": 112,
+          "art": [
+            {
+              "kind": "scooter-story",
+              "offset": 4.48,
+              "seconds": 8.96
+            }
+          ]
+        }
+      ],
+      "seconds": 8.96,
+      "continuousPhoto": true,
+      "reviewBasis": "Current full-frame captions + retained earlier scene or contour narrative"
+    },
+    {
+      "id": "s62-3-hybrid-r02",
+      "scene": "S62.3",
+      "frames": 175,
+      "scenes": [
+        {
+          "src": "inputs/woods.webp",
+          "title": "Проводить каждый день на свежем воздухе",
+          "frames": 175,
+          "art": [
+            {
+              "kind": "forest-story",
+              "seconds": 7
+            }
+          ]
+        }
+      ],
+      "seconds": 7,
+      "reviewBasis": "Current full-frame captions + retained earlier scene or contour narrative"
+    },
+    {
+      "id": "s64-2-hybrid-r02",
+      "scene": "S64.2",
+      "frames": 224,
+      "scenes": [
+        {
+          "src": "inputs/fc3beba3-a76d-4dea-9e26-5d50612ce8a5.webp",
+          "title": "Лесные маршруты для двоих",
+          "frames": 112,
+          "art": [
+            {
+              "kind": "paw-story",
+              "offset": 0,
+              "seconds": 8.96
+            }
+          ]
+        },
+        {
+          "src": "inputs/fc3beba3-a76d-4dea-9e26-5d50612ce8a5.webp",
+          "title": "Питомец набегался — вы перезагрузились",
+          "frames": 112,
+          "art": [
+            {
+              "kind": "paw-story",
+              "offset": 4.48,
+              "seconds": 8.96
+            }
+          ]
+        }
+      ],
+      "seconds": 8.96,
+      "continuousPhoto": true,
+      "reviewBasis": "Current full-frame captions + retained earlier scene or contour narrative"
+    },
+    {
+      "id": "s65-2-hybrid-r01",
+      "scene": "S65.2",
+      "frames": 250,
+      "scenes": [
+        {
+          "src": "inputs/photo-5ab33855ab7f6af1c664.webp",
+          "title": "Почитать на свежем воздухе",
+          "frames": 125,
+          "art": [
+            {
+              "kind": "book",
+              "x": 0.54,
+              "y": 0.65,
+              "scale": 0.55,
+              "start": 0.6
+            }
+          ]
+        },
+        {
+          "src": "inputs/photo-5ab33855ab7f6af1c664.webp",
+          "title": "Посидеть рядом, поговорить по душам",
+          "frames": 125,
+          "art": [
+            {
+              "kind": "cup",
+              "x": 0.51,
+              "y": 0.65,
+              "scale": 0.48,
+              "start": 0.6
+            },
+            {
+              "kind": "cup",
+              "x": 0.58,
+              "y": 0.66,
+              "scale": 0.43,
+              "start": 1.1
+            }
+          ]
+        }
+      ],
+      "seconds": 10,
+      "continuousPhoto": true,
+      "reviewBasis": "Current full-frame captions + retained earlier scene or contour narrative"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/code/build.cjs",
+      "local": "code/build.cjs",
+      "localSha256": "fdf11db31984e91bbf4916e6943e4bd9ac3d0d5cc57382abf2ed8011f80bfe8c",
+      "sourceSha256": "e3ffdb186bdd1b3c7b0b6ca72d503473f3978547ae465b28eaf221a73f403293"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/code/render.js",
+      "local": "code/render.js",
+      "localSha256": "a0f2556f224fac8b3d0fcde2faa5f10f99f794062fc3a85a13a3e8020fb0c39d",
+      "sourceSha256": "a0f2556f224fac8b3d0fcde2faa5f10f99f794062fc3a85a13a3e8020fb0c39d"
+    },
+    {
+      "ref": "a0730c1",
+      "source": "media/stage5/E01.3-sketch-r02-6e0f7dad8f2f.webm",
+      "timestamp": 0,
+      "local": "inputs/daycare-children-from-owner-movie.jpg",
+      "localSha256": "47d924fbbae306debdc9825a5fbc37e0a04a0cb677650f4fafaace895ab2853c",
+      "sourceSha256": "6e0f7dad8f2f3145fe68f08afdfa8bf4361b9f407d748d90851344a9abd9057f"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/inputs/daycare.webp",
+      "local": "inputs/daycare.webp",
+      "localSha256": "b1c48cb26c20e498032b6e464abbcc4f6395abf107ddc8dc148136e3e42ef08a",
+      "sourceSha256": "b1c48cb26c20e498032b6e464abbcc4f6395abf107ddc8dc148136e3e42ef08a"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/inputs/fc3beba3-a76d-4dea-9e26-5d50612ce8a5.webp",
+      "local": "inputs/fc3beba3-a76d-4dea-9e26-5d50612ce8a5.webp",
+      "localSha256": "774d920a783a83b15bef0a9aca13683d2674e33771dd7ce8a7d5cff84dea7f71",
+      "sourceSha256": "774d920a783a83b15bef0a9aca13683d2674e33771dd7ce8a7d5cff84dea7f71"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/inputs/gorzdrav-skandi-01.jpg",
+      "local": "inputs/gorzdrav-skandi-01.jpg",
+      "localSha256": "b48ed8023aaba827c363c0532cef04a0fcabbc676f15ca779c7188cd05aa7a35",
+      "sourceSha256": "b48ed8023aaba827c363c0532cef04a0fcabbc676f15ca779c7188cd05aa7a35"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/inputs/gorzdrav-skandi-02.jpg",
+      "local": "inputs/gorzdrav-skandi-02.jpg",
+      "localSha256": "beb516911b9c0386c38b42642854ac9d6fe68d81ce39f3c5bcdfef31ff57be20",
+      "sourceSha256": "beb516911b9c0386c38b42642854ac9d6fe68d81ce39f3c5bcdfef31ff57be20"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/inputs/photo-186880ad16c9ba94884e.webp",
+      "local": "inputs/photo-186880ad16c9ba94884e.webp",
+      "localSha256": "4c6840aaa2bffb1fc236ed15c10746f06057d4998fca001b5fb56d6679386937",
+      "sourceSha256": "4c6840aaa2bffb1fc236ed15c10746f06057d4998fca001b5fb56d6679386937"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/inputs/photo-5ab33855ab7f6af1c664.webp",
+      "local": "inputs/photo-5ab33855ab7f6af1c664.webp",
+      "localSha256": "7ae394a4cb7989460e56849e64c7ebc7b12c0483d71cd65d0da55709dd06d619",
+      "sourceSha256": "7ae394a4cb7989460e56849e64c7ebc7b12c0483d71cd65d0da55709dd06d619"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/inputs/photo-7437391e59a835b701f2.webp",
+      "local": "inputs/photo-7437391e59a835b701f2.webp",
+      "localSha256": "3236f8d25f3388bcca0c27def9e8c52bf6e20702f1645226ed65cad6114468b3",
+      "sourceSha256": "3236f8d25f3388bcca0c27def9e8c52bf6e20702f1645226ed65cad6114468b3"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/inputs/woods.webp",
+      "local": "inputs/woods.webp",
+      "localSha256": "8c2385c333a2d869fa1c9783933a0de5300bd4178a7ab0dfd4983b0bb9e9705d",
+      "sourceSha256": "8c2385c333a2d869fa1c9783933a0de5300bd4178a7ab0dfd4983b0bb9e9705d"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/inputs/fonts/Regular.otf",
+      "local": "inputs/fonts/Regular.otf",
+      "localSha256": "052bad1dcead839289b2dcde6bf539f798bdfe9865356923613bfed3d265cccb",
+      "sourceSha256": "052bad1dcead839289b2dcde6bf539f798bdfe9865356923613bfed3d265cccb"
+    },
+    {
+      "ref": "73bd23b6c95201c2ca4e20e425042171cfbb935f",
+      "source": "content/pilot-2026-12-24/evgenii-panel-review/stories/inputs/fonts/Medium.otf",
+      "local": "inputs/fonts/Medium.otf",
+      "localSha256": "115f86a5fdb85d003a0425ac197035cd68aa28b8a68c718aab93dea226590586",
+      "sourceSha256": "115f86a5fdb85d003a0425ac197035cd68aa28b8a68c718aab93dea226590586"
+    }
+  ],
+  "superseded": [
+    "s62-3-hybrid-r01",
+    "s64-2-hybrid-r01"
+  ]
+}

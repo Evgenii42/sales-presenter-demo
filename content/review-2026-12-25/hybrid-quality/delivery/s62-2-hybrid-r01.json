@@ -1,0 +1,34 @@
+{
+  "id": "s62-2-hybrid-r01",
+  "scene": "S62.2",
+  "frames": 224,
+  "scenes": [
+    {
+      "src": "inputs/photo-186880ad16c9ba94884e.webp",
+      "title": "Промчаться с ветерком по аллее",
+      "frames": 112,
+      "art": [
+        {
+          "kind": "scooter-story",
+          "offset": 0,
+          "seconds": 8.96
+        }
+      ]
+    },
+    {
+      "src": "inputs/photo-186880ad16c9ba94884e.webp",
+      "title": "Пешком или на самокате — в другую часть квартала",
+      "frames": 112,
+      "art": [
+        {
+          "kind": "scooter-story",
+          "offset": 4.48,
+          "seconds": 8.96
+        }
+      ]
+    }
+  ],
+  "seconds": 8.96,
+  "continuousPhoto": true,
+  "reviewBasis": "Current full-frame captions + retained earlier scene or contour narrative"
+}
