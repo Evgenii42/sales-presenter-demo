@@ -1,0 +1,51 @@
+{
+  "baseline": false,
+  "base": "131a0486d123b3f2cb629f960567e6d92444f80c",
+  "checks": [
+    {
+      "name": "Hidden exit is absent from manager graph",
+      "ok": true
+    },
+    {
+      "name": "Hidden stage is absent from manager needs groups",
+      "ok": true
+    },
+    {
+      "name": "Selected finish still advances",
+      "ok": true
+    },
+    {
+      "name": "Closing strip matches the catalogue action",
+      "ok": true
+    },
+    {
+      "name": "Closing graph has no hidden exit and uses completion label",
+      "ok": true
+    },
+    {
+      "name": "Graph definition and authored links stay intact",
+      "ok": true
+    },
+    {
+      "name": "Editor retains the original hidden boundary for inspection",
+      "ok": true
+    },
+    {
+      "name": "Enabled stage keeps its graph exit",
+      "ok": true
+    },
+    {
+      "name": "Enabled exit remains the next slide",
+      "ok": true
+    },
+    {
+      "name": "Enabled stage keeps its needs groups",
+      "ok": true
+    },
+    {
+      "name": "No JavaScript errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
