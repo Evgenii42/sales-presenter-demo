@@ -16,3 +16,11 @@ The final presentation SHALL use exact immutable accepted media and consistent c
 - **THEN** both windows display the accepted source and heading
 - **AND** the current media node and clock are retained
 - **AND** the arena is available in the shared infrastructure ending without a duplicate courtyard scene
+
+### Requirement: Replacing a static frame with a movie includes autoplay policy
+Every active published movie SHALL opt into the existing ready-to-play policy while preserving manual pause and once-per-meeting rules.
+
+#### Scenario: The shared arena ending becomes a movie
+- **WHEN** the manager enters U07R and the movie becomes ready
+- **THEN** playback starts in both windows without a manual play click
+- **AND** acceptance observes advancing playback time, not only successful decoding

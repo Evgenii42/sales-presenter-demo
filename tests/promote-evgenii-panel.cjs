@@ -10,7 +10,7 @@ check('Only accepted existing records change',Object.keys(old.scenes).every(k=>a
 check('Exactly the declared custom common records are added',JSON.stringify(Object.keys(doc.scenes).filter(k=>!(k in old.scenes)).sort())===JSON.stringify([...receipt.addedKeys].sort()));
 check('Current cursor configuration is retained',JSON.stringify(doc.scenes.$global)===JSON.stringify(old.scenes.$global)&&doc.scenes.$global.fields['presenter-pointer-size']==='10');
 const layout=structuredClone(doc.layout);layout['skipped-slides']=layout['skipped-slides'].filter(x=>!receipt.addedSkips.includes(x));check('All graph definitions and other layout retained',JSON.stringify(layout)===JSON.stringify(old.layout));
-check('Accepted records equal latest author content',receipt.changedKeys.every(k=>eq(doc.scenes[k],author.scenes[k])));
+check('Accepted records equal author content with the required arena autoplay opt-in',receipt.changedKeys.every(k=>{const expected=structuredClone(author.scenes[k]);if(k.startsWith('[')&&JSON.parse(k)[1]==='U07R'&&doc.scenes[k].fields['route-review']==='v1')expected.fields['route-review']='v1';return eq(doc.scenes[k],expected)}));
 const changedPaths=cp.execFileSync('git',['diff','--name-only',receipt.base],{cwd:root,encoding:'utf8'}).trim().split(/\r?\n/);check('Other author documents and runtime remain untouched',changedPaths.every(x=>!x.startsWith('workspaces/')&&!/\.(js|css|html)$/.test(x)));
 const rows=new Map();for(const k of [...receipt.changedKeys,...receipt.addedKeys])if(k.startsWith('[')){const a=JSON.parse(k);if(a[4]===0)rows.set(a[1],{scene:a[1],key:k,...doc.scenes[k]})}
 const ff='C:/Users/ZEA/Documents/Codex/2026-12-11/emtalk-article-media/work/tools/';
