@@ -1,10 +1,11 @@
 """Build a review-only snapshot from the real active-main DOM inventory."""
 import json
+import os
 import subprocess
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
-inventory = json.loads((root / 'test-results/active-main-media-final/manifest.json').read_text(encoding='utf-8'))
+inventory = json.loads((root / os.environ.get('REVIEW_INVENTORY', 'test-results/active-main-media-final/manifest.json')).read_text(encoding='utf-8'))
 doc = json.loads((root / 'presentation-edits.json').read_text(encoding='utf-8'))
 assert inventory['revision'] == doc['revision']
 assert not inventory['errors']

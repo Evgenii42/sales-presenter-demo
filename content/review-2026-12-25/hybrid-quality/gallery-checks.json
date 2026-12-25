@@ -1,0 +1,37 @@
+{
+  "checks": [
+    {
+      "name": "Exactly the41 current decoded movie sources",
+      "ok": true
+    },
+    {
+      "name": "No movie loads until requested",
+      "ok": true
+    },
+    {
+      "name": "Every current movie has an individual link",
+      "ok": true
+    },
+    {
+      "name": "E01.3 native playback with one source attached",
+      "ok": true
+    },
+    {
+      "name": "C-ddaf33da-1f4d-5c89-a43b-6a3653c1e6b3 native playback with one source attached",
+      "ok": true
+    },
+    {
+      "name": "Filter stops the hidden movie and leaves only infrastructure",
+      "ok": true
+    },
+    {
+      "name": "Shareable block filter survives reload",
+      "ok": true
+    },
+    {
+      "name": "No browser script errors",
+      "ok": true
+    }
+  ],
+  "errors": []
+}
